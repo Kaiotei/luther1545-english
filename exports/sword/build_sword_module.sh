@@ -13,9 +13,12 @@ OUT_ZIP="$SCRIPT_DIR/Luther1545En.zip"
 mkdir -p "$MOD_DIR"
 rm -f "$MOD_DIR"/* "$OUT_ZIP"
 
-osis2mod "$MOD_DIR" "$OSIS_FILE" -z z -b 4 -v Luther -N
+timeout 180 osis2mod "$MOD_DIR" "$OSIS_FILE" -z -b 3 -v Luther -N < /dev/null
+ls -lh "$MOD_DIR"
+test -s "$MOD_DIR/nt.czz" -o -s "$MOD_DIR/ot.czz"
+
 (cd "$SCRIPT_DIR" && zip -r "$OUT_ZIP" mods.d/luther1545en.conf modules/texts/ztext/luther1545en/)
 
 echo "Built $OUT_ZIP"
-echo "Install by unzipping into ~/.sword (Linux/macOS), %APPDATA%\Sword (Windows),"
+echo "Install by unzipping into ~/.sword (Linux/macOS), %APPDATA%\\Sword (Windows),"
 echo "or importing Luther1545En.zip directly in AndBible / Xiphos / BibleTime / PocketSword."

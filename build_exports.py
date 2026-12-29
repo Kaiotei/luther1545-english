@@ -537,7 +537,7 @@ ModDrv=zText
 SourceType=OSIS
 Encoding=UTF-8
 CompressType=ZIP
-BlockType=BOOK
+BlockType=CHAPTER
 Versification=Luther
 OSISVersion=2.1.1
 GlobalOptionFilter=OSISFootnotes
@@ -569,14 +569,17 @@ OUT_ZIP="$SCRIPT_DIR/Luther1545En.zip"
 mkdir -p "$MOD_DIR"
 rm -f "$MOD_DIR"/* "$OUT_ZIP"
 
-osis2mod "$MOD_DIR" "$OSIS_FILE" -z z -b 4 -v Luther -N
+timeout 180 osis2mod "$MOD_DIR" "$OSIS_FILE" -z -b 3 -v Luther -N < /dev/null
+ls -lh "$MOD_DIR"
+test -s "$MOD_DIR/nt.czz" -o -s "$MOD_DIR/ot.czz"
 (cd "$SCRIPT_DIR" && zip -r "$OUT_ZIP" mods.d/luther1545en.conf modules/texts/ztext/luther1545en/)
 
 echo "Built $OUT_ZIP"
 echo "Install by unzipping into ~/.sword (Linux/macOS), %APPDATA%\\Sword (Windows),"
 echo "or importing Luther1545En.zip directly in AndBible / Xiphos / BibleTime / PocketSword."
 """
-    (sword_dir / "build_sword_module.sh").write_text(build_sh, encoding="utf-8")
+    with (sword_dir / "build_sword_module.sh").open("w", encoding="utf-8", newline="\n") as f:
+        f.write(build_sh)
 
 
 def write_exports_readme(out_dir: Path) -> None:
@@ -626,7 +629,7 @@ cd exports/sword
 bash build_sword_module.sh
 ```
 
-This outputs `Luther1545En.zip` using `Versification=Luther` (`-v Luther -z z -b 4 -N`), which preserves both Luther's marginal study notes (`OSISFootnotes`) and cross-references (`OSISScripref`).
+This outputs `Luther1545En.zip` using `Versification=Luther` (`-v Luther -z -b 3 -N`), which preserves both Luther's marginal study notes (`OSISFootnotes`) and cross-references (`OSISScripref`).
 
 ## License
 

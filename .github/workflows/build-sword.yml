@@ -4,6 +4,11 @@ on:
   release:
     types: [published]
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release tag to attach Luther1545En.zip to"
+        required: true
+        default: "v1.0.0"
 
 permissions:
   contents: write
@@ -11,6 +16,7 @@ permissions:
 jobs:
   build-sword:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -18,12 +24,18 @@ jobs:
       - name: Install CrossWire SWORD tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y libsword-utils zip
+          sudo apt-get install -y libsword-utils diatheke zip
 
       - name: Build Luther1545En.zip SWORD module
         run: |
           bash exports/sword/build_sword_module.sh
           ls -lh exports/sword/Luther1545En.zip
+          unzip -l exports/sword/Luther1545En.zip
+
+      - name: Smoke-test SWORD module with diatheke (Rom 3:28)
+        run: |
+          SWORD_PATH="$PWD/exports/sword" diatheke -b Luther1545En -f plain -k "Rom 3:28" | tee /tmp/sword_check.txt
+          grep -qi "faith alone" /tmp/sword_check.txt
 
       - name: Upload SWORD module workflow artifact
         uses: actions/upload-artifact@v4
@@ -32,8 +44,8 @@ jobs:
           path: exports/sword/Luther1545En.zip
 
       - name: Attach Luther1545En.zip to GitHub Release
-        if: github.event_name == 'release'
         env:
           GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.release_tag }}
         run: |
-          gh release upload "${{ github.event.release.tag_name }}" exports/sword/Luther1545En.zip --clobber
+          gh release upload "$TAG" exports/sword/Luther1545En.zip --clobber

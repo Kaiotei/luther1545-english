@@ -44,7 +44,7 @@ cd exports/sword
 bash build_sword_module.sh
 ```
 
-This outputs `Luther1545En.zip` using `Versification=Luther` (`-v Luther -z z -b 4 -N`), which preserves both Luther's marginal study notes (`OSISFootnotes`) and cross-references (`OSISScripref`).
+This outputs `Luther1545En.zip` using `Versification=Luther` (`-v Luther -z -b 3 -N`), which preserves both Luther's marginal study notes (`OSISFootnotes`) and cross-references (`OSISScripref`).
 
 ## License
 
