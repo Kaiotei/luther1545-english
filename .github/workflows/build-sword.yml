@@ -1,0 +1,39 @@
+name: Build CrossWire SWORD Module
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-sword:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install CrossWire SWORD tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libsword-utils zip
+
+      - name: Build Luther1545En.zip SWORD module
+        run: |
+          bash exports/sword/build_sword_module.sh
+          ls -lh exports/sword/Luther1545En.zip
+
+      - name: Upload SWORD module workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Luther1545En-SWORD
+          path: exports/sword/Luther1545En.zip
+
+      - name: Attach Luther1545En.zip to GitHub Release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "${{ github.event.release.tag_name }}" exports/sword/Luther1545En.zip --clobber
