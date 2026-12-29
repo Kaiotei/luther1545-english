@@ -82,6 +82,7 @@ Ready-to-use structured exports in [`exports/`](exports/) (see [`exports/README.
 | [`docs/AUDIT_AND_ACCURACY.md`](docs/AUDIT_AND_ACCURACY.md) | Multi-pass audit architecture, 1545 scan verification log, before→after QA scorecard, and honest review scope |
 | [`docs/COMPARISON_REPORT.md`](docs/COMPARISON_REPORT.md) | Post-hoc textual similarity benchmark vs. KJV & BBE (plus instructions to run locally against NKJV & NIV) |
 | [`docs/LUTHER_1545_VS_KJV.md`](docs/LUTHER_1545_VS_KJV.md) | Summary & visual infographic of the 8 fundamental differences vs. KJV |
+| [`docs/DISTRIBUTION_KIT.md`](docs/DISTRIBUTION_KIT.md) | Ready-to-submit packages for Archive.org, `scrollmapper`, Zenodo, Hugging Face, SWORD, e-book stores, and print-on-demand |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to spot-check chapters, verify 1545 scans, and submit issues or pull requests |
 | [`DISCLAIMER.md`](DISCLAIMER.md) | Project status & open invitation for independent audits |
 | [`USER_LAW.txt`](USER_LAW.txt) | The governing authority hierarchy for the translation |
