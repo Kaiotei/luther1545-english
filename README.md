@@ -4,6 +4,8 @@ A complete, direct modern-English translation of **Martin Luther's 1545 German B
 
 > **Core Rule (`USER_LAW.txt`):** Truth outranks readability. No English Bible is a source, a check, a model, or a target. Luther's printed 1545 German decides each line.
 
+> **Disclaimer:** This is an ongoing project and I am inviting English speakers and German speakers of many backgrounds to run independent audits, as well as religious leaders and organizations, as to keep improving to an acceptable end result at some point in the future. *Soli Deo gloria.* *(See [`DISCLAIMER.md`](DISCLAIMER.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md).)*
+
 ---
 
 ## Corpus at a Glance
@@ -52,6 +54,7 @@ Canonical and Apocryphal chapter-by-chapter files live in [`output/`](output/), 
 | [`docs/AUDIT_AND_ACCURACY.md`](docs/AUDIT_AND_ACCURACY.md) | Multi-pass audit architecture, 1545 scan verification log, before→after QA scorecard, and honest review scope |
 | [`docs/COMPARISON_REPORT.md`](docs/COMPARISON_REPORT.md) | Post-hoc textual similarity benchmark vs. KJV & BBE (plus instructions to run locally against NKJV & NIV) |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to spot-check chapters, verify 1545 scans, and submit issues or pull requests |
+| [`DISCLAIMER.md`](DISCLAIMER.md) | Project status & open invitation for independent audits |
 | [`USER_LAW.txt`](USER_LAW.txt) | The governing authority hierarchy for the translation |
 | [`SOURCE_AND_LICENSE.txt`](SOURCE_AND_LICENSE.txt) | Full attribution for the Public Domain 1545 German XML source |
 | [`README.txt`](README.txt) | Original kit quick-reference guide |
