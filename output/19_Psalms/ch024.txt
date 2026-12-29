@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 24
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 A Psalm of Dauid. The earth is the LORD's, and what is in it, the earth's ground and what dwells on it.
+XREF: 1. Cor. 10.
+24:2 For he has founded it on the seas, and prepared it on the waters.
+24:3 Who will go up on the LORD's mountain? And who will stand in his holy place?
+24:4 Whoever has innocent hands and is of a pure heart, who has no delight in loose teaching, and does not swear falsely.
+24:5 He will receive the blessing from the LORD, and righteousness from the God of his salvation.
+24:6 This is the generation that asks after him, that seeks your face, Jacob. Sela.
+NOTE: That is, God's face and presence, which was in the people Jsrael and nowhere else.
+24:7 Make the gates wide, and the doors in the world high, that the King of glory may come in.
+24:8 Who is this King of glory? It is the LORD, strong and mighty, the LORD mighty in battle.
+24:9 Make the gates wide, and the doors in the world high, that the King of glory may come in.
+24:10 Who is this King of glory? It is the LORD Zebaoth; he is the King of glory. Sela.

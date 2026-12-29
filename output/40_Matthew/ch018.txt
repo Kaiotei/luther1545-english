@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 18
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 At that same hour the disciples stepped to Jhesu, and said, Who then is the greatest in the kingdom of heaven?
+18:2 Jhesus called a child to himself, and set it in the midst of them,
+18:3 and said, Truly I say to you, unless you turn yourselves around, and become like the children, you will not come into the kingdom of heaven.
+18:4 Whoever now lowers himself, like this child, he is the greatest in the kingdom of heaven.
+18:5 And whoever receives such a child in my name receives me.
+18:6 But whoever offends one of these least ones, who believe in me, it would be better for him that a millstone were hung on his neck, and he were drowned in the sea, where it is deepest.
+XREF: Mar. 9; Luc. 9; Mar. 9; Luc. 17.
+18:7 Woe to the world, because of offenses. Offenses must indeed come. Yet woe to the human through whom offense comes.
+18:8 But if your hand or your foot offends you, then cut it off, and throw it from you. It is better for you that you go into life lame or a cripple, than that you have two hands or two feet, and be thrown into the eternal fire.
+18:9 And if your eye offends you, tear it out, and throw it from you. It is better for you that you go into life one-eyed, than that you have two eyes, and be thrown into the hellish fire.
+XREF: Sup. 5; Mar. 9.
+18:10 See to it, that you not despise anyone of these little ones. For I say to you, their angels in heaven see at all times the face of my Father in heaven.
+18:11 For the son of man has come to save what is lost.
+XREF: Luc. 19.
+18:12 What do you think? If some human had a hundred sheep, and one among them went astray, does he not leave the ninety-nine on the mountains, go, and seek the one that went astray?
+18:13 And if it happens that he finds it, truly I say to you, he rejoices over it more than over the ninety-nine that did not go astray.
+18:14 Thus also it is not the will before your Father in heaven, that anyone of these little ones be lost.
+XREF: Lu. 15.
+18:15 But if your brother sins against you, go, and rebuke him between you and him alone.
+18:16 If he hears you, you have gained your brother. If he does not hear you, then take yet one or two with you, so that every matter stand on the mouth of two or three witnesses.
+18:17 If he does not hear them, then tell it to the congregation. If he does not hear the congregation, then hold him as a heathen and a toll-collector.
+18:18 Truly I say to you, what you bind on earth shall also be bound in heaven. And what you loose on earth shall also be loosed in heaven.
+18:19 Further I say to you, where two among you become one on earth, about whatever it is that they will ask, that shall happen to them from my Father in heaven.
+18:20 For where two or three are gathered in my name, there I am in the midst of them.
+XREF: Luc. 17; Leui. 19; Deut. 19.
+18:21 Then Petrus stepped to him, and said, Lord, how often must I then forgive my brother who sins against me? Is seven times enough?
+18:22 Jhesus said to him, I do not say to you seven times, but seventy times seven times.
+XREF: Luc. 17.
+18:23 Therefore the kingdom of heaven is like a king who wanted to reckon with his servants.
+18:24 And as he began to reckon, one came before him who owed him ten thousand pounds.
+18:25 When he now did not have it to pay, the lord ordered him to be sold, and his wife, and his children, and everything that he had, and payment to be made.
+18:26 Then the servant fell down, and prayed to him, and said, Lord, have patience with me. I will pay you all of it.
+18:27 Then the lord pitied that servant, and let him go, and the debt he also forgave him.
+18:28 Then that same servant went out, and found one of his fellow-servants, who owed him a hundred groschen. And he seized him, and choked him, and said, Pay me what you owe me.
+18:29 Then his fellow-servant fell down, and asked him, and said, Have patience with me. I will pay you all of it.
+18:30 But he would not, but went and threw him into the prison, until he paid what he owed.
+18:31 When his fellow-servants saw this, they became very grieved, and came, and brought before their lord everything that had happened.
+18:32 Then his lord summoned him before him, and said to him, You rogue-servant, all this debt I forgave you, because you asked me.
+18:33 Should you not also have had mercy on your fellow-servant, as I have had mercy on you?
+18:34 And his lord became wrathful, and handed him over to the tormentors, until he paid everything that he owed him.
+18:35 Thus my heavenly Father will also do to you, if you do not forgive from your heart, each one his brother his failings.

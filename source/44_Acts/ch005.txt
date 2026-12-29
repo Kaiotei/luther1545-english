@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 5
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 EJn Man aber mit namen Ananias / sampt seinem weib Saphira / verkauffte seine Güter /
+NOTE: Saphira Ananie Weib.
+NOTE: Dis stück gilt den falschen Geistlichen / so der Kirchen güter besitzen aus geitz / vnd nichts dafur thun.
+5:2 vnd entwandte etwas vom Gelde / mit wissen seines Weibs / vnd brachte eins teils / vnd legets zu der Apostel füsse.
+5:3 Petrus aber sprach / Anania / Warumb hat der Satan dein Hertz erfüllet / das du dem heiligen Geist lügest / vnd entwendest etwas vom gelde des Ackers?
+5:4 Hettestu jn doch wol mögen behalten / da du jn hattest / Vnd da er verkaufft war / war es auch in deiner gewalt. Warumb hastu denn solchs in deinem hertzen furgenomen? Du hast nicht Menschen / sondern Gotte gelogen.
+5:5 Da Ananias aber diese wort höret / fiel er nider / vnd gab den geist auff. Vnd es kam eine grosse furcht vber alle / die dis höreten.
+5:6 Es stunden aber die Jünglinge auff / vnd theten jn beseit / vnd trugen jn hin aus vnd begruben jn.
+5:7 VND es begab sich vber eine weile / bey dreien stunden / kam sein Weib hinein / vnd wuste nicht / was geschehen war.
+5:8 Aber Petrus antwortet jr / Sage mir / Habt jr den Acker so thewer verkaufft? Sie sprach / Ja so thewer.
+5:9 Petrus aber sprach zu jr / Warumb seid jr denn eins worden / zu versuchen den Geist des HErrn? Sihe / die füsse / dere / die deinen Man begraben haben / sind fur der thür / vnd werden dich hin aus tragen.
+5:10 Vnd als bald fiel sie zu seinen füssen / vnd gab den geist auff. Da kamen die Jünglinge / vnd funden sie tod / trugen sie hin aus / vnd begruben sie bey jren Man.
+5:11 Vnd es kam eine grosse furcht vber die gantze Gemeine / vnd vber alle die solchs höreten.
+5:12 ES geschahen aber viel Zeichen vnd Wunder im Volck / durch der Apostel hende. Vnd waren alle in der halle Salomonis einmütiglich.
+5:13 Der andern aber thurste sich keiner zu jnen thun / sondern das Volck hielt gros von jnen.
+5:14 Es wurden aber je mehr zugethan / die da gleubeten an den HErrn / eine menge der Menner vnd der Weiber /
+5:15 Also / das sie die krancken auff die gassen her aus trugen / vnd legeten sie auff betten vnd baren / Auff das wenn Petrus keme / das sein Schatte jrer etliche vberschattet.
+5:16 Es kamen auch erzu viel von den vmbligenden Stedten gen Jerusalem / vnd brachten die Krancken vnd die von vnsaubern Geistern gepeiniget waren / vnd wurden alle gesund.
+5:17 Es stund aber auff der hohepriester vnd alle die mit jm waren (welchs ist die Secte der Saduceer) Vnd wurden vol eiuers /
+NOTE: Nota / Hannas ist ein Saduceer / der dis jar Hoherpriester ist / Sup. 4
+5:18 Vnd legten die hende an die Apostel / vnd worffen sie in das gemeine Gefengnis.
+NOTE: Apostel ins Gefengnis geworffen etc.
+5:19 Aber der Engel des HERRN that in der nacht die thür des Gefengnis auff / vnd füret sie her aus / vnd sprach /
+5:20 Gehet hin vnd trettet auff / vnd redet im Tempel zum Volck alle wort dieses Lebens.
+5:21 Da sie das gehört hatten / giengen sie früe in den Tempel vnd lereten. DEr Hohepriester aber kam vnd die mit jm waren / vnd rieffen zusamen den Rat vnd alle Eltesten der kinder von Jsrael / vnd sandten hin zum Gefengnis / sie zu holen.
+5:22 Die Diener aber kamen dar / vnd funden sie nicht im Gefengnis / Kamen wider vnd verkündigeten /
+5:23 vnd sprachen / Das Gefengnis funden wir verschlossen mit allem vleis / vnd die Hüter haussen stehen fur den thüren / Aber da wir auffthaten / funden wir niemand drinnen.
+5:24 Da diese rede höreten die Hohepriester vnd der Heubtman des Tempels / vnd andere Hohepriester / wurden sie vber jnen betreten / was doch das werden wolte.
+5:25 Da kam einer dar / der verkündiget jnen / sihe / die Menner / die jr ins Gefengnis geworffen habt / sind im Tempel / stehen vnd leren das Volck.
+5:26 DA gieng hin der Heubtman mit den Dienern / vnd holeten sie / nicht mit gewalt / Denn sie furchten sich fur dem Volck / das sie nicht gesteiniget würden.
+5:27 Vnd als sie sie brachten / stelleten sie sie fur den Rat. Vnd der Hohepriester fraget sie /
+5:28 vnd sprach / Haben wir euch nicht mit ernst geboten / Das jr nicht soltet leren in diesem Namen? Vnd sehet / jr habt Jerusalem erfüllet mit ewer lere / vnd wolt dieses Menschen blut vber vns füren.
+5:29 PEtrus aber antwortet vnd die Apostel / vnd sprachen / Man mus Gott mehr gehorchen / denn den Menschen.
+5:30 Der Gott vnser Veter hat Jhesum auff erweckt / welchen jr erwürget habt / vnd an das Holtz gehangen.
+5:31 Den hat Gott durch seine rechte Hand erhöhet zu einem Fürsten vnd Heiland / zu geben Jsrael busse vnd vergebung der sunde.
+5:32 Vnd wir sind seine Zeugen vber diese wort / vnd der heilige Geist / welchen Gott gegeben hat / denen / die jm gehorchen.
+5:33 Da sie das höreten / giengs jnen durchs hertz / vnd dachten sie zu tödten.
+5:34 DA stund aber auff im Rat ein Phariseer mit namen Gamaliel / ein Schrifftgelerter / wol gehalten fur allem Volck / vnd hies die Apostel ein wenig hin aus thun /
+NOTE: Gamalielis Rat.
+5:35 vnd sprach zu jnen / Jr Menner von Jsrael / nemet ewer selbs war an diesen Menschen / was jr thun sollet.
+5:36 Vor diesen tagen stund auff Theudas / vnd gab fur / er were etwas / Vnd hiengen an jm eine zal Menner bey vier hundert / Der ist erschlagen / vnd alle die jm zufielen / sind zurstrewet vnd zu nicht worden.
+NOTE: Theudas.
+5:37 Darnach stund auff Judas aus Galilea / in den tagen der Schetzung / vnd machet viel Volcks abfellig jm nach / Vnd der ist auch vmbkomen / vnd alle die jm zufielen / sind zurstrewet.
+NOTE: Judas aus Galilea.
+5:38 VND nu sage ich euch / Lasset ab von diesen Menschen / vnd lasset sie faren. Jst der Rat oder das werck aus den Menschen / So wirds vntergehen.
+5:39 Jsts aber aus Gott / so könnet jrs nicht dempffen / Auff das jr nicht erfunden werdet / als die wider Gott streiten wollen.
+5:40 Da fielen sie jm zu. Vnd rieffen den Aposteln / steupten sie / vnd geboten jnen / Sie solten nicht reden in dem Namen Jhesu / Vnd liessen sie gehen.
+5:41 Sie giengen aber frölich von des Rats angesichte / Das sie wirdig gewesen waren / vmb seines Namen willen schmach leiden /
+5:42 Vnd höreten nicht auff alle tage im Tempel / vnd hin vnd her in Heusern zu leren / vnd zu predigen das Euangelium von Jhesu Christo.

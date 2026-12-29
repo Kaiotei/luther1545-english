@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 27
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 But the children of Jsrael according to their number were heads of the fathers, and over thousands and over hundreds, and officers who waited on the king according to their order, to go off and on, each month one, in all the months of the year; but each order had twenty-four thousand.
+27:2 Over the first order, of the first month, was Jasabeam the son of Sabdiel, and under his order were twenty-four thousand.
+27:3 But of the children of Perez was the chief over all the captains of the armies in the first month.
+27:4 Over the order of the second month was Dodai the Ahohite, and Mikloth was prince over his order; and under his order were twenty-four thousand.
+27:5 The third field-captain, of the third month, the chief, was Benaja the son of Joiada the priest; and under his order were twenty-four thousand.
+27:6 That is the Benaja, the hero among thirty and over thirty. And his order was under his son AmmiSabad.
+27:7 The fourth, in the fourth month, was Asahel, Joab's brother, and after him Sabadja his son; and under his order were twenty-four thousand.
+27:8 The fifth, in the fifth month, was Samehuth the Jesrahite; and under his order were twenty-four thousand.
+27:9 The sixth, in the sixth month, was Jra the son of Jkes, the Thekoite; and under his order were twenty-four thousand.
+27:10 The seventh, in the seventh month, was Helez the Pelonite, of the children of Ephraim; and under his order were twenty-four thousand.
+27:11 The eighth, in the eighth month, was Sibechai the Husathite, of the Sarehiter; and under his order were twenty-four thousand.
+27:12 The ninth, in the ninth month, was Abieser the Anthothite, of the children of Jemini; and under his order were twenty-four thousand.
+27:13 The tenth, in the tenth month, was Maherai the Netophatite, of the Serahites; and under his order were twenty-four thousand.
+27:14 The eleventh, in the eleventh month, was Benaia the Pirgathonite, of the children of Ephraim; and under his order were twenty-four thousand.
+27:15 The twelfth, in the twelfth month, was Heldai the Netophathite, of Athniel; and under his order were twenty-four thousand.
+27:16 But over the tribes of Jsrael were these: among the Reubenites the prince was Elieser the son of Sichri; among the Simeonites was Sephatja the son of Maecha;
+NOTE: Princes of the tribes of Jsrael, etc.
+27:17 among the Levites was Hasabja the son of Kemuel; among the Aaroniter was Zadok;
+27:18 among Juda was Elihu, of the brothers of Dauid; among Jsaschar was Amri the son of Michael;
+27:19 among Sebulon was Jesmaia the son of Obadja; among Naphthali was Jeremoth the son of Asriel;
+27:20 among the children of Ephraim was Hosea the son of Asasja; among the half tribe of Manasse was Joel the son of Pedaia;
+27:21 among the half tribe of Manasse in Gilead was Jeddo the son of Sacharja; among BenJamin was Jaesiel the son of Abner;
+27:22 among Dan was Asareel the son of Jeroham. Those are the princes of the tribes of Jsrael.
+27:23 But Dauid did not take the number of those who were twenty years and under; for the LORD had spoken to multiply Jsrael like the stars in heaven.
+27:24 But Joab the son of Zeruja had begun to count, and did not finish it; for a wrath came over Jsrael because of it. Therefore the number did not come into the Chronicle of King Dauid.
+27:25 Over the treasure of the king was Asmaueth the son of Adiel. And over the treasures in the land, in cities, villages, and castles, was Jonathan the son of Vsia.
+NOTE: Overseers of Dauid's goods.
+27:26 Over the farmers, to till the land, was Esri the son of Chelub.
+27:27 Over the vineyards was Simei the Ramathite. Over the wine cellars and treasures of wine was Sabdi the Siphimite.
+27:28 Over the olive gardens and mulberry trees in the meadows was BaalHanan the Gaderites. Over the oil treasure was Joas.
+27:29 Over the grazing cattle at Saron was Sitari the Saronite. But over the cattle in the valleys was Saphat the son of Adlai.
+27:30 Over the camels was Obil the Jsmaelite. Over the donkeys was Jehedja the Meronothite.
+27:31 Over the sheep was Jasis the Hagarite. These were all chiefs over the goods of King Dauid.
+27:32 But Jonathan, Dauid's cousin, was the counselor and court-master and chancellor. And Jehiel the son of Hachmoni was with the children of the king.
+27:33 Ahitophel was also counselor of the king. Husai the Arachite was the king's friend.
+27:34 After Ahitophel was Joiada the son of Benaia, and AbJathar. But Joab was field-headman of the king.

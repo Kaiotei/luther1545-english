@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 2
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 And a man of the house of Leui went and took a daughter of Leui.
+2:2 And the woman became pregnant and bore a son. And when she saw that it was a fine child, she hid him three months.
+NOTE: Mose is born.
+2:3 And when she could hide him no longer, she made a little chest of reed, and plastered it with clay and pitch, and laid the child in it, and laid it in the rushes at the bank of the water.
+2:4 But his sister stood afar off, that she might learn how it would go with him.
+XREF: Exod. 6.; Sap. 18.; Act. 7.; Ebre. 11.
+2:5 And the daughter of Pharao went down and wanted to bathe in the water, and her maidens went along the edge of the water. And when she saw the little chest in the rushes, she sent her maid there and had it fetched.
+2:6 And when she opened it, she saw the child, and see, the little boy wept. Then she had pity on him, and said, It is one of the Hebrews' little children.
+XREF: Act. 7.; Ebre. 11.
+2:7 Then his sister said to the daughter of Pharao, Shall I go and call one of the Hebrew women who nurses, that she may nurse the little child for you?
+2:8 The daughter of Pharao said to her, Go. The maiden went and called the child's mother.
+2:9 Then Pharao's daughter said to her, Take the little child and nurse it for me; I will pay you. The woman took the child and nursed it.
+2:10 And when the child grew big, she brought it to the daughter of Pharao, and it became her son, and she called him Mose. For she said, I have drawn him out of the water.
+NOTE: It means to draw; hence Mose means drawn, namely out of the water.
+2:11 At the times when Mose had grown big, he went out to his brothers and saw their burden, and became aware that an Egyptian struck one of his brothers, the Hebrews.
+2:12 And he turned this way and that, and when he saw that no human was there, he struck the Egyptians dead and buried him in the sand.
+2:13 On another day he also went out, and saw two Hebrew men quarreling with one another, and said to the unrighteous one, Why do you strike your neighbor?
+2:14 But he said, Who has set you as ruler or judge over us? Will you also slay me as you have slain the Egyptians? Then Mose feared and said, How has that become known?
+2:15 And it came before Pharao; he sought after Mose, that he might slay him. But Mose fled from Pharao and stayed in the land Midian, and dwelt by a well.
+NOTE: Mose flees from Pharao, etc.
+XREF: Act. 7.
+2:16 But the priest in Midian had seven daughters; they came to draw water, and filled the troughs, that they might water their father's sheep.
+2:17 Then the shepherds came and thrust them away. But Mose got up and helped them, and watered their sheep.
+2:18 And when they came to their father Reguel, he said, How have you come so soon today?
+2:19 They said, An Egyptian man rescued us from the shepherds, and drew for us, and watered the sheep.
+2:20 He said to his daughters, Where is he? Why have you left the man, that you did not invite him to eat with us?
+2:21 And Mose consented to remain with the man. And he gave Mose his daughter Zipora.
+NOTE: Zipora, Mose's wife.
+2:22 She bore a son, and he called him Gersom. For he said, I have become a stranger in a foreign land. (And she bore yet another son; him he called Elieser, and said, The God of my father is my helper, and has rescued me from the hand of Pharao.)
+NOTE: It means a stranger or foreigner.
+NOTE: It is not in the Hebrew.
+NOTE: It means God my helper.
+2:23 But a long time after that the king in Egypten died. And the children of Jsrael sighed over their labor, and cried, and their crying over their labor came before God.
+2:24 And God heard their lamenting, and remembered his covenant with Abraham, Jsaac, and Jacob.
+2:25 And he looked upon it, and took up their cause.

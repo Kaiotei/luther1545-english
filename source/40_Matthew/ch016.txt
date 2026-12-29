@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 16
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 DA tratten die Phariseer vnd Saduceer zu jm / die versuchten jn / vnd fodderten / Das er sie ein Zeichen vom Himel sehen liesse.
+16:2 Aber er antwortet vnd sprach / Des abends sprecht jr / Es wird ein schöner tag werden / denn der Himel ist rot /
+16:3 Vnd des morgens sprecht jr / Es wird heute vngewitter sein / denn der Himel ist rot vnd trübe. Jr Heuchler / Des Himel gestalt könnet jr vrteilen / Könnet jr denn nicht auch die Zeichen dieser zeit vrteilen?
+NOTE: Die Zeichen meinet Christus seine Wunderthaten / die verkündiget waren / das sie geschehen solten zu Christus zeiten / Jesa. 35
+16:4 Diese böse vnd ehebrecherische Art süchet ein Zeichen / vnd sol jr kein zeichen gegeben werden / denn das zeichen des Propheten Jonas. Vnd er lies sie / vnd gieng dauon.
+XREF: Mar. 8; Sup. 12. Luc. 11; Luc. 12; Jon. 2.
+16:5 VND da seine Jünger waren hinüber gefaren / hatten sie vergessen Brot mit sich zu nemen.
+16:6 Jhesus aber sprach zu jnen / Sehet zu / vnd hütet euch fur dem Sawerteig der Phariseer vnd Saduceer.
+16:7 Da dachten sie bey sich selbs / vnd sprachen / Das wirds sein / das wir nicht haben Brot mit vns genomen.
+16:8 Da das Jhesus vernam / sprach er zu jnen / Jr Kleingleubigen / was bekümmert jr euch doch / das jr nicht habt Brot mit euch genomen?
+16:9 Vernemet jr noch nichts? Gedencket jr nicht an die fünff Brot / vnter die fünff tausent / vnd wie viel Körbe jr da auffhubt?
+16:10 Auch nicht an die sieben Brot / vnter die vier tausent / vnd wie viel Körbe jr da auffhubt?
+16:11 Wie verstehet jr denn nicht / Das ich euch nicht sage vom brot / wenn ich sage / Hütet euch fur dem sawerteig der Phariseer vnd Saduceer?
+16:12 Da verstunden sie / das er nicht gesagt hatte / Das sie sich hüten solten fur dem sawerteig des Brots / sondern fur der lere der Phariseer vnd Saduceer.
+XREF: Mar. 8; Luc. 12.
+16:13 Da kam jhesus in die gegend der stad Cesarea Philippi / vnd fraget seine Jünger / vnd sprach / Wer sagen die Leute / das des menschen Son sey?
+16:14 Sie sprachen / Etliche sagen / du seiest Johannes der Teuffer / Die andern / du seiest Elias / Etliche / du seiest Jeremias / oder der Propheten einer.
+16:15 Er sprach zu jnen / Wer saget denn jr / das ich sey?
+16:16 Da antwortet Simon Petrus / vnd sprach / Du bist Christus / des lebendigen Gottes Son.
+NOTE: Cepha Syrisch / Petrus Griechisch / heisset auff Deudsch ein Fels. Vnd alle Christen sind Petri / vmb der bekentnis willen / die hie Petrus thut / Welche ist der Fels / darauff Petrus vnd alle Petri gebawet sind. Gemein ist die bekentnis / also auch der name.
+16:17 Vnd Jhesus antwortet vnd sprach zu jm / Selig bistu Simon Jonas son / Denn fleisch vnd blut hat dir das nicht offenbart / Sondern mein Vater im Himel.
+16:18 Vnd ich sage dir auch / Du bist Petrus / vnd auff diesen Felsen wil ich bawen meine Gemeine / Vnd die Pforten der Hellen sollen sie nicht vberweldigen.
+NOTE: Die Helle pforten sind aller gewalt wider die Christen / als da sind / tod / helle / weltliche weisheit vnd gewalt.
+16:19 Vnd wil dir des Himelreichs schlüssel geben / Alles was du auff Erden binden wirst / Sol auch im Himel gebunden sein / Vnd alles was du auff Erden lösen wirst / Sol auch im Himel los sein.
+16:20 Da verbot er seinen Jüngern / Das sie niemand sagen solten / das er Jhesus / der Christ were.
+XREF: Mar. 8; Mat. 18; Mar. 8; Luc. 9; Luc. 18.
+16:21 VOn der zeit an / fieng Jhesus an / vnd zeiget seinen Jüngern / Wie er müste hin gen Jerusalem gehen / vnd viel leiden / von den Eltesten vnd Hohenpriestern vnd Schrifftgelerten / vnd getödtet werden / Vnd am dritten tage aufferstehen.
+16:22 Vnd Petrus nam jn zu sich / fur jn an / vnd sprach / HErr / Schone dein selbs / Das widerfare dir nur nicht.
+16:23 Aber er wand sich vmb vnd sprach zu Petro / Heb dich Satan von mir / Du bist mir ergerlich / denn du meinest nicht was Göttlich / sondern was menschlich ist.
+16:24 DA sprach Jhesus zu seinen Jüngern / Wil mir jemand nachfolgen / der verleugne sich selbs / vnd neme sein Creutz auff sich vnd folge Mir.
+16:25 Denn wer sein Leben erhalten wil / Der wirds verlieren. Wer aber sein Leben verleuret / vmb meinen willen / Der wirds finden.
+16:26 Was hülffs den Menschen / so er die gantze Welt gewünne / Vnd neme doch schaden an seiner Seele? Oder was kan der Mensch geben / damit er seine Seele wider löse?
+16:27 Denn es wird je geschehen / das des menschen Son kome in der Herrligkeit seines Vaters / mit seinen Engeln / Vnd als denn wird er einem jglichen vergelten nach seinen wercken.
+16:28 Wahrlich ich sage euch / Es stehen etlich hie / die nicht schmecken werden den tod / Bis das sie des menschen Son komen sehen in seinem Reich.
+NOTE: Das ist / Wer an Mich gleubet / wird den tod nicht sehen /
+XREF: Joh. 8; Joh. 11; Joh. 12
+XREF: Sup. 10; Mar. 8; Luc. 9; Joh. 12.

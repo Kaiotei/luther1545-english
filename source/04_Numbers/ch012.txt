@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 12
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 VND MirJam vnd Aaron redet wider Mose / vmb seines Weibes willen der Morinnen die er genomen hatte / darumb / das er eine Morinne zum weibe genomen hatte /
+12:2 vnd sprachen / Redet denn der HERR alleine durch Mose? Redet er nicht auch durch vns? Vnd der HERR hörets.
+12:3 Aber Mose war ein seer geplagter Mensch vber alle Menschen auff Erden.
+NOTE: Elender / der viel leiden muste / Psal. 132. Gedencke Dauids vnd alle seins leidens. Psal. 18. Prouer. 18. Ante gloriam passio.
+12:4 VND plötzlich sprach der HERR zu Mose vnd zu Aaron vnd zu MirJam / Gehet er aus jr drey zu der Hütten des Stiffts / Vnd sie giengen alle drey eraus.
+12:5 Da kam der HERR ernider in der Wolckenseule / vnd trat in der Hütten thür / vnd rieff Aaron vnd MirJam / Vnd die beide giengen hinaus.
+12:6 Vnd er sprach / Höret meine wort / Jst jemand vnter euch ein Prophet des HERRN / dem wil ich mich kund machen in einem Gesicht / oder wil mit jm reden in einem Trawm.
+12:7 Aber nicht also mein knecht Mose / der in meinem gantzen Hause trew ist /
+12:8 Mündlich rede ich mit jm / vnd er sihet den HERRN in seiner gestalt / nicht durch tunckel wort oder gleichnis. Warumb habt jr euch denn nicht gefürchtet / wider meinen Knecht Mose zu reden?
+XREF: Ebre. 3.
+12:9 VND der zorn des HERRN ergrimmet vber sie / vnd wand sich weg /
+12:10 Dazu die Wolcke weich auch von der Hütten. Vnd sihe / da war MirJam aussetzig wie der schnee. Vnd Aaron wand sich zu MirJam vnd wird gewar / das sie aussetzig ist /
+NOTE: MirJam aussetzig.
+12:11 vnd sprach zu Mose / Ah mein Herr / las die sunde nicht auff vns bleiben / da mit wir nerrisch gethan vnd vns versündiget haben /
+12:12 Das diese nicht sey wie ein Todes / das von seiner Mutterleibe kompt / Es hat schon die helfft jrs Fleischs gefressen.
+12:13 MOSe aber schrey zu dem HERRN / vnd sprach / Ah Gott / heile sie.
+12:14 Der HERR sprach zu Mose / Wenn jr Vater jr ins angesicht gespeiet hette / Solt sie nicht sieben tage sich schemen? Las sie verschliessen sieben tage ausser dem Lager / Darnach las sie wider auffnemen.
+12:15 Also ward MirJam sieben tage verschlossen ausser dem Lager / Vnd das volck zoch nicht fürder / bis MirJam auffgenomen ward.
+12:16 Darnach zoch das Volck von Hazeroth / vnd lagert sich in die wüste Paran.

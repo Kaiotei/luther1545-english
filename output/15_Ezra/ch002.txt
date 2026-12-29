@@ -1,0 +1,79 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 2
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 These are the children out of the lands who went up out of the captivity, whom NebucadNezar the king at Babel had led to Babel, and who came back to Jerusalem and into Juda, each one to his city.
+NOTE: Sum of those who came up from the captivity at Babel after the 70 years, etc.
+2:2 And they came with Serubabel, Jesua, Nehemja, Seraja, Reelja, Mardochai, Bilsan, Mispar, Bigeuai, Rehum, and Baena. This now is the number of the men of the people Jsrael:
+2:3 Of the children of Parees, two thousand one hundred and seventy-two.
+2:4 Of the children of Sephatja, three hundred and seventy-two.
+2:5 Of the children of Arah, seven hundred and seventy-five.
+2:6 Of the children of PahathMoab, among the children of Jesua, Joab, two thousand eight hundred and twelve.
+2:7 Of the children of Elam, one thousand two hundred and fifty-four.
+2:8 Of the children of Sathu, nine hundred and forty-five.
+2:9 Of the children of Sacai, seven hundred and sixty.
+2:10 The children of Bani, six hundred and forty-two.
+2:11 Of the children of Bebai, six hundred and twenty-three.
+2:12 Of the children of Asgad, one thousand two hundred and twenty-two.
+2:13 Of the children of Adonikam, six hundred and sixty-six.
+2:14 Of the children of Bigeuai, two thousand and fifty-six.
+2:15 Of the children of Adin, four hundred and fifty-four.
+2:16 Of the children of Ater of Hiskia, ninety-eight.
+2:17 Of the children of Bezai, three hundred and twenty-three.
+2:18 Of the children of Jorah, a hundred and twelve.
+2:19 Of the children of Hasum, two hundred and twenty-three.
+2:20 Of the children of Gibbar, ninety-five.
+2:21 Of the children of Bethlehem, a hundred and twenty-three.
+2:22 Of the men of Nethopha, fifty-six.
+2:23 Of the men of Anathoth, a hundred and twenty-eight.
+2:24 Of the children of Asmaueth, forty-two.
+2:25 Of the children of KiriathArim, Caphira, and Beeroth, seven hundred and forty-three.
+2:26 Of the children of Rama and Gaba, six hundred and twenty-one.
+2:27 Of the men of Michmas, a hundred and twenty-two.
+2:28 Of the men of BethEl and Ai, two hundred and twenty-three.
+2:29 Of the children of Nebo, fifty-two.
+2:30 Of the men of Magbis, a hundred and fifty-six.
+2:31 Of the children of the other Elam, one thousand two hundred and fifty-four.
+2:32 Of the children of Harim, three hundred and twenty.
+2:33 Of the children of LodHadid and Ono, seven hundred and twenty-five.
+2:34 Of the children of Jereho, three hundred and forty-five.
+2:35 Of the children of Senaa, three thousand six hundred and thirty.
+2:36 Of the priests: of the children of Jedaia of the house of Jesua, nine hundred and seventy-three.
+2:37 Of the children of Jmmer, one thousand and fifty-two.
+2:38 Of the children of Pashur, one thousand two hundred and forty-seven.
+2:39 Of the children of Harim, one thousand and seventeen.
+2:40 Of the Levites: of the children of Jesua and Kadmiel, of the children of Hodauja, seventy-four.
+2:41 Of the singers: of the children of Assaph, a hundred and twenty-eight.
+2:42 Of the children of the gatekeepers: the children of Sallum, the children of Ater, the children of Talmon, the children of Akub, the children of Hatita, and the children of Sobai, altogether a hundred and thirty-nine.
+2:43 Of the Nethinim: the children of Ziha, the children of Hasupha, the children of Tabaoth,
+2:44 the children of Keros, the children of Siehha, the children of Padon,
+2:45 the children of Lebana,
+2:46 the children of Hagaba, the children of Akub, the children of Hagab, the children of Samlai, the children of Hanan,
+2:47 the children of Giddel, the children of Gahar, the children of Reaia,
+2:48 the children of Rezin, the children of Nekoda, the children of Gasam,
+2:49 the children of Vsa, the children of Passeah, the children of Bessai,
+2:50 the children of Asna, the children of Meunim, the children of Nephussim,
+2:51 the children of Bakbuk, the children of Hakupha, the children of Harhur,
+2:52 the children of Bazeluth, the children of Mehira, the children of Harsa,
+2:53 the children of Barkom, the children of Sissera, the children of Thamah,
+2:54 the children of Neziah, the children of Hatipha.
+2:55 The children of the servants of Salomo: the children of Sotai, the children of Sophereth, the children of Pruda,
+2:56 the children of Jaela, the children of Darkon, the children of Giddel,
+2:57 the children of Sephatja, the children of Hattil, the children of Pochereth of Zebaim, the children of Ami.
+2:58 All the Nethinim and children of the servants of Salomo were together three hundred and ninety-two.
+2:59 And these also went up with them: Mithel, Melah, Thel, Harsa, Cherub, Addon, and Jmmer; but they could not show their fathers' house nor their seed, whether they were of Jsrael:
+2:60 the children of Delaia, the children of Tobia, the children of Nekoda, six hundred and fifty-two.
+2:61 And of the children of the priests: the children of Habaja, the children of Hakoz, the children of Barsillai, who took a wife of the daughters of Barsillai the Gileadite and was called by their name.
+2:62 These sought their birth register and found none; therefore they were loosed from the priesthood.
+2:63 And Hathirsatha said to them that they should not eat of the Most Holy until a priest stood with the Light and Right. Exod. 28.
+2:64 The whole congregation, as one man, was forty-two thousand three hundred and sixty,
+2:65 excepting their servants and maids, of whom there were seven thousand three hundred and thirty-seven; and they had two hundred singers and singing-women,
+2:66 seven hundred and thirty-six horses, two hundred and forty-five mules,
+2:67 four hundred and thirty-five camels, and six thousand seven hundred and twenty donkeys.
+2:68 And some of the chief fathers, when they came to the house of the LORD at Jerusalem, were willing for the house of God, that one should set it up in its place,
+2:69 and gave according to their means to the treasure for the work sixty-one thousand gulden, and five thousand pounds of silver, and a hundred priests' robes.
+2:70 So the priests and the Levites, and some of the people, and the singers and the gatekeepers and the Nethinim settled in their cities, and all Jsrael in its cities.

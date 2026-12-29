@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — 2 Timothy (2 Timotheus) 2
+# German short name: 2Tim
+# Folder: 55_2_Timothy
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 SO sey nu starck / mein Son / durch die gnade in Christo Jhesu /
+2:2 Vnd was du von mir gehöret hast durch viel Zeugen / das befilh trewen Menschen / die da tüchtig sind auch andere zu leren.
+2:3 Leide dich als ein guter Streiter Jhesu Christi.
+2:4 Kein Kriegsman flicht sich in Hendel der narung / Auff das er gefalle dem / der jn angenomen hat.
+2:5 Vnd so jemand auch kempffet / wird er doch nicht gekrönet / er kempffe denn recht.
+2:6 Es sol aber der Ackerman / der den acker bawet / der Früchte am ersten geniessen. Mercke / was ich sage /
+2:7 Der HErr aber wird dir in allen dingen verstand geben.
+2:8 HAlt in gedechtnis Jhesum Christum / der aufferstanden ist von den Todten / aus dem samen Dauid / nach meinem Euangelio /
+2:9 vber welchem ich mich leide / bis an die Bande / als ein Vbeltheter / Aber Gottes wort ist nicht gebunden.
+2:10 Darumb dulde ichs alles vmb der Ausserweleten willen / auff das auch sie die seligkeit erlangen in Christo Jhesu / mit ewiger Herrligkeit.
+XREF: Sup. 1.
+2:11 DAs ist je gewislich war / Sterben wir mit / so werden wir mit leben /
+2:12 Dulden wir / so werden wir mit herrschen / Verleugnen wir / so wird er vns auch verleugnen /
+2:13 Gleuben wir nicht / so bleibet er trewe / Er kan sich selbs nicht leugnen.
+2:14 Solchs erinnere sie / vnd bezeuge fur dem HErrn / Das sie nicht vmb wort zancken / welches nichts nütze ist / denn zuuerkeren die da zuhören.
+XREF: Tit. 1; 1. Tim. 6.
+2:15 BEuleissige dich Gotte zuerzeigen einen rechtschaffen vnd vnstrefflichen Erbeiter / der da recht teile das Wort der warheit.
+NOTE: Das er nicht das Gesetz vnd Euangelium in einander menge / sondern treibe das Gesetz / wider die rohen / harten / bösen / vnd werff sie vnter das weltliche Recht oder in ban. Aber die blöden / betrübten / fromen / tröste er mit dem Euangelio.
+2:16 Des vngeistlichen losen geschwetzes entschlahe dich / Denn es hilfft viel zum vngöttlichen wesen /
+2:17 Vnd jr wort frisset vmb sich wie der Krebs / Vnter welchen ist Hymeneus vnd Philetus /
+2:18 welche der Warheit gefeilet haben / vnd sagen / Die aufferstehung sey schon geschehen / Vnd haben etlicher glauben verkeret.
+2:19 ABer der feste grund Gottes bestehet / vnd hat diesen Siegel / der HErr kennet die seinen / vnd es trette ab von vngerechtigkeit / wer den namen Christi nennet.
+NOTE: Das ist / Prediget / rhümet / anruffet.
+2:20 Jn einem grossen Hause aber sind nicht allein güldene vnd silberne gefesse / sondern auch hültzerne vnd jrdische / Vnd etliche zu ehren / etliche aber zu vnehren.
+2:21 So nu jemand sich reiniget von solchen Leuten / der wird ein geheiliget Fas sein / zu den ehren / dem Hausherrn breuchlich / vnd zu allem guten werck bereitet.
+2:22 FLEuch die lüste der jugent / Jage aber nach der gerechtigkeit / dem glauben / der Liebe / dem Friede / mit allen die den HErrn anruffen von reinem hertzen.
+2:23 Aber der törichten vnd vnnützen Fragen entschlahe dich / Denn du weissest / das sie nur zanck geberen.
+NOTE: Quae nec valent ad disciplinam nec doctrinam.
+2:24 Ein Knecht aber des HErrn sol nicht zenckisch sein / sondern freundlich gegen jederman / Lerhafftig / der die Bösen tragen kan
+2:25 mit sanfftmut / vnd straffe die Widerspenstigen / Ob jnen Gott der mal eins busse gebe / die Warheit zu erkennen /
+2:26 vnd wider nüchtern würden aus des Teufels strick / von dem sie gefangen sind / zu seinem willen.
+XREF: Tit. 1.

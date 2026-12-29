@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 44
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+44:1 Ein vnterweisung der kinder Korah / vor zu singen.
+44:2 GOtt wir haben mit vnsern ohren gehöret / vnser Veter habens vns erzelet / Was du gethan hast / zu jren zeiten vor alters.
+44:3 Du hast mit deiner Hand die Heiden vertrieben / Aber sie hastu eingesetzt. Du hast die Völcker verderbet / Aber sie hastu ausgebreitet.
+44:4 Denn sie haben das Land nicht eingenomen durch jr Schwert / vnd jr Arm halff jnen nicht / Sondern deine Rechte / dein Arm / vnd das liecht deines Angesichts / Denn du hattest wolgefallen an jnen.
+44:5 GOtt / du bist derselbe mein König / Der du Jacob hülffe verheissest.
+44:6 Durch Dich wöllen wir vnser Feinde zestossen / Jn deinem Namen wöllen wir vntertretten die sich wider vns setzen.
+44:7 Denn ich verlasse mich nicht auff meinen Bogen / Vnd mein Schwert kan mir nicht helffen.
+44:8 Sondern du hilffest vns von vnsern Feinden / Vnd machest zu schanden die vns hassen.
+44:9 WJr wöllen teglich rhümen von Gott / vnd deinem Namen dancken ewiglich / Sela.
+44:10 WArumb verstössestu vns denn nu / vnd lessest vns zu schanden werden? Vnd zeuchst nicht aus vnter vnserm Heer?
+44:11 Du lessest vns fliehen fur vnserm Feind / Das vns berauben die vns hassen.
+44:12 Du lessest vns aufffressen wie Schafe / Vnd zurstrewest vns vnter die Heiden.
+44:13 Du verkeuffest dein Volck vmbsonst / Vnd nimpst nichts drumb.
+44:14 Du machest vns zur Schmach vnsern Nachbarn / Zum Spot vnd Hohn / denen die vmb vns her sind.
+44:15 Du machst vns zum Beyspiel vnter den Heiden / Vnd das die Völcker das heubt vber vns schütteln.
+44:16 Teglich ist meine Schmach fur mir / Vnd mein andlitz ist voller Schande.
+44:17 Das ich die Schender vnd Lesterer hören / Vnd die Feinde vnd Rachgirigen sehen mus.
+44:18 Dis alles ist vber vns komen / vnd haben doch dein nicht vergessen / Noch vntrewlich in deinem Bund gehandelt.
+44:19 Vnser hertz ist nicht abgefallen / Noch vnser gang gewichen von deinem weg.
+44:20 Das du vns so zurschlegest vnter den Drachen / Vnd bedeckest vns mit finsternis.
+NOTE: Das ist / Den gifftigen Tyrannen. Vnd finsternis heisset vnglück.
+44:21 WEnn wir des Namens vnsers Gottes vergessen hetten / Vnd vnser hende auffgehaben zum frembden Gott.
+44:22 Das möchte Gott wol finden / Nu kennet er ja vnsers Hertzen grund,
+44:23 denn wir werden ja vmb deinen willen teglich erwürget / Vnd sind geachtet wie Schlachtschafe.
+NOTE: Nicht vmb vnser willen / sondern dein wort verfolgen sie in vns.
+XREF: Rom. 8.
+44:24 ERwecke dich HERR / warumb schleffestu? Wache auff / vnd verstosse vns nicht so gar.
+44:25 Warumb verbirgestu dein Andlitz / Vergissest vnsers elends vnd drangs?
+44:26 Denn vnser Seele ist gebeuget zur Erden / Vnser Bauch klebt am Erdboden.
+44:27 Mache dich auff / hilff vns / Vnd erlöse vns / vmb deiner Güte willen.

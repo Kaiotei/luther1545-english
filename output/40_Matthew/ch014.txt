@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 14
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 At that time the report of Jhesu came before the four-prince Herodes.
+NOTE: Judea with what belonged to it was divided into four lordships. Therefore one calls the lords tetrarchs, that is, four-princes.
+14:2 And he said to his servants, This is Johannes the baptizer. He is risen from the dead. Therefore he does such deeds.
+14:3 For Herodes had seized Johannes, bound him, and laid him in the prison, because of Herodias, his brother Philippus's wife.
+14:4 For Johannes had said to him, It is not right that you have her.
+14:5 And he would gladly have killed him, but he feared the people, for they held him for a prophet.
+XREF: Mar. 6; Luc. 3; Luc. 9.
+14:6 But when Herodes kept his year-day, the daughter of Herodias danced before them. That pleased Herodes well.
+14:7 Therefore he promised her with an oath, he would give her what she would demand.
+14:8 And when she had first been prepared by her mother, she said, Give me here on a platter the head of Johannes the baptizer.
+14:9 And the king became sad. Yet for the sake of the oath, and of those who sat at table with him, he commanded it to be given to her.
+14:10 And he sent, and beheaded Johannes in the prison.
+14:11 And his head was brought here in a platter, and given to the little maid, and she brought it to her mother.
+14:12 Then his disciples came, and took his body, and buried him, and came and announced it to Jhesu.
+14:13 When Jhesus heard that, he withdrew from there on a ship into a wilderness alone. And when the people heard that, they followed after him on foot out of the cities.
+14:14 And Jhesus went forth, and saw the great people, and he pitied them, and healed their sick.
+XREF: Mar. 6; Luc. 9; Joh. 6.
+14:15 But in the evening his disciples stepped to him, and said, This is a wilderness, and the night falls on. Let the people go from you, that they go into the market-towns, and buy themselves food.
+14:16 But Jhesus said to them, There is no need that they go. You give them to eat.
+14:17 They said, We have nothing here except five breads and two fish.
+14:18 And he said, Bring them here to me.
+14:19 And he told the people to lie down on the grass. And he took the five breads and the two fish, looked up to heaven, and thanked, and broke them, and gave the breads to the disciples, and the disciples gave them to the people.
+14:20 And they all ate, and were satisfied. And they took up what remained over of pieces, twelve baskets full.
+14:21 But those who had eaten were about five thousand men, except women and children.
+14:22 And at once Jhesus urged his disciples, that they step into the ship, and cross over before him, until he let the people go from him.
+14:23 And when he had let the people go from him, he climbed up onto a mountain alone, that he might pray. And in the evening he was alone there.
+14:24 And the ship was already in the middle of the sea, and suffered need from the waves, for the wind was against them.
+14:25 But in the fourth night-watch Jhesus came to them, and walked on the sea.
+NOTE: In former times one divided the night into four watches, each of which had three hours.
+14:26 And when the disciples saw him walking on the sea, they were frightened, and said, It is a ghost, and they cried for fear.
+14:27 But at once Jhesus spoke with them, and said, Be comforted. It is I. Do not fear.
+XREF: Marc. 6; Joh. 6.
+14:28 But Petrus answered him, and said, Lord, if it is you, then tell me to come to you on the water.
+14:29 And he said, Come here. And Petrus stepped out of the ship, and walked on the water, that he might come to Jhesu.
+14:30 But he saw a strong wind. Then he was frightened, and began to sink, cried, and said, Lord, help me.
+14:31 But Jhesus soon stretched out his hand, and grasped him, and said to him, You little-believer, why did you doubt?
+14:32 And they stepped into the ship, and the wind lay down.
+14:33 But those who were in the ship came and fell down before him, and said, You are truly God's son.
+14:34 And they sailed over, and came into the land Genezareth.
+14:35 And when the people at that place became aware of him, they sent out into the whole land round about, and brought every kind of unhealthy one to him,
+14:36 and asked him that they might only touch the hem of his garment. And all who touched it became healthy.

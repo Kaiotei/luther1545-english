@@ -1,0 +1,14 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 70
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+70:1 A Psalm of Dauid, to sing before, for remembrance.
+70:2 Hurry, God, to rescue me, LORD, to help me. Let those be ashamed and come to shame who stand after my soul.
+70:3 Let them turn back and be scorned, who wish me evil.
+70:4 Let them in turn come to shame, who cry over me: There, there.
+70:5 Let those who ask after you rejoice and be joyful in you, and those who love your salvation say always: Highly praised be God.
+70:6 But I am miserable and poor; God, hurry to me, for you are my helper and rescuer; my God, do not delay.

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 25
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 And Jsrael dwelt in Sittim. And the people began to whore with the daughters of the Moabites,
+25:2 who invited the people to the offering of their gods; and the people ate and worshiped their gods.
+25:3 And Jsrael attached itself to the BaalPeor. Then the LORD's wrath grew fierce over Jsrael,
+25:4 and he said to Mose: Take all the chiefs of the people and hang them to the LORD in the sun, so that the fierce wrath of the LORD be turned from Jsrael.
+25:5 And Mose said to the judges of Jsrael: Let each one slay his people who have attached themselves to the BaalPeor.
+25:6 And see, a man of the children of Jsrael came and brought a Midianite woman among his brothers, and let Mose look on, and the whole congregation of the children of Jsrael, who were weeping before the door of the hut of the foundation.
+25:7 When Pinehas, the son of Eleasar, the son of Aaron the priest, saw that, he stood up from the congregation and took a spear in his hand,
+NOTE: Pinehas.
+25:8 and went in after the Jsraelite man into the whore-corner, and stabbed them both through, the Jsraelite man and the woman, through her belly. Then the plague ceased from the children of Jsrael.
+25:9 And there were killed in the plague twenty-four thousand.
+XREF: Psal. 106.; 1. Cor. 10.
+25:10 And the LORD spoke with Mose and said:
+25:11 Pinehas, the son of Eleasar, the son of Aaron the priest, has turned my fury from the children of Jsrael through his zeal for me, so that I did not destroy the children of Jsrael in my zeal.
+25:12 Therefore say: See, I give him my covenant of peace,
+25:13 and he and his seed after him shall have the covenant of an eternal priesthood, because he was zealous for his God and reconciled the children of Jsrael.
+25:14 But the Jsraelite man who was slain with the Midianite woman was called Simri, the son of Salu, a prince in the father's house of the Simeonites.
+NOTE: SIMRI. CASBI.
+25:15 The Midianite woman, who was also slain, was called Casbi, a daughter of Zur, who was a prince of a family among the Midianites.
+XREF: Num. 31.
+25:16 And the LORD spoke with Mose and said:
+25:17 Do harm to the Midianites and strike them.
+25:18 For they have done you harm with their cunning, which they set for you through the Peor and through their sister Casbi, the daughter of the prince of the Midianites, who was slain on the day of the plague because of the Peor,

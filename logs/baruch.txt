@@ -1,0 +1,15 @@
+BARUCH 1-6
+2026-12-02. Checker passed: py check.py --book Baruch --range 1-6. No warn lines. Baruch is finished.
+
+RENDERINGS
+gnade = grace: 1:12, 2:14.
+Heiland in 4:22 = eternal Savior.
+Kirche only in 6:43 = church.
+HERR = the LORD. Herr in 3:6 = Lord.
+erwelet in 3:27 = elected. Pfaffen = clerics. Heiden = heathen.
+NebucadNezar, Belsazer, JechanJa, Siban, Sud kept.
+
+FOR REVIEW
+Baruch 1:18 prints "gegeben haz." Read as "given."
+Baruch 2:14 prints "Gcbet." Read as prayer.
+Baruch 2:17 prints "Thua auff." Read as "open."

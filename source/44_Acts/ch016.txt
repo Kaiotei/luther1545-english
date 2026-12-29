@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 16
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 ER kam aber gen Derben vnd Lystran. Vnd sihe / ein Jünger war da selbs / mit namen Timotheus / eines Jüdischen weibes Son / die war gleubig / aber eines Griechischen vaters.
+NOTE: On Gesetz vnd vnbeschnitten / ein rechter Heide / doch ein Christen.
+16:2 Der hatte ein gut gerüchte bey den Brüdern / vnter den Lystranern vnd zu Jconion.
+16:3 Diesen wolte Paulus lassen mit sich ziehen / vnd nam vnd beschneit jn vmb der Jüden willen / die an demselbigen ort waren / Denn sie wusten alle / das sein Vater war ein Grieche gewesen.
+NOTE: Timotheus von Paulo beschnitten.
+16:4 Als sie aber durch die Stedte zogen / vberantworten sie jnen zu halten den Spruch / welcher von den Aposteln vnd Eltesten zu Jerusalem beschlossen war.
+NOTE: Von der freiheit vom Gesetz. Act. 15
+16:5 Da wurden die Gemeinen im glauben befestiget / vnd namen zu an der zal teglich.
+16:6 DA sie aber durch Phrygian vnd das land Galatian zogen / ward jnen geweret von dem heiligen Geiste zu reden das wort in Asia.
+16:7 Als sie aber kamen an Mysian / versuchten sie durch Bithynian zu reisen / vnd der Geist lies jnen nicht zu.
+16:8 Da sie aber fur Mysian vberzogen / kamen sie hin hab gen Troada /
+16:9 Vnd Paulo erschein ein Gesichte bey der nacht / Das war ein Man aus Macedonia / der stund vnd bat jn / vnd sprach / Kom ernider in Macedonian / vnd hilff vns.
+NOTE: Paulo erscheinet ein Gesichte.
+16:10 Als er aber das Gesichte gesehen hatte / da trachten wir also bald zu reisen in Macedonian / gewis / das vns der HErr da hin beruffen hette / jnen das Euangelium zu predigen.
+16:11 DA furen wir aus von Troada / vnd stracks lauffs kamen wir gen Samothracian / Des andern tages gen Neapolin /
+16:12 vnd von dannen gen Philippis / welche ist die Heubtstad des landes Macedonia / vnd eine Freiestad. Wir hatten aber in dieser Stad vnser wesen etliche tage.
+NOTE: Philippi.
+16:13 Des tages der Sabbather giengen wir hin aus fur die Stad / an das wasser / da man pfleget zu beten / vnd satzten vns / vnd redeten zu den Weibern / die da zusamen kamen.
+16:14 Vnd ein gottfürchtig Weib mit namen Lydia eine Purpurkremerin / aus der stad der Thyatirer / hörete zu / welcher that der HErr das hertz auff / das sie drauff acht hatte / was von Paulo geredt ward.
+NOTE: Lydia.
+16:15 Als sie aber vnd jr Haus getaufft ward / ermanet sie vns / vnd sprach / So jr mich achtet / das ich gleubig bin an den HErrn / so kompt in mein Haus vnd bleibet alda. Vnd sie zwang vns.
+16:16 ES geschach aber / da wir zu dem Gebet giengen / Das eine Magd vns begegnet / die hatte einen Warsagergeist / vnd trug jren Herrn viel Genies zu mit warsagen.
+NOTE: Magd mit dem Warsager geist etc.
+16:17 Dieselbige folgete allenthalben Paulo vnd vns nach / schrey vnd sprach / Diese Menschen sind knechte Gottes des Allerhöhesten / die euch den weg der seligkeit verkündigen /
+16:18 Solchs that sie manchen tag. Paulo aber that das wehe / vnd wandte sich vmb / vnd sprach zu dem Geiste / Jch gebiete dir in dem namen Jhesu Christi / das du von jr ausfarest. Vnd er fur aus zu derselbigen stunde.
+16:19 DA aber jre Herrn sahen / das die hoffnung jres Genies war ausgefaren / namen sie Paulum vnd Silan / zogen sie auff den Marckt fur die Obersten
+16:20 vnd füreten sie zu den Heubtleuten / vnd sprachen / Diese Menschen machen vnser Stad jrre / vnd sind Jüden /
+16:21 vnd verkündigen eine Weise / welche vns nicht zimet an zunemen / noch zu thun / weil wir Römer sind.
+16:22 Vnd das Volck ward erregt wider sie / vnd die Heubtleute liessen jnen die Kleider abreissen / vnd hiessen sie steupen.
+16:23 Vnd da sie wol gesteupet hatten / worffen sie sie ins Gefengnis / vnd geboten dem Kerckermeister / das er sie wol bewarete.
+NOTE: Paulus vnd Silas gesteupet vnd in Kercker geworffen.
+16:24 Der nam solch gebot an / vnd warff sie in das innerste Gefengnis / vnd leget jre füsse in den Stock.
+16:25 VMb die mitternacht aber beteten Paulus vnd Silas / vnd lobeten Gott. Vnd es höreten sie die Gefangenen.
+16:26 Schnel aber ward ein grosses Erdbeben / also / das sich bewegeten die grundfeste des Gefengnis. Vnd von stund an wurden alle Thüren auffgethan / vnd aller Bande los.
+16:27 Als aber der Kerckermeister aus dem schlaffe fuhr / vnd sahe die thüren des Gefengnis auff gethan / zoch er das Schwert aus / vnd wolte sich selbs erwürgen / Denn er meinet / die Gefangenen weren entflohen.
+16:28 Paulus aber rieff laut / vnd sprach / Thu dir nichts vbels / denn wir sind alle hie.
+16:29 ER foddert aber ein Liecht vnd sprang hin ein / vnd ward zittern vnd fiel Paulo vnd Sila zun füssen /
+16:30 vnd füret sie her aus / vnd sprach / Lieben Herrn / was sol ich thun / das ich selig werde?
+16:31 Sie sprachen / Gleube an den HERRN Jhesum / so wirstu vnd dein Haus selig.
+NOTE: Dieser Man wird ja auch on werck vnd Gesetz frum / durch den glauben.
+16:32 Vnd sagten jm das wort des HErrn / vnd allen die in seinem Hause waren.
+16:33 Vnd er nam sie zu sich / in der selbigen stunde der nacht / vnd wusch jnen die Strimen abe / Vnd er lies sich teuffen / vnd alle die seinen also balde.
+16:34 Vnd füret sie in sein Haus / vnd setzet jnen einen Tisch / vnd frewet sich mit seinem gantzen Hause / das er an Gott gleubig worden war.
+16:35 VND da es tag ward / sandten die Heubtleute Staddiener / vnd sprachen / Las die Menschen gehen.
+16:36 Vnd der Kerckermeister verkündigete diese rede Paulo / Die Heubtleute haben her gesand / das jr los sein solt / Nu ziehet aus vnd gehet hin mit frieden.
+16:37 Paulus aber sprach zu jnen / Sie haben vns on recht vnd vrteil / öffentlich gesteupet / die wir doch Römer sind / vnd in das Gefengnis geworffen / vnd solten vns nu heimlich ausstossen. Nicht also / sondern lasset sie selbs komen / vnd vns hin aus füren.
+16:38 Die Staddiener verkündigeten diese wort den Heubtleuten. Vnd sie furchten sich / da sie höreten / das sie Römer weren /
+16:39 Vnd kamen vnd ermaneten sie / vnd füreten sie her aus / vnd baten sie / das sie auszögen aus der Stad.
+16:40 Da giengen sie aus dem Gefengnis / vnd giengen zu der Lydia / Vnd da sie die Brüder gesehen hatten vnd getröstet / zogen sie aus.

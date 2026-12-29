@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 17
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 GOtt hat den Menschen geschaffen / aus der Erden /
+17:2 vnd macht jn wider zur Erden /
+17:3 vnd bestimpt jnen die zeit jres Lebens / Vnd schuff sie beide / ein jglichs zu seiner Art / vnd macht sie nach seinem Bilde.
+NOTE: Menlin vnd Frewlin.
+17:4 Er gab jnen das alles Fleisch sie fürchten musten / vnd sie herrschen solten vber Thier vnd Vogel.
+17:5 Er gab jnen vernunfft / sprache / augen / ohren vnd verstand / vnd erkentnis /
+17:6 vnd zeigt jnen beide guts vnd böses.
+17:7 Vnd hat sie fur andern Thieren sonderlich angesehen /
+17:8 jnen zu zeigen sein grosse Maiestet.
+17:9 Er hat sie geleret / vnd ein Gesetz des lebens gegeben.
+17:10 Er hat einen ewigen Bund mit jnen gemacht / vnd seine Rechte offenbart.
+NOTE: Mit Jsrael auff dem berge Sinai.
+17:11 Sie haben mit jren augen seine Maiestet gesehen / vnd mit jren Ohren seine herrliche Stim gehöret.
+17:12 Vnd er sprach zu jnen / Hütet euch fur allem vnrecht. Vnd befalh einem jglichen seinen Nehesten.
+17:13 Jr wesen ist jmer fur jm / vnd nicht verborgen.
+XREF: Gen. 1; Gen. 2; Gen. 9.
+17:14 JN allen Landen hat er Herrschafften geordnet /
+17:15 Aber vber Jsrael ist er selbs Herr worden.
+17:16 Alle jre Werck sind fur jm so offenbar / wie die Sonne / vnd seine Augen sehen on vnterlas / alle jr wesen.
+17:17 Auch sind alle jr bosheit jm vnuerborgen / vnd alle jre sünde sind fur jm offenbar.
+17:18 Er behelt die wolthat des Menschen / wie ein Siegelring / vnd die gute werck / wie ein Augapffel.
+17:19 Vnd zu letzt / wird er auffwachen / vnd einem jglichen vergelten auff seinen Kopff / wie ers verdienet hat.
+17:20 Aber die sich bessern / lesst er zu gnaden komen / Vnd die da müde werden / tröstet er / das sie nicht verzagen.
+17:21 SO bekere dich nu zum HERRN / vnd las dein sündlich Leben /
+17:22 Bitte den HERRN / vnd höre auff vom bösen.
+17:23 Halte dich zu dem Höhesten / vnd wende dich vom Vnrecht /
+17:24 vnd hasse mit ernst die Abgötterey.
+17:25 Wer wil den Höhesten loben in der Helle?
+17:26 Denn allein die Lebendigen können loben / Die Todten / als die nicht mehr sind / können nicht loben /
+17:27 Darumb lobe den HERRN / die weil du lebest vnd gesund bist.
+17:28 OWie ist die barmhertzigkeit des HERRN so gros / vnd lesset sich gnedig finden / denen so sich zu jm bekeren.
+17:29 Denn was kan doch ein Mensch sein / Sintemal er nicht vnsterblich ist?
+17:30 Was ist heller denn die Sonne? Noch mus sie vergehen / Vnd was fleisch vnd blut dichtet / das ist ja böse ding.
+17:31 Er sihet die vnmessige höhe des Himels / Aber alle Menschen sind erden vnd staub.

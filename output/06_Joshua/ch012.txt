@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 12
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 These are the kings of the land whom the children of Jsrael struck, and took their land beyond the Jordan toward the sunrise, from the water at Arnon on to the mountain Hermon, and the whole plain toward the morning.
+NOTE: Others: whom Josua struck.
+12:2 Sihon the king of the Amorites, who dwelt at Hesbon and ruled from Aroer, which lies on the bank of the water at Arnon, and in the middle of the water, and over half of Gilead, as far as the water Jabok, which is the border of the children of Ammon,
+12:3 and over the plain as far as the sea Cinneroth toward the morning, and as far as the sea in the plain, namely the Salt Sea toward the morning, the way to Beth Jesimoth, and from midday below at the brooks of the mountain Pisga.
+XREF: Num. 21.; Gen. 32.
+12:4 In addition the border of the king Og of Basan, who was still remaining of the giants, and dwelt at Astaroth and Edrei,
+12:5 and ruled over the mountain Hermon, over Salcha, and over all Basan, as far as the border of Gesuri and Maachati, and of half of Gilead, which was the border of Sihon the king of Hesbon.
+12:6 Mose the servant of the LORD and the children of Jsrael struck them; and Mose the servant of the LORD gave it to be taken to the Reubenites, Gadites, and the half tribe of Manasse.
+12:7 These are the kings of the land whom Josua and the children of Jsrael struck on this side of the Jordan toward the evening, from BaalGad on, in the breadth of the mountain Libanon, as far as the mountain that divides the land up toward Seir, and which Josua gave to the tribes of Jsrael to take, to each one his part,
+NOTE: Thirty-one kings struck by Josua.
+12:8 what was on the mountains, valleys, plains, by brooks, in the wilderness, and toward midday: the Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites.
+12:9 The king of Jeriho; the king of Ai, which lies beside BethEl;
+12:10 the king of Jerusalem; the king of Hebron;
+12:11 the king of Jarmuth; the king of Lachis;
+12:12 the king of Eglon; the king of Geser;
+12:13 the king of Debir; the king of Geder;
+12:14 the king of Harma; the king of Arad;
+12:15 the king of Libna; the king of Adullam;
+12:16 the king of Makeda; the king of BethEl;
+12:17 the king of Thapuah; the king of Hepher;
+12:18 the king of Aphek; the king of Lasaron;
+12:19 the king of Madon; the king of Hazor;
+12:20 the king of Simron-Meron; the king of Achsaph;
+12:21 the king of Thaenach; the king of Megiddo;
+12:22 the king of Kedes; the king of Jakneam at Charmel;
+12:23 the king of NaphotDor; the king of the heathen at Gilgal;
+12:24 the king of Tirza. These are thirty-one kings.

@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 50
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+50:1 SJmon der son Onie / der Hohepriester / der zu seiner zeit vmb das Haus genge bawete / vnd Pfeiler dran setzete /
+50:2 vnd den Grund noch eins so hoch aufffüret / vnd oben den vmbgang am Tempel wider zurichtet.
+50:3 Zu seiner zeit war der brunnen verfallen / den fasset er mit Kupffer.
+50:4 Er sorgete fur den schaden seines Volcks / vnd machete die Stad feste wider die Feinde.
+50:5 Er thet ein löblich Werck / das er das Volck wider zu rechter Ordnung bracht.
+50:6 WEnn er aus dem Furhang erfür gieng / so leuchtet er / wie der Morgenstern / durch die wolcken / wie der volle Mond /
+50:7 wie die Sonne scheinet auff den Tempel des Höhesten / wie der Regenbogen mit seinen schönen farben /
+50:8 wie eine schöne Rosen im lentzen / wie die Lilien am wasser / wie der Weyrauchbaum im lentzen /
+50:9 wie ein angezündter Weyrauch im Reuchfas /
+50:10 wie ein gülden Schewer mit allerley Edelstein gezieret /
+50:11 wie ein fruchtbar Olebawm / vnd wie der höchste Cipressenbawm.
+50:12 WEnn er den schönen langen Rock anlegt / vnd den gantzen Schmuck anzoch / vnd zum heiligen Altar trat / So zieret er das gantze Heiligthum vmb her.
+50:13 Wenn er aber aus der Priester hende die Opfferstück nam / vnd bey dem Fewr stund / so auff dem Altar brand /
+50:14 So stunden seine Brüder rings vmb jn her / wie die Cedern auff dem Libano gepflantzt / vnd vmbringeten jn wie Palmzweige /
+50:15 Vnd alle kinder Aaron in jrem Schmuck / vnd hatten des HERRN opffer in jren henden / fur der gantzen gemeine Jsrael.
+50:16 Vnd er richtet sein Ampt aus auff dem Altar / vnd thet also dem Höhesten / dem allmechtigen ein feins Opffer.
+50:17 Er recket seine hand aus / mit dem Tranckopffer vnd opffert Roten wein vnd goss an den boden des Altars / zum süssen geruch / dem Höhesten / der aller König ist.
+XREF: Exod. 28.
+50:18 DA rieffen die kinder Aaron laut / vnd bliesen mit Drometen / vnd döneten hoch / das jr gedacht würde fur dem Höhesten.
+50:19 Da fiel so balde alles Volck mit einander zur erden / auff jr Angesicht / vnd betten zum HERRN jrem allmechtigen höhesten Gott /
+50:20 vnd die Senger lobeten jn mit Psalmen / Vnd das gantze Haus erschall / von dem süssen gedöne.
+50:21 Vnd das Volck bettet zum HERRN dem höhesten / das er gnedig sein wolt / bis der Gottesdienst aus war / vnd sie jr Ampt volendet hatten.
+50:22 WEnn er nu wider erab gieng / So recket er seine Hand aus / vber die gantzen gemeine der kinder Jsrael / vnd gab jnen den Segen des HERRN mit seinem munde / vnd wündschet jnen Heil in seinem Namen.
+50:23 Da beten sie abermal / vnd namen den Segen an von dem Höhesten / vnd sprachen /
+50:24 Nu dancket alle Gott / der grosse ding thut an allen enden / Der vns von Mutterleib an lebendig erhelt / vnd thut vns alles guts.
+50:25 Er gebe vns ein frölich hertz / vnd verleihe jmerdar Friede / zu vnser zeit in Jsrael /
+NOTE: Gut Gewissen.
+50:26 vnd das seine Gnade stets bey vns bleibe / vnd erlöse vns / so lange wir leben.
+50:27 ZWeierley Volck bin ich von hertzen feind / dem dritten aber bin ich so gram / als sonst keinem /
+50:28 Den Samaritern / den Philistern / vnd dem tollen pöbel zu Sichem.
+NOTE: Samariten / Sind falsche Heiligen vnd Geister vnter Gotteskindern Philister sind böse Nachbar vnd Tyrannen / die nicht auffhören zuuerfolgen Gottes wort. Sichem sind der vngehorsam / auffrhürische Pöbel / die Gottes wort haben / vnd verachten.
+50:29 DJese Lere vnd Weisheit / hat in dis Buch geschrieben / Jesus der Son Syrach von Jerusalem / vnd aus seinem hertzen solche Lere geschüttet.
+50:30 Wol dem / der sich hierin vbet / Vnd wers zu hertzen nimpt / der wird weise werden /
+50:31 Vnd wo er darnach thut / so wird er zu allen dingen tüchtig sein / Denn des HERRN liecht leitet jn.

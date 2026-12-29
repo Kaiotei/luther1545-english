@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Ephesians (Epheser) 6
+# German short name: Eph
+# Folder: 49_Ephesians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 JR Kinder seid gehorsam ewren Eltern / in dem HErrn / Denn das ist billich.
+6:2 Ehre Vater vnd Mutter / Das ist das erste gebot / das Verheissung hat /
+6:3 Auff das dirs wolgehe / vnd lange lebest auff Erden.
+XREF: Coloss. 3; Exod. 20.
+6:4 VND jr Veter reitzet ewre Kinder nicht zu Zorn / Sondern ziehet sie auff in der zucht vnd vermanung zu dem HErrn.
+6:5 JR Knechte seid gehorsam ewren leiblichen Herrn / mit furchte vnd zittern / in einfeltigkeit ewers hertzen / als Christo /
+6:6 Nicht mit dienst allein fur augen / als den Menschen zugefallen / sondern als die knechte Christi. Das jr solchen willen Gottes thut von hertzen / mit gutem willen /
+6:7 Lasset euch düncken / das jr dem HErrn dienet / vnd nicht den Menschen /
+6:8 Vnd wisset / was ein jglicher gutes thun wird / das wird er von dem HErrn empfahen / er sey ein Knecht oder ein Freier.
+6:9 VND jr Herrn thut auch dasselbige gegen jnen / vnd lasset das drewen / Vnd wisset / das auch ewer HErr im Himel ist / vnd ist bey jm kein ansehen der Person.
+6:10 Zv letzt / meine brüder / seid starck in dem HErrn / vnd in der macht seiner stercke.
+6:11 Ziehet an den harnisch Gottes / Das jr bestehen künd gegen die listigen anlauff des Teufels.
+6:12 Denn wir haben nicht mit Fleisch vnd Blut zu kempffen / Sondern mit Fürsten vnd Gewaltigen / nemlich / mit den Herrn der Welt / die in der finsternis dieser Welt herrschen / mit den bösen Geistern vnter dem Himel.
+6:13 Vmb des willen / so ergreiffet den Harnisch Gottes / auff das jr / wenn das böse stündlin kompt / widerstand thun / vnd alles wol ausrichten / vnd das Feld behalten / müget.
+6:14 SO stehet nu / vmbgürtet ewre Lenden mit Warheit / vnd angezogen mit dem Krebs der gerechtigkeit /
+6:15 vnd an Beinen gestiffelt / als fertig zu treiben das Euangelium des Friedes / da mit jr bereit seiet.
+NOTE: Das ist predigen / bekennen vnd alles thun was zum Euangelio gehört
+6:16 Vor allen dingen aber / ergreiffet den Schilt des glaubens / mit welchem jr auslesschen künd alle fewrige Pfeile des Bösewichtes.
+6:17 Vnd nemet den Helm des heils / Vnd das Schwert des geistes / welches ist das wort Gottes.
+6:18 Vnd betet stets in allem anligen mit bitten vnd flehen / im geist / Vnd wachet dazu mit allem anhalten vnd flehen / fur alle Heiligen /
+6:19 vnd fur mich / Auff das mir gegeben werde das wort / mit freidigem auffthun meines mundes / Das ich möge kund machen das geheimnis des Euangelij /
+6:20 welches Bote ich bin in der Ketten / Auff das ich darinnen freidig handeln möge / vnd reden wie sichs gebürt.
+6:21 AVff das aber jr auch wisset wie es vmb mich stehet / vnd was ich schaffe / wirds euch alles kund thun Tychicus / mein lieber Bruder vnd getrewer Diener in dem HErrn /
+6:22 Welchen ich gesand habe zu euch / vmb desselbigen willen / das jr erfaret / wie es vmb mich stehet / Vnd das er ewre hertzen tröste.
+6:23 Friede sey den Brüdern / vnd liebe mit glauben / von Gott dem Vater / vnd dem HErrn Jhesu Christo.
+6:24 Gnade sey mit allen / die da lieb haben vnsern HErrn Jhesum Christ vnuerruckt / AMEN. - Geschrieben von Rom an die Epheser / Durch Tychicum.

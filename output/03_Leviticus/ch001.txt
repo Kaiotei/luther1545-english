@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 1
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 And the LORD called Mose and spoke with him from the hut of the foundation, and said,
+1:2 Speak with the children of Jsrael and say to them: Whoever among you will make an offering to the LORD, let him make it from the livestock, from cattle and sheep.
+1:3 If he will make a burnt offering from cattle, then let him offer a male that is without blemish, before the door of the hut of the foundation, that it be acceptable to the LORD from him.
+NOTE: Burnt offering from cattle.
+1:4 And let him lay his hand on the burnt offering's head; so it will be acceptable and reconcile him.
+1:5 And he shall slaughter the young bullock before the LORD, and the priests, Aaron's sons, shall bring the blood near and sprinkle it round about on the altar that is before the door of the hut of the foundation.
+1:6 And one shall pull the skin off the burnt offering, and it shall be cut into pieces.
+1:7 And the sons of Aaron the priest shall make a fire on the altar, and lay wood on top of it,
+1:8 and shall lay the pieces, namely the head and the fat, on the wood that lies on the fire on the altar.
+1:9 But the entrails and the legs one shall wash with water, and the priest shall burn all of it on the altar as a burnt offering. That is a fire for a sweet smell to the LORD.
+1:10 But if he will make a burnt offering from sheep or goats, then let him offer a male that is without blemish.
+1:11 And he shall slaughter it at the side of the altar toward midnight before the LORD, and the priests, Aaron's sons, shall sprinkle its blood round about on the altar.
+1:12 And one shall cut it into pieces, and the priest shall lay the head and the fat on the wood and fire that is on the altar.
+1:13 But the entrails and the legs one shall wash with water. And the priest shall offer it all and burn it on the altar as a burnt offering. That is a fire for a sweet smell to the LORD.
+1:14 But if he will make a burnt offering to the LORD from birds, then let him make it from turtledoves or from young doves.
+NOTE: From birds.
+1:15 And the priest shall bring it to the altar and pinch off its head, that it be burned on the altar, and let its blood bleed out on the wall of the altar.
+1:16 And its crop with its feathers one shall throw beside the altar toward the morning onto the ash heap,
+1:17 and shall split its wings, but not break them off. And so the priest shall burn it on the altar, on the wood, on the fire, as a burnt offering. That is a fire for a sweet smell to the LORD.

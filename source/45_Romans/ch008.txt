@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 8
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 SO ist nu nichts verdamlichs an denen / die in Christo Jhesu sind / die nicht nach dem Fleisch wandeln / sondern nach dem Geist.
+NOTE: Ob wol noch sunde im fleisch wütet so verdampt es doch nicht / Darumb / das der Geist gerecht ist / vnd da wider streitet. Wo derselbige nicht ist / da wird das Gesetz durchs Fleisch geschwecht vnd vbertretten / Das vmmüglich ist / das dem Menschen das Gesetz helffen solte / denn nur zur sünde vnd tode. Darumb sandte Gott seinen Son / vnd lud auff jn vnser sünde / vnd halff vns also das Gesetz erfüllen / durch seinen Geist.
+8:2 Denn das gesetz des Geistes / der da lebendig machet in Christo Jhesu / hat mich frey gemacht von dem Gesetz der sünden vnd des todes.
+8:3 Denn das dem Gesetz vmmüglich war (Sintemal es durch das Fleisch geschwechet ward) Das that Gott / vnd sandte seinen Son in der gestalt des sündlichen Fleisches / vnd verdampte die Sünde im Fleisch durch Sünde /
+8:4 Auff das die gerechtigkeit vom Gesetz erfoddert / in vns erfüllet würde / Die wir nu nicht nach dem Fleische wandeln / sondern nach dem Geist.
+8:5 DEnn die da fleischlich sind / die sind fleischlich gesinnet / Die aber geistlich sind / die sind geistlich gesinnet.
+8:6 Aber fleischlich gesinnet sein / ist der Tod / Vnd geistlich gesinnet sein / ist leben vnd friede.
+NOTE: Fleischlich gesinnet sein ist / Das man nichts nach Gott fraget / oder sein nicht achtet / vnd nichts dauon verstehet.
+8:7 Denn fleischlich gesinnet sein / ist eine Feindschafft wider Gott / Sintemal es dem gesetze Gottes nicht vnterthan ist / denn er vermag es auch nicht.
+8:8 Die aber fleischlich sind / mügen Gotte nicht gefallen.
+8:9 Jr aber seid nicht fleischlich / sondern geistlich / So anders Gottes geist in euch wonet. Wer aber Christus geist nicht hat / Der ist nicht sein.
+8:10 So aber Christus in euch ist / So ist der Leib zwar tod vmb der Sünde willen / Der Geist aber ist das Leben / vmb der Gerechtigkeit willen.
+8:11 So nu der Geist / des / der Jhesum von den Todten aufferwecket hat / in euch wonet / So wird auch derselbige der Christum von den Todten aufferwecket hat / ewre sterbliche Leibe lebendig machen / vmb des willen / das sein Geist in euch wonet.
+8:12 SO sind wir nu / lieben Brüder / Schüldener / nicht dem Fleisch / das wir nach dem Fleisch leben /
+8:13 Denn wo jr nach dem Fleisch lebet / so werdet jr sterben müssen. Wo jr aber durch den Geist des fleisches Gescheffte tödtet / so werdet jr leben.
+8:14 Denn welche der geist Gottes treibet / die sind Gottes kinder.
+8:15 Denn jr habt nicht einen knechtlichen Geist empfangen / das jr euch aber mal fürchten müstet / Sondern jr habt einen kindlichen Geist empfangen / Durch welchen wir ruffen / Abba lieber vater.
+8:16 Derselbige Geist gibt zeugnis vnserm geist / das wir Gotteskinder sind.
+8:17 Sind wir denn Kinder / so sind wir auch Erben / nemlich / Gottes erben / vnd miterben Christi / So wir anders mit leiden / Auff das wir auch mit zur Herrligkeit erhaben werden.
+8:18 Denn ich halte es dafur / Das dieser zeit leiden der Herrligkeit nicht werd sey / die an vns sol offenbaret werden.
+8:19 Denn das engstliche harren der Creatur wartet auff die offenbarung der kinder Gottes.
+8:20 Sintemal die Creatur vnterworffen ist der Eitelkeit / on jren willen / Sondern vmb des willen / der sie vnterworffen hat auff die Hoffnung.
+8:21 Denn auch die Creatur frey werden wird von dem Dienst des vergenglichen wesens / zu der herrlichen Freiheit der kinder Gottes.
+8:22 Denn wir wissen / das alle Creatur sehnet sich mit vns / vnd engstet sich noch jmer dar.
+NOTE: Wie ein Weib in Kindsnöten.
+8:23 NJcht alleine aber sie / Sondern auch wir selbs / die wir haben des Geistes erstling / sehnen vns auch bey vns selbs / nach der Kindschafft / vnd warten auff vnsers Leibes erlösung.
+8:24 Denn wir sind wol selig / Doch in der hoffnung. Die Hoffnung aber / die man sihet / ist nicht hoffnung / Denn wie kan man des hoffen / das man sihet?
+8:25 So wir aber des hoffen / das wir nicht sehen / So warten wir sein durch gedult.
+8:26 DEsselbigen gleichen auch der Geist hilfft vnser schwacheit auff. Denn wir wissen nicht / was wir beten sollen / wie sichs gebürt / Sondern der Geist selbs vertrit vns auffs beste / mit vnaussprechlichem seufftzen.
+8:27 Der aber die hertzen forschet / der weis / was des Geistes sinn sey / Denn er vertrit die Heiligen nach dem das Gott gefellet.
+8:28 Wir wissen aber / das denen / die Gott lieben / alle ding zum besten dienen / die nach dem Fursatz beruffen sind.
+8:29 Denn welche er zuuor versehen hat / die hat er auch verordnet / das sie gleich sein solten dem Ebenbilde seines Sons / Auff das derselbige der Erstgeborne sey vnter vielen Brüdern.
+8:30 Welche er aber verordnet hat / die hat er auch beruffen. Welche er aber beruffen hat / die hat er auch gerecht gemacht. Welche er aber hat gerecht gemacht / die hat er auch herrlich gemacht.
+8:31 WAs wollen wir denn weiter sagen? Jst Gott fur vns / Wer mag wider vns sein?
+8:32 Welcher auch seines eigen Sons nicht hat verschonet / Sondern hat jn fur vns alle da hin gegeben / Wie solt er vns mit jm nicht alles schencken?
+8:33 Wer wil die ausserweleten Gottes beschüldigen? Gott ist hie / der da gerecht machet.
+8:34 Wer wil verdamnen? Christus ist hie / der gestorben ist / Ja viel mehr / der auch aufferwecket ist / welcher ist zur rechten Gottes / vnd vertrit vns.
+8:35 WEr wil vns scheiden von der liebe Gottes? Trübsal oder angst? oder verfolgung? oder hunger? oder blösse? oder ferligkeit? oder schwert?
+8:36 Wie geschrieben stehet / Vmb deinen willen werden wir getödtet den gantzen tag / Wir sind geachtet fur Schlachtschafe.
+8:37 Aber in dem allen vberwinden wir weit / vmb des willen / der vns geliebet hat.
+8:38 Denn ich bin gewis / Das weder Tod noch Leben / weder Engel noch Fürstenthum / noch gewalt / weder gegenwertiges noch zukünfftiges /
+8:39 weder hohes noch tieffes noch keine andere Creatur / mag vns scheiden von der liebe Gottes / die in Christo Jhesu ist vnserm HErrn.
+XREF: Psal. 44.

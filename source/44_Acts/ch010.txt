@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 10
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 ES war aber ein Man zu Cesarien / mit namen Cornelius / ein Heubtman von der schar / die da heisst / die Welsche /
+NOTE: Sihe dieser Cornelius ist ein Heide vnd vnbeschnitten vnd on Gesetz / Vnd hat doch des künfftigen Christi glauben der jn leret gute werck thun / ob er wol ein Krieger ist. Vnd wird erleucht zum glauben des erschienen Christi.
+10:2 Gottselig vnd Gottfürchtig / sampt seinem gantzen Hause / vnd gab dem Volck viel Almosen / vnd betet jmer zu Gott.
+10:3 Der sahe in einem Gesichte offenbarlich / vmb die neunde stunde am tage / einen Engel Gottes zu jm eingehen / der sprach zu jm / Corneli.
+10:4 Er aber sahe jn an / erschrack / vnd sprach / Herr / was ists? Er aber sprach zu jm / Dein gebet vnd dein almosen sind hin auff komen ins gedechtnis fur Gott.
+10:5 Vnd nu sende Menner gen Joppen / vnd las foddern Simon / mit dem zunamen Petrus /
+10:6 welcher ist zur herberge bey einem gerber Simon / des haus am meer ligt / Der wird dir sagen / was du thun solt.
+10:7 Vnd da der Engel / der mit Cornelio redet / hinweg gegangen war / rieff er zween seiner Hausknechte vnd einem gottfürchtigen Kriegsknecht / von denen die auff jn warteten /
+10:8 vnd erzelet es jnen alles / vnd sandte sie gen Joppen.
+10:9 DES andern tages / da diese auff dem wege waren / vnd nahe zur stad kamen / steig Petrus hin auff den Söller zu beten / vmb die sechste stund.
+10:10 Vnd als er hungerig ward / wolte er anbeissen. Da sie jm aber zu bereiteten / ward er entzückt /
+NOTE: Petrus entzückt etc.
+10:11 Vnd sahe den Himel auffgethan / vnd ernidder faren zu jm ein Gefesse / wie ein gros leinen Tuch an vier zipffel gebunden / vnd ward nidder gelassen auff die Erden /
+10:12 Darinnen waren allerley vierfüssige Thier der erden / vnd wilde Thier / vnd Gewürme / vnd Vogel des Himels.
+10:13 Vnd geschach eine stimme zu jm / Stehe auff Petre / schlachte vnd iss.
+10:14 Petrus aber sprach / O nein HErr / denn ich habe noch nie etwas Gemeines oder Vnreines gessen.
+10:15 Vnd die stimme sprach zum andern mal zu jm / Was Gott gereiniget hat / das mache du nicht gemein. Vnd das geschach zu drey malen.
+10:16 Vnd das Gefesse ward wider auffgenomen gen Himel.
+10:17 ALS aber Petrus sich in jm selbs bekümmert / was das Gesichte were das er gesehen hatte / Sihe / da fragten die Menner von Cornelio gesand / nach dem hause Simonis / vnd stunden an der thür /
+10:18 rieffen vnd forscheten / Ob Simon mit dem zunamen Petrus alda zur herberg were?
+10:19 Jn dem aber Petrus sich besinnet vber dem Gesichte / sprach der Geist zu jm / sihe / die Menner suchen dich.
+10:20 Aber stehe auff / steig hin ab vnd zeuch mit jnen / vnd zweiuel nichts / denn ich habe sie gesand.
+10:21 Da steig Petrus hin ab zu den Mennern / die von Cornelio zu jm gesand waren / vnd sprach / Sihe / ich bins / den jr suchet. Was ist die sache / darumb jr hie seid?
+10:22 Sie aber sprachen / Cornelius der Heubtman / ein frumer vnd gottfürchtiger Man / vnd gutes gerüchts bey dem gantzen Volck der Jüden / hat einen befelh empfangen vom heiligen Engel / Das er dich solte foddern lassen in sein Haus / vnd wort von dir hören.
+10:23 Da rieff er jnen hin ein vnd herberget sie. DES andern tages zoch Petrus aus mit jnen / vnd etliche Brüder von Joppen giengen mit jm.
+NOTE: Petrus wird gefoddert zu Cornelio.
+10:24 Vnd des andern tages kamen sie ein gen Cesarien. Cornelius aber wartet auff sie / vnd rieff zusamen seine Verwandten vnd Freunde.
+10:25 Vnd als Petrus hin ein kam / gieng jm Cornelius entgegen / vnd fiel zu seinen füssen / vnd betet jn an.
+10:26 Petrus aber richtet jn auff / vnd sprach / Stehe auff / ich bin auch ein Mensch.
+10:27 Vnd als er sich mit jm besprochen hatte / gieng er hin ein / vnd fand jr viel / die zusamen komen waren.
+10:28 Vnd er sprach zu jnen / Jr wisset / wie es ein vngewonet ding ist einem Jüdischen man / sich zu thun oder komen zu einem Frembdlinge. Aber Gott hat mir gezeiget / keinen Menschen gemein oder vnrein zu heissen /
+10:29 Darumb habe ich mich nicht gewegert zu komen / als ich bin her gefoddert. So frage ich euch nu / Warumb jr mich habt lassen foddern?
+10:30 COrnelius sprach / Jch habe vier tage gefastet bis an diese stunde / vnd vmb die neunde stunde betet ich in meinem hause / Vnd sihe / da trat ein Man fur mir in einem hellen Kleid /
+10:31 vnd sprach / Corneli / dein Gebet ist erhöret / vnd deiner Almosen ist gedacht worden fur Gott.
+10:32 So sende nu gen Joppen / vnd las her ruffen einen Simon / mit dem zunamen Petrus (welcher ist zur herberge in dem hause des gerbers Simon / an dem meer) der wird dir / wenn er kompt / sagen.
+10:33 Da sandte ich von stund an zu dir / Vnd du hast wol gethan / das du komen bist. Nu sind wir alle hie gegenwertig fur Gott / zu hören alles / was dir von Gott befolhen ist.
+10:34 PEtrus aber that seinen Mund auff / vnd sprach / Nu erfare ich mit der warheit / das Gott die Person nicht ansihet /
+NOTE: Petrus prediget Cornelio.
+10:35 Sondern in allerley Volck / wer jn fürchtet vnd recht thut / der ist jm angeneme.
+10:36 JR wisset wol von der predigt / die Gott zu den kindern Jsrael gesand hat vnd verkündigen lassen den Friede / durch Jhesum Christum (welcher ist ein HErr vber alles)
+10:37 Die durchs gantze Jüdischeland geschehen ist / vnd angangen in Galilea nach der tauffe / die Johannes predigete /
+10:38 Wie Gott den selbigen Jhesum von Nazareth gesalbet hat mit dem heiligen Geiste vnd krafft / Der vmbher gezogen ist / vnd hat wolgethan vnd gesund gemacht alle / die vom Teufel vberweldiget waren / denn Gott war mit jm.
+10:39 Vnd wir sind Zeugen alles / das er gethan hat im Jüdischenlande vnd zu Jerusalem. Den haben sie getödtet / vnd an ein Holtz gehangen.
+10:40 DEnselbigen hat Gott aufferwecket am dritten tage / vnd jn lassen offenbar werden /
+10:41 Nicht allem Volck / Sondern vns / den vorerweleten Zeugen von Gott / die wir mit jm gessen vnd getruncken haben / nach dem er aufferstanden ist von den Todten.
+10:42 Vnd er hat vns geboten / zu predigen dem Volck / vnd zeugen / Das Er ist verordenet von Gott ein Richter der Lebendigen vnd der Todten.
+10:43 Von diesem zeugen alle Propheten / Das durch seinen Namen / alle die an jn gleuben / vergebung der sünde empfahen sollen.
+10:44 DA Petrus noch diese wort redet / fiel der heilige Geist auff alle die dem Wort zuhöreten.
+10:45 Vnd die gleubigen aus der Beschneitung / die mit Petro komen waren / entsatzten sich / Das auch auff die Heiden die gabe des heiligen Geistes ausgegossen ward /
+10:46 Denn sie höreten / das sie mit Zungen redeten vnd Gott hoch preiseten. Da antwortet Petrus /
+10:47 Mag auch jemand das wasser weren / das diese nicht getaufft werden / die den heiligen Geist empfangen haben / gleich wie auch wir?
+10:48 Vnd befalh sie zu teuffen in dem Namen des HErrn. Da baten sie jn / das er etliche tage da bliebe.

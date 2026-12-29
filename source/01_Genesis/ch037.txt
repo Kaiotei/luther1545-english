@@ -1,0 +1,54 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 37
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+37:1 JAcob aber wonet im Lande / da sein Vater ein Frembdling innen gewest war / nemlich / im lande Canaan.
+37:2 Vnd das sind die Geschlechte Jacob. Joseph war siebenzehen jar alt / da er ein Hirte des viehs ward mit seinen Brüdern / Vnd der Knabe war bey den kindern Bilha vnd Silpa seines Vaters weibern / vnd bracht fur jren Vater / wo ein böse Geschrey wider sie war.
+37:3 JSrael aber hatte Joseph lieber denn alle seine Kinder / darumb das er jn im Alter gezeuget hatte / Vnd machet jm einen bundten Rock.
+37:4 Da nu seine Brüder sahen / das jn jr Vater lieber hatte denn alle seine Brüder / waren sie jm feind / vnd kundten jm kein freundlich wort zusprechen.
+XREF: Act. 7.
+37:5 DA zu hatte Joseph ein mal einen Traum / vnd saget seinen Brüdern dauon / Da wurden sie jm noch feinder.
+NOTE: Josephs ij. Treume.
+37:6 Denn er sprach zu jnen / Höret / lieber / was mir doch getreumet hat /
+37:7 Mich dauchte / wir bunden Garben auff dem Felde / vnd meine Garbe richtet sich auff vnd stund / vnd ewre Garben vmbher neigeten sich gegen meiner Garben.
+37:8 Da sprachen seine Brüder zu jm / Soltestu vnser König werden / vnd vber vns herrschen? Vnd wurden jm noch feinder vmb seines Traums vnd seiner Rede willen.
+37:9 VND er hatte noch einen andern Traum / den erzelet er seinen Brüdern / vnd sprach / Sihe / Jch habe noch einen Traum gehabt / Mich dauchte / die Sonne vnd der Mond vnd eilff Sternen neigten sich fur mir.
+37:10 Vnd da das seinem Vater vnd seinen Brüdern gesagt ward / straffet jn sein Vater / vnd sprach zu jm / Was ist das fur ein Traum / der dir getreumet hat? Sol ich vnd deine Mutter vnd deine Brüder komen / vnd dich anbeten?
+37:11 Vnd seine Brüder neideten jn / Aber sein Vater behielt diese wort.
+37:12 DA nu seine Brüder hin giengen zu weiden das vieh jres Vaters in Sichem /
+37:13 sprach Jsrael zu Joseph / Hüten nicht deine Brüder des viehs in Sichem? Kom / ich wil dich zu jnen senden / Er aber sprach / Hie bin ich.
+37:14 Vnd er sprach / Gehe hin vnd sihe / obs wol stehe vmb deine Brüder / vnd vmb das vieh / vnd sage mir wider / wie sichs helt / Vnd er sandte jn aus dem tal Hebron / das er gen Sichem gienge.
+37:15 DA fand jn ein Man / das er jrre gieng auff dem Felde / der fraget jn / vnd sprach / Wen suchestu?
+37:16 Er antwortet / Jch suche meine Brüder / Lieber sage mir an / wo sie hüten.
+37:17 Der Man sprach / Sie sind von dannen gezogen / Denn ich hörte / das sie sagten / Lasst vns gen Dothan gehen / Da folget Joseph seinen Brüdern nach / vnd fand sie zu Dothan.
+37:18 ALs sie jn nu sahen von ferne / ehe denn er nahe bey sie kam / schlugen sie an / das sie jn tödten /
+NOTE: Joseph wollen seine Brüder tödten.
+37:19 vnd sprachen vnternander / Sehet / der Treumer kompt daher /
+37:20 So kompt nu / vnd lasset vns jn erwürgen / vnd in eine gruben werffen / Vnd sagen / Ein böses Thier habe jn gefressen / So wird man sehen / was seine Treume sind.
+37:21 DA das Ruben höret / wolt er jn aus jren henden erretten / vnd sprach / Lasset vns jn nicht tödten.
+NOTE: Ruben errettet Joseph etc.
+37:22 Vnd weiter sprach Ruben zu jnen / Vergiesset nicht Blut / sondern werffet jn in die Gruben / die in der wüsten ist / vnd legt die hand nicht an jn / Er wolt jn aber aus jrer hand erretten / das er jn seinem Vater widerbrechte.
+XREF: Gen. 42.
+37:23 ALs nu Joseph zu seinen Brüdern kam / zogen sie jm seinen Rock mit dem Bundtenrock aus / den er an hatte /
+37:24 vnd namen jn / vnd worffen jn in eine Gruben / Aber die selbige grube war leer vnd kein wasser drinnen /
+37:25 Vnd satzten sich nider zu essen. Jn des huben sie jre augen auff / vnd sahen einen hauffen Jsmaeliter komen von Gilead / mit jren Kamelen / die trugen Würtz / Balsam / vnd Myrrhen / vnd zogen hin ab in Egypten.
+37:26 DA sprach Juda zu seinen Brüdern / Was hilffts vns / das wir vnsern Bruder erwürgen vnd sein Blut verbergen?
+37:27 Kompt / lasset vns jn den Jsmaeliten verkeuffen / das sich vnser hende nicht an jm vergreiffen / denn er ist vnser Bruder / vnser fleisch vnd blut / Vnd sie gehorchten jm.
+37:28 Vnd da die Midianiter die Kauffleute fur vber reiseten / zogen sie jn heraus aus der Gruben / vnd verkaufften jn den Jsmaeliten vmb zwenzig Silberling / die brachten jn in Egypten.
+NOTE: Joseph von seinen Brüdern verkaufft etc.
+XREF: Act. 7.
+37:29 ALS nu Ruben wider zur gruben kam / vnd fand Joseph nicht dar innen / zureis er sein Kleid /
+37:30 vnd kam wider zu seinen Brüdern / vnd sprach / Der Knabe ist nicht da / Wo sol ich hin?
+37:31 Da namen sie Josephs rock / vnd schlachten ein Ziegenbock / vnd tunckten den Rock im blut /
+37:32 vnd schickten den Bundten rock hin / vnd liessen jn jrem Vater bringen / vnd sagen / Diesen haben wir funden / Sihe / Obs deines Sons rock sey oder nicht?
+37:33 ER kennet jn aber / vnd sprach / Es ist meines Sons rock / Ein böses Thier hat jn gefressen / Ein reissend Thier hat Joseph zurissen.
+37:34 Vnd Jacob zureis seine Kleider / vnd leget einen Sack vmb seine Lenden / vnd trug leide vmb seinen Son lange zeit.
+37:35 Vnd alle seine Söne vnd Töchter traten auff / das sie jn trösten / Aber er wolt sich nicht trösten lassen / Vnd sprach / Jch werde mit leide hinunter faren in die gruben / zu meinem Son / Vnd sein Vater beweinet jn.
+NOTE: Das war Jsaac.
+37:36 ABer die Midianiter verkaufften jn in Egypten dem Potiphar / des Pharao kemerer vnd hofemeister.
+NOTE: Joseph Potiphar verkaufft etc.
+XREF: Psal. 105.

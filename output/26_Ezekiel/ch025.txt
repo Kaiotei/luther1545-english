@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 25
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 And the word of the LORD came to me, and said,
+25:2 You son of man, set your face toward the children of Ammon, and prophesy against them,
+25:3 and say to the children of Ammon, Hear the word of the Lord LORD. Thus says the Lord LORD, Because you say over my sanctuary, Aha, it is profaned; and over the land of Jsrael, It is laid waste; and over the house of Juda, It is carried away captive;
+25:4 therefore behold, I will give you over to the children of the east, so that they shall build their castles in you and make their dwellings in you; they shall eat your fruits and drink your milk.
+25:5 And I will make Rabbath a camels' stable, and the children of Ammon sheepfolds; and you shall learn that I am the LORD.
+XREF: Jere. 49.
+25:6 For thus says the Lord LORD, Because you have clapped with your hands and stamped with your feet, and have rejoiced so scornfully with all your heart over the land of Jsrael,
+25:7 therefore behold, I will stretch out my hand over you, and give you as booty to the heathen, and root you out of the peoples, and destroy you out of the lands, and wipe you out; and you shall learn that I am the LORD.
+25:8 Thus says the Lord LORD, Because Moab and Seir say, Behold, the house of Juda is just like all other heathen,
+25:9 behold, then I will open Moab at the side in its cities and in its borders, of the noble land, namely BethJesimoth, BaalMeon and Kiriathaim,
+25:10 to the children of the east, together with the children of Ammon; and I will give them to them as an inheritance, so that the children of Ammon shall no longer be remembered among the heathen.
+25:11 And I will let judgment go over Moab; and they shall learn that I am the LORD.
+XREF: Jesa. 15; Jere. 48.
+25:12 Thus says the Lord LORD, Because Edom has avenged itself on the house of Juda, and has thereby become guilty with its avenging,
+25:13 therefore the Lord LORD says thus, I will stretch out my hand over Edom, and will root out of it both humans and beast, and will make it waste from Theman as far as Dedan, and fell them by the sword.
+25:14 And I will avenge myself in turn on Edom through my people Jsrael, and they shall deal with Edom according to my wrath and fury, so that they shall experience my vengeance, says the Lord LORD.
+XREF: Jere. 49.
+25:15 Thus says the Lord LORD, Because the Philistines have avenged themselves, and have satisfied the old hatred according to all their will in the harm (of my people),
+NOTE: Philistines.
+25:16 therefore the Lord LORD says thus, Behold, I will stretch out my hand over the Philistines, and root out the warriors, and will destroy the remnant at the haven of the sea,
+25:17 and will execute great vengeance on them and punish them with fury, so that they shall learn that I am the LORD, when I have executed my vengeance on them.
+XREF: Jere. 14; Jere. 47.

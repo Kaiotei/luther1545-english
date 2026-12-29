@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 15
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 WJR aber / die wir Starck sind / sollen der Schwachen gebrechligkeit tragen / vnd nicht gefallen an vns selber haben.
+NOTE: Dis Ca. redet von den Gebrechlichen am leben / Als die in öffentliche sünde oder feil fallen. Das man die auch tragen vnd nicht verwerffen sol / bis sie stercker werden / Gleich wie das vorige Cap. die schwachen Gewissen leret zu handeln.
+15:2 Es stelle sich aber ein jglicher vnter vns also / das er seinem Nehesten gefalle / zum gut zur besserung.
+15:3 Denn auch Christus nicht an jm selber gefallen hatte / Sondern / wie geschrieben stehet / Die schmache dere / die dich schmehen / sind vber mich gefallen.
+15:4 Was aber vor hin geschrieben ist / das ist vns zur Lere geschrieben / Auff das wir durch gedult vnd trost der Schrifft hoffnung haben.
+15:5 Gott aber der Gedult vnd des Trostes / gebe euch / das jr einerley gesinnet seid vnternander / nach Jhesu Christ /
+15:6 Auff das jr einmütiglich / mit einem munde lobet Gott vnd den Vater vnsers HErrn Jhesu Christi.
+15:7 Darumb nemet euch vnternander auff / Gleich wie euch Christus hat auffgenomen zu Gottes lobe.
+XREF: Psal. 69.
+15:8 JCh sage aber / Das Jhesus Christus sey ein Diener gewesen der Beschneitung / vmb der warheit willen Gottes / zu bestetigen die verheissung den Vetern geschehen /
+NOTE: Summa summarum dieser Epistel. Beide Jüden vnd Heiden sollen selig werden etc.
+NOTE: Das ist / Apostel / Prediger / Bote / zu den Jüden / vnd nicht zu den Heiden persönlich gesand.
+15:9 Das die Heiden aber Gott loben / vmb der Barmhertzigkeit willen / Wie geschrieben stehet / Darumb wil ich dich loben vnter den Heiden / vnd deinem Namen singen.
+15:10 Vnd abermal spricht er / Frewet euch jr Heiden mit seinem Volck.
+15:11 Vnd abermal / Lobet den HERRN alle Heiden / vnd preiset jn alle Völcker.
+15:12 Vnd abermal spricht Jsaias / Es wird sein die Wurtzel Jesse / vnd der aufferstehen wird zu herrschen vber die Heiden / auff Den werden die Heiden hoffen.
+15:13 Gott aber der Hoffnung / erfülle euch mit aller freude vnd friede / im Glauben / Das jr völlige hoffnung habt / durch die krafft des heiligen Geistes.
+XREF: Psal. 18; Deut. 32; Psal. 117; Jesa. 11.
+15:14 JCH weis aber fast wol von euch / lieben Brüder / das jr selber vol gütigkeit seid / erfüllet mit aller Erkentnis / das jr euch vnternander könnet ermanen.
+NOTE: Das ist / Ob jr meines schreibens nicht bedürffet / so treibet mich doch mein Ampt / das ich von Gottes gnade habe / euch vnd jederman zu leren vnd ermanen.
+15:15 Jch habs aber dennoch gewagt / vnd euch etwas wollen schreiben / lieben Brüder / euch zu erinnern / vmb der gnade willen / die mir von Gott gegeben ist /
+15:16 Das ich sol ein Diener Christi vnter die Heiden / zu opffern das Euangelium Gottes / Auff das die Heiden ein Opffer werden / Gott angeneme / geheiliget durch den heiligen Geist.
+15:17 DArumb kan ich mich rhümen / in Jhesu Christ / das ich Gott diene.
+NOTE: Das ist / das ich sein Priester bin.
+15:18 Denn ich thürste nicht etwas reden / wo dasselbige Christus nicht durch mich wirckete / die Heiden zum gehorsam zu bringen / durch wort vnd werck /
+15:19 durch krafft der Zeichen vnd Wunder / vnd durch krafft des geistes Gottes / Also / das ich von Jerusalem an vnd vmbher bis an Jllyricum / alles mit dem Euangelio Christi erfüllet habe.
+15:20 Vnd mich sonderlich geuliessen / das Euangelium zu predigen / wo Christus name nicht bekand war / Auff das ich nicht auff einen frembden grund bawete /
+NOTE: Weil jr zuuor geleret seid / hab ich deste weniger geeilet zu euch / weil sonst raum war / da Christus noch nicht gepredigt war.
+15:21 Sondern wie geschrieben stehet / Welchen nicht ist von jm verkündiget / die sollens sehen / Vnd welche nicht gehöret haben / sollens verstehen.
+XREF: Jesa. 52.
+15:22 Das ist auch die Sache / darumb ich viel mal verhindert bin zu euch zu komen.
+15:23 Nu ich aber nicht mehr raum habe in diesen Lendern / habe aber verlangen zu euch zu komen / von vielen jaren her /
+15:24 wenn ich reisen werde in Hispanian / wil ich zu euch komen. Denn ich hoffe das ich da durch reisen vnd euch sehen werde / vnd von euch dort hin geleitet werden müge / So doch / das ich zuuor mich ein wenig mit euch ergetze.
+15:25 NV aber fare ich hin gen Jerusalem / den Heiligen zu dienst.
+NOTE: Merck die Apostolische art / wie höfflich vnd seuberlich suchet S. Paulus diese stewre bey den Römern.
+15:26 Denn die aus Macedonia / vnd Achaia haben williglich eine gemeine Stewer zusamen gelegt / den armen Heiligen zu Jerusalem /
+15:27 Sie habens williglich gethan / vnd sind auch jre Schüldener. Denn so die Heiden sind jrer geistlichen Güter teilhafftig worden / Jsts billich das sie jnen auch in leiblichen Gütern dienst beweisen.
+15:28 Wenn ich nu solches ausgerichtet / vnd jnen diese Frucht versigelt habe / wil ich durch euch in Hispanian ziehen.
+NOTE: Das ist / trewlich vnd wol verwaret vberantwortet.
+15:29 Jch weis aber / wenn ich zu euch kome / das ich mit vollem segen des Euangelij Christi komen werde.
+15:30 JCh ermane euch aber / lieben Brüder durch vnsern HErrn Jhesu Christ vnd durch die liebe des Geistes / Das jr mir helffet kempffen / mit beten fur mich zu Gott /
+15:31 Auff das ich erretet werde von den Vngleubigen in Judea / Vnd das mein Dienst / den ich gen Jerusalem thu / angeneme werde den Heiligen /
+15:32 Auff das ich mit freuden zu euch kome / durch den willen Gottes / vnd mich mit euch erquicke.
+15:33 Der Gott aber des Friedes sey mit euch allen / AMEN.

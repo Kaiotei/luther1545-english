@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 20
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 DAs Himelreich ist gleich einem Hausvater der am morgen ausgieng / Erbeiter zu mieten / in seinen Weinberg.
+20:2 Vnd da er mit den Erbeitern eins ward / vmb einen Grosschen zum Taglohn / sandte er sie in seinen Weinberg.
+20:3 Vnd gieng aus vmb die dritte stunde / vnd sahe andere an dem Marckte müssig stehen /
+20:4 vnd sprach zu jnen / Gehet jr auch hin in den Weinberg / Jch wil euch geben / was recht ist.
+20:5 Vnd sie giengen hin. Abermal gieng er aus / vmb die sechste vnd neunde stunde / vnd thet gleich also.
+20:6 Vmb die eilffte stund aber gieng er aus / vnd fand andere müssig stehen / vnd sprach zu jnen / Was stehet jr hie den gantzen tag müssig?
+20:7 Sie sprachen zu jm / Es hat vns niemand gedinget. Er sprach zu jnen / Gehet jr auch hin in den Weinberg / Vnd was recht sein wird / sol euch werden.
+20:8 DA es nu abend ward / sprach der Herr des Weinbergs zu seinem Schaffner / ruffe den Erbeitern / vnd gib jnen den Lohn / Vnd heb an / an den letzten / bis zu den ersten.
+20:9 Da kamen die vmb die eilffte stunde gedinget waren / vnd empfieng ein jglicher seinen Grosschen.
+20:10 Da aber die ersten kamen / meineten sie / sie würden mehr empfahen / Vnd sie empfiengen auch ein jglicher seinen Grosschen.
+20:11 Vnd da sie den empfiengen / murreten sie wider den Hausvater /
+20:12 vnd sprachen / Diese letzten haben nur eine stunde geerbeitet / Vnd du hast sie vns gleich gemacht / da wir des tages Last vnd die Hitze getraben haben.
+20:13 ER antwortet aber / vnd saget zu einem vnter jnen / Mein Freund / ich thu dir nicht vnrecht / Bistu nicht mit mir eins worden vmb einen Grosschen?
+20:14 Nim was dein ist / vnd gehe hin. Jch wil aber diesem letzten geben / gleich wie dir.
+20:15 Oder habe ich nicht macht zu thun / was ich wil / mit dem meinen? Sihestu darumb scheel / Das ich so Gütig bin?
+20:16 Also werden die letzten die ersten / Vnd die ersten die letzten sein. Denn viel sind beruffen / Aber wenig sind auserwelet.
+XREF: Sup. 19.
+20:17 VNd er zoch hin auff gen Jerusalem / vnd nam zu sich die zwelff Jünger besonders auff dem wege / vnd sprach zu jnen /
+20:18 Sihe / wir ziehen hinauff gen Jerusalem / Vnd des menschen Son wird den Hohenpriestern vnd Schrifftgelerten vberantwortet werden / Vnd sie werden jn verdamnen zum tode /
+20:19 vnd werden jn vberantworten den Heiden / zu verspotten / vnd zu geisseln / vnd zu creutzigen / Vnd am dritten tage wird er wider aufferstehen.
+XREF: Mar. 10; Luc. 18.
+20:20 DA trat zu jm die Mutter der kinder Zebedei / mit jren Sönen / fiel fur jm nider / vnd bat etwas von jm.
+20:21 Vnd er sprach zu jr / Was wiltu / Sie sprach zu jm / Las diese meine zween Söne sitzen in deinem Reich / einen zu deiner Rechten / vnd den andern zu deiner Lincken.
+20:22 Aber Jhesus antwortet / vnd sprach / Jr wisset nicht / was jr bittet. Könnet jr den Kelch trincken / den ich trincken werde / vnd euch teuffen lassen / mit der Tauff / da ich mit getaufft werde? Sie sprachen zu jm / Ja / wol.
+NOTE: Das ist leiden. Das Fleisch aber wil jmer ehe herrlich werden / denn es gecreutziget wird / ehe erhöhet denn es ernidrigt wird.
+20:23 Vnd er sprach zu jnen / Meinen Kelch solt jr zwar trincken / vnd mit der Tauffe / da ich mit getaufft werde / solt jr getaufft werden. Aber das sitzen zu meiner Rechten vnd Lincken zu geben / stehet mir nicht zu / Sondern denen es bereitet ist von meinem Vater. Mar. 10.
+20:24 DA das die Zehen höreten / wurden sie vnwillig vber die zween Brüder /
+20:25 Aber Jhesus rieff jnen zu sich / vnd sprach / Jr wisset / das die weltliche Fürsten herrschen / vnd die Vberherrn haben gewalt.
+20:26 So sol es nicht sein vnter euch / Sondern / so jemand wil vnter euch gewaltig sein / der sey ewer Diener.
+20:27 Vnd wer da wil der Fürnemest sein / der sey ewer Knecht.
+20:28 Gleich wie des menschen Son ist nicht komen / das er jm dienen lasse / Sondern das er diene / vnd gebe sein Leben zu einer Erlösung fur viele.
+XREF: Mar. 10; Luc. 22.
+20:29 VND da sie von Jericho auszogen / folgete jm viel Volcks nach.
+20:30 Vnd sihe / zween Blinden sassen am wege / Vnd da sie höreten / das Jhesus fur vber gieng / schrien sie / vnd sprachen / Ah HErr / du Son Dauid / Erbarm dich vnser.
+20:31 Aber das Volck bedrawet sie / das sie schweigen solten. Aber sie schrien viel mehr / vnd sprachen / Ah HErr / du Son Dauid / Erbarm dich vnser.
+20:32 Jhesus aber stund stille / vnd rieff jnen / vnd sprach / Was wolt jr / das ich euch thun sol?
+20:33 Sie sprachen zu jm / HErr / das vnsere augen auffgethan werden.
+20:34 Vnd es jamerte Jhesum / vnd rüret jre Augen an / Vnd als bald wurden jre augen wider sehend / Vnd sie folgeten jm nach.
+XREF: Mar. 10; Luc. 18.

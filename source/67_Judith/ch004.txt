@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 4
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 DA die kinder Jsrael / die im lande Juda woneten / solches höreten / furchten sie sich seer fur jm /
+4:2 vnd zittern vnd schrecken kam sie an / Denn sie besorgeten sich / er möchte der stad Jerusalem vnd dem Tempel des HERRN auch so thun / wie er den andern Stedten vnd jren Götzenheusern gethan hatte.
+4:3 Darumb sandten sie ins gantze land Samarien vmb her / bis an Jeriho / vnd besatzten die Festungen auff den Bergen /
+4:4 vnd machten mauren vmb jre Flecken / vnd schafften Vorrat zum Kriege.
+4:5 VND der Priester Joiakim schriebe zu allen / so gegen Esdrelom woneten / das ist / gegen dem grossen felde bey Dothaim / vnd zu allen da die Feinde mochten durchkomen / Das sie die Klippen am Gebirge gegen Jerusalem solten verwaren.
+4:6 Vnd die kinder Jsrael thaten / wie jnen Joiakim des HERRN Priester befolhen hatte.
+XREF: Jnfr. 15.
+4:7 VND alles Volck schrey mit ernst zum HERRN / vnd sie vnd jre Weiber demütigeten sich mit fasten vnd beten.
+4:8 Die Priester aber zogen Secke an / vnd die Kinder lagen fur dem Tempel des HERRN / vnd des HERRN Altar bedecket man mit einem Sacke.
+4:9 Vnd sie schrien zum HERRN dem Gott Jsrael / einmütiglich / Das jre Kinder vnd Weiber nicht weggefüret / jre Stedte nicht zerstöret / jr Heiligthum nicht verunreiniget / vnd sie von den Heiden nicht geschendet würden.
+4:10 VND Joiakim der Hohepriester des HERRN / gieng vmbher / vermanete das gantze volck Jsrael /
+4:11 vnd sprach / Jr solt ja wissen / das der HERR ewer Gebet erhören wird / so jr nicht ablasset / mit fasten vnd beten fur dem HERRN.
+4:12 Gedencket an Mosen den Diener des HERRN / der nicht mit dem Schwert / sondern mit heiligem Gebet den Amalech schluge / der sich auff seine Krafft vnd macht / auff sein Heer / schilt / wagen vnd reuter verlies /
+4:13 So sol es auch gehen allen Feinden Jsrael / so jr euch also bessert / wie jr angefangen habt.
+XREF: Exod. 17.
+4:14 NAch solcher vermanung / baten sie den HERRN / vnd blieben fur dem HERRN / also / das auch die Priester in Secken giengen / vnd asschen auff dem Heubt hatten / vnd also Brandopffer dem HERRN auffrichteten. Vnd baten alle den HERRN von gantzem hertzen / Das er sein volck Jsrael besuchen wolte.

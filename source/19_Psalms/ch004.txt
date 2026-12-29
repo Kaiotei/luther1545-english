@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 4
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 Ein Psalm Dauids / vor zu singen auff Seitenspiel.
+NOTE: Wie der Cantor vnd Priester einen Vers oder Epistel vor singet / Vnd der Chor hinnach singet ein Responsorium / Haleluia oder Amen.
+4:2 ERhöre mich / wenn ich ruffe / Gott meiner gerechtigkeit / Der du mich tröstest in angst Sey mir gnedig / vnd erhöre mein gebet.
+4:3 Lieben Herrn / wie lang sol meine Ehre geschendet werden? Wie habt jr das Eitel so lieb / vnd die Lügen so gerne? Sela.
+NOTE: Das ist / Jr grossen Hansen vnd was etwas gelten wil.
+NOTE: Das ist / mein Psalm oder Lere / da ich Gott mit ehre.
+4:4 Erkennet doch / das der HERR seine Heilgen wünderlich füret / Der HERR höret / wenn ich jn anruffe.
+4:5 Zürnet jr / so sündiget nicht / Redet mit ewrem hertzen auff ewrem Lager / vnd harret / Sela.
+NOTE: Bewegt euch etwas zu vnlust.
+NOTE: Seid stille.
+XREF: Ephe. 4.
+4:6 Opffert Gerechtigkeit / Vnd hoffet auff den HERRN.
+4:7 Viel sagen / Wie solt vns Dieser weisen / was gut ist? Aber HERR erhebe vber vns das Liecht deines andlitzs.
+NOTE: Jst freundlich vnd gnedigs ansehen.
+4:8 Du erfrewest mein hertz / Ob jene gleich viel Wein vnd Korn haben.
+4:9 Jch lige vnd schlaffe gantz mit frieden / Denn allein du HERR hilffst mir / das ich sicher wone.

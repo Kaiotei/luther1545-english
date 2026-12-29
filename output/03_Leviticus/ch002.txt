@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 2
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 When a soul will make a food offering to the LORD, then it shall be of fine flour, and he shall pour oil on it and lay frankincense on it,
+2:2 and so bring it to the priests, Aaron's sons. There the priest shall take his hand full of that same fine flour and oil, together with all the frankincense, and burn it as a remembrance on the altar. That is a fire for a sweet smell to the LORD.
+2:3 But the rest of the food offering shall be Aaron's and his sons'. That shall be the most holy of the fires of the LORD.
+2:4 But if he will make his food offering of what is baked in the oven, then let him take cakes of fine flour, unleavened, mixed with oil, and unleavened flat-cakes spread with oil.
+2:5 But if your food offering is something of what is baked in the pan, then it shall be of unleavened fine flour mixed with oil,
+2:6 and you shall divide it into pieces and pour oil on it; so it is a food offering.
+2:7 But if your food offering is something roasted on the grate, then you shall make it of fine flour with oil,
+2:8 and you shall bring the food offering that you will make of such things to the LORD to the priest; he shall bring it to the altar,
+2:9 and heave of that same food offering for a remembrance, and burn it on the altar. That is a fire for a sweet smell to the LORD.
+2:10 But the rest shall be Aaron's and his sons'. That shall be the most holy of the fires of the LORD.
+2:11 All food offerings that you will offer to the LORD you shall make without leaven. For no leaven nor honey shall be burned among them to the LORD as a fire.
+2:12 But as firstlings you shall bring them to the LORD; but they shall come on no altar for a sweet smell.
+2:13 All your food offerings you shall salt, and your food offering shall never be without the salt of the covenant of your God. For in all your offerings you shall offer salt.
+XREF: Marc. 9.
+2:14 But if you will make a food offering to the LORD of the first fruits, then you shall pound small the ears dried at the fire, and so offer the food offering of your first fruits,
+2:15 and you shall put oil on it and lay frankincense on it; so it is a food offering.
+2:16 And the priest shall burn of what is pounded, and of the oil, with all the frankincense, as a remembrance. That is a fire to the LORD.

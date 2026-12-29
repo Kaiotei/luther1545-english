@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 4
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 DA ward Jhesus vom Geist in die Wüsten gefürt / Auff das er von dem Teuffel versucht würde.
+4:2 Vnd da er vierzig tag vnd vierzig nacht gefastet hatte / hungert jn.
+4:3 Vnd der Versucher trat zu jm / vnd sprach / Bistu Gottes son / so sprich / das diese stein brot werden.
+4:4 Vnd er antwortet / vnd sprach / Es stehet geschrieben / Der Mensch lebet nicht vom Brot alleine / Sondern von einem jglichen wort / das durch den mund Gottes gehet.
+XREF: Marc. 1; Luc. 4; Deut. 8.
+4:5 DA füret jn der Teufel mit sich / in die heilige Stad / vnd stellet jn auff die zinnen des Tempels /
+4:6 vnd sprach zu jm / Bistu Gottes son / so las dich hinab / Denn es stehet geschrieben / Er wird seinen Engeln vber dir befelh thun / vnd sie werden dich auff den henden tragen / Auff das du deinen fuss nicht an einen stein stössest.
+4:7 Da sprach Jhesus zu jm / Widerumb stehet auch geschrieben / Du solt Gott deinen HERRN nicht versuchen.
+XREF: Psal. 91; Deut. 6.
+4:8 WJderumb füret jn der Teufel mit sich / auff einen seer hohen Berg / vnd zeiget jm alle Reich der Welt / vnd jre Herrligkeit /
+4:9 Vnd sprach zum jm / Das alles wil ich dir geben / So du niderfellest / vnd mich anbetest.
+4:10 Da sprach Jhesus zu jm / Heb dich weg von mir Satan / Denn es stehet geschrieben / Du solt anbeten Gott deinen HERRN / vnd jm allein dienen.
+4:11 Da verlies jn der Teufel / Vnd sihe / da tratten die Engel zu jm vnd dieneten jm.
+XREF: Deut. 6.
+4:12 DA nu Jhesus höret / Das Johannes vberantwortet war / zoch er in das Galileischeland /
+4:13 vnd verlies die stad Nazareth / kam vnd wonete zu Capernaum / die da ligt am Meer / an der grentze Zabulon vnd Nephthalim /
+4:14 Auff das erfüllet würde / das da gesagt ist durch den Propheten Jsaiam / der da spricht /
+4:15 Das land Zabulon / vnd das land Nephthalim / am wege des meers / jenseid des Jordans / vnd die heidnisch Galilea.
+4:16 Das Volck das im finsternis sass / hat ein grosses Liecht gesehen / vnd die da sassen / am ort vnd schatten des tods / den ist ein Liecht auffgangen.
+4:17 Von der zeit an / fieng Jhesus zu predigen / vnd sagen / Thut busse / Das Himelreich ist nahe her bey komen.
+XREF: Luc. 4; Johan. 2; Jsai. 9.
+4:18 ALS nu Jhesus an dem Galileischen meer gieng / sahe er zween Brüdere / Simon / der da heisst Petrus / vnd Andrean seinen bruder / die worffen jre netze ins meer / denn sie waren Fischer /
+NOTE: Vocatio Petri, Andreæ, Iacobi & Ioannis.
+4:19 Vnd er sprach zu jnen / Folget mir nach / Jch wil euch zu menschen Fischer machen.
+4:20 Bald verliessen sie jre netze / vnd folgeten jm nach.
+4:21 Vnd da er von dannen furbas gieng / sahe er zween andere Brüder / Jacobum den son Zebedei / vnd Johannen seinen bruder / im schiff mit jrem vater Zebedeo / das sie jre netze flickten / Vnd er rieff jnen.
+4:22 Bald verliessen sie das schiff vnd jren Vater / vnd folgeten jm nach.
+XREF: Luc. 5.
+4:23 VND Jhesus gieng vmb her im gantzen Galileischenlande / lerete in jren Schulen / vnd prediget das Euangelium von dem Reich / vnd heilet allerley Seuche vnd Kranckheit im volck.
+4:24 Vnd sein gerucht erschal in das gantz Syrienland. Vnd sie brachten zu jm allerley Krancken mit mancherley seuchen vnd qual behafft / die Besessenen / die Monsüchtigen vnd die Gichtbrüchigen / Vnd er machte sie alle gesund.
+4:25 Vnd es folgete jm nach viel Volcks aus Galilea / aus den zehen Stedten / von Jerusalem / aus dem Jüdischenlande / vnd von jenseid des Jordans.
+XREF: Luc. 6.

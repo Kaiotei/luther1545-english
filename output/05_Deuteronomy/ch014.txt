@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 14
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 You are children of the LORD your God. You shall not prick marks on yourselves, nor shave bald above the eyes over a dead person.
+14:2 For you are a holy people to the LORD your God. And the LORD has chosen you, that you be his own possession out of all peoples that are on earth.
+XREF: Leuit. 19.; Exo. 19.
+14:3 You shall eat no abomination.
+14:4 But these are the animals that you shall eat: oxen, sheep, goats,
+14:5 deer, roe, buffalo, ibex, fallow-deer, aurochs, and elk.
+14:6 And every animal that splits its hoofs and chews the cud you shall eat.
+14:7 But this you shall not eat, that chews the cud and does not split the hoofs: the camel, the hare, and rabbits, which chew the cud and yet do not split the hoofs, shall be unclean to you.
+14:8 The swine, though it does split the hoofs, yet does not chew the cud; it shall be unclean to you. Of their flesh you shall not eat, and their carcass you shall not touch.
+XREF: Leui. 11.
+14:9 This is what you shall eat of all that is in the waters: everything that has fins and scales you shall eat.
+14:10 But what has no fins nor scales you shall not eat, for it is unclean to you.
+14:11 All clean birds eat.
+14:12 But these are they that you shall not eat: the eagle, the hawk, the osprey,
+14:13 the diver, the kite, the vulture with its kind,
+14:14 and all ravens with their kind,
+14:15 the ostrich, the night-owl, the cuckoo, the sparrowhawk with its kind,
+14:16 the little owl, the eagle-owl, the bat,
+14:17 the bittern, the stork, the swan,
+14:18 the heron, the jay with its kind, the hoopoe, the swallow.
+14:19 And all fowl that creeps shall be unclean to you, and you shall not eat it.
+14:20 The clean fowl you shall eat.
+14:21 You shall eat no carcass. To the stranger within your gate you may give it, that he eat it, or sell it to a foreigner; for you are a holy people to the LORD your God. You shall not cook the little kid while it still sucks its mother.
+XREF: Exo. 22.; Exo. 23.
+14:22 You shall every year set apart the tithe of all the yield of your seed that comes from your field.
+14:23 And you shall eat it before the LORD your God at the place that he chooses, that his name dwell there, namely of the tithe of your grain, your must, your oil, and of the firstborn of your cattle and your sheep, so that you learn to fear the LORD your God your life long.
+XREF: Leui. 27.
+14:24 But if the way is too much for you, so that you cannot carry such there, because the place is too far from you which the LORD your God has chosen to let his name dwell there (for the LORD your God has blessed you),
+14:25 then give it for money, and take the money in your hand, and go to the place that the LORD your God has chosen,
+14:26 and give the money for all that your soul desires, whether it be for cattle, sheep, wine, strong drink, or for all that your soul wishes; and eat there before the LORD your God and be joyful, you and your house,
+14:27 and the Levite who is within your gate. You shall not forsake him, for he has no part nor inheritance with you.
+XREF: Num. 18.
+14:28 After three years you shall set apart all the tithes of your yield of that same year, and shall leave them within your gate.
+14:29 Then the Levite shall come, who has no part nor inheritance with you, and the stranger, and the orphan, and the widow who are within your gate, and eat and be satisfied, so that the LORD your God bless you in all the works of your hand that you do.

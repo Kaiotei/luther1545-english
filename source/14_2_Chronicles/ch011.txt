@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 11
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VND da Rehabeam gen Jerusalem kam / versamlete er das haus Juda vnd BenJamin / hundert vnd achzig tausent junger Manschafft die streitbar waren / wider Jsrael zu streitten / das sie das Königreich wider an Rehabeam brechten.
+NOTE: Rehabeam.
+11:2 Aber des HERRN wort kam zu Semaja / dem man Gottes / vnd sprach /
+NOTE: Semaja.
+11:3 Sage Rehabeam dem son Salomo dem könige Juda / vnd dem gantzen Jsrael / das vnter Juda vnd BenJamin ist / vnd sprich /
+11:4 So spricht der HERR / Jr solt nicht hin auff ziehen / noch wider ewre Brüder streitten / ein jglicher gehe wider heim / Denn das ist von mir geschehen. Sie gehorchten den worten des HERRN / vnd liessen ab von dem Zug wider Jerobeam.
+XREF: 3. Reg. 12.
+11:5 REhabeam aber wonet zu Jerusalem / vnd bawet die Stedte feste in Juda /
+11:6 nemlich / Bethlehem / Etam / Tekoa /
+11:7 Bethzur / Socho / Adullam /
+11:8 Gath / Maresa / Siph /
+11:9 Adoraim / Lachis / Aseka /
+11:10 Zarega / Aialon vnd Hebron / welche waren die festesten Stedte in Juda vnd BenJamin.
+11:11 Vnd macht sie feste / Vnd setzte Fürsten drein / vnd vorrat von Speise / Ole vnd wein.
+11:12 Vnd in allen Stedten schafft er Schilde vnd Spies / vnd macht sie seer feste / Vnd Juda vnd BenJamin waren vnter jm.
+11:13 AVch machten sich zu jm die Priester vnd Leuiten aus gantzem Jsrael vnd allen jren Grentzen /
+11:14 vnd sie verliessen jre Vorstedte vnd Habe / vnd kamen zu Juda gen Jerusalem / Denn Jerobeam vnd seine Söne verstiessen sie / das sie dem HERRN nicht Priesterampt pflegen musten.
+NOTE: Jerobeam.
+11:15 Er stifftet jm aber Priester zu den Höhen vnd zu den Feldteufeln vnd Kelbern / die er machen lies.
+11:16 Vnd nach jnen kamen aus allen stemmen Jsrael die jr hertz gaben / das sie nach dem HERRN dem Gott Jsrael fragten / gen Jerusalem / das sie opfferten dem HERRN dem Gott jrer veter.
+11:17 Vnd sterckten also das Königreich Juda / vnd bestetigeten Rehabeam den son Salomo drey jar lang / Denn sie wandelten in dem wege Dauid vnd Salomo drey jar.
+XREF: 3. Reg. 12.
+11:18 VND Rehabeam nam Mahelath die tochter Jerimoth des sons Dauid zum weibe / vnd Abihail die tochter Eliab des sons Jsai /
+11:19 Die gebar jm diese söne / Jeus / Semarja vnd Saham.
+11:20 Nach der nam er Maecha die tochter Absalom / die gebar jm Abia / Athai / Sisa vnd Selomith.
+11:21 Aber Rehabeam hatte Maecha die tochter Absalom lieber denn alle seine Weiber vnd Kebsweiber / Denn er hatte achzehen Weiber vnd sechzig Kebsweiber / vnd zeuget acht vnd zwenzig Söne vnd sechzig Töchter.
+11:22 Vnd Rehabeam setzt Abia den son Maecha zum Heubt vnd Fürsten vnter seinen brüdern / Denn er gedacht jn König zu machen.
+NOTE: Abia.
+11:23 Vnd er nam zu vnd brach aus fur allen seinen Sönen in landen Juda vnd BenJamin / in allen festen Stedten / Vnd er gab jnen fütterung die menge / vnd nam viel Weiber.

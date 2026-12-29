@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 12
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 DJS sind die könige des Landes / die die kinder Jsrael schlugen / vnd namen ir Land ein / jenseid des Jordans / gegen der Sonnen auffgang / von dem wasser bey Arnon an / bis an den berg Hermon / vnd das gantze gefilde gegen dem morgen.
+NOTE: Alij Die Josua schluge
+12:2 Sihon der könig der Amoriter / der zu Hesbon wonet / vnd herrschet von Aroer an die am vfer ligt des wassers bey Arnon / vnd mitten im wasser vnd vber das halbe Gilead / bis an das wasser Jabok / der die grentze ist der kinder Ammon /
+12:3 vnd vber das gefilde / bis an das meer Cinneroth gegen morgen / vnd bis an das meer im gefilde / nemlich / das Saltzmeer gegen morgen / des weges gen Beth Jesimoth / vnd von mittag vnten an den Bechen des gebirges Pisga.
+XREF: Num. 21.; Gen. 32.
+12:4 DAzu die grentze des königes Og zu Basan / der noch von den Risen vbrig war / vnd wonete zu Astaroth vnd Edrei /
+12:5 vnd herrschete vber den berg Hermon / vber Salcha / vnd vber gantz Basan / bis an die grentze Gesuri vnd Maachati / vnd des halben Gilead / welchs die grentze war Sihon des königes zu Hesbon.
+12:6 Mose der knecht des HERRN vnd die kinder Jsrael schlugen sie / Vnd Mose der knecht des HERRN gab sie einzunemen den Rubenitern / Gadditern / vnd dem halben stam Manasse.
+12:7 DJs sind die Könige des Lands die Josua schlug / vnd die kinder Jsrael / disseid des Jordans gegen dem abend / von BaalGad an / auff der breite des berges Libanon / bis an den Berg / der das Land hin auff gen Seir scheidet vnd das Josua den stemmen Jsrael einzunemen gab / Eim jglichen sein Teil /
+NOTE: XXXI. Könige geschlagen von Josua.
+12:8 was auff den gebirgen / gründen / gefilden / an bechen / in der wüsten vnd gegen mittag war / die Hethiter / Amoriter / Cananiter / Pheresiter / Heuiter vnd Jebusiter.
+12:9 DEr könig zu Jeriho / der könig zu Ai / die zur seiten an BethEl ligt /
+12:10 der könig zu Jerusalem / der könig zu Hebron /
+12:11 der könig zu Jarmuth / der könig zu Lachis /
+12:12 der könig zu Eglon / der könig zu Geser /
+12:13 der könig zu Debir / der könig zu Geder /
+12:14 der könig zu Harma / der könig zu Arad /
+12:15 der könig zu Libna / der könig zu Adullam /
+12:16 der könig zu Makeda / der könig zu BethEl /
+12:17 der könig zu Thapuah / der könig zu Hepher /
+12:18 der könig zu Aphek / der könig zu Lasaron /
+12:19 der könig zu Madon / der könig zu Hazor /
+12:20 der könig zu Simron- Meron / der könig zu Achsaph /
+12:21 der könig zu Thaenach / der könig zu Megiddo /
+12:22 der könig zu Kedes / der könig zu Jakneam am Charmel /
+12:23 der könig zu NaphotDor / der könig der Heiden zu Gilgal /
+12:24 der könig zu Tirza / Das sind ein vnd dreissig könige.

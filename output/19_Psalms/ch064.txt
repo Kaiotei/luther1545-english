@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 64
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+64:1 A Psalm of Dauid, to sing before.
+64:2 Hear, God, my voice in my lament; guard my life from the cruel enemy.
+64:3 Hide me from the gathering of the evil, from the crowd of evildoers,
+64:4 who sharpen their tongues like a sword, who aim with their venomous words as with arrows,
+64:5 that they may shoot secretly at the pious; suddenly they shoot at him without any shame.
+64:6 They are bold with their evil schemes, and tell how they will lay snares, and say: Who can see them?
+NOTE: God himself does not see them.
+64:7 They devise knavery and keep it secret; they are crafty and have quick tricks.
+64:8 But God will suddenly shoot them, so that it will hurt them.
+NOTE: That they will feel it.
+64:9 Their own tongue will fell them, so that whoever sees them will mock them.
+64:10 And all humans who see it will say: God has done that; and notice that it is his work.
+64:11 The righteous will rejoice in the LORD and trust in him, and all pious hearts will boast of it.

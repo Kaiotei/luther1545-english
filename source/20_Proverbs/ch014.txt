@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 14
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 DVrch weise Weiber wird das Haus erbawet / Eine Nerrin aber zubrichts mit jrem thun.
+NOTE: Der man mus verderben / der ein vnheuslich Weib hat.
+14:2 Wer den HERRN fürcht / der gehet auff rechter bahn / Wer jn aber veracht / Der weicht aus seinem wege.
+14:3 Narren reden tyrannisch / Aber die Weisen bewaren jren mund.
+14:4 Wo nicht Ochsen sind / Da ist die krippen rein / Aber wo der Ochse schefftig ist / da ist viel einkomens.
+NOTE: Wo man nicht erbeitet / da gewinnet man auch nichts.
+14:5 Ein trewer Zeuge leuget nicht / Aber ein falscher Zeuge redet dürstiglich lügen.
+14:6 Der Spötter suchet Weisheit vnd findet sie nicht / Aber dem Verstendigen ist die Erkentnis leicht.
+NOTE: Lose Leute suchen die weisheit nicht mit ernst / sondern zu jrem nutz / rhum vnd pracht.
+14:7 Gehe von dem Narren / Denn du lernest nichts von jm.
+14:8 Das ist des Klugen weisheit / das er auff seinen weg merckt / Aber das ist der Narren torheit / das es eitel trug mit jnen ist.
+14:9 Die Narren treiben das gespöt mit der sünde / Aber die Fromen haben lust an den Fromen.
+14:10 Wenn das Hertz traurig ist / So hilfft kein eusserliche freude.
+14:11 Das haus der Gottlosen wird vertilget / Aber die hütten der Fromen wird grünen.
+14:12 Es gefellet manchem ein weg wol / Aber endlich bringt er jn zum Tode.
+14:13 Nach dem lachen / kompt trawren / Vnd nach der freude / kompt leid.
+NOTE: Wie man spricht / Truncken freude / nüchtern leid. Kein lieb on leid.
+14:14 Eim losen Menschen wirds gehen / wie er handelt / Aber ein Fromer wird vber jn sein.
+14:15 Ein Alber gleubt alles / Aber ein Witziger merckt auff seinen gang.
+14:16 Ein Weiser fürcht sich / vnd meidet das Arge / Ein Narr aber feret hindurch thürstiglich.
+14:17 Ein Vngedültiger thut nerrisch / Aber ein Bedechtiger hasset es.
+14:18 Die Albern erben narrheit / Aber es ist der Witzigen krone fürsichtiglich handeln.
+14:19 Die Bösen müssen sich bücken fur den Guten / Vnd die Gottlosen in den thoren des Gerechten.
+14:20 Einen Armen hassen auch seine Nehesten / Aber die Reichen haben viel Freunde.
+14:21 Der Sünder veracht seinen Nehesten / Aber wol dem / der sich der Elenden erbarmet.
+14:22 Die mit bösen Rencken vmbgehen / werden feilen / Die aber guts dencken / den wird Trew vnd Güte widerfaren.
+NOTE: Vntrew schlecht jren Herrn.
+14:23 Wo man erbeitet da ist gnug / Wo man aber mit worten vmbgehet / Da ist mangel.
+NOTE: Viel wort / Nichts dar hinder.
+14:24 Den Weisen ist jr reichthum ein krone / Aber die torheit der Narren bleibt torheit.
+14:25 Ein trewer Zeuge errettet das leben / Aber ein falscher Zeuge betreugt.
+14:26 WEr den HERRN fürchtet / der hat ein sichere Festung / Vnd seine Kinder werden auch beschirmet.
+14:27 Die furcht des HERRN ist eine quelle des lebens / Das man meide die stricke des Todes.
+14:28 Wo ein König viel volcks hat / das ist seine Herrligkeit / Wo aber wenig Volcks ist / Das macht einen Herrn blöde.
+14:29 WEr gedültig ist / der ist Weise / Wer aber Vngedültig ist / Der offenbart seine torheit.
+14:30 Ein gütigs Hertz ist des leibs leben / Aber neid ist eiter in beinen.
+14:31 Wer dem Geringen gewalt thut / Der lestert desselben Schepffer / Aber wer sich des Armen erbarmet / der ehret Gott.
+XREF: Jnfr. 17.
+14:32 Der Gottlose bestehet nicht in seinem vnglück / Aber der Gerecht ist auch in seim Tod getrost.
+14:33 Jm hertzen des Verstendigen ruget Weisheit / Vnd wird offenbar vnter den Narren.
+14:34 Gerechtigkeit erhöhet ein Volck / Aber die Sünde ist der Leute verderben.
+14:35 Ein kluger Knecht gefellet dem König wol / Aber eim schendlichen Knecht ist er feind.
+NOTE: Das haushalten zunicht machen.

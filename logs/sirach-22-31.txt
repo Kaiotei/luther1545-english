@@ -1,0 +1,14 @@
+SIRACH 22-31
+2026-12-02. Checker passed: py check.py --book Sirach --range 22-31. The ratio warn on 25:19 was shortened and rechecked clean.
+
+RENDERINGS
+allein = alone: 23:27, 24:7, 24:47.
+gnad in 28:3 = grace.
+HERR = the LORD. Herrn in 23:18 and 25:7 = lords.
+Gemeine = congregation, not church. No Kirche, so no church.
+versünen = be reconciled. Moses, Mosi, Neidhart, Phison, Nilus, Hiericho, Stacte kept.
+Pfaffen in 31:7 note = clerics. Mammon and S. Paulus kept.
+
+FOR REVIEW
+Sirach 26:23 printed "ein ein bestendig." Read once as "a constant mind."
+Sirach 25:19 "lauren" shortened to "lurking" after the ratio warn.

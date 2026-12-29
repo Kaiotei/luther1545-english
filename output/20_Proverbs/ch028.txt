@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 28
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 The godless flees, and no one chases him; but the righteous is confident like a young lion.
+NOTE: One's own conscience is more than a thousand witnesses.
+XREF: Leui. 26.
+28:2 For the sake of the land's sin there are many changes of principalities; but for the sake of the people who are understanding and reasonable, they remain long.
+28:3 A poor man who injures the lowly is like a mildew that ruins the fruit.
+28:4 Those who forsake the law praise the godless, but those who keep it are indignant at them.
+28:5 Evil people do not pay heed to right, but those who ask after the LORD pay heed to everything.
+28:6 Better is a poor man who walks in his piety than a rich man who walks in perverse ways.
+XREF: Sup. 19.
+28:7 Whoever keeps the law is an understanding child, but whoever feeds gluttons disgraces his father.
+28:8 Whoever increases his goods with usury and overcharging gathers them for the use of the poor.
+28:9 Whoever turns away his ear from hearing the law, his prayer is an abomination.
+28:10 Whoever leads the pious astray on an evil way will fall into his own pit, but the pious will inherit good.
+28:11 A rich man thinks himself wise, but a poor man who has understanding sees through him.
+28:12 When the righteous have the upper hand, it goes very finely; but when the godless come up, it turns around among the people.
+XREF: Jnfr. 29.
+28:13 Whoever denies his misdeed will not succeed, but whoever confesses and leaves it will obtain mercy.
+28:14 Well for him who always fears, but whoever is stiff-necked will fall into misfortune.
+28:15 A godless man who rules over a poor people, that is a roaring lion and a greedy bear.
+28:16 When a prince is without understanding, much wrong happens; but whoever hates greed will live long.
+28:17 A human who does wrong at the blood of a soul will not be preserved, even if he went into hell.
+28:18 Whoever walks piously will be saved, but whoever is of perverse ways will fall all at once.
+28:19 Whoever tills his field will have bread enough, but whoever goes after idleness will have poverty enough.
+XREF: Sup. 12.
+28:20 A faithful man will be much blessed, but whoever hastens to become rich will not remain innocent.
+NOTE: See 1. Timot. 6.
+28:21 To regard persons is not good, for he would do evil even for a piece of bread.
+28:22 Whoever hastens to riches and is envious does not know that misfortune will meet him.
+28:23 Whoever rebukes a man will afterward find favor, more than he who flatters.
+28:24 Whoever takes from his father or mother and says it is no sin is the companion of the destroyer.
+XREF: Matth. 15.
+28:25 A proud man stirs up strife, but whoever relies on the LORD will become fat.
+28:26 Whoever relies on his own heart is a fool, but whoever walks with wisdom will escape.
+28:27 Whoever gives to the poor will not lack, but whoever turns away his eyes will be greatly ruined.
+XREF: Deut. 15.; 2. Cor. 9.
+28:28 When the godless come up, the people hide; but when they perish, the righteous become many.

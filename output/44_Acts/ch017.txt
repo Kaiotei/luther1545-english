@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 17
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 But when they had traveled through Amphipolis and Apollonia, they came to Thessalonica, where there was a Jews' school.
+17:2 Now according as Paulus was accustomed, he went in to them, and spoke with them on three Sabbaths out of the Scripture,
+17:3 opened it to them, and set it before them, that Christus had to suffer, and rise from the dead, and that this Jhesus, whom I (he said) announce to you, is the Christ.
+17:4 And some among them fell to him, and joined themselves to Paulus and Silas, also a great multitude of the God-fearing Greeks, and not a few of the foremost women.
+17:5 But the stiff-necked Jews envied, and took to themselves some wicked men of the rabble-people, made a gang, and raised an uproar in the city, and stepped before the house of Jason, and sought to lead them out among the common people.
+17:6 But when they did not find them, they dragged Jason and some brothers before the chiefs of the city, and cried, These who stir the whole circle of the world have also come here,
+17:7 whom Jason lodges. And these all act against the emperor's command, and say another is the king, namely Jhesus.
+17:8 But they stirred the people, and the chiefs of the city, who heard such.
+17:9 And when they had received an answer from Jason and the others, they let them go.
+17:10 But the brothers sent them off at once by night, Paulus and Silas, to Berea. When they came there, they went into the Jews' school.
+NOTE: Berrhoen.
+17:11 For they were the noblest among those at Thessalonica. They received the word quite willingly, and searched daily in the Scripture whether it held thus.
+17:12 So many of them now believed, also not a few of the Greek honorable women and men.
+17:13 But when the Jews from Thessalonica learned that the word of God was announced by Paulus also at Berea, they came, and stirred the people there also.
+17:14 But then the brothers sent Paulus off at once, that he go as far as the sea. But Silas and Timotheus stayed there.
+NOTE: Silas. Timotheus.
+17:15 But those who escorted Paulus led him as far as Athens. And when they received a command to Silas and Timotheus, that they come to him as soon as possible, they went on.
+17:16 But while Paulus waited for them at Athens, his spirit became grim in him, when he saw the city so altogether idolatrous.
+17:17 And he spoke indeed to the Jews and the God-fearing in the school, also on the market every day, to those who found themselves there.
+17:18 But some of the Epicurean and Stoic philosophers quarreled with him. And some said, What will this vagabond say? But some, It looks as if he would announce new gods. That made it, that he had announced to them the Gospel of Jhesu, and of the resurrection.
+NOTE: In the Greek, spermologos means vagabonds, theriac-peddlers, free ones, and the sort of crew that feeds itself here and there in the land with useless chatter.
+17:19 But they took him, and led him up onto the judgment-place, and said, Can we also learn what this new teaching is that you teach?
+17:20 For you bring something new before our ears. So we would gladly know what that is.
+17:21 But the Athenians all, also the strangers and guests, were set on nothing else than to say or to hear something new.
+17:22 But Paulus stood in the midst on the judgment-place, and said, You men of Athens, I see you, that you are all too superstitious in all pieces.
+NOTE: Sermon of St. Paul at Athens.
+17:23 I have gone through here, and have seen your services of God, and found an altar on which was written, To the unknown God. Now I announce to you that same one, to whom you do service of God unknowing.
+17:24 God, who has made the world, and everything that is in it, since he is a LORD of heaven and of the earth, does not dwell in temples made with hands.
+17:25 He is also not tended by humans' hands, as one who needed anyone, since he himself gives everyone life and breath everywhere.
+17:26 And he has made that from one blood all the lineages of humans dwell on the whole earth-floor, and has set a goal, provided beforehand, how long and how far they shall dwell,
+17:27 that they should seek the Lord, whether they might yet feel him and find him. And indeed he is not far from each one among us.
+17:28 For in him we live, and move, and are. As also some poets among you have said, We are of his lineage.
+NOTE: That is, we have come from him, as from the Father, or Creator.
+17:29 Since we then are of a divine lineage, we should not mean that the Godhead is like the golden, silver, stone images, made through human thoughts.
+17:30 And indeed God has overlooked the time of ignorance. But now he commands all humans, at all ends, to do repentance,
+17:31 because he has set a day on which he will judge the circle of the earth-floor with righteousness, through a man in whom he has decided it, and holds the faith before everyone, after he has raised him from the dead.
+17:32 When they heard the resurrection of the dead, some had their mockery of it. But some said, We will hear you further of that.
+17:33 So Paulus went from them.
+17:34 But some men hung on him, and became believing, among whom was Dionysius, one from the council, and a woman named Damaris, and others with them.
+NOTE: Dionysius. Damaris.
+NOTE: Without Law and works, for they were indeed Gentiles.

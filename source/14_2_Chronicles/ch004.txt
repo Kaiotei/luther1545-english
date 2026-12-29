@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 4
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 ER machet auch einen ehernen Altar / zwenzig ellen lang vnd breit / vnd zehen ellen hoch.
+NOTE: Eherner Altar.
+XREF: 3. Reg. 7.
+4:2 VND er macht ein gegossen Meer zehen ellen weit / von eim rand an den andern / rund vmb her / vnd fünff ellen hoch / Vnd ein mas von dreissig ellen mochts vmb her begreiffen.
+NOTE: Gegossen Meer.
+4:3 Vnd Ochsenbilde waren vnter jm vmbher / Vnd es waren zwo rigen Knoten vmb das Meer her (das zehen ellen weit war) die mit angegossen waren.
+4:4 Es stund aber also auff den zwelff ochsen / Das drey gewand waren gegen mitternacht / drey gegen abend / drey gegen mittag / vnd drey gegen morgen / Vnd das Meer oben auff jnen / vnd alle jr hinderstes war inwendig.
+4:5 Seine dicke war einer handbreit / vnd sein rand war wie eins Bechers rand / vnd ein auffgegangene Rose / Vnd es fasset drey tausent Bath.
+XREF: 3. Reg. 7.
+4:6 VND er machet zehen Kessel / Der setzet er fünff zur rechten / vnd fünffe zur lincken / drinnen zu wasschen was zum Brandopffer gehöret / das sie es hin ein stiessen / das Meer aber / das sich die Priester drinnen wusschen.
+4:7 ER machet auch zehen güldene Leuchter / wie sie sein solten / vnd setzt sie in den Tempel / fünffe zur rechten / vnd fünffe zur lincken.
+NOTE: X. Güldene Leuchter.
+4:8 Vnd machet zehen Tische / vnd thet sie in den Tempel / fünffe zur rechten / vnd fünffe zur lincken. Vnd machet hundert güldene Becken.
+4:9 ER machet auch einen Hof fur die Priester / vnd einen grossen Schrancken vnd Thür in die schrancken / vnd vberzog die thür mit Ertz.
+4:10 Vnd setzt das Meer auff der rechten ecken gegen morgen / zum mittage werts.
+4:11 Vnd Huram machet Töpffen / Schauffeln vnd Becken. ALso volendet Huram die erbeit / die er dem könige Salomo thet am hause Gottes /
+4:12 nemlich / die zwo Seulen mit den beuchen vnd kneuffen oben auff beiden Seulen / vnd beide gewunden Reiffe zu bedecken / beide beuche der kneuffe oben auff den seulen /
+4:13 vnd die vier hundert Granatepffel an den beiden gewunden reiffen / zwo rigen granatepffel an jglichem reiffe / zu bedecken beide beuche der kneuffe / so oben auff den seulen waren.
+4:14 Auch machet er die Gestüle vnd die Kessel auff den gestülen /
+4:15 vnd ein Meer vnd zwelff Ochsen drunter.
+4:16 Da zu Töpffen / Schauffeln / Krewel / vnd alle jre Gefess macht Huram Abif dem könige Salomo zum Hause des HERRN aus lauterm Ertz /
+4:17 Jn der gegend des Jordans lies sie der König giessen in dicker erden / zwischen Succoth vnd Zaredatha.
+4:18 Vnd Salomo machet aller dieser Gefess seer viel / das des Ertzs gewicht nicht zu forschen war.
+4:19 VND Salomo macht alles Gerete zum Hause Gottes / nemlich den gülden Altar / Tisch vnd Schawbrot drauff /
+4:20 die Leuchter mit jren Lampen von lauterm gold / das sie brenten fur dem Chor / wie sichs gebürt.
+4:21 Vnd die Blumen an den Lampen / vnd die Schnautzen waren gülden / das war alles völlig gold.
+4:22 Dazu die Messer / Becken / Leffel vnd Nepffe waren lauter gold. Vnd der Eingang vnd seine Thür inwendig zu dem Allerheiligsten / vnd die thür am Hause des Tempels waren gülden.

@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 26
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 As snow in summer and rain in harvest, so honor does not suit the fool.
+NOTE: Honor is goods, riches, and everything from which one has honor.
+26:2 As a bird flies off and a swallow flies away, so an undeserved curse does not strike.
+26:3 For the horse a whip, and for the donkey a bridle, and for the fool a rod on the back.
+26:4 Do not answer the fool according to his folly, that you do not also become like him.
+26:5 But answer the fool according to his folly, that he not think himself wise.
+26:6 Whoever carries out a matter through a foolish messenger is like one lame in the feet, and suffers harm.
+26:7 As dancing suits a cripple, so speaking of wisdom suits the fools.
+NOTE: Fools are not to be clever, and yet they always want to play the clever one.
+26:8 Whoever puts honor on a fool, that is as if one threw a precious stone onto the raven-stone.
+26:9 A proverb in a fool's mouth is like a thorn-branch that pricks in a drunkard's hand.
+NOTE: When a drunkard carries a thornbush in his hand and plays the juggler, he scratches more with it than he gives the roses to smell. So a fool often does more harm than good with the Scripture or a legal ruling.
+26:10 A good master makes a thing right, but whoever hires a bungler, it is ruined for him.
+26:11 As a dog eats his vomit again, so is the fool who practices his folly again.
+XREF: 2. Pet. 2.
+26:12 If you see one who thinks himself wise, there is more hope for a fool than for him.
+26:13 The sluggard says: There is a young lion on the way, and a lion in the streets.
+26:14 A sluggard turns in his bed like the door on its hinge.
+26:15 The sluggard hides his hand in the pot, and it is hard for him to bring it to his mouth.
+XREF: Sup. 19.
+26:16 A sluggard thinks himself wiser than seven who teach good manners.
+NOTE: These are they who teach and judge other people, and yet themselves can do nothing better, nor want to. A vexing folk.
+26:17 Whoever goes ahead and meddles in a stranger's quarrel is like one who pinches the dog by the ears.
+26:18 As one who secretly shoots with missiles and arrows and kills,
+26:19 so does a false human with his neighbor, and says afterward: I was joking.
+NOTE: If his evil plan fails him, then he was joking, and knows finely how to excuse himself. But he would rather it had not failed.
+26:20 When there is no more wood, the fire goes out; and when the slanderer is gone, the quarreling stops.
+26:21 As coals make a glow and wood a fire, so a quarrelsome man stirs up quarreling.
+26:22 The words of the slanderer are like blows, and they go through the heart.
+XREF: Sup. 18.
+26:23 A venomous mouth and an evil heart are like a potsherd overlaid with silver dross.
+26:24 The enemy is known by his speech, although he is false in his heart.
+26:25 When he makes his voice gracious, do not believe him, for there are seven abominations in his heart.
+26:26 Whoever holds hatred secretly to do harm, his wickedness will become manifest before the congregation.
+26:27 Whoever makes a pit will fall into it, and whoever rolls a stone, it will come upon him.
+XREF: Psal. 7.
+26:28 A false tongue hates him who rebukes it, and a hypocrite's mouth works ruin.

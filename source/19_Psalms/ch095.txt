@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 95
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+95:1 KOmpt her zu / Lasst vns dem HERRN frolocken / Vnd jauchzen dem Hort vnsers Heils.
+95:2 Lasset vns mit dancken fur sein Angesichte komen / Vnd mit Psalmen jm jauchzen.
+95:3 DEnn der HERR ist ein grosser Gott / Vnd ein grosser König vber alle Götter.
+95:4 Denn in seiner Hand ist / was die Erde bringet / Vnd die höhe der Berge sind auch sein.
+95:5 Denn sein ist das Meer / vnd er hats gemacht / Vnd seine Hende haben das Trocken bereit.
+NOTE: Das ist die Erde.
+95:6 KOmpt / Lasst vns anbeten vnd knien / Vnd niderfallen fur dem HERRN / der vns gemacht hat.
+95:7 Denn er ist vnser Gott / vnd wir das Volck seiner weide / vnd Schafe seiner Hende.
+95:8 Heute / so jr seine Stimme höret / so verstocket ewer Hertz nicht / Wie zu Meriba geschach / Wie zu Massa in der wüsten.
+XREF: Ebre. 3.
+95:9 Da mich ewer Veter versuchten / Fületen vnd sahen meine Werck.
+XREF: Exo. 17.
+95:10 Das ich vierzig Jar mühe hatte mit diesem Volck / vnd sprach / Es sind Leute / der Hertz jmer den Jrreweg wil / Vnd die meine Wege nicht lernen wöllen.
+95:11 Das ich schwur in meinem zorn / Sie sollen nicht zu meiner Ruge komen.

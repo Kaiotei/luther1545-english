@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Zechariah (Sacharja) 7
+# German short name: Sach
+# Folder: 38_Zechariah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 VND es geschach im vierden jar des Königes Darij / Das des HERRN wort geschach zu SacharJa / im vierden tag des neunden monden / welcher heisst Chisleu /
+7:2 da SarEzer vnd RegemMelech / sampt jren Leuten / sandten gen Bethel zu bitten fur dem HERRN /
+7:3 vnd liessen sagen den Priestern / die da waren vmb das Haus des HERRN Zebaoth / vnd zu den Propheten / Mus ich auch noch weinen im fünfften monden / vnd mich enthalten / wie ich solchs gethan habe / nu etliche jar?
+NOTE: Wie die Nazir / Num. 6
+7:4 VND des HERRN Zebaoth wort geschach zu mir / vnd sprach /
+7:5 Sage allem Volck im Lande / vnd den Priestern / vnd sprich / Da jr fastet vnd leide truget im fünfften vnd siebenden Monden / diese siebenzig jar lang / Habt jr mir so gefastet?
+7:6 Oder da jr asset vnd truncket / Habt jr nicht fur euch selbs gegessen vnd getruncken?
+7:7 Jsts nicht das / welches der HERR predigen lies durch die vorigen Propheten / da Jerusalem bewonet war / vnd hatte die fülle / sampt jren Stedten vmbher / vnd Leute woneten / beide gegen mittage vnd in gründen.
+7:8 VND des HERRN wort geschach zu SacharJa / vnd sprach /
+7:9 so spricht der HERR Zebaoth / Richtet recht / vnd ein jglicher beweise an seinem Bruder / güte vnd barmhertzigkeit.
+7:10 Vnd thut nicht vnrecht den Widwen / Waisen / Frembdlingen vnd Armen / vnd dencke keiner wider seinen Bruder etwas arges in seinem hertzen.
+7:11 Aber sie wolten nicht auffmercken / vnd kereten mir den rücken zu / vnd verstockten jre Ohren / das sie nicht höreten.
+7:12 Vnd stelleten jre Hertzen / wie ein Demand / das sie nicht höreten das Gesetz vnd wort / welche der HERR Zebaoth sandte in seinem Geiste / durch die vorigen Propheten. Daher so grosser zorn vom HERRN Zebaoth komen ist /
+XREF: Exod. 22; Jesa. 1.
+7:13 Vnd ist also ergangen / gleich wie gepredigt ward / vnd sie nicht höreten / So wolte ich auch nicht hören / da sie rieffen / spricht der HERR Zebaoth.
+7:14 Also hab ich sie zurstrewet / vnter alle Heiden / die sie nicht kennen / vnd ist das Land hinder jnen wüste blieben / das niemand drinnen wandelt noch wonet / vnd ist das Edleland zur wüstunge gemacht.

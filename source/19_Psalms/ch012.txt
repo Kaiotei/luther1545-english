@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 12
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 Ein Psalm Dauids / vor zu singen auff acht Seiten.
+12:2 HJlff HERR / die Heligen haben abgenomen / Vnd der Gleubigen ist wenig vnter den Menschen kindern.
+12:3 Einer redet mit dem andern vnnütze ding vnd heucheln / Vnd leren aus vneinigem hertzen.
+12:4 Der HERR wolte ausrotten alle Heuchley / Vnd die Zunge die da stoltz redet.
+12:5 Die da sagen / Vnser Zunge sol vber hand haben / Vns gebürt zu reden / Wer ist vnser Herr?
+12:6 WEil denn die Elenden verstöret werden / vnd die Armen seuffzen / wil ich auff / spricht der HERR / Jch wil eine Hülffe schaffen / das man getrost leren sol.
+12:7 Die Rede des HERRN ist lauter / Wie durchleutert Silber im erdenen tigel / beweret sieben mal.
+12:8 Du HERR woltest sie bewaren / Vnd vns behüten fur diesem Geschlecht ewiglich.
+12:9 Denn es wird allenthalben vol Gottlosen / Wo solche lose Leute vnter den Menschen herrschen.

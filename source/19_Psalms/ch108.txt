@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 108
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+108:1 Ein Psalmlied Dauids.
+108:2 GOtt / Es ist mein rechter ernst / Jch wil singen vnd tichten / meine Ehre auch.
+NOTE: Das ist mein Seitenspiel da ich dich mit ehre.
+108:3 Wol auff Psalter vnd Harffen / Jch wil früe auff sein.
+108:4 Jch wil dir dancken HERR vnter den Völckern / Jch wil dir Lobe singen vnter den Leuten.
+108:5 DEnn deine Gnade reicht so weit der Himel ist / Vnd deine Warheit so weit die Wolcken gehen.
+108:6 Erhebe dich Gott vber den Himel / Vnd deine Ehre vber alle Lande.
+108:7 Auff das deine lieben Freunde erlediget werden / Hilff mit deiner Rechten / vnd erhöre mich.
+108:8 GOtt redet in seinem Heiligthum / des bin ich fro / Vnd wil Sichem teilen / vnd das tal Suchoth abmessen.
+XREF: Psal. 60.
+108:9 Gilead ist mein / Manasse ist auch mein / Vnd Ephraim ist die macht meines Heubts / Juda ist mein Fürst.
+108:10 Moab ist mein Wasschtöpffen / Jch wil meinen schuch vber Edom strecken / Vber die Philister wil ich jauchzen.
+108:11 WER wil mich füren in eine feste Stad? Wer wird mich leiten in Edom?
+108:12 Wirstu es nicht thun Gott / der du vns verstössest / Vnd zeuchst nicht aus Gott mit vnserm Heer?
+108:13 SChaffe vns beystand in der not / Denn menschen Hülffe ist kein nütze.
+108:14 Mit Gott wöllen wir Thatten thun / Er wird vnser Feinde vntertretten.

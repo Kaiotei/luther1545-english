@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — 1 Timothy (1 Timotheus) 2
+# German short name: 1Tim
+# Folder: 54_1_Timothy
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 So I now admonish that before all things one first make request, prayer, intercession, and thanksgiving for all humans,
+2:2 for the kings and for all authority, so that we may lead a quiet and still life in all godliness and honorableness.
+2:3 For such is good, and moreover acceptable before God our Savior,
+2:4 Who wills that all humans be helped and come to the knowledge of the truth.
+2:5 For there is one God and one mediator between God and humans, namely the human Christus Jhesus,
+2:6 Who has given himself for all, as redemption, that such might be preached in its time.
+2:7 For which I am set as a preacher and apostle (I say the truth in Christo, and do not lie), a teacher of the Gentiles in faith and in truth.
+XREF: 2. Tim. 3.
+2:8 So I will now that the men pray in all places, and lift up holy hands without anger and doubt.
+NOTE: That they do not murmur against God nor doubt his grace in the conscience, Phil. 2.
+2:9 In the same way the women, that they adorn themselves in seemly clothing, with modesty and discipline, not with braids or gold or pearls or costly garment,
+2:10 But as is fitting for women who show godliness through good works.
+2:11 Let a woman learn in stillness with all subjection.
+2:12 But I do not permit a woman to teach, nor to be the man's master, but to be still.
+2:13 For Adam is made first, after that Heua.
+2:14 And Adam was not led astray, but the woman was led astray, and has brought in the transgression.
+2:15 But she will be saved through bearing children, if they remain in faith and in love and in sanctification, together with discipline.
+NOTE: One may read remains or remain; it counts the same. For it is spoken of women in common, not of children besides, as some torment themselves here without cause.
+XREF: 1. Pet. 3; 1. Cor. 14; Gen. 1; Gen. 3.

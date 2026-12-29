@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Wisdom (Weisheit) 13
+# German short name: Weish
+# Folder: 68_Wisdom
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 All humans are indeed naturally vain, who know nothing of God, and in the visible goods do not know him who is it, and do not see in the works who the master is,
+13:2 but hold either the fire, or the wind, or the swift air, or the stars, or mighty water, or the lights in heaven, which govern the world, for gods.
+13:3 But if they had pleasure in the beautiful form of those same, and so held them for gods, they should rightly have known how very much better he is who is the LORD over such; for the master of all beauty has created all such.
+13:4 And if they wondered at the might and strength, they should rightly have marked in those same how much mightier he is who has prepared all such.
+NOTE: That is, many kinds of works and virtues of the creature.
+13:5 For by the great beauty and business of those same, their Creator can indeed be recognized, as in an image.
+XREF: Rom. 1.
+13:6 Although over these one is not to complain so highly; for they also can well go astray, when they seek God and would gladly find him.
+13:7 For as they go about with his creation and think after it, they are caught in the looking, because the creatures that one sees are so beautiful.
+13:8 Yet they are not excused thereby.
+13:9 For if they have been able to recognize so much, that they could hold the creature high, why have they not much sooner found the LORD of those same?
+13:10 But these are the unblessed, and of the hope that is rightly to be reckoned among the dead, who call human-made things God: such as gold and silver that is artfully prepared, and the images of the beasts, or useless stones that were made in years long ago.
+13:11 As when a carpenter, who seeks to labor, hews down a tree somewhere, and planes and smooths that same well, and makes something artful and fine out of it, which one uses for necessity in life,
+13:12 but the shavings of such labor he uses to cook food, that he become full.
+13:13 But what remains over of it, which is otherwise no use, as the crooked and knotty wood is, he takes and carves, when he is idle, diligently, and forms it masterfully after his skill, and makes it like a human,
+13:14 or like a despised beast's image, and colors it with red and white paint, red and beautiful, and where there is a spot on it, he paints it over.
+13:15 And he makes it a fine little house, and sets it on the wall, and fastens it firm with iron,
+13:16 so that it not fall; so well he provides for it. For he knows that it cannot help itself; for it is an image, and well needs help.
+XREF: Jsa. 44; Jere. 10.
+13:17 And when he prays for his goods, for his wife, for his children, he is not ashamed to speak with a lifeless thing,
+13:18 and calls on the weak for health, asks the dead for life, entreats the unfit for help, and him who cannot walk for a blessed journey,
+13:19 and for his gain, trade, and business, that it succeed well, he asks him who can do nothing at all.

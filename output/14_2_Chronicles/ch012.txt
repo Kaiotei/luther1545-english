@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 12
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 But when the kingdom of Rehabeam was confirmed and strengthened, he forsook the Law of the LORD, and all Jsrael with him.
+12:2 But in the fifth year of King Rehabeam, Sisak the king in Egypt moved up against Jerusalem (for they had sinned against the LORD),
+12:3 with one thousand two hundred chariots and with sixty thousand horsemen; and the people that came with him out of Egypt, Libia, Suchim, and Moors, were not to be counted.
+12:4 And he won the fortified cities that were in Juda, and came as far as Jerusalem.
+12:5 Then Semaja the prophet came to Rehabeam and to the chiefs of Juda, who had gathered at Jerusalem before Sisak, and said to them: Thus says the LORD: You have forsaken me; therefore I have also forsaken you into Sisak's hand.
+NOTE: Semaja.
+12:6 Then the chiefs in Jsrael humbled themselves with the king and said: The LORD is righteous.
+12:7 But when the LORD saw that they humbled themselves, the word of the LORD came to Semaja and said: They have humbled themselves; therefore I will not destroy them, but I will give them a little deliverance, that my fury may not drip upon Jerusalem through Sisak.
+12:8 Yet they shall be subject to him, that they may become aware what it is to serve me and to serve the kingdoms in the lands.
+12:9 So Sisak the king in Egypt moved up to Jerusalem, and took the treasures in the house of the LORD and the treasures in the house of the king, and took it all away. And he also took the golden shields that Salomo had had made.
+12:10 In their place King Rehabeam had brass shields made, and committed them to the chiefs of the guards who kept watch at the door of the king's house.
+12:11 And as often as the king went into the LORD's house, the guards came and carried them, and brought them back into the guards' chamber.
+12:12 And because he humbled himself, the LORD's wrath turned from him, so that not everything was destroyed; for there was still something good in Juda.
+XREF: 3. Reg. 14.
+12:13 So Rehabeam the king was strengthened at Jerusalem and reigned. Rehabeam was forty-one years old when he became king, and reigned seventeen years at Jerusalem, in the city that the LORD had chosen out of all the tribes of Jsrael to set his name there. His mother was called Naema, an Ammonitin.
+NOTE: Rehabeam king in Juda 17 years.
+12:14 And he acted evilly, and did not direct his heart to seek the LORD.
+12:15 But the history of Rehabeam, both the first and the last, is written in the histories of Semaja the prophet and of Jddo the beholder, and recorded, besides the wars of Rehabeam and Jerobeam all their life long.
+12:16 And Rehabeam fell asleep with his fathers and was buried in the city of Dauid. And his son Abia became king in his place.

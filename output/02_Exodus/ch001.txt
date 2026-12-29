@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 1
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 These are the names of the children of Jsrael who came with Jacob into Egypten; each one came in with his house.
+1:2 Ruben, Simeon, Leui, Juda,
+1:3 Jsaschar, Sebulon, BenJamin,
+1:4 Dan, Naphthali, Gad, Asser.
+1:5 And of all souls that had come out of the loins of Jacob, there were seventy. But Joseph was in Egypten before.
+1:6 Now when Joseph had died, and all his brothers, and all who had lived at that time,
+1:7 the children of Jsrael grew, and begot children, and multiplied, and became very many, so that the land became full of them.
+XREF: Gen. 46.; Act. 7
+1:8 Then a new king arose in Egypten, who knew nothing of Joseph.
+NOTE: in Egypten, is hostile to the children of Jsrael, and thinks to press them down with cunning.
+1:9 And he said to his people, See, the people of the children of Jsrael are many and more than we.
+1:10 Come on, we will damp them down with cunning, so that they do not become so many. For if a war arose, they might also join themselves to our enemies, and fight against us, and go out of the land.
+XREF: Act. 7.
+1:11 And one set forced-labor overseers over them, who were to press them down with heavy services. For one built for Pharao the cities Pithon and Raemses as treasure-houses.
+1:12 But the more they pressed the people down, the more it multiplied and spread out. And they held the children of Jsrael as an abomination.
+1:13 And the Egyptians forced the children of Jsrael into service with unmercifulness,
+1:14 and made their life bitter for them with heavy labor in clay and bricks, and with all kinds of forced work in the field, and with all kinds of labor that they laid upon them with unmercifulness.
+XREF: Psal. 105.; Act. 7. Sap. 18.
+1:15 And the king in Egypten spoke to the Hebrew midwives, of whom the one was called Siphra and the other Pua:
+NOTE: Pharao commands that all the male children of the Hebrews shall be killed.
+1:16 When you help the Hebrew women, and see on the stool that it is a son, then kill him; but if it is a daughter, then let her live.
+1:17 But the midwives feared God, and did not do as the king of Egypten had told them, but let the children live.
+XREF: Sap. 18.
+1:18 Then the king in Egypten called the midwives and said to them, Why do you do this, that you let the children live?
+1:19 The midwives answered Pharao, The Hebrew women are not like the Egyptian, for they are hardy women; before the midwife comes to them, they have given birth.
+1:20 Therefore God did good to the midwives. And the people multiplied and became very many.
+1:21 And because the midwives feared God, he built them houses.
+1:22 Then Pharao commanded all his people and said, All sons that are born, throw into the water, and let all daughters live.

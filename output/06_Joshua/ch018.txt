@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 18
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 And the whole congregation of the children of Jsrael gathered at Silo, and set up the hut of the foundation there; and the land was subjected to them.
+NOTE: Hut of the foundation set up at Silo.
+18:2 And there were still seven tribes of the children of Jsrael to whom they had not divided their inheritance.
+18:3 And Josua said to the children of Jsrael: How long are you so slack that you do not go to take the land that the LORD your God has given you?
+18:4 Procure for yourselves three men from each tribe, that I send them, and they get up and go through the land, and describe it according to their inheritances, and come to me.
+18:5 Divide the land into seven parts. Juda shall remain on its border from midday, and the house of Joseph shall remain on its border from midnight.
+18:6 But you, describe the land of the seven parts and bring them to me here; then I will cast the lot for you before the LORD our God.
+18:7 For the Levites have no part among you, but the priesthood of the LORD is their inheritance. But Gad and Ruben and the half tribe of Manasse have taken their part beyond the Jordan toward the morning, which Mose the servant of the LORD has given them.
+XREF: Num. 3.; Deut. 18.
+18:8 Then the men got up to go; and Josua commanded them, as they would go to describe the land, and said: Go and walk through the land and describe it, and come back to me, that I cast the lot for you here before the LORD at Silo.
+18:9 So the men went and passed through the land and described it in a letter, by cities, in seven parts, and came to Josua into the camp at Silo.
+18:10 Then Josua cast the lot over them at Silo before the LORD, and divided out the land there among the children of Jsrael, to each one his part.
+18:11 And the lot of the tribe of the children of BenJamin fell according to their families, and the border of their lot went out between the children of Juda and the children of Joseph.
+NOTE: Inheritance of the children of BenJamin.
+18:12 And their border was at the corner toward midnight from the Jordan on, and goes up along the side of Jeriho on the midnight side, and comes onto the mountains toward the evening side, and goes out at the wilderness of BethAauen,
+18:13 and goes from there to Lus, along the side of Lus toward the midday side, that is Bethel, and comes down to AtarothAdar at the mountain that lies on the midday side of lower BethHoron.
+18:14 After that it inclines and bends around to the corner of the evening toward midday, from the mountain that lies before BethHoron on the midday side, and ends at KiriathBaal, that is KiriathJearim, the city of the children of Juda. That is the corner toward evening.
+18:15 But the corner toward midday is from KiriathJearim on, and goes out toward evening, and comes out to the water-well Nephthoah,
+18:16 and goes down at the end of the mountain that lies before the valley of the son of Hinnam, which lies in the valley Raphaim toward midnight, and goes down through the valley Hinnam, along the side of the Jebusites at midday, and comes down to the well Rogel,
+18:17 and draws itself from the midnight side, and comes out to EnSemes, and comes out to the heaps that lie up toward Adumim, and comes down to the stone Bohen of the son of Ruben,
+18:18 and goes along the side beside the plain that lies toward midnight, and comes down onto the plain,
+18:19 and goes along the side of BethHagla, which lies toward midnight, and its end is at the tongue of the Salt Sea, toward midnight, at the place of the Jordan toward midday. That is the midday border.
+18:20 But the corner toward the morning the Jordan shall end. That is the inheritance of the children of BenJamin in their borders round about, among their families.
+18:21 But the cities of the tribe of the children of BenJamin among their families are these: Jeriho, BethHagla, EmekKeziz,
+18:22 BethAraba, Zemaraim, BethEl,
+18:23 Auim, Hapara, Ophra,
+18:24 CapharAmonai, Aphni, Gaba. These are twelve cities and their villages.
+18:25 Gibeon, Rama, Beeroth,
+18:26 Mizpe, Caphira, Moza,
+18:27 Rekem, Jerpeel, Thareala,
+18:28 Zela, Eleph, and the Jebusites, that is Jerusalem, Gibeath, Kiriath: fourteen cities and their villages. That is the inheritance of the children of BenJamin in their families.

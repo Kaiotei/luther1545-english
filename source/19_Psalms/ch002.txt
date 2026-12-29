@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 2
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 WArumb toben die Heiden / Vnd die Leute reden so vergeblich.
+XREF: Act. 4.
+2:2 Die Könige im Lande lehnen sich auff / vnd die Herrn ratschlagen mit einander / Wider den HERRN vnd seinen Gesalbeten.
+2:3 Lasset vns zureissen jre Bande / Vnd von vns werffen jre Seile.
+2:4 Aber der im Himel wonet lachet jr / Vnd der HERR spottet jr.
+2:5 Er wird einest mit jnen reden in seinem zorn / Vnd mit seinem grim wird er sie schrecken.
+2:6 Aber ich habe meinen König eingesetzt / Auff meinen heiligen berg Zion.
+2:7 Jch wil von einer solchen Weise predigen / Das der HERR zu mir gesagt hat / Du bist mein Son / Heute hab ich dich gezeuget.
+NOTE: Von einer newen weise / Das ist die newe Lere des Euangelij von Christo Gottes Son.
+XREF: Act. 13.; Ebre. 1.; Ebre. 5.
+2:8 Heissche von mir / So wil ich dir die Heiden zum Erbe geben / Vnd der Welt ende zum Eigenthum.
+2:9 Du solt sie mit einem eisern Scepter zuschlahen / Wie Töpffen soltu sie zeschmeissen.
+2:10 So lasst euch nu weisen jr Könige / Vnd lasst euch züchtigen jr Richter auff Erden.
+2:11 Dienet dem HERRN mit furcht / Vnd frewet euch mit zittern.
+NOTE: Seid gehorsam vnterthenig.
+2:12 Küsset den Son / Das er nicht zürne / vnd jr vmbkomet auffm wege / Denn sein zorn wird bald anbrennen / Aber wol allen die auff Jn trawen.
+NOTE: Oder also / Huldet dem Sone.
+NOTE: Das ist / in ewr weise vnd wesen.

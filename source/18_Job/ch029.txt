@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 29
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 VND Hiob hub abermal an seine Sprüche / vnd sprach /
+29:2 O das ich were wie in den vorigen monden / in den tagen da mich Gott behütet.
+29:3 Da seine Leuchte vber meinem heubt schein / vnd ich bey seinem Liecht im finsternis gieng.
+29:4 Wie ich war zur zeit meiner Jugent / da Gottes geheimnis vber meiner Hütten war.
+29:5 Da der Allmechtige noch mit mir war / vnd meine Kinder vmb mich her.
+29:6 Da ich meine trit wusch in butter / vnd die fels mir ölebeche gossen.
+NOTE: Das ist / Da ich alles vbrig genug hatte / alles fett vnd vol auff.
+29:7 Da ich ausgieng zum thor in der Stad / vnd mir lies meinen Stuel auff der gassen bereiten.
+29:8 Da mich die Jungen sahen / vnd sich versteckten / Vnd die Alten fur mir auffstunden.
+29:9 Da die Obersten auffhöreten zu reden / vnd legeten jre hand auff jren mund.
+29:10 Da die stimme der Fürsten sich verkroch / vnd jre zunge an jrem gumen klebte.
+29:11 Denn welchs ohre mich hörete / der preiset mich selig / vnd welchs auge mich sahe / der rhümet mich.
+29:12 DEnn ich errettet den Armen der da schrey / vnd den Waisen der keinen Helffer hatte.
+29:13 Der segen des der verderben solte / kam vber mich / Vnd ich erfrewet das hertz der Widwen.
+29:14 Gerechtigkeit war mein Kleid / das ich anzog wie einen rock / vnd mein Recht war mein fürstlicher Hut.
+29:15 Jch war des Blinden auge / vnd des Lamen füsse.
+29:16 Jch war ein Vater der armen / vnd welche sache ich nicht wuste / die erforschet ich.
+29:17 Jch zubrach die backenzeen des Vngerechten / vnd reis den Raub aus seinen zeenen.
+29:18 Jch gedacht / Jch wil in meinem nest ersterben / vnd meiner tage viel machen / wie sand.
+29:19 Meine Saat gieng auff am wasser / vnd der taw bleib vber meiner Erndte.
+29:20 Meine herrligkeit ernewete sich jmer an mir / vnd mein Bogen besserte sich in meiner hand.
+NOTE: Das ist / Meine macht nam jmer zu.
+29:21 MAN höret mir zu / vnd schwiegen vnd warteten auff meinen rat.
+29:22 Nach meinen worten redet niemand mehr / vnd meine Rede trouff sie.
+29:23 Sie warteten auff mich / wie auff den Regen / Vnd sperreten jren mund auff / als nach dem Abendregen.
+29:24 Wenn ich mit jnen lachete / wurden sie nicht zu küne darauff / vnd das liecht meins angesichts machte mich nicht geringer.
+NOTE: Freundlich / frölich mit jnen war / würden sie darumb nicht küne mich zu verachten Id est, Familia ritas mea non peperit apud eo mei contemptum
+29:25 Wenn ich zu jrem Geschefft wolt komen / so must ich oben ansitzen / Vnd wonet wie ein König vnter Kriegsknechten / da ich tröstet die leide trugen.

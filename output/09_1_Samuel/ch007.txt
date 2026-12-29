@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 7
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 So the people of KiriathJearim came and fetched up the ark of the LORD, and brought it into the house of AbiNadab at Gibea; and they hallowed his son Eleasar, that he might keep the ark of the LORD.
+NOTE: The ark of God at Kiriath Jearim, etc.
+7:2 And from the day on when the ark of the LORD stayed at KiriathJearim, the time dragged on so long that it became twenty years, and the whole house of Jsrael wept before the LORD.
+NOTE: That is, they mourned and lamented their sorrow over the Philistines to the LORD.
+7:3 But Samuel said to the whole house of Jsrael: If you turn to the LORD with your whole heart, then put away from you the foreign gods and Astharoth, and direct your heart to the LORD and serve him alone; then he will rescue you out of the hand of the Philistines.
+7:4 Then the children of Jsrael put away from themselves Baalim and Astharoth, and served the LORD alone.
+7:5 But Samuel said: Gather all Jsrael to Mizpa, that I may pray for you to the LORD.
+7:6 And they came together at Mizpa, and drew water and poured it out before the LORD, and fasted that same day, and said there: We have sinned against the LORD. So Samuel judged the children of Jsrael at Mizpa.
+7:7 But when the Philistines heard that the children of Jsrael had come together at Mizpa, the princes of the Philistines went up against Jsrael. When the children of Jsrael heard that, they were afraid of the Philistines,
+7:8 and said to Samuel: Do not leave off crying out for us to the LORD our God, that he may help us out of the hand of the Philistines.
+7:9 Samuel took a milk-lamb and offered a whole burnt offering to the LORD, and cried out to the LORD for Jsrael; and the LORD heard him.
+NOTE: That is, one that is still at the milk.
+XREF: Eccl. 48.
+7:10 And while Samuel offered the burnt offering, the Philistines came near to fight against Jsrael. But the LORD let a great thunder thunder over the Philistines that same day, and terrified them, so that they were struck before Jsrael.
+7:11 Then the men of Jsrael went out from Mizpa and chased the Philistines and struck them as far as below BethCar.
+7:12 Then Samuel took a stone and set it between Mizpa and Sen, and called it EbenEzer, and said: Up to here the LORD has helped us.
+7:13 So the Philistines were subdued, and came no more into the border of Jsrael; and the hand of the LORD was against the Philistines as long as Samuel lived.
+7:14 So the cities that the Philistines had taken from them came back to Jsrael, from Ekron on as far as Gath, together with their borders; these Jsrael rescued from the hand of the Philistines. For Jsrael had peace with the Amorites.
+XREF: Sup. 4.
+7:15 But Samuel judged Jsrael all his life long.
+7:16 And he went around yearly to BethEl and Gilgal and Mizpa. And when he had judged Jsrael at all these places,
+7:17 he came back to Ramath; for there was his house, and he judged Jsrael there. And he built an altar to the LORD there.

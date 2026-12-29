@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 5
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 DJS ist das Buch von des Menschen geschlecht / Da Gott den Menschen schuff / machet er jn nach dem gleichnis Gottes /
+NOTE: Linea Christi.
+5:2 Vnd schuff sie ein Menlin vnd Frewlin / vnd segenet sie / vnd hies jren namen Mensch / zur zeit da sie geschaffen wurden.
+5:3 VND Adam war hundert vnd dreissig jar alt / vnd zeuget einen Son / der seinem Bild ehnlich war / vnd hies jn Seth.
+5:4 Vnd lebet darnach acht hundert jar / vnd zeuget Söne vnd Töchtere /
+5:5 Das sein gantzes Alter ward neunhundert vnd dreissig jar / Vnd starb.
+NOTE: Adam hat gelebet 930. jar.
+XREF: Luc. 3.; 1. Par. 1.
+5:6 SEth war hundert vnd funff jar alt / vnd zeuget Enos.
+5:7 Vnd lebet darnach acht hundert vnd sieben jar / vnd zeuget Söne vnd Töchtere /
+5:8 Das sein gantzes Alter ward neunhundert vnd zwelff jar / Vnd starb.
+NOTE: Seth 912.
+5:9 ENos war neunzig jar alt / vnd zeuget Kenan.
+5:10 Vnd lebet darnach acht hundert vnd funffzehen jar / vnd zeuget Söne vnd Töchtere /
+5:11 Das sein gantzes Alter ward neun hundert vnd funff jar / Vnd starb.
+NOTE: Enos 905.
+5:12 KEnan war siebenzig jar alt / vnd zeuget Mahalaleel.
+5:13 Vnd lebet darnach acht hundert vnd vierzig jar / vnd zeuget Söne vnd Töchtere /
+5:14 Das sein gantzes Alter ward / neunhundert vnd zehen jar / Vnd starb.
+NOTE: Kenan 910.
+5:15 MAhalaleel war funff vnd sechzig jar alt / vnd zeuget Jared.
+5:16 Vnd lebet darnach acht hundert vnd dreissig jar / vnd zeuget Söne vnd Töchtere /
+5:17 Das sein gantzes Alter ward / acht hundert funff vnd neunzig jar / Vnd starb.
+NOTE: Maha. 895.
+5:18 JAred war hundert vnd zwey vnd sechzig jar alt / vnd zeuget Henoch.
+5:19 Vnd lebet darnach acht hundert jar / vnd zeuget Söne vnd Töchtere /
+5:20 Das sein gantzes Alter ward / neunhundert zwey vnd sechzig jar / Vnd starb.
+NOTE: Jared 962.
+5:21 HEnoch war funff vnd sechzig jar alt / vnd zeuget Methusalah.
+5:22 Vnd nach dem er Methusalah gezeuget hatte / bleib er in eim göttlichen Leben drey hundert jar / vnd zeuget Söne vnd Töchtere /
+NOTE: Das ist / Er wird mit Gottes wort fur andern vleissig vmbgangen / vnd ein Prophet gewest sein / der allenthalben den leuten Gottes furcht gepredigt / vnd die straffe (so die Sindflut hernach thet) verkündigt / vnd viel drüber gelidden vnd gethan hat.
+5:23 Das sein gantzes Alter ward / drey hundert funff vnd sechzig jar.
+5:24 Vnd die weil er ein göttlich Leben führet / nam jn Gott hin weg / vnd ward nicht mehr gesehen.
+NOTE: Henoch nam Gott hinweg da er 365. jar alt war.
+XREF: Ebre. 11.
+5:25 MEthusalah war hundert sieben vnd achzig jar alt / vnd zeuget Lamech.
+5:26 Vnd lebet darnach sieben hundert zwey vnd achzig jar / vnd zeuget Söne vnd Töchtere /
+5:27 Das sein gantzes Alter ward / neunhundert neun vnd sechzig jar / Vnd starb.
+NOTE: Methu. 969.
+5:28 LAmech war hundert zwey vnd achzig jar alt / vnd zeuget einen Son /
+5:29 vnd hies jn Noah / vnd sprach / Der wird vns trösten in vnser mühe vnd erbeit auff Erden / die der HERR verflucht hat.
+5:30 Darnach lebet er funffhundert funff vnd neunzig jar / vnd zeuget Söne vnd Töchtere /
+5:31 Das sein gantzes Alter ward / sieben hundert sieben vnd siebenzig jar / Vnd starb.
+NOTE: Lamech 777.
+5:32 NOah war funff hundert jar alt / vnd zeuget Sem / Ham vnd Japheth.

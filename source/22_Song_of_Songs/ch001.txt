@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 1
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Das hohe lied Salomo.
+1:2 ER küsse mich mit dem Kusse seines Mundes / Denn deine Brüste sind lieblicher denn Wein.
+1:3 Das man deine gute Salbe rieche / Dein Name ist ein ausgeschütte Salbe / Darumb lieben dich die Megde.
+1:4 ZEuch mich dir nach / so lauffen wir / Der König füret mich in seine Kamer / Wir frewen vns / vnd sind frölich vber dir / Wir gedencken an deine Brüste mehr / denn an den Wein / Die Fromen lieben dich.
+1:5 JCh bin schwartz / Aber gar lieblich / jr töchter Jerusalem / Wie die hütten Kedar / wie die teppiche Salomo.
+1:6 Sehet mich nicht an / Das ich so schwartz bin / denn die Sonne hat mich so verbrand. Meiner mutter Kinder zürnen mit mir / Man hat mich zur Hüterin der Weinberge gesetzt / Aber meinen Weinberg den ich hatte / habe ich nicht behütet.
+1:7 SAge mir an du / den meine Seele liebet / Wo du weidest / wo du rugest im mittage? Das ich nicht hin vnd her gehen müsse / bey den Herden deiner Gesellen.
+1:8 KEnnestu dich nicht / du schöneste vnter den Weibern / So gehe hin aus auff die fusstapffen der Schafe / vnd weide deine Böcke bey den Hirten heusern.
+1:9 JCH gleiche dich / meine Freundin / meinem reisigen Zeuge an den wagen Pharao.
+1:10 Deine Backen stehen lieblich in den Spangen / vnd dein Hals in den Keten.
+1:11 Wir wöllen dir güldene Spangen machen mit silbern Pöcklin.
+1:12 DA der König sich her wandte / gab mein Narde seinen ruch.
+1:13 Mein Freund ist mir ein büschel Myrrhen / das zwisschen meinen Brüsten hanget.
+1:14 Mein Freund ist mir ein drauben Copher / in den Weingarten zu Engeddi.
+1:15 SJhe / meine Freundin / du bist schöne / schöne bistu / Deine augen sind wie Tauben augen.
+1:16 Sihe mein Freund / du bist schön vnd lieblich / Vnser Bette grünet /
+1:17 vnser Heuser balcken sind Cedern / vnser latten sind Cipressen.

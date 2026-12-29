@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 47
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+47:1 After that, in the time of Dauid, Nathan prophesied.
+XREF: 2. Reg. 12.
+47:2 And Dauid was elected among the children of Jsrael, as the fat on the offering was dedicated to God.
+47:3 He went about with lions as if he jested with little goats, and with bears as with lambs.
+47:4 In his youth he struck the giant dead, and took away the shame from his people.
+47:5 He lifted up his hand, and threw with the sling, and struck the proud Goliath down.
+47:6 For he called on the LORD, the highest, who strengthened his hand, so that he slew the strong warrior, and exalted the horn of his people.
+47:7 He let him be praised as worth ten thousand men, and honored him with a divine blessing, so that he got the royal crown.
+47:8 He struck the enemies on every side, and wiped out the Philistines, his adversaries, and broke their horn, as it is still broken this day.
+XREF: 1. Reg. 17; 1. Reg. 18.
+47:9 For each work he thanked the Holy One, the Highest, with a beautiful song.
+47:10 He sang with a whole heart, and loved him who had made him.
+47:11 He established singers by the altar, and let them sing his sweet songs.
+47:12 And he ordered the feast-days to be kept gloriously, and that one should celebrate the year-feasts beautifully through the whole year, with praising the name of the LORD, and with singing in the morning in the sanctuary.
+47:13 The LORD forgave him his sin, and exalted his horn forever, and made a covenant with him, that the kingdom and the royal seat in Jsrael should remain on him.
+47:14 After him his clever son Salomo became king, for whom the father had made good rest, so that he ruled in peace.
+47:15 For God has made everything round about still, so that he built a house to his name, and set up a sanctuary that should remain on and on.
+47:16 O how well you learned in your youth, and were full of understanding, like a water that covers the land.
+47:17 And you have filled everything with sayings and teachings, and your name was called far into the islands. And for the sake of your peace you were held dear and worthy.
+47:18 All lands wondered at your songs, sayings, parables, and exposition,
+47:19 and praised the LORD, who is called the God of Jsrael.
+47:20 You brought so much gold to hand as tin, and so much silver as lead.
+XREF: 3. Reg. 4.
+47:21 Your heart hung itself on the women, and you let them befool you, and hung a shame-spot on your honor,
+47:22 and made it so that your children had to be rejected, and the wrath went over your descendants, for punishment of your folly,
+47:23 when the kingdom was divided, and in Ephraim an idolatrous kingdom arose.
+47:24 But the LORD did not turn from his mercy, and did not change his promised work, and did not entirely wipe out the descendants of his elect, and did not put away the seed of his beloved,
+47:25 but still kept something over the people of Jacob, and a root of Dauid.
+XREF: 3. Reg. 11.
+47:26 And Salomo fell asleep with his fathers,
+47:27 and left behind him of his seed Roboam, an unwise man, to rule the people,
+47:28 who had no understanding, who made the people fall away with his own mind.
+47:29 Besides, Jerobeam the son of Nebat, who brought Jsrael to idolatry, and led Ephraim into sin,
+47:30 and their sins became very many, so that they were at last driven out of their land,
+47:31 for they invented all kinds of idolatry, until the vengeance came over them.
+XREF: 3. Reg. 11.

@@ -1,0 +1,74 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 33
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+33:1 DAS sind die Reisen der kinder Jsrael / die aus Egyptenland gezogen sind nach jrem Heer / durch Mose vnd Aaron.
+NOTE: Die Reisen aus Egypten ins gelobt Land.
+33:2 Vnd Mose beschrieb jren Auszug / wie sie zogen / nach dem befelh des HERRN / vnd sind nemlich dis die Reisen jres zugs.
+33:3 Sie zogen aus von Raemses am funffzehenden tag des ersten monden / des andern tages der Ostern / durch eine hohe Hand / das alle Egypter sahen /
+33:4 Vnd begruben eben die Erstegeburt die der HERR vnter jnen geschlagen hatte / Denn der HERR hatte auch an jren Göttern gerichte geübt.
+XREF: Nu. 20.; Nu. 21.; Exod. 12.
+33:5 ALS sie von Raemses auszogen / lagerten sie sich in Suchoth.
+33:6 Vnd zogen aus von Suchoth / vnd lagerten sich in Etham / welchs ligt an dem ende der wüsten.
+33:7 Von Etham zogen sie aus / vnd blieben im grund Hahiroth / welchs ligt gegen Baal Zephon / vnd lagerten sich gegen Migdol.
+33:8 Von Hahiroth zogen sie aus / vnd giengen mitten durchs Meer in die wüsten / vnd reiseten drey Tagreise in der wüsten Etham / vnd lagerten sich in Marah.
+33:9 Von Marah zogen sie aus vnd kamen gen Elim / Darin waren zwelff Wasserbrunnen / vnd siebenzig Palmen / vnd lagerten sich daselbs.
+XREF: Exod. 13.; Exod. 14.; Exod. 15.
+33:10 VOn Elim zogen sie aus vnd lagerten sich an das Schilffmeer.
+33:11 Von dem Schilffmeer zogen sie aus vnd lagerten sich in der wüsten Sin.
+33:12 Von der wüsten Sin zogen sie aus / vnd lagerten sich in Daphka.
+33:13 Von Daphka zogen sie aus / vnd lagerten sich in Alus.
+33:14 Von Alus zogen sie aus / vnd lagerten sich in Raphidim / Daselbs hatte das volck kein Wasser zu trincken.
+33:15 Von Raphidim zogen sie aus / vnd lagerten sich in der wüsten Sinai.
+XREF: Exod. 16.; Exod. 17.
+33:16 VOn Sinai zogen sie aus / vnd lagerten sich in die Lustgreber.
+33:17 Von den Lustgrebern zogen sie aus / vnd lagerten sich in Hazeroth.
+33:18 Von Hazeroth zogen sie aus / vnd lagerten sich in Rithma.
+33:19 Von Rithma zogen sie aus / vnd lagerten sich in Rimon Parez.
+33:20 Von Rimon Parez zogen sie aus / vnd lagerten sich in Libna.
+33:21 Von Libna zogen sie aus / vnd lagerten sich in Rissa.
+33:22 Von Rissa zogen sie aus / vnd lagerten sich in Kehelatha.
+33:23 Von Kehelatha zogen sie aus / vnd lagerten sich im gebirge Sapher.
+33:24 Vom gebirge Sapher zogen sie aus / vnd lagerten sich in Harada.
+33:25 Von Harada zogen sie aus / vnd lagerten sich in Makeheloth.
+XREF: Exod. 19.; Num. 10.; Num. 11.; Num. 12.
+33:26 VOn Makeheloth zogen sie aus / vnd lagerten sich in Tahath.
+33:27 Von Tahath zogen sie aus / vnd lagerten sich in Tharah.
+33:28 Von Tharah zogen sie aus / vnd lagerten sich in Mithka.
+33:29 Von Mithka zogen sie aus / vnd lagerten sich in Hasmona.
+33:30 Von Hasmona zogen sie aus / vnd lagerten sich in Moseroth.
+33:31 Von Moseroth zogen sie aus / vnd lagerten sich in BneJaekon.
+33:32 Von BneJaekon zogen sie aus / vnd lagerten sich in Horgidgad.
+33:33 Von Horgidgad zogen sie aus / vnd lagerten sich in Jathbatha.
+33:34 Von Jathbatha zogen sie aus / vnd lagerten sich in Abrona.
+33:35 Von Abrona zogen sie aus / vnd lagerten sich in Ezeongaber.
+33:36 Von Ezeongaber zogen aus vnd lagerten sich in der wüsten Zin / das ist Kades.
+XREF: Deut. 10.; Num. 20.
+33:37 VOn Kades zogen sie aus / vnd lagerten sich an dem berge Hor / an der grentze des lands Edom.
+33:38 Da gieng der Priester Aaron auff den berg Hor / nach dem befelh des HERRN / vnd starb daselbs im vierzigsten jar des auszugs der kinder Jsrael aus Egyptenland im ersten tag des fünfften monden /
+33:39 Da er hundert vnd drey vnd zwenzig jar alt war.
+NOTE: Aarons alter 123. jar.
+33:40 Vnd Arad der könig der Cananiter / der da wonet gegen Mittag des lands Canaan / hörete das die kinder Jsrael kamen.
+XREF: Num. 20.; Num. 21.
+33:41 VNd von dem berge Hor zogen sie aus / vnd lagerten sich in Zalmona.
+33:42 Von Zalmona zogen sie aus / vnd lagerten sich in Phunon.
+33:43 Von Phunon zogen sie aus / vnd lagerten sich in Oboth.
+33:44 Von Oboth zogen sie aus / vnd lagerten sich in Jgim / am gebirge Abarim in der Moabiter grentze.
+33:45 Von Jgim zogen sie aus / vnd lagerten sich in DibonGad.
+33:46 Von DibonGad zogen sie aus / vnd lagerten sich in AlmonDiblathaim.
+33:47 Von AlmonDiblathaim zogen sie aus / vnd lagerten sich in dem gebirge Abarim gegen Nebo.
+33:48 Von dem gebirge Abarim zogen sie aus / vnd lagerten sich in das gefilde der Moabiter an dem Jordan gegen Jeriho.
+33:49 Sie lagerten sich aber von Beth Jesimoth / bis an die breite Sittim des gefildes der Moabiter.
+XREF: Num. 21.; Num. 25.
+33:50 VND der HERR redet mit Mose in dem gefilde der Moabiter an dem Jordan gegen Jeriho / vnd sprach /
+33:51 Rede mit den kindern Jsrael / vnd sprich zu jnen. Wenn jr vber den Jordan gegangen seid in das land Canaan /
+33:52 So solt jr alle Einwoner vertreiben fur ewrem angesicht / vnd alle jre Seulen vnd alle jre gegossene Bilder vmbbringen / vnd alle jre Höhe vertilgen /
+33:53 Das jr also das Land einnemet vnd drinnen wonet / Denn euch hab ich das Land gegeben / das jrs einnemet.
+33:54 Vnd solt das Land austeilen durchs los vnter ewre Geschlechte / Denen der viel ist / solt jr deste mehr zuteilen / vnd denen der wenig ist / solt jr deste weniger zuteilen / Wie das Los einem jglichen daselbs felt / so sol ers haben / nach den stemmen jrer Veter.
+XREF: Deut. 7.; Num. 26.; Josu. 14.
+33:55 WErdet jr aber die Einwoner des Lands nicht vertreiben fur ewrem angesicht / So werden euch die / so jr vberbleiben lasst / zu dornen werden in ewren augen / vnd zu stachel in ewrn seiten / vnd werden euch drengen auff dem Lande / da jr innen wonet.
+33:56 So wirds denn gehen / das ich euch gleich thun werde / was ich gedacht jnen zu thun.

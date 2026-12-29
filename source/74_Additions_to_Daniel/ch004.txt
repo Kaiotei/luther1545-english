@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Additions to Daniel (xDaniel) 4
+# German short name: xDan
+# Folder: 74_Additions_to_Daniel
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:27 DA fiengen diese Drey mit einander an zu singen / Preiseten vnd lobeten Gott in dem Ofen / vnd sprachen.
+4:28 GElobet seistu HERR / der Gott vnser Veter / Vnd müssest gepreiset vnd hoch gerhümet werden ewiglich.
+4:29 GElobet seiy dein herrlicher vnd heiliger Name / Vnd müsse gepreiset vnd hoch gerhümet werden ewiglich.
+4:30 GElobt seiestu in deinem heiligen / herrlichen Tempel / Vnd müssest gepreiset vnd hoch gerhümet werden ewiglich.
+4:31 GElobet seiestu der du sitzest auff dem Cherubim / vnd sihest in die Tieffe / Vnd müssest gepreiset vnd hoch gerhümet werden ewiglich.
+4:32 GElobet seiestu auff deinem herrlichen königlichem Stuel / Vnd müssest gepreiset vnd hoch gerhümet werden ewiglich.
+4:33 GElobet seistu in der Festen des Himels / Vnd müssest gepreiset vnd hoch gerhümet werden ewiglich.
+4:34 ES loben den HERRN alle seine Werck / Vnd müssen jn preisen vnd rhümen ewiglich.
+4:35 JR Himel lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:36 LObet den HERRN jr Engel des HERRN / Preiset vnd rhümet jn ewiglich.
+4:37 ALle Wasser droben am Himel lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:38 ALle Heerscharen des HERRN / lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:39 SOnn vnd Mond lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:40 ALle Sternen am Himel lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:41 REgen vnd Thaw lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:42 ALle Winde lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:43 FEwr vnd Hitze lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:44 SChlossen vnd Hagel lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:45 TAg vnd Nacht lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:46 LJecht vnd Finsternis lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:47 EJs vnd Frost lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:48 REiffen vnd Schnee lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:49 BLitz vnd Wolcken lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:50 DJe Erde lobe den HERRN / Preiset vnd rhümet jn ewiglich.
+4:51 BErge vnd Hügel lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:52 ALles was aus der Erden wechst lobe den HERRN / Preise vnd rhüme jn ewiglich.
+4:53 JR Brunnen lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:54 MEer vnd Wasserströme lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:55 WAlfische vnd alles was sich reget im Wasser lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:56 ALle Vögel vnter dem Himel lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:57 ALle wilde Thier vnd Vieh lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:58 JR Menschenkinder lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:59 JSrael lobe den HERRN / Preise vnd rhüme jn ewiglich.
+4:60 JR Priester des HERRN lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:61 JR Knechte des HERRN lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:62 JR Geister vnd Seelen der Gerechten lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:63 JR Heiligen / so elend vnd betrübt sind / lobet den HERRN / Preiset vnd rhümet jn ewiglich.
+4:64 ANania / Azaria vnd Misael lobet den HERRN / Preiset vnd rhümet jn ewiglich. DEnn er hat vns erlöset aus der Hellen / Vnd hat vns geholffen von dem Tode. VND hat vns errettet aus dem glüenden Ofen / Vnd hat vns mitten im Fewr erhalten.
+4:65 DAncket dem HERRN / denn er ist Freundlich / Vnd seine Güte wehret ewiglich.
+4:66 ALle die den HERRN fürchten / lobet den Gott aller Götter / Preiset jn vnd rhümet / das seine Güte ewiglich wehret.

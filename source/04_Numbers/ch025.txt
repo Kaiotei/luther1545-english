@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 25
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 VND Jsrael wonet in Sittim / Vnd das Volck hub an zu huren mit der Moabiter töchter /
+25:2 welche luden das volck zum Opffer jrer Götter / Vnd das volck ass vnd betet jre Götter an /
+25:3 vnd Jsrael hengete sich an den BaalPeor. Da ergrimmet des HERRN zorn vber Jsrael /
+25:4 vnd sprach zu Mose / Nim alle Obersten des Volcks / vnd henge sie dem HERRN an die Sonne / auff das der grimmige zorn des HERRN von Jsrael gewand werde.
+25:5 VND Mose sprach zu den Richtern Jsrael / Erwürge ein jglicher seine Leute / die sich an den BaalPeor gehenget haben.
+25:6 VND sihe / ein Man aus den kindern Jsrael kam / vnd bracht vnter seine Brüder eine Midianitin / vnd lies Mose zusehen / vnd die gantze Gemeine der kinder Jsrael / die da weineten fur der Thür der Hütten des Stiffts.
+25:7 Da das sahe Pinehas der son Eleasar des sons Aaron des Priesters stund er auff aus der Gemeine / vnd nam einen Spies in seine hand /
+NOTE: Pinehas.
+25:8 vnd gieng dem Jsraelischen man nach hin ein in den Hurenwinckeln / vnd durch stach sie beide den Jsraelischen man / vnd das Weib durch jren bauch / Da höret die Plage auff von den kindern Jsrael.
+25:9 Vnd es wurden getödtet in der Plage vier vnd zwenzig tausent.
+XREF: Psal. 106.; 1. Cor. 10.
+25:10 VND der HERR redet mit Mose / vnd sprach /
+25:11 Pinehas der son Eleasar / des sons Aaron des Priesters hat meinen grim von den kindern Jsrael gewendet / durch seinen Eiuer vmb mich / das nicht ich in meinem Einer die kinder Jsrael vertilgete.
+25:12 Darumb sage / Sihe / Jch gebe jm meinen Bund des friedes /
+25:13 vnd er sol haben vnd sein Same nach jm den Bund eins ewigen Priesterthums / darumb / da er fur seinen Gott geeiuert / vnd die kinder Jsrael versünet hat
+25:14 DEr Jsraelische man aber der erschlagen ward mit der Midianitin hies Simri / der son Salu / ein Fürst im hause des vaters der Simeoniter.
+NOTE: SIMRI. CASBI.
+25:15 Das Midianitisch weib / das auch erschlagen ward / hies Casbi / eine tochter Zur / der ein Fürst war eines Geschlechts vnter den Midianitern.
+XREF: Num. 31.
+25:16 VND der HERR redet mit Mose / vnd sprach /
+25:17 Thut den Midianitern schaden / vnd schlahet sie /
+25:18 Denn sie haben euch schaden gethan mit jrem List / den sie euch gestellet haben durch den Peor / vnd durch jre schwester Casbi / die tochter des Fürsten der Midianiter / die erschlagen ist am tage der Plage vmb des Peors willen /

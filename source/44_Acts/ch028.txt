@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 28
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 VND da wir auskamen / erfuren wir / das die Jnsulen Melite hies.
+28:2 Die Leutlin aber erzeigeten vns nicht geringe freundschafft / Zündeten ein fewr an / vnd namen vns alle auff / vmb des Regens / der vber vns komen war / vnd vmb der kelte willen.
+28:3 DA aber Paulus einen hauffen Reiser zusamen raffelt / vnd legt es auffs fewr / kam ein Otter von der hitze / vnd fuhr Paulo an seine Hand.
+28:4 Da aber die Leutlin sahen / das Thier an seiner Hand hangen / sprachen sie vnternander / Dieser Mensch mus ein Mörder sein / welchen die rache nicht leben lesset / ob er gleich dem Meer entgangen ist.
+28:5 Er aber schlenckert das Thier ins fewr / vnd jm widerfur nichts vbels.
+28:6 Sie aber warteten / wenn er schwellen würde oder tod nider fallen. Da sie aber lange warteten / vnd sahen / das jm nichts vngehewres widerfur / verwandten sie sich / vnd sprachen / Er were ein Gott.
+28:7 AN denselbigen örtern aber hatte der Oberste in der Jnsulen / mit namen Publius / ein Furwerck / der nam vns auff / vnd herberget vns drey tage freundlich.
+NOTE: Publius.
+28:8 Es geschach aber / das der vater Publij am Fieber vnd an der Rhure lag. Zu dem gieng Paulus hin ein vnd betet / vnd leget die hand auff jn / vnd machet jn gesund.
+28:9 Da das geschach / kamen auch die andern in der Jnsulen erzu / die Kranckheit hatten / vnd liessen sich gesund machen /
+28:10 Vnd sie theten vns grosse Ehre / Vnd da wir auszogen / luden sie auff / was vns not war.
+28:11 NAch dreien monden aber schifften wir aus in einem Schiffe von Alexandria / welchs in der Jnsulen gewintert hatte / vnd hatte ein Panir der Zwilling.
+NOTE: Die nu ein Gestirn am Himel heissen / wurden bey den Heiden gehalten fur Götter die den Schiffleuten gnedig weren / vnd heissen Castor vnd Pollux.
+28:12 Vnd da wir gen Syracusa kamen / blieben wir drey tage da.
+28:13 Vnd da wir vmbschiffeten / kamen wir gen Region / vnd nach einem tage / da der Sudwind sich erhub / kamen wir des andern tages gen Puteolen /
+28:14 Da funden wir Brüdere / vnd wurden von jnen gebeten / das wir sieben tage da blieben. Vnd also kamen wir gen Rom.
+28:15 Vnd von dannen / da die Brüder von vns höreten / giengen sie aus vns entgegen / bis gen Appifer vnd Tretabern. Da die Paulus sahe / dancket er Gott / vnd gewan eine zuuersicht.
+28:16 Da wir aber gen Rom kamen / vberantwortet der Vnterheubtman die Gefangenen dem öbersten Heubtman. Aber Paulo ward erleubet zu bleiben / wo er wolt mit einem Kriegsknechte / der sein hütet.
+28:17 ES geschach aber nach dreien tagen / das Paulus zusamen rieff die Fürnemesten der Jüden. Da dieselbigen zusamen kamen / sprach er zu jnen / Jr menner / lieben Brüder / Jch hab nichts gethan wider vnser Volck / noch wider veterliche Sitten / Vnd bin doch gefangen aus Jerusalem vbergeben in der Römer hende /
+28:18 Welche / da sie mich verhöret hatten / wolten sie mich los geben / die weil keine vrsach des Todes an mir war.
+28:19 Da aber die Jüden dawider redeten / ward ich genötiget / mich auff den Keiser zu beruffen / nicht als hette ich mein Volck etwas zuuerklagen.
+28:20 Vmb der vrsache willen / habe ich euch gebeten / das ich euch sehen vnd ansprechen möchte. Denn vmb der Hoffnung willen Jsraelis bin ich mit dieser Ketten vmbgeben.
+28:21 SJe aber sprachen zu jm / Wir haben weder schrifft empfangen aus Judea deinet halben / noch kein Bruder ist komen / der von dir etwas arges verkündiget oder gesaget habe.
+28:22 Doch wollen wir von dir hören / was du heltest / Denn von dieser Secten ist vns kund / Das jr wird an allen enden widersprochen.
+28:23 Vnd da sie jm einen tag bestimpten / kamen viel zu jm in die Herberge / welchen er ausleget vnd bezeuget das reich Gottes / vnd prediget jnen von Jhesu / aus dem gesetze Mosi / vnd aus den Propheten / von früe morgen an bis an den abend.
+28:24 Vnd etliche fielen zu dem / das er saget / Etliche aber gleubten nicht.
+28:25 DA sie aber vnternander mishellig waren / giengen sie weg / als Paulus ein wort redet / Das wol der heilige Geist gesaget hat durch den Propheten Jsaiam zu vnsern Vetern /
+28:26 vnd gesprochen / Gehe hin zu diesem Volck / vnd sprich / Mit den Ohren werdet jrs hören / vnd nicht verstehen / vnd mit Augen werdet jrs sehen / vnd nicht erkennen.
+28:27 Denn das Hertz dieses Volcks ist verstocket / vnd sie hören schwerlich mit Ohren / vnd schlummern mit jren Augen / auff das sie nicht der mal eines sehen mit den Augen vnd hören mit den ohren / vnd verstendig werden im hertzen / vnd sich bekeren / das ich jnen hülffe.
+28:28 So sey es euch kund gethan / Das den Heiden gesand ist dis heil Gottes / Vnd sie werdens hören.
+28:29 Vnd da er solchs redet / giengen die Jüden hin / vnd hatten viel Fragens vnter jnen selbs.
+28:30 PAulus aber bleib zwey jar in seinem eigen Gedinge / vnd nam auff alle die zu jm einkamen /
+28:31 prediget das reich Gottes / vnd lerete von dem HErrn Jhesu / mit aller Freidigkeit vnuerbotten. - Ende der Apostel Geschichte.
+XREF: Jesa. 6.

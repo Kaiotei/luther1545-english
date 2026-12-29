@@ -1,0 +1,88 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 27
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 DEs morgens aber hielten alle Hohepriester vnd die Eltesten des volcks einen Rat vber Jhesum / Das sie jn tödten.
+27:2 Vnd bunden jn / füreten jn hin / vnd vberantworten jn dem Landpfleger Pontio Pilato.
+NOTE: IIII. Christus fur Pilatum gefüret.
+XREF: Mar. 15; Luc. 23; Joh. 18.
+27:3 DA das sahe Judas / der jn verrhaten hatte / das er verdampt war zum tode / Gerewet es jn / vnd bracht erwider die dreissig Silberling den Hohenpriestern vnd den Eltesten /
+27:4 vnd sprach / Jch habe vbel gethan / das ich vnschüldig Blut verrhaten habe.
+27:5 Sie sprachen / Was gehet vns das an? Da sihe du zu. Vnd er warff die Silberlinge in den Tempel / Hub sich dauon / gieng hin vnd erhenget sich selbs.
+27:6 ABer die Hohenpriester namen die Silberlinge / vnd sprachen / Es taug nicht das wir sie in Gottes kasten legen / Denn es ist Blutgeld.
+27:7 Sie hielten aber einen Rat / vnd keufften einen Töpffers acker darumb / zum begrebnis der Pilger /
+27:8 Da her ist der selbige Acker genennet der Blutacker / bis auff den heutigen tag.
+27:9 Da ist erfüllet / das gesagt ist durch den Propheten Jeremias / da er spricht / Sie haben genommen dreissig Silberlinge / da mit bezalet ward der verkauffte / welchen sie kaufften von den kindern Jsrael /
+27:10 Vnd haben sie gegeben vmb einen Töpffers acker / Als mir der HERR befolhen hat.
+XREF: Zach. 11.
+27:11 JHEsus aber stund fur dem Landpfleger / Vnd der Landpfleger fragete jn / vnd sprach / Bistu der Jüden König? Jhesus aber sprach zu jm / Du sagests.
+27:12 Vnd da er verklagt ward von den Hohenpriestern vnd Eltesten / antwortet er nichts.
+27:13 Da sprach Pilatus zu jm / Hörestu nicht / wie hart sie dich verklagen?
+27:14 Vnd er antwortet jm nicht auff ein wort / Also / das sie auch der Landpfleger seer vewunderte.
+XREF: Mar. 15; Luc. 23; Joh. 18.
+27:15 AVff das Feste aber hatte der Landpfleger gewonet / dem Volck einen Gefangen los zu geben / welche sie wolten /
+27:16 Er hatte aber zu der zeit einen Gefangen / einen sonderlichen fur andern / der hies Barrabas.
+NOTE: Mattheus wil sagen / Das Pilatus den ergsten Mörder habe wöllen furschlagen / Da mit die Jüden nicht fur jn bitten kündten. Aber sie hetten ehe den Teufel selbs los gebeten / ehe sie Gottes Son hetten los lassen sein. Sic et hodie agitur et semper.
+27:17 Vnd da sie versamlet waren / sprach Pilatus zu jnen / Welchen wolt jr / das ich euch los gebe / Barrabam / oder Jhesum / von dem gesagt wird / Er sey Christus?
+NOTE: Pilatus redet hönisch zu den Jüden / vnd spricht / Jr sagt / dieser sey Christus / das ist / König (wie jrs nennet) Jch sehe aber das er ein arm / vnschüldiger Mensch ist. Sic et Mar. 15
+27:18 Denn er wuste wol / das sie jn aus neid vberantwortet hatten.
+27:19 VND da er auff dem Richtstuel sass / schickte sein Weib zu jm / vnd lies jm sagen / Habe du nichts zuschaffen mit diesem Gerechten / Jch habe heute viel erlitten im trawm / von seinet wegen.
+27:20 ABer die Hohenpriester vnd Eltesten vberredeten das volck / Das sie vmb Barrabas bitten solten / vnd Jhesum vmbbrechten.
+27:21 Da antwortet nu der Landpfleger / vnd sprach zu jnen / Welchen wolt jr vnter diesen zweien / den ich euch sol los geben? Sie sprachen / Barrabam.
+27:22 Pilatus sprach zu jnen / Was sol ich denn machen mit Jhesu / von dem gesagt wird / Er sey Christus? Sie sprachen alles / Las jn creutzigen.
+NOTE: Johannes deutet diese wort also. Sol ich ewren König creutzigen?
+27:23 Der Landpfleger sagete / Was hat er denn vbels gethan? Sie schrien aber noch mehr / vnd sprachen / Las jn creutzigen.
+27:24 DA aber Pilatus sahe / das er nichts schaffet / sondern das viel ein grösser Getümel ward / nam er Wasser / vnd wusche die Hend fur dem Volck / vnd sprach / Jch bin vnschüldig an dem blut dieses Gerechten / sehet jr zu.
+27:25 Da antwortet das gantze Volck / vnd sprach / Sein Blut kome vber vns vnd vber vnser Kinder.
+27:26 Da gab er jnen Barrabam los / Aber Jhesum lies er geisseln / vnd vberantwortet jn / das er gecreutzigt würde.
+27:27 DA namen die Kriegsknecht des Landpflegers Jhesum zu sich in das Richthaus / vnd samleten vber jn die gantze Schar.
+27:28 Vnd zogen jn aus / vnd legten jm einen Purpur mantel an /
+27:29 vnd flochten eine dörnen Krone / vnd satzten sie auff sein Heubt / vnd ein Rhor in seine rechte hand / Vnd beugeten die Knie fur jm / vnd spotteten jn / vnd sprachen / Gegrüsset seiestu Jüden König.
+27:30 Vnd speieten jn an / vnd namen das Rhor / vnd schlugen da mit sein Heubt.
+XREF: Mar. 15; Joh. 19.
+27:31 VND da sie jn verspottet hatten / zogen sie jm den Mantel aus vnd zogen jm seine Kleider an / Vnd füreten jn hin / das sie in creutzigten.
+27:32 VND in dem sie hin aus giengen / funden sie einen Menschen von Kyrene / mit namen Simon / den zwungen sie / das er jm sein Creutz trug.
+27:33 Vnd da sie an die Stet kamen / mit namen Golgatha / das ist verdeudschet / Scheddelstet /
+NOTE: V. Leiden Christi am Creutz.
+NOTE: Heisst / da man die Vbeltheter richtet als der Galge / Rabenstein etc. Darumb das viel Todtenköpffe da ligen.
+27:34 gaben sie im Essig zu trincken mit Gallen vermischet / Vnd da ers schmecket wolt er nicht trincken.
+27:35 DA sie jn aber gecreutziget hatten / teileten sie seine Kleider / vnd worffen das Los darumb / Auff das erfüllet würde / das gesagt ist durch den Propheten / Sie haben meine Kleider vnter sich geteilet / Vnd vber mein Gewand haben sie das Los geworffen.
+27:36 Vnd sie sassen alda / vnd hüteten sein.
+27:37 Vnd oben zu seinen Heubten hefften sie die vrsach seines todes / beschrieben / nemlich / Dis ist Jhesus der Jüden König.
+27:38 Vnd da wurden zween Mörder mit jm gecreutziget / Einer zur Rechten / vnd einer zur Lincken.
+XREF: Psal. 22.
+27:39 DJe aber fur vber giengen / lesterten jn / vnd schüttelten jre Köpffe /
+27:40 vnd sprachen / Der du den tempel Gottes zubrichest / vnd bawest jn in dreien tagen / Hilff dir selber / Bistu Gottes son / so steig erab vom creutz.
+27:41 Desgleichen auch die Hohenpriester spotteten sein / sampt den Schrifftgelerten / vnd Eltesten / vnd sprachen /
+27:42 Andern hat er geholffen / vnd kan jm selber nicht helffen / Jst er der könig Israel / So steige er nu vom creutz / so wöllen wir jm gleuben.
+27:43 Er hat Gott vertrawet / der erlöse jn nu / lüstets jn / Denn er hat gesagt / Jch bin Gottes Son.
+27:44 Desgleichen schmeheten jn auch die Mörder / die mit jm gecreutziget waren.
+27:45 VNd von der sechsten stunde an / ward ein Finsternis vber das gantze Land bis zu der neunden stunde.
+27:46 Vnd vmb die neunde stunde schrey Jhesus laut / vnd sprach / Eli / Eli / lama Asabthani? Das ist / Mein Gott / mein Gott / Warumb hastu mich verlassen?
+27:47 Etliche aber die da stunden / da sie das höreten / sprachen sie / Der rüffet dem Elias.
+27:48 Vnd bald lieff einer vnter jnen / nam einen Schwam / vnd füllet jn mit Essig / vnd steckt jn auff ein Rhor / vnd trencket jn.
+27:49 Die andern aber sprachen / Halt / las sehen / Ob Elias kome vnd jm helffe.
+27:50 Aber Jhesus schrey abermal laut / vnd verschied.
+XREF: Psal. 22.
+27:51 VND sihe da / Der Furhang im Tempel zureis in zwey stück / von oben an / bis vnten aus.
+NOTE: Hie wendet sichs / vnd wird gar ein new wesen etc. Iuxta illud, Et erit requies eius gloria.
+27:52 Vnd die Erde erbebete / Vnd die Felsen zurissen / Vnd die Greber theten sich auff / vnd stunden auff viel Leibe der Heiligen die da schlieffen /
+27:53 vnd giengen aus den grebern / nach seiner Aufferstehung / vnd kamen in die heilige Stad vnd erschienen vielen.
+27:54 ABer der Heubtmann / vnd die bey jm waren vnd bewareten Jhesum / da sie sahen das Erdbeben / vnd was da geschach / erschracken sie seer / vnd sprachen / Warlich dieser ist Gottes son gewesen.
+27:55 Vnd es waren viel Weiber da / die von ferns zusahen / die da Jhesu waren nachgefolget aus Galilea / vnd hatten jm gedienet /
+27:56 Vnter welchen war Maria Magdalena / vnd Maria die mutter Jacobi vnd Joses / vnd die mutter der kinder Zebedei.
+27:57 AM abend aber / kam ein reicher man von Arimathia / der hies Joseph / welcher auch ein Jünger Jhesu war /
+NOTE: VI. Christus begraben.
+27:58 Der gieng zu Pilato / vnd bat jn vmb den leib Jhesu. Da befalh Pilatus / man solt jm jn geben.
+27:59 Vnd Joseph nam den Leib / vnd wickelet jn in ein rein Linwand /
+27:60 vnd legete jn in sein eigen new Grab / welches er hatte lassen in einen Fels hawen / vnd weltzet einen grossen stein fur die thür des Grabes / vnd gieng dauon.
+27:61 Es war aber alda Maria Magdalena / vnd die ander Maria / die satzten sich gegen das Grab.
+27:62 DEs andern tages / der da folget nach dem Rustage / Kamen die Hohenpriester vnd Phariseer semptlich zu Pilato /
+27:63 vnd sprachen / Herr / wir haben gedacht / das dieser Verfürer sprach / da er noch lebet / Jch wil nach dreien tagen aufferstehen.
+27:64 Darumb befilhe / das man das Grab verware / bis an den dritten tag / Auff das nicht seine Jünger komen / vnd stelen jn / vnd sagen zum Volck / er ist aufferstanden von den Todten / Vnd werde der letzte betrug erger denn der erste.
+27:65 Pilatus sprach zu jnen / Da habt jr die Hüter / gehet hin / vnd verwaret / wie jr wisset.
+27:66 Sie giengen hin / vnd verwareten das grab mit Hütern / vnd versiegelten den Stein.

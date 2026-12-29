@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 4
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 LJebes Kind / Las den Armen nicht not leiden / Vnd sey nicht hart gegen dem Dürfftigen.
+4:2 Verachte den Hungerigen nicht / vnd betrübe den Dürfftigen nicht in seiner armut.
+4:3 Einem betrübten Hertzen mache nicht mehr leides / Vnd verzeug die gabe dem Dürfftigen nicht.
+4:4 Die bitte des Elenden schlahe nicht ab / Vnd wende dein angesichte nicht von dem Armen.
+4:5 Wende deine augen nicht von dem Dürfftigen / Auff das er nicht vber dich klage /
+4:6 Denn der jn gemacht hat / erhöret sein Gebet / wenn er mit trawrigem hertzen vber dich klaget.
+XREF: Tobie 4.
+4:7 SEy nicht zenckisch fur Gericht / vnd halte den Richter in ehren.
+4:8 Höre den Armen gerne / vnd antworte jm freundlich vnd sanfft.
+4:9 Errette den / dem gewalt geschicht / von dem / der jm vnrecht thut / Vnd sey vnerschrocken / wenn du vrteilen solt.
+4:10 Halt dich gegen die Waisen wie ein Vater / vnd gegen jre Mutter wie ein Hausherr /
+4:11 So wirstu sein / wie ein Son des allerhöhesten / vnd er wird dich lieber haben / denn dich deine Mutter hat.
+4:12 Dje weisheit erhöhet jre kinder / vnd nimpt die auff / die sie suchen.
+4:13 Wer sie lieb hat / der hat das Leben lieb / Vnd wer sie vleissig suchet / wird grosse Freude haben.
+4:14 Wer fest an jr helt / der wird grosse Ehre erlangen / Vnd was er furnimpt / da wird der HERR glücke zu geben.
+4:15 Wer Gottes wort ehret / der thut den rechten Gottesdienst / Vnd wer es lieb hat / den hat der HERR auch lieb.
+4:16 Wer der Weisheit gehorchet / der kan ander Leute leren / Vnd wer sich zu jr helt / der wird sicher wonen.
+4:17 Wer on falsch ist / der wird sie erlangen / Vnd seine Nachkomen werden gedeien.
+4:18 Vnd ob sie zum ersten sich anders gegen jm stellet /
+4:19 vnd macht jm angst vnd bange / vnd prüfet jn mit jrer Ruten / vnd versucht jn mit jrer Züchtigung / bis sie befindet / das er on falsch sey /
+4:20 So wird sie denn wider zu jm komen auff dem rechten wege / vnd jn erfrewen /
+4:21 vnd wird jm offenbaren jr geheimnis.
+4:22 Wo er aber falsch befunden wird / wird sie jn verlassen das er verderben mus.
+4:23 LJebes Kind / Brauch der zeit / vnd hüte dich fur vnrechter Sache /
+4:24 Vnd scheme dich nicht fur deine Seele das Recht zu bekennen.
+NOTE: Man sol dem Gerechten beystehen vnd kein fahr da fur schewen.
+4:25 Denn man kan sich so schemen / das man sünde dran thut / Vnd kan sich auch also schemen / das man gnade vnd ehre dauon hat.
+4:26 Las dich keine Person bewegen dir zum schaden / noch erschrecken dir zum verderben /
+4:27 Sondern bekenne das Recht frey /
+4:28 wenn man den Leuten helffen sol /
+4:29 Denn durch bekentnis wird die Warheit vnd das Recht offenbar.
+4:30 REde nicht wider die Warheit / sondern las den hohn vber dich gehen / wo du in der sachen gefeilet hast /
+NOTE: Das thun die nicht / so in jrem jrthum oder vnrecht vberwunden vmb schande willen nicht weichen wöllen / Sondern narren jmer fort / vnd dienet jmer ein Narr dem andern.
+4:31 Scheme dich nicht zubekennen / wo du gefeilet hast / vnd strebe nicht wider den strom.
+4:32 DJene einem Narren in seiner Sache nicht / vnd sihe seine gewalt nicht an /
+4:33 Sondern verteidige die Warheit bis in tod / So wird Gott der HERR fur dich streiten.
+4:34 SEy nicht wie die / so sich mit hohen worten erbieten / Vnd thun doch gar nichts dazu.
+NOTE: Zum ersten wöllen sie dem Recht beystehen / mit leib etc. Aber hernach sinds gute wort etc.
+4:35 SEy nicht ein Lew in deinem Hause / Vnd nicht ein Wüterich gegen dein Gesinde.
+4:36 DEine Hand sol nicht auffgethan sein / jmer zu nemen / Vnd zugeschlossen nimer zu geben.
+NOTE: Das sind die kargen Hausherrn / die jr Gesinde vbertreiben / vnd wenig essen vnd Lohn geben.

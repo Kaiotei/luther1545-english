@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 15
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 A gentle answer stills wrath, but a harsh word stirs up fury.
+NOTE: A good word finds a good place.
+15:2 The tongue of the wise makes teaching lovely; the mouth of fools spews out mere folly.
+15:3 The eyes of the LORD look in all places, on both the evil and the pious.
+15:4 A wholesome tongue is a tree of life, but a lying one causes heartache.
+15:5 The fool blasphemes the discipline of his father, but whoever accepts rebuke will become prudent.
+15:6 In the house of the righteous are goods enough, but in the income of the godless is ruin.
+15:7 The mouth of the wise scatters good counsel, but the heart of fools is not so.
+15:8 The sacrifice of the godless is an abomination to the LORD, but the prayer of the pious is acceptable to him.
+15:9 The way of the godless is an abomination to the LORD, but whoever chases after righteousness is loved.
+15:10 That is an evil discipline, to leave the way; and whoever hates rebuke must die.
+15:11 Hell and destruction are before the LORD; how much more the hearts of humans?
+15:12 The mocker does not love him who rebukes him, and does not go to the wise.
+NOTE: They will not let themselves be told.
+15:13 A joyful heart makes a joyful face, but when the heart is grieved, the courage also falls.
+XREF: Jnfr. 17.
+15:14 A prudent heart deals thoughtfully, but the bold fools govern foolishly.
+15:15 A troubled man never has a good day, but a good courage is a daily feast.
+15:16 Better is a little with the fear of the LORD than a great treasure in which there is unrest.
+XREF: Jnfr. 16.; Jnfr. 17.
+15:17 Better is a dish of herbs with love than a fattened ox with hatred.
+15:18 An angry man stirs up quarrels, but a patient man stills strife.
+15:19 The way of the sluggard is thorny, but the way of the pious is well paved.
+15:20 A wise son gladdens the father, and a foolish human is his mother's shame.
+XREF: Sup. 10.; Jnfr. 17.;19.
+15:21 To the fool folly is a joy, but an understanding man remains on the right way.
+15:22 Plans come to nothing where there is no counsel, but where there are many counselors, they stand.
+15:23 It is a joy to a man when one answers him rightly, and a word in its time is very lovely.
+15:24 The way of life goes upward, to make prudent, so that one avoids hell below.
+15:25 The LORD will break down the house of the proud, and establish the border of the widow.
+15:26 The plans of the evil are an abomination to the LORD, but the pure speak comfortingly.
+NOTE: Or: The speeches of the friendly are pure.
+15:27 The greedy man destroys his own house, but whoever hates gifts will live.
+15:28 The heart of the righteous composes what is to be answered, but the mouth of the godless foams out evil.
+15:29 The LORD is far from the godless, but he hears the prayer of the righteous.
+15:30 A friendly look gladdens the heart; a good report makes the bones fat.
+15:31 The ear that hears the rebuke of life will dwell among the wise.
+15:32 Whoever does not let himself be disciplined brings himself to nothing, but whoever hears rebuke becomes prudent.
+NOTE: That is, he comes to the gallows.
+15:33 The fear of the LORD is discipline toward wisdom, and before one comes to honor, one must first suffer.
+XREF: 1. Pet. 1.

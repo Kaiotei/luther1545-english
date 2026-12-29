@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 98
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+98:1 A Psalm. Sing to the LORD a new song, for he does wonders. He conquers with his right hand and with his holy arm.
+98:2 The LORD lets his salvation be proclaimed; before the peoples he lets his righteousness be revealed.
+98:3 He remembers his grace and truth to the house of Jsrael; all the world's ends see the salvation of our God.
+98:4 Shout for joy to the LORD, all the world; sing, boast, and praise.
+98:5 Praise the LORD with harps, with harps and psalms,
+98:6 with trumpets and trombones; shout for joy before the LORD, the King.
+98:7 Let the sea roar and what is in it, the earth and those who dwell on it.
+98:8 Let the water-streams exult, and let all the mountains be joyful
+98:9 before the LORD, for he comes to judge the earth; he will judge the earth with righteousness, and the peoples with right.

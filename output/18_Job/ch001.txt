@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 1
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 There was a man in the land of Vz whose name was Hiob. He was plain and upright, God-fearing, and shunned evil.
+NOTE: Hiob is Iobab, king of Edom, Gen. 36, namely near Arabia Felix, in Arabia Petraea, because the Sabeans fall upon him.
+1:2 And he begot seven sons and three daughters,
+1:3 and of his livestock there were seven thousand sheep, three thousand camels, five hundred yoke of cattle, and five hundred she-donkeys, and very many household servants. And he was more glorious than all who dwelt toward the morning.
+NOTE: Not that he was so rich and mighty, but for the sake of his wisdom, understanding, and godliness he was held more glorious than others.
+1:4 And his sons went and held feasts, each one in his house on his day, and sent and invited their three sisters to eat and to drink with them.
+1:5 And when a day of feasting was over, Hiob sent and sanctified them, and got up early in the morning and offered burnt offerings according to the number of them all. For Hiob thought: My sons might have sinned and blessed God in their heart. So Hiob did every day.
+1:6 But it happened on a day, when the children of God came and stepped before the LORD, that Satan also came among them.
+1:7 But the LORD said to Satan: Where do you come from? Satan answered the LORD and said: I have gone through the land round about.
+1:8 The LORD said to Satan: Have you not paid heed to my servant Hiob? For there is none like him in the land, plain and upright, God-fearing, and shunning evil.
+XREF: 1. Pet. 5.
+1:9 Satan answered the LORD and said: Do you think that Hiob fears God for nothing?
+1:10 Have you not guarded him, his house, and all that he has round about? You have blessed the work of his hands, and his goods have spread out in the land.
+1:11 But stretch out your hand and touch all that he has; what will you bet, he will bless you to your face?
+NOTE: That is, curse and blaspheme.
+1:12 The LORD said to Satan: See, all that he has be in your hand; but on himself alone do not lay your hand. Then Satan went out from the LORD.
+1:13 But on the day when his sons and daughters were eating and drinking wine in the house of their brother, the firstborn,
+1:14 a messenger came to Hiob and said: The cattle were plowing, and the she-donkeys were going beside them at pasture.
+1:15 Then those from Rich-Arabia fell in and took them, and struck the servants with the edge of the sword; and I alone have escaped to tell you.
+1:16 While he was still speaking, another came and said: The fire of God fell from heaven and burned sheep and servants and consumed them; and I alone have escaped to tell you.
+1:17 While he was still speaking, one came and said: The Chaldeans made three bands and fell upon the camels and took them, and struck the servants with the edge of the sword; and I alone have escaped to tell you.
+1:18 While he was still speaking, one came and said: Your sons and daughters were eating and drinking in the house of their brother, the firstborn,
+1:19 and see, a great wind came from the wilderness and struck the four corners of the house and threw it on the young people, so that they died; and I alone have escaped to tell you.
+1:20 Then Hiob stood up and tore his clothing, and tore the hair of his head, and fell on the earth and worshiped,
+1:21 and said: I came naked from my mother's womb; naked I will go back there. The LORD has given, the LORD has taken; the name of the LORD be praised.
+1:22 In all this Hiob did not sin, and did nothing foolish against God.
+NOTE: See Eccle. 5.; 1. Tim. 6.

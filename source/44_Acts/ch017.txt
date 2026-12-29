@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 17
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 DA sie aber durch Amphipolin vnd Appollonian reiseten / kamen sie gen Thessalonich / da war eine Jüdenschule.
+17:2 Nach dem nu Paulus gewonet war / gieng er zu jnen hin ein / vnd redet mit jnen auff drey Sabbathen aus der Schrifft /
+17:3 thet sie jnen auff / vnd legets jnen fur / Das Christus muste leiden vnd aufferstehen von den Todten / vnd / Das dieser Jhesus / den ich (sprach er) euch verkündige / ist der Christ.
+17:4 Vnd etliche vnter jnen fielen jm zu / vnd geselleten sich zu Paulo vnd Sila / Auch der gottfürchtigen Griechen eine grosse menge / da zu der furnemesten Weiber nicht wenig.
+17:5 ABer die halstarrigen Jüden neideten / vnd namen zu sich etliche boshafftige Menner Pöbeluolcks / machten eine Rotte / vnd richteten eine Auffrhur in der Stad an / vnd traten fur das haus Jasonis / vnd suchten sie zu füren vnter das gemeine Volck.
+17:6 Da sie aber sie nicht funden / schleiffeten sie den Jason vnd etliche Brüder fur die Obersten der Stad / vnd schrien / Diese / die den gantzen Weltkreis erregen / sind auch her komen /
+17:7 die herberget Jason. Vnd diese alle handeln wider des Keisers gebot / sagen / ein ander sey der König / nemlich Jhesus.
+17:8 Sie bewegeten aber das Volck / vnd die Obersten der stad / die solches höreten.
+17:9 Vnd da sie verantwortung von Jason vnd den andern empfangen hatten / liessen sie sie los.
+17:10 DJe Brüder aber fertigeten sie also balde ab bey der nacht Paulum vnd Silan / gen Berrhoen. Da sie dar kamen / giengen sie in die Jüdenschule /
+NOTE: Berrhoen.
+17:11 Denn sie waren / die edlesten vnter denen zu Thessalonich / Die namen das wort auff gantz williglich / vnd forscheten teglich in der Schrifft / Ob sichs also hielte.
+17:12 So gleubten nu viel aus jnen / auch der griechischen erbarn Weiber vnd Menner nicht wenig.
+17:13 ALs aber die Jüden von Thessalonich erfuren / das auch zu Berrhoen das wort Gottes von Paulo verkündiget würde / kamen sie vnd bewegeten auch alda das Volck.
+17:14 Aber da fertigeten die brüder Paulum also balde ab / das er gieng bis an das meer / Silas aber vnd Timotheus blieben da.
+NOTE: Silas. Timotheus.
+17:15 Die aber Paulum geleiten / füreten jn bis gen Athene / Vnd als sie befelh empfiengen an den Silan vnd Timotheum / das sie auffs schierste zu jm kemen / zogen sie hin.
+17:16 DA aber Paulus jrer zu Athene wartet / Ergrimmet sein Geist in jm / da er sahe die Stad so gar abgöttisch.
+17:17 Vnd er redet zwar zu den Jüden vnd Gott fürchtigen in der Schule / auch auff dem Marckte alle tage / zu denen / die sich erzu funden.
+17:18 Etliche aber der Epicurer vnd Stoiker Philosophi zanckten mit jm / Vnd etliche sprachen / was wil dieser Lotterbube sagen? Etliche aber / Es sihet als wolte er newe Götter verkündigen. Das machet / Er hatte das Euangelium von Jhesu vnd von der Aufferstehung jnen verkündigt.
+NOTE: spermologos im Griechischen heissen Lotterbuben / Tyriackskremer / Freiheten / vnd des gesindes das mit vnnützem gewesch hin vnd wider im Lande sich neeret.
+17:19 Sie namen jn aber / vnd füreten jn auff den Richtsplatz / vnd sprachen / Können wir auch erfaren / was das fur eine newe Lere sey / die du lerest?
+17:20 Denn du bringest etwas newes fur vnsere ohren / So wolten wir gerne wissen / was das sey.
+17:21 Die Athener aber alle / auch die Auslender vnd Geste / waren gericht auff nichts anders / denn etwas newes zu sagen oder zu hören.
+17:22 PAulus aber stund mitten auff dem Richtsplatz / vnd sprach / Jr Menner von Athene / Jch sehe euch / das jr in allen stücken allzu Abergleubig seid.
+NOTE: Predigt S. Pauli zu Athene.
+17:23 Jch bin her durch gegangen / vnd hab gesehen ewre Gottesdienste / Vnd fand einen Altar / dar auff war geschrieben / Dem vnbekanten Gott. Nu verkündige ich euch den selbigen / dem jr vnwissend Gottesdienst thut.
+17:24 GOtt der die Welt gemacht hat / vnd alles was drinnen ist / Sintemal er ein HERR ist Himels vnd der Erden / wonet er nicht in Tempeln mit henden gemacht /
+17:25 Sein wird auch nicht von Menschen henden gepfleget / als der jemands bedürffe / So er selber jederman Leben vnd Adem allenthalben gibt.
+17:26 Vnd hat gemacht / das von einem Blut aller Menschen geschlecht auff dem gantzen Erdboden wonen / Vnd hat Ziel gesetzt zuuor versehen / wie lang vnd weit sie wonen sollen /
+17:27 Das sie den HErrn suchen solten / ob sie doch jn fülen vnd finden möchten. Vnd zwar / Er ist nicht ferne von einem jglichen vnter vns /
+17:28 Denn in jm leben / weben / vnd sind wir. Als auch etliche Poeten bey euch gesagt haben / Wir sind seines Geschlechts.
+NOTE: Das ist / wir sind von jm her komen als vom Vater oder Schepffer.
+17:29 So wir denn göttlichs Geschlechts sind / Sollen wir nicht meinen / die Gottheit sey gleich den gülden / silbern / steinern / Bilden / durch menschliche gedancken gemacht.
+17:30 VND zwar hat Gott die zeit der vnwissenheit vbersehen / Nu aber gebeut er allen Menschen / an allen Enden / busse zu thun /
+17:31 Darumb / das er einen tag gesetzt hat / auff welchen er richten wil den kreis des Erdboden / mit gerechtigkeit / Durch einen Man / in welchem ers beschlossen hat / vnd jederman furhelt den glauben / nach dem er jn hat von den Todten aufferweckt.
+17:32 DA sie höreten die aufferstehung der Todten / Da hattens etliche jren spot / Etliche aber sprachen / Wir wollen dich dauon weiter hören.
+17:33 Also gieng Paulus von jnen.
+17:34 Etliche Menner aber hiengen jm an / vnd wurden gleubig / Vnter welchen war Dionysius / einer aus dem Rat / vnd ein weib mit namen Damaris / vnd andere mit jnen.
+NOTE: Dionysius. Damaris.
+NOTE: On Gesetz vnd werck / Denn sie waren ja Heiden.

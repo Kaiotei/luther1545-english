@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 36
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 And the people in the land took Joahas the son of Josia and made him king in his father's place at Jerusalem.
+36:2 Joahas was twenty-three years old when he became king, and reigned three months at Jerusalem.
+NOTE: Joahas king in Juda 3 months.
+36:3 For the king in Egypt deposed him at Jerusalem, and fined the land a hundred hundredweight of silver and one hundredweight of gold.
+36:4 And the king in Egypt made Eliakim his brother king over Juda and Jerusalem, and changed his name to Joiakim. But his brother Joahas Necho took and brought into Egypt.
+NOTE: Necho.
+XREF: 4. Reg. 23.
+36:5 Joiakim was twenty-five years old when he became king, and reigned eleven years at Jerusalem. And he did what displeased the LORD his God.
+36:6 And NebucadNezar the king at Babel moved up against him and bound him with chains, to lead him to Babel.
+36:7 NebucadNezar also brought some vessels of the house of the LORD to Babel, and put them in his temple at Babel.
+36:8 But what more is to be said of Joiakim, and his abominations that he did, and that were found in him, see, they are written in the book of the kings of Jsrael and Juda. And his son Joiachin became king in his place.
+XREF: Math. 1.
+36:9 Joiachin was eight years old when he became king, and reigned three months and ten days at Jerusalem. And he did what displeased the LORD.
+NOTE: Joiachin king in Juda 3 months and 10 days.
+36:10 But when the year came around, NebucadNezar sent and had him fetched to Babel with the costly vessels in the house of the LORD, and made Zidekia his brother king over Juda and Jerusalem.
+36:11 Zidekia was twenty-one years old when he became king, and reigned eleven years at Jerusalem.
+NOTE: Zidekia king in Juda 11 years.
+36:12 And he did what displeased the LORD his God, and did not humble himself before the prophet Jeremia, who spoke from the mouth of the LORD.
+36:13 Besides, he became rebellious against NebucadNezar the king at Babel, who had taken an oath by God from him, and became stiff-necked and hardened his heart, so that he did not turn to the LORD the God of Jsrael.
+XREF: 4. Re. 24.; Jere. 37.
+36:14 Also all the chiefs among the priests, together with the people, made much of sinning after every kind of abomination of the heathen, and defiled the house of the LORD that he had sanctified at Jerusalem.
+36:15 And the LORD, the God of their fathers, sent to them through his messengers early; for he spared his people and his dwelling.
+NOTE: That is, he told them in good time beforehand, so that they always had time enough to amend themselves before the punishment came.
+36:16 But they mocked the messengers of God and despised his words and aped his prophets, until the fury of the LORD over his people grew so that there was no more healing.
+36:17 For he brought over them the king of the Chaldeans, and had their young manhood slain with the sword in the house of their sanctuary, and spared neither young men nor virgins, neither the old man nor the grandfathers; he gave them all into his hand.
+36:18 And all the vessels in the house of God, great and small, the treasures in the house of the LORD, and the treasures of the king and of his princes, all of it he had led to Babel.
+36:19 And they burned the house of God, and broke down the walls at Jerusalem, and burned out all its palaces with fire, so that all its costly implements were destroyed.
+36:20 And he led away to Babel whoever was left over from the sword, and they became servants of him and his sons until the kingdom of the Persians reigned,
+36:21 that the word of the LORD through the mouth of Jeremia might be fulfilled, until the land had enough of its Sabbaths; for all the time of the destruction was Sabbath, until the seventy years were full.
+XREF: 4. Re. 25.; Jere. 25.; Jere. 29.
+36:22 But in the first year of Cores the king in Persia, that the word of the LORD spoken through the mouth of Jeremia might be fulfilled, the LORD stirred up the spirit of Cores the king in Persia, so that he had it proclaimed through his whole kingdom, also by writing, and said:
+36:23 Thus says Cores the king in Persia: The LORD the God of heaven has given me all the kingdoms in the lands, and has commanded me to build him a house at Jerusalem in Juda. Whoever now among you is of his people, the LORD his God be with him, and let him go up. - End of the Second Book, of the Chronicle.
+XREF: Esra. 1.

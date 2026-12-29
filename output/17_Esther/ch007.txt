@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 7
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 And when the king came with Haman to the meal that Queen Esther had prepared,
+7:2 the king said to Esther on the second day, when he had drunk wine: What do you ask, Queen Esther, that one may give it to you? And what do you request? Even half the kingdom, it shall be done.
+7:3 Esther the queen answered and said: If I have found grace before you, O king, and if it pleases the king, then give me my life for the sake of my request, and my people for the sake of my desire.
+7:4 For we are sold, I and my people, to be destroyed, slain, and put to death. And would to God we were only sold as servants and maids; then I would keep silent, and the enemy would yet not harm the king.
+7:5 King Ahasueros spoke and said to Queen Esther: Who is he? Or where is he who dares to take such a thing into his mind, to do so?
+7:6 Esther said: The enemy and adversary is this evil Haman. But Haman was terrified before the king and the queen.
+7:7 And the king got up from the meal and from the wine in his fury, and went into the garden at the house. And Haman stood up and begged Queen Esther for his life; for he saw that a misfortune was already prepared for him by the king.
+7:8 And when the king came back out of the garden at the house into the hall where they had eaten, Haman lay at the bench on which Esther sat. Then the king said: Will he also slay the queen with me in the house? As the word went out of the king's mouth, they covered Haman's face.
+7:9 And Harbona, one of the chamberlains before the king, said: See, there stands a tree in Haman's house, fifty ells high, which he had made for Mardachai, who spoke good for the king. The king said: Hang him on it.
+7:10 So one hanged Haman on the tree that he had made for Mardachai. Then the king's wrath subsided.
+NOTE: Haman is hanged on the tree that he had made for Mardachai, etc.

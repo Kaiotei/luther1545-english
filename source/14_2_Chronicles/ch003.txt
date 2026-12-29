@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 3
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 VND Salomo fieng an zu bawen das Haus des HERRN zu Jerusalem auff dem berge Morija / der Dauid seinem vater erzeigt war / welchen Dauid zubereitet hatte zum Raum auff dem platz Arnan des Jebusiters.
+3:2 Er fieng aber an zu bawen im andern monden des andern tages im vierden jar seins Königreichs.
+3:3 Vnd also legt Salomo den grund zu bawen das haus Gottes / Am ersten die lenge / sechzig ellen / die weite zwenzig ellen.
+3:4 Vnd die Halle fur der weite des Hauses her / war zwenzig ellen lang / Die höhe aber war hundert vnd zwenzig ellen / Vnd vberzogs inwendig mit lauterm gold.
+XREF: 3. Reg. 6.
+3:5 DAS grosse Haus aber spündet er mit tennen Holtz / vnd vberzogs mit dem besten golde / vnd machte drauff Palmen vnd Ketenwerck.
+3:6 Vnd vberzog das Haus mit edlen Steinen zum schmuck / Das gold aber war Parwaimgold.
+3:7 Vnd vberzog die Balcken oben an / vnd die Wende / vnd die Thüren mit golde / vnd lies Cherubim schnitzen an die Wende.
+3:8 ER macht auch das Haus des Allerheiligsten / des lenge war zwenzig ellen nach der weite des Hauses / vnd seine weite war auch zwenzig ellen / vnd vberzogs mit dem besten golde bey sechs hundert Centener.
+NOTE: Haus des Allerheiligsten.
+3:9 Vnd gab auch zu Negeln funffzig sekel goldes am gewicht / vnd vberzog die Saal mit golde.
+3:10 ER macht auch im Haus des Allerheiligsten zween Cherubim nach der Bildener kunst / vnd vberzog sie mit golde.
+NOTE: ij. Cherubim.
+3:11 Vnd die lenge am Flügel an den Cherubim war zwenzig ellen / das ein flügel funff ellen hatte / vnd rüret an die wand des Hauses / Vnd der ander Flügel auch fünff ellen hatte / vnd rüret an den flügel des andern Cherub.
+3:12 Also hatte auch des andern Cherub ein flügel fünff ellen / vnd rüret an die wand des Hauses / vnd sein ander flügel auch fünff ellen / vnd hieng am flügel des andern Cherub.
+3:13 Das diese Flügel der Cherubim waren ausgebreitet zwenzig ellen weit / Vnd sie stunden auff jren füssen / vnd jr Andlitz war gewand zum Hause werts.
+3:14 ER macht auch einen Furhang von gelwerck / scharlacken / rosinrot vnd linwerck / vnd machet Cherubim drauff.
+NOTE: Furhang.
+3:15 Vnd er machet fur dem Hause zwo Seulen / fünff vnd dreissig ellen lang / vnd der Knauff oben drauff fünff ellen.
+NOTE: II. Seulen.
+3:16 Vnd machet Ketenwerck zum Chor / vnd thet sie oben an die Seulen / vnd machet hundert Granatepffel / vnd thet sie an das Ketenwerck.
+3:17 Vnd richtet die Seulen auff fur dem Tempel / eine zur rechten / vnd die ander zur lincken. Vnd hies die zur rechten Jachin / vnd die zur lincken Boas.
+XREF: 3. Reg. 7.

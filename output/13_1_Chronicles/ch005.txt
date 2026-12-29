@@ -1,0 +1,63 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 5
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 The children of Ruben, the first son of Jsrael (for he was the first son; but because he defiled his father's bed, his firstbirthright was given to the children of Joseph, the son of Jsrael, and he was not reckoned for the firstbirthright.
+5:2 For to Juda, who was mighty among his brothers, the princedom was given before him, and to Joseph the firstbirthright.)
+5:3 So now the children of Ruben, the first son of Jsrael, are: Hanoch, Pallu, Hezron, and Charmi.
+XREF: Ge. 35.; Ge. 49.; Num. 26.
+5:4 But the children of Joel were: Semaia; his son was Gog; his son was Simei;
+5:5 his son was Micha; his son was Reaia; his son was Baal;
+5:6 his son was Beera, whom ThiglathPilnesser the king of Assyria led away captive. But he was a prince among the Reubenites.
+NOTE: Thiglathpilesser.
+5:7 But his brothers among his lineages, when they were reckoned by their birth, had as heads Jeiel and Sacharja.
+5:8 And Bela the son of Asan, the son of Sema, the son of Joel; he dwelt at Aroer, and as far as Nebo and BaalMeon,
+5:9 and dwelt toward the rising, until one comes to the wilderness at the water Phrath; for their cattle were many in the land of Gilead.
+5:10 And in the time of Saul they waged war against the Hagarites, so that those fell by their hand; and they dwelt in their huts over the whole morning side of Gilead.
+NOTE: Saul.
+5:11 But the children of Gad dwelt opposite them in the land of Basan as far as Salcha:
+NOTE: Children of Gad.
+5:12 Joel the foremost, and Sapham the second, Jaenai, and Saphat at Basan.
+5:13 And their brothers of the house of their fathers were: Michael, Mesullam, Seba, Jorai, Jaecan, Sia, and Eber, the seven.
+5:14 These are the children of Abihail, the son of Huri, the son of Jaroah, the son of Gilead, the son of Michael, the son of Jesisai, the son of Jahdo, the son of Bus.
+5:15 Ahi the son of Abdiel, the son of Guni, was a chief in the house of their fathers,
+5:16 and they dwelt at Gilead in Basan, and in its daughters, and in all the suburbs of Saron to their end.
+5:17 These were all reckoned in the time of Jotham the king of Juda and Jerobeam the king of Jsrael.
+5:18 Of the children of Ruben, the Gadites, and the half tribe of Manasse, what warlike men there were, who carry shield and sword and could draw the bow and were skilled in battle, there were forty-four thousand seven hundred and sixty who went into the army.
+5:19 And when they fought with the Hagarites, Jetur, Naphes, and Nodab helped them,
+5:20 and the Hagarites were given into their hands, and all that was with them. For they cried to God in the battle, and he let himself be entreated, for they trusted in him.
+NOTE: See how faith can do all things, as Christ says.
+5:21 And they led away their cattle, five thousand camels, two hundred and fifty thousand sheep, two thousand donkeys, and a hundred thousand human souls.
+5:22 For many wounded fell, for the battle was from God. And they dwelt in their place until the time that they were taken captive.
+NOTE: Namely, through Salmanesser.
+5:23 But the children of the half tribe of Manasse dwelt in the land from Basan to Baal Hermon and Senir, and the mountain Hermon, and they were many.
+NOTE: Half tribe of Manasse.
+5:24 And these were the heads of the house of their fathers: Epher, Jesei, Eliel, Asriel, Jeremia, Hodawia, Jahdiel, mighty, honest men and famous heads in the house of their fathers.
+5:25 And when they sinned against the God of their fathers and whored after the idols of the peoples in the land, whom God had destroyed before them,
+5:26 the God of Jsrael stirred up the spirit of Phul the king of Assyria, and the spirit of ThiglathPilnesser the king of Assyria, and he led away the Reubenites, Gadites, and the half tribe of Manasse, and brought them to Halah and Habor and Hara, and to the water Gosan, until this day.
+NOTE: Phul. Tiglathpilesser.
+NOTE: Rubenites, Gaddites and the half tribe of Manasse led away into Assyria, etc.
+5:27 The children of Leui were Gerson, Kahath, and Merari.
+NOTE: Children of Leui.
+5:28 But the children of Kahath were: Amram, Jezehar, Hebron, and Vsiel.
+5:29 The children of Amram were: Aaron, Mose, and MirJam. The children of Aaron were: Nadab, Abihu, Eleaser, and Jthamar.
+NOTE: Children of Aaron.
+XREF: Gen. 46.; Jnf. 23.
+5:30 Eleaser begot Pinehas. Pinehas begot Abisua.
+NOTE: Eleasar.
+5:31 Abisua begot Buki. Buki begot Vsi.
+5:32 Vsi begot Seraja. Seraja begot Merajoth.
+5:33 Merajoth begot Amarja. Amarja begot Ahitob.
+5:34 Ahitob begot Zadok. Zadok begot Ahimaaz.
+5:35 Ahimaaz begot Asarja. Asarja begot Johanan.
+5:36 Johanan begot Asarja, the one who was priest in the house that Salomo built at Jerusalem.
+NOTE: Asarja.
+5:37 Asarja begot Amarja. Amarja begot Ahitob.
+5:38 Ahitob begot Zadok. Zadok begot Sallum.
+5:39 Sallum begot Hilkija. Hilkija begot Asarja.
+5:40 Asarja begot Seraja. Seraja begot Jozadak.
+5:41 But Jozadak was also led away when the LORD had Juda and Jerusalem led away captive through NebucadNezar.

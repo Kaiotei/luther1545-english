@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 85
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+85:1 Ein Psalm der kinder Korah / vor zu singen.
+85:2 HERR / der du bist vormals gnedig gewest deinem Lande / Vnd hast die Gefangenen Jacob erlöset.
+85:3 Der du die Missethat vormals vergeben hast deinem Volck / Vnd alle jre Sünde bedeckt / Sela.
+85:4 Der du vormals hast alle deinen Zorn auffgehaben / Vnd dich gewendet von dem grim deines zorns.
+85:5 Tröste vns Gott vnser Heiland / Vnd las ab von deiner Vngnade vber vns.
+85:6 Wiltu denn ewiglich vber vns zürnen? Vnd deinen zorn gehen lassen jmer fur vnd fur?
+85:7 Wiltu vns denn nicht wider erquicken? Das sich dein Volck vber dir frewen möge.
+85:8 HERR / erzeige vns deine Gnade / Vnd hilff vns.
+85:9 AH das ich hören solt / das Gott der HERR redet / Das er friede zusagte seinem Volck vnd seinen Heiligen / Auff das sie nicht auff eine Torheit geraten.
+NOTE: Das sie nicht zu letzt verzagen oder vngedultig werden vnd Gott lestern.
+85:10 DOch ist ja seine Hülffe nahe denen / die jn fürchten / Das in vnserm Lande Ehre wone.
+NOTE: Das löblich zu gehe / die Leute from seien gegenander. Florente religione et politia sub coelo toto.
+85:11 Das Güte vnd Trewe einander begegen / Gerechtigkeit vnd Friede sich küssen.
+85:12 Das Trewe auff der Erden wachse / Vnd Gerechtigkeit vom Himel schawe.
+85:13 DAs vns auch der HERR guts thue / Da mit vnser Land sein Gewechs gebe.
+85:14 Das Gerechtigkeit dennoch fur jm bleibe / Vnd im schwang gehe.

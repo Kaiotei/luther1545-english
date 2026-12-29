@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 14
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 VND es begab sich / das er kam in ein Haus eines Obersten der Phariseer / auff einen Sabbath / das brot zu essen / Vnd sie hielten auff jn.
+14:2 Vnd sihe / da war ein Mensch fur jm / der war wassersüchtig.
+14:3 Vnd Jhesus antwortet / vnd sagt zu den Schrifftgelerten vnd Phariseern / vnd sprach / Jsts auch recht auff den Sabbath heilen?
+14:4 Sie aber schwiegen stille. Vnd er greiff jn an / vnd heilet jn / vnd lies jn gehen.
+14:5 Vnd antwortet / vnd sprach zu jnen / Welcher ist vnter euch / dem sein Ochse oder Esel in den Brun fellet / vnd er nicht als bald jn her aus zeucht am Sabbath tage?
+14:6 Vnd sie kundten jm darauff nicht wider antwort geben.
+14:7 ER sagte aber ein Gleichnis zu den Gesten / da er mercket / wie sie erweleten oben an zu sitzen / vnd sprach zu jnen /
+14:8 Wenn du von jemand geladen wirst zur Hochzeit / So setze dich nicht oben an / Das nicht etwa ein ehrlicher denn du / von jm geladen sey /
+14:9 Vnd so denn kompt / der dich vnd jn geladen hat spreche zu dir / Weich diesem / Vnd du müssest denn mit scham vnten an sitzen.
+14:10 Sondern wenn du geladen wirst / So gehe hin / vnd setze dich vnten an / Auff das wenn da kompt der dich geladen hat / spreche zu dir / Freund / rücke hin auff / Denn wirstu Ehre haben fur denen / die mit dir zu Tische sitzen.
+14:11 Denn wer sich selbs erhöhet / der sol ernidriget werden / Vnd wer sich selbs ernidriget / der sol erhöhet werden.
+14:12 ER sprach auch zu dem / der jn geladen hatte / Wenn du ein mittags oder abend Malh machest / So lade nicht deine Freunde / noch deine Brüder / noch deine Gefreundten / noch deine Nachbarn / die da Reich sind / Auff das sie dich nicht etwa wider laden / vnd dir vergolten werde.
+14:13 Sondern wenn du ein Malh machest / so lade die Armen / die Krüpel / die Lamen / die Blinden /
+14:14 so bistu selig / Denn sie habens dir nicht zu vergelten / Es wird dir aber vergolten werden in der aufferstehung der Gerechten.
+14:15 DA aber solchs höret einer der mit zu Tisch sass / sprach er zu jm / Selig ist / der das Brot isset im reich Gottes.
+14:16 Er aber sprach zu jm. Es war ein Mensch / der machte ein gros Abendmal / vnd lud viel dazu.
+14:17 Vnd sandte seinen Knecht aus / zur stunde des Abendmals / zu sagen den geladenen / Kompt / denn es ist alles bereit.
+14:18 Vnd sie fiengen an alle nach einander sich zu entschüldigen. Der erste sprach zu jm / Jch habe einen Acker gekaufft / vnd mus hin aus gehen / vnd jn besehen / Jch bitte dich entschüldige mich.
+14:19 Vnd der ander sprach / Jch hab fünff joch Ochsen gekaufft / vnd ich gehe jtzt hin / sie zu besehen / Jch bitte dich entschüldige mich.
+14:20 Vnd der dritte sprach / Jch habe ein Weib genomen / Darumb kan ich nicht komen.
+14:21 VND der Knecht kam / vnd saget das seinem Herrn wider. Da ward der Hausherr zornig / vnd sprach zu seinem Knechte / Gehe aus bald auff die strassen vnd gassen der Stad / vnd füre die Armen vnd Krüpel vnd Lamen vnd Blinden herein.
+14:22 Vnd der Knecht sprach / Herr / es ist geschehen / was du befolhen hast / Es ist aber noch raum da.
+14:23 Vnd der Herr sprach zu dem Knechte / Gehe aus auff die Landstrassen / vnd an die Zeune / vnd nötige sie her ein zu komen / Auff das mein Haus vol werde.
+14:24 Jch sage euch aber / Das der Menner keiner / die geladen sind / mein Abendmal schmecken wird.
+14:25 ES gieng aber viel Volcks mit jm / Vnd er wandte sich / vnd sprach zu jnen /
+14:26 So jemand zu mir kompt vnd hasset nicht seinen Vater / Mutter / Weib / Kind / Brüder / Schwester / auch dazu sein eigen Leben / der kan nicht mein Jünger sein.
+14:27 Vnd wer nicht sein Creutz tregt / vnd mir nachfolget / der kan nicht mein Jünger sein.
+XREF: Mat. 10.
+14:28 WEr ist aber vnter euch / der einen Thurn bawen wil / vnd sitzt nicht zuuor / vnd vberschleget die Kost / ob ers habe hinaus zu füren?
+14:29 Auff das nicht / wo er den Grund gelegt hat / vnd kans nicht hin aus füren / alle die es sehen / fahen an sein zu spotten /
+14:30 vnd sagen / Dieser Mensch hub an zu bawen / vnd kans nicht hin aus füren.
+14:31 Oder welcher König wil sich begeben in einen Streit / wider einen andern König / vnd sitzt nicht zuuor vnd ratschlaget / Ob er künde mit zehen tausent begegen / dem / der vber jn kompt mit zwenzig tausent?
+14:32 Wo nicht / so schickt er Botschafft / wenn jener noch ferne ist / vnd bittet vmb Friede.
+14:33 Also auch ein jglicher vnter euch / der nicht absaget allem das er hat / kan nicht mein Jünger sein.
+NOTE: Fur dem göttlichen Gerichte mag niemand bestehen. Er verzage denn an alle seinem vermügen / vnd suche gnade / vnd bitte vmb hülffe in Christo.
+14:34 DAs Saltz ist ein gut ding / Wo aber das Saltz thum wird / wo mit wird man würtzen?
+14:35 Es ist weder auff das Land / noch in den Mist nütze / Sondern man wirds wegwerffen. Wer ohren hat zu hören / der höre.

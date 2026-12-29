@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 7
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 RJchtet nicht / Auff das jr nicht gerichtet werdet.
+7:2 Denn mit welcherley Gerichte jr richtet / werdet jr gerichtet werden / Vnd mit welcherley Mas jr messet / wird euch gemessen werden.
+7:3 Was sihestu aber den Splitter in deines Bruders auge / vnd wirst nicht gewar des Balcken in deinem auge?
+NOTE: Richten gehört Gott zu / Darumb wer richtet on Gottes befelh / der nimpt Gott seine Ehre / Vnd dis ist der Balcke.
+7:4 Oder wie tharstu sagen zu deinem Bruder / Halt / Jch wil dir den Splitter aus deinem auge ziehen / vnd sihe / ein Balcke ist in deinem auge.
+7:5 Du Heuchler / zeuch am ersten den Balcken aus deinem auge / Darnach besihe / wie du den Splitter aus deines Bruders auge ziehest.
+XREF: Luc. 6; Rom. 2; Mar. 4.
+7:6 JR solt das Heiligthum nicht den Hunden geben / vnd ewre Perlen solt jr nicht fur die Sew werffen / Auff das sie die selbigen nicht zutretten mit jren Füssen / Vnd sich wenden / vnd euch zureissen.
+NOTE: Das Heiligthum ist Gottes wort / da durch alle ding geheiliget werden.
+NOTE: Hunde sind / die das wort verfolgen.
+NOTE: Sew sind / die ersoffen in fleischlicher lust / das wort nicht achten.
+7:7 BJttet / so wird euch gegeben / suchet / so werdet jr finden / Klopffet an so wird euch auffgethan.
+7:8 Denn wer da bittet / der empfehet / Vnd wer da suchet / der findet / Vnd wer da anklopfft / dem wird auffgethan.
+7:9 Welcher ist vnter euch Menschen / so jn sein Son bittet vmbs Brot / Der jm einen Stein biete?
+7:10 Oder so er jn bittet vmb einen Fisch / Der jm eine Schlange biete?
+7:11 So denn jr / die jr doch arg seid / künd dennoch ewren Kindern gute gabe geben / Wie viel mehr wird ewer Vater im Himel gutes geben / denen die jn bitten?
+7:12 Alies nu / das jr wöllet / das euch die leute thun sollen / Das thut jr jnen / Das ist das Gesetz vnd die Propheten.
+XREF: Luc. 6.
+7:13 GEhet ein durch die enge Pforten / Denn die Pforte ist weit / vnd der weg ist breit / der zur Verdamnis abfüret / Vnd jr sind viel / die drauff wandeln.
+7:14 Vnd die Pforte ist enge / vnd der weg ist schmalh / der zum Leben füret / Vnd wenig ist jr / die jn finden.
+XREF: Luc. 13.
+7:15 SEhet euch fur / fur den falschen Propheten / die in Schafskleidern zu euch komen / Jnwendig aber sind sie reissende Wolffe /
+7:16 An jren Früchten solt jr sie erkennen. Kan man auch Drauben lesen von den Dornen? Oder Feigen von den Disteln?
+7:17 Also ein jglicher guter Bawm / bringet gute Früchte / Aber ein fauler Bawm / bringet arge Früchte.
+7:18 Ein guter Bawm kan nicht arge Früchte bringen / Vnd ein fauler Bawm / kan nicht gute Früchte bringen.
+7:19 Ein jglicher Bawm / der nicht gute früchte bringet / wird abgehawen / vnd jns Fewr geworffen.
+7:20 Darumb an jren früchten solt jr sie erkennen.
+XREF: Luc. 6; Matt. 3; Luc. 3.
+7:21 ES werden nicht alle / die zu mir sagen / HErr / HErr / in das Himelreich komen / Sondern die den willen thun meines Vaters im Himel.
+7:22 Es werden viel zu mir sagen an jenem tage / HErr / HErr / haben wir nicht in deinem Namen geweissagt? Haben wir nicht in deinem Namen Teufel ausgetrieben? Haben wir nicht in deinem Namen viel Thaten gethan?
+7:23 Denn werde ich jnen bekennen / Jch habe euch noch nie erkand / Weichet alle von mir jr Vbeltheter.
+XREF: Psal. 6.
+7:24 DArumb / wer diese meine Rede höret / vnd thut sie / den vergleiche ich einem klugen Man / der sein Haus auff einen Felsen bawet.
+NOTE: Hie foddert Christus auch den glauben / Denn wo nicht glaube ist / thut man die Gebot nicht / Rom. 3 Vnd alle gute werck / nach dem schein on glauben geschehen sind sünde. Dagegen auch wo glaube ist / müssen rechte gute werck folgen. Das heisset Christus (thun) von reinem hertzen thun. Der glaub aber reiniget das hertz Ac. 15 Vnd solche frömigkeit stehet fest wider alle winde / das ist / alle macht der Hellen. Denn sie ist auff den fels Christum / durch den glauben / gebawet. Gute werck on glauben / sind der törichten jungfrawen Lampen on öle.
+7:25 Da nu ein Platzregen fiel / vnd ein Gewesser kam / vnd webeten die Winde / vnd stiessen an das Haus fiel es doch nicht / Denn es war auff einen Felsen gegründet.
+7:26 Vnd wer diese meine Rede höret / vnd thut sie nicht / Der ist einem törichten Man gleich / der sein Haus auff den Sand bawet.
+7:27 Da nu ein Platzregen fiel / vnd kam ein Gewesser / vnd webeten die Winde / vnd stiessen an das Haus / da fiel es / vnd thet einen grossen fall.
+XREF: Luc. 6.
+7:28 VND es begab sich / Da Jhesus diese Rede volendet hatte / Entsatzte sich das Volck / vber seiner Lere.
+7:29 Denn er prediget gewaltig / Vnd nicht wie die Schrifftgelerten.

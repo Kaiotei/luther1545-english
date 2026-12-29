@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 23
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 But Paulus looked at the council, and said, You men, dear brothers, I have walked with all good conscience before God until this day.
+23:2 But the high priest Ananias commanded those who stood about him that they strike him on the mouth.
+23:3 Then Paulus said to him, God will strike you, you whitewashed wall. Do you sit and judge me according to the Law, and order me struck contrary to the Law?
+23:4 But those who stood around said, Do you revile the high priest of God?
+23:5 And Paulus said, Dear brothers, I did not know that he is the high priest. For it stands written, You shall not curse the chief of your people.
+XREF: Exo. 22.
+23:6 But when Paulus knew that one part was Sadducees, and the other part Pharisees, he cried in the council, You men, dear brothers, I am a Pharisee, and a Pharisee's son. I am accused because of the hope and resurrection of the dead.
+NOTE: Pharisees.
+23:7 But when he said that, an uproar arose among the Pharisees and Sadducees, and the multitude split apart.
+23:8 For the Sadducees say there is no resurrection, nor angel, nor spirit. But the Pharisees confess both.
+23:9 But there was a great crying. And the Scripture-learned of the Pharisees' part stood up, contended, and said, We find nothing bad in this human. But if a spirit or an angel has spoken with him, we cannot fight with God.
+23:10 But when the uproar became great, the uppermost head-man feared they might tear Paulus apart, and ordered the war-people to go down, and pull him from them, and lead him into the camp.
+XREF: Phil. 3; Mat. 22.
+23:11 But the next day, in the night, the Lord stood by him, and said, Be comforted, Paulus. For as you have witnessed of me at Jerusalem, so you must also witness at Rome.
+23:12 But when it became day, some Jews struck themselves together, and banned themselves neither to eat nor to drink until they had killed Paulus.
+23:13 But there were more than forty of them who made such a covenant.
+23:14 They stepped to the high priests and elders, and said, We have banned ourselves hard, to bite nothing, until we have killed Paulus.
+23:15 So now make it known to the upper head-man, and to the council, that he lead him to you in the morning, as if you would hear him out better. But we are ready to kill him before he comes before you.
+23:16 But when Paulus's sister's son heard the plot, he came there, and went into the camp, and announced it to Paulus.
+23:17 But Paulus called to himself one of the under-head-men, and said, Lead this young man to the upper head-man, for he has something to say to him.
+23:18 He took him, and led him to the upper head-man, and said, The bound Paulus called me to himself, and asked me to lead this young man to you, who has something to say to you.
+23:19 Then the upper head-man took him by the hand, and stepped aside to a separate place, and asked him, What is it that you have to say to me?
+23:20 But he said, The Jews have agreed to ask you that you have Paulus brought before the council tomorrow, as if they would hear him out better.
+23:21 But do not trust them, for more than forty men among them lie in wait for him, who have banned themselves neither to eat nor to drink until they kill Paulus. And they are now ready, and wait for your promise.
+23:22 Then the upper head-man let the young man go from him, and commanded him that he tell no one that he had opened such to him.
+23:23 And he called to himself two under-head-men, and said, Make ready two hundred war-servants, that they go to Cesarea, and seventy riders, and two hundred shooters, at the third hour of the night,
+23:24 and prepare the animals, that they set Paulus on them, and bring him guarded to Felix the land-keeper.
+23:25 And he wrote a letter that held thus,
+23:26 Claudius Lysias, to the dear land-keeper Felix, joy beforehand.
+23:27 The Jews had seized this man, and wanted to have killed him. Then I came there with the war-people, and pulled him from them, and learned that he is a Roman.
+23:28 But when I wanted to inquire of the cause for which they accused him, I led him into their council.
+23:29 There I found that he was accused of the questions of their Law, but had no charge worthy of death or of bonds.
+23:30 And when it came before me that some Jews lay in wait for him, I sent him at once to you, and also told the accusers that they say before you what they had against him. Fare well.
+23:31 The war-servants, as was commanded them, took Paulus, and led him on by night to Antipatris.
+23:32 But the next day they let the riders go on with him, and turned again to the camp.
+23:33 When they came to Cesarea, they handed the letter over to the land-keeper, and also set Paulus before him.
+23:34 When the land-keeper read the letter, he asked of what land he was. And when he learned that he was from Cilicia, he said,
+23:35 I will hear you out when your accusers are also there. And he ordered him guarded in the judgment-house of Herodes.

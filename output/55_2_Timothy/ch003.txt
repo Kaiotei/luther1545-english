@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — 2 Timothy (2 Timotheus) 3
+# German short name: 2Tim
+# Folder: 55_2_Timothy
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 But this you should know, that in the last days horrible times will come.
+3:2 For there will be humans who think much of themselves, greedy, boastful, haughty, slanderers, disobedient to parents, unthankful, unspiritual,
+3:3 stubborn, unreconcilable, defilers, unchaste, wild, unkind,
+3:4 traitors, outrageous, puffed up, who love pleasure more than God,
+3:5 Who have the appearance of a godly being, but deny its power; and avoid such.
+3:6 Of these same are those who creep here and there into the houses, and lead captive the little women who are laden with sins and go about with various lusts,
+3:7 Always learning, and can never come to the knowledge of the truth.
+XREF: 1. Tim. 4; 2. Pet. 3.
+3:8 But in the same manner as Jannes and Jambres withstood Mosi, so these also withstand the truth. They are humans of shattered minds, unfit for faith.
+NOTE: Jannes. Jambres.
+3:9 But they will not drive it long, for their foolishness will become manifest to everyone, just as also that of those was.
+XREF: Exod. 7.
+3:10 But you have experienced my teaching, my manner, my intent, my faith, my long-suffering, my love, my patience,
+3:11 my persecution, my sufferings, which befell me at Antioch, at Iconium, at Lystra, which persecution I bore there; and out of all the Lord has redeemed me.
+3:12 And all who want to live godly in Christo Jhesu must suffer persecution.
+3:13 But with the evil humans and seducers it becomes ever worse the longer it goes: they lead astray and are led astray.
+3:14 But you, remain in that which you have learned and which is entrusted to you, since you know from whom you have learned,
+3:15 And because from a child on you know the Holy Scripture, that same can instruct you to salvation through faith in Christo Jhesu.
+3:16 For all Scripture given in by God is useful for teaching, for punishment, for betterment, for chastening in righteousness,
+3:17 That a human of God may be perfect, fitted for every good work.
+XREF: 2. Pet. 1.

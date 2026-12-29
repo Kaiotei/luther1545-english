@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 5
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 For every high priest who is taken from among humans is set for humans toward God, so that he may offer gifts and offerings for sin,
+5:2 Who could have compassion on those who are ignorant and err, since he himself also is surrounded with weakness.
+5:3 Therefore he must also, just as for the people, so also for himself offer for sin.
+5:4 And no one takes the honor to himself, but he who is also called by God, just as Aaron.
+5:5 So also Christus has not set himself in the honor, that he became high priest, but he who has said to him, You are my Son, today I have begotten you.
+5:6 As he also says in another place, You are a priest in eternity according to the order of Melchisedech.
+5:7 And in the days of his flesh he has offered prayer and beseeching with strong crying and tears to him who could help him out of death, and is also heard, because he held God in honor.
+5:8 And although he was God's Son, yet in that which he suffered he has learned obedience.
+5:9 And when he is completed, he has become to all who are obedient to him a cause of eternal salvation,
+5:10 named by God a high priest according to the order of Melchisedech.
+XREF: Psal. 2; Psal. 110.
+5:11 Of this we would have much to say, but it is hard, since you are so uncomprehending.
+NOTE: Coarse and unskilled, who can neither hear nor perceive it, although they have learned long.
+5:12 And you who should long ago be masters need again that one teach you the first letters of the divine words, and that one give you milk and not strong food.
+NOTE: Milk he calls the teaching of the Law, such as is the discipline of children. But Petrus calls the Gospel milk, as the children's food of the new testament.
+5:13 For whoever must still be given milk is unexperienced in the word of righteousness, for he is a young child.
+5:14 But to the perfect belongs strong food, who through habit have practiced senses for distinguishing good and evil.

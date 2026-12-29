@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 3
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 These are the children of Dauid who were born to him at Hebron: the first, Amnon, of Ahinoam the Jesreelitin; the second, Daniel, of Abigail the Carmelitin;
+NOTE: Children of Dauid.
+3:2 the third, Absalom, the son of Maecha, the daughter of Thalmai the king at Gesur; the fourth, Adonia, the son of Hagith;
+3:3 the fifth, SaphathJa, of Abital; the sixth, Jethream, of his wife Egla.
+NOTE: She alone is called Dauid's wife, perhaps because she was the first and only one while he still kept the sheep.
+3:4 These six were born to him at Hebron; for he reigned there seven years and six months. But at Jerusalem he reigned thirty-three years.
+3:5 And these were born to him at Jerusalem: Simea, Sobab, Nathan, Salomo, the four, of the daughter of Sua, the daughter of Ammiel.
+3:6 Besides: Jebehar, Elisama, Eliphalet,
+3:7 Noga, Nepheg, Japia,
+3:8 Elisama, Eliada, Eliphaleth, the nine.
+3:9 Those are all children of Dauid, apart from what children of the concubines there were. And Thamar was their sister.
+XREF: 2. Reg. 3.; 2. Reg. 5.
+3:10 Salomo's son was Rehabeam; his son was Abia; his son was Assa; his son was Josaphat;
+NOTE: Salomo's line.
+3:11 his son was Joram; his son was Ahasja; his son was Joas;
+3:12 his son was Amazja; his son was Asarja; his son was Jotham;
+3:13 his son was Ahas; his son was Hiskia; his son was Manasse;
+3:14 his son was Amon; his son was Josia.
+3:15 But Josia's sons were: the first, Johanan; the second, Joiakim; the third, Zidekia; the fourth, Sallum.
+3:16 But the children of Joiakim were: Jechanja; his son was Zidekia.
+XREF: Matth. 1.
+3:17 But the children of Jechanja, who was taken captive, were Sealthiel,
+NOTE: Children of Jechanja.
+3:18 Malchiram, Phadaja, Senneazar, Jekamja, Hosama, Nedabja.
+3:19 The children of Phadaja were: Zerubabel and Simei. The children of Zerubabel were: Mesullam and Hananja, and their sister Selomith;
+3:20 besides Hasuba, Ohel, Berechja, Hasadja, Jusab, Heses, the five.
+3:21 But the children of Hananja were: PlatJa and Jesaja; his son was Rephaja; his son was Arnan; his son was Obadja; his son was Sachanja.
+3:22 But the children of Sachanja were: Semaja. The children of Semaja were: Hatus, Jegeal, Bariah, Nearja, Saphat, the six.
+3:23 But the children of Nearja were Elioenai, Hiskia, Asrikam, the three.
+3:24 But the children of Elioenai were: Hodaja, Eliasib, Plaja, Akub, Johanan, Delaja, Anani, the seven.

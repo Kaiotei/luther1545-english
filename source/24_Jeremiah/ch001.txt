@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 1
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJs sind die Geschichte Jeremia / des sons Hilkia / aus den Priestern zu Anathoth / im lande BenJamin.
+1:2 Zu welchem geschach das wort des HERRN / Zur zeit Josia / des sons Amon / des königes Juda / im dreizehenden jar seines Königreichs.
+1:3 Vnd hernach zur zeit des königes Juda Joiakim / des sons Josia / Bis ans ende des eilfften jars Zedekia / des sons Josia des königes Juda / bis auffs Gefengnis Jerusalem / im fünfften monden.
+1:4 VND des HERRN wort geschach zu mir / vnd sprach /
+1:5 Jch kandte dich ehe denn ich dich in Mutterleibe bereitet / vnd sonderte dich aus / ehe denn du von der Mutter geborn wurdest / vnd stellet dich zum Propheten vnter die Völcker.
+1:6 JCH aber sprach / Ah HErr HERR / Jch taug nicht zu predigen / Denn ich bin zu jung.
+1:7 Der HERR sprach aber zu mir / Sage nicht / ich bin zu jung / Sondern du solt gehen / wo hin ich dich sende / vnd predigen / was ich dich heisse.
+1:8 Fürcht dich nicht fur jnen / Denn ich bin bey dir / vnd wil dich erretten / spricht der HERR.
+1:9 Vnd der HERR recket seine Hand aus / vnd rüret meinen Mund / vnd sprach zu mir / Sihe / Jch lege meine wort in deinen mund.
+1:10 Sihe / Jch setze dich heute dieses tages vber Völcker vnd Königreiche / Das du ausreissen / zubrechen / verstören / vnd verderben solt / vnd bawen vnd pflantzen.
+NOTE: Nicht durch krieg / Sondern mit predigen vnd weissagen.
+1:11 VND es geschach des HERRN wort zu mir / vnd sprach / Jeremia / was sihestu? Jch sprach / ich sehe einen wackern Stab.
+1:12 Vnd der HERR sprach zu mir / Du hast recht gesehen / Denn ich wil wacker sein vber mein wort / das ichs thue.
+1:13 Vnd es geschach des HERRN wort zum andern mal zu mir / vnd sprach / Was sihestu? Jch sprach / ich sehe ein heis siedend Töpffen von Mitternacht her.
+1:14 Vnd der HERR sprach zu mir / Von Mitternacht wird das Vnglück ausbrechen vber alle die im Lande wonen.
+1:15 Denn sihe / Jch wil ruffen alle Fürsten in den Königreichen gegen Mitternacht spricht der HERR / Das sie komen sollen / vnd jre Stüele setzen fur den Thoren zu Jerusalem / vnd rings vmb die mauren her / vnd fur alle stedte Juda.
+1:16 Vnd ich wil das Recht lassen vber sie gehen / vmb aller jre bosheit willen / Das sie mich verlassen / vnd reuchern andern Göttern / vnd beten an jrer hende werck.
+1:17 SO begürte nu deine Lenden / vnd mache dich auff / vnd predige jnen / alles was ich dich heisse. Fürchte dich nicht fur jnen / als solt ich dich abschrecken /
+NOTE: Vnter Gottes namen schreckt man die rechten Prediger. Ey du bist ein Ketzer / Du predigest wider Gott vnd seine Kirche / etc. Da darffs wol dieses Trosts / das man wisse / Gott thue es nicht.
+1:18 Denn ich wil dich heute zur festen Stad / zur eisern Seule / zur ehernen Mauren machen im gantzen Lande / wider die Könige Juda / wider jre Fürsten / wider jre Priester / wider das Volck im Lande /
+1:19 Das / wenn sie gleich wider dich streiten / dennoch nicht sollen wider dich siegen / Denn ich bin bey dir / spricht der HERR / das ich dich errette.
+XREF: Luc. 12; 1. Pet. 1.

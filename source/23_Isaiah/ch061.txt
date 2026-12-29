@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 61
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+61:1 DER Geist des HErrn HERRN ist vber mir / Darumb hat mich der HERR gesalbet. Er hat mich gesand den Elenden zu predigen / die zubrochen Hertzen zu verbinden / zu predigen den Gefangenen eine erledigung / den Gebundenen eine öffenung.
+61:2 Zu predigen ein gnedigs Jar des HERRN / vnd einen tag der rache vnsers Gottes / Zu trösten alle Trawrigen.
+61:3 Zu schaffen den Trawrigen zu Zion / das jnen schmuck fur aschen / vnd Freudenöl fur trawrigkeit / vnd schöne Kleider fur ein betrübten Geist gegeben werde / Das sie genennet werden Bewme der gerechtigkeit / Pflantzen des HERRN / zum preise.
+61:4 Sie werden die alten Wüstung bawen / vnd was vorzeiten zustöret ist / auffbringen / Sie werden die verwüsten Stedte so fur vnd fur zerstöret gelegen sind / vernewen.
+XREF: Luc. 4.
+61:5 FREmbde werden stehen vnd ewr Herde weiden / vnd Auslender werden ewer Ackerleute vnd Weingertner sein.
+61:6 Jr aber sollet Priester des HERRN heissen / vnd man wird euch Diener vnsers Gottes nennen / Vnd werdet der Heiden güter essen / vnd vber jrer Herrligkeit euch rhümen.
+61:7 Fur ewer schmach sol zwifeltigs komen / vnd fur die schande sollen sie frölich sein auff jren ackern / Denn sie sollen zwifeltigs besitzen / in jrem Lande / Sie sollen ewige Freude haben.
+61:8 Denn ich bin der HERR der das Rechte liebet / Vnd hasse reubische Brandopffer / Vnd wil schaffen / das jr Erbeit sol gewis sein / vnd ein ewigen Bund wil ich mit jnen machen.
+NOTE: Das sind alle Gottesdienst / so nicht Gottes ehre suchen / sondern eigen nutz / rhum vnd freude.
+61:9 Vnd man sol jren Samen kennen vnter den Heiden / vnd jre Nachkomen vnter den Völckern / Das / wer sie sehen wird / sol sie kennen / das sie ein Samen sind gesegenet vom HERRN.
+61:10 Jch frewe mich im HERRN / vnd meine seele ist frölich in meinem Gott. Denn er hat mich angezogen mit Kleidern des Heils / Vnd mit dem Rock der Gerechtigkeit gekleidet. Wie einen Breutigam mit priesterlichem Schmuck gezieret / Vnd wie eine Braut in jrem Geschmeide berdet.
+NOTE: Priester waren herrlich / vnd doch ehrbarlich geschmückt. Also ist des Breutgams schmuck nicht bübisch / sondern ehrlich. Er wil aber das Christus zugleich Priester vnd Breutgam sey.
+61:11 DEnn gleich wie gewechs aus der Erden wechst / Vnd samen im Garten auffgehet. Also wird Gerechtigkeit vnd Lob fur allen Heiden auffgehen / Aus dem HErrn HERRN.

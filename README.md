@@ -1,0 +1,87 @@
+# Luther 1545 (*Letzte Hand*) — Direct English Translation Kit
+
+A complete, direct modern-English translation of **Martin Luther's 1545 German Bible** (*Biblia Deudsch / Letzte Hand*), including Luther's marginal study notes and cross-references, built with strict automated guardrails and verified against 1545 Wittenberg print scans.
+
+> **Core Rule (`USER_LAW.txt`):** Truth outranks readability. No English Bible is a source, a check, a model, or a target. Luther's printed 1545 German decides each line.
+
+---
+
+## Corpus at a Glance
+
+| Metric | Count |
+| :--- | ---: |
+| **Total Books** | **76** (39 OT + 27 NT + 10 Apocrypha) |
+| **Chapters** | **1,338** (`1,189` canon + `149` Apocrypha) |
+| **Verses** | **35,764** (`31,174` canon + `4,590` Apocrypha) |
+| **Translated Luther `NOTE`s** | **3,671** |
+| **Preserved `XREF` Lines** | **2,335** |
+| **Automated Gate (`check.py --all`)** | **0 failures** |
+| **Test Suites** | **`33/33` kit tests + `4/4` audit-pipeline tests passing** |
+
+---
+
+## Read & Download
+
+Ready-to-read compiled editions (all 76 books, rebuilt after the final pre-publication audit):
+
+- **Whole Bible (`.txt`):** [`compiled/Luther_1545_English.txt`](compiled/Luther_1545_English.txt)
+- **Whole Bible (`.md`):** [`compiled/Luther_1545_English.md`](compiled/Luther_1545_English.md)
+- **Whole Bible (`.docx`):** [`compiled/Luther_1545_English.docx`](compiled/Luther_1545_English.docx)
+- **Individual Books (`.txt`, `.md`, `.docx`):** [`compiled/books/`](compiled/books/)
+
+Canonical and Apocryphal chapter-by-chapter files live in [`output/`](output/), paired 1-to-1 with the plain-text 1545 German source in [`source/`](source/).
+
+---
+
+## Distinctive Features
+
+- **Direct from Luther's 1545 *Letzte Hand* Early New High German** — not the later modernized *Bolsinger* / *Canstein* spelling tradition.
+- **No Comma Johanneum** at `1 John 5:7–8`, faithful to Luther's 1545 text.
+- **Key Lutheran wording preserved:** `allein / alleine` → `"alone"` (`Romans 3:28`: *"alone through faith"*), `gerecht werden` → `"become righteous"`, `rechtfertigen` → `"justify"`, `Busse` → `"repentance"` (never *"penance"*), `Gnade` → `"grace"`, `Gemeine` → `"congregation"` (never *"church"* unless German has `Kirche`), `Heiland` → `"Savior"`.
+- **Divine-name distinction preserved:** `HERR / HERRN / HERRE` → **`LORD`**, while `HErr / Herr` → **`Lord`** / **`lord`**.
+- **Printed personal names retained:** `Jhesus`, `Dauid`, `Jsaias`, `Elias`, `Mose` (where print has `Mose`), etc.
+- **1545 Print Outranks Electronic XML:** Verified discrepancies in the digital Zefania XML are logged with Archive.org Wittenberg page citations in [`source/_original/print_corrections.json`](source/_original/print_corrections.json).
+
+---
+
+## Documentation & Quality Reports
+
+| Document | Contents |
+| :--- | :--- |
+| [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) | Translation process, source/print authority, AI models & tools used, custom `luther1545-accuracy-audit` skill, and automated guardrails |
+| [`docs/AUDIT_AND_ACCURACY.md`](docs/AUDIT_AND_ACCURACY.md) | Multi-pass audit architecture, 1545 scan verification log, before→after QA scorecard, and honest review scope |
+| [`docs/COMPARISON_REPORT.md`](docs/COMPARISON_REPORT.md) | Post-hoc textual similarity benchmark vs. KJV & BBE (plus instructions to run locally against NKJV & NIV) |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to spot-check chapters, verify 1545 scans, and submit issues or pull requests |
+| [`USER_LAW.txt`](USER_LAW.txt) | The governing authority hierarchy for the translation |
+| [`SOURCE_AND_LICENSE.txt`](SOURCE_AND_LICENSE.txt) | Full attribution for the Public Domain 1545 German XML source |
+| [`README.txt`](README.txt) | Original kit quick-reference guide |
+
+---
+
+## Quick Start (Python 3.9+, Standard Library Only)
+
+```powershell
+# Verify all 1,338 chapters against structural & glossary rules
+py check.py --all --quiet
+
+# Run kit and audit-pipeline test suites
+py -m unittest discover tests
+py -m unittest discover .agents\skills\luther1545-accuracy-audit\scripts
+
+# Look up how any German term is translated across the corpus
+py concord.py rechtfertig
+py concord.py --english worship
+
+# Rebuild compiled/ (.txt, .md, .docx)
+py compile.py --all
+
+# Compare canon post-hoc against an external translation JSON or TXT
+py compare_translations.py --json path\to\KJV.json --name KJV
+```
+
+---
+
+## License
+
+- **English Translation, Scripts, Audit Tooling & Docs:** [MIT License](LICENSE) — Copyright (c) 2026 Kaiotei.
+- **1545 German Source Text (`source/`):** Public Domain — Zefania XML `LUT.1545.LH` / CrossWire `GerLut1545lh` (see [`SOURCE_AND_LICENSE.txt`](SOURCE_AND_LICENSE.txt)).

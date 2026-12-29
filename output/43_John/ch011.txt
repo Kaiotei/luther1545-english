@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 11
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 But one lay sick, named Lazarus, of Bethania, in the village of Maria and her sister Martha.
+11:2 But Maria was she who had anointed the Lord with salve, and dried his feet with her hair. That same one's brother Lazarus was sick.
+11:3 Then his sisters sent to him, and had it said to him, Lord, see, he whom you have dear lies sick.
+11:4 When Jhesus heard that, he said, The sickness is not to death, but to the honor of God, that the Son of God be honored through it.
+11:5 But Jhesus had Martham dear, and her sister, and Lazarum.
+11:6 When he now heard that he was sick, he stayed two days at the place where he was.
+11:7 After that he says to his disciples, Let us go again into Judeam.
+11:8 His disciples said to him, Master, that other time the Jews wanted to stone you, and you will go there again?
+11:9 Jhesus answered, Are there not twelve hours of the day? Whoever walks by day does not strike himself, for he sees the light of this world.
+11:10 But whoever walks by night strikes himself, for there is no light in him.
+11:11 Such he said, and after that he says to them, Lazarus, our friend, sleeps. But I go, that I wake him.
+11:12 Then his disciples said, Lord, if he sleeps, it will become better with him.
+11:13 But Jhesus spoke of his death. But they meant that he spoke of the bodily sleep.
+11:14 Then Jhesus said it freely out to them, Lazarus has died,
+11:15 and I am glad for your sake that I have not been there, so that you believe. But let us go to him.
+11:16 Then Thomas, who is named Twin, said to the disciples, Let us go with him, that we die with him.
+11:17 Then Jhesus came, and found that he had already lain four days in the grave.
+11:18 But Bethania was near by Jerusalem, about fifteen field-ways.
+11:19 And many Jews had come to Martha and Maria, to comfort them over their brother.
+11:20 When Martha now hears that Jhesus comes, she goes to meet him. But Maria stayed sitting at home.
+11:21 Then Martha said to Jhesu, Lord, if you had been here, my brother would not have died.
+11:22 But I also know still that what you ask of God, that God will give you.
+11:23 Jhesus says to her, Your brother shall rise.
+11:24 Martha says to him, I know well that he will rise in the resurrection on the Last Day.
+11:25 Jhesus says to her, I am the resurrection and the life. Whoever believes in me will live, even if he died,
+11:26 and whoever lives and believes in me will never more die. Do you believe that?
+11:27 She says to him, Lord, yes, I believe that you are Christus, the Son of God, who has come into the world.
+11:28 And when she had said that, she went and called her sister Maria secretly, and said, The master is here, and calls you.
+11:29 That same one, when she heard that, stood up in haste, and came to him.
+11:30 For Jhesus had not yet come into the village, but was still at the place where Martha had come to meet him.
+11:31 The Jews who were with her in the house and comforted her, when they saw Mariam, that she stood up in haste and went out, followed after her, and said, She goes to the grave, that she weep there.
+11:32 When Maria now came where Jhesus was, and saw him, she fell at his feet, and said to him, Lord, if you had been here, my brother would not have died.
+11:33 When Jhesus saw her weep, and the Jews also weep who came with her, he became grim in the Spirit, and troubled himself,
+11:34 and said, Where have you laid him? They said to him, Lord, come and see it.
+11:35 And Jhesu's eyes went over.
+11:36 Then the Jews said, See, how he has had him so dear.
+11:37 But some among them said, Could he who has opened the eyes of the blind one not bring it about that this one also not die?
+11:38 But Jhesus became grim again in himself, and came to the grave. But it was a cleft, and a stone laid upon it.
+11:39 Jhesus said, Lift the stone off. Martha, the sister of the deceased, says to him, Lord, he already stinks, for he has lain four days.
+11:40 Jhesus says to her, Have I not said to you, If you would believe, you should see the glory of God.
+11:41 Then they lifted off the stone where the deceased lay. But Jhesus lifted his eyes up, and said, Father, I thank you that you have heard me.
+11:42 Yet I know that you hear me at all times. But for the sake of the people that stands around, I say it, that they believe that you have sent me.
+11:43 When he had said that, he cried with a loud voice, Lazare, come out here.
+11:44 And the deceased came out, bound with grave-cloths at feet and hands, and his face covered with a sweat-cloth. Jhesus says to them, Loose him, and let him go.
+11:45 Many now of the Jews who had come to Maria, and saw what Jhesus did, believed in him.
+11:46 But some of them went to the Pharisees, and told them what Jhesus had done.
+11:47 Then the high priests and the Pharisees gathered a council, and said, What do we do? This human does many signs.
+11:48 If we let him thus, they will all believe in him. Then the Romans will come, and take from us land and people.
+11:49 But one among them, Caiphas, who was high priest of that year, said to them, You know nothing,
+11:50 and you also consider nothing. It is better for us that one human die for the people, than that the whole people perish.
+11:51 But he did not speak such of himself, but because he was high priest of that same year, he prophesied. For Jhesus was to die for the people,
+11:52 and not for the people alone, but that he bring together the children of God who were scattered.
+11:53 From that day on they took counsel how they might kill him.
+11:54 But Jhesus walked no more freely among the Jews, but went from there into a region near by the wilderness, into a city called Ephrem, and had his being there with his disciples.
+11:55 But the Jews' Passover was near, and many went up to Jerusalem out of the region, before the Passover, that they cleanse themselves.
+11:56 Then they stood and asked after Jhesu, and spoke with one another in the temple, What does it seem to you, that he does not come to the feast?
+11:57 But the high priests and Pharisees had let a command go out, that if someone knew where he was, he should report it, that they seize him.

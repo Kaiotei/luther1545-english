@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 146
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+146:1 Halelu ia. Lobe den HERRN meine Seele /
+146:2 Jch wil den HERRN loben / so lange ich lebe / Vnd meinem Gott lobsingen / weil ich hie bin.
+146:3 VErlasset euch nicht auff Fürsten / Sie sind Menschen / die können ja nicht helffen.
+146:4 Denn des menschen Geist mus dauon / vnd er mus wider zu Erden werden / Als denn sind verloren alle seine Anschlege.
+NOTE: Der auff Menschen hoffet / dem feilen seine anschlege / vnd ist vmbsonst.
+146:5 WOL dem / des Hülffe der Gott Jacob ist / Des hoffnung auff dem HERRN seinem Gott stehet.
+146:6 Der Himel / Erden / Meer / vnd alles was drinnen ist / gemacht hat / Der glauben helt ewiglich.
+146:7 Der Recht schaffet denen / so gewalt leiden / Der die Hungerigen speiset.
+146:8 Der HERR löset die Gefangenen / Der HERR machet die Blinden sehend / Der HERR richt auff die nidergeschlagen sind / Der HERR liebet die Gerechten.
+146:9 Der HERR behütet Frembdlinge vnd Waisen / vnd erhelt die Widwen / Vnd keret zu rück den weg der Gottlosen.
+NOTE: Er treibet das widerspiel mit jnen.
+146:10 Der HERR ist König ewiglich / Dein Gott Zion fur vnd fur / Halelu ia.

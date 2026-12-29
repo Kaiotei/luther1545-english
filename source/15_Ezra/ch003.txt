@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 3
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 VND da man erlanget hatte den siebenden monden / vnd die kinder Jsrael nu in jren Stedten waren / kam das volck zusamen wie ein Man gen Jerusalem.
+3:2 Vnd es macht sich auff Jesua / der son Jozadak / vnd seine brüder die Priester / vnd Serubabel der son Sealthiel / vnd seine Brüder / vnd baweten den Altar des Gottes Jsrael / Brandopffer drauff zu opffern / wie es geschrieben stehet im gesetze Mose des mans Gottes.
+NOTE: Jesua vnd Serubabel bawen den Altar etc.
+3:3 Vnd richten zu den Altar auff sein gestüle (Denn es war ein schrecken vnter jnen von den Völckern in Lendern) vnd opfferten dem HERRN Brandopffer drauff / des morgens vnd des abends.
+XREF: Math. 1.
+3:4 VND hielten der Laubhütten Fest / wie geschrieben stehet / vnd theten Brandopffer alle tage nach der zal wie sichs gebürt / einen jglichen tag sein Opffer.
+NOTE: Laubhütten Fest gehalten etc.
+3:5 Darnach auch die teglichen Brandopffer / vnd der Newmonden / vnd aller Festtagen des HERRN die geheiliget waren / vnd allerley freiwillige Opffer / die sie dem HERRN freiwillig theten.
+3:6 Am ersten tage des siebenden monden / fiengen sie an dem HERRN Brandopffer zuthun / Aber der grund des Tempels des HERRN war noch nicht gelegt.
+3:7 Sie gaben aber geld den Steinmetzen vnd Zimmerleuten / vnd speis vnd tranck vnd öle denen zu Zidon vnd zu Tyro / das sie Cedern holtz vom Libanon auffs Meer gen Japho brechten / nach dem befelh Cores des königs in Persen an sie.
+XREF: Leui. 23.
+3:8 JM andern jar jrer zukunfft zum hause Gottes gen Jerusalem des andern monden / fiengen an Serubabel / der son Sealthiel / vnd Jesua der son Jozadak / vnd die vbrigen jrer brüder / Priester vnd Leuiten / vnd alle die vom Gefengnis komen waren gen Jerusalem / vnd stelleten die Leuiten von zwenzig jaren vnd drüber / zu treiben das werck am Hause des HERRN.
+3:9 Vnd Jesua stund mit seinen sönen vnd brüdern / vnd Kadmiel mit seinen sönen / vnd die kinder Juda / wie ein Man / zu treiben die Erbeiter am hause Gottes / nemlich / die kinder Henadad mit jren kindern vnd jren brüdern die Leuiten.
+3:10 VND da die Bawleute den Grund legten am Tempel des HERRN / stunden die Priester angezogen / mit Drometen / vnd die Leuiten die kinder Assaph mit Cymbeln zu loben den HERRN mit dem geticht Dauid des Königes Jsrael.
+NOTE: Grund des Tempels gelegt.
+3:11 Vnd sungen vmb einander mit loben vnd dancken dem HERRN / Das er gütig ist / vnd seine Barmhertzigkeit ewiglich weret vber Jsrael. Vnd alles volck dönet laut mit loben den HERRN / das der grund am Hause des HERRN gelegt war.
+3:12 Aber viel der alten Priester vnd Leuiten vnd öbersten Veter / die das vorige Haus gesehen hatten / vnd dis Haus fur jren augen gegründet ward / weineten sie laut / Viel aber döneten mit freuden / das das geschrey hoch erschal /
+3:13 Das das Volck nicht erkennen kund das dönen mit freuden / fur dem geschrey des weinens im volck / Denn das volck dönete laut / das man das geschrey ferne hörete.

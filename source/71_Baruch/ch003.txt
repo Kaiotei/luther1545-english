@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Baruch (Baruch) 3
+# German short name: Bar
+# Folder: 71_Baruch
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 ALlmechtiger HERR / du Gott Jsrael / Jn dieser grosser angst vnd not schrey ich zu dir /
+3:2 Höre vnd sey gnedig HERR / Denn wir haben wider dich gesündiget /
+3:3 Du regierest fur vnd fur / Wir aber vergehen jmerdar.
+3:4 Allmechtiger HERR / du Gott Jsrael / höre nu das gebete Jsrael / die dem Tod im rachen stecken / vnd das gebet der Kinder / die sich an dir versündiget / vnd der stim des HERRN jres Gottes nicht gehorcht haben / Darumb ist auch die Straffe stets hinder vns her gewest.
+3:5 GEdencke nicht der missethat vnser Veter / Sondern gedencke jtzt an deine Hand vnd an deinen Namen /
+3:6 Denn du bist ja HERR vnser Gott / So wollen wir Herr dich loben.
+3:7 Denn darumb hastu deine furcht in vnser hertz gegeben / das wir deinen Namen anruffen / vnd dich in vnserm Gefengnis loben sollen. Denn alle missethat vnser Veter / die fur dir gesündiget haben / gehet zu hertzen / vns /
+3:8 die wir jtzt sind in vnserm Gefengnis / da hin du vns verstossen hast / zur schmach / zum fluch vnd grewel / vmb aller missethat willen vnser Veter / die von dem HERRN jrem Gott abgewichen sind.
+3:9 HOre Jsrael die Gebot des lebens / mercke vleissig drauff / vnd behalt sie wol.
+3:10 Wie kompt es Jsrael / Das du in der heiden Land verschmachtest?
+3:11 Das du in eim frembden Land bist? Das du dich verunreinigst vnter den Todten? Das du vnter die gerechnet bist / die in die Helle faren?
+3:12 Das ist die vrsach / Das du den Brunnen der Weisheit verlassen hast.
+3:13 Werestu auff Gottes wege blieben / du hettest wol jmerdar im Friede gewonet.
+3:14 SO lerne nu rechte Weisheit / Auff das du erfarest / wer der sey / der langes Leben / güter / freude vnd friede gibt.
+3:15 Wer weis / wo sie wonet? Wer ist in jr Kemerlin komen?
+3:16 Wo sind die Fürsten der Heiden / die vber das wild auff erden herrschen?
+3:17 Die da spielen mit den vogeln des Himels? Die silber vnd gold samlen / Darauff die Menschen jr vertrawen setzen / vnd können sein nimer sat werden?
+3:18 (Denn sie werben Geld / vnd sind geulissen drauff / vnd ist doch als vergeblich)
+3:19 Sie sind vertilget vnd in die Helle gefaren / vnd andere sind an jre stad komen.
+3:20 Die Nachkomen sehen zwar wol das Liecht / vnd wonen auff dem Erdboden / Vnd treffen doch den weg nicht / da man die Weisheit findet /
+3:21 Denn sie verachten sie / Da zu jre Kinder sind auch jrre gangen.
+3:22 JN Canaan höret man nichts von jr. Zu Theman sihet man sie nicht.
+3:23 Die kinder Hagar forschen der jrrdischen Weisheit zwar wol nach. Desgleichen die Kauffleut von Meran / vnd die zu Theman / die sich klug düncken / Aber sie treffen doch den weg nicht / da man die Weisheit findet.
+3:24 O Jsrael wie herrlich ist das Haus des HERRN / wie weit vnd gros ist die Stet seiner Wonung?
+3:25 Sie hat kein ende / vnd ist vnmeslich hoch.
+3:26 Es waren vorzeiten Risen / grosse berümbte Leute / vnd gute Krieger /
+3:27 Die selbigen hat der HERR nicht erwelet / noch jnen den weg des Erkentnis offenbart /
+3:28 Vnd weil sie die weisheit nicht hatten / sind sie vntergangen in jr Torheit.
+3:29 WEr ist gen Himel gefaren / vnd hat sie geholet / vnd aus den Wolcken herab bracht?
+3:30 Wer ist vber Meer geschiffet / vnd hat sie funden / vnd vmb köstlich Gold her gebracht?
+3:31 Summa / Es ist niemand der den weg wisse / da man die Weisheit findet.
+3:32 DEr aber alle ding weis / kennet sie / vnd hat sie durch seinen verstand funden. Der den Erdboden bereitet hat auff ewige zeit / vnd jn erfüllet mit allerley Thieren.
+3:33 Der das Liecht lesst auffgehen / vnd wenn er jm widerrüfft / mus es jm gehorchen.
+3:34 Die Sterne leuchten in jrer Ordenung mit freuden / vnd wenn er sie erfur rüffet / antworten sie /
+3:35 Hie sind wir / vnd leuchten mit freuden / vmb des willen der sie geschaffen hat.
+3:36 Das ist vnser Gott / vnd keiner ist jm zuvergleichen /
+3:37 Der hat die Weisheit funden / vnd hat sie gegeben Jacob seinem Diener / vnd Jsrael seinem Geliebten.
+3:38 Darnach ist sie erschienen auff Erden / vnd hat bey den Leuten gewonet.

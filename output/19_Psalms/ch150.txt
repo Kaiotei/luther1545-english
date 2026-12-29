@@ -1,0 +1,14 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 150
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+150:1 Halelu ia. Praise the LORD in his sanctuary; praise him in the firmament of his might.
+150:2 Praise him in his deeds; praise him in his great glory.
+150:3 Praise him with trumpets; praise him with psaltery and harps.
+150:4 Praise him with timbrels and round dance; praise him with strings and pipes.
+150:5 Praise him with clear cymbals; praise him with well-sounding cymbals.
+150:6 Let everything that has breath praise the LORD. Halelu ia.

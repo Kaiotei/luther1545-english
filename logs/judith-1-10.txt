@@ -1,0 +1,14 @@
+JUDITH 1-10
+2026-12-01. Checker passed: py check.py --book Judith --range 1-10. No warn lines.
+
+RENDERINGS
+allein = alone: 3:11, 5:2, 5:15, 6:2, 8:16, 8:27, 9:14.
+Gnade = grace. vngnade in 8:10 = displeasure, not favor.
+HERR = the LORD. Herr of Holofernes or a human = lord.
+Names kept as printed: NebucadNezar, Holofernes / Holoferni / Holofernem / Holofernis, Arphaxad, Achior, Osias / Osia / Osiam, Judith, Abra, Rottenmeer, Sina, Haram, Phrat, SyrienSobal, Lyblien, Cilicien, Damasken.
+Anfechtung in 8:19 = spiritual trial. Moses in 8:20 kept as printed; Mosen in 4:12 kept.
+Heiden = heathen. No Kirche, so no church.
+
+FOR REVIEW
+Judith 5:9 "jrem HERRN" rendered "their LORD." The German marks the divine name there.
+Judith 9:8 "heissest billich, HERR" kept as "rightly called LORD."

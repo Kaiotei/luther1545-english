@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 24
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 And to Mose he said, Climb up to the LORD, you and Aaron, Nadab and Abihu, and the seventy elders of Jsrael, and worship from afar.
+24:2 But let Mose alone come near to the LORD, and do not let those come near, and let the people also not come up with him.
+24:3 Mose came and told the people all the words of the LORD and all the rights. Then all the people answered with one voice and said, All the words that the LORD has said we will do.
+24:4 Then Mose wrote all the words of the LORD, and got up early in the morning, and built an altar at the foot of the mountain, with twelve pillars, according to the twelve tribes of Jsrael.
+24:5 And he sent young men of the children of Jsrael, that they offered burnt offerings on it, and thank offerings to the LORD of bulls.
+XREF: Exo. 19.
+24:6 And Mose took half of the blood and put it in a basin; the other half he sprinkled on the altar.
+24:7 And he took the book of the covenant and read it before the ears of the people. And when they said, All that the LORD has said we will do and obey,
+24:8 then Mose took the blood and sprinkled the people with it, and said, See, this is blood of the covenant that the LORD makes with you over all these words.
+24:9 Then Mose, Aaron, Nadab and Abihu, and the seventy elders of Jsrael climbed up,
+24:10 and saw the God of Jsrael. Under his feet it was like a beautiful sapphire, and like the form of heaven when it is clear.
+24:11 And he did not lay his hand on those same rulers in Jsrael. And when they had looked upon God, they ate and drank.
+NOTE: He does not terrify them with thunder and lightning, as the people was terrified before, chap. 20.
+24:12 And the LORD said to Mose, Come up to me on the mountain and remain there, that I may give you stone tablets, and law, and commandment, which I have written, that you may teach them.
+24:13 Then Mose got up, and his servant Josua, and climbed up the mountain of God,
+24:14 and said to the elders, Remain here until we come back to you. See, Aaron and Hur are with you; if anyone has a matter, let him come before them.
+24:15 Now when Mose came up the mountain, a cloud covered the mountain,
+24:16 and the glory of the LORD dwelt on the mountain Sinai, and covered it with the cloud six days, and called Mose on the seventh day out of the cloud.
+24:17 And the appearance of the glory of the LORD was like a consuming fire on the top of the mountain before the children of Jsrael.
+24:18 And Mose went into the midst of the cloud, and climbed up the mountain, and remained on the mountain forty days and forty nights.
+NOTE: Moses stays on the mountain 40 days.
+XREF: Ex. 34.; Ex. 35.

@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Ephesians (Epheser) 2
+# German short name: Eph
+# Folder: 49_Ephesians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 And you also, when you were dead through transgression and sin,
+2:2 in which you formerly walked, according to the course of this world, and according to the prince who reigns in the air, namely according to the spirit who at this time has his work in the children of unbelief,
+2:3 Under whom we also all formerly had our conduct in the lusts of our flesh, and did the will of the flesh and of reason, and were also children of wrath by nature, just as the others also.
+2:4 But God, who is rich in mercy, through his great love with which he has loved us,
+2:5 When we were dead in sins, has made us alive together with Christo (for by grace you are saved),
+2:6 and has raised us together with him, and set us together with him in the heavenly being, in Christo Jhesu,
+2:7 So that he might show in the coming times the overflowing riches of his grace through his goodness toward us in Christo Jhesu.
+2:8 For by grace you are saved, through faith, and that not of yourselves; it is God's gift,
+2:9 not of works, so that no one may boast.
+2:10 For we are his work, created in Christo Jhesu for good works, for which God has prepared us beforehand, that we should walk in them.
+2:11 Therefore remember that you, who formerly were Gentiles according to the flesh, and were called the foreskin by those who are called the circumcision according to the flesh, which happens with the hand,
+2:12 That you at that same time were without Christo, strangers and outside the citizenship of Jsrael, and strangers to the testaments of the promise, from which you had no hope, and were without God in the world.
+2:13 But now you who are in Christo Jhesu, and formerly were far, have become near through the blood of Christi.
+2:14 For he is our peace, who has made one out of both, and has broken down the fence that was between, in that through his flesh he took away the enmity,
+2:15 namely the Law, which was set in commandments, so that out of two he might create in himself one new human, and make peace,
+NOTE: The Law was the enmity between Gentiles and Jews, for by it the Jews wanted to be better. But now that all together, without Law, have the Spirit through Christum, such enmity has an end, and one is as the other.
+2:16 and that he might reconcile both with God in one body through the cross, and has killed the enmity through himself.
+2:17 And he has come, has proclaimed in the Gospel the peace to you who were far, and to those who were near.
+2:18 For through him we both have the access in one Spirit to the Father.
+2:19 So now you are no longer guests and strangers, but citizens with the saints, and God's household members,
+2:20 built on the foundation of the apostles and prophets, where Jhesus Christus is the cornerstone,
+2:21 On whom the whole building, fitted together, grows into a holy temple in the Lord,
+2:22 On whom you also are built together into a dwelling of God in the Spirit.

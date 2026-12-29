@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 20
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 And the LORD spoke with Mose and said:
+20:2 Say to the children of Jsrael: Whoever among the children of Jsrael, or a stranger who dwells in Jsrael, gives of his seed to the Molech, he shall die the death; the people in the land shall stone him.
+NOTE: That is, of his children.
+20:3 And I will set my face against such a human, and will root him out from his people, because he has given of his seed to the Molech, and defiled my sanctuary, and profaned my holy name.
+20:4 And if the people in the land would look through the fingers at the human who has given of his seed to the Molech, so that they do not kill him,
+20:5 then I myself will set my face against that same human and against his family, and will root out from their people him and all who have whored after him with the Molech.
+XREF: Leui. 18.; Psal. 106.
+20:6 When a soul will turn to the soothsayers and sign-interpreters, so that it whores after them, then I will set my face against that same soul and will root it out from its people.
+20:7 Therefore sanctify yourselves and be holy, for I am the LORD your God,
+20:8 and keep my statutes and do them; for I am the LORD who sanctifies you.
+XREF: Leui. 19.
+20:9 Whoever curses his father or his mother shall die the death. His blood be on him, because he has cursed his father or mother.
+XREF: Exo. 21.; Prou. 10.; Matt. 15.
+20:10 Whoever breaks marriage with anyone's wife shall die the death, both adulterer and adulteress, because he has broken marriage with his neighbor's wife.
+XREF: Deut. 22.; Matt. 5.; Johan. 8.
+20:11 When anyone sleeps with his father's wife, so that he has bared his father's shame, they shall both die the death; their blood be on them.
+XREF: Leui. 18.; Deut. 27.
+20:12 When anyone sleeps with his daughter-in-law, then they shall both die the death, for they have committed a disgrace; their blood be on them.
+20:13 When anyone sleeps with a boy as with a woman, they have done an abomination, and they shall both die the death; their blood be on them.
+20:14 When anyone takes a woman and her mother besides, he has incurred a vice. One shall burn him with fire, and both of them also, so that there be no vice among you.
+20:15 When anyone lies with livestock, he shall die the death, and the animal one shall slay.
+XREF: Exo. 22.
+20:16 When a woman goes to any animal, so that she has to do with it, you shall kill her and the animal also; they shall die the death; their blood be on them.
+20:17 When anyone takes his sister, his father's daughter or his mother's daughter, and looks at her shame, and she in turn at his shame, that is a blood-disgrace. They shall be rooted out before the people of their nation. For he has uncovered his sister's shame; he shall carry his misdeed.
+20:18 When a man sleeps with a woman at the time of her sickness and uncovers her shame, and uncovers her fountain, and she uncovers the fountain of her blood, they shall both be rooted out from their people.
+20:19 The shame of your mother's sister and the shame of your father's sister you shall not bare; for such a one has uncovered his nearest blood-relative, and they shall carry their misdeed.
+XREF: Leui. 18.
+20:20 When anyone sleeps with the wife of his father's brother, he has bared his uncle's shame. They shall carry their sin; without children they shall die.
+20:21 When anyone takes his brother's wife, that is a shameful deed. They shall be without children, because he has bared his brother's shame.
+20:22 So now keep all my statutes and my rights, and do according to them, so that the land into which I lead you, that you dwell in it, does not spew you out.
+20:23 And do not walk in the statutes of the heathen whom I will thrust out before you. For they have done all such things, and I have had an abomination of them.
+20:24 But to you I say: You shall possess their land; for I will give you a land as an inheritance in which milk and honey flow. I am the LORD your God, who has separated you from the peoples,
+20:25 that you also shall separate the clean livestock from the unclean, and unclean birds from the clean, and not defile your souls with livestock, with birds, and with all that creeps on the earth, which I have separated for you, that it be unclean.
+20:26 Therefore you shall be holy to me; for I the LORD am holy, who has separated you from the peoples, that you were mine.
+XREF: Leui. 11.; Leu. 19.; Deut. 14.
+20:27 When a man or woman will be a soothsayer or sign-interpreter, they shall die the death; one shall stone them; their blood be on them.
+XREF: Deut. 18.

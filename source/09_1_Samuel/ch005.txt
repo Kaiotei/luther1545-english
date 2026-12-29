@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 5
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 DJE Philister aber namen die Lade Gottes / vnd brachten sie von EbenEzer gen Asdod /
+5:2 in das haus Dagon / vnd stelleten sie neben Dagon.
+5:3 Vnd da die von Asdod des andern morgens früe auff stunden / funden sie Dagon auff seinem andlitz ligen auff der erden / fur der Laden des HERRN / Aber sie namen den Dagon vnd setzten jn wider an seinen ort.
+5:4 Da sie aber des andern morgens früe auff stunden / funden sie Dagon aber mal auff seinem andlitz ligen auff der erden / fur der Laden des HERRN / Aber sein Heubt vnd seine beide Hende abgehawen / auff der schwelle / das der strumpff allein drauff lag.
+5:5 Darumb tretten die Priester Dagon / vnd alle die in Dagon haus gehen / nicht auff die schwelle Dagon zu Asdod / bis auff diesen tag.
+5:6 ABer die hand des HERRN ward schweer vber die von Asdod / vnd verderbt sie / vnd schlug Asdod vnd alle jre grentze an heimlichen örten.
+5:7 Da aber die Leute zu Asdod sahen das so zugieng / sprachen sie / Lasst die Lade des Gottes Jsrael nicht bey vns bleiben / Denn seine hand ist zu hart vber vns vnd vnsern Gott Dagon.
+5:8 Vnd sandten hin vnd versamleten alle Fürsten der Philister zu sich / vnd sprachen / Was sollen wir mit der Lade Gottes Jsrael machen? Da antworten sie / Lasst die von Gath / die Lade des Gottes Jsrael vmb her tragen / Vnd sie trugen die Lade des Gottes Jsrael vmbher.
+5:9 Da sie aber dieselben vmbher trugen / ward durch die Hand des HERRN in der Stad ein seer gros Rumor / vnd schlug die Leute in der Stad / beide klein vnd gros / vnd kriegten heimliche Plage an heimlichen örten.
+5:10 DA sandten sie die Lade des HERRN gen Ekron. Da aber die Lade Gottes gen Ekron kam / schrien die von Ekron / Sie haben die Lade Gottes vmbher getragen zu mir / das sie mich tödte vnd mein volck.
+5:11 Da sandten sie hin / vnd versamleten alle Fürsten der Philister / vnd sprachen / Sendet die Lade des Gottes Jsrael wider an jren Ort / das sie mich vnd mein volck nicht tödte. Denn die hand Gottes machte ein seer gros rumor mit würgen in der gantzen Stad /
+5:12 Vnd welche Leute nicht sturben die wurden geschlagen an heimlichen örten / das das geschrey der Stad auff gen Himel gieng.

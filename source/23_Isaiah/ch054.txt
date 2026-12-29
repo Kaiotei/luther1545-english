@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 54
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+54:1 RHüme du Vnfruchtbare / die du nicht gebierest / Frew dich mit rhum vnd jauchtze die du nicht schwanger bist / Denn die Einsame hat mehr Kinder / weder die den Man hat / spricht der HERR.
+54:2 Mache den raum deiner Hütten weit / vnd breite aus die teppich deiner Wonung / spare sein nicht / Dehne deine Seyle lang / vnd stecke deine negel feste.
+54:3 Denn du wirst ausbrechen zur rechten vnd zur lincken / vnd dein Same wird die Heiden erben / vnd in den verwüsten Stedten wonen.
+XREF: Gal. 4.
+54:4 FVrcht dich nicht / denn du solt nicht zu schanden werden / Werd nicht blöde / denn du solt nicht zu spot werden / Sondern du wirst der schande deiner Jungfrawschafft vergessen / vnd der schmach deiner Widwenschafft nicht mehr gedencken.
+NOTE: Jungfrawschafft / Das du on Kinder vnd elend on man in leiden gewest bist.
+54:5 Denn der dich gemacht hat / ist dein Man / HERR Zebaoth heisset sein Name / vnd dein Erlöser der Heilige in Jsrael / der aller welt Gott genennet wird.
+54:6 DEnn der HERR hat dich lassen im geschrey sein / Das du seiest wie ein verlassen vnd von hertzen betrübt Weib / vnd wie ein Jungesweib / das verstossen ist / spricht dein Gott.
+54:7 JCH hab dich ein klein Augenblick verlassen / Aber mit grosser barmhertzigkeit wil ich dich samlen.
+54:8 Jch habe mein Angesicht im augenblick des Zorns ein wenig von dir verborgen / Aber mit ewiger Gnade wil ich mich dein erbarmen / spricht der HERR dein Erlöser.
+XREF: Psal. 30.
+54:9 DEnn solchs sol mir sein / wie das wasser Noah / da ich schwur / Das die wasser Noah solten nicht mehr vber den Erdboden gehen / Also hab ich geschworen / das ich nicht vber dich zörnen noch dich schelten wil.
+54:10 Denn es sollen wol Berge weichen vnd Hügel hin fallen / Aber meine Gnade sol nicht von dir weichen / vnd der Bund meines Friedes sol nicht hin fallen / spricht der HERR dein Erbarmer.
+XREF: Gen. 9.
+54:11 DV Elende / vber die alle Wetter gehen / vnd du Trostlose / Sihe / Jch wil deine steine wie einen schmuck legen / vnd wil deinen Grund mit Saphiren legen /
+54:12 Vnd deine Fenster aus Chrystallen machen / vnd deine Thore von Rubinen / vnd alle deine Grentzen von erweleten Steinen /
+54:13 Vnd alle deine Kinder gelert vom HERRN / Vnd grossen Fried deinen Kindern.
+54:14 Du solt durch Gerechtigkeit bereitet werden. Du wirst ferne sein von gewalt vnd vnrecht / Das du dich da fur nicht darffest fürchten / vnd von schrecken / Denn es sol nicht zu dir nahen.
+NOTE: Das ist / Freuel soltu nicht mehr leiden.
+XREF: Joh. 6; Rom. 5.
+54:15 SJhe / Wer wil sich wider dich rotten vnd dich vberfallen / So sie sich on Mich rotten?
+54:16 Sihe / Jch schaffs / das der Schmid / so die kolen im fewr auffbleset / einen Zeug draus mache / zu seinem werck / Denn ich schaffs / das der Verderber vmbkomet.
+NOTE: Das ist / das er sich selbs vnd die seinen / vnd nicht dich verderbe.
+54:17 Denn aller Zeug der wider dich zubereit wird / dem sol nicht gelingen / Vnd alle Zunge so sich wider dich setzt / soltu im gericht verdamnen. Das ist das Erbe der Knecht des HERRN / vnd jre Gerechtigkeit von Mir / spricht der HERR.

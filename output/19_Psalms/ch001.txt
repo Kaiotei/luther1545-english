@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 1
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Well for him who does not walk in the counsel of the godless, nor tread on the way of the sinners, nor sit where the mockers sit,
+NOTE: Who hold what God speaks and does for vain foolishness.
+1:2 but has delight in the Law of the LORD, and speaks of his Law day and night.
+1:3 He is like a tree planted by the water-brooks, which brings its fruit in its time, and its leaves do not wither; and what he does turns out well.
+XREF: Jere. 17.
+1:4 But the godless are not so, but like chaff that the wind scatters.
+1:5 Therefore the godless do not remain in the judgment, nor the sinners in the congregation of the righteous.
+NOTE: That is, they will neither have office nor otherwise remain in the congregation of Christians. Yes, they winnow themselves away like the chaff from the grain.
+1:6 For the LORD knows the way of the righteous; but the way of the godless passes away.

@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 97
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+97:1 The LORD is King; let the earth rejoice at this, and let the islands be joyful, as many as there are.
+97:2 Clouds and darkness are around him; righteousness and judgment are the fortress of his throne.
+97:3 Fire goes before him, and sets his enemies alight round about.
+97:4 His lightnings light up the earth; the earth sees and is terrified.
+97:5 Mountains melt like wax before the LORD, before the ruler of the whole earth.
+97:6 The heavens proclaim his righteousness, and all peoples see his honor.
+97:7 Let all be ashamed who serve the images and boast of the idols; worship him, all gods.
+XREF: Exo. 20.; Ebre. 1.
+97:8 Zion hears it and is glad, and the daughters of Juda are joyful, LORD, over your rule.
+97:9 For you, LORD, are the Most High in all lands; you are greatly exalted above all gods.
+97:10 You who love the LORD, hate evil; the LORD guards the souls of his saints; he will rescue them from the hand of the godless.
+97:11 For the righteous the light must always rise again, and joy for the pious hearts.
+NOTE: That is, fortune and salvation.
+97:12 You righteous, rejoice in the LORD, and thank him and praise his holiness.

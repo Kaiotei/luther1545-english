@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Zechariah (Sacharja) 1
+# German short name: Sach
+# Folder: 38_Zechariah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 In the eighth month of the second year of king Darij, this word of the LORD happened to Sacharja the son of Berechja, the son of Jddo, the prophet, and said,
+1:2 The LORD has been angry over your fathers.
+1:3 And say to them, Thus says the LORD Zebaoth, Turn to me, says the LORD Zebaoth, so I will turn to you, says the LORD Zebaoth.
+1:4 Be not like your fathers, to whom the former prophets preached and said, Thus says the LORD Zebaoth, Turn from your evil ways, and from your evil doings. But they did not obey, and did not regard me, says the LORD.
+1:5 Where now are your fathers, and the prophets? Do they still live?
+1:6 Is it not so, that my words and my statutes, which I commanded through my servants the prophets, have hit your fathers, so that they have had to turn and say, Just as the LORD Zebaoth intended to do to us, according as we went and did, so he has also done to us?
+1:7 On the twenty-fourth day of the eleventh month, which is the month Sebat, in the second year of king Darij, this word of the LORD happened to Sacharja the son of Berechja, the son of Jddo, the prophet, and said,
+1:8 I saw by night, and behold, a man sat on a red horse, and he halted under the myrtles in the meadow, and behind him were red, brown, and white horses.
+1:9 And I said, My lord, who are these? And the angel who spoke with me said to me, I will show you who these are.
+1:10 And the man who halted under the myrtles answered and said, These are those whom the LORD has sent out to pass through the land.
+1:11 But they answered the angel of the LORD, who halted under the myrtles, and said, We have gone through the land, and behold, all lands sit still.
+1:12 Then the angel of the LORD answered and said, LORD Zebaoth, how long then will you not have mercy on Jerusalem, and on the cities of Juda, over which you have been angry these seventy years?
+1:13 And the LORD answered the angel who spoke with me friendly words and comforting words.
+1:14 And the angel who spoke with me said to me, Preach and say, Thus says the LORD Zebaoth, I have been greatly zealous over Jerusalem and Zion.
+1:15 But I am greatly angry over the proud heathen; for I was only a little angry, but they help toward the destruction.
+1:16 Therefore thus says the LORD, I will turn again to Jerusalem with mercy, and my house shall be built in it, says the LORD Zebaoth. Also the carpenter's line shall be drawn in Jerusalem.
+1:17 And preach further and say, Thus says the LORD Zebaoth, It shall go well again with my cities, and the LORD will comfort Zion again, and will elect Jerusalem again.

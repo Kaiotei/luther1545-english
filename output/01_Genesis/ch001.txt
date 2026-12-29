@@ -1,0 +1,58 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 1
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 In the beginning God created heaven and earth.
+1:2 And the earth was waste and empty, and it was dark upon the deep, and the Spirit of God hovered upon the water.
+NOTE: Wind was not there yet at that time, therefore it must mean the Holy Spirit.
+XREF: Joh. 1.; Col. 1.; Ebre. 11.; Psal. 33.
+1:3 And God said, Let there be light. And there was light.
+NOTE: Light.
+1:4 And God saw that the light was good. Then God separated the light from the darkness,
+NOTE: That is, useful, fine, precious.
+1:5 and named the light Day, and the darkness Night. Then from evening and morning came the first day.
+NOTE: I.
+1:6 And God said, Let there be a firm structure between the waters, and let it be a distinction between the waters.
+NOTE: Firm structure. Heaven.
+1:7 Then God made the firm structure, and separated the water under the firm structure from the water above the firm structure. And it happened so.
+1:8 And God named the firm structure Heaven. Then from evening and morning came the second day.
+NOTE: II.
+1:9 And God said, Let the water under the heaven gather itself to separate places, so that one may see the dry. And it happened so.
+NOTE: Earth. Sea.
+1:10 And God named the dry, Earth, and the gathering of the waters he named Sea. And God saw that it was good.
+1:11 And God said, Let the earth send up grass and plants that seed themselves, and fruitful trees, each bearing fruit according to its kind and having its own seed in itself, upon the earth. And it happened so.
+NOTE: Grass. Plants. Trees.
+1:12 And the earth sent up grass and plants that seeded themselves, each according to its kind, and trees that bore fruit and had their own seed in themselves, each according to its kind. And God saw that it was good.
+1:13 Then from evening and morning came the third day.
+NOTE: III.
+1:14 And God said, Let there be lights on the firm structure of heaven, and let them separate day and night, and give signs, seasons, days, and years,
+NOTE: Sun. Moon. Stars.
+NOTE: Spring, summer, autumn, winter.
+1:15 and let them be lights on the firm structure of heaven, so that they shine upon the earth. And it happened so.
+1:16 And God made two great lights, a great light to rule the day, and a small light to rule the night, and the stars as well.
+1:17 And God set them on the firm structure of heaven, so that they would shine upon the earth
+1:18 and rule the day and the night, and separate light and darkness. And God saw that it was good.
+1:19 Then from evening and morning came the fourth day.
+NOTE: IIII.
+1:20 And God said, Let the water stir itself with moving and living animals, and with birds that fly upon the earth under the firm structure of heaven.
+NOTE: Fish. Bird.
+1:21 And God created great whales and every kind of animal that lives and moves, and was stirred up from the water, each according to its kind, and every kind of feathered bird, each according to its kind. And God saw that it was good.
+1:22 And God blessed them, and said, Be fruitful and multiply and fill the water in the sea, and let the birds multiply upon the earth.
+1:23 Then from evening and morning came the fifth day.
+NOTE: V.
+1:24 And God said, Let the earth bring forth living animals, each according to its kind, livestock, vermin, and animals upon the earth, each according to its kind. And it happened so.
+NOTE: Livestock. Vermin. Animals upon the earth.
+1:25 And God made the animals upon the earth, each according to its kind, and the livestock according to its kind, and every kind of vermin upon the earth, according to its kind. And God saw that it was good.
+1:26 And God said, Let us make humans, an image that is like us, who shall rule over the fish in the sea, and over the birds under the heaven, and over the livestock, and over the whole earth, and over all the vermin that crawls upon the earth.
+1:27 And God created the human as an image for himself; as the image of God he created him. And he created them a male and a female.
+1:28 And God blessed them, and said to them, Be fruitful and multiply and fill the earth, and make it subject to you. And rule over the fish in the sea, and over the birds under the heaven, and over every animal that crawls upon the earth.
+NOTE: Whatever you cultivate and work on the land, that shall be your own, and in this the earth shall serve you, bear, and give.
+XREF: Matt. 19.
+1:29 And God said, See, I have given you every kind of plant that seeds itself upon the whole earth, and every kind of fruitful tree, and trees that seed themselves, for your food,
+NOTE: Food for the human and animal, etc.
+1:30 and to all the animals upon the earth, and to all the birds under the heaven, and to all the vermin that has life upon the earth, that they eat every kind of green plant. And it happened so.
+1:31 And God looked at everything that he had made, and see, it was very good. Then from evening and morning came the sixth day.

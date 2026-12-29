@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 142
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+142:1 Ein Vnterweisunge Dauids zu beten / Da er in der Hülen war.
+142:2 JCh schrey zum HERRN / mit meiner stimme / Jch flehe dem HERRN mit meiner stimme.
+142:3 Jch schütte meine Rede fur jm aus / vnd zeige an / fur jm meine Not.
+142:4 Wenn mein Geist in engsten ist / so nimpstu dich meiner an / Sie legen mir Stricke auff dem wege / da ich auff gehe.
+142:5 Schaw zur Rechten / vnd sihe / da wil mich niemand kennen / Jch kan nicht entfliehen / Niemand nimpt sich meiner Seelen an.
+142:6 HERR / zu dir schrey ich / vnd sage / Du bist meine Zuuersicht / Mein teil im Lande der lebendigen.
+142:7 Mercke auff meine Klage / denn ich werde seer geplagt / Errette mich von meinen Verfolgern / Denn sie sind mir zu mechtig.
+142:8 Füre meine Seele aus dem Kercker / das ich dancke deinem Namen / Die Gerechten werden sich zu mir samlen / wenn du mir wol thust.
+NOTE: Das ist / Aus der not vnd angst / darin ich gefangen bin.

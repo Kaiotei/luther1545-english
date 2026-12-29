@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 46
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+46:1 A song of the children of Korah, of the youth, to sing before.
+46:2 God is our confidence and strength, a help in the great distresses that have struck us.
+XREF: Psal. 48.
+46:3 Therefore we do not fear, even if the world went under, and the mountains sank into the midst of the sea;
+46:4 even if the sea raged and surged, and from its storming the mountains fell in. Sela.
+46:5 Yet the city of God shall remain finely joyful with its little springs, where the holy dwellings of the Most High are.
+46:6 God is with her within; therefore she will surely remain; God helps her early.
+46:7 The heathen must despair, and the kingdoms fall; the earth must pass away when he lets himself be heard.
+NOTE: That is, when he thunders.
+46:8 The LORD Zebaoth is with us; the God of Jacob is our protection. Sela.
+46:9 Come here and behold the works of the LORD, who works such destruction on earth,
+46:10 who restrains wars in all the world, who breaks the bow, smashes the spear, and burns the wagons with fire.
+46:11 Be still and know that I am God; I will lay up honor among the heathen; I will lay up honor on earth.
+46:12 The LORD Zebaoth is with us; the God of Jacob is our protection. Sela.

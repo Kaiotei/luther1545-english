@@ -1,0 +1,59 @@
+USER LAW
+This file governs the Luther 1545 translation. It overrides the kit.
+
+The user supersedes every kit file, script, glossary line, and earlier plan.
+When the user and a kit file disagree, follow the user. When a later user
+instruction contradicts an earlier one, follow the later instruction.
+The kit supplied the German text, the chapter split, and a starting method.
+It is not the authority. Revise the kit when it fights this law.
+
+LITERAL GOAL
+------------
+Direct translation of Martin Luther's 1545 German into English.
+Independent. True, correct, and logical.
+Readability is not the goal. Do not smooth, tighten, or prettify a sentence
+to make it sound like a published English Bible.
+
+Do not consult any English Bible as a source, a check, a model, or a target.
+Do not edit a line so that it matches familiar English Bible wording.
+Do not edit a line so that it avoids familiar wording if the German itself
+says that thing. The German decides.
+
+Translate the printed German in the chapter file. Do not emend it to fit a
+familiar verse. If the letters are obscure, give the best reading of those
+letters and do not hide the choice inside a stock English formula.
+
+METHOD
+------
+- Translate Luther's German words and his sentence logic. Not the Hebrew
+  or Greek behind them.
+- Keep his word order and his pauses when English can carry them without
+  inventing a different proposition.
+- Keep repetition, names, numbers, and verse numbers.
+- HERR, HERRN, and HERRE, when he marks the divine name, stay distinguished
+  from Herr. That distinction is his. Do not replace his words with English
+  doctrinal terms he did not write.
+- gerecht werden is "become righteous." gerecht machen is "make righteous."
+  rechtfertigen is "justify," because that is the verb he wrote.
+- allein / alleine / alleyn is "alone." Never drop it.
+- A glossary line is a helper. If it substitutes an English Bible technical
+  term for his German word, the German wins.
+- Awkward English is acceptable. A false familiar line is not.
+
+WORKING ORDER
+-------------
+Finish Genesis. Then translate the New Testament books, in the order they
+stand in books.json, until that section is finished. Then circle back and
+finish the remaining Old Testament, from Exodus on. The Apocrypha stays
+last, after that Old Testament remainder. Do not start Exodus when Genesis
+ends.
+
+Translate ten chapters at a time. Read each German chapter. Run check.py
+on that range before stopping. Do not stop after one or two chapters
+unless a chapter fails the checker.
+
+OUTPUT
+------
+One verse per line: {chapter}:{verse} {English}
+Translate NOTE lines. Copy XREF lines unchanged.
+No chat preamble. No closing remark. No commentary in the chapter file.

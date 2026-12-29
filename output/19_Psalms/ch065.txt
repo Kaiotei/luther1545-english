@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 65
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+65:1 A Psalm of Dauid for a song, to sing before.
+NOTE: This Psalm praises God for a good, peaceful time.
+65:2 God, they praise you in the stillness at Zion, and to you vows are paid.
+NOTE: In patience, that one suffers, is still, etc.
+65:3 You hear prayer; therefore all flesh comes to you.
+65:4 Our misdeed presses us hard; would you forgive our sin.
+65:5 Well for him whom you choose and let come to you, that he may dwell in your courts; he has rich comfort from your house, your holy Temple.
+65:6 Hear us according to your wondrous righteousness, God our salvation, you who are the confidence of all on earth and far off on the sea;
+65:7 who sets the mountains fast in his strength, and is armed with might;
+NOTE: To do good on and on and more.
+65:8 you who still the roaring of the sea, the roaring of its waves, and the raging of the peoples,
+65:9 so that those who dwell at those same ends are appalled at your sign; you make joyful whatever stirs there, both morning and evening.
+NOTE: It is nothing but great wonders when God keeps peace and restrains the unpeaceful. Then both humans and cattle go and stir, which cannot be in war.
+65:10 You visit the land and water it, and make it very rich; God's little spring has fullness of water; you let their grain thrive well, for so you build the land.
+NOTE: That is his land and people, Psalm. 46.
+65:11 You water its furrows and moisten its ploughed ground; with rain you make it soft, and bless its growth.
+65:12 You crown the year with your goods, and your footsteps drip with fat.
+NOTE: Where he goes, there things grow well.
+65:13 The dwellings in the wilderness are also fat, so that they drip, and the hills round about are joyful.
+65:14 The meadows are full of sheep, and the pastures stand thick with grain, so that they shout for joy and sing.

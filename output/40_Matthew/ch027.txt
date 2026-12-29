@@ -1,0 +1,88 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 27
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 But in the morning all the high priests and the elders of the people held a council over Jhesum, that they kill him.
+27:2 And they bound him, led him away, and handed him over to the governor Pontius Pilatus.
+NOTE: IIII. Christ led before Pilatus.
+XREF: Mar. 15; Luc. 23; Joh. 18.
+27:3 When Judas, who had betrayed him, saw that he was condemned to death, it rued him, and he brought back the thirty silver-pieces to the high priests and the elders,
+27:4 and said, I have done evil, that I have betrayed innocent blood.
+27:5 They said, What does that concern us? See to it yourself. And he threw the silver-pieces into the temple, got himself away, went, and hanged himself.
+27:6 But the high priests took the silver-pieces, and said, It is not fit that we lay them in God's chest, for it is blood-money.
+27:7 But they held a council, and bought a potter's field with them, for a burial-place of the pilgrims.
+27:8 From that, that same field is named the blood-field, until this day.
+27:9 Then what is said through the prophet Jeremias is fulfilled, when he says, They have taken thirty silver-pieces, with which the sold one was paid, whom they bought from the children of Jsrael,
+27:10 and have given them for a potter's field, as the LORD commanded me.
+XREF: Zach. 11.
+27:11 But Jhesus stood before the governor. And the governor asked him, and said, Are you the king of the Jews? But Jhesus said to him, You say it.
+27:12 And when he was accused by the high priests and elders, he answered nothing.
+27:13 Then Pilatus said to him, Do you not hear how hard they accuse you?
+27:14 And he did not answer him one word, so that the governor also wondered greatly.
+XREF: Mar. 15; Luc. 23; Joh. 18.
+27:15 But at the feast the governor had the custom of releasing to the people one prisoner, whichever they wanted.
+27:16 But at that time he had a prisoner, a special one above others, who was called Barrabas.
+NOTE: Matthew means to say that Pilatus wanted to propose the worst murderer, so that the Jews could not ask for him. But they would sooner have asked the devil himself to be released than have let God's Son be released. Thus it is done today also, and always.
+27:17 And when they were gathered, Pilatus said to them, Which do you want me to release to you, Barrabas, or Jhesum, of whom it is said that he is Christus?
+NOTE: Pilatus speaks mockingly to the Jews, and says, You say this one is Christus, that is, king, as you call it. But I see that he is a poor, innocent human. So also Mark 15.
+27:18 For he knew well that they had handed him over out of envy.
+27:19 And while he sat on the judgment-seat, his wife sent to him, and had him told, Have nothing to do with this righteous one. I have suffered much today in a dream because of him.
+27:20 But the high priests and elders persuaded the people that they should ask for Barrabas, and do away with Jhesum.
+27:21 Then the governor answered and said to them, Which of these two do you want me to release to you? They said, Barrabas.
+27:22 Pilatus said to them, What then shall I do with Jhesu, of whom it is said that he is Christus? They all said, Let him be crucified.
+NOTE: John interprets these words thus: Shall I crucify your king?
+27:23 The governor said, What evil then has he done? But they cried still more, and said, Let him be crucified.
+27:24 But when Pilatus saw that he accomplished nothing, but that a much greater tumult arose, he took water, and washed his hands before the people, and said, I am innocent of the blood of this righteous one. See to it yourselves.
+27:25 Then the whole people answered and said, His blood come upon us and upon our children.
+27:26 Then he released Barrabas to them. But Jhesum he had scourged, and handed him over, that he be crucified.
+27:27 Then the governor's war-servants took Jhesum to themselves into the judgment-house, and gathered the whole crowd over him.
+27:28 And they stripped him, and put a purple cloak on him,
+27:29 and wove a crown of thorns, and set it on his head, and a reed in his right hand, and bent the knee before him, and mocked him, and said, Be greeted, king of the Jews.
+27:30 And they spat on him, and took the reed, and struck his head with it.
+XREF: Mar. 15; Joh. 19.
+27:31 And when they had mocked him, they took the cloak off him, and put his clothes on him, and led him away, that they might crucify him.
+27:32 And as they went out, they found a human from Cyrene, named Simon. They compelled him to carry his cross.
+27:33 And when they came to the place named Golgatha, which is put into German, skull-place,
+NOTE: V. Christ's suffering on the cross.
+NOTE: It means where one judges the evil-doers, as the gallows, the ravens' stone, and so on, because many dead-skulls lie there.
+27:34 they gave him vinegar to drink, mixed with gall. And when he tasted it, he would not drink.
+27:35 But when they had crucified him, they divided his clothes, and cast the lot for them, so that what is said through the prophet might be fulfilled, They have divided my clothes among themselves, and over my garment they have cast the lot.
+27:36 And they sat there, and guarded him.
+27:37 And above at his head they fastened the cause of his death, written, namely, This is Jhesus, the king of the Jews.
+27:38 And two murderers were crucified with him, one at the right and one at the left.
+XREF: Psal. 22.
+27:39 But those who went past blasphemed him, and shook their heads,
+27:40 and said, You who break down the temple of God, and build it in three days, help yourself. If you are God's son, then climb down from the cross.
+27:41 Likewise the high priests also mocked him, together with the Scripture-learned and elders, and said,
+27:42 He has helped others, and cannot help himself. If he is the king of Israel, then let him climb down from the cross now, and we will believe him.
+27:43 He has trusted God. Let him redeem him now, if he desires it. For he has said, I am God's Son.
+27:44 Likewise the murderers who were crucified with him also reviled him.
+27:45 And from the sixth hour on, there was a darkness over the whole land until the ninth hour.
+27:46 And about the ninth hour Jhesus cried aloud, and said, Eli, Eli, lama Asabthani? That is, My God, my God, why have you forsaken me?
+27:47 But some who stood there, when they heard that, said, He is calling Elias.
+27:48 And soon one among them ran, took a sponge, and filled it with vinegar, and stuck it on a reed, and gave him drink.
+27:49 But the others said, Hold. Let us see whether Elias comes and helps him.
+27:50 But Jhesus cried aloud again, and departed.
+XREF: Psal. 22.
+27:51 And see, the curtain in the temple tore in two pieces, from the top to the bottom out.
+NOTE: Here it turns, and there becomes quite a new being, and so on. According to that word, And his rest will be glory.
+27:52 And the earth quaked, and the rocks tore, and the graves opened themselves, and many bodies of the saints who slept stood up,
+27:53 and went out of the graves after his resurrection, and came into the holy city, and appeared to many.
+27:54 But the head-man, and those who were with him and guarded Jhesum, when they saw the earthquake and what happened there, were very frightened, and said, Truly this one has been God's son.
+27:55 And many women were there, who looked on from a distance, who had followed Jhesu out of Galilee, and had served him.
+27:56 Among whom was Maria Magdalena, and Maria the mother of Jacobus and Joses, and the mother of the children of Zebedeus.
+27:57 But in the evening a rich man from Arimathia came, who was called Joseph, who was also a disciple of Jhesu.
+NOTE: VI. Christ buried.
+27:58 He went to Pilatus, and asked him for the body of Jhesu. Then Pilatus commanded that one should give it to him.
+27:59 And Joseph took the body, and wrapped it in a clean linen,
+27:60 and laid it in his own new grave, which he had had hewn in a rock, and rolled a great stone before the door of the grave, and went away.
+27:61 But Maria Magdalena was there, and the other Maria, who sat themselves opposite the grave.
+27:62 On the next day, which follows after the preparation-day, the high priests and Pharisees came together to Pilatus,
+27:63 and said, Lord, we have remembered that this deceiver said, while he still lived, I will rise after three days.
+27:64 Therefore command that one guard the grave until the third day, so that his disciples not come and steal him, and say to the people, He is risen from the dead, and the last deceit become worse than the first.
+27:65 Pilatus said to them, There you have the guards. Go, and guard it as you know.
+27:66 They went, and guarded the grave with guards, and sealed the stone.

@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 40
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+40:1 And the LORD spoke with Mose and said,
+40:2 You shall set up the dwelling of the hut of the foundation on the first day of the first month.
+40:3 And you shall set into it the ark of the Witness, and hang the curtain before the ark.
+40:4 And you shall bring the table there and prepare it, and set the lampstand there, and set the lamps on it.
+40:5 And you shall set the golden incense altar before the ark of the Witness, and hang up the cloth in the door of the dwelling.
+40:6 But the burnt-offering altar you shall set outside before the door of the dwelling of the hut of the foundation,
+40:7 and the hand-basin between the hut of the foundation and the altar, and put water in it,
+40:8 and set up the forecourt round about, and hang up the cloth in the door of the forecourt.
+40:9 And you shall take the ointment and anoint the dwelling and all that is in it, and you shall consecrate it with all its vessels, that it be holy.
+40:10 And you shall anoint the burnt-offering altar with all its vessels, and consecrate it, that it be most holy.
+40:11 You shall also anoint and consecrate the hand-basin and its foot.
+XREF: Exod. 30.
+40:12 And you shall lead Aaron and his sons before the door of the hut of the foundation and wash them with water,
+40:13 and put the holy garments on Aaron, and anoint and consecrate him, that he may be my priest.
+40:14 And bring his sons near also, and put the narrow-robes on them,
+40:15 and anoint them as you have anointed their father, that they may be my priests. And this anointing they shall have for an eternal priesthood among their descendants.
+40:16 And Mose did all as the LORD had commanded him.
+XREF: Exod. 29.
+40:17 So the dwelling was set up in the second year on the first day of the first month.
+40:18 And when Mose set it up, he set the feet and the boards and bars, and set up the pillars,
+40:19 and spread out the hut over the dwelling, and laid the coverings of the hut on top of it, as the LORD had commanded him.
+40:20 And he took the Witness and laid it in the ark, and put the poles on the ark, and put the mercy seat on top of the ark,
+40:21 and brought the ark into the dwelling, and hung the curtain before the ark of the Witness, as the LORD had commanded him.
+40:22 And he set the table in the hut of the foundation, in the corner of the dwelling toward midnight, outside before the curtain,
+40:23 and prepared bread on it before the LORD, as the LORD had commanded him.
+40:24 And he set the lampstand in also, opposite the table, in the corner of the dwelling toward midday,
+40:25 and put lamps on it before the LORD, as the LORD has commanded him.
+XREF: Ebre. 9.
+40:26 And he set the golden altar in, before the curtain,
+40:27 and burned good incense on it, as the LORD had commanded him.
+40:28 And he hung the cloth in the door of the dwelling.
+40:29 But the burnt-offering altar he set before the door of the dwelling of the hut of the foundation, and offered burnt offerings and food offerings on it, as the LORD had commanded him.
+40:30 And the hand-basin he set between the hut of the foundation and the altar, and put water in it for washing.
+40:31 And Mose, Aaron, and his sons washed their hands and feet out of it.
+40:32 For they must wash themselves when they go into the hut of the foundation or step near to the altar, as the LORD had commanded him.
+40:33 And he set up the forecourt around the dwelling and around the altar, and hung the curtain in the gate of the forecourt. So Mose completed the whole work.
+40:34 Then a cloud covered the hut of the foundation, and the glory of the LORD filled the dwelling.
+40:35 And Mose could not go into the hut of the foundation, because the cloud remained on it and the glory of the LORD filled the dwelling.
+40:36 And when the cloud lifted itself from the dwelling, then the children of Jsrael moved on, as often as they traveled.
+40:37 But when the cloud did not lift itself, then they did not move on until the day that it lifted itself.
+40:38 For the cloud of the LORD was on the dwelling by day, and by night it was fiery, before the eyes of the whole house of Jsrael, as long as they traveled.

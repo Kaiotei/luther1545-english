@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 62
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+62:1 A Psalm of Dauid for Jeduthun, to sing before.
+62:2 My soul is still toward God, who helps me.
+NOTE: Is content, lets God rule, does not grumble or rage, suffers and waits.
+62:3 For he is my refuge, my help, my protection, so that no fall will overthrow me, however great it is.
+62:4 How long do you all pursue one man, that you may slay him, like a leaning wall and a torn wall?
+62:5 They think only how they may smother him; they apply themselves to lies; they give good words, but in their heart they curse. Sela.
+62:6 But my soul waits only for God, for he is my hope.
+62:7 He is my refuge, my help, and my protection, so that I will not fall.
+62:8 With God is my salvation, my honor, the rock of my strength; my confidence is in God.
+62:9 Hope in him at all times, dear people; pour out your heart before him; God is our confidence. Sela.
+62:10 But humans are indeed nothing; great people also fail; they weigh less than nothing, as many as there are of them.
+NOTE: Whoever relies on humans fails. However great they are, yet there is nothing to them, and it must fail.
+62:11 Do not trust in wrong and outrage; do not hold to such things as are nothing; if riches fall to you, do not hang your heart on them.
+62:12 God has spoken a word, I have heard it several times: that God alone is mighty.
+62:13 And you, LORD, are gracious, and pay each one as he has earned it.
+XREF: Matth. 16.; Rom. 2.

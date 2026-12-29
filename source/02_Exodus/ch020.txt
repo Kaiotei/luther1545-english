@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 20
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 VNd Gott redete alle diese worte.
+20:2 JCH bin der HERR / dein Gott / der ich dich aus Egyptenland / aus dem Diensthause gefürt habe.
+20:3 DV solt kein andere Götter neben mir haben.
+20:4 Du solt dir kein Bildnis noch jrgend ein Gleichnis machen / weder des das oben im Himel / noch des das vnten auff Erden / oder des das im Wasser vnter der erden ist.
+20:5 Bete sie nicht an / vnd diene jnen nicht / Denn ich der HERR dein Gott / bin ein eyueriger Gott / Der da heimsucht der Veter missethat an den Kindern / bis in das dritte vnd vierde Glied / die mich hassen.
+20:6 Vnd thu Barmhertzigkeit an vielen Tausenten / die mich lieb haben / vnd meine Gebot halten.
+XREF: Deut. 5.; Psal. 81.
+20:7 DV solt den Namen des HERRN deines Gottes nicht misbrauchen / Denn der HERR wird den nicht vngestrafft lassen / der seinen Namen misbraucht.
+20:8 GEdencke des Sabbaths tags / das du jn heiligst.
+20:9 Sechs tage soltu erbeiten / vnd alle dein ding beschicken.
+NOTE: Das ist / was du zu thun hast.
+20:10 Aber am siebenden tage ist der Sabbath des HERRN deines Gottes / Da soltu kein werck thun / noch dein Son / noch dein Tochter / noch dein Knecht / noch dein Magd / noch dein Vieh / noch dein Frembdlinger / der in deinen thoren ist.
+20:11 Denn sechs tage hat der HERR Himel vnd Erden gemacht / vnd das Meer / vnd alles was drinnen ist / vnd rugete am siebenden tage / Darumb segenet der HERR den Sabbath tag / vnd heiliget jn.
+XREF: Exo. 23.; Exo. 34.; Exo. 35.; Ezech. 20.
+20:12 DV solt deinen Vater vnd deine Mutter ehren / Auff das du lang lebest im Lande / das dir der HERR dein Gott gibt. Ephe. 6.; Matt. 15.
+20:13 DV solt nicht tödten.
+XREF: Mat. 5.; Mat. 19.
+20:14 DV solt nicht ehebrechen.
+20:15 DV solt nicht stelen.
+20:16 DV solt kein falsch Zeugnis reden wider deinen Nehesten.
+20:17 LAS dich nicht gelüsten deines Nehesten Haus. LAs dich nicht gelüsten deines Nehesten Weibs / noch seines Knechts / noch seiner Magd / noch seines Ochsen / noch seines Esels / noch alles das dein Nehester hat.
+20:18 VND alles Volck sahe den donner vnd blitz / vnd den dohn der Posaunen vnd den Berg rauchen. Da sie aber solches sahen / flohen sie vnd traten von ferne /
+NOTE: Werck vnd Ampt des Gesetzes.
+20:19 vnd sprachen zu Mose / Rede du mit vns / wir wöllen gehorchen / vnd las Gott nicht mit vns reden / wir möchten sonst sterben.
+20:20 Mose aber sprach zum volck / Fürchtet euch nicht / Denn Gott ist komen / das er euch versuchte / Vnd das seine furcht euch fur augen were / das jr nicht sündiget.
+20:21 Also trat das volck von ferne / Aber Mose macht sich hinzu ins tunckel / da Gott innen war.
+XREF: Rom. 3.; Rom. 4.; Rom. 5.; Rom. 7. etc.
+20:22 VND der HERR sprach zu jm / Also soltu den kindern Jsrael sagen / Jr habt gesehen / das ich mit euch vom Himel geredt habe /
+20:23 darumb solt jr nichts neben mir machen / silbern vnd güldene Götter solt jr nicht machen.
+20:24 Einen Altar von Erden mache mir / darauff du dein Brandopffer vnd Danckopffer / deine schaf vnd rinder opfferst. Denn an welchem Ort ich meines Namens gedechtnis stifften werde / Da wil ich zu dir komen / vnd dich segenen /
+NOTE: Altar von Erden.
+20:25 Vnd so du mir einen steinern Altar wilt machen / soltu jn nicht von gehawen steinen bawen / Denn wo du mit deinem Messer drüber ferest / so wirstu jn entweihen.
+20:26 Du solt auch nicht auff stuffen zu meinem Altar steigen / das nicht deine Schame auffgedeckt werde fur jm.

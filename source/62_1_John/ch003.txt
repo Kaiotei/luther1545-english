@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — 1 John (1 Johannes) 3
+# German short name: 1Jo
+# Folder: 62_1_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 SEhet / welch eine Liebe hat vns der Vater erzeiget / das wir Gotteskinder sollen heissen. Darumb kennet euch die Welt nicht / Denn sie kennen jn nicht.
+3:2 Meine lieben / wir sind nu Gottes kinder / vnd ist noch nicht erschienen / was wir sein werden. Wir wissen aber wenn es erscheinen wird / das wir jm gleich sein werden / Denn wir werden jn sehen / wie er ist.
+3:3 Vnd ein jglicher der solche hoffnung hat zu jm / der reiniget sich / gleich wie er auch rein ist.
+3:4 Wer sunde thut / Der thut auch vnrecht / vnd die sünde ist das vnrecht.
+3:5 Vnd jr wisset / das er ist erschienen / auff das er vnsere sünde wegneme / vnd ist keine sunde in jm.
+3:6 Wer in jm bleibet / der sündiget nicht / Wer da sundiget / Der hat jn nicht gesehen noch erkand.
+3:7 KJndlin / Lasset euch niemand verfüren. Wer recht thut / der ist gerecht / gleich wie er Gerecht ist.
+3:8 Wer sunde thut / der ist vom Teufel / denn der Teufel sündiget von anfang. Dazu ist erschienen der Son Gottes / das er die werck des Teufels zurstöre.
+3:9 Wer aus Gott geborn ist / der thut nicht sunde / denn sein Same bleibet bey jm / vnd kan nicht sündigen / denn er ist von Gott geborn.
+3:10 Daran wirds offenbar / welche die kinder Gottes / vnd die kinder des Teufels sind. Wer nicht recht thut / Der ist nicht von Gott / vnd wer nicht seinen Bruder lieb hat.
+XREF: Joh. 8.
+3:11 DEnn das ist die Botschafft / die jr gehöret habt von anfang / Das wir vns vnternander lieben sollen.
+3:12 Nicht wie Cain / der von dem Argen war vnd erwürget seinen Bruder. Vnd warumb erwürget er jn? Das seine Werck böse waren / vnd seines Bruders gerecht.
+3:13 Verwundert euch nicht / meine Brüder / ob euch die welt hasset.
+3:14 Wir wissen / das wir aus dem Tode in das Leben komen sind / Denn wir lieben die Brüder. Wer den Bruder nicht liebet / der bleibet im Tode /
+3:15 Wer seinen Bruder hasset / der ist ein Todschleger / Vnd jr wisset / das ein Todschleger hat nicht das ewige Leben bey jm bleibend.
+XREF: Gen. 4; Joh. 15; Matt. 5.
+3:16 DAran haben wir erkand die Liebe / das er sein Leben fur vns gelassen hat / Vnd wir sollen auch das Leben fur die Brüder lassen.
+3:17 Wenn aber jemand dieser welt Güter hat / vnd sihet seinen Bruder darben / vnd schleusst sein Hertz fur jm zu / Wie bleibet die liebe Gottes bey jm?
+3:18 Meine Kindlin / Lasst vns nicht lieben mit worten / noch mit der zungen / Sondern mit der that vnd mit der warheit.
+3:19 DAran erkennen wir / das wir aus der warheit sind / vnd können vnser hertz fur jm stillen /
+3:20 das / so vns vnser Hertz verdampt / das Gott grösser ist / denn vnser hertz / vnd erkennet alle ding.
+3:21 Jr lieben / so vns vnser Hertz nicht verdampt / So haben wir eine freidigkeit zu Gott /
+3:22 vnd was wir bitten / werden wir von jm nemen / Denn wir halten seine Gebot / vnd thun was fur jm gefellig ist.
+3:23 Vnd das ist sein Gebot / Das wir gleuben an den Namen seines Sons Jhesu Christi / vnd lieben vns vnternander / wie er vns ein Gebot gegeben hat.
+3:24 Vnd wer seine Gebot helt / der bleibet in jm / vnd er in jm. Vnd daran erkennen wir / das er in vns bleibet / an dem Geist / den er vns gegeben hat.

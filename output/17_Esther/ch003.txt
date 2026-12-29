@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 3
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 After these events King Ahasueros made Haman great, the son of Medatha the Agagite, and exalted him, and set his seat above all the princes who were with him.
+3:2 And all the king's servants who were in the king's gate bent the knee and worshipped Haman; for the king had so commanded. But Mardachai did not bend the knee and did not worship.
+3:3 Then the king's servants who were in the king's gate said to Mardachai: Why do you transgress the king's command?
+3:4 And when they said this to him daily and he did not obey them, they told it to Haman, to see whether such conduct of Mardachai would stand; for he had told them that he was a Jew.
+3:5 And when Haman saw that Mardachai did not bend the knee to him nor worship him, he became full of fury,
+3:6 and he scorned to lay his hand on Mardachai alone; for they had told him the people of Mardachai. But he sought to destroy the people of Mardachai, all the Jews who were in the whole kingdom of Ahasueros.
+3:7 In the first month, that is the month Nissan, in the twelfth year of King Ahasueros, the lot was cast before Haman, from one day to the next and from month to the twelfth month, that is the month Adar.
+3:8 And Haman said to King Ahasueros: There is a people scattered and divided among all the peoples in all the lands of your kingdom, and their law is different from that of all peoples, and they do not do according to the king's laws; and it is not to be endured by the king to leave them so.
+NOTE: Haman's counsel against the Jews.
+3:9 If it pleases the king, let him write that one put them to death; then I will weigh out ten thousand hundredweight of silver under the hand of the officials, that one bring it into the king's chamber.
+3:10 Then the king took his ring from his hand and gave it to Haman, the son of Medatha the Agagite, the enemy of the Jews.
+3:11 And the king said to Haman: The silver is given to you, and the people besides, that you do with it what pleases you.
+3:12 Then the king's scribes were called on the thirteenth day of the first month, and it was written as Haman commanded, to the king's princes and to the governors here and there in the lands, and to the captains of each people in the lands here and there, according to the script of each people and according to their language, in the name of King Ahasueros, and sealed with the king's ring.
+3:13 And the letters were sent by the runners into all the king's lands, to destroy, to slay, and to put to death all the Jews, both young and old, children and women, on one day, namely on the thirteenth day of the twelfth month, that is the month Adar, and to plunder their goods.
+3:14 So the content of the writing was that a command should be given in all lands, to be made known to all peoples, that they should be ready for that same day.
+3:15 And the runners went out in haste according to the king's command. And in the castle Susan a command was posted. And the king and Haman sat and drank; but the city of Susan was bewildered.

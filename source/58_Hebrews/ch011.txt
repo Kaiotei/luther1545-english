@@ -1,0 +1,72 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 11
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 ES ist aber der Glaube / eine gewisse zuuersicht / des / das man hoffet / Vnd nicht zweiueln an dem / das man nicht sihet.
+11:2 Durch den haben die Alten zeugnis vberkomen.
+11:3 Durch den Glauben mercken wir / das die Welt durch Gottes wort fertig ist / Das alles das man sihet / aus nichte worden ist.
+NOTE: Das ist / Sie ist in schwang gebracht das sie gehet vnd stehet nach Gottes wort on vnterlas / vngehindert vnd on auffhören.
+NOTE: Das hie stehet / Jnuisibilibus / heissen wir / Nichts / vnd ist auch noch nichts / bis es geschicht.
+XREF: Gene. 1.
+11:4 DVrch den glauben hat Abel Gott ein grösser Opffer gethan / denn Kain / Durch welchen er zeugnis vberkomen hat / das er gerecht sey / da Gott zeugete von seiner Gabe / Vnd durch denselbigen redet er noch / wiewol er gestorben ist.
+NOTE: Abel. Kain.
+XREF: Gen. 4.
+11:5 DVrch den glauben ward Enoch weggenomen / das er den Tod nicht sehe / vnd ward nicht erfunden / darumb das jn Gott wegnam / Denn vor seinem wegnemen / hat er zeugnis gehabt / das er Gott gefallen habe.
+NOTE: Enoch.
+11:6 Aber on glauben ists vmmüglich / Gott gefallen / Denn wer zu Gott komen wil / der mus gleuben / das er sey / vnd denen / die jn suchen / ein Vergelter sein werde.
+XREF: Gen. 5.
+11:7 DVrch den glauben hat Noe Gott geehret / vnd die Archa zubereitet / zum heil seines Hauses / Da er ein göttlichen Befelh empfieng von dem / das man noch nicht sahe / Durch welchen er verdampt die Welt / Vnd hat ererbet die Gerechtigkeit / die durch den glauben kompt.
+XREF: Gen. 6.
+11:8 DVrch den Glauben ward gehorsam Abraham / da er beruffen ward / aus zugehen in das land / das er ererben solte / Vnd gieng aus / vnd wuste nicht wo er hin keme.
+XREF: Gen. 12.
+11:9 DVrch den glauben ist er ein Frembdling gewesen in dem verheissen Lande / als in einem frembden / vnd wonet in Hütten mit Jsaac vnd Jacob / den Miterben derselbigen Verheissunge.
+11:10 Denn er wartet auff eine Stad / die einen grund hat / welcher Bawmeister vnd Schepffer Gott ist
+11:11 DVrch den glauben empfieng auch Sara krafft / das sie schwanger ward vnd gebar vber die zeit jres Alters / Denn sie achtet jn trew / der es verheissen hatte.
+11:12 Darumb sind auch von einem / wiewol erstorbens Leibes / viel geboren / wie die Stern am Himel / vnd wie der Sand am rande des Meeres / der vnzelich ist.
+XREF: Gen. 21; Gen. 15.
+11:13 DJese alle sind gestorben im glauben / vnd haben die Verheissung nicht empfangen / Sondern sie von fernen gesehen / vnd sich der vertröstet / vnd wol benügen lassen / vnd bekand / das sie Geste vnd Frembdlinge auff Erden sind.
+11:14 Denn die solchs sagen / die geben zuuerstehen / das sie ein Vaterland suchen.
+11:15 Vnd zwar / wo sie das gemeinet hetten / von welchem sie waren ausgezogen / hatten sie ja zeit wider vmb zukeren.
+11:16 Nu aber begeren sie eines bessern / nemlich eines Himlischen. Darumb schemet sich Gott jr nicht zu heissen jr Gott / Denn er hat jnen eine Stad zubereit.
+XREF: Exo. 3.
+11:17 DVrch den glauben opfferte Abraham den Jsaac / da er versucht ward / vnd gab dahin den Eingebornen / da er schon die Verheissung empfangen hatte /
+NOTE: Isaac.
+11:18 Von welchem gesagt ward / Jn Jsaac wird dir dein Same geheissen werden /
+11:19 Vnd dachte / Gott kan auch wol von den Todten erwecken / Daher er auch jn zum Furbilde wider nam.
+XREF: Gen. 22.
+11:20 DVrch den glauben segenete Jsaac von den zukünfftigen dingen den Jacob vnd Esau.
+NOTE: Jacob Esau.
+11:21 Durch den glauben segnete Jacob / da er starb beide söne Josephs / Vnd neiget sich gegen seines Scepters spitzen.
+XREF: Gen. 27; Gen. 48.
+11:22 DVrch den glauben redet Joseph / vom Auszug der kinder Jsrael / da er starb / Vnd thet befelh von seinen Gebeinen.
+NOTE: Joseph.
+XREF: Gen. 50.
+11:23 DVrch den glauben ward Moses / da er geboren war / drey monden verborgen von seinen Eltern / Darumb das sie sahen / wie er ein schön Kind war / vnd furchten sich nicht fur des Königes gebot.
+NOTE: Moses.
+XREF: Exod. 2.
+11:24 DVrch den glauben wolt Moses / da er gros ward / nicht mehr ein Son heissen der tochter Pharao /
+11:25 Vnd erwelet viel lieber mit dem volck Gottes vngemach zu leiden / Denn die zeitliche Ergetzung der sünden zu haben /
+11:26 Vnd achtet die schmach Christi fur grösser reichthum / Denn die schetze Egypti / Denn er sahe an die Belohnung.
+11:27 DVrch den glauben verlies er Egypten / vnd furchte nicht des Königes grim / Denn er hielt sich an den / den er nicht sahe / als sehe er jn.
+11:28 DVrch den glauben hielt er die Ostern vnd das Blutgiessen / Auff das der die Erstengeburten würgete / sie nicht treffe.
+XREF: Exod. 12.
+11:29 DVrch den glauben giengen sie durchs Rotemeer / als durch trocken land / Welches die Egypter auch versuchten / vnd ersoffen.
+XREF: Exod. 14.
+11:30 DVrch den glauben fielen die mauren Jericho / da sie sieben tage vmbher gegangen waren.
+XREF: Josu. 6.
+11:31 DVrch den glauben ward die Hure Rahab nicht verloren mit den vngleubigen / da sie die Kundschaffer freundlich auffnam.
+XREF: Josu. 2.
+11:32 VND was sol ich mehr sagen? Die zeit würde mir zukurtz / wenn ich solte erzelen von Gedeon / vnd Barac / vnd Samson / vnd Jephthahe / vnd Dauid / vnd Samuel / vnd den Propheten /
+11:33 welche haben durch den glauben Königreiche bezwungen / Gerechtigkeit gewircket / die Verheissung erlanget / der Lewen rachen verstopffet /
+11:34 des Fewers krafft ausgelesscht / des Schwerts scherffe entrunnen / Sind krefftig worden aus der Schwacheit / Sind starck worden im streit / Haben der frembden Heer darnider gelegt.
+NOTE: Jm leiden sind sie krefftiger worden 2. Cor. 12 Meine Krafft wird in schwacheit starck.
+11:35 Die Weiber haben jre Todten von der Aufferstehung wider genomen. Die andern aber sind zurschlagen / vnd haben keine Erlösung angenomen / Auff das sie die Aufferstehung / die besser ist / erlangeten.
+11:36 Etliche haben spot vnd geisseln erlidden / dazu band vnd gefengnis.
+11:37 Sie sind gesteiniget / zuhackt / zustochen / durchs Schwert getödtet. Sie sind vmbher gegangen in peltzen vnd ziegen Fellen / mit mangel / mit trübsal / mit vngemach /
+11:38 Der die welt nicht werd war / Vnd sind im Elend gegangen / in den Wüsten / auff den Bergen / in den Klüfften vnd Löchern der erden.
+11:39 Djese alle haben durch den Glauben zeugnis vberkomen / vnd nicht empfangen die Verheissung /
+11:40 Darumb / das Gott etwas bessers fur vns zuuor versehen hat / das sie nicht on vns volendet würden.

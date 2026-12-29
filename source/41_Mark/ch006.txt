@@ -1,0 +1,73 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 6
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 VND er gieng aus von dannen / vnd kam in sein Vaterland / vnd seine Jünger folgeten jm nach.
+6:2 Vnd da der Sabbath kam / hube er an zu leren in jrer Schule. Vnd viel die es höreten / verwunderten sich seiner Lere / vnd sprachen / Wo her kompt dem solchs? vnd was weisheit ists / die jm gegeben ist / vnd solche Thaten / die durch seine Hende geschehen?
+6:3 Jst er nicht der Zimmerman / Marie son / vnd der bruder Jacobi vnd Joses vnd Jude vnd Simonis? Sind nicht auch seine Schwestern alhie bey vns? Vnd sie ergerten sich an jm.
+6:4 Jhesus aber sprach zu jnen / Ein Prophet gilt nirgent weniger / denn im Vaterland / vnd daheim bey den seinen.
+6:5 Vnd er kund alda nicht ein einige That thun / On wenig Siechen leget er die Hende auff / vnd heilet sie /
+6:6 Vnd er verwunderte sich jres vnglaubens / Vnd er gieng vmbher in die Flecken im kreis / vnd lerete.
+XREF: Mat. 13; Luc. 4; Joh. 4.
+6:7 VND er berieff die Zwelffe / vnd hub an / vnd sandte sie / ja zween vnd zween / vnd gab jnen macht vber die vnsaubern Geister.
+6:8 Vnd gebot jnen Das sie nichts bey sich trügen auff dem wege / Denn allein einen Stab / keine Tasche / kein Brot / kein Geld im gürtel /
+6:9 Sondern weren geschucht / vnd das sie nicht zween Röcke anzögen.
+6:10 Vnd sprach zu jnen / Wo jr in ein Haus gehen werdet / da bleibet innen / bis jr von dannen ziehet.
+6:11 Vnd welche euch nicht auffnemen noch hören / Da gehet von dannen heraus / vnd schüttelt den staub abe von ewren Füssen / zu einem gezeugnis vber sie. Jch sage euch warlich / Es wird Sodomen vnd Gomorren am jüngsten Gerichte treglicher ergehen / Denn solcher Stad.
+6:12 Vnd sie giengen aus / vnd predigeten / Man solte Busse thun /
+6:13 Vnd trieben viel Teufel aus / vnd salbeten viel Siechen mit Ole / vnd machten sie gesund.
+NOTE: Dis öle machte die Krancken gesund. Aus welchem hernach ein Sacrament ertichtet ist / fur die sterbenden. Welches viel besser möchte Magdalena salbe heissen / da sie Christum auch also zum Grabe salbete / Matt. 26
+6:14 VND es kam fur den könig herodes (denn sein Name war nu bekand) vnd er sprach / Johannes der Teuffer ist von den Todten aufferstanden / darumb thut er solche Thaten.
+6:15 Etliche aber sprachen / Er ist Elias / Etliche aber / Er ist ein Prophet / oder einer von den Propheten.
+6:16 Da es aber Herodes höret / sprach er / Es ist Johannes den ich entheubtet habe / der ist von den Todten aufferstanden.
+XREF: Mat. 14; Luc. 9.
+6:17 ER aber Herodes hatte ausgesand / vnd Johannem gegriffen / vnd ins Gefengnis gelegt / Vmb Herodias willen / seines bruders Philippus weib / Denn er hatte sie gefreiet.
+6:18 Johannes aber sprach zu Herode / Es ist nicht recht / das du deines bruders Weib habest.
+6:19 Herodias aber stellet jm nach / vnd wolt jn tödten / vnd kund nicht.
+6:20 Herodes aber furchte Johannem / Denn er wuste / das er ein fromer vnd heiliger Man war / Vnd verwaret jn / vnd gehorchet jm in vielen Sachen / vnd höret jn gerne.
+6:21 VND es kam ein gelegener tag / Das Herodes auff seinen Jartag / ein Abendmal gab / den Obersten vnd Heubtleuten vnd Furnemesten in Galilea.
+6:22 Da trat hin ein die tochter der Herodias / vnd tantzete / Vnd gefiel wol dem Herode / vnd denen die am tisch sassen. Da sprach der König zum meidlin / Bitte von mir was du wilt / ich wil dirs geben.
+6:23 Vnd schwur jr einen Eid / was du wirst von mir bitten / wil ich dir geben / bis an die helffte meines Königreichs.
+6:24 Sie gieng hin aus / vnd sprach zu jrer mutter / Was sol ich bitten? Die sprach / Das heubt Johannis des Teuffers.
+6:25 Vnd sie gieng bald hin ein mit eile zum Könige / bat vnd sprach / Jch wil / das du mir gebest / jtzt so bald / auff eine Schüssel / das heubt Johannis des Teuffers.
+XREF: Matt. 14; Luc. 9.
+6:26 DEr König war betrübt / Doch vmb des Eides willen / vnd dere die am tische sassen / wolt er sie nicht lassen ein Feilbitte thun.
+6:27 Vnd bald schickte hin der König den Hencker / vnd hies sein heubt her bringen. Der gieng hin / vnd entheubte jn im Gefengnis /
+6:28 Vnd trug her sein Heubt auff einer schüsseln / vnd gabs dem Meidlin / vnd das meidlin gabs jrer Mutter.
+6:29 Vnd da das seine Jünger höreten / kamen sie / vnd namen seinen Leib / vnd legten jn in ein Grab.
+6:30 VND die Apostel kamen zu Jhesu zusamen / vnd verkündigten jm das alles / Vnd was sie gethan vnd geleret hatten.
+6:31 Vnd er sprach zu jnen / Lasset vns besonders in eine Wüsten gehen / Vnd ruget ein wenig / Denn jrer war viel / die abe vnd zu giengen / vnd hatten nicht zeit gnug zu essen.
+6:32 Vnd er fuhr da in einem Schiff zu einer Wüste besonders.
+6:33 Vnd das Volck sahe sie wegfaren / vnd viel kandten jn / vnd lieffen daselbs hin mit einander zu fusse / aus allen Stedten / vnd kamen jnen zuuor / vnd kamen zu jm.
+6:34 Vnd Jhesus gieng heraus / vnd sahe das grosse Volck / Vnd es jamerte jn derselben / Denn sie waren wie die Schafe / die keinen Hirten haben. Vnd fieng an eine lange Predigt.
+XREF: Matt. 14; Luc. 9; Mat. 9.
+6:35 DA nu der tag fast dahin war / tratten seine Jünger zu jm / vnd sprachen / Es ist wüste hie / vnd der tag ist nu dahin /
+6:36 Las sie von dir / Das sie hin gehen vmbher in die Dörffer vnd Merckte / vnd keuffen jnen Brot / Denn sie haben nicht zu essen.
+6:37 Jhesus aber antwortet / vnd sprach zu jnen / Gebet jr jnen zu essen. Vnd sie sprachen zu jm / Sollen wir denn hin gehen / vnd zwey hundert pfennig werd Brot keuffen / vnd jnen zu essen geben?
+6:38 Er aber sprach zu jnen / Wie viel Brot habt jr? Gehet hin vnd sehet. Vnd da sie es erkundet hatten / sprachen sie / Fünffe / vnd zween Fisch.
+XREF: Mat. 14; Luc. 9; Joh. 6.
+6:39 VND er gebot jnen / das sie sich alle lagerten bey tisch vollen / auff das grüne Gras.
+NOTE: Zehen Tisch in die lenge / vnd fünff in die breite.
+6:40 Vnd sie satzten sich / nach Schichten / ja hundert vnd hundert / funffzig vnd funffzig.
+6:41 Vnd er nam die fünff Brot / vnd zween Fisch / vnd sahe auff gen Himel / vnd dancket / Vnd brach die Brot / vnd gab sie den Jüngern / das sie jnen furlegten / Vnd die zween Fisch teilet er vnter sie alle.
+6:42 Vnd sie assen alle / vnd wurden sat.
+6:43 Vnd sie huben auff die Brocken / zwelff Körbe vol / vnd von den Fischen.
+6:44 Vnd die da gessen hatten / der war fünff tausent Man.
+6:45 VND als bald treib er seine Jünger / das sie in das Schiff tratten / vnd vor jm hin vber füren gen Bethsaida / bis das er das Volck von sich liesse.
+6:46 Vnd da er sie von sich geschaffet hatte / gieng er hin auff einen Berg zu beten.
+6:47 Vnd am abend war das schiff mitten auff dem Meer / vnd er auff dem lande alleine.
+6:48 Vnd er sahe / das sie not lidden im rudern / Denn der Wind war jnen entgegen. Vmb die vierde Wache der nacht / kam er zu jnen / vnd wandelte auff dem meer /
+6:49 Vnd er wolt fur jnen vbergehen. Vnd da sie jn sahen auff dem Meer wandeln / meineten sie / es were ein Gespenst / vnd schrien /
+6:50 Denn sie sahen jn alle / vnd erschracken. Aber als bald redet er mit jnen / vnd sprach zu jnen / Seid getrost / Jch bins. Fürchtet euch nicht.
+6:51 Vnd trat zu jnen ins schiff / vnd der Wind leget sich. Vnd sie entsatzten vnd verwunderten sich vber die mass /
+6:52 Denn sie waren nichts verstendiger worden vber den Broten / vnd jr hertz war verstarret.
+NOTE: Das ist / aus solchem Exempel solten sie starck im glauben worden sein / das sie nicht sich fur einem Gespenste fürchten müsten.
+XREF: Matt. 14.
+6:53 VND da sie hin vber gefaren waren / kamen sie in das land Genesareth / vnd fuhren an.
+6:54 Vnd da sie aus dem Schiff tratten / als bald kandten sie jn /
+6:55 Vnd lieffen alle in die vmbligenden Lender / vnd huben an die Krancken vmbher zufüren auff Betten / wo sie höreten das er war.
+6:56 Vnd wo er in die Merckte oder Stedte / oder Dörffer eingieng / da legten sie die Krancken auff den marckt / vnd baten jn / Das sie nur den Saum seines Kleides anrüren möchten / Vnd alle die jn anrüreten / worden gesund.

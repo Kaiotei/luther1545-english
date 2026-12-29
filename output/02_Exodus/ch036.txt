@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 36
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 Then Bezaleel and Ahaliab and all wise men worked, to whom the LORD had given wisdom and understanding to know how they should make every kind of work for the service of the sanctuary, according to all that the LORD had commanded.
+36:2 And Mose called Bezaleel and Ahaliab and all wise men to whom the LORD had given wisdom into their heart, namely all who offered themselves willingly and stepped near to work at the work.
+36:3 And they took to themselves from Mose every heave that the children of Jsrael brought for the work of the service of the sanctuary, that it might be made. For they brought their willing gift to him every morning.
+36:4 Then all the wise men came who worked at the work of the sanctuary, each one from his work that they made,
+36:5 and said to Mose, The people bring too much, more than is needful for the work of this service that the LORD has commanded to make.
+36:6 Then Mose commanded that one have it called through the camp: Let no one do more for the heave of the sanctuary. Then the people stopped bringing.
+36:7 For of the stuff there was enough for every kind of work that was to be made, and still left over.
+36:8 So all the wise men among the workers at the work made the dwelling: ten curtains of twisted white silk, yellow silk, scarlet, rose-red, with cherubim artfully.
+NOTE: X curtains.
+36:9 The length of one curtain was twenty-eight ells, and the breadth four ells, and all were of one measure.
+36:10 And he fastened five curtains each together, one to the other.
+36:11 And he made yellow little loops at the edge of each curtain where they are joined together,
+36:12 fifty little loops each on one curtain, with which one took hold of the other.
+36:13 And he made fifty golden little hooks, and joined the curtains with the little hooks together, one to the other, that it became one dwelling.
+XREF: Exo. 26.
+36:14 And he made eleven curtains of goats' hair for the hut over the dwelling,
+NOTE: XI curtains.
+36:15 thirty ells long and four ells broad, all of one measure.
+36:16 And he joined five of them together on one part, and six together on the other part.
+36:17 And he made fifty little loops each on each curtain at the edge, with which they would be fastened together,
+36:18 and he made fifty brass little hooks each, with which the hut would be joined together into one.
+36:19 And he made a covering over the hut of reddish ram-skins, and over that yet a covering of badger-skins.
+36:20 And he made boards for the dwelling of fir-wood, which were to stand,
+36:21 each ten ells long and one and a half ells broad,
+36:22 and on each two tenons, with which one would be set against the other. So he made all the boards for the dwelling,
+36:23 so that of those same boards twenty stood toward midday.
+36:24 And he made forty silver feet beneath them, under each board two feet, at its two tenons.
+36:25 So on the other side of the dwelling, toward midnight, he also made twenty boards
+36:26 with forty silver feet, under each board two feet.
+36:27 But behind at the dwelling toward the evening he made six boards,
+36:28 and two others behind at the two corners of the dwelling,
+36:29 that each of the two joined itself with its corner-board from below upward, and came together at the top with a clamp,
+36:30 so that there were eight boards and sixteen silver feet, under each two feet.
+36:31 And he made bars of fir-wood, five for the boards on the one side of the dwelling,
+36:32 and five on the other side, and five behind toward the evening.
+36:33 And he made the bars so that they were pushed through in the middle of the boards, from one end to the other.
+36:34 And he overlaid the boards with gold; but their rings he made of gold for the bars, and overlaid the bars with gold.
+36:35 And he made the curtain with the cherubim on it, artfully, with yellow silk, scarlet, rose-red, and twisted white silk.
+36:36 And he made for that same four pillars of fir-wood, and overlaid them with gold, and their heads of gold, and cast for them four silver feet.
+36:37 And he made a cloth in the door of the hut of yellow silk, scarlet, rose-red, and twisted white silk, embroidered,
+36:38 and five pillars for it with their heads, and overlaid their heads and bands with gold, and five brass feet on them.

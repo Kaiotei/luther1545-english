@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 122
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+122:1 A song of Dauid, in the higher choir. I rejoice in this, that it has been said to me that we will go into the house of the LORD,
+NOTE: Where God's Word is taught and heard, there God dwells, and it is God's house; one may well rejoice at this.
+122:2 and that our feet will stand in your gates, Jerusalem.
+122:3 Jerusalem is built to be a city where people shall come together,
+122:4 where the tribes shall go up, namely the tribes of the LORD, to preach to the people of Jsrael, to thank the name of the LORD.
+122:5 For there sit the thrones for judgment, the thrones of the house of Dauid.
+122:6 Wish Jerusalem fortune; may it go well for those who love you.
+122:7 May there be peace within your walls, and fortune in your palaces.
+122:8 For the sake of my brothers and friends I will wish you peace.
+NOTE: That is, that it go well with you.
+122:9 For the sake of the house of the LORD our God I will seek your best.

@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 74
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+74:1 Ein Vnterweisung Assaph. GOtt warumb verstössestu vns so gar? Vnd bist so grimmig zornig vber die Schafe deiner Weide?
+74:2 GEdenck an deine Gemeine die du vor alters erworben / vnd dir zum Erbteil erlöset hast / An den berg Zion / da du auff wonest.
+74:3 TRitt auff sie mit füssen / vnd stos sie gar zu boden / Der Feind hat alles verderbet im Heiligthum.
+74:4 Deine Widerwertigen brüllen in deinen Heusern / Vnd setzen jre Götzen drein.
+NOTE: Schulen vnd Synagogen / da Gottes wort geleret wird.
+74:5 Man sihet die Exte oben her blicken / Wie man in einen Wald hawet.
+74:6 Vnd zuhawen alle seine Tafelwerck / Mit beil vnd barten.
+74:7 Sie verbrennen dein Heiligthum / Sie entweihen die Wonunge deines Namens zu boden.
+XREF: 4. Reg. 25.
+74:8 Sie sprechen in jrem hertzen / lasst vns sie plündern / Sie verbrennen alle heuser Gottes im Lande.
+NOTE: Das ist / die örter / da Gott sein wort hat / Als in den Schulen.
+74:9 Vnsere Zeichen sehen wir nicht / vnd kein Prophet prediget mehr / Vnd kein Lerer leret vns mehr.
+74:10 AH Gott / wie lange sol der Widerwertige schmehen / Vnd der Feind deinen Namen so gar verlestern?
+74:11 Warumb wendestu deine Hand ab / Vnd deine Rechten von deinem Schos so gar?
+NOTE: Jst der Tempel / darin Gott sein Volck samlet vnd leret / wie eine Mutter jr kind tregt / vnd seuget es.
+74:12 ABer Gott ist mein König von alters her / Der alle Hülffe thut / so auff Erden geschicht.
+74:13 Du zutrennest das Meer durch deine Krafft / Vnd zubrichst die Köpffe der Drachen im wasser.
+NOTE: Tyrannen / Als Pharao vnd seine Fürsten. Also auch die Walfisch.
+74:14 Du zuschlegst die Köpffe der Walfische / Vnd gibst sie zur speise dem Volck in der einöde.
+74:15 Du lessest quellen Brunnen vnd Beche / Du lessest versiegen starcke Ströme.
+NOTE: Gott bawet Land vnd Stedte / Er verstöret sie auch wider.
+74:16 Tag vnd Nacht ist dein / Du machest / das beide Sonn vnd Gestirn jren gewissen lauff haben.
+74:17 Du setzest eim jglichen Lande seine grentze / Sommer vnd Winter machestu.
+74:18 SO gedenck doch des / das der Feind den HERRN schmehet / Vnd ein töricht Volck lestert deinen Namen.
+74:19 Du woltest nicht dem Thier geben die Seele deiner Dorteltauben / Vnd deine elende Thier nicht so gar vergessen.
+74:20 GEdenck an den Bund / Denn das Land ist allenthalben jemerlich verheret / Vnd die heuser sind zurissen.
+74:21 Las den Geringen nicht mit schanden dauon gehen / Denn die Armen vnd Elenden / rhümen deinen Namen.
+74:22 Mach dich auff Gott vnd füre aus deine Sache / Gedenck an die schmach die Dir teglich von den Thoren widerferet.
+74:23 Vergis nicht des geschreies deiner Feinde / Das toben deiner Widerwertigen wird je lenger je grösser.

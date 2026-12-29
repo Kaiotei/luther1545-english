@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 4
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 A Psalm of Dauid, to sing before, on stringed instruments.
+NOTE: As the cantor and priest sings a verse or epistle before, and the choir sings after it a responsory, Haleluia or Amen.
+4:2 Hear me when I call, God of my righteousness, you who comfort me in anguish; be gracious to me and hear my prayer.
+4:3 Dear lords, how long shall my honor be disgraced? How is it that you love the vain so much, and lies so gladly? Sela.
+NOTE: That is, you big Hanses, and whatever wants to count for something.
+NOTE: That is, my Psalm or teaching, with which I honor God.
+4:4 Know then that the LORD leads his saints wondrously; the LORD hears when I call on him.
+4:5 If you are angry, do not sin; speak with your heart on your bed, and wait. Sela.
+NOTE: If something moves you to displeasure.
+NOTE: Be still.
+XREF: Ephe. 4.
+4:6 Offer righteousness, and hope in the LORD.
+4:7 Many say: How should this one show us what is good? But LORD, lift up over us the light of your face.
+NOTE: Is a friendly and gracious look.
+4:8 You make my heart glad, even though those others have much wine and grain.
+4:9 I lie and sleep entirely in peace; for you alone, LORD, help me, that I dwell secure.

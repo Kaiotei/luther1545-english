@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Judges (Richter) 1
+# German short name: Ri
+# Folder: 07_Judges
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 NAch dem tod Josua fragten die kinder Jsrael den HERRN / vnd sprachen / Wer sol vnter vns den Krieg füren wider die Cananiter?
+1:2 Der HERR sprach / Juda sol jn füren / Sihe / Jch hab das Land in seine hand gegeben.
+1:3 Da sprach Juda zu seinem bruder Simeon / Zeuch mit mir hinauff in meinem Los / vnd las vns wider die Cananiter streiten / So wil ich wider mit dir ziehen in deinem los / Also zoch Simeon mit jm.
+1:4 DA nu Juda hinauff zoch / gab jm der HERR die Cananiter vnd Pheresiter in jre hende / vnd schlugen zu Besek zehen tausent Man.
+1:5 Vnd funden den AdoniBesek / zu Besek / vnd stritten wider jn / vnd schlugen die Cananiter vnd Pheresiter.
+NOTE: AdoniBesek.
+1:6 Aber AdoniBesek flohe / vnd sie jagten jm nach / Vnd da sie jn ergriffen / verhieben sie jm die daumen an seinen henden vnd füssen.
+1:7 Da sprach AdoniBesek / Siebenzig Könige mit verhawenen daumen jrer hende vnd füsse lasen auff vnter meinem Tisch / Wie ich nu gethan habe / so hat mir Gott wider vergolten. Vnd man bracht jn gen Jerusalem / daselbs starb er.
+1:8 ABer die kinder Juda stritten wider Jerusalem / vnd gewonnen sie / Vnd schlugen sie mit der scherffe des schwerts / vnd zundten die Stad an.
+NOTE: Jerusalem erobert.
+1:9 Darnach zogen die kinder Juda erab zu streiten wider die Cananiter / die auff dem Gebirge vnd gegen mittag vnd in den gründen woneten.
+XREF: Josu. 10.; Josu. 15.
+1:10 VNd Juda zoch hin wider die Cananiter / die zu Hebron woneten (Hebron aber hies vor zeiten KiriathArba) vnd schlugen den Sesai vnd Ahiman vnd Thalmai /
+1:11 Vnd zoch von dannen wider die einwoner zu Debir (Debir aber hies vor zeiten KiriathSepher.)
+1:12 Vnd Caleb sprach / Wer KiriathSepher schlegt vnd gewinnet / dem wil ich meine tochter Achsa zum Weibe geben.
+NOTE: Caleb. Athniel.
+1:13 Da gewan sie Athniel / der son Kenas des Calebs jüngster bruder / Vnd er gab jm seine tochter Achsa zum weibe.
+1:14 Vnd es begab sich / da sie einzoch ward jr geraten / das sie fordern solt einen Acker von jrem Vater / Vnd fiel vom esel. Da sprach Caleb zu jr / Was ist dir?
+1:15 Sie sprach / Gib mir einen Segen / Denn du hast mir ein Mittagsland gegeben / Gib mir auch ein wesserigs. Da gab er jr ein wesseriges oben vnd vnten.
+XREF: Josu. 15.
+1:16 VND die kinder des Keniters Mose schwager zogen erauff aus der Palmenstad / mit den kindern Juda in die wüsten Juda / die da ligt gegen mittag der stad Arad / vnd gieng hin vnd wonet vnter dem Volck.
+XREF: Num. 10.; Exo. 18.
+1:17 VND Juda zoch hin mit seinem bruder Simeon / vnd schlugen die Cananiter zu Zephath / vnd verbanneten sie / vnd nenneten die stad Harma.
+1:18 Dazu gewan Juda Gaza mit jrer zugehör / vnd Asklon mit jrer zugehör / vnd Ekron mit jrer zugehör.
+1:19 Vnd der HERR war mit Juda / das er das Gebirge einnam / Denn er kund die Einwoner im grunde nicht einnemen / darumb / das sie eisern Wagen hatten.
+1:20 Vnd sie gaben dem Caleb Hebron / wie Mose gesagt hatte / Vnd er vertreib draus die drey Söne des Enak.
+XREF: Josu. 15.
+1:21 ABer die kinder BenJamin vertrieben die Jebusiter nicht / die zu Jerusalem woneten / Sondern die Jebusiter woneten bey den kindern BenJamin zu Jerusalem bis auff diesen tag.
+1:22 DEsselben gleichen zogen auch die kinder Josephs hinauff gen BethEl / vnd der HERR war mit jnen.
+1:23 Vnd das haus Joseph verkunschafften BethEl (die vorhin Lus hies)
+1:24 Vnd die Wechter sahen einen Man aus der Stad gehen / vnd sprachen zu jm / Weise vns / wo wir in die Stad komen / so wöllen wir barmhertzigkeit an dir thun.
+1:25 Vnd da er jnen zeiget wo sie in die Stadt kemen / schlugen sie die Stad mit der scherffe des schwerts / Aber den Man vnd alle sein Geschlecht liessen sie gehen.
+1:26 Da zoch der selb Man ins land der Hethiter / vnd bawete eine Stad / vnd hies sie Lus / die heisst noch heutes tages also.
+1:27 VND Manasse vertreib nicht BethSean mit jren töchtern / noch Thaenach mit jren töchtern / noch die Einwoner zu Dor mit jren töchtern / noch die einwoner zu Jebleam mit jren töchtern / noch die Einwoner zu Megiddo mit jren töchtern / Vnd die Cananiter fiengen an zu wonen in dem selben Lande.
+1:28 Da aber Jsrael mechtig ward / macht er die Cananiter zinsbar / vnd vertreib sie nicht.
+1:29 DEsgleichen vertreib auch Ephraim die Cananiter nicht / die zu Gaser woneten / Sondern die Cananiter woneten vnter jnen zu Gaser.
+1:30 SEbulon vertreib auch nicht die einwoner zu Kitron vnd Nahalol / Sondern die Cananiter woneten vnter jnen / vnd waren zinsbar.
+1:31 ASer vertreib die einwoner zu Ako nicht / noch die einwoner zu Zidon / zu Ahelab / zu Achsib / zu Helba / zu Aphik vnd zu Rehob /
+1:32 Sondern die Asseriter woneten vnter den Cananitern / die im Land woneten / denn sie vertrieben sie nicht.
+1:33 NAphthali vertreib die einwoner nicht zu BethSemes / noch zu BethAnath / Sondern wonet vnter den Cananitern / die im Lande woneten / Aber die zu BethSemes vnd zu BethAnath wurden zinsbar.
+1:34 VND die Amoriter drungen die kinder Dan auffs gebirge / vnd liessen nicht zu / das sie erunter in den grund kemen /
+1:35 Vnd die Amoriter fiengen an zu wonen auff dem gebirge Heres / zu Aialon vnd zu Saalbim. Doch ward jnen die hand des hauses Joseph zu schweer / vnd wurden zinsbar.
+1:36 Vnd die grentze der Amoriter war / da man gen Akrabbim hinauff gehet / vnd von dem fels vnd von der höhe.

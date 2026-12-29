@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 86
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+86:1 A prayer of Dauid. LORD, incline your ears and hear me, for I am miserable and poor.
+86:2 Keep my soul, for I am holy; help, you my God, your servant who relies on you.
+NOTE: Holy can here also mean condemned and despised, by antiphrasis, as a heretic.
+86:3 LORD, be gracious to me, for I call to you daily.
+86:4 Gladden the soul of your servant, for after you, Lord, I long.
+86:5 For you, Lord, are good and gracious, of great goodness to all who call on you.
+86:6 Perceive, LORD, my prayer, and attend to the voice of my pleading.
+86:7 In distress I call on you; may you hear me.
+86:8 Lord, there is none like you among the gods, and there is no one who can do as you do.
+86:9 All heathen whom you have made will come and worship before you, Lord, and honor your name,
+86:10 that you are so great and do wonders, and are God alone.
+86:11 Show me, LORD, your way, that I walk in your truth; keep my heart with the One, that I fear your name.
+NOTE: That is, God's Word, which remains and makes one. Other teachings divide and make nothing but sects.
+86:12 I thank you, Lord my God, with my whole heart, and honor your name forever.
+86:13 For your goodness over me is great, and you have rescued my soul out of the deep hell.
+86:14 God, the proud set themselves against me, and the crowd of tyrants stands after my soul, and they do not have you before their eyes.
+86:15 But you, Lord God, are merciful and gracious, patient, and of great goodness and faithfulness.
+XREF: Psal. 103.; Psal. 145.
+86:16 Turn to me, be gracious to me; strengthen your servant with your might, and help the son of your maid.
+86:17 Do a sign on me, that it go well with me, that those who hate me see it and must be ashamed, that you stand by me, LORD, and comfort me.

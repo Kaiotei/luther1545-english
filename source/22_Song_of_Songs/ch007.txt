@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 7
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 KEre wider / kere wider / o Sulamith / kere wider / kere wider / das wir dich schawen / Was sehet jr an Sulamith / den Reigen zu Mahanaim?
+7:2 WJe schön ist dein gang in den Schuhen / du Fürsten tochter. Deine Lenden stehen gleich an einander / wie zwo Spangen / die des Meisters hand gemacht hat.
+7:3 Dein Nabel ist wie ein runder Becher / dem nimer getrenck mangelt. Dein Bauch ist wie ein Weitzenhauffe vmbsteckt mit Rosen.
+7:4 Deine zwo Brüste sind / wie zwey junge Rehe zwillinge.
+7:5 Dein Hals ist wie ein Elffenbeinen thurm. Deine Augen sind / wie die Teiche zu Hesbon / am thor Bathrabbim. Deine Nase ist wie der Thurm auff Libanon / der gegen Damascon sihet.
+7:6 Dein Heubt stehet auff dir / wie Carmelus. Das Har auff deinem heubt / ist wie die purpur des Königs in falten gebunden.
+7:7 WJE schön vnd wie lieblich bistu / du Liebe in wollüsten.
+7:8 Deine Leng ist gleich einem Palmbawm / vnd deine Brüste den Weindrauben.
+7:9 Jch sprach / Jch mus auff den Palmbawm steigen / vnd seine zweige ergreiffen / Las deine Brüste sein wie Drauben am weinstock / vnd deiner Nasenruch wie Epffel /
+7:10 vnd deine Kele wie guter Wein / der meinem Freunde glat eingehe / vnd rede von fernigem.
+7:11 Mein Freund ist mein / vnd er helt sich auch zu mir.
+7:12 KOm mein Freund / las vns auffs Feld hin aus gehen / vnd auff den Dorffen bleiben.
+7:13 Das wir früe auffstehen zu den Weinbergen / Das wir sehen / ob der Weinstock blühet vnd augen gewonnen habe / Ob die Granatepffelbewm ausgeschlagen sind / Da wil ich dir meine Brüste geben.
+7:14 Die Lilien geben den ruch / vnd fur vnser thür sind allerley edle Früchte. Mein Freund ich hab dir beide heurige vnd fernige behalten.

@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 13
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 And when he went out of the temple, one of his disciples said to him, Master, see, what stones, and what a building is this?
+13:2 And Jhesus answered and said to him, Do you see well all this great building? Not one stone will remain upon another that will not be broken.
+XREF: Mat. 24; Luc. 21; Luc. 19.
+13:3 And when he sat on the oil-mountain opposite the temple, Petrus and Jacobus and Johannes and Andreas asked him apart,
+13:4 Tell us, when will all this happen? And what will be the sign when all this shall be completed?
+13:5 Jhesus answered them, and began to say, See to it, that no one lead you astray.
+13:6 For many will come under my name, and say, I am Christus, and will lead many astray.
+13:7 But when you hear of wars, and war-cries, do not fear, for it must happen thus. But the end is not yet there.
+13:8 One people will rise up over the other, and one kingdom over the other. And earthquakes will happen here and there, and there will be dear time and terror. That is the beginning of the need.
+13:9 But you, see to yourselves. For they will hand you over before the council-houses and schools. And you must be beaten, and before princes and kings you must be led, for my sake, for a witness over them.
+13:10 And the Gospel must first be preached among all peoples.
+XREF: Matt. 10; Luc. 21; Mat. 24.
+13:11 When they now lead you and hand you over, do not worry what you shall speak, and also do not think it out beforehand. But what is given to you at that same hour, speak that. For you are not the ones who speak, but the Holy Spirit.
+13:12 But a brother will hand the other over to death, and the father the son, and the children will rise up against the parents, and will help to kill them.
+13:13 And you will be hated by everyone, for my name's sake. But whoever endures to the end will be saved.
+13:14 But when you see the abomination of desolation, of which the prophet Daniel has said, that he stands where he should not, whoever reads it, let him perceive it, then whoever is in Judea, let him flee to the mountains.
+13:15 And whoever is on the roof, let him not climb down into the house, and not come in to fetch something out of his house.
+13:16 And whoever is on the field, let him not turn back to fetch his clothes.
+13:17 But woe to those who are pregnant and those who suckle at that time.
+13:18 But ask, that your flight not happen in winter.
+13:19 For in these days there will be such trouble as has never been until now, from the beginning of the creatures that God created, and such as also will not be.
+13:20 And if the LORD had not shortened these days, no human would be saved. But for the sake of the chosen-out ones, whom he has chosen out, he has shortened these days.
+XREF: Mat. 24; Luc. 21; Dan. 9.
+13:21 If now at that time someone says to you, See, here is Christus, see, there he is, do not believe it.
+13:22 For false Christs and false prophets will rise up, who do signs and wonders, so that they lead astray even the chosen-out ones, if it were possible.
+13:23 But you, see to yourselves. See, I have told you all of it beforehand.
+XREF: Mat. 24; Luc. 17.
+13:24 But at that time, after this trouble, sun and moon will lose their shine,
+13:25 and the stars will fall from heaven, and the powers of the heavens will move.
+13:26 And then they will see the son of man come in the clouds, with great power and glory.
+13:27 And then he will send his angels, and will gather his chosen-out ones from the four winds, from the end of the earth to the end of heaven.
+XREF: Mat. 24; Luc. 21.
+13:28 From the fig-tree learn a parable. When its branches now become sappy, and it gains leaves, then you know that the summer is near.
+13:29 So also, when you see that this happens, know that it is near, before the door.
+13:30 Truly I say to you, this generation will not pass away until all this happens.
+13:31 Heaven and earth will pass away, but my words will not pass away.
+13:32 But of the day and the hour no one knows, not even the angels in heaven, not even the Son, but the Father alone.
+13:33 See to it, watch and pray, for you do not know when it is time.
+13:34 Just as a human who went over land, and left his house, and gave his servants power, to each his work, and commanded the door-keeper that he should watch.
+13:35 So watch now, for you do not know when the lord of the house comes, whether he comes in the evening, or at midnight, or about the cock-crow, or in the morning,
+13:36 so that he not come suddenly, and find you sleeping.
+13:37 But what I say to you, I say to all: Watch.
+XREF: Mat. 25; Luc. 19.

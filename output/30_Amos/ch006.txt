@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Amos (Amos) 6
+# German short name: Am
+# Folder: 30_Amos
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 Woe to the proud at Zion, and to those who trust in the mountain of Samaria, who boast themselves the foremost over the heathen, and go about in the house of Jsrael.
+6:2 Go to Kalne and look, and from there to Hemath, the great city, and go down to Gath of the Philistines, which have been better kingdoms than these, and their border greater than your border.
+6:3 You who reckon yourselves far from the evil day, and always strive after outrageous rule.
+6:4 And sleep on ivory couches, and practise excess with your beds. You eat the lambs out of the flock, and the fatted calves.
+6:5 And play on the psaltery, and invent songs for yourselves, like Dauid.
+6:6 And drink wine out of the bowls, and anoint yourselves with balsam, and trouble yourselves nothing about the harm of Joseph.
+6:7 Therefore they shall now go at the front among those who are led away captive, and the feasting of the show-offs shall cease.
+6:8 For the Lord LORD has sworn by his soul, says the LORD, the God Zebaoth, The pride of Jacob vexes me, and I am hostile to their palaces, and I will also give over the city, with all that is in it.
+6:9 And even if ten men remained over in one house, they shall still die.
+6:10 So that each one's cousin and his uncle must take him, and carry the bones out of the house, and say to him who is in the chambers of the house, Are there still more of you there? And he will answer, They are all gone. And he will say, Be quiet; for they would not that one should remember the name of the LORD.
+6:11 For behold, the LORD has commanded that one shall strike the great houses, so that they get cracks, and the small houses, so that they get gaps.
+6:12 Who can race with horses, or plow with oxen on rocks? For you turn the right into gall, and the fruit of righteousness into wormwood.
+6:13 And you comfort yourselves with that which is so entirely nothing, and say, Are we not then strong enough with our horns?
+6:14 Therefore behold, I will raise up over you of the house of Jsrael a people, says the LORD, the God Zebaoth, that shall press you hard from the place where one goes to Hemath, as far as the brook in the wilderness.

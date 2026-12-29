@@ -1,0 +1,63 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 24
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 But on one of the Sabbaths, very early, they came to the grave, and carried the spices that they had prepared, and some with them.
+24:2 But they found the stone rolled away from the grave,
+24:3 and went in, and did not find the body of the Lord Jhesu.
+24:4 And while they were troubled about it, see, two men in shining clothes stepped by them.
+24:5 And they were startled, and struck their faces down to the earth. Then those said to them, Why do you seek the living among the dead?
+24:6 He is not here. He is risen. Remember how he told you, when he was still in Galilee,
+24:7 and said, The son of man must be handed over into the hands of the sinners, and be crucified, and on the third day rise.
+24:8 And they thought of his words.
+XREF: Mat. 28; Mar. 16; Joh. 20.
+24:9 And they went back from the grave, and announced all that to the eleven and to all the others.
+24:10 But it was Maria Magdalena, and Johanna, and Maria Jacobi, and others with them, who told such to the apostles.
+24:11 And their words seemed to them just as if they were fables, and they did not believe them.
+24:12 But Petrus stood up, and ran to the grave, and stooped in, and saw the linen cloths lying alone, and went away. And he wondered how it went.
+24:13 And see, two of them went on that same day into a village that was sixty field-ways from Jerusalem, whose name is called Emmahus.
+NOTE: Perhaps it is Hebrew Hemaos, little castle, fortress, burg.
+24:14 And they spoke with one another of all these events.
+24:15 And it happened, while they so spoke and asked one another, Jhesus drew near to them, and walked with them.
+24:16 But their eyes were held, so that they did not know him.
+24:17 But he said to them, What are these speeches that you handle between you on the way, and you are sad?
+24:18 Then one named Cleophas answered and said to him, Are you alone among the foreigners at Jerusalem who does not know what has happened in it in these days?
+24:19 And he said to them, Which? But they said to him, That of Jhesu of Nazareth, who was a prophet, mighty in deeds and words, before God and all the people,
+24:20 how our high priests and chiefs have handed him over to the damnation of death, and crucified him.
+24:21 But we hoped he should redeem Jsrael. And over all that, today is the third day that this has happened.
+24:22 Also some women of ours have startled us. They were early at the grave,
+24:23 have not found his body, come and say they have seen a sight of angels, who say he lives.
+24:24 And some among us went to the grave, and found it so, as the women said. But him they did not find.
+24:25 And he said to them, O you fools and slow hearts, to believe all that the prophets have spoken.
+24:26 Must not Christus suffer such, and enter into his glory?
+24:27 And he began from Mose and all the prophets, and laid out to them all the Scripture that was said of him.
+24:28 And they came near to the village where they were going. And he set himself as if he would go further.
+24:29 And they compelled him, and said, Stay with us, for it will become evening, and the day has declined. And he went in to stay with them.
+24:30 And it happened, when he sat at table with them, he took the bread, thanked, broke it, and gave it to them.
+24:31 Then their eyes were opened, and they recognized him. And he vanished before them.
+24:32 And they said among themselves, Did not our heart burn in us, when he spoke with us on the way, as he opened the Scripture to us?
+24:33 And they stood up at that same hour, turned back to Jerusalem, and found the eleven gathered, and those who were with them,
+24:34 who said, The Lord is truly risen, and has appeared to Simon.
+24:35 And they told them what had happened on the way, and how he was recognized by them, in that he broke the bread.
+24:36 But while they spoke of it, he himself, Jhesus, stepped into the midst of them, and said to them, Peace be with you.
+24:37 But they were startled and feared, and thought they saw a spirit.
+24:38 And he said to them, Why are you so startled? And why do such thoughts come into your heart?
+24:39 See my hands and my feet. It is I myself. Feel me and see. For a spirit does not have flesh and bone, as you see that I have.
+24:40 And when he said that, he showed them hands and feet.
+24:41 But when they still did not believe for joy, and wondered, he said to them, Do you have anything here to eat?
+24:42 And they set before him a piece of roasted fish and honeycomb,
+24:43 and he took it and ate before them.
+24:44 But he said to them, These are the speeches that I said to you when I was still with you. For everything must be fulfilled that is written of me in the law of Mosi, in the prophets, and in the psalms.
+24:45 Then he opened their understanding, that they understood the Scripture,
+24:46 and said to them, Thus it is written, and thus Christus had to suffer, and rise from the dead on the third day,
+24:47 and let repentance and forgiveness of sin be preached in his name among all peoples, and begin at Jerusalem.
+24:48 But you are witnesses of all this.
+24:49 And see, I will send upon you the promise of my Father. But you shall stay in the city of Jerusalem until you are clothed with power from the height.
+24:50 But he led them out as far as Bethania, and lifted his hands up, and blessed them.
+24:51 And it happened, when he blessed them, he parted from them, and went up to heaven.
+24:52 But they worshiped him, and turned back to Jerusalem with great joy,
+24:53 and were always in the temple, praised and lauded God.

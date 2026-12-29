@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Wisdom (Weisheit) 13
+# German short name: Weish
+# Folder: 68_Wisdom
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 ES sind zwar alle Menschen natürlich eitel / so von Gott nichts wissen / vnd an den sichtbarlichen Gütern / den / der es ist / nicht kennen / vnd sehen an den wercken nicht / wer der Meister ist /
+13:2 Sondern halten entweder / das Fewr / oder Wind / oder schnelle Lufft / oder die Sterne / oder mechtigs Wasser / oder die Liechter am Himel / die die Welt regieren / fur Götter.
+13:3 So sie aber an der selbigen schönen Gestalt gefallen hatten / vnd also fur Götter hielten / Solten sie billich gewust haben / wie gar viel besser der sey / der vber solche der HERR ist / Denn der aller schöne Meister ist / hat solchs alles geschaffen.
+13:4 Vnd so sie sich der macht vnd krafft verwunderten / Solten sie billich an den selbigen gemerckt haben / wie viel Mechtiger der sey / der solchs alles zubereitet hat.
+NOTE: Das ist / mancherley werck vnd tugend der Creatur.
+13:5 Denn es kan ja an der grossen schöne vnd gescheffte / der selbigen Schepffer / als im Bilde erkennet werden.
+XREF: Rom. 1.
+13:6 WJewol vber diese nicht so gar hoch zuklagen ist / denn auch sie wol jrren können / wenn sie Gott suchen vnd gerne funden.
+13:7 Denn so sie mit seinem Geschepff vmbgehen vnd nachdencken / werden sie gefangen im ansehen / weil die Creatur so schöne sind / die man sihet.
+13:8 Doch sind sie damit nicht entschüldiget /
+13:9 Denn haben sie so viel mügen erkennen / das sie kundten die Creatur hoch achten / Warumb haben sie nicht viel ehe den HERRN der selbigen funden?
+13:10 ABer das sind die Vnseligen / vnd der hoffnung billich vnter die Todten zu rechen ist / die da Menschen gemecht / Gott heissen / Als / gold vnd silber / das künstlich zugericht ist / Vnd die Bilder der Thiere / oder vnnütze Steine / so vor alten jaren gemacht sind.
+13:11 Als wenn ein Zimmerman / der zu erbeiten sucht / etwa einen Bawm abhawet / vnd beschlehet vnd schlichtet den selbigen wol / vnd macht etwas künstlichs vnd feins daraus / des man braucht zur notdurfft im Leben /
+13:12 die Spehn aber von solcher erbeit / braucht er Speise zu kochen / das er sat werde.
+13:13 Was aber dauon vberbleibt / das sonst nichts nütze ist / als das krum vnd estig Holtz ist / nimpt vnd schnitzet / wenn er müssig ist / mit vleis vnd bildets nach seiner Kunst meisterlich / vnd machts eins Menschen
+13:14 oder verachten Thiersbilde gleich / vnd ferbets mit roter vnd weisser Farb / rot vnd schön / vnd wo ein flecke daran ist / streicht ers zu /
+13:15 Vnd macht jm ein feines Heuslin / vnd setzts an die Wand / vnd hefftets fest mit eisen /
+13:16 das nicht falle / so wol versorgt ers / Denn er weis / das jm selber nicht helffen kan / Denn es ist ein Bilde / vnd darff wol hülffe.
+XREF: Jsa. 44; Jere. 10.
+13:17 VND so er betet fur seine Güter / fur sein Weib / fur seine Kinder / schemet er sich nicht mit einem Leblosen zu reden /
+13:18 Vnd rüffet den schwachen vmb Gesundheit an / bittet den Todten vmbs Leben / flehet dem Vntüchtigen vmb Hülffe / vnd dem / so nicht gehen kan / vmb selige Reise /
+13:19 vnd vmb seinen gewin / gewerbe vnd hantirung / das wol gelinge / bittet er den / So gar nichts vermag.

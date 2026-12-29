@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 55
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+55:1 Ein vnterweisunge Dauids / vor zu singen auff Seitenspielen.
+55:2 GOtt höre mein Gebet / vnd verbirge dich nicht fur meinem flehen /
+55:3 Merck auff mich / vnd erhöre mich / wie ich so kleglich zage vnd heule.
+55:4 Das der Feind so schreiet / vnd der Gottlose drenget / Denn sie wöllen mir einen Tück beweisen / vnd sind mir hefftig gram.
+55:5 Mein hertz engstet sich in meinem Leibe / Vnd des Todes furcht ist auff mich gefallen.
+55:6 Furcht vnd zittern ist mich ankomen / Vnd grawen hat mich vberfallen.
+55:7 JCh sprach / O hette ich flügel wie Tauben / Das ich flüge vnd etwa bliebe.
+55:8 Sihe / so wolt ich mich ferne wegmachen / Vnd in der Wüsten bleiben / Sela.
+55:9 Jch wolt eilen / das ich entrünne / Fur dem Sturmwind vnd Wetter.
+55:10 Mache jre Zungen vneins HERR / vnd las sie vntergehen / Denn ich sehe freuel vnd hadder in der Stad.
+55:11 Solchs gehet tag vnd nacht vmb vnd vmb in jrer Mauren / Es ist mühe vnd erbeit drinnen.
+NOTE: Das ist / Eitel bosheit / damit sie sich vnd andere beschweren.
+55:12 Schaden thun regiert drinnen / Liegen vnd triegen lesst nicht von jrer Gassen.
+55:13 WEnn mich doch mein Feind schendet / wolt ichs leiden / Vnd wenn mich mein Hasser pochet / wolt ich mich vor jm verbergen.
+55:14 Du aber bist mein Geselle / Mein Pfleger vnd mein Verwandter.
+55:15 Die wir freundlich mit einander waren vnter vns / Wir wandelten im hause Gottes zu hauffen.
+55:16 Der Tod vbereile sie / vnd müssen lebendig in die Helle faren / Denn es ist eitel bosheit / vnter jrem Hauffen.
+55:17 JCh aber wil zu Gott ruffen / Vnd der HERR wird mir helffen.
+55:18 Des abends / morgens vnd mittags wil ich klagen vnd heulen / So wird er meine stim hören.
+55:19 ER erlöset meine Seele von denen / die an mich wöllen / vnd schafft jr ruge / Denn jr ist viel wider mich.
+55:20 Gott wird hören vnd sie demütigen / der allweg bleibt / Sela / Denn sie werden nicht anders / vnd fürchten Gott nicht.
+55:21 Denn sie legen jre hende an seine Friedsamen / Vnd entheiligen seinen Bund.
+55:22 Jr Mund ist gletter denn butter / vnd haben doch Krieg im sinn / Jr wort sind gelinder denn Ole / vnd sind doch blosse Schwerter.
+55:23 wjrff dein anligen auff den HERRN / der wird dich versorgen / Vnd wird den Gerechten nicht ewiglich in Vnruge lassen.
+NOTE: Matth. 6.; Luce. 12.; 1. Pet. 5.
+55:24 Aber Gott du wirst sie hinuntern stossen in die tieffe Gruben / Die blutgirigen vnd falschen werden jr Leben nicht zur helffte bringen / Jch aber hoffe auff dich.
+NOTE: Was sie furhaben / noch zuthun bey jrem leben.

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 6
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 VND Tobias zoch hin / vnd ein Hündlin lieff mit jm. Vnd die erste Tagereise bleib er bey dem wasser Tygris.
+6:2 Vnd gieng hin / das er seine Füsse wüssche / Vnd sihe / ein grosser Fisch fuhr eraus / jn zu verschlingen.
+6:3 Fur dem erschrack Tobias / vnd schrey mit lauter stimme / vnd sprach / O Herr / er wil mich fressen.
+6:4 Vnd der Engel sprach zu jm / Ergreiff jn bey den Flosfeddern / vnd zeuch jn heraus.
+6:5 Vnd er zog jn auffs land / da zappelt er fur seinen füssen.
+6:6 DA sprach der Engel / Hawe den Fisch von einander / das Hertz / die Gallen vnd die Lebbern behalt dir / Denn sie sind seer gut zur Artzney.
+6:7 Vnd etliche stücke vom Fische brieten sie / vnd namens mit auff den weg / Das ander saltzten sie ein / das sie es vnter wegen hetten / bis sie kemen in die stad Rages in Meden.
+6:8 Da fraget Tobias den Engel / vnd sprach zu jm / Jch bitte dich Azaria mein bruder / du woltest mir sagen / was man fur Artzney machen kan von den stücken / die du hast heissen behalten?
+6:9 Da sprach der Engel / Wenn du ein stücklin vom Hertzen legest auff glüende kolen / so vertreibt solcher rauch allerley böse Gespenst / von Man vnd von Frawen / also / das sie nicht mehr schaden können.
+6:10 Vnd die Galle vom Fisch ist gut die Augen damit zu salben / das einem den Star vertreibe.
+6:11 VNd Tobias sprach / Wo wöllen wir denn einkeren? Vnd der Engel antwortet vnd sprach /
+6:12 Es ist hie ein Man / mit namen Raguel / dein Verwanter von deinem Stamme / der hat nur ein einige Tochter / die heisst Sara / vnd sonst kein Kind /
+6:13 dir sind alle seine Güter bescheret / vnd du wirst die Tochter nemen.
+6:14 Darumb wirb vmb sie bey jrem Vater / So wird er sie dir geben zum Weibe.
+6:15 Da sprach Tobias / Jch habe gehöret / das sie bereit sieben Mennern zuuor vertrawet ist / die sind alle tod / Vnd da zu sagt man / ein böser Geist habe sie getödtet.
+6:16 Darumb fürchte ich mich / das mirs nicht auch also möchte gehen / So würden denn meine Eltern fur leide sterben / weil ich ein einiger Son bin.
+6:17 DA sprach der Engel Raphael / Höre zu / Jch wil dir sagen / vber welche der Teufel gewalt hat /
+6:18 nemlich / vber die jenigen / welche Gott verachten / vnd allein vmb vnzucht willen Weiber nemen / wie das tumme Vieh.
+6:19 Du aber / wenn du mit deiner Braut in die kamer komest / soltu drey tag dich jr enthalten / vnd mit jr beten. Vnd die selbige nacht / wenn du wirst die Lebber vom fisch auff die glüende kolen legen / so wird der Teufel vertrieben werden.
+6:20 Die ander nacht aber soltu zu jr gehen züchtiglich / wie die heiligen Patriarchen.
+6:21 Die dritte nacht wirstu erlangen / das gesunde Kinder von euch geboren werden.
+6:22 Wenn aber die dritte nacht fur vber ist / so soltu dich zu der Jungfraw zuthun mit Gottes furcht / mehr aus begirde der Frucht / denn aus böser lust / Das du vnd deine Kinder den Segen erlangest / der dem samen Abraham zugesagt ist.

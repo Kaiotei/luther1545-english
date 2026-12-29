@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 3
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 And he said to me, You son of man, eat what is before you, namely this letter, and go and preach to the house of Jsrael.
+3:2 Then I opened my mouth, and he gave me the letter to eat.
+3:3 And he said to me, You son of man, you must eat this letter that I give you into your body, and fill your belly with it. Then I ate it, and it was as sweet as honey in my mouth.
+XREF: Apo. 10.
+3:4 And he said to me, You son of man, go to the house of Jsrael, and preach my word to them.
+3:5 For I do not send you to a people that has a foreign speech and unknown language, but to the house of Jsrael;
+3:6 yes, certainly not to great peoples who have foreign speech and unknown language, whose words you could not understand. And even if I sent you to those, they would yet gladly hear you.
+3:7 But the house of Jsrael will not hear you, for they will not hear me myself; for the whole house of Jsrael has hard foreheads and hardened hearts.
+3:8 But yet I have made your face hard against their face, and your forehead against their foreheads.
+3:9 Yes, I have made your forehead as hard as a diamond, which is harder than a rock. Therefore do not fear, and do not be dismayed before them, that they are such a disobedient house.
+3:10 And he said to me, You son of man, all my words that I speak to you, grasp them with the heart, and take them into your ears.
+3:11 And go to the captives of your people, and preach to them, and say to them, Thus says the Lord LORD, whether they hear it or let it be.
+3:12 And a wind lifted me up, and I heard behind me a din like that of a great earthquake (Praised be the glory of the LORD in its place),
+3:13 and there was a rushing from the wings of the beasts that kissed one another, and also the rattling of the wheels that were close beside them, and the din of a great earthquake.
+NOTE: That is, touched one another above, or swung toward one another.
+3:14 Then the wind lifted me up and carried me away. And I went off, and was greatly terrified; but the hand of the LORD held me fast.
+3:15 And I came to the captives who dwelt by the water Chebar, where the almond trees stood, in the month Abib, and sat down by those who sat there, and remained there among them seven days, quite sorrowful.
+3:16 And when the seven days were over, the word of the LORD came to me, and said,
+3:17 You son of man, I have set you as a watchman over the house of Jsrael; you shall hear the word from my mouth, and warn them on my behalf.
+3:18 When I say to the godless, You must die the death; and you do not warn him, and do not tell him, so that the godless guards himself against his godless ways, that he may remain alive; then the godless will die because of his sin, but his blood I will require from your hand.
+3:19 But if you warn the godless, and he does not turn from his godless ways and way, then he will die because of his sin, but you have saved your soul.
+XREF: Jnf. 33.
+3:20 And when a righteous man turns from his righteousness and does evil, then I will let him stumble, so that he must die; for because you have not warned him, he will have to die because of his sin, and his righteousness that he has done will not be regarded; but his blood I will require from your hand.
+3:21 But if you warn the righteous that he shall not sin, and he also does not sin, then he shall live, for he has let himself be warned; and you have saved your soul.
+3:22 And there the hand of the LORD came upon me, and said to me, Get up, and go out into the field; there I will speak with you.
+3:23 And I got up, and went out into the field; and behold, the glory of the LORD stood there, just as I had seen it by the water Chebar; and I fell down on my face.
+3:24 And I was revived, and stood on my feet. And he spoke with me, and said to me, Go and shut yourself in your house.
+3:25 And you, son of man, behold, they will lay ropes on you, and bind you with them, so that you shall not escape them.
+3:26 And I will make your tongue cleave to your palate, so that you shall become mute, and may no longer rebuke them; for it is a disobedient house.
+3:27 But when I speak with you, I will open your mouth, so that you shall say to them, Thus says the Lord LORD, Whoever hears it, let him hear it; whoever lets it be, let him let it be; for it is a disobedient house.

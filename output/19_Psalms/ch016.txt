@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 16
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 A golden jewel of Dauid. Keep me, God, for I trust in you.
+16:2 I have said to the LORD: You are indeed the Lord; I must suffer for your sake,
+16:3 for the saints who are on earth, and for the glorious ones, in whom I have all my pleasure.
+16:4 But those others who hurry after another will have great heartache. I will not offer their drink offering with the blood, nor bear their names in my mouth.
+NOTE: That is, those who reconcile God with goat's blood; but I with my own blood.
+NOTE: That is, I will not teach nor preach the thing of those who go about with works, but of faith, which God gives.
+16:5 But the LORD is my goods and my portion; you uphold my inheritance.
+16:6 The lot has fallen to me on lovely places; a beautiful inheritance has become mine.
+16:7 I praise the LORD who has counseled me; also my kidneys chasten me by night.
+16:8 I have the LORD always before my eyes; for he is at my right hand; therefore I will remain well.
+XREF: Act. 2.; Act. 13.
+16:9 Therefore my heart rejoices, and my honor is joyful; also my flesh will lie secure.
+NOTE: That is, my tongue, with which I honor and praise God.
+16:10 For you will not leave my soul in hell, and will not allow your Holy One to decay.
+16:11 You make known to me the way to life; before you is joy in fullness, and lovely being at your right hand forever.

@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — 1 John (1 Johannes) 2
+# German short name: 1Jo
+# Folder: 62_1_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 My little children, such things I write to you, so that you do not sin. And if anyone sins, we have an advocate with the Father, Jhesum Christ, who is righteous,
+2:2 And that same one is the reconciliation for our sins; but not alone for ours, but also for the whole world's.
+2:3 And by this we mark that we know him, if we keep his commandments.
+2:4 Whoever says, I know him, and does not keep his commandments, he is a liar, and in such a one there is no truth.
+2:5 But whoever keeps his word, in such a one the love of God is truly perfect. By this we know that we are in him.
+2:6 Whoever says that he remains in him ought also to walk just as he has walked.
+XREF: Rom. 3; Rom. 8.
+2:7 Brothers, I do not write you a new commandment, but the old commandment, which you have had from the beginning. The old commandment is the Word which you have heard from the beginning.
+2:8 Again, a new commandment I write to you, which is true with him and with you. For the darkness is passed, and the true light now shines.
+2:9 Whoever says he is in the light, and hates his brother, is still in darkness.
+2:10 Whoever loves his brother remains in the light, and there is no offense with him.
+2:11 But whoever hates his brother is in darkness, and walks in darkness, and does not know where he goes, for the darkness has blinded his eyes.
+2:12 Dear little children, I write to you that the sins are forgiven you through his name.
+2:13 I write to you fathers, for you know him who is from the beginning. I write to you young men, for you have overcome the wicked one.
+2:14 I write to you children, for you know the Father. I have written to you fathers, that you know him who is from the beginning. I have written to you young men, that you are strong, and the word of God remains with you, and you have overcome the wicked one.
+2:15 Do not hold dear the world, nor what is in the world. If anyone holds the world dear, in him is not the love of the Father.
+2:16 For all that is in the world (namely the lust of the flesh, and the lust of the eyes, and haughty life) is not from the Father, but from the world.
+NOTE: Lust of the flesh is fornication. Lust of the eyes is greed and riches. Haughty life is honor-greed, power, praise, and riding high.
+2:17 And the world passes away with its lust. But whoever does the will of God remains in eternity.
+2:18 Children, it is the last hour, and as you have heard that the Against-Christ comes, and now many Against-Christs have arisen, from this we know that it is the last hour.
+NOTE: Against-Christ is he whom one calls End-Christ.
+2:19 They have gone out from us, but they were not of us. For if they had been of us, they would indeed have remained with us. But so that they might become manifest, that they are not all of us.
+2:20 And you have the anointing from him who is holy, and know all things.
+2:21 I have not written to you as if you did not know the truth, but you know it, and know that no lie comes from the truth.
+2:22 Who is a liar, except he who denies that Jhesus is the Christ? That is the Against-Christ, who denies the Father and the Son.
+2:23 Whoever denies the Son does not have the Father either.
+2:24 Now what you have heard from the beginning, let that remain with you. If what you have heard from the beginning remains with you, then you will also remain with the Son and the Father.
+2:25 And this is the promise that he has promised us: eternal life.
+2:26 Such things I have written to you concerning those who lead you astray,
+2:27 And the anointing that you have received from him remains with you, and you do not need that anyone teach you; but as the anointing teaches you all kinds of things, so it is true and is no lie. And as it has taught you, so remain with that same.
+2:28 And now, little children, remain with him, so that when he is revealed we may have boldness and not come to shame before him at his coming.
+2:29 If you know that he is righteous, then know also that whoever does right is born of him.

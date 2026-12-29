@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 2 Peter (2 Petrus) 1
+# German short name: 2Petr
+# Folder: 61_2_Peter
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 SJmon Petrus: ein knecht vnd Apostel Jhesu Christi. Denen / die mit vns eben denselbigen tewren Glauben vberkomen haben / Jn der gerechtigkeit / die vnser Gott gibt / vnd der Heiland Jhesus Christ.
+1:2 GOtt gebe euch viel Gnade vnd Friede / Durch das erkentnis Gottes vnd Jhesu Christi vnsers HErrn.
+1:3 NAch dem allerley seiner göttlichen Krafft (was zum Leben vnd Göttlichem wandel dienet) vns geschenckt ist / durch die Erkentnis des / der vns beruffen hat / durch seine Herrligkeit vnd Tugent /
+1:4 durch welche vns die tewre vnd aller grössesten Verheissung geschenckt sind / nemlich / Das jr durch dasselbige teilhafftig werdet der göttlichen Natur / So jr fliehet die vergengliche Lust der welt.
+1:5 SO wendet allen ewren vleis daran / vnd reichet dar in ewrem glauben Tugent / vnd in der tugent Bescheidenheit /
+1:6 vnd in der bescheidenheit Messigkeit / vnd in der messigkeit Gedult / vnd in der gedult Gottseligkeit /
+1:7 vnd in der gottseligkeit brüderliche Liebe / vnd in der brüderlichen liebe gemeine Liebe /
+1:8 Denn wo solches reichlich bey euch ist / wirds euch nicht faul noch vnfruchtbar sein lassen / in der erkentnis vnsers HErrn Jhesu Christi.
+1:9 Welcher aber solchs nicht hat / der ist Blind vnd tappet mit der hand / vnd vergisset der Reinigung seiner vorigen sünde.
+1:10 DArumb / lieben Brüder / thut deste mehr vleis / ewern Beruff vnd Erwelung fest zu machen. Denn wo jr solchs thut / werdet jr nicht straucheln /
+1:11 vnd also wird euch reichlich dargereicht werden / der Eingang zu dem ewigen Reich vnsers HErrn vnd Heilandes Jhesu Christi.
+1:12 DArumb wil ichs nicht lassen / euch alle zeit solches zu erinnern / Wiewol jrs wisset vnd gestercket seid / in der gegenwertigen warheit.
+1:13 Denn ich achte es billich sein / so lange ich in dieser Hütten bin / euch zu erwecken vnd erinnern /
+1:14 Denn ich weis / das ich meine Hütten bald ablegen mus / Wie mir denn auch vnser HErr Jhesus Christus eröffnet hat.
+1:15 Jch wil aber vleis thun das jr allenthalben habt nach meinem abschied / solches in gedechtnis zu halten.
+1:16 DEnn wir haben nicht den klugen Fabeln gefolget / da wir euch kund gethan haben die Krafft vnd zukunfft vnsers HErrn Jhesu Christi. Sondern wir haben seine Herrligkeit selber gesehen /
+1:17 da er empfieng von Gott dem Vater ehre vnd preis / durch eine stimme / die zu jm geschach von der grossen Herrligkeit / der massen / Dis ist mein lieber Son / an dem ich wolgefallen habe.
+1:18 Vnd diese stimme haben wir gehöret vom Himel bracht / da wir mit jm waren / auff dem heiligen Berge.
+XREF: Matt. 17; Mar. 9; Luc. 9.
+1:19 WJr haben ein festes Prophetisch wort / Vnd jr thut wol / das jr drauff achtet / als auff ein Liecht / das da scheinet in einem tunckeln ort / Bis der Tag anbreche / vnd der Morgenstern auffgehe in ewren hertzen.
+1:20 Vnd das solt jr fur das erste wissen / Das keine Weissagung in der Schrifft geschicht aus eigener auslegung.
+1:21 Denn es ist noch nie keine Weissagung aus menschlichem willen erfur bracht / Sondern die heiligen menschen Gottes haben geredt / getrieben von dem heiligen Geist.

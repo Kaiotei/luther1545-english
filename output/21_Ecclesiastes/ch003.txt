@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 3
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 Everything has its time, and every undertaking under heaven has its hour.
+3:2 To be born, to die; to plant, to root out what is planted;
+3:3 to kill, to heal; to break down, to build;
+3:4 to weep, to laugh; to lament, to dance;
+3:5 to scatter stones, to gather stones; to embrace, to keep far from embracing;
+3:6 to seek, to lose; to keep, to throw away;
+3:7 to tear, to sew; to keep silent, to speak;
+3:8 to love, to hate; strife, peace, has its time.
+3:9 Let one labor as one will, one cannot accomplish more.
+NOTE: When the little hour is not there, one accomplishes nothing, do what one will; if it is not to be, nothing comes of it.
+3:10 From this I saw the trouble that God has given to humans, that they are plagued in it.
+3:11 But he does everything finely in its time, and lets their heart be anxious how it shall go in the world; for the human cannot hit upon the work that God does, neither beginning nor end.
+3:12 Therefore I noticed that there is nothing better in it than to be joyful and to do oneself good in one's life.
+3:13 For every human who eats and drinks and has good courage in all his labor, that is a gift of God.
+3:14 I notice that all that God does stands always; one can add nothing to it nor take anything from it. And God does this so that one shall fear before him.
+NOTE: What he does, that stands; what he wills, that goes. That is, he does not waver, nor does he grow weary like a human; he presses through.
+3:15 What God does stands there, and what he will do must come to be; for he strives and chases after it.
+3:16 Further I saw under the sun the places of judgment: there was godless conduct; and the places of righteousness: there were godless ones.
+3:17 Then I thought in my heart: God must judge the righteous and the godless; for every undertaking and every work has its time.
+3:18 I said in my heart concerning the conduct of humans, in which God shows it, and lets it look as if they were among themselves like the cattle.
+3:19 For it goes with the human as with the cattle: as this one dies, so that one dies too, and they all have one breath, and the human has nothing more than the cattle; for it is all vain.
+3:20 It all goes to one place; it is all made of dust, and becomes dust again.
+NOTE: That is, do not worry for tomorrow, for you do not know what will come. Let today suffice you; tomorrow too brings day and counsel.
+3:21 Who knows whether the breath of humans goes upward, and the breath of the cattle goes downward under the earth?
+3:22 Therefore I say that there is nothing better than that a human be joyful in his labor, for that is his portion. For who will bring him to see what will happen after him?

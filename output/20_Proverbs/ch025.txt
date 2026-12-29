@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 25
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 These too are proverbs of Salomo, which the men of Hiskia, the king of Juda, added.
+25:2 It is God's honor to hide a matter, but the honor of kings is to search out a matter.
+NOTE: In God's government we should not be clever and want to know why, but believe everything. But in the worldly kingdom a lord should know and ask why, and trust no one in anything.
+25:3 The heaven is high and the earth deep, but the heart of kings is unsearchable.
+25:4 Take the dross from the silver, and a pure vessel comes of it.
+25:5 Take godless conduct away from the king, and his throne is established with righteousness.
+25:6 Do not show off before the king, and do not step into the place of the great.
+25:7 For it is better for you that one says to you, Step up here, than that you be humbled before the prince, as your eyes must see.
+XREF: Luc. 14.
+25:8 Do not rush out quickly to quarrel; for what will you do afterward when you have put your neighbor to shame?
+25:9 Plead your cause with your neighbor, and do not reveal another's secret,
+25:10 so that whoever hears it does not speak ill of you, and your evil report never cease.
+25:11 A word spoken in its time is like golden apples in silver bowls.
+NOTE: Like oranges and citrons.
+25:12 Whoever rebukes a wise man who obeys him, that is like a golden frontlet and a golden necklace.
+25:13 Like the coolness of snow in the time of harvest, so is a faithful messenger to him who sent him, and he refreshes his lord's soul.
+NOTE: A faithful servant or subject cannot be paid for.
+25:14 Whoever says much and does not keep it is like clouds and wind without rain.
+NOTE: As the world does: good words, and nothing behind them.
+XREF: Sup. 15.
+25:15 Through patience a prince is appeased, and a gentle tongue breaks hardness.
+25:16 If you find honey, eat enough of it, so that you do not become too full and spew it out.
+25:17 Withdraw your foot from your neighbor's house; he might grow weary of you and become hostile to you.
+25:18 Whoever speaks false witness against his neighbor is a spear, sword, and sharp arrow.
+XREF: Sup. 19.
+25:19 The hope of the despiser in the time of distress is like a rotten tooth and a slipping foot.
+25:20 Whoever sings songs to an evil heart, that is like a torn garment in winter, and vinegar on chalk.
+NOTE: For he only becomes worse or prouder by it. And with such people it is (as one says): the first anger is the best; for he does not stop until at last he stirs up anger.
+25:21 If your enemy hungers, feed him with bread; if he thirsts, give him water to drink.
+XREF: Rom. 12.
+25:22 For you will heap coals on his head, and the LORD will repay you for it.
+25:23 The north wind drives away rain, and a sour look secret tongues.
+25:24 It is better to sit in a corner on the roof than together in one house with a quarrelsome woman.
+25:25 A good report from distant lands is like cold water to a thirsty soul.
+25:26 A righteous man who falls before a godless man is like a troubled fountain and a ruined spring.
+25:27 Whoever eats too much honey, that is not good; and whoever searches out heavy things, it becomes too heavy for him.
+25:28 A man who cannot hold his spirit is like an open city without walls.

@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 36
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 Ein Psalm Dauids des HERRN Knechts / vor zu singen.
+36:2 ES ist von grund meines Hertzen von der Gottlosen wesen gesprochen / Das kein Gottes furcht bey jnen ist.
+NOTE: Wenn ich gründlich die warheit sagen sol. Denn die Gottlosen scheinen als seien sie from vnd heilig / Vnd ist doch im grund falsch.
+36:3 Sie schmücken sich vnternander selbs das sie jre böse Sache fordern / Vnd andere verunglimpffen.
+36:4 Alle jre Lere ist schedlich vnd erlogen / Sie lassen sich auch nicht weisen / das sie guts theten.
+36:5 Sondern sie trachten auff jrem Lager nach schaden / Vnd stehen fest auff dem bösen weg / Vnd schewen kein arges.
+NOTE: Das ist / On auffhören / rugen nicht etc.
+36:6 HERR deine Güte reicht so weit der Himel ist / Vnd deine Warheit so weit die wolcken gehen.
+36:7 Deine Gerechtigkeit stehet wie die berge Gottes / Vnd dein Recht wie grosse tieffe / HERR du hilffest beide Menschen vnd Vihe.
+NOTE: Das ist / Fest vnd vnuerstörlich.
+XREF: 1. Tim. 4.
+36:8 WJe thewr ist deine güte / Gott / Das menschen Kinder vnter dem schatten deiner Flügel trawen.
+36:9 Sie werden truncken von den reichen Gütern deines Hauses / Vnd du trenckest sie mit wollust / als mit einem strom.
+36:10 Denn bey dir ist die lebendige Quelle / Vnd in deinem Liecht sehen wir das Liecht.
+NOTE: Das ist / trost / freude.
+36:11 BReite deine Güte vber die / die dich kennen / Vnd deine Gerechtigkeit vber die Fromen.
+36:12 LAs mich nicht von den Stoltzen vntertretten werden / Vnd die hand der Gottlosen stürtze mich nicht.
+36:13 Sondern las sie / die Vbeltheter / daselbst fallen / Das sie verstossen werden / vnd nicht bleiben mügen.

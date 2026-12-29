@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 28
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 WEr sich rechent / an dem wird sich der HERR wider rechen / Vnd wird jm seine Sünde auch behalten.
+28:2 VErgib deinem Nehesten / was er dir zu leide gethan hat / Vnd bitte denn / so werden dir deine Sünde auch vergeben.
+28:3 EJn Mensch helt gegen dem andern den Zorn / vnd wil bey dem HERRN gnad suchen.
+28:4 Er ist vnbarmhertzig gegen seines Gleichen / vnd wil fur seine sünde bitten.
+28:5 Er ist nur fleisch vnd blut / vnd helt den zorn / Wer wil denn jm seine Sünde vergeben?
+28:6 GEdencke an das ende / vnd las die Feindschafft faren /
+28:7 die den Tod vnd verderben sucht / vnd bleibe in den Geboten.
+28:8 Gedenck an das Gebot / vnd las dein drewen wider deinen Nehesten.
+28:9 Gedenck an den bund des Höhesten / vnd vergib die vnwissenheit.
+28:10 Las ab vom Hadder / so bleiben viel sünde nach.
+28:11 Denn ein zorniger Mensch zündet hadder an / vnd der Gottlose verwirret gute Freunde / vnd hetzet wider einander die guten frieden haben.
+28:12 WEnn des Holtzs viel ist / wird des Fewrs deste mehr / Vnd wenn die Leute gewaltig sind / wird der Zorn deste grösser / Vnd wenn die Leute reich sind / wird der zorn deste hefftiger / Vnd wenn der Hadder lange weret / so brennets deste mehr.
+28:13 JEch sein zu hadder / zündet fewr an / Vnd jech sein zu zancken / vergeusst Blut.
+28:14 BLesestu füncklin / So wird ein gros Fewr draus. Speiestu aber ins füncklin / so verlesscht es / Vnd beides kan aus deinem munde komen.
+28:15 DJe Ohrenbleser vnd falsche böse Meuler / sind verflucht / Denn sie verwirren viele die guten Frieden haben.
+28:16 EJn böse Maul / macht viel Leute vneins / vnd treibet sie aus einem Land ins ander /
+28:17 Es zubricht feste Stedte / vnd zerstöret Fürstenthüme.
+28:18 Ein böse Maul / verstösset redliche Weiber /
+NOTE: Nach Mose Gesetz / da der Scheidebrieff galt / wird manch weib on schuld / verstossen gewest sein / durch solche böse Meuler.
+28:19 vnd beraubt sie alles / das jnen saur worden ist /
+28:20 Wer jm gehorcht / der hat nimer ruge / vnd kan nirgend mit frieden bleiben.
+28:21 DJe Geissel macht striemen / Aber ein böse Maul / zerschmettert beine vnd alles.
+28:22 VJel sind gefallen / durch die scherffe des Schwerts / Aber nirgend so viel / als durch böse Meuler.
+28:23 WOl dem / der fur bösem Maul bewaret ist / vnd von jm vngeplagt bleibt / vnd sein joch nicht tragen mus / vnd in seinen Stricken nicht gebunden ist.
+28:24 Denn sein joch ist eisern / vnd seine stricke ehernen /
+28:25 Seine Plage ist bitterer denn der Tod / vnd erger denn die Helle.
+28:26 ABer es wird den Gottfürchtigen nicht vnterdrücken / Vnd er wird in desselben Fewr nicht brennen.
+28:27 Wer den HERRN verlesset / der wird drein fallen / vnd drin brennen / vnd es wird nicht ausgelesschet werden / Es wird jn vberfallen / wie ein Lew / vnd auffreiben wie ein Pard.
+28:28 DV verzeunest deine Güter mit dornen / Warumb machstu nicht viel mehr deinem Munde thür vnd rigel?
+28:29 Du wegest dein gold vnd silber ein / Warumb wegestu nicht auch deine wort auff der Goldwage?
+28:30 Hüte dich / das du nicht dadurch gleitest / vnd fallest fur deinen Feinden / die auff dich lauren.

@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 46
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+46:1 Thus says the Lord LORD, The gate of the inner court toward the east shall be shut the six working days, but on the sabbath day and on the new moon it shall be opened.
+46:2 And the prince shall step from outside under the porch of the gate, and remain standing outside by the doorposts of the gate. And the priests shall offer his burnt offering and thank offering; but he shall worship on the threshold of the gate, and afterward go out again; but the gate shall remain open until the evening.
+46:3 Likewise the people in the land shall worship in the doorway of that same gate before the LORD on the sabbaths and new moons.
+46:4 But the burnt offering that the prince shall offer before the LORD on the sabbath day shall be six lambs that are without blemish, and a ram without blemish,
+46:5 and an epha of meal offering to each ram for the meal offering; but to the lambs as much as his hand gives for the meal offering, and a hin of oil to each epha.
+46:6 But on the new moon he shall offer a young bullock that is without blemish, and six lambs and a ram also without blemish; and an epha to the bullock,
+46:7 and an epha to the ram for the meal offering; but to the lambs as much as he grasps, and a hin of oil to each epha.
+46:8 And when the prince goes in, he shall go in through the porch of the gate, and go out again by the same way.
+46:9 But the people in the land who come before the LORD at the high feasts, and go in by the gate toward the north to worship, shall go out again through the gate toward the south. And those who go in by the gate toward the south shall go out again by the gate toward the north. And they shall not go out again by the gate through which they have gone in, but go out straight ahead.
+46:10 But the prince shall go both in and out with them.
+46:11 But on the feast days and high feasts one shall offer for the meal offering an epha to each bullock and an epha to each ram, and to the lambs as much as his hand gives, and a hin of oil to each epha.
+46:12 But if the prince would make a freewill burnt offering or thank offering to the LORD, then the gate toward the east shall be opened for him, so that he offers his burnt offering and thank offering as he is otherwise wont to offer on the sabbath; and when he goes out again, the gate shall be shut after him.
+46:13 And he shall make a burnt offering to the LORD daily, namely a yearling lamb without blemish; that same he shall offer every morning.
+46:14 And every morning he shall put on it the sixth part of an epha for the meal offering, and a third part of a hin of oil to drip on the fine flour, to the LORD for a meal offering. That shall be an everlasting statute of the daily offering.
+46:15 And so they shall offer the lamb together with the meal offering and oil every morning, for the daily burnt offering.
+46:16 Thus says the Lord LORD, When the prince gives a gift from his inheritance to one of his sons, that same shall remain to his sons, and they shall possess it by inheritance.
+46:17 But if he gives something of his inheritance to one of his servants, they shall possess it until the year of release, and then it shall fall back home to the prince; for his portion shall pass by inheritance alone to his sons.
+46:18 The prince shall also take nothing from the people of their inheritance, nor thrust them out of their own goods; but he shall pass his own goods by inheritance to his children, so that none of my people is scattered from his property.
+46:19 And he led me through the entrance at the side of the gate toward the north, to the chambers of the sanctuary that belonged to the priests; and behold, there was a space there in a corner toward the west.
+46:20 And he said to me, This is the place where the priests shall cook the guilt offering and sin offering, and bake the meal offering, so that they need not carry it out into the outer court to sanctify the people.
+46:21 After that he led me out into the outer court, and bade me go into the four corners of the court.
+46:22 And behold, there was in each of the four corners another small court for burning, forty cubits long and thirty cubits wide, all four of one measure.
+46:23 And a little wall went around each of the four; there were hearths made round about below at the walls.
+46:24 And he said to me, This is the kitchen in which the servants in the house shall cook what the people offer.

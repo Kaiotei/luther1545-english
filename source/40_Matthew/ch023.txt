@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 23
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 DA redete Jhesus zu dem Volck / vnd zu seinen Jüngern /
+23:2 vnd sprach / Auff Moses stuel sitzen die Schrifftgelerten vnd Phariseer /
+NOTE: Wenn man anders vnd mehr denn Moses gesetz leret / so sitzet man nicht auff Moses stuel / darumb verwirfft er auch hernach jre werck vnd menschen lere.
+23:3 Alles nu was sie euch sagen / das jr halten sollet / das haltet vnd thuts / Aber nach jren wercken solt jr nicht thun / Sie sagens wol / vnd thuns nicht.
+23:4 Sie binden aber schwere vnd vntregliche Bürden / vnd legen sie den Menschen auff den hals / Aber sie wöllen die selben nicht mit einem finger regen.
+23:5 Alle jre werck aber thun sie / das sie von den Leuten gesehen werden. Sie machen jre Denckzedel breit / vnd die Seume an jren Kleidern gros.
+23:6 Sie sitzen gerne oben an vber Tissch / vnd in den Schulen /
+23:7 vnd habens gerne / das sie gegrüsset werden auff dem Marckt / vnd von den menschen Rabbi genant werden.
+XREF: Luc. 11; Mar. 10.
+23:8 ABer jr solt euch nicht Rabbi nennen lassen / Denn einer ist ewer Meister / Christus / Jr aber seid alle brüder.
+23:9 Vnd solt niemand Vater heissen auff erden / Denn einer ist ewer Vater / der im Himel ist.
+23:10 Vnd jr solt euch nicht lassen Meister nennen / Denn einer ist ewer Meister / Christus /
+23:11 Der grössest vnter euch / sol ewer diener sein /
+23:12 Denn wer sich selbs erhöhet / der wird ernidriget / Vnd wer sich selbs ernidriget / der wird erhöhet.
+XREF: Lu. 14; Lu. 18.
+23:13 WEh euch Schrifftgelerten vnd Phariseer / jr Heuchler / die jr das Himelreich zuschliesset fur den Menschen / Jr kompt nicht hinein / vnd die hinein wöllen / lasset jr nicht hin ein gehen.
+NOTE: Die schlüssel sind die gewalt zuleren das Himelreich / Das lereten sie nicht / sondern mit menschenleren hinderten sie / die da gerne die rechte lere gehöret hetten.
+XREF: Mar. 12; Luc. 20.
+23:14 WEh euch Schrifftgelerten vnd Phariseer / jr Heuchler / die jr der Widwen heuser fresset / vnd wendet lang Gebet fur / Darumb werdet jr deste mehr verdamnis empfahen.
+23:15 WEh euch Schrifftgelerten vnd Phariseer / jr Heuchler / Die jr Land vnd Wasser vmbziehet / das jr einen Jüdenossen machet / Vnd wenn ers worden ist / machet jr aus jm ein Kind der hellen / zweifeltig mehr denn jr seid.
+23:16 WEh euch verblente Leiter / die jr sagt / Wer da schweret bey dem Tempel / das ist nichts / Wer aber schweret bey dem golde am Tempel / der ist schüldig.
+23:17 Jr Narren vnd Blinden / Was ist grösser? das gold oder der Tempel / der das gold heiliget?
+23:18 Wer da schweret bey dem Altar / das ist nichts / Wer aber schweret bey dem Opffer / das droben ist / der ist schüldig.
+23:19 Jr Narren vnd Blinden / Was ist grösser? das Opffer / oder der Altar / der das opffer heiliget?
+23:20 Darumb / wer da schweret bey dem Altar / der schweret bey dem selben / vnd bey allem das droben ist.
+23:21 Vnd wer da schweret bey dem Tempel / der schweret bey dem selbigen / vnd bey dem / der drinnen wonet.
+23:22 Vnd wer da schweret bey dem Himel / der schweret bey dem stuel Gottes / vnd bey dem / der drauff sitzet.
+23:23 WEh euch Schrifftgelerten vnd Phariseer / jr Heuchler / Die jr verzehendet die Mintz / Till / vnd Kümel / vnd lasset dahinden das schwerest im Gesetz / nemlich / Das Gerichte / die Barmhertzigkeit vnd den Glauben / Dis solt man thun / vnd jenes nicht lassen.
+23:24 Jr verblente Leiter / Die jr Mucken seiget / vnd Kamel verschluckt.
+NOTE: Das ist / jr machet enge Gewissen in geringen stücken / vnd achtet nicht der grossen stücke.
+XREF: Luc. 11.
+23:25 WEh euch Schrifftgelerten vnd Phariseer / jr Heuchler / die jr die Becher vnd Schüssel auswendig reinlich haltet / Jnwendig aber ists vol raubes vnd frasses.
+NOTE: Wil sagen / Wie sie alles zu sich gerissen vnd im sause gelebt haben / nichts darnach gefraget / wo Gott oder die Seelen blieben / Die Schüssel vnd becher sind schön / Aber die Speise vnd Tranck drinnen / ist Raub vnd Fras.
+23:26 Du blinder Phariseer / reinige zum ersten das inwendige am Becher vnd Schüssel / auff das auch das auswendige rein werde.
+23:27 WEh euch Schrifftgelerten vnd Phariseer / jr Heuchler / Die jr gleich seid wie die vbertünchte Greber / welch auswendig hübsch scheinen / Aber inwendig sind sie voller Todtenbein / vnd alles vnflats.
+23:28 Also auch jr / von aussen scheinet jr fur den Menschen from / Aber inwendig seid jr voller heucheley vnd vntugent.
+23:29 WEh euch Schrifftgelerten vnd Phariseer / jr Heuchler / Die jr der Propheten greber bawet / vnd schmücket der Gerechten greber /
+23:30 vnd sprecht / Weren wir zu vnser Veter zeiten gewesen / so wolten wir nicht teilhafftig sein mit jnen / an der Propheten blut.
+23:31 So gebt jr zwar vber euch selbs zeugnis / das jr Kinder seid / dere / die die Propheten getödtet haben.
+23:32 Wolan / erfüllet auch jr das mas ewer Veter.
+23:33 Jr schlangen / jr ottern Gezichte / Wie wolt jr der Hellischen verdamnis entrinnen?
+23:34 DArumb / sihe / Jch sende zu euch Propheten vnd Weisen vnd Schrifftgelerten / Vnd der selbigen werdet jr etliche tödten vnd creutzigen / vnd etliche werdet jr geisseln in ewren Schulen / vnd werdet sie verfolgen von einer Stad zu der andern.
+23:35 Auff das vber euch kome / alle das gerechte Blut / das vergossen ist auff Erden / von dem blut an des gerechten Abels / bis auffs blut Zacharias Barachie son / welchen jr getödtet habt zwischen dem Tempel vnd Altar.
+NOTE: Dieser Barachias hat zween namen / Denn 2. Pat. xxiiij. wird er Joiada genent. Wie denn der brauch ist zweier namen in der Schrifft vnd allenthalben.
+23:36 Warlich ich sage euch / das solches alles wird vber dis Geschlecht komen.
+XREF: Luc. 11; 2. Par. 24.
+23:37 JErusalem / Jerusalem / die du tödtest die Propheten / vnd steinigest die zu dir gesand sind / Wie offt habe ich deine Kinder versamlen wöllen / wie eine Henne versamlet jre Küchlin / vnter jre flügel / Vnd jr habt nicht gewolt?
+23:38 Sihe / ewer Haus sol euch wüst gelassen werden.
+23:39 Denn ich sage euch / Jr werdet mich von jtzt an nicht sehen / bis jr sprecht / Gelobt sey der da kompt im Namen des HERRN.

@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 22
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 VND Jhesus antwortet vnd redet abermal durch Gleichnisse zu jnen / vnd sprach.
+22:2 Das Himelreich ist gleich einem Könige / der seinem Son hochzeit machte /
+22:3 Vnd sandte seine Knechte aus / das sie den Gesten zur hochzeit ruffeten / Vnd sie wolten nicht komen.
+22:4 Abermal sandte er andere Knechte aus / vnd sprach / Saget den Gesten / Sihe / meine Malzeit habe ich bereitet / meine Ochsen vnd mein Mastvieh ist geschlachtet / vnd alles bereit / Kompt zur hochzeit.
+22:5 Aber sie verachteten das / Vnd giengen hin / Einer auff seinen Acker / Der ander zu seiner Hantierung.
+22:6 Etliche aber griffen seine Knechte / höneten vnd tödten sie.
+22:7 Da das der König höret / ward er zornig / vnd schickete seine Heere aus vnd brachte diese Mürder vmb / vnd zündet jre Stad an. Luc. 14.
+22:8 DA sprach er zu seinen Knechten / Die hochzeit ist zwar bereit / Aber die Geste warens nicht werd.
+22:9 Darumb gehet hin auff die Strassen / vnd ladet zur Hochzeit / wen jr findet.
+22:10 Vnd die Knechte giengen aus auff die Strassen / vnd brachten zusamen wen sie funden / Böse vnd Gute / Vnd die tische wurden alle vol.
+22:11 Da gieng der König hinein / die Geste zu besehen / Vnd sahe alda einen Menschen / der hatte kein hochzeitlich Kleid an /
+22:12 Vnd sprach zu jm / Freund / Wie bistu her ein komen / vnd hast doch kein hochzeitlich Kleid an? Er aber verstummet.
+NOTE: Jst der glaube / Denn dis Euangelium verwirfft die Werckheiligen vnd nimpt an die Gleubigen.
+22:13 Da sprach der König zu seinen Dienern / Bindet jm hende vnd füsse / vnd werffet jn in das Finsternis hinaus / Da wird sein heulen vnd zeeneklappen.
+22:14 Denn viel sind beruffen / Aber wenig sind aus erwelet.
+22:15 DA giengen die Phariseer hin / vnd hielten einen Rat / wie sie jn fiengen in seiner Rede.
+22:16 Vnd sandten zu jm jre Jünger / sampt Herodis Diener / vnd sprachen / Meister / Wir wissen das du warhafftig bist / vnd lerest den weg Gottes recht / vnd du fragest nach niemand / Denn du achtest nicht das ansehen der Menschen.
+22:17 Darumb sage vns / was dünckt dich? Jsts recht das man dem Keiser zinse gebe / oder nicht?
+22:18 Da nu Jhesus marckte jre schalckheit / sprach er / Jr Heuchler / was versuchet jr mich?
+22:19 Weiset mir die Zinsenmüntze. Vnd sie reichten jm einen Grosschen dar.
+22:20 Vnd er sprach zu jnen / Wes ist das Bilde vnd die vberschrifft?
+22:21 Sie sprachen zu jm / Des Keisers. Da sprach er zu jnen / So gebet dem Keiser / was des Keisers ist / vnd Gotte / was Gottes ist.
+22:22 Da sie das höreten / verwunderten sie sich / vnd liessen jn / vnd giengen dauon.
+XREF: Mar. 12; Luc. 20.
+22:23 AN dem selbigen tage tratten zu jm die Saduceer / die da halten / es sey kein Aufferstehen / vnd frageten jn /
+22:24 vnd sprachen / Meister / Moses hat gesagt / So einer stirbt / vnd hat nicht Kinder / so sol sein Bruder sein weib freien / vnd seinem Bruder Samen erwecken.
+22:25 Nu sind bey vns gewesen sieben Brüder / Der erste freiet / vnd starb / Vnd dieweil er nicht samen hatte / lies er sein weib seinem bruder /
+22:26 Des selben gleichen / der ander / vnd der dritte / bis an den siebenden /
+22:27 Zu letzt nach allen starb auch das weib.
+22:28 Nu in der Aufferstehung / welches Weib wird sie sein / vnter den sieben? Sie haben sie ja alle gehabt.
+XREF: Mar. 12; Luc. 20; Deut. 25.
+22:29 JHesus aber antwortet / vnd sprach zu jnen / Jr jrret / vnd wisset die Schrifft nicht / noch die krafft Gottes.
+22:30 Jn der Aufferstehung werden sie weder freien / noch sich freien lassen / Sondern sie sind gleich wie die engel Gottes im Himel.
+22:31 Habt jr aber nicht gelesen von der Todten aufferstehung / das euch gesagt ist von Gott / da er spricht /
+22:32 Jch bin der Gott Abraham / vnd der Gott Jsaac / vnd der Gott Jacob? Gott aber ist nicht ein Gott der Todten / sondern der Lebendigen.
+22:33 Vnd da solchs das Volck höret / entsatzten sie sich vber seiner Lere.
+XREF: Exo. 3.
+22:34 DA aber die Phariseer höreten / das er den Saduceern das maul gestopfft hatte / versamleten sie sich /
+22:35 Vnd einer vnter jnen ein Schrifftgelerter / versucht jn / vnd sprach /
+22:36 Meister / welches ist das furnemest Gebot im Gesetz?
+22:37 Jhesus aber sprach zu jm / Du solt lieben Gott deinen HERRN / von gantzem Hertzen / von gantzer Seelen / von gantzem Gemüte /
+22:38 Dis ist das furnemest vnd gröste Gebot.
+22:39 Das ander ist dem gleich / Du solt deinen Nehesten lieben / als dich selbs.
+22:40 Jn diesen zweien Geboten hanget das gantze Gesetz vnd die Propheten.
+XREF: Deut. 6.
+22:41 DA nu die Phariseer bey einander waren / Fraget sie Jhesus /
+22:42 vnd sprach / Wie dünckt euch vmb Christo? Wes son ist er? Sie sprachen / Dauids.
+22:43 Er sprach zu jnen / Wie nennet jn denn Dauid im Geist einen Herrn? da er sagt /
+22:44 Der HERR hat gesagt zu meinem Herrn / Setze dich zu meiner rechten / Bis das ich lege deine Feinde zum schemel deiner füsse.
+22:45 So nu Dauid jn einen Herrn nennet / wie ist er denn sein Son?
+22:46 Vnd niemand kund jm ein wort antworten / vnd thurst auch niemand von dem tage an hinfurt jn fragen.
+XREF: Psal. 110.

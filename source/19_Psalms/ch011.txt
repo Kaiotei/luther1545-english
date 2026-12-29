@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 11
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 Ein Psalm Dauids / vor zu singen. JCh traw auff den HERRN / wie saget jr denn zu meiner seele / Sie sol fliegen wie ein vogel / auff ewre Berge?
+11:2 Denn sihe / die Gottlosen spannen den Bogen / vnd legen jre Pfeile auff die sehnen / Damit heimlich zu schiessen die Fromen.
+11:3 Denn sie reissen den Grund vmb / Was solt der Gerechte ausrichten?
+NOTE: Solt vns der Narr weren oder leren?
+11:4 Der HERR ist in seinem heiligen Tempel / Des HERRN stuel ist im Himel / Seine augen sehen drauff / Seine augenliede prüfen die Menschen kinder.
+11:5 Der HERR prüfet den Gerechten / Seine Seele hasset den Gottlosen / vnd die gerne freueln.
+11:6 Er wird regenen lassen vber die Gottlosen blitz / fewr vnd schwefel / Vnd wird jnen ein wetter zu lohn geben.
+11:7 DEr HERR ist Gerecht vnd hat Gerechtigkeit lieb / Darumb das jr angesichte schawen auff das da recht ist.
+NOTE: Das ist / der Fromen.
+NOTE: Non franguntur persecutione, sed perseuerant spectando iusta, Ideo experiuntur Deo garciam esse iusticum.

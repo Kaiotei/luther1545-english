@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 1
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 The high song of Salomo.
+1:2 Let him kiss me with the kiss of his mouth; for your breasts are lovelier than wine.
+1:3 That one may smell your good ointment; your name is an ointment poured out; therefore the maidens love you.
+1:4 Draw me after you, and we run. The king leads me into his chamber. We rejoice and are glad over you; we remember your breasts more than wine. The pious love you.
+1:5 I am black, but very lovely, you daughters of Jerusalem, like the huts of Kedar, like the tapestries of Salomo.
+1:6 Do not look at me because I am so black, for the sun has burned me so. My mother's children are angry with me; they have set me as keeper of the vineyards; but my own vineyard that I had I have not kept.
+1:7 Tell me, you whom my soul loves, where you pasture, where you rest at midday, that I need not go here and there by the flocks of your companions.
+1:8 If you do not know yourself, you fairest among women, then go out on the footprints of the sheep, and pasture your goats by the shepherds' huts.
+1:9 I liken you, my friend, to my horse-troop at Pharao's chariots.
+1:10 Your cheeks stand lovely in the clasps, and your neck in the chains.
+1:11 We will make you golden clasps with little silver studs.
+1:12 When the king turned this way, my nard gave its scent.
+1:13 My friend is to me a bundle of myrrh that hangs between my breasts.
+1:14 My friend is to me a cluster of copher in the vineyards at Engeddi.
+1:15 See, my friend, you are beautiful; beautiful are you; your eyes are like doves' eyes.
+1:16 See, my friend, you are beautiful and lovely; our bed is green;
+1:17 the beams of our houses are cedars, our laths are cypresses.

@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 100
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+100:1 A thanks-psalm. Shout for joy to the LORD, all the world;
+100:2 serve the LORD with joy; come before his face with exulting.
+100:3 Know that the LORD is God; he has made us, and not we ourselves, to be his people and the sheep of his pasture.
+100:4 Go in at his gates with thanks, into his forecourts with praise; thank him, praise his name.
+100:5 For the LORD is friendly, and his grace lasts forever, and his truth on and on.

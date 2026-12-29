@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 2
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 Then we turned and moved out to the wilderness on the road to the Reed Sea, as the LORD had said to me, and went around the mountains Seir a long time.
+2:2 And the LORD said to me:
+2:3 You have now gone around these mountains enough; turn toward midnight.
+2:4 And command the people and say: You will move through the border of your brothers, the children of Esau, who dwell at Seir, and they will be afraid of you. But guard yourselves with diligence,
+2:5 that you do not make war on them; for I will not give you of their land one foot's breadth, for the mountains Seir I have given to the children of Esau to possess.
+2:6 Food you shall buy from them for money, that you eat; and water you shall buy from them for money, that you drink.
+2:7 For the LORD your God has blessed you in all the works of your hands. He has taken your traveling to heart through this great wilderness; and the LORD your God has been with you forty years, so that you have lacked nothing.
+XREF: Num. 21.; Num. 20.; Gen. 36.
+2:8 Now when we had passed by our brothers, the children of Esau, who dwelt on the mountains Seir, on the way of the plain from Elath and Ezeongaber, we turned and went by the way of the wilderness of the Moabites.
+2:9 Then the LORD said to me: You shall not harm the Moabites nor make war on them; for I will give you nothing of their land to possess, for I have given Ar to the children of Lot to possess.
+NOTE: Moabites.
+NOTE: Lands of the Moabites, etc.
+2:10 The Emim dwelt in it in former times; that was a great, strong, and tall people, like the Enakim.
+2:11 One also held them for giants, just like the Enakim; and the Moabites call them Emim.
+2:12 Also in former times the Horites dwelt in Seir, and the children of Esau drove them out and destroyed them before them and dwelt in their place, just as Jsrael did to the land of its possession that the LORD gave them.
+XREF: Gen. 14.; Gen. 36.
+2:13 So now get up and move through the brook Sared. And we moved through.
+2:14 But the time that we moved from Kades Barnea until we came through the brook Sared was thirty-eight years, so that all the war-people died in the camp, as the LORD had sworn to them.
+2:15 In addition the hand of the LORD was also against them, that they perished from the camp, until there was an end of them.
+XREF: Num. 21.; Num. 14.; Num. 26.
+2:16 And when there was an end of all the war-people, so that they had died among the people,
+2:17 the LORD spoke with me and said:
+2:18 Today you will move through the border of the Moabites at Ar,
+2:19 and will come near opposite the children of Ammon; you shall not harm them nor make war on them. For I will give you nothing of the land of the children of Ammon to possess, for I have given it to the children of Lot to possess.
+NOTE: Ammonites.
+NOTE: Lands of the Ammonites.
+2:20 It is also reckoned as giants' land, and giants also dwelt in it in former times, and the Ammonites call them Sammesumim.
+NOTE: Sammesummim.
+2:21 That was a great, strong, and tall people, like the Enakim; and the LORD destroyed them before them and let them possess it, so that they dwelt there in their place,
+2:22 just as he has done with the children of Esau, who dwell on the mountains Seir, when he destroyed the Horites before them and let them possess it, so that they dwelt there in their place until this day.
+2:23 And the Caphthorim moved out of Caphthor and destroyed the Auim, who dwelt at Hazerim as far as Gaza, and dwelt there in their place.
+XREF: Jud. 11.; Gen. 36.
+2:24 Get up and move out, and go over the brook at Arnon. See, I have given Sihon, the king of the Amorites at Hesbon, into your hands with his land. Begin to take it, and fight against him.
+2:25 Today I will begin that all peoples under all the heavens shall fear and be terrified before you, so that when they hear of you, they shall become anxious and pained before your coming.
+2:26 Then I sent messengers from the wilderness, from the morning side, to Sihon, the king at Hesbon, with peaceful words, and had him told:
+2:27 I will move through your land, and where the road goes, I will go; I will turn aside neither to the right nor to the left.
+2:28 Food you shall sell me for money, that I eat; and water you shall give me for money, that I drink. I will only go through on foot,
+2:29 as the children of Esau have done to me, who dwell at Seir, and the Moabites, who dwell at Ar, until I come over the Jordan into the land that the LORD our God will give us.
+XREF: Num. 21.; Deut. 20.; Num. 20.;
+2:30 But Sihon, the king at Hesbon, would not let us pass through; for the LORD your God hardened his courage and made his heart obstinate, that he give him into your hands, as it is now this day.
+2:31 And the LORD said to me: See, I have begun to give Sihon with his land before you. Begin to take and to possess his land.
+2:32 And Sihon went out against us with all his people to battle at Jahza.
+2:33 But the LORD our God gave him before us, so that we struck him with his children and his whole people.
+XREF: Num. 21.; Deut. 29.
+2:34 Then at that time we won all his cities and banned all cities, men, women, and children alike, and let no one remain,
+2:35 except that the livestock we plundered for ourselves, and the booty of the cities that we won,
+2:36 from Aroer on, which lies on the bank of the brook at Arnon, and from the city by the water as far as Gilead. There was no city that could protect itself before us; the LORD our God gave us everything before us.
+2:37 Only to the land of the children of Ammon you did not come, nor to all that was at the brook Jabok, nor to the cities on the mountains, nor to all that the LORD our God had forbidden us.

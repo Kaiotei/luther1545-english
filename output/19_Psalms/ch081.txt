@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 81
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+81:1 On the Githith, to sing before, of Assaph.
+81:2 Sing joyfully to God, who is our strength; shout for joy to the God of Jacob.
+81:3 Take up the psalms and bring here the timbrels, lovely harps with psalteries.
+81:4 Blow the trumpets at the new moons, at our feast of the leaf-booths.
+81:5 For this is a custom in Jsrael, and a statute of the God of Jacob.
+81:6 This he set as a testimony among Joseph, when they went out of the land of Egypt and had heard a strange language,
+81:7 when I had freed their shoulders from the burden, and their hands were loosed from the pots.
+81:8 When you called on me in distress, I helped you out, and heard you when the storm fell on you, and tested you at the quarrel-water. Sela.
+XREF: Exo. 17.
+81:9 Hear, my people; I will testify among you; Jsrael, you shall hear me,
+81:10 that there be no other god among you, and that you worship no strange god.
+81:11 I am the LORD your God, who led you out of the land of Egypt; open your mouth wide, let me fill it.
+81:12 But my people do not obey my voice, and Jsrael will not have me.
+81:13 So I have left them in the conceit of their heart, that they walk according to their own counsel.
+81:14 If my people would be obedient to me, and Jsrael walk in my way,
+81:15 then I would soon smother their enemies, and turn my hand against their adversaries;
+81:16 and those who hate the LORD would have to fail before him, but their time would last forever.
+81:17 And I would feed them with the best wheat, and satisfy them with honey out of the rock.

@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 21
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 DEs Königs hertz ist in der Hand des HERRN / wie wasserbeche / Vnd er neigets wo hin er wil.
+21:2 Einen jglichen dünckt sein weg recht sein / Aber allein der HERR macht die hertzen gewis.
+NOTE: Was man thut aus Gottes befehl / da ist man gewis / das recht sey. Ausser Gottes wort ist alles eitel dünckel / fein wahn / vnd vngewis.
+21:3 Wol vnd recht thun / Jst dem HERRN lieber / denn Opffer.
+21:4 Hoffertige Augen vnd stoltzer Mut / Vnd die leuchte der Gottlosen / ist sünde.
+NOTE: Das ist / gonst der welt. Wer der welt Freund ist / der ist Gottes Feind / Jac. 3.
+21:5 Die anschlege eins Endelichen bringen vberflus / Wer aber all zu jach ist / wird mangeln.
+NOTE: Eile brach den hals / Langsam gehet man auch fene / Eile wird müde vnd lesst balde ab. Mit mussen vnd an halten bringt mans zum ende / Festina lente.
+21:6 Wer Schatz samlet mit Lügen / Der wird feilen / vnd fallen vnter die seinen Tod suchen.
+21:7 Der Gottlosen rauben wird sie schrecken / Denn sie wolten nicht thun was recht war.
+21:8 Wer einen andern weg gehet / Der ist verkeret / Wer aber in seinem Befelh gehet / des werck ist recht.
+NOTE: Wers besser vnd anders macht / denn jm befohlen ist / der verderbts gar / wie schön auch sein gut dünckel gleisst. Wie Saul thet vber Amalek.
+21:9 Es ist besser wonen im winckel auff dem Dach / Denn bey eim zenckischen Weibe in einem Hause beysamen.
+21:10 Die seele des Gottlosen wündschet arges / Vnd gönnet seinem Nehesten nichts.
+21:11 Wenn der Spötter gestrafft wird / so werden die Albern weise / Vnd wenn man einen Weisen vnterricht / so wird er vernünfftig.
+21:12 Der Gerechte helt sich weislich gegen des Gottlosen haus / Aber die Gottlosen dencken nur schaden zu thun.
+NOTE: Exempel ist Dauid gegen Saul.
+21:13 Wer seine Ohren verstopfft fur dem schreien des Armen / Der wird auch ruffen / vnd nicht erhöret werden.
+21:14 Ein heimliche Gabe stillet den zorn / Vnd ein Geschenck im schos den hefftigen Grim.
+NOTE: Der sein wolthat nicht rhümet / Matt. 6. Als die Phariseer thetten.
+21:15 Es ist dem Gerechten eine freude zu thun was recht ist / Aber eine furcht den Vbelthettern.
+21:16 Ein Mensch der vom wege der klugheit jrret / der wird bleiben in der Todten gemeine.
+21:17 Wer gern in wollust lebt / wird mangeln / Vnd wer Wein vnd Ole liebet / wird nicht Reich.
+21:18 Der Gottlose mus fur den Gerechten gegeben werden / Vnd der Verechter fur die Fromen.
+21:19 Es ist besser wonen im wüsten Lande / Denn bey eim zenckischen vnd zornigen Weibe.
+21:20 Jm hause des Weisen ist ein lieblicher schatz vnd öle / Aber ein Narr verschlemmets.
+21:21 Wer der Barmhertzigkeit vnd Güte nachiagt / Der findet das Leben / Barmhertzigkeit vnd Ehre.
+NOTE: Selig sind die Barmhertzigen / Denn sie werden barmhertzigkeit erlangen. Matth. 5.
+XREF: Matth. 5.
+21:22 Ein Weiser gewinnet die Stad der starcken / Vnd störtzet jre Macht durch jre Sicherheit.
+NOTE: Die auff gewalt sich verlassen / vnd sicher sind / Da ist kein glück bey / wie Babylon / Roma etc.
+21:23 Wer seinen Mund vnd Zungen bewaret / Der bewaret seine Seele fur angst.
+21:24 Der stoltz vnd vermessen ist / heisst ein loser Mensch / Der im zorn stoltz beweiset.
+NOTE: Das ist / Er kriegt solchen schendlichen namen / vnd wird nimer mehr ein löblich / ehrlich man draus / Denn sein vermessen / das ist trotz / stoltz vnd pochen / macht jn feindselig.
+21:25 Der Faule stirbt vber seinem wündschen / Denn seine hende wöllen nichts thun.
+NOTE: Ehe er was redlichs thut / kompt vber jn der Tod. Das sind lessige Prediger / Regenten / Hausherrn / Die wöllen den Himel / ehre / güter / haben / vnd doch nichts erbeiten noch leiden.
+21:26 Er wündscht teglich / Aber der Gerecht gibt vnd versagt nicht.
+21:27 Der Gottlosen opffer ist ein grewel / Denn sie werden in sünden geopffert.
+21:28 Ein lügenhafftiger Zeuge wird vmbkomen / Aber wer gehorchet / den lesst man auch alle zeit widerumb reden.
+21:29 Der Gottlose feret mit dem kopff hin durch / Aber wer From ist / des weg wird bestehen.
+21:30 Es hilfft keine Weisheit / kein Verstand / kein Rat / wider den HERRN.
+21:31 Ross werden zum streittage bereitet / Aber der Sieg kompt vom HERRN.

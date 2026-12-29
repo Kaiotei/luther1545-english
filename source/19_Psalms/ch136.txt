@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 136
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+136:1 DAncket dem HERRN / Denn er ist freundlich / Denn seine Güte weret ewiglich.
+136:2 Dancket dem Gott aller Götter / Denn seine güte weret ewiglich.
+136:3 Dancket dem HErrn aller Herrn / Denn seine güte weret ewiglich.
+136:4 Der grosse Wunder thut alleine / Denn seine güte weret ewiglich.
+136:5 Der die Himel ordendlich gemacht hat / Denn seine güte weret ewiglich.
+NOTE: Das der Himel vnd alle Sternen so gewissen Laufft haben / vnd nicht feilen.
+XREF: Gen. 1.
+136:6 Der die Erde auff wasser ausgebreitet hat / Denn seine güte weret ewiglich.
+136:7 Der grosse Liechter gemacht hat / Denn seine güte weret ewiglich.
+136:8 Die Sonne dem Tage fur zustehen / Denn seine güte weret ewiglich.
+136:9 Den Mond vnd Sterne der Nacht fur zustehen / Denn seine güte weret ewiglich.
+136:10 DEr Egypten schlug an jren Erstengeburten / Denn seine güte weret ewiglich.
+XREF: Exo. 12.
+136:11 Vnd füret Jsrael er aus / Denn seine güte weret ewiglich.
+XREF: Exo. 13.
+136:12 Durch mechtige hand vnd ausgerecktem arm / Denn seine güte weret ewiglich.
+136:13 Der das Schilffmeer teilet / in zwey teil / Denn seine güte weret ewiglich.
+XREF: Exo. 14.
+136:14 Vnd lies Jsrael durch hin gehen / Denn seine güte weret ewiglich.
+136:15 Der Pharao vnd sein Heer ins Schilffmeer sties / Denn seine güte weret ewiglich.
+136:16 Der sein Volck füret durch die Wüsten / Denn seine güte weret ewiglich.
+136:17 DEr grosse Könige schlug / Denn seine güte weret ewiglich.
+136:18 Vnd erwürget mechtige Könige / Denn seine güte weret ewiglich.
+136:19 Sihon der Amoriter könig / Denn seine güte weret ewiglich.
+XREF: Num. 21.
+136:20 Vnd Og den könig zu Basan / Denn seine güte weret ewiglich.
+136:21 Vnd gab jr Land zum Erbe / Denn seine güte weret ewiglich.
+136:22 Zum Erbe seinem knecht Jsrael / Denn seine güte weret ewiglich.
+136:23 Denn er dachte an vns / da wir vnter getrückt waren / Denn seine güte weret ewiglich.
+136:24 Vnd erlöset vns von vnsern Feinden / Denn seine güte weret ewiglich.
+136:25 Der allem Fleisch speise gibt / Denn seine güte weret ewiglich.
+136:26 Dancket dem Gott von Himel / Denn seine güte weret ewiglich.

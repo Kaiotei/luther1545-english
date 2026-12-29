@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 15
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 NAch diesen Geschichten begab sichs / das zu Abram geschach das wort des HERRN im Gesicht / vnd sprach / Fürchte dich nicht Abram / Jch bin dein Schilt / vnd dein seer grosser Lohn.
+15:2 Abram sprach aber / HErr HERR / Was wiltu mir geben? Jch gehe dahin on Kinder / vnd mein Hausuogt hat einen Son / dieser Elieser von Damasco.
+15:3 Vnd Abram sprach weiter / Mir hastu keinen Samen gegeben / Vnd sihe / der Son meines gesinds / sol mein Erbe sein.
+15:4 VND sihe / der HERR sprach zu jm / Er sol nicht dein Erbe sein / Sondern der von deinem Leibe komen wird / der sol dein Erbe sein.
+NOTE: Abram wird ein Son verheissen etc. Gen. 17.
+15:5 Vnd er hies jn hin aus gehen / vnd sprach / Sihe gen Himel / vnd zele die sterne / Kanstu sie zelen? Vnd sprach zu jm / Also sol dein Same werden /
+15:6 Abram gleubte dem HERRN / Vnd das rechent er jm zur Gerechtigkeit.
+XREF: Gen. 17.; Rom. 4.; Gal. 3.; Ebre. 11.
+15:7 VND er sprach zu jm / Jch bin der HERR / der dich von Vr aus Chaldea gefurt hat / das ich dir dis Land zu besitzen gebe.
+15:8 Abram aber sprach HErr HERR / Wo bey sol ichs mercken / das ichs besitzen werde?
+15:9 Vnd er sprach zu jm / Bringe mir eine dreyierige Kue / vnd ein dreyierige Zigen / vnd ein dreyierigen Wider / vnd eine Dordeltauben / vnd eine Jungetauben.
+15:10 Vnd er bracht jm solchs alles / vnd zurteilet es mitten von ander / vnd leget ein teil gegen das ander vber / aber die Vogel zurteilet er nicht.
+15:11 Vnd das Geuogel fiel auff die ass / Aber Abram scheuchet sie dauon.
+NOTE: Das geuogel / vnd der rauchend ofen vnd der fewrige brand / bedeuten die Egypter / die Abrahams kinder verfolgen solten. Aber Abram scheucht sie dauon das ist / Gott erlöset sie vmb der verheissung willen / Abram versprochen. Das aber er nach der Sonen vntergang erschrickt / bedeut / Das Gott seinem Samen eine zeit verlassen wolt / das sie verfolget würden / wie der HERR selbs hie deutet. Also gehet es auch allen Gleubigen / das sie verlassen / vnd doch erlöset werden.
+15:12 DA nu die Sonne vnter gegangen war / fiel ein tieffer Schlaff auff Abram / Vnd sihe / schrecken vnd grosse finsternis vberfiel jn.
+15:13 Da sprach er zu Abram / Das soltu wissen / Das dein Same wird frembd sein in einem Lande das nicht sein ist / vnd da wird man sie zu dienen zwingen vnd plagen vier hundert jar.
+15:14 Aber ich wil richten das Volck / dem sie dienen müssen. Darnach sollen sie ausziehen mit grossem Gut.
+15:15 Vnd du solt faren zu deinen Vetern mit frieden / vnd in gutem Alter begraben werden /
+15:16 Sie aber sollen nach vier Mansleben wider hieher komen / Denn die missethat der Amoriter ist noch nicht alle.
+15:17 Als nu die Sonne vntergegangen / vnd finster worden war / Sihe / da rauchete ein Ofen / vnd ein Fewerflammen fuhr zwisschen den stücken hin.
+XREF: Act. 7.; Exod. 12.
+15:18 AN dem tage machte der HERR einen Bund mit Abram / vnd sprach / Deinem Samen wil ich dis Land geben / von dem wasser Egypti an / bis an das grosse wasser Phrat /
+15:19 die Keniter / die Kinisiter / die Kadmoniter /
+15:20 die Hithiter / die Pheresiter / die Risen /
+15:21 die Amoriter / die Cananiter / die Gergesiter / die Jebusiter.

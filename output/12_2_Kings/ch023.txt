@@ -1,0 +1,58 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 23
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 And the king sent, and all the elders in Juda and Jerusalem gathered to him.
+23:2 And the king went up into the house of the LORD, and all the men of Juda and all the inhabitants of Jerusalem with him, priests and prophets, and all the people, both small and great. And one read before their ears all the words of the book of the covenant that had been found in the house of the LORD.
+23:3 And the king stepped to a pillar and made a covenant before the LORD, that they should walk after the LORD and keep his commandments, testimonies, and rights with the whole heart and with the whole soul, that they might set up the words of this covenant that stood written in this book. And all the people stepped into the covenant.
+XREF: Eccl. 49.
+23:4 And the king commanded the high priest Hilkia, and the priests of the second order, and the keepers at the threshold, that they should put out of the temple of the LORD all the implements that had been made for Baal and for the grove and for all the host of heaven. And they burned them outside before Jerusalem in the valley Kidron, and their dust was carried to BethEl.
+23:5 And he put away the Camarim, whom the kings of Juda had established to burn incense on the high places in the cities of Juda and around Jerusalem; also the incense-burners of Baal, and of the sun and of the moon, and of the planets, and of all the host in heaven.
+NOTE: These were special spiritual people, as now the most devout and strictest monks want to be. Therefore they also have a name, Camarim, which sounds as if from heated great devotion. And the incense-burning counted among them as among us the monks' singing and praying in the church. For incense everywhere signifies prayer in the Scripture. But as this prayer is, so was that incense-burning: both human trifles without God's Spirit and word.
+23:6 And he had the grove carried out of the house of the LORD, outside before Jerusalem, into the brook Kidron, and burned it at the brook Kidron and made it into dust, and threw the dust on the graves of the common people.
+23:7 And he broke down the houses of the whoremongers that were at the house of the LORD, in which the women wove houses for the grove.
+23:8 And he had all the priests come from the cities of Juda, and defiled the high places where the priests burned incense, from Geba to BerSeba. And he broke down the high places in the gates that were in the door of the gate of Josua the city-bailiff, which was on the left when one goes to the gate of the city.
+23:9 Yet the priests of the high places had never offered on the altar of the LORD at Jerusalem, but ate of the unleavened bread among their brothers.
+23:10 He also defiled the Thophet in the valley of the children of Hinnom, so that no one might let his son or his daughter go through the fire to Molech.
+23:11 And he put away the horses that the kings of Juda had set up to the sun at the entrance of the LORD's house, by the chamber of NethanMelech the chamberlain, which was at Parwarim; and the chariots of the sun he burned with fire.
+23:12 And the altars on the roof in the hall of Ahas, which the kings of Juda had made, and the altars that Manasse had made in the two courts of the LORD's house, the king broke down, and ran from there, and threw their dust into the brook Kidron.
+23:13 Also the high places that were before Jerusalem, on the right at the mountain Mashith, which Salomo the king of Jsrael had built to Asthoreth the abomination of Zidon, and to Chamos the abomination of Moab, and to Milkom the abomination of the children of Ammon, the king defiled.
+NOTE: It means destruction, and one holds that it was the Mount of Olives, where evildoers were put to death, which we call the gallows-hill or raven-stone.
+23:14 And he broke the pillars and rooted out the groves, and filled their places with human bones.
+XREF: 3. Reg. 11.
+23:15 Also the altar at BethEl, the high place that Jerobeam the son of Nebat had made, who made Jsrael sin, that same altar he broke down, and the high place, and burned the high place and made it into dust, and burned the grove.
+23:16 And Josia turned and saw the graves that were there on the mountain. And he sent and had the bones fetched out of the graves, and burned them on the altar and defiled it, according to the word of the LORD that the man of God had proclaimed, who proclaimed such things.
+XREF: 3. Reg. 13.
+23:17 And he said: What sort of grave-marker is this that I see? And the people in the city said to him: It is the grave of the man of God who came from Juda and proclaimed these things that you have done against the altar at BethEl.
+NOTE: But what such chambers or Gazophylacia, and grave-markers or grave-signs, are, you will find well in Jermia and Hesekiel.
+23:18 And he said: Let him lie; let no one move his bones. So his bones were rescued with the bones of the prophet who had come from Samaria.
+23:19 He also took away all the houses of the high places in the cities of Samaria, which the kings of Jsrael had made to provoke, and did with them in all things as he had done at BethEl.
+23:20 And he offered all the priests of the high place who were there on the altars, and so burned human bones on them, and came back to Jerusalem.
+23:21 And the king commanded the people and said: Keep Passah to the LORD your God, as it stands written in the book of this covenant.
+NOTE: Passah kept.
+23:22 For no Passah had been kept like this one from the time of the judges who judged Jsrael, and in all the times of the kings of Jsrael and of the kings of Juda;
+23:23 but in the eighteenth year of King Josia this Passah was kept to the LORD at Jerusalem.
+XREF: 2. Par. 35.
+23:24 Josia also swept out all soothsayers, sign-interpreters, images and idols, and all abominations that were seen in the land of Juda and at Jerusalem, so that he might set up the words of the Law that stood written in the book that Hilkia the priest found in the house of the LORD.
+23:25 His equal had been no king before him who so turned to the LORD with his whole heart, with his whole soul, with all his strength, according to all the law of Mose; and after him his equal did not arise.
+23:26 Yet the LORD did not turn from the fury of his great wrath, with which he was angered over Juda, for the sake of all the provocations with which Manasse had provoked him.
+23:27 And the LORD said: I will also put Juda away from my face, as I have put Jsrael away, and will reject this city that I had chosen, namely Jerusalem, and the house of which I have said: My name shall be there.
+23:28 But what more is to be said of Josia, and all that he has done, see, that is written in the Chronicle of the kings of Juda.
+23:29 In his time PharaoNecho the king in Egypt moved up against the king of Assyria to the water Phrath. But King Josia went to meet him, and died at Megiddo, when he had seen him.
+NOTE: Pharao Necho.
+23:30 And his servants drove him dead from Megiddo and brought him to Jerusalem, and buried him in his grave. And the people in the land took Joahas the son of Josia and anointed him, and made him king in his father's place.
+XREF: 2. Par. 35.
+23:31 Joahas was twenty-three years old when he became king, and reigned three months at Jerusalem. His mother was called Hamutal, a daughter of Jeremja of Libna.
+NOTE: Joahas king in Juda 3 months.
+23:32 And he did what displeased the LORD, as his fathers had done.
+23:33 But PharaoNecho captured him at Riblath in the land of Hemath, that he should not reign at Jerusalem, and laid a tax on the land, a hundred hundredweight of silver and one hundredweight of gold.
+XREF: 2. Par. 36.
+23:34 And PharaoNecho made Eliakim the son of Josia king in place of his father Josia, and turned his name to Joiakim. But Joahas he took and brought into Egypt; there he died.
+NOTE: Joiakim.
+23:35 And Joiakim gave the silver and gold to Pharao. Yet he taxed the land, that he might give such silver according to Pharao's command. Each one according to his means he taxed in silver and gold among the people in the land, that he might give it to PharaoNecho.
+23:36 Joiakim was twenty-five years old when he became king, and reigned eleven years at Jerusalem. His mother was called Sebuda, a daughter of Pedaja of Ruma.
+23:37 And he did what displeased the LORD, as his fathers had done.

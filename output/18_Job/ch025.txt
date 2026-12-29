@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 25
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 Then Bildad of Suah answered and said:
+NOTE: Bildad.
+NOTE: Who should do anything to you? God is almighty and can well restrain the great, if only you were pious. And you think he does not know it, as you have just now said.
+25:2 Is not lordship and fear with him, who makes peace among his highest ones?
+25:3 Who will count his soldiers? And over whom does his light not rise?
+25:4 And how can a human be righteous before God? And how can a woman's child be clean?
+25:5 See, the moon does not yet shine, and the stars are not yet clean before his eyes;
+25:6 how much less a human, the maggot, and a child of man, the worm.

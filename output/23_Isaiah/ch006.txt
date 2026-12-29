@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 6
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 In the year that king Vsia died, I saw the LORD sitting on a high and exalted throne, and his hem filled the temple.
+6:2 Seraphim stood above him; each one had six wings: with two they covered their face, with two they covered their feet, and with two they flew.
+6:3 And one called to another and said: Holy, holy, holy is the LORD Zebaoth; all lands are full of his glory,
+6:4 so that the lintels shook at the voice of their calling, and the house became full of smoke.
+XREF: Apo. 4.
+6:5 Then I said: Woe to me, I perish! For I am of unclean lips, and dwell among a people of unclean lips; for I have seen the King, the LORD Zebaoth, with my eyes.
+6:6 Then one of the Seraphim flew to me, and had a glowing coal in his hand, which he took with the tongs from the altar,
+6:7 and touched my mouth and said: Behold, herewith your lips are touched, that your misdeed may be taken from you and your sin atoned.
+6:8 And I heard the voice of the Lord, that he said: Whom shall I send? Who will be our messenger? But I said: Here am I, send me.
+6:9 And he said: Go and say to this people: Hear it, and do not understand it; see it, and do not perceive it.
+6:10 Harden the heart of this people, and let their ears be thick, and blind their eyes, so that they do not see with their eyes, nor hear with their ears, nor understand with their heart, and turn and be healed.
+6:11 But I said: Lord, how long? He said: Until the cities become desolate without inhabitants, and houses without people, and the field lies utterly desolate.
+6:12 For the LORD will put the people far away, so that the land will be greatly forsaken.
+6:13 Yet the tenth part shall still remain in it, for it will be led away and laid waste like an oak and linden, which have the stock even though their leaves are knocked off. A holy seed will be such a stock.
+XREF: Math. 13; Mar. 4; Luc. 8; Joh. 12; Act. 28; Rom. 11.

@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 99
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+99:1 The LORD is King; therefore the peoples rage. He sits on Cherubim; therefore the world moves.
+99:2 The LORD is great at Zion, and high above all peoples.
+99:3 Let them thank your great and wondrous name, which is holy.
+99:4 In the kingdom of this King one loves the right. You give piety; you work judgment and righteousness in Jacob.
+99:5 Exalt the LORD our God; worship at his footstool, for he is holy.
+99:6 Mose and Aaron among his priests, and Samuel among those who call on his name; they called on the LORD, and he heard them.
+99:7 He spoke with them through a pillar of cloud; they kept his testimonies and commandments, which he gave them.
+99:8 LORD, you are our God; you heard them; you, God, forgave them, and punished their doing.
+99:9 Exalt the LORD our God, and worship at his holy mountain; for the LORD our God is holy.

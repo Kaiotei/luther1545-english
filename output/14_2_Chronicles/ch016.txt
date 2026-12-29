@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 16
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 In the thirty-sixth year of the kingdom of Assa, Baesa the king of Jsrael moved up against Juda and built Rama, to hinder Assa the king of Juda from going out and in.
+16:2 But Assa took silver and gold out of the treasure in the house of the LORD and in the house of the king, and sent to Benhadad the king of Syria, who dwelt at Damascon, and had him told:
+16:3 There is a covenant between me and you, between my father and your father. Therefore I have sent you silver and gold, that you let go the covenant with Baesa the king of Jsrael, that he may move away from me.
+XREF: 3. Reg. 15.
+16:4 Benhadad obeyed King Assa and sent his army-princes against the cities of Jsrael. They struck Eion, Dan, and AbelMaim, and all the grain cities of Naphthali.
+16:5 When Baesa heard that, he left off building Rama and stopped his work.
+16:6 But King Assa took all Juda to himself, and they carried away the stones and the wood of Rama with which Baesa built; and with them he built Geba and Mizpa. At that time
+16:7 Hanani the seer came to Assa the king of Juda and said to him: Because you have relied on the king of Syria and have not relied on the LORD your God, therefore the might of the king of Syria has escaped your hand.
+NOTE: Hanani the seer.
+16:8 Were not the Moors and Libier a great multitude with very many chariots and horsemen? Yet the LORD gave them into your hand when you relied on him.
+16:9 For the eyes of the LORD look over all lands, that he may strengthen those who are with him with their whole heart. You have acted foolishly; therefore from now on you will also have war.
+16:10 But Assa became angry with the seer and put him in prison; for he grumbled with him over this piece. And Assa oppressed some of the people at that time.
+XREF: Jnfr. 19.
+16:11 But the history of Assa, both the first and the last, see, it is written in the book of the kings of Juda and Jsrael.
+16:12 And Assa became sick in his feet in the thirty-ninth year of his kingdom, and his sickness increased greatly; and also in his sickness he did not seek the LORD, but the physicians.
+16:13 So Assa fell asleep with his fathers, and died in the forty-first year of his kingdom.
+16:14 And one buried him in his grave that he had had dug for himself in the city of Dauid. And they laid him on his bed, which one had filled with good incense and all kinds of spices made by the apothecary's art, and they made a very great burning.

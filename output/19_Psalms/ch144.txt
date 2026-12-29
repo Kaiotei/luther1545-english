@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 144
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+144:1 A Psalm of Dauid. Praised be the LORD my refuge, who teaches my hands to fight and my fists to make war,
+144:2 my goodness and my fortress, my protection and my rescuer, my shield in whom I trust, who forces my people under me.
+144:3 LORD, what is man, that you take up his cause? And the son of man, that you regard him so?
+144:4 Human is indeed just like nothing; his time passes away like a shadow.
+144:5 LORD, incline your heavens and come down; touch the mountains, that they smoke.
+NOTE: That is, let it thunder once and strike into them.
+144:6 Let it lighten and scatter them; shoot your lightning-shafts and terrify them.
+144:7 Send your hand from on high and redeem me, and rescue me from great waters, from the hand of the strange children,
+NOTE: Who are not truly God's children in faith, but have alone the name and the show.
+144:8 whose teaching is of no use, and their works are false.
+144:9 God, I will sing you a new song; I will play to you on the psaltery of ten strings,
+144:10 you who give victory to kings, and redeem your servant Dauid from the murderous sword of the evil one.
+144:11 Redeem me also and rescue me from the hand of the strange children, whose teaching is of no use, and their works are false.
+144:12 That our sons may grow up in their youth like the plants, and our daughters like the carved oriels, like the palaces;
+NOTE: So the godless speak and wish, who do not build on God, like the rich man in the Gospel, Luc. 12.
+144:13 and that our chambers be full, able to give out one supply after another; that our sheep bear thousands and hundred thousands in our villages;
+144:14 that our oxen labor much; that there be no harm, no loss, nor lament in our streets.
+NOTE: That no mishap, sickness, plague strike us, but that we have enough of everything and live safe and joyful in all fullness.
+144:15 Well for the people with whom it goes so; but well for the people whose God the LORD is.

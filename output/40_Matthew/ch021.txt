@@ -1,0 +1,66 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 21
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 When they now came near Jerusalem, to Bethphage, at the oil-mountain, Jhesus sent two of his disciples,
+21:2 and said to them, Go into the village that lies before you, and at once you will find a she-donkey bound, and a foal with her. Loose them, and lead them to me.
+21:3 And if anyone says something to you, then say, The Lord needs them. At once he will let you have them.
+21:4 But all this happened, so that what is said through the prophet might be fulfilled, who says,
+21:5 Tell the daughter of Zion, See, your king comes to you gentle-minded, and rides on a donkey, and on a foal of the burden-bearing she-donkey.
+XREF: Mar. 11; Luc. 19; Joh. 12; Zach. 9.
+21:6 The disciples went, and did as Jhesus had commanded them,
+21:7 and brought the she-donkey and the foal, and laid their clothes on them, and set him on them.
+21:8 But much of the people spread the clothes on the way. The others cut branches from the trees, and strewed them on the way.
+21:9 But the people that went before and followed after cried and said, Hosianna to the son of Dauid. Praised be he who comes in the name of the LORD. Hosianna in the height.
+NOTE: Hosianna means in German, Ah, help, or, Ah, give fortune and salvation.
+XREF: Psal. 118.
+21:10 And when he moved into Jerusalem, the whole city was stirred, and said, Who is this?
+21:11 But the people said, This is the Jhesus, the prophet from Nazareth out of Galilee.
+XREF: Mar. 11; Luc. 19.
+21:12 And Jhesus went into the temple of God, and drove out all the sellers and buyers in the temple, and overturned the changers' tables, and the seats of the dove-sellers.
+21:13 And he said to them, It stands written, My house shall be called a house of prayer. But you have made a murderers' pit out of it.
+21:14 And the blind and the lame went to him in the temple, and he healed them.
+21:15 But when the high priests and Scripture-learned saw the wonders that he did, and the children in the temple crying and saying, Hosianna to the son of Dauid, they became indignant,
+21:16 and said to him, Do you also hear what these say? Jhesus said to them, Yes. Have you never read, Out of the mouth of the unspeaking and the sucklings you have prepared praise?
+21:17 And he left them there, and went out of the city to Bethanien, and stayed there.
+XREF: Jesa. 56; Psal. 8.
+21:18 But when he went back into the city in the morning, he hungered.
+21:19 And he saw a fig-tree on the way, and went to it, and found nothing on it except leaves alone. And he said to it, Now let no fruit ever grow on you from now on. And the fig-tree withered at once.
+21:20 And when the disciples saw that, they wondered, and said, How has the fig-tree withered so soon?
+21:21 But Jhesus answered and said to them, Truly I say to you, if you have faith, and do not doubt, you will not do this with the fig-tree alone, but if you say to this mountain, Lift yourself up, and throw yourself into the sea, it will happen.
+21:22 And everything that you ask in prayer, if you believe, you will receive it.
+XREF: Mar. 11; Sup. 7.
+21:23 And when he came into the temple, the high priests and the elders among the people stepped to him as he taught, and said, Out of what power do you do this? And who has given you this power?
+21:24 But Jhesus answered and said to them, I will also ask you one word. If you tell me that, I will tell you out of what power I do this.
+21:25 From where was the baptism of Johannes? Was it from heaven, or from humans? Then they thought among themselves, and said, If we say it was from heaven, then he will say to us, Why then did you not believe him?
+21:26 But if we say it was from humans, then we must fear the people. For they all held Johannes for a prophet.
+21:27 And they answered Jhesu, and said, We do not know it. Then he said to them, Then I also will not tell you out of what power I do this.
+XREF: Mar. 11; Luc. 20.
+21:28 But what do you think? A man had two sons, and went to the first, and said, My son, go and work today in my vineyard.
+21:29 But he answered and said, I will not do it. After that it rued him, and he went.
+21:30 And he went to the other, and said the same. But he answered and said, Lord, yes. And he did not go.
+21:31 Which of the two has done the father's will? They said to him, The first. Jhesus said to them, Truly I say to you, the toll-collectors and whores may well come into the kingdom of heaven sooner than you.
+NOTE: It is much more possible that whores and knaves be saved than proud saints. For those must at last feel their sin, and so on. These die in their own holiness, unless they are wonderfully converted.
+21:32 Johannes came to you, and taught you the right way, and you did not believe him. But the toll-collectors and whores believed him. And although you saw it, you still did not do repentance, that you might also have believed him afterward.
+XREF: Mar. 12; Luc. 15.
+21:33 Hear another parable. There was a house-father who planted a vineyard, and put a fence around it, and dug a winepress in it, and built a tower, and let it out to the vine-gardeners, and went over land.
+21:34 When the time of the fruits now came near, he sent his servants to the vine-gardeners, that they receive his fruits.
+21:35 Then the vine-gardeners took his servants. One they beat. The second they killed. The third they stoned.
+21:36 Again he sent other servants, more than the first were. And they did the same to them.
+XREF: Mar. 12; Luc. 20; Jesa. 5; Jere. 2.
+21:37 After that he sent his son to them, and said, They will be shy before my son.
+21:38 But when the vine-gardeners saw the son, they said among themselves, That is the heir. Come, let us kill him, and bring his inheritance to ourselves.
+21:39 And they took him, and thrust him out of the vineyard, and killed him.
+21:40 When the lord of the vineyard now comes, what will he do to these vine-gardeners?
+21:41 They said to him, He will badly do away with the wicked, and let his vineyard out to other vine-gardeners, who give him the fruits at the right time.
+21:42 Jhesus said to them, Have you never read in the Scripture, The stone that the builders have rejected has become the corner-stone. From the LORD this has happened, and it is wonderful before our eyes.
+21:43 Therefore I say to you, the kingdom of God will be taken from you, and given to the heathen, who bring his fruits.
+21:44 And whoever falls on this stone will be shattered. But the one on whom it falls, it will crush.
+NOTE: Everything must strike against Christ, some to bettering, some to offense.
+21:45 And when the high priests and Pharisees heard his parables, they perceived that he spoke of them.
+21:46 And they strove after how they might seize him. But they feared the people, for it held him for a prophet.
+XREF: Psal. 118.

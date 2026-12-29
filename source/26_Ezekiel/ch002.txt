@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 2
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 VND er sprach zu mir / Du Menschenkind / Trit auff deine Füsse / so wil ich mit dir reden.
+2:2 Vnd da er so mit mir redet / ward ich wider erquickt / vnd trat auff meine füsse / vnd höret / dem zu / der mit mir redet.
+2:3 VND er sprach zu mir / Du Menschenkind / Jch sende dich zu den kindern Jsrael / zu dem abtrünnigen Volck / so von mir abtrünnig worden sind / Sie sampt jren Vetern / haben bis auff diesen heutigen tag wider mich gethan.
+2:4 Aber die Kinder / zu welchen ich dich sende / haben harte Köpffe / vnd verstockte Hertzen / Zu den soltu sagen / So spricht der HErr HERR /
+2:5 sie gehorchen oder lassens / Es ist wol ein vngehorsam Haus / Dennoch sollen sie wissen / das ein Prophet vnter jnen ist.
+2:6 VND du Menschenkind / solt dich fur jnen nicht fürchten / noch fur jren worten fürchten / Es sind wol widerspenstige vnd stachliche Dornen bey dir / vnd du wonest vnter den Scorpion / Aber du solt dich nicht fürchten / fur jren worten / noch fur jrem Angesicht dich entsetzen / Ob sie wol ein vngehorsam Haus sind.
+2:7 Sondern du solt jnen mein wort sagen / sie gehorchen oder lassens / Denn es ist ein vngehorsam Volck.
+2:8 ABer du Menschenkind / höre du / was ich dir sage / vnd sey nicht vngehorsam / wie das vngehorsame Haus ist / Thu deinen mund auff / vnd iss / was ich dir geben werde.
+2:9 Vnd ich sahe / vnd sihe / da war eine Hand gegen mir ausgereckt / die hatte einen zusamen gelegten Brieff /
+2:10 den breitet sie aus fur mir / vnd er war beschrieben auswendig vnd inwendig / vnd stund drinnen geschrieben / Klage / ah vnd wehe.

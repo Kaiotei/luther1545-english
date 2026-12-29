@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — 1 Thessalonians (1 Thessalonicher) 1
+# German short name: 1Thes
+# Folder: 52_1_Thessalonians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Paulus and Siluanus and Timotheus. To the congregation at Thessalonica, in God the Father and the Lord Jhesu Christo. Grace be with you and peace from God our Father and the Lord Jhesu Christo.
+NOTE: Siluanus. Timotheus.
+1:2 We thank God at all times for you all, and remember you in our prayer without ceasing,
+1:3 And think of your work in faith, and of your labor in love, and of your patience in hope, which is our Lord Jhesus Christus, before God and our Father.
+1:4 For, dear brothers, beloved of God, we know how you are elected,
+1:5 that our Gospel has been with you not alone in word, but both in power and in the Holy Spirit, and in great certainty, as you know what sort we have been among you for your sake.
+1:6 And you have become our followers and the Lord's, and have taken up the Word among many tribulations with joy in the Holy Spirit,
+1:7 So that you have become a pattern to all believers in Macedonia and Achaia.
+1:8 For from you the word of the Lord has sounded out, not alone in Macedonia and Achaia, but in all places your faith in God has also broken out, so that it is not needful to say anything to you.
+1:9 For they themselves proclaim of you what sort of entrance we have had to you, and how you are turned to God from the idols, to serve the living and true God,
+1:10 and to wait for his Son from heaven, whom he has raised from the dead, Jhesum, who has redeemed us from the coming wrath.

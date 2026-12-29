@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Habakkuk (Habakuk) 1
+# German short name: Hab
+# Folder: 35_Habakkuk
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJs ist die Last: welche der Prophet Habacuc gesehen hat.
+1:2 HERR / wie lang sol ich schreien / Vnd du wilt nicht hören? Wie lange sol ich zu dir ruffen vber freuel / Vnd du wilt nicht helffen?
+1:3 Warumb lessestu mich sehen Mühe vnd Erbeit? Warumb zeigestu mir raub vnd freuel vmb mich? Es gehet gewalt vber Recht.
+NOTE: Vel sic. Hadder vnd zanck hat vberhand.
+1:4 Darumb gehets gar anders denn recht / vnd kan kein rechte sach gewinnen / Denn der Gottlose vberforteilet den Gerechten / Darumb gehen verkerete Vrteil.
+1:5 SCHawet vnter den Heiden / sehet vnd verwundert euch / Denn ich wil etwas thun zu ewern zeiten / welchs jr nicht gleuben werdet / wenn man dauon sagen wird.
+NOTE: Diesen Spruch füret S. Paulus Act. 13 auff ein andere weise / denn jn hie der Prophet / wie er sonst mehr zu thun pflegt.
+1:6 Denn sihe / Jch wil die Chaldeer erwecken / ein bitter vnd schnel Volck / welchs ziehen wird / so weit das Land ist / Wonunge einzunemen / die nicht sein sind.
+1:7 Vnd wird grausam vnd schrecklich sein / das da gebeut vnd zwinget / wie es wil.
+1:8 Jre Rosse sind schneller denn die Parden / So sind sie auch beissiger / denn die Wolffe des abends. Jre Reuter ziehen mit grossem Hauffen von fernen da her / als flögen sie / wie die Adeler eilen zum ass.
+1:9 Sie komen alle sampt / das sie schaden thun / Wo sie hin wollen / reissen sie hin durch / wie ein Ostwind / vnd werden Gefangene zusamen raffen / wie sand.
+1:10 Sie werden der Könige spotten / vnd der Fürsten werden sie lachen / alle Festunge werden jnen ein schertz sein / Denn sie werden Schut machen / vnd sie doch gewinnen.
+1:11 Als denn werden sie einen newen mut nemen / werden fort faren vnd sich versündigen / Denn mus jr sieg jres Gottes sein.
+1:12 ABEr du HERR mein Gott / mein Heiliger / der du von ewigkeit her bist / Las vns nicht sterben / Sondern las sie vns / o HERR / nur eine straffe sein / vnd las sie / o vnser Hort / vns nur züchtigen.
+1:13 Deine augen sind rein / Das du vbels nicht sehen magst / vnd dem jamer kanstu nicht zusehen. Warumb sihestu denn zu den Verechtern / vnd schweigest / das der Gottlose verschlinget den / der frömer denn er ist?
+1:14 Vnd lessest die Menschen gehen / wie fische im Meer / wie Gewürm / das keinen Herrn hat.
+1:15 Sie ziehens alles mit dem Hamen / vnd fahens mit jrem Netze / vnd samlens mit jrem Garn. Des frewen sie sich vnd sind frölich /
+1:16 Darumb opffern sie jrem netze / vnd reuchern jrem garn / weil durch die selbigen jr Teil so fett / vnd jre Speise so völlig worden ist.
+1:17 Der halben werffen sie jr Netze noch jmer aus / vnd wollen nicht auffhören / Leute zuerwürgen.

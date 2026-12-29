@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 23
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 Sara ward hundert sieben vnd zwenzig jar alt /
+NOTE: Sara alter 127. jar.
+23:2 vnd starb in der Heubtstad die heisst Hebron im lande Canaan. Da kam Abraham / das er sie klaget vnd beweinet.
+NOTE: Hebron ist Kiriath Arba (spricht Mose) das ist / Die Vierstad / Denn die hohen Heubtstedte waren vor zeiten / alle Arba / das ist in vier teil geteilet / wie Rom / Jerusalem / vnd Babylon auch.
+23:3 DArnach stund er auff von seiner Leich / vnd redet mit den kindern Heth / vnd sprach /
+23:4 Jch bin ein Frembder vnd einwoner bey euch / gebt mir ein Erbbegrebnis bey euch / das ich meinen Todten begrabe der fur mir ligt.
+23:5 Da antworten Abraham die kinder Heth / vnd sprachen zu jm /
+23:6 Höre vns / lieber Herr / du bist ein fürst Gottes vnter vns / Begrabe deinen Todten in vnser ehrlichsten Grebern / Kein Mensch sol dir vnter vns wehren / das du in seinem Grabe nicht begrabest deinen Todten.
+XREF: Gen. 10.
+23:7 DA stund Abraham auff vnd bücket sich fur dem volck des Lands / nemlich / fur den kindern Heth /
+23:8 Vnd er redet mit jnen / vnd sprach / Gefellet es euch / das ich meinen Todten / der fur mir ligt / begrabe / So höret mich / vnd bittet fur mich gegen Ephron dem son Zohar /
+NOTE: EPHRON.
+23:9 Das er mir gebe seine zwifache Höle / die er hat am ende seines Ackers / Er gebe mir sie vmb geld / so viel sie werd ist / vnter euch zum Erbbegrebnis /
+23:10 Denn Ephron wonete vnter den kindern Heth. DA antwortet Ephron der Hethiter Abraham / das zuhöreten die kinder Heth / fur allen die zu seiner Stadthor aus vnd eingiengen / vnd sprach /
+23:11 Nein / mein Herr / sondern höre mir zu / Jch schencke dir den Acker / vnd die Höle drinnen dazu / vnd vbergebe dirs fur den augen der Kinder meines Volcks / zu begraben deinen Todten.
+23:12 DA bückt sich Abraham fur dem volck des Lands /
+23:13 vnd redet mit Ephron / das zuhörete das volck des Lands / vnd sprach / Wiltu mir jn lassen / so bitte ich / Nim von mir das geld fur den Acker / das ich dir gebe / so wil ich meinen Todten daselbs begraben.
+23:14 Ephron antwortet Abraham vnd sprach zu jm /
+23:15 Mein Herr / höre doch mich / Das feld ist vierhundert Sekel silbers werd / Was ist das aber zwischen mir vnd dir? Begrab nur deinen Todten.
+NOTE: Sekel ist ein gewichte / an der müntze / ein ortes gülden / Denn vor zeiten man das geld so wug / wie man jtzt mit gold thut.
+23:16 Abraham gehorcht Ephron / vnd wug jm das Geld dar / das er gesagt hatte / das zuhöreten die kinder Heth / nemlich / vierhundert Sekel silbers / das im kauff geng vnd gebe war.
+23:17 Also ward Ephrons acker / darin die zwifache Höle ist gegen Mamre vber / Abraham zum eigen Gut bestetiget / mit der Höle darinnen / vnd mit allen bewmen auff dem Acker vmb her /
+23:18 das die kinder Heth zusahen / vnd alle die zu seiner Stadthor aus vnd ein giengen.
+23:19 DARnach begrub Abraham Sara sein weib / in der Höle des ackers / die zwifach ist / gegen Mamre vber / das ist Hebron / im lande Canaan.
+NOTE: Sara begraben etc.
+23:20 Also ward bestetiget der Acker vnd die Höle darinnen / Abraham zum Erbbegrebnis von den kindern Heth.

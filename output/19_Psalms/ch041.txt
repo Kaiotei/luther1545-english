@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 41
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+41:1 A Psalm of Dauid, to sing before.
+41:2 Well for him who takes up the needy; the LORD will rescue him in the evil time.
+41:3 The LORD will keep him and preserve him in life, and let it go well for him on earth, and not give him over to the will of his enemies.
+41:4 The LORD will refresh him on his sickbed; you help him from all his sickness.
+41:5 I said: LORD, be gracious to me; heal my soul, for I have sinned against you.
+41:6 My enemies speak evil against me: When will he die, and his name pass away?
+41:7 They come to look, and yet do not mean it from the heart, but seek something that they may slander; they go off and spread it abroad.
+41:8 All who hate me whisper together against me, and think evil over me.
+41:9 They have resolved a knavish trick against me: When he lies down, he shall not get up again.
+41:10 Even my friend, whom I trusted, who ate my bread, treads me under his feet.
+41:11 But you, LORD, be gracious to me and help me up; then I will pay them back.
+41:12 By this I notice that you have pleasure in me, that my enemy will not shout for joy over me.
+41:13 But me you uphold for the sake of my piety, and set me before your face forever.
+41:14 Praised be the LORD, the God of Jsrael, from now on to eternity. Amen, Amen.

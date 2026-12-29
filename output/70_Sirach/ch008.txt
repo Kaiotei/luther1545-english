@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 8
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 Do not quarrel with a mighty one, so that you not fall into his hands.
+8:2 Do not quarrel with a rich one, so that he not outweigh you.
+8:3 For many let themselves be stung with money, and it also well moves the heart of kings.
+8:4 Do not quarrel with a babbler, so that you not carry wood to his fire.
+8:5 Do not jest with a coarse human, so that he not revile your family.
+8:6 Do not throw up his sin to him who amends himself, and remember that we all still have debt on us.
+8:7 Do not despise age; for we also think to become old.
+8:8 Do not rejoice that your enemy dies. Remember that we all must die.
+8:9 Do not despise what the wise speak, but direct yourself by their sayings.
+8:10 For from them you can learn something, and how you shall hold yourself toward great people.
+8:11 Do not let yourself think you are cleverer than the old; for they also have learned it from their fathers.
+8:12 For from them you can learn how you shall answer where it is needful.
+8:13 Do not blow up the godless man's fire, so that you not also burn with it.
+NOTE: Do not provoke him without cause to blaspheme.
+8:14 Do not set yourself against a blasphemer, so that he not twist your word for you.
+8:15 Do not lend to one mightier than you are. But if you lend, count it as lost.
+8:16 Do not become a surety beyond your ability. But if you do it, think of it and pay.
+8:17 Do not go to law with the judge; for one speaks the verdict as he will.
+8:18 Do not travel with a foolhardy one, so that he not bring you into misfortune. For he sets up what he will, and then you must suffer harm for the sake of his folly.
+8:19 Do not quarrel with an angry one, and do not go alone with him over the field; for he counts shedding blood as nothing. If you then have no help, he slays you.
+8:20 Hold no counsel with fools; for it does not go to their heart.
+NOTE: Loose people who regard nothing.
+8:21 Do not do before a stranger what is hidden with you; for you do not know what might come of it.
+8:22 Do not reveal your heart to everyone. He might thank you ill.

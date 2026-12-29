@@ -1,0 +1,58 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 40
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+40:1 In the five and twentieth year of our captivity, at the beginning of the year, on the tenth day of the month, that is the fourteenth year after the city was struck, on that very same day the hand of the LORD came upon me, and led me there
+40:2 through divine visions, namely into the land of Jsrael. And he set me on a very high mountain, on which it was like a built city toward the south.
+40:3 And when he had brought me there, behold, there was a man whose form was like bronze; he had a linen cord and a measuring rod in his hand, and stood in the gate.
+40:4 And he said to me, You son of man, look and listen diligently, and pay close attention to what I will show you; for you are brought here so that I may show you this, so that you proclaim all this that you see here to the house of Jsrael.
+40:5 And behold, a wall went round about the outside of the house, and the man had the measuring rod in his hand, which was six cubits long, each cubit a handbreadth longer than a common cubit. And he measured the building, in breadth one rod, and in height also one rod.
+40:6 And he came to the gate that lay toward the east, and went up its steps, and measured the thresholds of the gate, each threshold one rod wide.
+40:7 And the chambers that were on both sides beside the gate he also measured, in length one rod, and in breadth one rod; and the space between the chambers was five cubits wide. And he also measured the thresholds of the gate beside the porch from inside, one rod.
+40:8 And he measured the porch of the gate from inside, one rod.
+40:9 And he measured the porch of the gate, eight cubits, and its bays two cubits; and the porch from inside the gate.
+40:10 And there were three chambers on each side at the gate toward the east, yes, one as wide as the other; and on both sides stood bays, which were of equal size.
+40:11 After that he measured the width of the door in the gate, namely ten cubits, and the length of the gate thirteen cubits.
+40:12 And in front of the chambers were spaces on both sides, of one cubit each; but the chambers were six cubits each on both sides.
+40:13 Moreover he measured the gate from the roof of one chamber to the roof of the gate, five and twenty cubits wide, and one door stood opposite the other.
+40:14 He also made bays, sixty cubits, and before each bay a court at the gate round about.
+40:15 And up to the porch at the inner gate, where one goes in, were fifty cubits.
+40:16 And there were narrow little windows in the chambers and bays inward, at the gate round about; so too there were windows inside around the porches; and round about on the bays was palm-leaf work.
+40:17 And he led me further to the outer court; and behold, there were chambers, and a pavement made round about in the court, and thirty chambers on the pavement.
+40:18 And the higher pavement was at the gates, as long as the gates were, by the lower pavement.
+40:19 And he measured the width of the lower gate before the inner court outside, a hundred cubits, both toward the east and the north.
+40:20 So he also measured the gate that lay toward the north at the outer court, according to its length and breadth.
+40:21 It too had three chambers on each side. And it also had its bays and porches, just as large as at the former gate, fifty cubits the length, and five and twenty cubits the breadth.
+40:22 And it also had its windows and its porches and its palm-leaf work, just like the gate toward the east; and it had seven steps by which one went up, and had its porch before them.
+40:23 And the gate at the inner court was opposite the gate that stood toward the north and east; and he measured a hundred cubits from one gate to the other.
+40:24 After that he led me toward the south; and behold, there was also a gate toward the south, and he measured its bays and porches, just like the others.
+40:25 They too had windows and porches round about, just like those windows, fifty cubits long and five and twenty cubits wide.
+40:26 And there were also seven steps up, and a porch before them, and palm-leaf work on its bays on each side.
+40:27 And he also measured the gate at the inner court toward the south, namely a hundred cubits from the one south gate to the other.
+40:28 And he led me further through the south gate into the inner court, and measured that same gate toward the south, just as large as the others,
+40:29 with its chambers, bays and porches, and with windows and porches on it, just as large as those round about, fifty cubits long and five and twenty cubits wide.
+40:30 And a porch went round about, five and twenty cubits long and five cubits wide.
+40:31 That same stood in front toward the outer court, and also had palm-leaf work on the bays; but there were eight steps to go up.
+40:32 After that he led me to the inner gate toward the east, and measured that same, just as large as the others,
+40:33 with its chambers, bays and porches, and their windows and porches round about, just as large as the others, fifty cubits long and five and twenty cubits wide.
+40:34 And it also had a porch toward the outer court, and palm-leaf work on the bays on both sides, and eight steps up.
+40:35 After that he led me to the gate toward the north; he measured it just as large as the others,
+40:36 with its chambers, bays and porches, and their windows and porches round about, fifty cubits long and five and twenty cubits wide.
+40:37 And it also had a porch toward the outer court, and palm-leaf work on the bays on both sides, and eight steps up.
+40:38 And below at the bays at each gate was a chamber with a door, into which one put the burnt offering.
+NOTE: These were rooms which in the Gospels are called treasuries, God's chests; of these there were many, some for the priests, Leuites, singers, in which they laid their utensils and garments; some for rich people, their money, grain and other things that were kept for the sacrifice or otherwise for worship, much like the sacristies with us.
+40:39 But in the porch before the gate stood two tables on each side, on which the burnt offerings, sin offerings and guilt offerings were to be slaughtered.
+40:40 And outward, at the side where one goes up to the gate toward the north, also stood two tables, and on the other side under the porch of the gate also two tables.
+40:41 So there stood on each side before the gate four tables; that is eight tables together, on which one slaughtered.
+40:42 And the four tables made for the burnt offering were of hewn stones, each one and a half cubits long and wide, and one cubit high, on which one laid all kinds of utensils with which one slaughtered burnt offerings and other offerings.
+40:43 And ledges went round about, bent inward, a hand's breadth high; and on the tables the sacrificial meat was to be laid.
+40:44 And outside before the inner gate were chambers for the singers in the inner court: one at the side beside the gate to the north, which faced toward the south; the other at the side toward the east, which faced toward the north.
+40:45 And he said to me, The chamber toward the south belongs to the priests who are to serve in the house.
+40:46 But the chamber toward the north belongs to the priests who serve at the altar. These are the children of Zadok, who alone among the children of Leui shall come before the LORD to serve him.
+40:47 And he measured the space in the house, namely a hundred cubits long and a hundred cubits wide, in a square; and the altar stood right in front before the temple.
+40:48 And he led me into the porch of the temple, and measured the porch, five cubits on each side, and the gate three cubits wide on each side.
+40:49 But the porch was twenty cubits long and eleven cubits wide, and had steps by which one went up; and pillars stood below at the bays, one on each side.

@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 14
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 After that Judith said to all the people, Dear brothers, hear me.
+14:2 As soon as the day breaks, hang the head out over the walls, and take your weapons, and fall out all together with one heap and with a great cry.
+14:3 Then those on the watch will flee, and will then wake their lord to the battle.
+14:4 And when the captains come to the tent of Holofernes, and see the corpse lying there in the blood, they will be terrified.
+14:5 And when you mark that they will be faint, and take flight, then press on them with courage; for the LORD has given them under your feet.
+14:6 When Achior now saw that the God of Jsrael had helped, he left the heathen manner, and believed in God, and had himself circumcised. And he has been reckoned among Jsrael, he and all his descendants, until this day.
+14:7 And when the day broke, they hung the head out over the walls, and took their weapons, and fell out with one heap and with a great cry.
+14:8 And when those on the watch saw such, they ran to the tent of Holofernis. And those inside raised a clatter before his chamber, from which he should wake up;
+14:9 for one dared not knock, or go in, into the chamber of the prince of Assyria.
+14:10 But when the captains of the Assyrians came, they said to the chamber-servants,
+14:11 Go in and wake him up; for the mice have run out of their holes, and have become bold, so that they now dare to attack us.
+14:12 Then Bagoa went in, and stepped before the curtain, and snapped with his hands; for he thought he was sleeping with Judith,
+14:13 and listened whether he would stir. But when he perceived nothing, he lifted the curtain. Then he saw the corpse, without the head, lying in his blood on the ground. Then he cried and howled aloud, and tore his clothes.
+14:14 And he looked into Judith's chamber, and when he did not find her, he ran out to the warriors and said, A single Hebrew woman has made the whole house of NebucadNezar of Assyria into mockery and scorn before all the world; for Holofernes lies there dead on the ground, and his head is hewn off.
+14:15 When the captains of Assyria heard that, they tore their clothes, and were terrified beyond measure greatly,
+14:16 and there was a great outcry among them.

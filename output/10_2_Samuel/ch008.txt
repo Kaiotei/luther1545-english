@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 8
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 And it happened after this that Dauid struck the Philistines and weakened them, and took the bridle of service out of the hand of the Philistines.
+NOTE: These were all great wars, but described very briefly.
+XREF: 1. Par. 18.
+8:2 He also struck the Moabites so to the ground that he brought two parts to death and left one part alive. So the Moabites became subject to Dauid, so that they brought him gifts.
+8:3 Dauid also struck HadadEser the son of Rehob, king of Zoba, when he went to get back his power at the water Phrath.
+NOTE: HadadEser struck by Dauid.
+8:4 And Dauid captured of them a thousand and seven hundred horsemen and twenty thousand foot-soldiers, and lamed all the chariots, and kept over a hundred chariots.
+8:5 But the Syrians of Damasco came to help HadadEser the king of Zoba, and Dauid struck of the Syrians twenty-two thousand men.
+8:6 And he laid troops in Damascon in Syria. So Syria became subject to Dauid, so that they brought him gifts; for the LORD helped Dauid wherever he went.
+8:7 And Dauid took the golden shields that HadadEser's servants had, and brought them to Jerusalem.
+8:8 But from Betah and Berothai, the cities of HadadEser, King Dauid took very much bronze.
+8:9 But when Thoi the king of Hemath heard that Dauid had struck all the power of HadadEser,
+8:10 he sent Joram his son to Dauid, to greet him kindly and to bless him, because he had fought against HadadEser and struck him (for Thoi had a feud with HadadEser). And he had with him silver, golden, and bronze jewels,
+8:11 which King Dauid also hallowed to the LORD, together with the silver and gold that he hallowed to the LORD from all the heathen whom he brought under himself,
+8:12 from Syria, from Moab, from the children of Ammon, from the Philistines, from Amalek, from the plunder of HadadEser the son of Rehob, king of Zoba.
+8:13 Dauid also made himself a name when he came back and struck the Syrians in the Salt Valley, eighteen thousand.
+8:14 And he laid troops in all Edomea, and all Edom was subject to Dauid; for the LORD helped Dauid wherever he went.
+8:15 So Dauid was king over all Jsrael, and he did justice and righteousness to all the people.
+8:16 Joab the son of ZeruJa was over the army; but Josaphat the son of Ahilud was chancellor.
+8:17 Zadok the son of Ahitob and Ahimelech the son of AbJathar were priests. Seraia was scribe.
+8:18 Banaia the son of Joiada was over the Crethi and Plethi, and the sons of Dauid were priests.
+XREF: 2. Samu. 20.

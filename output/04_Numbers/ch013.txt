@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 13
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 And the LORD spoke with Mose and said:
+13:2 Send out men who explore the land of Canaan, which I will give to the children of Jsrael, from each tribe of their fathers an eminent man.
+NOTE: Twelve men explore the land.
+13:3 Mose sent them out of the wilderness of Paran according to the word of the LORD, who were all eminent men among the children of Jsrael,
+13:4 and they were called thus: Sammua the son of Zacur, of the tribe of Ruben.
+NOTE: Names of those who are to explore the land.
+XREF: Deut. 1.
+13:5 Saphat the son of Hori, of the tribe of Simeon.
+13:6 Caleb the son of Jephunne, of the tribe of Juda.
+13:7 Jgeal the son of Joseph, of the tribe of Jsaschar.
+13:8 Hosea the son of Nun, of the tribe of Ephraim.
+13:9 Palti the son of Raphu, of the tribe of BenJamin.
+13:10 Gadiel the son of Sodi, of the tribe of Sebulon.
+13:11 Gaddi the son of Susi, of the tribe of Joseph, of Manasse.
+13:12 Ammiel the son of Gemalli, of the tribe of Dan.
+13:13 Sethur the son of Michael, of the tribe of Asser.
+13:14 Nahebi the son of Vaphsi, of the tribe of Naphthali.
+13:15 Guel the son of Machi, of the tribe of Gad.
+13:16 These are the names of the men whom Mose sent out to explore the land. But Hosea the son of Nun Mose named Josua.
+13:17 Now when Mose sent them to explore the land of Canaan, he said to them: Go up toward the midday and go onto the mountains,
+13:18 and look at the land, how it is, and the people who dwell in it, whether it is strong or weak, few or many,
+13:19 and what kind of land it is in which they dwell, whether it be good or bad, and what kind of cities there are in which they dwell, whether they dwell in tents or fortresses,
+13:20 and what kind of land it be, whether it be fat or lean, and whether there are trees in it or not. Be of good courage, and take of the fruits of the land. But it was just about the time of the first grapes.
+13:21 They went up and explored the land from the wilderness of Zin to Rehob, where one goes to Hamath.
+13:22 They also went up toward the midday and came as far as Hebron; there were Ahiman, Sesai, and Thalmai, the children of Enak. But Hebron was built seven years before Zoan in Egypten.
+NOTE: Enak's children.
+13:23 And they came to the brook Escol, and cut off there a vine-branch with a cluster of grapes, and let two carry it on a pole, and also pomegranates and figs.
+NOTE: Means a grape; from this comes the grape-brook.
+13:24 The place is called brook Escol because of the grape that the children of Jsrael cut off there.
+13:25 And they turned back, when they had explored the land, after forty days,
+13:26 went and came to Mose and Aaron and to the whole congregation of the children of Jsrael in the wilderness of Paran, to Kades, and reported back to them and to the whole congregation how it stood, and let them see the fruits of the land.
+13:27 And they told them and said: We have come into the land to which you sent us, in which milk and honey flow, and this is its fruit.
+13:28 Except that strong people dwell in it, and the cities are very great and fortified; and we also saw Enak's children there.
+13:29 Thus the Amalekites dwell in the land toward midday; the Hittites and Jebusites and Amorites dwell on the mountains; but the Canaanites dwell by the sea and around the Jordan.
+13:30 But Caleb quieted the people toward Mose and said: Let us go up and take the land, for we can overpower it.
+13:31 But the men who had gone up with him said: We are not able to go up against the people, for they are too strong for us.
+13:32 And they made an evil report of the land that they had explored among the children of Jsrael, and said: The land through which we have gone to explore it devours its inhabitants, and all the people that we saw in it are people of great length.
+13:33 We also saw giants there, Enak's children, of the giants; and we were in our own eyes as the locusts, and so we were also in their eyes.

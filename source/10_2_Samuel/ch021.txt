@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 21
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 ES war auch eine Thewrung zu Dauids zeiten drey jar an einander / Vnd Dauid sucht das angesicht des HERRN. Vnd der HERR sprach / Vmb Sauls willen / vnd vmb des Bluthauses willen / das er die Gibeoniter getödtet hat.
+21:2 DA lies der König den Gibeonitern ruffen / vnd sprach zu jnen (Die Gibeoniter aber waren nicht von den kindern Jsrael / sondern vbrig von den Amoritern / Aber die kinder Jsrael hatten jnen geschworen / vnd Saul sucht sie zuschlahen in seinem eiuer / fur die kinder Jsrael vnd Juda)
+21:3 So sprach nu Dauid zu den Gibeonitern / Was sol ich euch thun? vnd wo mit sol ich sünen / das jr dem Erbteil des HERRN segenet. Jos. 9.
+21:4 DJe Gibeoniter sprachen zu jm / Es ist vns nicht vmb gold noch silber zu thun an Saul vnd seinem Hause / vnd ist vns nicht zu thun vmb jemand zu tödten in Jsrael. Er sprach / Was sprecht jr denn / das ich euch thun sol?
+21:5 Sie sprachen zum Könige / Den Man der vns verterbet vnd zu nicht gemacht sollen wir vertilgen / das jm nichts bleibe in allen grentzen Jsrael.
+21:6 Gebet vns sieben Menner aus seinem Hause / das wir sie auffhengen dem HERRN zu Gibea Sauls / des erweleten des HERRN. Der König sprach / Jch wil sie geben.
+21:7 ABer der König verschonet MephiBoseth des sons Jonathan / des sons Saul / vmb des Eides willen des HERRN / der zwisschen jnen war / nemlich zwisschen Dauid vnd Jonathan dem son Saul.
+21:8 Aber die zween söne Rizpa der tochter Aia / die sie Saul geborn hatte / Armoni / vnd MephiBoseth / Da zu die fünff söne Michal der tochter Saul / die sie dem Adriel geborn hatte / dem son Barsillai des Mahalothiters / nam der König
+21:9 vnd gab sie in die hand der Gibeoniter / Die hiengen sie auff dem berge fur dem HERRN. Also fielen diese sieben auff ein mal / vnd storben zur zeit der ersten Erndten wenn die Gerstenerndte angehet.
+XREF: Sup. 19.
+21:10 DA nam Rizpa die tochter Aia einen sack / vnd breitet jn auff den fels am anfang der Erndten / bis das wasser vom Himel vber sie troff / vnd lies des tags die vogel des Himels nicht auff jnen rugen / noch des nachts die Thier des feldes.
+21:11 VND es ward Dauid angesagt / was Rizpa die tochter Aia Sauls kebsweib gethan hatte.
+21:12 Vnd Dauid gieng hin vnd nam die gebeine Saul / vnd die gebeine Jonathan seins Sons / von den Bürgern zu Gabes in Gilead (die sie von der gassen Bethsan gestolen hatten / dahin sie die Philister gehenget hatten / zu der zeit / da die Philister Saul schlugen auff dem berge Gilboa)
+21:13 vnd bracht sie von dannen er auff / vnd samleten sie zuhauffen mit den gebeinen der gehengeten /
+21:14 Vnd begruben die gebeine Sauls vnd seines sons Jonathan im lande BenJamin / zu Zela im grabe seines vaters Kis / Vnd theten alles wie der König geboten hatte / Also ward Gott nach diesem Lande wider versünet.
+XREF: 1. Reg. 31.
+21:15 ES erhub sich aber wider ein krieg von den Philistern wider Jsrael / Vnd Dauid zoch hin ab vnd seine Knechte mit jm / vnd stritten wider die Philister / Vnd Dauid ward müde.
+NOTE: Dauid streitet wider die Philister.
+21:16 Vnd Jesbi zu Nob (welcher war der kinder Rapha einer / vnd das gewicht seines Spers war drey hundert gewicht ertz vnd hatte newe woffen) der gedacht Dauid zuschlagen.
+NOTE: Jesbi.
+21:17 Aber Abisai der son ZernJa halff jm / vnd schlug den Philister tod. Da schwuren jm die menner Dauid / vnd sprachen / Du solt nicht mehr mit vns ausziehen in den streit / das nicht das Liecht in Jsrael verlessche.
+NOTE: Abisai.
+21:18 DArnach erhub sich noch ein Krieg zu Nob mit den Philistern / Da schlug Sibechai der Husathiter den Saph / welcher auch der kinder Rapha einer war.
+NOTE: Sibechai.
+NOTE: Saph.
+NOTE: Vel Gob.
+21:19 VND es erhub sich noch ein Krieg zu Gob mit den Philistern / Da schlug Elhanan der son Jaere Orgim ein Bethlehemiter den Goliath den Gethiter / welcher hatte einen Spies / des stange war wie ein Weberbawm.
+NOTE: Goliath.
+21:20 VND es erhub sich noch ein Krieg zu Gath / Da war ein langer Man / der hatte sechs Finger an seinen henden / vnd sechs Zee an seinen füssen / das ist vier vnd zwenzig an der zal / vnd er war auch geboren von Rapha.
+NOTE: Langer man.
+21:21 Vnd da er Jsrael honsprach / schlug jn Jonathan der son Simea des bruders Dauid.
+NOTE: Jonathan.
+21:22 Diese vier waren geboren dem Rapha zu Gath / vnd fielen durch die hand Dauid vnd seiner Knechte.

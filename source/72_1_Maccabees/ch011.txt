@@ -1,0 +1,83 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 11
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VNd der König in Egypto bracht volck zusamen / so viel des sands am Meer ist / vnd viel Schiff / vnd vnterstund sich das reich Alexandri mit betrug an sich zu bringen / das er beide Königreich hette.
+11:2 Darumb zog er in Syrien mit diesem schein / als keme er wie ein Freund / Da that man jm alle Stedte auff / vnd zogen jm entgegen / vnd empfiengen jn herrlich / Wie denn Alexander befolhen hatte / die weil dieser sein Schweher war.
+11:3 ABer in welche Stad Ptolemeus kam / Da lies er einen hauffen Kriegsvolck darin zur besetzung.
+11:4 Vnd da er gen Asdod kam / zeigeten sie jm / wie Jonathas den Tempel Dagon / dazu die Stad verbrent vnd verwüstet hatte / vnd wie die todten Leichnam hin vnd her zerstrewet lagen / vnd Hügel auffgeworffen waren am wege / darunter man die Erschlagenen mit hauffen begraben hatte.
+11:5 Vnd sagten dem Könige / das Jonathas diesen schaden gethan hette / Damit sie jm einen vngnedigen König machten / Aber der König schweig still dazu.
+11:6 Vnd Jonathas zog auch dem König entgegen / gen Joppe / Da sprachen sie einander an / vnd blieben vber nacht da bey einander.
+11:7 Vnd Jonathas geleitet den König bis an das wasser / genant Eleutherus / Darnach zog er wider heim gen Jerusalem.
+11:8 VND der könig Ptolemeus nam die Stedte ein / bis gen Seleucia am meer / Vnd vnterstand sich Alexandrum zu vertreiben.
+11:9 Vnd schickt Boten zu Demetrio / das er zu jm komen solt / einen Bund mit jm zu machen / So wolt er jm seine Tochter geben / die Alexander hatte / vnd wolt jm helffen das er König würde /
+11:10 Vnd sprach / Es hette jn gerewen / das er Alexandro die Tochter gegeben hette /
+11:11 Vnd gab Alexandro schuld / er hette jm nach dem Leben vnd Königreich getracht.
+11:12 Er erzeiget auch seinen hass öffentlich / vnd wendet sich von Alexandro / vnd nam jm die Tochter / vnd gab sie Demetrio.
+11:13 Vnd da Ptolemeus gen Antiochia kam / setzet er beide Kron auff / des reichs Egypti / vnd des reichs Asie.
+11:14 ABer der könig Alexander war da zumal in Cilicia / denn etliche Stedte waren daselbst von jm abgefallen.
+11:15 Da er nu von Ptolemeo höret / zog er wider jn mit jm zu kriegen / Aber Ptolemeus war starck gerüst / vnd zog jm entgegen vnd veriaget jn.
+11:16 Vnd Alexander flohe in Arabien / das er da sicher were / Aber der könig Ptolemeus war seer mechtig /
+11:17 Darumb lies Zabdiel der Araber / seinem gast dem Alexander den Kopff abhawen / vnd schickt jn dem könige Ptolemeo.
+11:18 Vnd Ptolemeus starb am dritten tag hernach / Da worden die Krieger / so Ptolemeus in die Stedte gelegt hatte / auch vmbbracht vom Volck in stedten.
+11:19 Also nam Demetrius das Reich ein / im hundert vnd sieben vnd sechzigsten jar.
+11:20 ZV dieser zeit bracht Jonathas sein Volck im lande Juda zusamen / die Burg zu Jerusalem wider zu eröbern / vnd lies Bolwerck vnd Geschütz da fur auffrichten.
+11:21 Da zogen etliche Abtrünnige zum könige Demetrio / vnd verklagten den Jonathan / vnd sagten / das er die Burg belegert hette.
+11:22 Da erzürnet der König seer / vnd zog eilend gen Ptolemais / vnd schreib Jonathe / das er die Burg nicht belegern solt / Vnd solt eilend zu jm gen Ptolemais komen / Da wolt er mit jm von etlichen Sachen reden.
+11:23 DA aber Jonathe diese Botschafft kam / lies er nicht abe von der Belegerung / vnd welet etliche Eltesten in Jsrael vnd Priester / die mit jm ziehen solten / vnd macht sich auff vnd waget sein Leben.
+11:24 Vnd nam viel köstlicher Kleinot mit sich / von gold / silber vnd kleider / vnd zogen gen Ptolemais zum Könige / vnd fand gnade bey jm.
+11:25 Da jn nu die Abtrünnigen seines Volcks verklagten /
+11:26 hielt jn der König ehrlich / wie er zuuor gehalten war / vnd that jm grosse Ehre fur allen seinen Fürsten /
+11:27 Vnd bestetiget jn in seinem Hohenpriesterampt / vnd in allen andern ehren / die er bisher gehabt hatte / vnd hielt jn fur seinen furnemesten Freund.
+11:28 JOnathas bat auch den König / das er gantzem Judea / vnd den dreien Vogteien in Samaria vnd Galilea / den Schos erlassen wolt / vnd erbot sich / vmb diese Freiheit zugeben / drey hundert Centner golds.
+NOTE: Heisset talentum / vnd drey hundert talenta / machet hundert vnd achzig tausent kronen.
+11:29 Das williget der König / vnd gab Jonathe Brieue darüber / Die lauten also.
+11:30 DEr König Demetrius entbeut seinem Bruder Jonathe / vnd dem Jüdischen volck / seinen Grus.
+11:31 Wir senden euch eine abschrifft / des Brieffs / den wir an vnsern Vater den Lasthenen ewert halben geschrieben haben / das jr solchs wissen mögt.
+11:32 DEr könig Demetrius / entbeut Lastheni seinem Vater / seinen Grus.
+11:33 Wir gedencken vnsern Freunden vnd trewen Bundgenossen den Jüden guts zuthun / Von wegen jrer trewe vnd freundschafft gegen vns.
+11:34 Darumb so bestetigen wir / das die Priester zu Jerusalem / das gantz Judea vnd die drey Stedte / Lyda vnd Ramatha vnd jre zu gehör inne haben sollen.
+11:35 Wir erlassen jnen auch alles / das sie zuuor dem Könige haben jerlich geben müssen / Getreid / Obs / Zehend / Schos / Saltzzins / Cronsteur.
+11:36 Von diesen allen sollen sie forthin gefreiet sein / vnd solche Freiheit sol jnen fest vnd stet gehalten werden.
+11:37 Dieses Brieffs abschrifft sol man Jonathe geben / das mans auff den heiligen Berg stelle / als an einen ehrlichen vnd öffentlichen ort.
+11:38 DA nu der könig Demetrius sahe / das im gantzen Königreich frieden war / vnd sich niemand mehr wider jn setzt / Da lies er das Kriegsuolck von sich das im Königreich daheim ware / ein jeden wider in seine Stad. Aber das frembde Kriegsuolck / das er in den Jnseln hin vnd her angenomen hatte / behielt er bey sich / Darumb ward jm das einlendische Volck seer gram.
+11:39 DA aber Tryphon ein Heubtman / der etwa des Alexandri Freund gewesen war / sahe / das das Kriegsuolck einen hass wider den könig Demetrium gefasset hatte / zog er zu dem Araber Emalkuel / der den jungen Antiochum / den son Alexandri erzoge.
+11:40 Bey diesem hielt er an / das er jm den Knaben geben solt / so wolt er jn widerumb in seines vaters Reich einsetzen / Vnd sagt dem Araber / wie vnd warumb das Kriegsuolck den könig Demetrium hasseten / Vnd bleib also eine zeit lang bey dem Araber.
+11:41 MJtler zeit schreib Jonathas dem könig Demetrio / vnd bat jn / er wolt denen / so auff der Burg lagen / gebieten zuweichen / vnd jm die Burg zureumen vnd einzugeben / Denn sie thaten Jsrael viel schaden.
+11:42 Da schreib Demetrius dem Jonathe also / Nicht allein dieses so du begerest / sondern viel mehr ehre vnd gutes wil ich dir vnd deinem volck thun / so bald ich kan.
+11:43 Aber jtzt bin ich in grosser fahr / Darumb thu so wol an mir / vnd schicke mir hülffe / Denn alle mein Kriegsuolck ist von mir abgefallen / vnd setzet sich wider mich.
+11:44 Darumb schicket jm Jonathas drey tausent guter Krieger / die kamen gen Antiochia zum Könige / vnd der König ward jrer zukunfft seer erfrewet.
+11:45 NV richtet das Volck in der Stad eine Auffrhur an / bey hundert vnd zwenzig tausent Man / vnd wolten den König todschlahen.
+11:46 Aber der König flohe in seine Burg / Da nam das Volck die gassen ein / vnd wolten die Burg stürmen.
+11:47 Darumb foddert der König die Jüden / jn zu schützen. Da lieffen die Jüden alle dem Könige zu / vnd teileten sich in die gassen /
+11:48 vnd erschlugen den selbigen tag / hundert tausent Man / vnd zündten die Stad an / vnd plünderten sie / Also retten sie den König.
+11:49 DA nu das Volck in der Stad sahe / das die Jüden der stad mechtig waren worden / verzagten sie / vnd schrien zum Könige / vnd baten vmb frieden /
+11:50 das die Jüden auffhörten das Volck zu tödten / vnd die Stad nicht gantz wüste machten.
+11:51 Da ward frieden / vnd legten die Jüden jre Waffen von sich / vnd worden hoch geehret vom König / vnd gerhümet im gantzen Reich / Vnd zogen wider heim gen Jerusalem / vnd brachten gros Gut mit sich / das sie im Krieg gewonnen hatten.
+11:52 DA nu Demetrius wider sicher war / vnd das Reich mit rugen innen hatte /
+11:53 hielt er Jonathe der ding keines / die er jm verheissen hatte / vnd wendet sich gantz von jm / vnd war jm vndanckbar fur seine Wolthat / vnd erzeiget jm alle vntrewe.
+11:54 NJcht lang ernach kam Tryphon widerumb mit dem jungen Antiocho / Dieser Antiochus ward König / vnd setzet die Kron auff /
+11:55 Vnd kam zu jm alles Kriegs volck / welchs Demetrius geurlaubet hatte. Da sie nu mit Demetrio stritten / schlugen sie jn in die flucht / vnd verjagten jn.
+11:56 Vnd Tryphon nam die Elephanten / vnd gewan Antiochien.
+11:57 Vnd der jung Antiochus schreib Jonathe / vnd bestetiget jn in seinem Hohenprister ampt / vnd williget / Das er die vier Stedte besitzen vnd behalten solt / vnd des Königs Freund sein.
+11:58 Vnd sendet jm güldene Gefess / vnd erleubet jm gold zu Tisch zu brauchen / vnd Purpur vnd einen gülden Gürtel zu tragen.
+11:59 Vnd Simon den bruder Jonathe machet er zum Heubtman vbers land / von Tyro an bis an Egypten.
+11:60 DA Jonathas auszog vber den Euphraten / vnd in die Stedte vmb herkam / Da zog jm zu alles Kriegsvolck in Syria / jm zu helffen. Vnd da er fur Ascalon kam / giengen jm die Bürger entgegen / vnd empfiengen jn ehrlich / vnd ergaben sich.
+11:61 Darnach zog er fur Gaza / Aber die von Gaza wolten jn nicht einlassen / Darumb belagerte er die Stad / vnd verbrand die Vorstedte vmbher / vnd plündert sie.
+11:62 Da baten die von Gaza vmb frieden / vnd Jonathas macht einen frieden mit jnen / vnd nam etlich jre Kinder zu Geisel / vnd schicket sie gen Jerusalem / Er aber zog fort durchs Land bis gen Damasco.
+11:63 DA er aber höret / das des königs Demetrij Heubtleute mit einem grossen Heer in Kedes in Galilea komen waren / die Land einzunemen / die jm der König eingethan hatte /
+11:64 da zog er wider sie / Vnd lies seinen bruder Simon im Lande /
+11:65 Der zog fur Bethzura / vnd belagert es lange zeit / so hart / das sie nicht eraus fallen thursten.
+11:66 Darumb baten sie vmb frieden / vnd Simon machet Frieden mit jnen / vnd lies sie frey abziehen / vnd nam die Stad ein / vnd leget Kriegsuolck darein / in die Besetzung.
+11:67 ABer Jonathas zog mit seinem Heer an den see Genesara / vnd war morgens früe auff / vnd kam in das blachfeld Hazar /
+11:68 Da zogen die Heiden gegen jm im Blachfeld / vnd hatten einen Hauffen versteckt im Gebirge.
+11:69 Da nu Jonathas den andern Hauffen angreiff / fiel der versteckte hauff eraus aus dem Gebirge / vnd greiff auch an.
+11:70 Da flohe das gantze heer Jonathe / vnd bleib niemand / denn allein die Heubtleute / Matathia der son Absolomi / vnd Judas der son Calphi.
+11:71 Da zerreis Jonathas seine Kleider vnd strewet erden auff sein Heubt / vnd bettet /
+11:72 Vnd rennet die Feinde widerumb an / vnd schlug sie in die flucht.
+11:73 Da nu sein Volck / das zuuor geflohen war / solchs sahe / kereten sie widerumb / Jonathe zuhelffen / vnd jagten den Feinden nach / bis gen Kedes in jr Lager / vnd sie machten da auch ein Lager /
+11:74 Vnd sind diesen tag vmbkomen bey drey tausent Heiden. Darnach zog Jonathas wider gen Jerusalem.

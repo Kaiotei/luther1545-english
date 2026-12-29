@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 16
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 Jch befehl euch vnser Schwester Pheben / welche ist am dienste der Gemeine zu Kenchrea /
+16:2 Das jr sie auffnemet in dem HErrn / wie sichs zimet den Heiligen / Vnd thut jr beystand in allem Gescheffte / darinnen sie ewer bedarff / Denn sie hat auch vielen beystand gethan / auch mir selbs.
+16:3 GRüsset die Priscan vnd den Aquilan / meine gehülffen in Christo Jhesu /
+16:4 welche haben fur mein Leben jre helse dargegeben / Welchen nicht allein ich dancke / sondern alle Gemeine vnter den Heiden /
+16:5 Auch grüsset die Gemeine in jrem Hause. Grüsset Epenetum / meinen liebesten / welcher ist der Erstling vnter den aus Achaia in Christo.
+16:6 Grüsset Mariam / welche viel mühe vnd erbeit mit vns gehabt hat.
+16:7 Grüsset den Andronicum vnd den Junian meine gefreundte / vnd meine Mitgefangene / welche sind berümpte Apostel / vnd fur mir gewesen in Christo.
+16:8 Grüsset Amplian meinen lieben in dem HErrn.
+16:9 Grüsset Vrban vnsern Gehülffen in Christo / vnd Stachyn meinen lieben.
+16:10 Grüsset Apellen den bewerten in Christo. Grüsset die da sind von Aristobuli gesinde.
+16:11 Grüsset Herodionem meinen gefreundten. Grüsset die da sind von Narcissus gesinde / in dem HErrn.
+16:12 Grüsset die Tryphena / vnd die Tryphosa welche in dem HErrn geerbeitet haben. Grüsset die Persida meine liebe / welche in dem HErrn viel geerbeitet hat.
+16:13 Grüsset Ruffum den ausserweleten in dem HErrn / vnd seine vnd meine Mutter.
+16:14 Grüsset Asyncritum vnd Phlegonten / Herman / Patroban / Hermen / vnd die Brüder bey jnen.
+16:15 Grüsset Philologum vnd die Julian / Nereum vnd seine Schwester / vnd Olympan / vnd alle Heiligen bey jnen.
+16:16 Grüsset euch vnternander mit dem heiligen Kus. Es grüssen euch die gemeinen Christi.
+16:17 JCH ermane aber euch / lieben Brüder / Das jr auffsehet / auff die da Zurtrennung vnd Ergernis anrichten / neben der Lere / die jr gelernet habt / vnd weichet von denselbigen.
+NOTE: Das ist wider allerley Menschenlere gesagt.
+16:18 Denn solche dienen nicht dem HErrn Jhesu Christo / sondern jrem Bauche / Vnd durch süsse wort vnd prechtige Rede / verfüren sie die vnschüldigen Hertzen.
+16:19 Denn ewer gehorsam ist vnter jederman auskomen. Derhalben frewe ich mich vber euch. Jch wil aber / das jr weise seid auffs gute / aber einfeltig auffs böse.
+16:20 Aber der Gott des friedes zutrette den Satan vnter ewre Füsse in kürtzen. Die gnade vnsers HErrn Jhesu Christi sey mit euch.
+16:21 ES grüssen euch Timotheus mein gehülffe / vnd Lucius / vnd Jason / vnd Sosipater / meine gefreundten.
+16:22 Jch Tertius grüsse euch / der ich diesen Brieff geschrieben habe / in dem HErrn.
+16:23 Es grüsset euch Gaius / mein vnd der gantzen Gemeine wirt Es grüsset euch Erastus der stad Rendmeister / vnd Quartus der Bruder.
+16:24 Die Gnade vnsers HErrn Jhesu Christi sey mit euch allen / AMEN.
+16:25 DEm aber / der euch stercken kan / lauts meines Euangelij vnd predigt von Jhesu Christ / Durch welche das Geheimnis offenbaret ist / das von der Welt her verschwiegen gewesen ist /
+16:26 Nu aber offenbaret / auch kund gemacht durch der Propheten schrifft / aus befelh des ewigen Gottes / den gehorsam des glaubens auffzurichten / vnter allen Heiden /
+16:27 Demselbigen Gott / der alleine weise ist / sey Ehre / durch Jhesu Christ / in ewigkeit / AMEN. An die Römer. Gesand von Corintho / durch Pheben / die am Dienst war der gemeine zu Kenchrea.

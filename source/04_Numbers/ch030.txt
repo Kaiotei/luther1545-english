@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 30
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+30:1 Vnd Mose sagt den kindern Jsrael alles / was jm der HERR geboten hat.
+30:2 VND Mose redet mit den Fürsten der stemme der kinder Jsrael / vnd sprach / Das ists / das der HERR geboten hat.
+30:3 Wenn jemand dem HERRN ein Gelübde thut / oder einen Eid schweret / das er seine Seele verbindet / Der sol sein wort nicht schwechen / sondern alles thun / wie es zu seinem munde ist ausgegangen.
+XREF: Deut. 23.
+30:4 WEnn ein Weibsbilde dem HERRN ein Gelübde thut / vnd sich verbindet / weil sie in jrs Vaters hause vnd im Magdthum ist.
+30:5 Vnd jr gelübde vnd verbündnis das sie thut vber jre Seele / kompt fur jren Vater / vnd er schweigt da zu / So gilt alle jr gelübd vnd alle jre verbündnis / des sie sich vber jre Seele verbunden hat.
+NOTE: Das ist / Wenn sie sich verbünde zu fasten / oder sonst was zu thun mit jrem leibe Gott zu dienst / Das Seele hie heisse / so viel / als der lebendige leib wie die Schrifft allenthalben braucht.
+30:6 Wo aber jr Vater wehret des tags wenn ers höret / So gilt kein gelübd noch verbündnis / des sie sich vber jre Seele verbunden hat / Vnd der HERR wird jr gnedig sein / weil jr Vater jr gewehret hat.
+30:7 HAt sie aber einen Man / vnd hat ein gelübd auff jr / oder entferet jr aus jren lippen ein verbündnis vber jre Seele /
+30:8 vnd der Man hörets / vnd schweiget desselben tages stille / So gilt jr gelübd vnd verbündnis / des sie sich vber jre Seele verbunden hat.
+30:9 Wo aber jr Man wehret des tages wenn ers höret / So ist jr gelübd los das sie auff jr hat / vnd das verbündnis das jr aus jren lippen entfaren ist vber jre Seele / Vnd der HERR wird jr genedig sein.
+30:10 DAs gelübd einer Widwen vnd Verstossenen / alles wes sie sich verbindet vber jre Seele / das gilt auff jr.
+30:11 WEnn jemands Gesinde gelobd oder sich mit einem Eide verbindet vber seine Seele /
+30:12 Vnd der Hausherr hörets vnd schweiget dazu vnd wehrets nicht / So gilt alle dasselb gelübd vnd alles wes sie sich verbunden hat vber seine Seele.
+30:13 Machts aber der Hausherr des tags los / wenn ers höret / So gilts nichts was aus seinen lippen gegangen ist / das es gelobd oder sich verbunden hat vber seine Seele / denn der Hausherr hats los gemacht / Vnd der HERR wird jm gnedig sein.
+30:14 Vnd alle gelübd vnd eide zu verbinden den leib zu casteien / mag der Hausherr krefftigen oder schwechen / also /
+30:15 Wenn er da zu schweigt von einem tage zum andern / So bekrefftiget er alle sein gelübd vnd verbündnis / die es auff jm hat / darumb das er geschwigen hat des tages / da ers höret.
+30:16 Wird ers aber schwechen nach dem ers gehöret hat / So sol er die missethat tragen.
+30:17 DAs sind die Satzunge / die der HERR Mose geboten hat / zwisschen Man vnd Weib / zwisschen Vater vnd Tochter / weil sie noch eine Magd ist in jrs Vater hause.

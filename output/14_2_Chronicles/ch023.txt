@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 23
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 But in the seventh year Joiada took courage, and took the chiefs over hundreds, namely Asarja the son of Jeroham, Jsmael the son of Johanan, Asarja the son of Obed, Maeseja the son of Adaja, and Elisaphat the son of Sichri, with him into the covenant.
+NOTE: Joiada.
+23:2 They went around in Juda and brought together the Levites out of all the cities of Juda, and the chief fathers among Jsrael, that they should come to Jerusalem.
+23:3 And the whole congregation made a covenant in the house of God with the king. And he said to them: See, the king's son shall be king, as the LORD has spoken concerning the children of Dauid.
+23:4 So now you shall do thus. The third part of you who come on duty on the Sabbath shall be among the priests and Levites, the gatekeepers at the thresholds,
+XREF: 4. Reg. 11.
+23:5 and the third part at the house of the king, and the third part at the Foundation Gate; but all the people shall be in the court at the house of the LORD.
+23:6 And let no one go into the house of the LORD except the priests and Levites who serve; they shall go in, for they are holy; and let all the people keep the watch of the LORD.
+23:7 And the Levites shall place themselves all around the king, each one with his weapon in his hand; and whoever goes into the house, let him be put to death. And they shall be with the king when he goes out and in.
+23:8 And the Levites and all Juda did as the priest Joiada had commanded, and each one took his people who came on duty on the Sabbath with those who went off on the Sabbath; for Joiada the priest did not let the two heaps go from each other.
+23:9 And Joiada the priest gave the chiefs over hundreds spears and shields and arms of King Dauid, which were in the house of God.
+23:10 And he set all the people, each one with his weapon in his hand, from the right corner of the house to the left corner, toward the altar and toward the house, around the king.
+23:11 And they brought forth the king's son, and set the crown on him, and the Testimony, and made him king. And Joiada together with his sons anointed him, and they said: Good fortune to the king!
+NOTE: It is fine that both the crown and the book are given to the king, so that he should be not alone mighty but also wise, or (as one may say) know God's word and right. So now one makes kings with a sword and a book, etc.
+23:12 But when Athalja heard the cry of the people running together and praising the king, she went to the people in the house of the LORD.
+23:13 And she looked, and see, the king stood in his place at the entrance, and the chiefs and trumpets around the king, and all the country-folk were joyful and blew trumpets, and the singers with all kinds of stringed instruments, skilled to praise. Then she tore her clothes and said: Uproar, uproar!
+23:14 But Joiada the priest went out with the chiefs over hundreds who were over the army, and said to them: Lead her out of the house across the court, and whoever follows her, let one kill him with the sword. For the priest had commanded that one should not kill her in the house of the LORD.
+23:15 And they laid hands on her, and when she came to the entrance of the Horse Gate at the house of the king, they killed her there.
+23:16 And Joiada made a covenant between himself and all the people and the king, that they should be the LORD's people.
+23:17 Then all the people went into the house of Baal and broke it down, and they broke his altars and images, and slew Mathan the priest of Baal before the altars.
+NOTE: House of Baal.
+23:18 And Joiada appointed the offices in the house of the LORD among the priests and the Levites, whom Dauid had ordained for the house of the LORD, to make burnt offerings to the LORD, as it stands written in the law of Mose, with joy and songs composed by Dauid.
+23:19 And he set gatekeepers in the gates at the house of the LORD, that nothing unclean in any thing might come in.
+23:20 And he took the chiefs over hundreds, and the mighty and lords among the people, and all the country-folk, and led the king down from the house of the LORD; and they brought him through the High Gate at the house of the king, and had the king sit on the royal throne.
+23:21 And all the country-folk were joyful, and the city was quiet. But Athalja was slain with the sword.

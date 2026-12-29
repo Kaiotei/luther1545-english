@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 49
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+49:1 A Psalm of the children of Koarah, to sing before.
+49:2 Hear, all peoples; pay attention, all who live in this time,
+49:3 both common man and lords, both rich and poor together.
+49:4 My mouth shall speak of wisdom, and my heart tell of understanding.
+49:5 We will hear a good saying, and play a fine poem on the harp.
+49:6 Why should I fear in evil days, when the misdeed of those who tread me under surrounds me?
+49:7 They trust in their goods, and are defiant in their great riches.
+49:8 Yet a brother can redeem no one, nor reconcile anyone to God.
+49:9 For it costs too much to redeem their soul, so that he must let it stand forever,
+49:10 even if he lives long and does not see the pit.
+NOTE: He has good courage, never thinks of death.
+49:11 For one will see that such wise ones yet die, just as well as the fools and simpletons perish, and must leave their goods to others.
+49:12 This is their heart: that their houses would last always, their dwellings remain on and on, and they have great honor on earth.
+NOTE: That is, their family, children, household, etc.
+49:13 Yet they cannot remain in such dignity, but must go from it like a beast.
+NOTE: That is, goods and honor.
+49:14 This their doing is nothing but folly; yet those who come after them praise it with their mouth. Sela.
+49:15 They lie in hell like sheep; death gnaws them; but the pious will very soon rule over them, and their defiance must pass away; in hell they must remain.
+49:16 But God will redeem my soul from the power of hell; for he has accepted me. Sela.
+49:17 Do not let it confuse you if someone becomes rich, if the glory of his house becomes great.
+49:18 For he will take nothing with him in his dying, and his glory will not go down after him.
+49:19 But he comforts himself with this good life, and praises it when someone strives after good days.
+NOTE: That is, he holds to this: that one have enough here and make a show.
+49:20 So they go after their fathers, and never see the light again.
+49:21 In short, when a human is in dignity and has no understanding, he goes off like a beast.

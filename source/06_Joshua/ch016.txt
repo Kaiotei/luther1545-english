@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 16
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 VND das Los fiel den kindern Joseph vom Jordan gegen Jeriho / bis zum wasser bey Jeriho vom auffgang werts / vnd die wüsten die er auffgehet von Jeriho durch das gebirge BethEl
+16:2 vnd kompt von BethEl eraus gen Lus / vnd gehet durch die grentze ArchiAtharoth /
+16:3 Vnd zeucht sich ernider gegen abend werts zu der grentze Japhleti / bis an die grentze des nidern BethHoron / vnd bis gen Gaser / vnd das ende ist am meer /
+16:4 Das haben zum Erbteil genomen die kinder Joseph / Manasse vnd Ephraim.
+16:5 DJE grentze der kinder Ephraim vnter jren Geschlechten jres Erbteils von auffgang werts / war AtarothAdar bis gen öbern BethHoron /
+16:6 vnd gehet aus gegen abend bey Michmethath / die gegen mitternacht ligt / daselbs lenckt sie sich erumb gegen dem auffgang der stad ThaenathSilo / vnd gehet dadurch vom auffgang werts gen Janoha.
+16:7 Vnd kompt erab von Janoha gen Ataroth vnd Naaratha / vnd stösset an Jeriho / vnd gehet aus am Jordan.
+16:8 Von Thapuah gehet sie gegen abend werts gen NahalKana / vnd jr ende ist am Meer. DAS ist das Erbteil des Stams der kinder Ephraim vnter jren Geschlechten.
+16:9 Vnd alle Grenzstedte / sampt jren dörffern der kinder Ephraim / waren gemenget vnter dem Erbteil der kinder Manasse.
+16:10 Vnd sie vertrieben die Cananiter nicht / die zu Gaser woneten / Also blieben die Cananiter vnter Ephraim / bis auff diesen tag / vnd wurden zinsbar.
+NOTE: Cananiter.

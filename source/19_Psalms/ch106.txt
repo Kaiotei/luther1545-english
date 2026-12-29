@@ -1,0 +1,68 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 106
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+106:1 Halelu ia. Dancket dem HERRN / Denn er ist freundlich / Vnd seine Güte weret ewiglich.
+106:2 Wer kan die grossen Thatten des HERRN ausreden? Vnd alle seine löbliche Werck preisen?
+106:3 Wol denen / die das Gebot halten / Vnd thun jmerdar recht.
+106:4 HERR gedenck mein / nach der gnaden / die du deinem Volck verheissen hast / Beweise vns deine Hülffe.
+106:5 Das wir sehen mügen die Wolfart deiner Aussweleten / vnd vns frewen / das deinem Volck wolgehet / Vnd vns rhümen mit deinem Erbteil.
+106:6 WJr haben gesündiget sampt vnsern Vetern / Wir haben mishandelt / vnd sind Gottlos gewesen.
+106:7 Vnser Veter in Egypten wolten deine Wunder nicht verstehen / Sie gedachten nicht an deine grosse Güte vnd waren vngehorsam am Meer / nemlich am Schilffmer.
+106:8 ER halff jnen aber / vmb seines Namens willen / Das er seine Macht beweisete.
+106:9 Vnd er schalt das Schilffmeer / da wards trocken / Vnd füret sie durch die Tieffen / wie in einer Wüsten.
+XREF: Exod. 14.
+106:10 Vnd halff jnen von der Hand des der sie hasset / Vnd erlöset sie / von der hand des Feindes.
+106:11 Vnd die Wasser erseufften jre Widersacher / Das nicht einer vberbleib.
+106:12 DA gleubten sie an seine wort / Vnd sungen sein Lob.
+XREF: Exod. 15.
+106:13 ABer sie vergassen bald seiner Werck / Sie warteten nicht seines Rats.
+106:14 Vnd sie würden lüstern in der Wüsten / Vnd versuchten Gott in der Einöde.
+106:15 ER aber gab jnen jre bitte / vnd sandte jnen gnug / Bis jnen da fur ekelt.
+XREF: Num. 11.
+106:16 VND sie empöreten sich wider Mosen im Lager / Wider Aaron den heiligen des HERRN.
+XREF: Num. 16.
+106:17 Die Erde that sich auff / vnd verschlang Dathan / Vnd decket zu die rotte Abiram.
+106:18 Vnd fewr ward vnter jre Rotte angezündet / Die flamme verbrand die Gottlosen.
+106:19 SJe machten ein Kalb in Horeb / Vnd beteten an das gegossen Bilde.
+XREF: Exod. 32.
+106:20 Vnd verwandelten jre Ehre / Jn ein gleichnis eines Ochsen der gras isset.
+NOTE: Das ist / Gott. Rom. 1.
+XREF: Das ist Gott. Rom. 1.
+106:21 Sie vergassen Gottes jres Heilands / Der so grosse ding in Egypten gethan hatte.
+106:22 Wunder im lande Ham / Vnd schreckliche werck am Schilffmeer.
+106:23 Vnd er sprach / Er wolt sie vertilgen / Wo nicht Mose sein Ausserweleter den Riss auffgehalten hette / seinen grim abzuwenden / Auff das er sie nicht gar verterbete.
+XREF: Exo. 32.; Exo. 34.
+106:24 Vnd sie verachteten das liebe Land / Sie gleubten seinem wort nicht.
+XREF: Num. 14.
+106:25 Vnd murreten in jren Hütten / Sie gehorchten der stimme des HERRN nicht.
+106:26 Vnd er hub auff seine Hand wider sie / das er sie niderschlüge in der Wüsten.
+106:27 Vnd würffe jren Samen vnter die Heiden / Vnd strewet sie in die Lender.
+106:28 VND sie hiengen sich an den Baal Peor / Vnd assen von den Opffern der todten Götzen.
+XREF: Num. 25.
+106:29 Vnd erzürneten jn mit jrem thun / Da reis auch die Plage vnter sie.
+106:30 Da trat zu Pinehas / vnd schlichtet die sache / Da ward der Plage gestewret.
+106:31 Vnd ward jm gerechnet zur Gerechtigkeit / Fur vnd fur ewiglich.
+106:32 VND sie erzürneten jn am Hadderwasser / Vnd sie zuplagten den Mose vbel.
+XREF: Exo. 17.; Num. 20.
+106:33 Denn sie betrübten jm sein hertz / Das jm etliche wort entfuren.
+106:34 AVch vertilgeten sie die Völcker nicht / Wie sie doch der HERR geheissen hatte.
+XREF: Deut. 7.; Deut. 12.
+106:35 Sondern sie mengeten sich vnter die Heiden / Vnd lerneten der selben werck.
+106:36 Vnd dineten jren Götzen / Die gerieten jnen zum ergernis.
+106:37 Vnd sie opfferten jre Söne / Vnd jre Töchter den Teufeln.
+106:38 Vnd vergossen vnschuldig blut / das blut jrer Söne vnd jrer Töchter / die sie opfferten den Götzen Canaan / Das das Land mit Blutschulden pefleckt ward.
+106:39 Vnd verunreinigeten sich mit jren wercken / Vnd hureten mit jrem thun.
+106:40 DA ergrimmet der zorn des HERRN / vber sein Volck / Vnd gewan einen grewel an seinem Erbe.
+106:41 Vnd gab sie in die hand der Heiden / Das vber sie herrscheten / die jnen gram waren.
+106:42 Vnd jre Feinde engsten sie / Vnd wurden gedemütiget vnter jre hende.
+106:43 ER errettet sie offtmals / Aber sie erzürneten jn mit jrem fürnemen / Vnd wurden wenig vmb jrer missethat willen.
+106:44 VND er sahe jre not an / Da er jre Klage höret.
+106:45 Vnd gedacht an seinen Bund mit jnen gemacht / Vnd rewete jn nach seiner grossen Güte.
+106:46 Vnd lies sie zur Barmhertzigkeit komen / Fur allen die sie gefangen hatten.
+106:47 HJlff vns HERR vnser Got / vnd bringe vns zusamen aus den Heiden / Das wir dancken deinem heiligen Namen / vnd rhümen dein Lob.
+106:48 GElobet sey der HERR der Gott Jsrael / von ewigkeit in ewigkeit / Vnd alles Volck spreche / Amen / Halelu ia.

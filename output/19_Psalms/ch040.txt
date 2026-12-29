@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 40
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+40:1 A Psalm of Dauid, to sing before.
+40:2 I waited for the LORD, and he inclined himself to me and heard my crying,
+40:3 and drew me out of the gruesome pit and out of the mud, and set my feet on a rock, so that I can tread surely,
+40:4 and has put a new song in my mouth, to praise our God. Many will see it and fear the LORD and hope in him.
+40:5 Well for him who sets his hope on the LORD, and does not turn to the haughty and those who go about with lies.
+40:6 LORD my God, great are your wonders and your thoughts, which you show toward us; nothing is like you. I will proclaim them and tell of them, though they are not to be counted.
+40:7 Offering and food offering do not please you; but you have opened my ears; you want neither burnt offering nor sin offering.
+XREF: Ebre. 10.
+40:8 Then I said: See, I come; in the book it is written of me.
+40:9 Your will, my God, I do gladly, and your Law I have in my heart.
+40:10 I will preach righteousness in the great congregation; see, I will not let my mouth be stopped, LORD, you know that.
+40:11 Your righteousness I do not hide in my heart; of your truth and of your salvation I speak; I do not conceal your goodness and faithfulness before the great congregation.
+40:12 But you, LORD, would not turn your mercy from me; let your goodness and faithfulness guard me always.
+40:13 For suffering without number has surrounded me; my sins have seized me, so that I cannot see; they are more than the hairs on my head, and my heart has forsaken me.
+NOTE: So that my sight passes away for great pain.
+40:14 Let it please you, LORD, to rescue me; hurry, LORD, to help me.
+40:15 They must be ashamed and come to shame, who stand after my soul to destroy it; they must fall back and come to shame, who begrudge me good.
+40:16 They must be terrified in their shame, who cry over me: There, there.
+40:17 All who ask after you must rejoice and be joyful, and those who love your salvation must say always: The LORD be highly praised.
+40:18 For I am poor and miserable; but the LORD cares for me. You are my helper and rescuer; my God, do not delay.

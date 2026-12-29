@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 3
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 And we turned and went up the way to Basan. And Og, the king of Basan, went out against us with all his people to fight at Edrei.
+3:2 But the LORD said to me: Do not fear him; for I have given him and all his people with his land into your hands, and you shall do with him as you have done with Sihon, the king of the Amorites, who sat at Hesbon.
+3:3 So the LORD our God also gave the king Og of Basan into our hands with all his people, so that we struck him until nothing remained to him.
+XREF: Num. 21.; Deut. 29.; Deut. 20.
+3:4 Then at that time we won all his cities, and there was no city that we did not take from him: sixty cities, the whole region Argob in the kingdom of Og of Basan.
+3:5 All these cities were fortified with high walls, gates, and bars, besides very many other market towns without walls.
+3:6 And we banned them, just as we did with Sihon, the king at Hesbon. All cities we banned, with men, women, and children alike.
+3:7 But all the livestock and plunder of the city we plundered for ourselves.
+XREF: Deut. 20.
+3:8 So at that time we took the land out of the hand of the two kings of the Amorites, beyond the Jordan, from the brook at Arnon on to the mountain Hermon,
+3:9 which the Zidonites call Sirion, but the Amorites call it Senir:
+3:10 all cities on the plain, and the whole Gilead, and the whole Basan, as far as Salcha and Edrei, the cities of the kingdom of Og of Basan.
+3:11 For the king Og of Basan alone was still remaining of the giants. See, his iron bed is here at Rabbath of the children of Ammon, nine ells long and four ells broad, according to a man's elbow.
+3:12 Such land we took at that same time, from Aroer on, which lies at the brook at Arnon. And I gave half the mountains Gilead with its cities to the Reubenites and Gadites.
+3:13 But the rest of Gilead and the whole Basan of the kingdom of Og I gave to the half tribe of Manasse, the whole region Argob, to all Basan; that is called the giants' land.
+3:14 Jair, the son of Manasse, took the whole region Argob, as far as the border of Gessuri and Maachathi, and called Basan after his name Hauoth Jair, until this present day.
+NOTE: Hauoth Jair.
+3:15 But to Machir I gave Gilead.
+3:16 And to the Reubenites and Gadites I gave a part of Gilead, as far as the brook at Arnon, the middle of the brook being the border, and as far as the brook Jabok, which is the border of the children of Ammon;
+3:17 in addition the plain, and the Jordan (which is the border), from Cinereth on to the sea of the plain, namely the Salt Sea, below the mountain Pisga toward the morning.
+XREF: Josu. 12.; Num. 32.; Deut. 29.
+3:18 And I commanded you at that same time and said: The LORD your God has given you this land to take. So now move armed before your brothers, the children of Jsrael, whoever is fit for battle.
+3:19 Only your wives and children and livestock (for I know that you have much livestock) let remain in your cities that I have given you,
+3:20 until the LORD brings your brothers also to rest, as you, that they also take the land that the LORD your God will give them beyond the Jordan. Then you shall turn back to your possession that I have given you.
+XREF: Num. 32.
+3:21 And I commanded Josua at that same time and said: Your eyes have seen all that the LORD your God has done to these two kings. So the LORD will also do to all kingdoms to which you move.
+3:22 Do not fear them; for the LORD your God fights for you.
+XREF: Num. 27.
+3:23 And I prayed to the LORD at that same time and said:
+NOTE: Mose does not come into the promised land.
+3:24 LORD LORD, you have begun to show your servant your glory and your strong hand. For where is a God in heaven and earth who could do the like of your works and your might?
+3:25 Let me go and see the good land beyond the Jordan, these good mountains and the Libanon.
+3:26 But the LORD was angered at me for your sake and did not hear me, but said to me: Let it be enough; speak to me no more of it.
+3:27 Climb up onto the height of the mountain Pisga, and lift up your eyes toward the evening, and toward midnight, and toward midday, and toward the morning, and see it with your eyes; for you will not go over this Jordan.
+3:28 And command Josua that he be of good courage and undaunted; for he shall move over the Jordan before the people, and shall divide to them the land that you will see.
+3:29 So we remained in the valley opposite the house of Peor.
+NOTE: Churches or temples.
+XREF: Num. 27.; Deut. 34.; Deut. 1.; Deut. 4.; Deut. 31.

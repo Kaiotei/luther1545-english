@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 20
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 A Psalm of Dauid, to sing before.
+20:2 May the LORD hear you in distress; may the name of the God of Jacob protect you.
+20:3 May he send you help from the sanctuary, and strengthen you out of Zion.
+20:4 May he remember all your food offerings, and may your burnt offering be fat. Sela.
+20:5 May he give you what your heart desires, and fulfill all your plans.
+20:6 We boast that you help us, and in the name of our God we raise banners. May the LORD grant you all your requests.
+20:7 Now I notice that the LORD helps his Anointed, and hears him in his holy heaven; his right hand helps mightily.
+NOTE: That is, God must help and counsel; our plans and doing are otherwise of no use.
+20:8 Those others rely on chariots and horses; but we think of the name of the LORD our God.
+20:9 They are thrown down and have fallen; but we stand upright.
+20:10 Help, LORD; may the King hear us when we call.

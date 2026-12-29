@@ -1,0 +1,78 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 1
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 And the LORD spoke with Mose in the wilderness of Sinai, in the hut of the foundation, on the first day of the second month, in the second year after they had gone out of Egypt-land, and said:
+1:2 Take the sum of the whole congregation of the children of Jsrael, according to their families and their fathers' houses and names, all that is male, from head to head,
+NOTE: Sum of the children of Jsrael.
+1:3 from twenty years on and over, whatever is fit to go into the army in Jsrael. And you shall count them according to their armies, you and Aaron.
+1:4 And you shall take to yourselves from each tribe one captain over his father's house.
+1:5 But these are the names of the captains who shall stand beside you. Of Ruben let it be Elizur the son of Zedeur.
+NOTE: Names of the twelve princes of Jsrael.
+1:6 Of Simeon let it be Selumiel the son of ZuriSadai.
+1:7 Of Juda let it be Nahesson the son of Amminadab.
+1:8 Of Jsaschar let it be Nethaneel the son of Zuar.
+1:9 Of Sebulon let it be Eliab the son of Helon.
+1:10 Of the children of Joseph: of Ehpraim let it be Elisama the son of Amihud; of Manasse let it be Gamliel the son of PedaZur.
+1:11 Of BenJamin let it be Abidan the son of Gideoni.
+1:12 Of Dan let it be Ahieser the son of AmmiSadai.
+1:13 Of Asser let it be Pagiel the son of Ochran.
+1:14 Of Gad let it be Eliasaph the son of Deguel.
+1:15 Of Naphthali let it be Ahira the son of Enan.
+1:16 These are the most eminent of the congregation, the captains among the tribes of their fathers, who were heads and princes in Jsrael.
+1:17 And Mose and Aaron took them to themselves, as they are called there by name,
+1:18 and also gathered the whole congregation on the first day of the second month, and reckoned them according to their birth, according to their families and fathers' houses and names, from twenty years on and over, and head by head,
+1:19 as the LORD had commanded Mose, and counted them in the wilderness of Sinai.
+1:20 Of the children of Ruben, the first son of Jsrael, according to their birth, families, their fathers' houses and names, and head by head, all that was male, from twenty years and over, and was fit to go into the army,
+NOTE: Tribe of Ruben.
+1:21 there were counted to the tribe of Ruben forty-six thousand and five hundred.
+1:22 Of the children of Simeon, according to their birth, families, their fathers' houses, number and names, from head to head, all that was male, from twenty years and over, and was fit to go into the army,
+NOTE: Simeon.
+1:23 there were counted to the tribe of Simeon fifty-nine thousand and three hundred.
+1:24 Of the children of Gad, according to their birth, families, their fathers' houses and names, from twenty years and over, whatever was fit to go into the army,
+NOTE: Gad.
+1:25 there were counted to the tribe of Gad forty-five thousand, six hundred and fifty.
+1:26 Of the children of Juda, according to their birth, families, their fathers' houses and names, from twenty years and over, whatever was fit to go into the army,
+NOTE: Juda.
+1:27 there were counted to the tribe of Juda seventy-four thousand and six hundred.
+1:28 Of the children of Jsaschar, according to their birth, families, their fathers' houses and names, from twenty years and over, whatever was fit to go into the army,
+NOTE: Jsaschar.
+1:29 there were counted to the tribe of Jsaschar fifty-four thousand and four hundred.
+1:30 Of the children of Sebulon, according to their birth, families, their fathers' houses and names, from twenty years and over, whatever was fit to go into the army,
+NOTE: Sebulon.
+1:31 there were counted to the tribe of Sebulon fifty-seven thousand and four hundred.
+1:32 Of the children of Joseph, of Ephraim, according to their birth, families, their fathers' houses and names, from twenty years and over, whatever was fit to go into the army,
+NOTE: Ephraim.
+1:33 there were counted to the tribe of Ephraim forty thousand and five hundred.
+1:34 Of the children of Manasse, according to their birth, families, their fathers' houses and names, from twenty years and over, whatever was fit to go into the army,
+NOTE: Manasse.
+1:35 there were counted to the tribe of Manasse thirty-two thousand and two hundred.
+1:36 Of the children of BenJamin, according to their birth, families, their fathers' houses and names, from twenty years and over, whatever was fit to go into the army,
+NOTE: BenJamin.
+1:37 there were counted to the tribe of BenJamin thirty-five thousand and four hundred.
+1:38 Of the children of Dan, according to their birth, families, their fathers' houses and names, from twenty years and over, whatever was fit to go into the army,
+NOTE: Dan.
+1:39 there were counted to the tribe of Dan sixty-two thousand and seven hundred.
+1:40 Of the children of Asser, according to their birth, families, their fathers' houses and names, from twenty years and over, whatever was fit to go into the army,
+NOTE: Asser.
+1:41 there were counted to the tribe of Asser forty-one thousand and five hundred.
+1:42 Of the children of Naphthali, according to their birth, families, their fathers' houses and names, from twenty years and over, whatever was fit to go into the army,
+NOTE: Naphthali.
+1:43 there were counted to the tribe of Naphthali fifty-three thousand and four hundred.
+1:44 These are those whom Mose and Aaron counted, together with the twelve princes of Jsrael, of whom each one was over a house of their fathers.
+1:45 And the sum of the children of Jsrael according to their fathers' houses, from twenty years and over, whatever was fit to go into the army in Jsrael,
+1:46 that was six times a hundred thousand and three thousand, five hundred and fifty.
+1:47 But the Levites, according to their fathers' tribe, were not counted among them.
+XREF: Exod. 12.
+1:48 And the LORD spoke with Mose and said:
+1:49 The tribe of Leui you shall not count, nor take their sum among the children of Jsrael,
+NOTE: Tribe of Leui.
+1:50 but you shall appoint them to the dwelling of the Witness, and to all the vessels and all that belongs to it. And they shall carry the dwelling and all the vessels, and shall tend it, and camp round about the dwelling.
+1:51 And when one is to travel, the Levites shall take down the dwelling; but when the army is to camp, they shall pitch the dwelling. And if a stranger comes near to it, he shall die.
+1:52 The children of Jsrael shall camp each one in his camp and by the banner of his troop.
+1:53 But the Levites shall camp round about the dwelling of the Witness, so that no wrath come over the congregation of the children of Jsrael. Therefore the Levites shall keep the watch at the dwelling of the Witness.
+1:54 And the children of Jsrael did all as the LORD had commanded Mose.

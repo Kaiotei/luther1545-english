@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 10
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 And the sons of Aaron, Nadab and Abihu, each took his bowl and put fire in it, and laid incense on it, and brought the strange fire before the LORD, which he had not commanded them.
+10:2 Then a fire went out from the LORD and consumed them, so that they died before the LORD.
+10:3 Then Mose said to Aaron, This is what the LORD has said: I will be sanctified in those who come near to me, and before all the people I will become glorious. And Aaron kept silent.
+XREF: Leui. 16.; Num. 16.
+10:4 But Mose called Misael and Elzaphan, the sons of Vsiel, Aaron's uncle, and said to them, Step here and carry your brothers out from the sanctuary, outside the camp.
+10:5 And they stepped near and carried them out in their linen robes outside the camp, as Mose had said.
+10:6 Then Mose said to Aaron and his sons Eleazar and Jthamar, You shall not bare your heads nor tear your garments, so that you do not die and the wrath come over the whole congregation. Let your brothers of the whole house of Jsrael weep over this burning that the LORD has done.
+10:7 But you shall not go out from the door of the hut of the foundation, or you might die; for the anointing oil of the LORD is on you. And they did as Mose said.
+10:8 But the LORD spoke with Aaron and said,
+10:9 You, and your sons with you, shall drink no wine nor strong drink when you go into the hut of the foundation, so that you do not die. That be an eternal right for all your descendants,
+10:10 so that you can distinguish what is holy and unholy, what is unclean and clean,
+10:11 and that you teach the children of Jsrael all the rights that the LORD has spoken to you through Mose.
+XREF: Eze. 44.; 1. Tim. 3.; Tit. 1.
+10:12 And Mose spoke with Aaron and with his remaining sons, Eleazar and Jthamar: Take what is left over of the food offering from the offerings of the LORD, and eat it unleavened beside the altar, for it is the most holy.
+10:13 But you shall eat it at a holy place, for that is your right and your sons' right from the offerings of the LORD; for so it is commanded me.
+10:14 But the wave-breast and the heave-shoulder you and your sons and your daughters with you shall eat at a clean place. For such right is given to you and your children from the thank offerings of the children of Jsrael.
+10:15 For the heave-shoulder and the wave-breast are brought with the offerings of the fat, that they be waved as a wave before the LORD. Therefore it is yours and your children's as an eternal right, as the LORD has commanded.
+10:16 And Mose looked for the goat of the sin offering and found it burned. And he became angry at Eleazar and Jthamar, Aaron's sons who were still remaining, and said,
+10:17 Why have you not eaten the sin offering at a holy place, since it is the most holy? And he has given it to you that you should carry the misdeed of the congregation, that you reconcile them before the LORD.
+10:18 See, its blood has not come into the Holy; you should have eaten it in the Holy, as is commanded me.
+NOTE: Because its blood was not brought into the Holy, it should not have been burned but eaten. But whatever blood was brought in, that one must not eat, but burn all of it. Above 4 and 6, etc. Below 16.
+10:19 But Aaron said to Mose, See, today they have offered their sin offering and their burnt offering before the LORD, and it has gone with me as you see; and should I eat of the sin offering today, should that please the LORD?
+10:20 When Moses heard that, he let it please him.

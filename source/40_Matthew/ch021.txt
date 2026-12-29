@@ -1,0 +1,66 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 21
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 DA sie nu nahe bey Jerusalem kamen gen Bethphage / an den Oleberg / Sandte Jhesus seine Jünger zween /
+21:2 vnd sprach zu jnen / Gehet hin in den Flecken / der fur euch ligt / Vnd balde werdet jr eine Eselin finden angebunden / vnd ein Füllen bey jr / Löset sie auff / vnd füret sie zu mir.
+21:3 Vnd so euch jemand etwas wird sagen / so sprechet / Der HErr bedarff jr / so bald wird er sie euch lassen.
+21:4 Das geschach aber alles / Auff das erfüllet würde / das gesagt ist durch den Propheten / der da spricht /
+21:5 Saget der tochter Zion / Sihe / Dein König kompt zu dir Senfftmütig / vnd reit auff einem Esel / vnd auff einem Füllen der lastbaren Eselin.
+XREF: Mar. 11; Luc. 19; Joh. 12; Zach. 9.
+21:6 DJe Jünger giengen hin / vnd theten wie jnen Jhesus befolhen hatte /
+21:7 vnd brachten die Eselin vnd das Füllen / Vnd legten jre Kleider drauff / vnd satzten jn drauff.
+21:8 Aber viel Volcks breitet die Kleider auff den weg. Die andern hieben Zweige von den Bewmen / vnd streweten sie auff den weg.
+21:9 Das Volck aber das vorgieng vnd nachfolget / schrey vnd sprach / Hosianna dem Son Dauid / Gelobet sey der da kompt in dem Namen des HERRN / Hosianna in der höh.
+NOTE: Hosianna heisset auf Deudsch / Ah hilff / oder / Ah gib glück vnd heil.
+XREF: Psal. 118.
+21:10 VNd als er zu Jerusalem einzoch / erreget sich die gantze Stad / vnd sprach / Wer ist der?
+21:11 Das volck aber sprach / Das ist der Jhesus der Prophet von Nazareth aus Galilea.
+XREF: Mar. 11; Luc. 19.
+21:12 VND Jhesus gieng zum tempel Gottes hin ein / vnd treib eraus alle Verkeuffer vnd Keuffer im Tempel. Vnd sties vmb der Wechsler tische / vnd die stüele der Taubenkremer.
+21:13 Vnd sprach zu jnen / Es stehet geschrieben / Mein Haus sol ein Bethaus heissen / Jr aber habt eine Mördergruben draus gemacht.
+21:14 Vnd es giengen zu jm Blinden vnd Lamen im Tempel / vnd er heilete sie.
+21:15 Da aber die Hohenpriester vnd Schrifftgelerten sahen die Wunder / die er thet / vnd die Kinder im Tempel schreien vnd sagen / Hosianna dem son Dauid / wurden sie entrüstet /
+21:16 vnd sprachen zu jm / Hörestu auch was diese sagen? Jhesus sprach zu jnen / Ja / Habt jr nie gelesen / Aus dem munde der Vnmündigen vnd Seuglingen hastu Lob zugericht?
+21:17 Vnd er lies sie da / vnd gieng zur Stad hinaus gen Bethanien / vnd bleib daselbst.
+XREF: Jesa. 56; Psal. 8.
+21:18 ALS er aber des morgens wider in die Stad gieng / hungerte jn.
+21:19 Vnd er sahe einen Feigenbawm an dem wege / vnd gieng hinzu / vnd fand nichts dran / denn alleine Bletter / Vnd sprach zu jm / Nu wachse auff dir hin furt nimer mehr keine Frucht. Vnd der Feigenbawm verdorret als balde.
+21:20 Vnd da das die Jünger sahen / verwunderten sie sich / vnd sprachen / Wie ist der Feigenbawm so bald verdorret?
+21:21 Jhesus aber antwortet / vnd sprach zu jnen / Warlich ich sage euch / so jr glauben habt / vnd nicht zweiuelt / So werdet jr nicht allein solchs mit dem Feigenbawm thun / Sondern so jr werdet sagen zu diesem Berge / Heb dich auff / vnd wirff dich ins Meer / so wirds geschehen.
+21:22 Vnd alles was jr bittet im Gebet / so jr gleubet / so werdet jrs empfahen.
+XREF: Mar. 11; Sup. 7.
+21:23 VND als er in den Tempel kam / tratten zu jm / als er leret / die Hohenpriester vnd die Eltesten im Volck / vnd sprachen / Aus waser macht thustu das? Vnd wer hat dir die macht gegeben?
+21:24 Jhesus aber antwortet / vnd sprach zu jnen / Jch wil euch auch ein wort fragen / So jr mir das saget / wil ich euch sagen / aus waser macht ich das thu.
+21:25 Wo her war die tauffe Johannis? War sie vom Himel / oder von den Menschen? Da gedachten sie bey sich selbs / vnd sprachen / Sagen wir / sie sey vom Himel gewesen / So wird er zu vns sagen / Warumb gleubet jr jm denn nicht?
+21:26 Sagen wir aber / sie sey von Menschen gewesen / So müssen wir vns fur dem Volck fürchten / Denn sie hielten alle Johannes fur einen Propheten.
+21:27 Vnd sie antworten Jhesu / vnd sprachen / Wir wissens nicht. Da sprach er zu jnen / So sage ich euch auch nicht / Aus waser macht ich das thu.
+XREF: Mar. 11; Luc. 20.
+21:28 WAS düncket euch aber? Es hatte ein Man zween Söne / vnd gieng zu dem Ersten / vnd sprach / Mein son / gehe hin / vnd erbeite heute in meinem Weinberge.
+21:29 Er antwortet aber / vnd sprach / Jch wils nicht thun / Darnach rewet es jn / vnd gieng hin.
+21:30 Vnd er gieng zum andern / vnd sprach gleich also. Er antwortet aber vnd sprach / Herr / ja / Vnd gieng nicht hin.
+21:31 Welcher vnter den zweien hat des Vaters willen gethan? Sie sprachen zu jm / Der erste. Jhesus sprach zu jnen / Warlich ich sage euch / Die Zölner vnd Huren mügen wol ehe ins Himelreich komen / denn jr.
+NOTE: Viel müglicher ists / das Huren vnd Buben selig werden / denn hoffertige Heiligen / Denn jene müssen zu letzt jre sünde fülen etc. Diese sterben in jrer eigen heiligkeit / wo sie nicht wünderlich bekeret werden.
+21:32 Johannes kam zu euch / vnd leret euch den rechten weg / Vnd jr gleubet jm nicht / Aber die Zölner vnd Huren gleubten jm. Vnd ob jrs wol sahet / thatet jr dennoch nicht Busse / das jr jm darnach auch gegleubt hettet.
+XREF: Mar. 12; Luc. 15.
+21:33 HOret ein ander Gleichnis. Es war ein Hausvater / der pflantzet einen Weinberg / vnd füret einen Zaun drumb / vnd grub eine Kelter drinnen / vnd bawet einen Thurn / vnd thet jn den Weingartnern aus / vnd zog vber land.
+21:34 Da nu er bey kam die zeit der Früchte / sandte er seine Knechte zu den Weingartnern / das sie seine Früchte empfiengen.
+21:35 Da namen die Weingartner seine Knechte / Einen steupten sie / Den andern tödten sie / Den dritten steinigeten sie.
+21:36 Abermal sandte er andere Knechte / mehr denn der ersten waren / Vnd sie theten jnen gleich also.
+XREF: Mar. 12; Luc. 20; Jesa. 5; Jere. 2.
+21:37 DArnach sandte er seinen Son zu jnen / vnd sprach / Sie werden sich fur meinem Son schewen.
+21:38 Da aber die Weingartner den Son sahen / sprachen sie vnternander / Das ist der Erbe / kompt / Lasst vns jn tödten / vnd sein Erbgut an vns bringen.
+21:39 Vnd sie namen jn / vnd stiessen jn zum Weinberge hinaus / vnd tödten jn.
+21:40 Wenn nu der Herr des Weinberges komen wird / was wird er diesen Weingartnern thun?
+21:41 Sie sprachen zu jm / Er wird die Bösewicht vbel vmbbringen / vnd seinen Weinberg andern Weingartnern austhun / die jm die Früchte zu rechter zeit geben.
+21:42 JHEsus sprach zu jnen / Habt jr nie gelesen in der Schrifft / Der stein den die Bawleute verworffen haben / Der ist zum Eckstein worden. Von dem HERRN ist das geschehen / Vnd es ist wunderbarlich fur vnsern augen.
+21:43 Darumb sage ich euch / Das reich Gottes wird von euch genomen / vnd den Heiden gegeben werden / die seine Früchte bringen.
+21:44 Vnd wer auff diesen Stein fellet / Der wird zurschellen. Auff welchen aber Er fellet / den wird er zumalmen.
+NOTE: Es mus sich alles an Christo stossen / Etliche zur besserung / etliche zur ergerung.
+21:45 Vnd da die Hohenpriester vnd Phariseer seine Gleichnisse höreten / vernamen sie / das er von jnen redet.
+21:46 Vnd sie trachten darnach / wie sie jn griffen / Aber sie furchten sich fur dem volck / Denn es hielt jn fur einen Propheten.
+XREF: Psal. 118.

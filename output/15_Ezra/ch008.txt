@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 8
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 These are the heads of their fathers who were reckoned, who went up with me from Babel in the times when King Arthahsastha reigned.
+8:2 Of the children of Pinehas, Gersom. Of the children of Jthamar, Daniel. Of the children of Dauid, Hattus.
+8:3 Of the children of Sechanja, of the children of Pareos, Sacharja, and with him a hundred and fifty males reckoned.
+8:4 Of the children of PahathMoab, Elioenai the son of Serahja, and with him two hundred males.
+8:5 Of the children of Sechanja, the son of Jehasiel, and with him three hundred males.
+8:6 Of the children of Adin, Ebed the son of Jonathan, and with him fifty males.
+8:7 Of the children of Elam, Jesaja the son of Athalja, and with him seventy males.
+8:8 Of the children of Sephatja, Sebadja the son of Michael, and with him eighty males.
+8:9 Of the children of Joab, Obadja the son of Jehiel, and with him two hundred and eighteen males.
+8:10 Of the children of Selomith, the son of Josiphja, and with him a hundred and sixty males.
+8:11 Of the children of Bebai, Sacharja the son of Bebai, and with him twenty-eight males.
+8:12 Of the children of Asgad, Johanan the youngest son, and with him a hundred and ten males.
+8:13 Of the last children of Adonikam, and they were called thus: Eliphelet, Jehiel, and Semaja, and with them sixty males.
+8:14 Of the children of Bigeuai, Vthai and Sabud, and with him seventy males.
+8:15 And I gathered them at the water that comes to Aheua, and we stayed there three days. And when I took heed to the people and the priests, I found no Levites there.
+8:16 Then I sent Elieser, Ariel, Semaja, Elnathan, Jarib, Elnathan, Nathan, Sacharja, and Mesullam, the chiefs, and Joiarib and Elnathan, the teachers,
+8:17 and sent them out to Jddo the chief at Casphia, that they might fetch us servants for the house of our God. And I put into their mouths what they should say to Jddo and his brothers the Nethinim at Casphia.
+8:18 And they brought us, according to the good hand of our God over us, a prudent man of the children of Maheli, the son of Leui, the son of Jsrael, Serebja, with his sons and brothers, eighteen;
+8:19 and Hasabja, and with him Jesaja of the children of Merari, with his brothers and their sons, twenty;
+8:20 and of the Nethinim, whom Dauid and the princes gave to serve the Levites, two hundred and twenty, all named by name.
+8:21 And I had a fast proclaimed there at the water by Aheua, that we might humble ourselves before our God, to seek from him a straight way for us and our children and all our possessions.
+8:22 For I was ashamed to ask of the king an escort and horsemen to help against the enemies on the way; for we had said to the king: The hand of our God is for good over all who seek him, and his strength and wrath over all who forsake him.
+8:23 So we fasted and sought this of our God, and he heard us.
+8:24 And I separated twelve of the chief priests, Serebja and Hasabja, and with them ten of their brothers,
+8:25 and weighed out to them the silver and gold and vessels for the heave offering for the house of our God, which the king and his councillors and princes, and all Jsrael that was present, had given as heave offering.
+8:26 And I weighed out under their hand six hundred and fifty hundredweight of silver, and in silver vessels a hundred hundredweight, and in gold a hundred hundredweight,
+8:27 twenty golden cups that held a thousand gulden, and two good brass costly vessels, bright as gold.
+8:28 And I said to them: You are holy to the LORD; so the vessels are also holy; besides, the freely given silver and gold to the LORD the God of your fathers.
+8:29 So watch and keep it, until you weigh it out before the chief priests and Levites and chief fathers among Jsrael at Jerusalem, into the chests of the house of the LORD.
+8:30 Then the priests and Levites took the weighed silver and gold and vessels, to bring them to Jerusalem to the house of our God.
+8:31 So we broke up from the water Aheua on the twelfth day of the first month, to go to Jerusalem. And the hand of our God was over us, and rescued us from the hand of the enemies and of those who lay in wait for us on the way.
+8:32 And we came to Jerusalem and stayed there three days.
+8:33 But on the fourth day the silver and gold and vessels were weighed into the house of our God, under the hand of Meremoth the son of Vria the priest, and with him Eleasar the son of Pinehas, and with them Josabad the son of Jesua and Noadja the son of Benui, the Levite,
+8:34 according to the number and weight of each; and the weight was all written down at that time.
+8:35 And the children of the captivity who had come out of the captivity offered burnt offerings to the God of Jsrael: twelve bulls for all Jsrael, ninety-six rams, seventy-seven lambs, twelve goats for a sin offering, all as a burnt offering to the LORD.
+8:36 And they delivered the king's command to the officers of the king and to the governors on this side of the water. And they lifted up the people and the house of God.

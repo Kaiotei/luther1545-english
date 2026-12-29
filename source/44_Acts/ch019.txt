@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 19
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 ES geschach aber / da Appollo zu Corinthen war / das Paulus durchwandelt die öbern Lender / vnd kam gen Ephesum vnd fand etliche Jünger /
+19:2 zu den sprach er / Habt jr den heiligen Geist empfangen / da jr gleubig worden seid? Sie sprachen zu jm / Wir haben auch nie gehört / ob ein heiliger Geist sey.
+19:3 Vnd er sprach zu jnen / Wor auff seid jr denn getaufft? Sie sprachen / Auff Johannes tauffe.
+19:4 Paulus aber sprach / Johannes hat getaufft mit der tauffe der Busse / vnd saget dem volck / das sie solten gleuben an den / der nach jm komen solte / das ist / an Jhesum / das der Christus sey.
+19:5 Da sie das höreten / liessen sie sich teuffen auff den namen des HErrn Jhesu.
+19:6 Vnd da Paulus die hende auff sie leget / kam der heilige Geist auff sie / vnd redeten mit Zungen vnd weissageten.
+19:7 Vnd alle der Menner war bey zwelffen.
+19:8 ER gieng aber in die Schule / vnd predigte frey drey monden lang / leret vnd beredet sie von dem reich Gottes.
+19:9 Da aber etliche verstockt waren / vnd nicht gleubten / vnd vbel redeten von dem wege fur der Menge / Weich er von jnen / vnd sondert abe die Jünger / vnd redet teglich in der Schulen eines / der hies Tyrannus.
+NOTE: Tyrannus.
+19:10 Vnd dasselbige geschach zwey jar lang / also / das alle die in Asia woneten / das wort des HErrn Jhesu höreten / beide Jüden vnd Griechen.
+NOTE: Paulus prediget zwey jar zu Epheso etc.
+19:11 Vnd Gott wircket nicht geringe Thaten durch die hende Pauli /
+19:12 also / das sie auch von seiner Haut die Schweistüchlin vnd Koller vber die Krancken hielten / vnd die Seuche von jnen wichen / vnd die bösen Geister von jnen ausfuren.
+19:13 ES vnterwunden sich aber etliche der vmblauffenden Jüden / die da Beschwerer waren / den Namen des HErrn Jhesu zu nennen vber die da böse Geister hatten / vnd sprachen / Wir beschweren euch bey Jhesu / den Paulus prediget.
+19:14 Es waren jr aber sieben Söne eines Jüden Skeua des Hohenpriesters / die solchs theten.
+19:15 Aber der böse Geist antwortet / vnd sprach / Jhesum kenne ich wol / vnd Paulum weis ich wol / Wer seid jr aber?
+19:16 Vnd der Mensch / in dem der böse Geist war / sprang auff sie / vnd ward jr mechtig / vnd warff sie vnter sich / also / das sie nacket vnd verwundet aus dem selbigen Hause entflohen.
+19:17 Dasselbige aber ward kund allen die zu Epheso woneten / beide Jüden vnd Griechen / vnd fiel eine furcht vber sie alle / Vnd der Name des HErrn Jhesu ward hoch gelobet.
+19:18 ES kamen auch viel dere / die gleubig waren worden / vnd bekandten vnd verkündigeten / was sie ausgericht hatten.
+NOTE: Mit predigen / leren vnd andern Früchten des Euangelij.
+19:19 Viel aber die da furwitzige Kunst getrieben hatten / brachten die Bücher zusamen vnd verbranten sie öffentlich / vnd vberrechneten was sie werd waren / vnd funden des geldes funffzig tausent Grosschen.
+NOTE: Das machet aber sechsthalb tausent gülden. Ein grossche gilt 30 Lawenpfennig.
+19:20 Also mechtig wuchs das wort des HErrn / vnd nam vber hand.
+19:21 DA das ausgerichtet war / satzte jm Paulus fur im geiste / durch Macedonian vnd Achaian zu reisen / vnd gen Jerusalem zu wandeln / vnd sprach / Nach dem / wenn ich daselbs gewesen bin / mus ich auch Rom sehen.
+19:22 Vnd sandte Zween die jm dieneten / Timotheum / vnd Erastum in Macedonian / Er aber verzog eine weile in Asia.
+19:23 ES erhub sich aber vmb dieselbige zeit nicht eine kleine Bewegung vber diesem wege.
+19:24 Denn einer mit namen Demetrius ein Goldschmid / der machet der Diana silberne Tempel / vnd wendet denen vom Handwerck nicht geringen gewinst zu.
+NOTE: Demetrius.
+19:25 Dieselbigen versamlet er / vnd die Beyerbeiter desselbigen Handwercks / vnd sprach. Lieben Menner / jr wisset / das wir grossen zugang von diesem Handel haben /
+19:26 Vnd jr sehet vnd höret / das nicht allein zu Epheso / sondern auch fast in gantz Asia / dieser Paulus viel Volcks abfellig machet / vberredet / vnd spricht / Es sind nicht Götter / welche von henden gemacht sind.
+19:27 Aber es wil nicht allein vnserm Handel dahin geraten / das er nichts gelte / Sondern auch der tempel der grossen Göttin Diana wird fur nichts geachtet / vnd wird dazu jre Maiestet vntergehen / welcher doch gantz Asia vnd der Weltkreis Gottesdienst erzeiget.
+19:28 ALs sie das höreten / wurden sie vol zorns / schrien vnd sprachen / Gros ist die Diana der Epheser.
+19:29 Vnd die gantze Stad ward vol getümels / Sie stürmeten aber einmütiglich zu dem Schawplatz / vnd ergrieffen Gaium vnd Aristarchum aus Macedonia Paulus geferten.
+19:30 Da aber Paulus wolt vnter das Volck gehen / liessens jm die Jünger nicht zu.
+19:31 Auch etliche der Obersten in Asia die Paulus gute Freunde waren / sandten zu jm / vnd ermaneten jn / das er sich nicht gebe auff den Schawplatz.
+19:32 Etliche schrien sonst / etliche ein anders / Vnd war die Gemeine jrre / vnd das mehrer teil wuste nicht / warumb sie zu samen komen waren.
+19:33 Etliche aber vom Volck zogen Alexandrum erfür / da jn die Jüden erfur stiessen. Alexander aber wincket mit der Hand / vnd wolt sich fur dem Volck verantworten.
+19:34 Da sie aber innen wurden / das er ein Jüde war / erhub sich eine stimme von allen / vnd schrien bey zwo stunden / Gros ist die Diana der Epheser.
+19:35 DA aber der Cantzler das Volck gestillet hatte / sprach er / Jr Menner von Epheso / welcher Mensch ist / der nicht wisse / das die stad Ephesus sey eine Pflegerin der grossen Göttin Diana / vnd des himlischen Bildes?
+19:36 Weil nu das vnwidersprechlich ist / So solt jr ja stille sein / vnd nichts vnbedechtiges handeln.
+19:37 Jr habt diese Menschen her gefüret / die weder Kirchenreuber noch Lesterer ewer Göttin sind.
+19:38 Hat aber Demetrius vnd die mit jm sind vom Handwerck / zu jemand einen Anspruch / So helt man Gericht / vnd sind Landuögte da / lasset sie sich vnternander verklagen.
+19:39 Wolt jr aber etwas anders handeln / so mag man es ausrichten in einer ördentlichen Gemeine.
+19:40 Denn wir stehen in der fahr / das wir vmb diese heutigen Empörung verklaget möchten werden / vnd doch keine sache furhanden ist / da mit wir vns solcher Auffrhur entschüldigen möchten. Vnd da er solches gesaget / lies er die Gemeine gehen.

@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 26
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 WEnn du ins Land kompst / das dir der HERR dein Gott zum Erbe geben wird / vnd nimpsts ein / vnd wonest drinnen /
+NOTE: Erste früchte dem HERRN zu bringen.
+26:2 So soltu nemen allerley ersten Früchte des Lands / die aus der erden komen / die der HERR dein Gott dir gibt / vnd solt sie in einen Korb legen / vnd hin gehen an den Ort / den der HERR dein Gott erwelen wird / das sein Name daselbs wone.
+26:3 Vnd solt zu dem Priester komen / der zu der zeit da ist / vnd zu jm sagen / Jch bekenne heute dem HERRN deinem Gott / das ich komen bin in das Land / das der HERR vnsern Vetern geschworen hat vns zu geben.
+XREF: Deut. 16.
+26:4 VND der Priester sol den Korb nemen von deiner Hand / vnd vor dem Altar des HERRN deines Gottes nidersitzen.
+26:5 Da soltu antworten / vnd sagen fur dem HERRN deinem Gott / Die Syrer wolten meinen Vater vmbbringen / Der zoch hinab in Egypten / vnd war daselbs ein Frembdling mit geringem Volck / vnd ward daselbs ein gros / starck vnd viel Volck.
+26:6 Aber die Egypter handelten vns vbel vnd zwungen vns / vnd legten einen harten Dienst auff vns.
+26:7 DA schrien wir zu dem HERRN dem Gott vnser veter / Vnd der HERR erhöret vnser schreien / vnd sahe vnser elend / angst vnd not /
+26:8 vnd füret vns aus Egypten / mit mechtiger Hand vnd ausgerecktem Arm / vnd mit grossem schrecken / durch Zeichen vnd Wunder /
+26:9 vnd bracht vns an diesen Ort / vnd gab vns dis Land / da milch vnd honig innen fleusst.
+26:10 Nu bringe ich die ersten Früchte des Lands / die du HERR mir gegeben hast. Vnd solt sie lassen fur dem HERRN deinem Gott / vnd anbeten fur dem HERRN deinem Gott /
+26:11 vnd frölich sein vber allem Gut / das dir der HERR dein Gott gegeben hat / vnd deinem hause / du vnd der Leuit / vnd der Frembdling der bey dir ist.
+26:12 WEnn du alle Zehenden deines einkomens zusamen bracht hast im dritten jar / das ist ein Zehenden har / So soltu dem Leuiten / dem Frembdlingen / dem Waisen / vnd den Widwen geben / das sie essen in deinem Thor vnd sat werden.
+26:13 Vnd solt sprechen fur dem HERRN deinem Gott / Jch hab bracht / das geheiliget ist aus meinem Hause / vnd habs gegeben den Leuiten / den Frembdlingen / den Waisen vnd den Widwen / nach alle deinem Gebot / das du mir geboten hast / Jch hab deine Gebot nicht vbergangen / noch vergessen.
+26:14 Jch hab nicht dauon gessen in meinem leide / vnd hab nicht dauon gethan in vnreinigkeit / Jch hab nicht zu den Todten dauon gegeben. Jch bin der stim des HERRN meines Gottes gehorsam gewest / vnd habe gethan alles / wie du mir geboten hast.
+NOTE: Gottes Opffer sol frölich / rein vnd heilig sein / Darumb sol nichts in traurigkeit dauon gegessen / nichts in vnreinigkeit dauon genomen / nichts den Götzen oder todten dauon gegeben sein.
+26:15 Sihe erab von deiner heiligen Wonung vom Himel / vnd segene dein volck Jsrael / vnd das Land / das du vns gegeben hast / wie du vnsern Vetern geschworen hast / ein Land da milch vnd honig innen fleusst.
+XREF: Deut. 14.
+26:16 HEutes tages gebeut dir der HERR dein Gott / das du thust nach allen diesen Geboten vnd Rechten / das du sie haltest / vnd darnach thust von gantzem hertzen / vnd von gantzer seelen.
+26:17 Dem HERRN hastu heute geredt / das er dein Gott sey / das du in alle seinen wegen wandelst / vnd haltest seine Gesetz / Gebot vnd Recht / vnd seiner stimme gehorchest.
+26:18 Vnd der HERR hat mir heute geredt / das du sein eigen Volck sein solt / wie er dir geredt hat / Das du alle seine Gebot haltest /
+26:19 vnd er dich das höhest mache / vnd du gerhümet / gepreiset vnd geehret werdest vber alle Völcker / die er gemacht hat / Das du dem HERRN deinem Gott ein heilig Volck seiest / wie er geredt hat.
+XREF: Deut. 7.

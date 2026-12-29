@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 34
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+34:1 Ein Psalm Dauids / Da er sein geberde verstellet für Abimelech / der jn von sich treib / vnd er weggieng.
+XREF: 1. Samu. 21.
+34:2 JCh wil den HERRN loben alle zeit / Sein Lob sol jmerdar in meinem munde sein.
+34:3 Meine Seele sol sich rhümen des HERRN / Das die Elenden hören / vnd sich frewen.
+34:4 PReiset mit mir den HERRN / Vnd lasst vns mit einander seinen Namen erhöhen.
+34:5 DA ich den HERRN sucht / antwortet er mir / Vnd errettet mich aus aller meiner furcht.
+34:6 WElche jn ansehen vnd anlauffen / Der angesicht wird nicht zu schanden.
+NOTE: Die sich zu jm dringen vnd gleich vberfallen / Wie die geilende Fraw den Richter / Luc. 18. Oder wie Wasser da her fliessen mit hauffen vnd sturmen. Denn er hats gern das man suche klopffe vnd poliere mit beten on ablassen.
+34:7 DA dieser Elender rieff / höret der HERR / Vnd halff jm aus allen seinen nöten.
+34:8 DEr Engel des HERRN lagert sich vmb die her / so jn fürchten / Vnd hilfft jnen aus.
+XREF: Gen. 32.; 4. Reg. 6.
+34:9 SChmeckt vnd sehet / wie freundlich der HERR ist / Wol dem / der auff jn trawet.
+XREF: 1. Pet. 2.
+34:10 FVrchtet den HERRN jr seine Heiligen / Denn die jn fürchten / haben keinen Mangel.
+XREF: Psal. 37.
+34:11 Die Reichen müssen darben vnd hungern / Aber die den HERRN suchen / haben keinen mangel an jrgent einem Gut.
+XREF: Psal. 33.
+34:12 Kompt her Kinder höret mir zu / Jch wil euch die furcht des HERRN leren.
+34:13 Wer ist der gut Leben begert? Vnd gerne gute Tage hette?
+XREF: 1. Pet. 3.
+34:14 Behüte deine Zunge fur bösem / Vnd deine Lippen / das sie nicht falsch reden.
+NOTE: Das ist / Fleuch falsche Lere / vnd thu guts / vnd leide dich.
+34:15 Las vom bösen vnd thu guts / Suche friede / vnd jage jm nach.
+34:16 Die Augen des HERRN sehen auff die Gerechten / Vnd seine Ohren auff jr schreien.
+34:17 Das Andlitz aber des HERRN stehet vber die so Böses thun / Das er jr Gedechtnis ausrotte von der Erden.
+NOTE: Das man nichts mehr von jnen helt.
+34:18 WEnn die (Gerechten) schreien / so höret der HERR / Vnd errettet sie aus all jrer Not.
+34:19 Der HERR ist nahe bey denen / die zubrochens hertzen sind / Vnd hilfft denen die zurschlagen Gemüt haben.
+34:20 DEr Gerecht mus viel leiden / Aber der HERR hilfft jm aus dem allen.
+34:21 Er bewaret jm alle seine Gebeine / Das der nicht eins zubrochen wird.
+XREF: Matth. 10.
+34:22 Den Gottlosen wird das vnglück tödten / Vnd die den Gerechten hassen werden schuld haben.
+NOTE: Id est, Perdentur sicut rei.
+34:23 DEr HERR erlöset die Seele seiner Knechte / Vnd all die auff jn trawen / werden keine schuld haben.

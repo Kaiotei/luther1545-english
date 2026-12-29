@@ -1,0 +1,76 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 105
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+105:1 Thank the LORD and preach his name; proclaim his doing among the peoples.
+105:2 Sing of him and praise him; speak of all his wonders.
+105:3 Boast of his holy name; let the heart of those who seek the LORD rejoice.
+105:4 Ask after the LORD and after his might; seek his face always.
+105:5 Remember his wonderworks that he has done, his wonders and his Word,
+105:6 you seed of Abraham his servant, you children of Jacob his chosen.
+105:7 He is the LORD our God; he judges in all the world.
+105:8 He remembers his covenant forever, the Word that he promised to many thousands on and on,
+105:9 which he made with Abraham, and the oath to Jsaac,
+XREF: Gen. 12.; Gen. 26.; Gen. 28.
+105:10 and set the same for Jacob as a statute, and for Jsrael as an everlasting covenant,
+105:11 and said: To you I will give the land of Canaan, the lot of your inheritance,
+105:12 when they were few and lowly, and strangers in it.
+105:13 And they went from people to people, from one kingdom to another people.
+105:14 He let no human do them harm, and punished kings for their sake:
+XREF: Gen. 12.; Gen. 20.
+105:15 Do not touch my anointed ones, and do my prophets no harm.
+105:16 And he let a dearth come into the land, and withdrew all the supply of bread.
+XREF: Gen. 41.
+105:17 He sent a man before them; Joseph was sold as a servant.
+XREF: Gen. 37.
+105:18 They forced his feet into the stocks; his body had to lie in iron,
+XREF: Gen. 39.
+105:19 until his word came, and the speech of the LORD refined him through.
+105:20 Then the king sent and had him set loose; the lord over peoples bade let him out.
+XREF: Gen. 41.
+105:21 He set him as lord over his house, as ruler over all his goods,
+105:22 that he might instruct his princes after his manner, and teach his elders wisdom.
+105:23 And Jsrael went into Egypt, and Jacob became a stranger in the land of Ham.
+XREF: Gen. 46.
+105:24 And he let his people grow greatly, and made them mightier than their enemies.
+XREF: Exo. 1.; Act. 7.
+105:25 He turned the heart of those, so that they became hostile to his people, and thought to smother his servants with cunning.
+105:26 He sent his servant Mosen, Aaron, whom he had chosen.
+XREF: Exo. 3.; Exo. 4.; Exo. 5.
+105:27 These did his signs among them, and his wonders in the land of Ham.
+XREF: Exo. 7.
+105:28 He let darkness come and made it dark; and they were not disobedient to his words.
+NOTE: Mose and Aaron.
+XREF: Exo. 10.
+105:29 He turned their waters into blood, and killed their fish.
+XREF: Exo. 7.; Psal. 78.; Exo. 8.
+105:30 Their land teemed out toads, in the chambers of their kings.
+105:31 He spoke; then came vermin, lice in all their borders.
+XREF: Exo. 8.
+105:32 He gave them hail for rain, flames of fire in their land,
+XREF: Exod. 9.
+105:33 and struck their vines and fig trees, and broke the trees in their borders.
+105:34 He spoke; then came locusts, and beetles without number,
+XREF: Exo. 10.
+105:35 and they devoured all the grass in their land, and devoured the fruits on their field.
+105:36 And he struck all the firstborn in Egypt, all their first heirs.
+XREF: Exod. 12.
+105:37 And he led them out with silver and gold, and there was no infirm one among their tribes.
+XREF: Exod. 12.
+105:38 Egypt was glad that they went out, for the fear of them had fallen on it.
+105:39 He spread out a cloud for a covering, and fire to give light by night.
+XREF: Exod. 13.; Psal. 78.
+105:40 They asked; then he let quails come, and he satisfied them with heaven-bread.
+XREF: Exod. 16.
+105:41 He opened the rock; then waters flowed out, so that brooks ran in the dry wilderness.
+XREF: Exod. 17.; Num. 20.
+105:42 For he remembered his holy Word, spoken to Abraham his servant.
+XREF: Gen. 22.
+105:43 So he led out his people with joy, and his chosen with delight,
+105:44 and gave them the lands of the heathen, so that they took possession of the goods of the peoples,
+XREF: Josu. 3.
+105:45 so that they should keep his statutes and guard his laws. Halelu ia.

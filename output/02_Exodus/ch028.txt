@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 28
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 And you shall take Aaron your brother and his sons to you from among the children of Jsrael, that he may be my priest, namely Aaron and his sons, Nadab, Abihu, Eleasar, and Jthamar.
+28:2 And you shall make holy garments for Aaron your brother, which are glorious and beautiful.
+28:3 And you shall speak with all who are of a wise heart, whom I have filled with the spirit of wisdom, that they make garments for Aaron for his consecration, that he may be my priest.
+XREF: Exod. 39.
+28:4 But these are the garments that they shall make: the little shield, body-robe, silk-robe, narrow-robe, hat, and girdle. So they shall make holy garments for your brother Aaron and his sons, that he may be my priest.
+28:5 For this they shall take gold, yellow silk, scarlet, rose-red, and white silk.
+XREF: Exod. 39.
+28:6 The body-robe they shall make of gold, yellow silk, scarlet, rose-red, and twisted white silk, artfully,
+NOTE: Body-robe.
+28:7 that it be joined together on both shoulders and be bound together at both sides.
+28:8 And its girdle on it shall be of the same art and work, of gold, yellow silk, scarlet, rose-red, and twisted white silk. Exod. 39.
+28:9 And you shall take two onyx stones and engrave on them the names of the children of Jsrael,
+28:10 on each six names, according to the order of their age.
+28:11 That you shall do through the stone-cutters who engrave seals, so that they are set around with gold.
+28:12 And you shall fasten them on the shoulders of the body-robe, that they be stones for a remembrance for the children of Jsrael, that Aaron carry their names on his two shoulders before the LORD for a remembrance.
+28:13 And you shall make golden clasps,
+28:14 and two chains of fine gold with two ends, but the links hanging in one another, and you shall put them on the clasps.
+28:15 The office-shield you shall make according to the art, like the body-robe, of gold, yellow silk, scarlet, rose-red, and twisted white silk.
+NOTE: Office-shield.
+28:16 Four-cornered shall it be, and double; a hand broad shall its length be, and a hand broad its breadth.
+28:17 And you shall fill it with four rows full of stones. The first row shall be a sard, topaz, emerald;
+28:18 the second a ruby, sapphire, diamond;
+28:19 the third a lyncurius, agate, amethyst;
+28:20 the fourth a turquoise, onyx, jasper. In gold they shall be set in all the rows,
+28:21 and they shall stand according to the twelve names of the children of Jsrael, engraved by the stone-cutter, each one with his name, according to the twelve tribes.
+XREF: Exod. 39.
+28:22 And you shall make chains for the little shield with two ends, but the links hanging in one another, of fine gold,
+28:23 and two golden rings on the little shield, so that you fasten those two rings on two corners of the little shield,
+28:24 and put the two golden chains into those two rings at the two corners of the little shield.
+28:25 But the two ends of the two chains you shall put into two clasps, and fasten them on the shoulders of the body-robe opposite each other.
+28:26 And you shall make two other golden rings, and fasten them at the two other corners of the little shield at its edge, on the inside toward the body-robe.
+28:27 And you shall make yet two golden rings, and fasten them on the two corners below on the body-robe opposite each other, where the body-robe comes together above on the body-robe, artfully.
+28:28 And one shall tie the little shield with its rings with a yellow cord to the rings of the body-robe, that it lie close on the artfully made body-robe, and the little shield not loosen itself from the body-robe.
+28:29 So Aaron shall carry the names of the children of Jsrael in the office-shield on his heart when he goes into the Holy, for a remembrance before the LORD always.
+28:30 And you shall put into the office-shield Light and Right, that they be on the heart of Aaron when he goes in before the LORD, and he carry the office of the children of Jsrael on his heart before the LORD always.
+NOTE: Vrim. Thumim.
+NOTE: What that was one no longer knows now. In Hebrew it is called Vrim and Thumim.
+XREF: Num. 27.
+28:31 You shall also make the silk-robe under the body-robe, entirely of yellow silk.
+NOTE: Silk-robe.
+28:32 And above in the middle there shall be a hole, and a border folded together around the hole, that it not tear.
+28:33 And below at its hem you shall make pomegranates of yellow silk, scarlet, rose-red, round and round, and between them golden bells, also round and round,
+28:34 that there be a golden bell, after it a pomegranate, and again a golden bell, and again a pomegranate, round and round on the hem of that same silk-robe.
+28:35 And Aaron shall have it on when he serves, that one may hear its sound when he goes out and in into the Holy before the LORD, so that he does not die.
+XREF: Eccl. 45.
+28:36 You shall also make a forehead-plate of fine gold, and engrave on it, as one engraves seals, The Holiness of the LORD.
+NOTE: Forehead-plate.
+28:37 And you shall fasten it on a yellow cord at the front on the hat,
+28:38 on the forehead of Aaron, that so Aaron carry the misdeed of the holy things that the children of Jsrael sanctify in all the gifts of their sanctification. And it shall be always on his forehead, that he may reconcile them before the LORD.
+28:39 You shall also make the narrow-robe of white silk, and make a hat of white silk, and an embroidered girdle.
+NOTE: Narrow-robe.
+28:40 And for the sons of Aaron you shall make robes, girdles, and caps, which are glorious and beautiful.
+28:41 And you shall put them on your brother Aaron together with his sons, and you shall anoint them and fill their hands and consecrate them, that they may be my priests.
+NOTE: This filling is a Hebrew way of speech that one must grow used to. And it was this, as stands in the following chapter, that at the consecration the hands of the priests were filled with offering before the LORD.
+28:42 And you shall make them linen under-garments to cover the flesh of the shame, from the loins to the hips.
+28:43 And Aaron and his sons shall have them on when they go into the hut of the foundation, or step near to the altar to serve in the sanctuary, that they do not bear their misdeed and have to die. That shall be an eternal custom for him and his seed after him.
+XREF: Leui. 8.

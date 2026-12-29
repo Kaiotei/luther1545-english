@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 28
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 And when we came out, we learned that the island was called Melite.
+28:2 But the little people showed us no small friendship. They kindled a fire, and took us all up, because of the rain that had come over us, and because of the cold.
+28:3 But when Paulus gathered a heap of twigs together, and laid it on the fire, a viper came from the heat, and sprang onto Paulus's hand.
+28:4 But when the little people saw the animal hanging on his hand, they said among one another, This human must be a murderer, whom vengeance does not let live, although he has escaped the sea.
+28:5 But he shook the animal off into the fire, and nothing evil befell him.
+28:6 But they waited for when he would swell, or fall down dead. But when they waited long, and saw that nothing uncanny befell him, they changed themselves, and said he was a god.
+28:7 But at those same places the chief of the island, named Publius, had a farm. He took us up, and lodged us three days in a friendly way.
+NOTE: Publius.
+28:8 But it happened that the father of Publius lay with fever and with the flux. To him Paulus went in, and prayed, and laid the hand on him, and made him healthy.
+28:9 When that happened, the others also on the island who had sickness came there, and let themselves be made healthy.
+28:10 And they did us great honor. And when we went out, they loaded on what we needed.
+28:11 But after three months we sailed out in a ship of Alexandria, which had wintered on the island, and had a banner of the Twins.
+NOTE: Who are now called a constellation in heaven, were held by the heathen as gods who were gracious to the ship-people, and are called Castor and Pollux.
+28:12 And when we came to Syracuse, we stayed there three days.
+28:13 And when we sailed around, we came to Rhegium, and after one day, when the south wind rose, we came the next day to Puteoli.
+28:14 There we found brothers, and were asked by them that we stay there seven days. And so we came to Rome.
+28:15 And from there, when the brothers heard of us, they went out to meet us, as far as Appii Forum and Three Taverns. When Paulus saw them, he thanked God, and gained a confidence.
+28:16 But when we came to Rome, the under-head-man handed the prisoners over to the uppermost head-man. But Paulus was allowed to stay where he would, with a war-servant who watched him.
+28:17 But it happened after three days that Paulus called together the foremost of the Jews. When those same ones came together, he said to them, You men, dear brothers, I have done nothing against our people, nor against the fathers' customs, and yet I am handed over as a prisoner from Jerusalem into the Romans' hands.
+28:18 Who, when they had heard me out, wanted to release me, because there was no cause of death in me.
+28:19 But when the Jews spoke against that, I was compelled to appeal to the emperor, not as if I had something to accuse my people of.
+28:20 For this cause's sake I have asked you, that I might see you and speak to you. For for the sake of the hope of Jsrael I am surrounded with this chain.
+28:21 But they said to him, We have received neither writing from Judea on your account, nor has any brother come who has announced or said anything bad of you.
+28:22 Yet we will hear from you what you hold. For of this sect it is known to us that it is contradicted at all ends.
+28:23 And when they appointed him a day, many came to him in the lodging, to whom he laid out and witnessed the kingdom of God, and preached to them of Jhesu, out of the law of Moses and out of the prophets, from early morning until the evening.
+28:24 And some fell to what he said. But some did not believe.
+28:25 But when they were at odds among one another, they went away, as Paulus spoke one word, Well has the Holy Spirit said through the prophet Jsaias to our fathers,
+28:26 and spoken, Go to this people, and say, With the ears you will hear it, and not understand, and with eyes you will see it, and not recognize.
+28:27 For the heart of this people is hardened, and they hear heavily with ears, and slumber with their eyes, so that they not sometime see with the eyes, and hear with the ears, and become understanding in the heart, and convert themselves, that I help them.
+28:28 So let it be made known to you, that this salvation of God is sent to the Gentiles, and they will hear it.
+28:29 And when he spoke such, the Jews went away, and had much questioning among themselves.
+28:30 But Paulus stayed two years in his own hired lodging, and received all who came in to him,
+28:31 preached the kingdom of God, and taught of the Lord Jhesu, with all boldness, unforbidden. End of the Acts of the Apostles.
+XREF: Jesa. 6.

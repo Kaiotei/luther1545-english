@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Wisdom (Weisheit) 15
+# German short name: Weish
+# Folder: 68_Wisdom
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 ABer du vnser Gott / bist freundlich vnd trew / vnd gedültig / vnd regierst alles mit Barmhertzigkeit.
+15:2 Vnd wenn wir gleich sündigen sind wir doch dein / vnd kennen deine Macht. Weil wir denn solchs wissen / sündigen wir nicht / Denn wir sind fur die deinen gerechnet.
+15:3 Dich aber kennen / ist eine volkomen Gerechtigkeit / vnd deine Macht wissen / ist eine wurtzel des ewigen Lebens.
+15:4 Denn vns verfüren nicht so der Menschen böse Fündle / noch der Maler vnnütze Erbeit / nemlich / ein Bundbilde mit mancherley farbe /
+15:5 welchs gestalt die Vnuerstendigen ergert / vnd die gern böses thun / haben auch jren lust an den leblosen / vnd todten Bilde.
+15:6 Sie sind auch solcher frucht werd / beide / die sie machen / begeren vnd ehren.
+15:7 VND ein Töpffer / der den weichen Thon mit mühe erbeitet / machet allerley Gefess / zu vnserm brauch / Er macht aber aus einerley Thon / beide Gefesse / die zu reinen / vnd zu gleich auch die zu vnreinen wercken dienen / Aber wo zu ein jglichs der selbigen sol gebraucht werden / das stehet bey dem Töpffer.
+15:8 Aber das ist ein elende erbeit / wenn er aus dem selbigen Thon einen nichtigen Gott macht / So er selbs doch nicht lange zuuor von Erden gemacht ist / vnd vber ein kleines wider dahin feret / dauon er genomen ist / wenn die Seele / so er gebraucht hat / von jm genomen wird.
+15:9 Aber seine sorge stehet darauff / nicht das er erbeite / noch das er so ein kurtz Leben hat / Sondern das er vmb die wette erbeite mit den Goldschmiden vnd Silberschmiden / vnd das ers den Rotgiessern nach thun müge. Vnd er helts fur einen Rhum / das er falsche erbeit macht.
+15:10 Denn seines hertzen gedancken sind wie asschen / vnd sein hoffnung geringer denn Erden / vnd sein Leben verechtlicher denn thon /
+15:11 Weil er den nicht kennet / der jn gemacht / vnd jm die Seele / so in jm wirckt / eingegossen / vnd den lebendigen odem eingeblasen hat.
+XREF: Rom. 9; Gen. 2; Gen. 3.
+15:12 SJe halten auch das menschlich leben fur einen Schertz / vnd menschlichen wandel fur einen jarmarckt / Geben für / man müsse allenthalben gewinst suchen / auch durch böse stück.
+15:13 Diese wissen fur allen / das sie sündigen / wenn sie solche lose ding vnd Bilder aus jrdischem thon machen.
+15:14 Sie sind aber törichter vnd elender denn ein Kind (nemlich die Feinde deines Volcks welchs sie vnterdrücken)
+15:15 das sie allerley Götzen der Heiden fur Götter halten / welcher Augen nicht sehen / noch jre Nasen lufft holen / noch die Ohren hören / noch die Finger an jren henden fülen können / vnd jre füsse gar faul zu wandern.
+15:16 Denn ein Mensch hat sie gemacht / vnd der den Odem von eim andern hat / hat sie gebildet.
+15:17 Ein Mensch aber kan ja nicht machen / das jm gleich sey / vnd dennoch ein Gott sey / Denn weil er sterblich ist / so macht er freilich einen Todten mit seinen gottlosen Henden. Er ist ja besser / denn das / dem er Gottesdienst thut / Denn er lebet doch / Jene aber nimer mehr.
+XREF: Psal. 114.
+15:18 DAzu ehren sie auch die allerfeindseligsten Thier / welche / so man sie gegen andern vnuernünfftige Thier helt / sind sie viel erger.
+15:19 Denn sie sind nicht lieblich / wie ander Thier / die fein anzusehen sind / Vnd sind von Gott weder gelobt noch gesegnet.
+NOTE: Das sind die Schlangen / welche Gen. 3 auch verflucht sind.

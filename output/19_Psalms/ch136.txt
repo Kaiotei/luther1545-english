@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 136
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+136:1 Thank the LORD, for he is friendly, for his goodness lasts forever.
+136:2 Thank the God of all gods, for his goodness lasts forever.
+136:3 Thank the Lord of all lords, for his goodness lasts forever.
+136:4 Who alone does great wonders, for his goodness lasts forever.
+136:5 Who made the heavens in order, for his goodness lasts forever.
+NOTE: That the heaven and all stars have so certain a course and do not fail.
+XREF: Gen. 1.
+136:6 Who spread out the earth on water, for his goodness lasts forever.
+136:7 Who made great lights, for his goodness lasts forever:
+136:8 the sun to preside over the day, for his goodness lasts forever;
+136:9 the moon and stars to preside over the night, for his goodness lasts forever.
+136:10 Who struck Egypt in their firstborn, for his goodness lasts forever,
+XREF: Exo. 12.
+136:11 and led Jsrael out, for his goodness lasts forever,
+XREF: Exo. 13.
+136:12 through mighty hand and outstretched arm, for his goodness lasts forever.
+136:13 Who divided the Reed Sea into two parts, for his goodness lasts forever,
+XREF: Exo. 14.
+136:14 and let Jsrael go through, for his goodness lasts forever.
+136:15 Who pushed Pharao and his army into the Reed Sea, for his goodness lasts forever.
+136:16 Who led his people through the wilderness, for his goodness lasts forever.
+136:17 Who struck great kings, for his goodness lasts forever,
+136:18 and slain mighty kings, for his goodness lasts forever:
+136:19 Sihon the king of the Amorites, for his goodness lasts forever,
+XREF: Num. 21.
+136:20 and Og the king at Basan, for his goodness lasts forever,
+136:21 and gave their land as an inheritance, for his goodness lasts forever,
+136:22 as an inheritance to his servant Jsrael, for his goodness lasts forever.
+136:23 For he remembered us when we were pressed down, for his goodness lasts forever,
+136:24 and redeemed us from our enemies, for his goodness lasts forever.
+136:25 Who gives food to all flesh, for his goodness lasts forever.
+136:26 Thank the God of heaven, for his goodness lasts forever.

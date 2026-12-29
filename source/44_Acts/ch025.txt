@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 25
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 DA nu Festus ins Land komen war / zoch er vber drey tage hin auff von Cesarien gen Jerusalem.
+25:2 Da erschienen fur jm die Hohenpriester / vnd die Furnemesten der Jüden wider Paulum / vnd ermaneten jn
+25:3 vnd baten vmb gunst wider jn / Das er jn foddern lies gen Jerusalem / vnd stelleten jm nach / da sie jn vnterwegen vmbbrechten.
+25:4 Da antwortet Festus / Paulus würde ja behalten zu Cesarien / Aber er würde in kurtz wider da hin ziehen.
+25:5 Welche nu vnter euch (sprach er) können / die lasset mit hin ab ziehen / vnd den Man verklagen so etwas an jm ist.
+25:6 DA er aber bey jnen mehr denn zehen tage gewesen war / zoch er hin ab gen Cesarea / Vnd des andern tages satzt er sich auff den Richtstuel / vnd hies Paulum holen.
+25:7 Da der selbige aber dar kam / Tratten vmb her die Jüden / die von Jerusalem her ab komen waren / vnd brachten auff viel vnd schwere Klage wider Paulum / welche sie nicht mochten beweisen /
+25:8 Die weil er sich verantwortet / Jch hab weder an der Jüden Gesetz / noch an dem Tempel / noch am Keiser mich versündiget.
+25:9 FEstus aber wolte den Jüden eine gunst erzeigen / vnd antwortet Paulo / vnd sprach / Wiltu hin auff gen Jerusalem / vnd daselbs vber diesem dich fur mir richten lassen?
+25:10 Paulus aber sprach / Jch stehe fur des Keisers gerichte / da sol ich mich lassen richten. Den Jüden habe ich kein leid gethan / wie auch du auffs beste weissest.
+25:11 Habe ich aber jemand leide gethan / vnd des Todes werd gehandelt / so wegere ich mich nicht zu sterben / Jst aber der keines nicht / des sie mich verklagen / so kan mich jnen niemand ergeben. Jch beruffe mich auff den Keiser.
+25:12 Da besprach sich Festus mit dem Rat / vnd antwortet / Auff den Keiser hastu dich beruffen / zum Keiser soltu ziehen.
+25:13 Aber nach etlichen tagen / kamen der könig Agrippas vnd Bernice gen Cesarien / Festum zu empfahen.
+NOTE: Agrippas.
+25:14 Vnd da sie viel tage daselbs gewesen waren / leget Festus dem Könige den Handel von Paulo fur / vnd sprach / Es ist ein Man von Felix hinder gelassen gefangen /
+25:15 vmb welches willen die Hohenpriester vnd Eltesten der Jüden fur mir erschienen / da ich zu Jerusalem war / vnd baten / ich solte jn richten lassen.
+25:16 Welchen ich antwortet / Es ist der Römer weise nicht / das ein Mensch ergeben werde vmb zubringen / ehe denn der Verklagte habe seine Kleger gegenwertig / vnd raum empfahe / sich der Anklage zu verantworten.
+25:17 DA sie aber her zusamen kamen / machet ich keinen auffschub / vnd hielt des andern tages Gerichte / vnd hies den Man furbringen.
+25:18 Von welchem / da die Verkleger aufftratten / brachten sie der vrsache keine auff / der ich mich versahe.
+25:19 Sie hatten aber etliche Fragen wider jn / von jrem Aberglauben / vnd von einem verstorbenen Jhesu / von welchem Paulus sagete / er lebete.
+25:20 Da ich aber mich der Frage nicht verstund / sprach ich / Ob er wolte gen Jerusalem reisen / vnd da selbs sich darüber lassen richten.
+NOTE: Wie spöttisch vnd verechtlich redet der stoltze Heide von Christo vnd vnserm glauben.
+25:21 Da aber Paulus sich berieff / das er auffs Keisers erkentnis behalten würde / hies ich jn behalten / bis das ich jn zum Keiser sende.
+25:22 Agrippas aber sprach zu Festo / Jch möchte den Menschen auch gerne hören. Er aber sprach / Morgen soltu jn hören.
+25:23 VND am andern tage / da Agrippas vnd Bernice kamen mit grossem geprenge / vnd giengen in das Richthaus mit den Heubtleuten vnd furnemesten Menner der stad / Vnd da es Festus hies / ward Paulus bracht.
+25:24 Vnd Festus sprach / Lieber könig Agrippa / vnd alle jr Menner / die jr mit vns hie seid / Da sehet jr den / vmb welchen mich die gantze menge der Jüden angelanget hat / beide zu Jerusalem vnd auch hie / vnd schreien / Er solle nicht lenger leben.
+25:25 Jch aber da ich vernam / das er nichts gethan hatte das des Todes werd sey / vnd er auch selber sich auff den Keiser berieff / hab ich beschlossen / jn zu senden.
+25:26 Von welchem ich nichts gewisses habe / das ich dem Herrn schreibe. Darumb habe ich jn lassen er für bringen fur euch / Allermeist aber fur dich / könig Agryppa / auff das ich nach geschehener erforschung haben müge / was ich schreibe.
+25:27 Denn es düncket mich vngeschickt ding sein / einem Gefangen zu schicken / vnd kein Vrsache wider jn anzeigen.

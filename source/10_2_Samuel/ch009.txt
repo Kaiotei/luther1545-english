@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 9
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 VND Dauid sprach / Jst auch noch jemand vberblieben von dem hause Saul / das ich barmhertzigkeit an jm thu / vmb Jonathan willen?
+9:2 Es war aber ein Knecht vom hause Saul / der hies Ziba / dem rieffen sie zu Dauid / Vnd der König sprach zu jm / Bistu Ziba? Er sprach / Ja / dein knecht.
+9:3 Der König sprach / Jst noch jemand vom hause Saul / das ich Gottes barmhertzigkeit an jm thu? Ziba sprach zum Könige / Es ist noch da ein Son Jonathan lahm an füssen.
+9:4 Der König sprach zu jm / Wo ist er? Ziba sprach zum Könige / Sihe / er ist zu Lodabar / im hause Machir des sons Ammiel.
+9:5 Da sandte der König Dauid hin / vnd lies jn holen von Lodabar / aus dem hause Machir des sons Ammiel.
+9:6 DA nu MephiBoseth der son Jonathan des sons Saul zu Dauid kam / fiel er auff sein angesicht vnd betet an. Dauid aber sprach / MephiBoseth. Er sprach / Hie bin ich dein knecht.
+NOTE: MephiBoseth Jonathan Son.
+9:7 Dauid sprach zu jm / Fürchte dich nicht / denn ich wil barmhertzigkeit an dir thun / vmb Jonathan deines Vaters willen / vnd wil dir allen Acker deines vaters Saul widergeben / Du aber solt teglich auff meinem Tisch das brot essen.
+9:8 Er aber betet an / vnd sprach / Wer bin ich dein Knecht / das du dich wendest zu einem todten Hunde / wie ich bin?
+XREF: 1. Reg. 18.
+9:9 DA rieff der König Ziba dem knaben Saul / vnd sprach zu jm / Alles was Sauls gewesen ist vnd seines gantzen Hauses / hab ich dem Son deines Herrn gegeben.
+9:10 So erbeite jm nu seinen Acker / du vnd deine Kinder vnd knechte / vnd bring es ein / das es deines Herrn son brot sey / das er sich neere / Aber MephiBoseth deines Herrn son sol teglich das brot essen auff meinem Tisch. Ziba aber hatte funffzehen Söne vnd zwenzig Knechte.
+9:11 Vnd Ziba sprach zum Könige / Alles wie mein Herr der König seinem Knechte geboten hat / so sol sein Knecht thun. Vnd MephiBoseth esse auff meinem Tische / wie der Königs kinder eins.
+9:12 Vnd MephiBoseth hatte einen kleinen Son der hies Micha / Aber alles was im hause Ziba wonete / das dienete MephiBoseth.
+NOTE: Micha MephiBoseth Son.
+9:13 MephiBoseth aber wonete zu Jerusalem / Denn er ass teglich auff des Königs tisch / vnd hincket mit seinen beiden füssen.

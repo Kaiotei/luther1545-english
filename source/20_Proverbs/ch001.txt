@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 1
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJs sind die Sprüch Salomo des königes Jsrael / Dauids son.
+1:2 Zu lernen Weisheit vnd zucht / verstand /
+1:3 klugheit / gerechtigkeit / recht vnd schlecht.
+1:4 Das die Albern witzig / vnd die Jünglinge vernünfftig vnd fürsichtig werden.
+1:5 WEr Weise ist / der höret zu vnd bessert sich / vnd wer Verstendig ist / der lesst jm raten.
+1:6 Das er verneme die Sprüche vnd jre deutung / die lere der Weisen vnd jr Beyspiel.
+1:7 Des HERRN furcht ist anfang zu lernen / Die Ruchlosen verachten weisheit vnd zucht.
+NOTE: Wer wol lernen wil / der mus zum ersten Gottfürchtig sein. Wer aber Gott geringe acht der fraget auch nach keiner Weisheit / vnd leidet keine straffe noch zucht.
+XREF: Psal. 111.; Syrach. 1.
+1:8 MEin kind / Gehorche der zucht deines Vaters / vnd verlas nicht das gebot deiner Mutter.
+1:9 Denn solchs ist ein schöner Schmuck deinem heubt / vnd eine Ketten an deinem halse.
+1:10 Mein kind / Wenn dich die bösen Buben locken / so folge nicht.
+1:11 Wenn sie sagen / Gehe mit vns / wir wöllen auff Blut lauren / vnd den Vnschüldigen on vrsache nachstellen /
+1:12 Wir wöllen sie lebendig verschlingen wie die Helle / vnd die Fromen / als die hinunter in die Gruben faren /
+1:13 Wir wöllen gros gut finden / wir wöllen vnser Heuser mit Raube füllen /
+1:14 Woge es mit vns / Es sol vnser aller ein Beutel sein.
+1:15 Mein kind / wandel den weg nicht mit jnen / were deinem Fus fur jrem Pfad.
+1:16 Denn jre Füsse lauffen zum bösen / vnd eilen Blut zuuergiessen.
+1:17 Denn es ist vergeblich / das Netze auswerffen fur den augen der Vogel.
+NOTE: Das ist ein Sprichwort / vnd wil sagen / Es gehet jnen wie man saget / Es ist vmb sonst das netze etc. Das ist / Jr furnemen wird feilen / Sie werden selbs vmbkommen.
+1:18 Auch lauren sie selbs vnternander auff jr Blut / vnd stellet einer dem andern nach dem leben.
+1:19 Also thun alle Geitzigen / das einer dem andern das Leben nimpt.
+1:20 DJe Weisheit klagt draussen / vnd lesst sich hören auff den gassen.
+1:21 Sie rufft in der thür am thor fornen vnter dem Volck / Sie redet jre wort in der Stad.
+1:22 Wie lange wolt jr Albern alber sein / vnd die Spötter lust zu spötterey haben / vnd die Ruchlosen die Lere hassen?
+1:23 Keret euch zu meiner straffe. Sihe / Jch wil euch eraus sagen meinen Geist / vnd euch meine wort kund thun.
+1:24 WEil ich denn ruffe / Vnd jr wegert euch / Jch recke meine Hand aus / Vnd niemand achtet drauff /
+1:25 vnd lasst faren allen meinen Rat / vnd wöllet meiner Straffe nicht.
+1:26 So wil ich auch lachen in ewrem Vnfal / vnd ewer spotten / wenn da kompt das jr fürchtet.
+1:27 Wenn vber euch kompt / wie ein Sturm / das jr fürchtet / vnd ewer vnfal als ein Wetter / wenn vber euch Angst vnd Not kompt.
+1:28 Denn werden sie mir ruffen / Aber ich werde nicht antworten / Sie werden mich früe suchen / vnd nicht finden.
+1:29 Darumb das sie hasseten die Lere / vnd wolten des HERRN furcht nicht haben /
+1:30 wolten meins Rats nicht / vnd lesterten alle meine Straffe.
+1:31 So sollen sie essen von den früchten jres wesens / vnd jres rats satt werden.
+1:32 Das die Albern gelüstet / tödtet sie / vnd der Ruchlosen glück bringt sie vmb.
+NOTE: Stulti uertunt se à consilijs uerbi ad carnalia etc.
+1:33 Wer aber mir gehorchet / wird sicher bleiben / vnd gnug haben / vnd kein Vnglück fürchten.

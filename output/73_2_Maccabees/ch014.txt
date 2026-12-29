@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — 2 Maccabees (2 Makkabäer) 14
+# German short name: 2Makk
+# Folder: 73_2_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 After three years after that, Judas and his own learned that Demetrius the son of Seleucus had arrived at Tripoli with great people and many ships,
+14:2 and had taken the land in, and struck Antiochus dead, together with Lysias that same one's guardian.
+14:3 But Alcimus, who had before been high priest, and had fallen away shamefully at the time of the persecution, and now thought that he might neither remain alive, nor come again to the high-priest's office,
+14:4 went to king Demetrius, in the hundred and fifty-first year, and brought him a golden crown, and palms, and olive-twigs, which belonged in the temple,
+14:5 and the first day he delayed, until he saw his time, which helped him to his raging. Now when Demetrius had him summoned into the council, and asked how it stood with the Jews, and what they intended,
+14:6 he answered thus: The Jews who call themselves the pious, whose captain is Judas Maccabeus, always stir up war and uproar, and let your kingdom have no peace.
+14:7 They have also robbed me of my fathers' glory, namely of the priesthood. Therefore I have come here,
+14:8 first, for the king's good, and that I mean it faithfully. Second, that I would also gladly provide counsel for my people; for with such disorder our whole family will go under.
+14:9 Therefore the king would look into the matters, and according to his famed goodness counsel and help the land and our whole family in these matters.
+14:10 For while Judas lives, it is not possible that there be peace in the land.
+14:11 When he had spoken such, the others also were enraged against Judas, and set Demetrius against him,
+14:12 so that he at once summoned Nicanor, the captain over the elephant-gear, and appointed him captain against the Jews.
+14:13 And he commanded him that he should kill Judas, and tear his heap apart, and set Alcimus in as high priest.
+14:14 Then all the heathen whom Judas had driven out of the land joined themselves to Nicanor, and hoped the misfortune of the Jews should be their good luck.
+14:15 Now when Judas and his own heard that Nicanor went against them, and the heathen everywhere joined themselves to him in heaps, they bestrewed themselves with ashes, and called on God, who has upheld his people from the world on, and publicly helped his little heap.
+14:16 Now when their captain commanded them, they made themselves up, and ran upon the enemies by the village of Dessa.
+14:17 But Simon, Judas's brother, attacked Nicanor, and Nicanor was almost struck, because the enemies attacked him before he became aware of them.
+14:18 Now when Nicanor heard that Judas had such bold people with him, who confidently wagered body and goods for their fatherland, he feared, and would make no battle with them,
+14:19 but sent to him Possidonius, Theodotus, and Mathathias, to make peace with him.
+14:20 Now when they consulted long over it, and their captain set the whole matter before the people, and they were of one mind in the matter, they consented to the treaty.
+14:21 And they agreed on a day, when both should come together alone. Now when the day came, one set each one a chair.
+14:22 And Judas appointed some in their armor, not far from it, so that the enemies not unexpectedly show him a trick, and they spoke their necessities with one another.
+14:23 And Nicanor remained a time at Jerusalem, and undertook nothing against them, and let his war-people draw off,
+14:24 and held Judas honorably before the people, and set himself friendly to him.
+14:25 He also admonished him that he should take a wife, and beget children. So Judas took a wife, and had good peace, and waited on his nourishment.
+14:26 Now when Alcimus saw that these two were one with one another, and had made peace, he went back again to Demetrius, and accused Nicanor, that he had become unfaithful; for he had made Judas, the king's enemy, high priest in his place.
+14:27 Then the king, through the villain's lies, was moved, and greatly angry, and wrote to Nicanor that it pleased him nothing at all that he had made a peace with the Jews, and commanded him, he should catch Maccabeus hurrying, and send him to Antioch.
+14:28 Now when such a command came to Nicanor, he was troubled, and was ill content that he should not keep faith, though Judas had incurred no guilt.
+14:29 But yet, because he dared not do against the king, he thought to catch him with a trick.
+14:30 But when Maccabeus marked that he set himself more unfriendly toward him than before, and let himself well think it meant nothing good, he took some to himself, and they hid themselves from him.
+14:31 But when Nicanor saw that Maccabeus had cleverly come beforehand of him, he went up to the beautiful holy temple, and commanded the priests who offered there, they should give him the man out.
+14:32 But when they swore high and dear, they did not know where he was, he stretched his right hand toward the temple,
+14:33 and swore, If you will not hand Judas over to me bound, I will drag this house of God down, and tear the altar over, and set a beautiful church for Bacchus in the place.
+14:34 And when he had said this, he went away. But the priests stretched their hands up to heaven, and called on him who has always protected our people,
+XREF: 1. Mac. 7.
+14:35 and said, LORD, though you need nothing, it has nonetheless pleased you well that your temple, in which you dwell, should be among us.
+14:36 Therefore, you holy God, to whom alone belongs everything that is holy, guard your house henceforth, which we have lately cleansed, so that it not be defiled again, and stop the evil mouths.
+14:37 But it was shown to Nicanor that one of the elders at Jerusalem, named Rhazis, was a man who loved the fathers' Law, and had a good praise everywhere, and such favor among his citizens that everyone called him the father of the Jews.
+14:38 Also he had before this time been accused and persecuted for that, and had manfully wagered body and life over the faith of the Jews.
+14:39 Now when Nicanor would show himself, how bitter an enemy he was to the Jews, he sent over five hundred war-servants, who should catch him;
+14:40 for he thought, if he had caught him, he would turn a great harm to them.
+14:41 But when they stormed the gate at the tower in which he was, and told them to bring fire, and kindled the gate, and he marked that he was caught, he would stab himself.
+NOTE: S. Augustine rightly condemns this piece. Therefore this book also has counted for nothing with the old fathers, though there is also otherwise much Jewishness in it.
+14:42 For he would rather die honorably than come into the hands of the godless, and be shamefully mocked by them. But in the fear he did not hit himself rightly.
+14:43 Now when they fell in on him in a heap, he escaped onto the walls, and hurled himself manfully down among the people.
+14:44 But they yielded for him, so that he had room, and he fell on the loins.
+14:45 But he still lived nonetheless, and made himself up in a fury, though he bled greatly, and the wounds hurt him, and ran through the people, and stepped onto a high rock.
+14:46 And when he had entirely bled out, he still took the guts out of the body, and threw them among the war-servants, and called to God, who is LORD over life and spirit. He would give him all this back. And so he died.

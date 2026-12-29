@@ -1,0 +1,63 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 14
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 Then the whole congregation flared up and cried, and the people wept that night.
+NOTE: Murmuring of the children of Jsrael, etc.
+14:2 And all the children of Jsrael murmured against Mosen and Aaron, and the whole congregation said to them: Ah, that we had died in Egypt-land, or still died in this wilderness!
+14:3 Why does the LORD lead us into this land, that our wives fall by the sword and our children become a prey? Is it not better that we move back into Egypten?
+14:4 And one said to the other: Let us raise up a captain and move back into Egypten.
+XREF: Deut. 1.; Psal. 106.
+14:5 But Mose and Aaron fell on their faces before the whole assembly of the congregation of the children of Jsrael.
+14:6 And Josua the son of Nun and Caleb the son of Jephunne, who had also explored the land, tore their garments,
+NOTE: Josua. Caleb.
+14:7 and said to the whole congregation of the children of Jsrael: The land that we have walked through to explore it is very good.
+14:8 If the LORD is gracious to us, then he will bring us into that same land and give it to us, a land in which milk and honey flow.
+14:9 Do not fall away from the LORD, and do not fear the people of this land; for we will devour them like bread. Their protection has departed from them; but the LORD is with us. Do not fear them.
+14:10 Then the whole people said one should stone them. Then the glory of the LORD appeared in the hut of the foundation to all the children of Jsrael.
+14:11 And the LORD said to Mose: How long does this people blaspheme me? And how long will they not believe in me, through all kinds of signs that I have done among them?
+14:12 So I will strike them with pestilence and destroy them, and make you into a greater and mightier people than this is.
+14:13 But Mose said to the LORD: Then the Egyptians will hear it, for you have led this people with your power out of their midst,
+14:14 and one will say to the inhabitants of this land, who have heard that you, LORD, are among this people, that you are seen face to face, and your cloud stands over them, and you, LORD, go before them in the pillar of cloud by day and pillars of fire by night;
+14:15 and if you would kill this people like one man, then the heathen who heard such report of you would say and speak:
+14:16 The LORD could by no means bring the people into the land that he had sworn to them; therefore he has slaughtered them in the wilderness.
+XREF: Deut. 9.; Exod. 13.
+14:17 So now let the power of the LORD become great, as you have said and spoken:
+NOTE: Moses' prayer for the people.
+14:18 The LORD is patient and of great mercy, and forgives misdeed and transgression, and leaves no one unpunished, but visits the misdeed of the fathers on the children into the third and fourth generation.
+14:19 So now be gracious to the misdeed of this people according to your great mercy, as you have also forgiven this people from Egypten until here.
+XREF: Exod. 34.
+14:20 And the LORD said: I have forgiven it, as you have said.
+14:21 But as truly as I live, all the world shall become full of the glory of the LORD.
+14:22 For all the men who have seen my glory and my signs that I have done in Egypten and in the wilderness, and have now tempted me ten times and have not obeyed my voice,
+14:23 none of them shall see the land that I have sworn to their fathers; also none shall see it who has blasphemed me.
+14:24 But my servant Caleb, because another spirit is with him and he has faithfully followed me, him I will bring into the land into which he has come, and his seed shall take it,
+14:25 in addition the Amalekites and Canaanites who dwell in the valley. Tomorrow turn and move into the wilderness on the way to the Reed Sea.
+XREF: Num. 26.; Deut. 1.; Deut. 2.; Psal. 95.; Josu. 14.
+14:26 And the LORD spoke with Mose and Aaron and said:
+14:27 How long does this evil congregation murmur against me? For I have heard the murmuring of the children of Jsrael which they have murmured against me.
+14:28 Therefore say to them: As truly as I live, says the LORD, I will do to you as you have said before my ears.
+14:29 Your bodies shall fall away in this wilderness, and all of you who are counted, from twenty years and over, who have murmured against me,
+14:30 you shall not come into the land over which I have lifted my hand, that I would let you dwell in it, except Caleb the son of Jephunne and Josua the son of Nun.
+XREF: Deut. 1.; Psal. 106.; Josu. 5.
+14:31 Your children, of whom you said, They will be a prey, them I will bring in, that they shall know the land that you reject.
+14:32 But you, together with your bodies, shall fall away in this wilderness.
+14:33 And your children shall be herdsmen in the wilderness forty years and carry your whoredom, until your bodies are all consumed in the wilderness.
+14:34 According to the number of the forty days in which you explored the land, yes, one day shall count for a year, so that they carry your misdeed forty years, that you become aware what it is when I withdraw my hand.
+14:35 I the LORD have said it; that I will also do to all this evil congregation that has rebelled against me. In this wilderness they shall all be consumed and die there.
+XREF: Psal. 95.
+14:36 So all the men whom Mose had sent to explore the land, and who had come back and made the whole congregation murmur against it, died through the plague before the LORD,
+14:37 because they made a report of the land that it was evil.
+14:38 But Josua the son of Nun and Caleb the son of Jephunne remained alive of the men who had gone to explore the land.
+14:39 And Mose spoke these words to all the children of Jsrael. Then the people mourned greatly.
+14:40 And they got up early in the morning and went up onto the height of the mountains and said: Here we are, and will go up to the place of which the LORD has said; for we have sinned.
+14:41 But Mose said: Why do you so go beyond the word of the LORD? It will not succeed for you.
+14:42 Do not go up, for the LORD is not among you, so that you are not struck before your enemies.
+14:43 For the Amalekites and Canaanites are there before you, and you will fall by the sword, because you have turned from the LORD; and the LORD will not be with you.
+XREF: Deut. 1.
+14:44 But they were stubborn to go up onto the height of the mountains; but the ark of the covenant of the LORD and Mose did not come out of the camp.
+14:45 Then the Amalekites and Canaanites who dwelt on the mountains came down and struck them and smashed them as far as Horma.

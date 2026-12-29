@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 1
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 These are the proverbs of Salomo the king of Jsrael, Dauid's son,
+1:2 to learn wisdom and discipline, understanding,
+1:3 prudence, righteousness, right and upright dealing;
+1:4 that the simple may become clever, and the young men sensible and circumspect.
+1:5 Whoever is wise listens and improves himself, and whoever is understanding lets himself be counseled,
+1:6 that he may perceive the proverbs and their interpretation, the teaching of the wise and their examples.
+1:7 The fear of the LORD is the beginning of learning; the reckless despise wisdom and discipline.
+NOTE: Whoever wants to learn well must first be God-fearing. But whoever holds God cheap also asks after no wisdom, and suffers no rebuke or discipline.
+XREF: Psal. 111.; Syrach. 1.
+1:8 My child, obey the discipline of your father, and do not forsake the commandment of your mother.
+1:9 For such is a beautiful ornament for your head, and a chain on your neck.
+1:10 My child, when the evil knaves entice you, do not follow.
+1:11 When they say: Go with us; we will lie in wait for blood, and lay snares for the innocent without cause;
+1:12 we will swallow them alive like hell, and the pious, as those who go down into the pit;
+1:13 we will find great goods; we will fill our houses with plunder;
+1:14 venture it with us; we shall all have one purse.
+1:15 My child, do not walk the way with them; keep your foot from their path.
+1:16 For their feet run to evil, and hasten to shed blood.
+1:17 For it is in vain to cast out the net before the eyes of the birds.
+NOTE: That is a proverb, and means: It goes with them as one says, It is for nothing that the net etc. That is, their undertaking will fail; they will perish themselves.
+1:18 They also lie in wait among themselves for their own blood, and one lays snares for the other's life.
+1:19 So do all the greedy, that one takes the life of the other.
+1:20 Wisdom laments outside, and lets herself be heard in the streets.
+1:21 She calls at the door, in front at the gate, among the people; she speaks her words in the city.
+1:22 How long will you simple ones be simple, and the mockers have delight in mockery, and the reckless hate teaching?
+1:23 Turn to my rebuke. See, I will speak out my Spirit to you, and make my words known to you.
+1:24 Since I call, and you refuse; I stretch out my hand, and no one heeds it,
+1:25 and you let all my counsel go, and will not have my rebuke,
+1:26 I too will laugh at your misfortune, and mock you when what you fear comes;
+1:27 when what you fear comes over you like a storm, and your misfortune like a tempest, when anguish and distress come over you.
+1:28 Then they will call me, but I will not answer; they will seek me early, and not find me.
+1:29 Because they hated teaching, and would not have the fear of the LORD,
+1:30 would not have my counsel, and blasphemed all my rebuke,
+1:31 they shall eat of the fruits of their conduct, and be filled with their own counsel.
+1:32 What the simple lust after kills them, and the fortune of the reckless brings them to ruin.
+NOTE: Fools turn themselves from the counsels of the word to carnal things, etc.
+1:33 But whoever obeys me will remain safe, and have enough, and fear no misfortune.

@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 21
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 When it now happened that we had parted from them, and sailed on, we came with a straight run to Cos, and the following day to Rhodes, and from there to Patara.
+21:2 And when we found a ship that sailed to Phenicia, we stepped into it, and sailed on.
+21:3 But when we came in sight of Cyprus, we left it on the left hand, and sailed into Syria, and landed at Tyre, for there the ship was to lay down the goods.
+21:4 And when we found disciples, we stayed there seven days. They told Paulus through the Spirit that he should not go up to Jerusalem.
+21:5 And it happened, when we had spent the days, we went out, and walked. And they all escorted us, with wives and children, out before the city, and knelt down on the shore, and prayed.
+21:6 And when we had blessed one another, we stepped into the ship. But those turned again to their own.
+21:7 But we completed the voyage from Tyre, and came to Ptolemais, and greeted the brothers, and stayed one day with them.
+21:8 The next day we went out, we who were about Paulus, and came to Cesarea, and went into the house of Philippus the evangelist, who was one of the seven, and stayed with him.
+NOTE: Philippus.
+21:9 That same one had four daughters, who were virgins, and prophesied.
+21:10 And as we stayed more days there, a prophet came down from Judea, named Agabus, and came to us.
+21:11 He took Paulus's belt, and bound his hands and feet, and said, Thus says the Holy Spirit, The man whose the belt is, the Jews will thus bind at Jerusalem, and hand him over into the Gentiles' hands.
+21:12 But when we heard such, we, and those who were of that same place, asked him that he not go up to Jerusalem.
+21:13 But Paulus answered, What are you doing, that you weep, and break my heart? For I am ready not to let myself be bound alone, but also to die at Jerusalem, for the sake of the name of the Lord Jhesu.
+21:14 But when he would not let himself be persuaded, we kept silent, and said, The Lord's will be done.
+XREF: Sup. 6; Sup. 11.
+21:15 And after those same days we unloaded ourselves, and went up to Jerusalem.
+NOTE: That is, we laid off our little gear, and left it there, that we might go the readier.
+21:16 But some disciples from Cesarea also came with us, and led us to one named Mnason of Cyprus, who was an old disciple, with whom we were to lodge.
+21:17 When we now came to Jerusalem, the brothers received us gladly.
+21:18 But the next day Paulus went in with us to Jacobus, and all the elders came there.
+21:19 And when he had greeted them, he told one thing after another what God had done among the Gentiles through his office.
+21:20 But when they heard that, they praised the Lord, and said to him, Brother, you see how many thousand Jews there are who have become believing, and are all zealots over the Law.
+21:21 But they have been informed against you, that you teach all the Jews who are among the Gentiles to fall away from Mose, and say they should not circumcise their children, nor walk after that same one's manner.
+21:22 What then now? By all means the multitude must come together, for it will come before them that you have come.
+21:23 So now do this that we tell you.
+21:24 We have four men who have a vow on them. Take those same ones to you, and let yourself be cleansed with them, and spend the cost on them, that they shear their heads, and all grasp that it is not so as they have been informed against you, but that you also walk here, and keep the Law.
+21:25 For to the believers out of the Gentiles we have written and decided that they shall keep none of these things, except only keep themselves from the idol-offering, from blood, from what is strangled, and from fornication.
+21:26 Then Paulus took the men to himself, and the next day let himself be cleansed together with them, and went into the temple, and let himself be seen, how he held out the days of the cleansing, until the offering was offered for each one among them. Num. 6; Act. 15.
+21:27 But when the seven days were to be completed, the Jews from Asia saw him in the temple, and stirred the whole people, laid hands on him, and cried,
+NOTE: Outcry of the Jews against Paulus.
+21:28 You men of Jsrael, help. This is the human who teaches all humans at all ends against this people, against the Law, and against this place. Also besides he has led the Greeks into the temple, and made this holy place common.
+21:29 For they had seen with him in the city Trophimus the Ephesian. That same one they meant Paulus had led into the temple.
+21:30 And the whole city was stirred, and there was a running-together of the people. But they seized Paulus, and dragged him out of the temple, and at once the doors were shut.
+XREF: Jnf. 24.
+21:31 But when they wanted to kill him, the cry came up before the uppermost head-man of the band, how all Jerusalem rose up.
+21:32 He at once took the war-servants and head-men to himself, and ran among them. But when they saw the head-man and the war-servants, they ceased to strike Paulus.
+21:33 But when the head-man came near, he took him, and ordered him bound with two chains, and asked who he was, and what he had done.
+21:34 But one cried this, the other that, in the people. But when he could learn nothing certain, because of the tumult, he ordered him led into the camp.
+21:35 And when he came to the steps, the war-servants had to carry him, for the force of the people.
+21:36 For much people followed after, and cried, Away with him.
+21:37 But as Paulus was now being led into the camp, he said to the head-man, Dare I speak with you? But he said, Can you speak Greek?
+21:38 Are you not the Egyptian who before these days made an uproar, and led out into the wilderness four thousand assassins?
+21:39 But Paulus said, I am a Jewish man of Tarsus, a citizen of a notable city in Cilicia. I ask you, allow me to speak to the people.
+21:40 But when he allowed him, Paulus stepped onto the steps, and beckoned to the people with the hand. When a great stillness now came, he spoke to them in Hebrew, and said,

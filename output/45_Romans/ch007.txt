@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 7
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 Do you not know, dear brothers (for I speak with those who know the Law), that the Law reigns over the human as long as he lives?
+7:2 For a woman who is under the husband is bound to the Law while the husband lives. But if the husband dies, then she is loose from the Law that concerns the husband.
+7:3 Now if she is with another man while the husband lives, she is called an adulteress. But if the husband dies, she is free from the Law, so that she is not an adulteress if she is with another man.
+7:4 So also, my brothers, you are put to death to the Law through the body of Christi, that you are with another, namely with him who is raised from the dead, so that we may bring God fruit.
+NOTE: The old human has the conscience as his own with sins, as a husband his wife. But when the old human dies through grace, the conscience becomes free from sins, so that the Law also can no longer reproach it with the sin and make it subject to the old human.
+7:5 For when we were in the flesh, then the sinful lusts (which stirred themselves through the Law) were powerful in our members, to bring fruit to death.
+7:6 But now we are loose from the Law, and have died away to it that held us captive, so that we shall serve in the new being of the Spirit, and not in the old being of the letter.
+7:7 What then shall we say now? Is the Law sin? Let that be far. But sin I did not know except through the Law. For I knew nothing of lust, if the Law had not said, Do not let yourself lust.
+7:8 But then sin took occasion from the commandment, and stirred up in me all kinds of lust. For without the Law sin was dead.
+7:9 But I once lived without Law. But when the commandment came, sin became alive again,
+7:10 But I died. And it was found that the commandment reaches to death for me, which was yet given to me for life.
+7:11 For sin took occasion from the commandment, and deceived me, and killed me through that same commandment.
+7:12 The Law is indeed holy, and the commandment holy, right, and good.
+7:13 Has then that which is good become a death to me? Let that be far. But sin, so that it might appear as it is sin, has worked death for me through the good, so that sin might become beyond measure sinful through the commandment.
+7:14 For we know that the Law is spiritual, but I am fleshly, sold under sin.
+7:15 For I do not know what I do. For I do not do what I will, but what I hate, that I do.
+7:16 But if I do that which I do not will, then I consent that the Law is good.
+7:17 So now I do not do that same, but the sin that dwells in me.
+7:18 For I know that in me, that is, in my flesh, dwells nothing good. Willing I have indeed, but accomplishing the good I do not find.
+7:19 For the good that I will, that I do not do, but the evil that I do not will, that I do.
+7:20 But if I do what I do not will, then I do not do that same, but the sin that dwells in me.
+NOTE: Doing does not mean here accomplishing the work, but feeling the lusts, that they stir. But accomplishing is living wholly pure without lust; that does not happen in this life.
+7:21 So now I find for myself a law, I who will to do the good, that the evil clings to me.
+7:22 For I have delight in God's law according to the inward human.
+NOTE: Inward human means here the spirit born of grace, which in the saints fights against the outward, that is, reason, sense, and everything that is nature in human.
+7:23 But I see another law in my members, that fights against the law in my mind, and takes me captive in the law of sin, which is in my members.
+7:24 I wretched human, who will redeem me from the body of this death?
+NOTE: Death he calls here the misery and the toil in the fight with sin. As in Exo. 8 Pharao says, Take this death (that was the locusts) from me.
+7:25 I thank God through Jhesum Christ our Lord. So now I serve with the mind the law of God, but with the flesh the law of sins.

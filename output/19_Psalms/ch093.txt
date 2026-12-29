@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 93
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+93:1 The LORD is King and gloriously adorned; the LORD is adorned, and has begun a kingdom as wide as the world is, and has prepared it so that it shall remain.
+93:2 From then on your throne stands fast; you are eternal.
+93:3 LORD, the water-streams rise up, the water-streams raise up their roaring, the water-streams lift up the waves.
+93:4 The water-waves in the sea are great and roar horribly; but the LORD is still greater on high.
+93:5 Your Word is a right teaching; holiness is the ornament of your house forever.

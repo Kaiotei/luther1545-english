@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 5
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 VND am dritten tage zog sich Esther königlich an / vnd trat in den hof am Hause des Königes inwendig gegen dem Hause des Königes / Vnd der König sass auff seinem königlichen Stuel im königlichen Hause / gegen der thür des hauses.
+5:2 Vnd da der König sahe Esther die königin stehen im Hofe / fand sie gnade fur seinen augen / Vnd der König recket den gülden Scepter in seiner hand gegen Esther. Da trat Esther erzu / vnd rüret die spitzen des Scepters an.
+5:3 Da sprach der König zu jr / Was ist dir Esther königin? vnd was fodderstu? Auch die helffte des Königreichs sol dir gegeben werden?
+5:4 Esther sprach / Gefellet es dem Könige / so kome der König vnd Haman heute zu dem Mal / das ich zugericht habe.
+5:5 Der König sprach / Eilet / das Haman thue / was Esther gesagt hat. DA nu der König vnd Haman zu dem Mal kamen / das Esther zugericht hatte /
+5:6 sprach der König zu Esther / da er wein getruncken hatte / Was bittestu Esther? Es sol dir gegeben werden / vnd was fodderstu? auch die helfft des Königreichs / es sol geschehen.
+5:7 Da antwortet Esther / vnd sprach / Mein bitt vnd beger ist /
+5:8 hab ich gnade gefunden fur dem Könige / vnd so es dem Könige gefellet / mir zu geben meine bitte / vnd zu thun mein beger / So kome der König vnd Haman zu dem Mal das ich fur sie zurichten wil / So wil ich morgen thun was der König gesaget hat.
+5:9 DA gieng Haman des tages hin aus frölich vnd guts muts. Vnd da er sahe Mardachai im thor des Königes / das er nicht auffstund / noch sich fur jm beweget / ward er vol zorns vber Mardachai /
+5:10 Aber er enthielt sich. Vnd da er heim kam / sand er hin vnd lies holen seine Freunde / vnd sein weib Seres /
+5:11 vnd erzelet jnen die herrligkeit seines Reichthums vnd die menge seiner Kinder / vnd alles wie jn der König so gros gemacht hette / vnd das er vber die Fürsten vnd knechte des Königes erhaben were.
+5:12 Auch sprach Haman / Vnd die königen Esther hat niemand lassen komen mit dem Könige zum mal / das sie zugericht hat / on mich / vnd bin auch morgen zu jr geladen mit dem Könige.
+5:13 Aber an dem allen habe ich keinen gnüge / so lange ich sehe den Jüden Mardachai am Königs thor sitzen.
+5:14 DA sprach zu jm sein weib Seres vnd alle seine Freunde / Man mache einen Bawm funffzig ellen hoch vnd sage morgen dem Könige / das man Mardachai dran henge / so kompstu mit dem Könige frölich zum Mal. Das gefiel Haman wol vnd lies einen Bawm zurichten.

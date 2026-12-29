@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 121
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+121:1 A song in the higher choir. I lift up my eyes to the mountains, from which help comes to me.
+121:2 My help comes from the LORD, who made heaven and earth.
+121:3 He will not let your foot slip, and he who guards you does not sleep.
+121:4 See, the guardian of Jsrael neither sleeps nor slumbers.
+121:5 The LORD guards you; the LORD is your shade over your right hand,
+121:6 so that the sun does not strike you by day, nor the moon by night.
+121:7 The LORD guard you from all evil; may he guard your soul.
+121:8 The LORD guard your going out and coming in, from now on to eternity.

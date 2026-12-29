@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 8
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 Ein Psalm Dauids / vor zu singen / auff der Githith.
+8:2 HERR vnser Herrscher / wie herrlich ist dein Name in allen Landen / Da man dir dancket im Himel.
+8:3 Aus dem munde der Jungen kinder vnd Seuglingen hastu eine Macht zugericht / vmb deiner Feinde willen / Das du vertilgest den Feind vnd den Rachgirigen.
+XREF: Matth. 21.
+8:4 Denn ich werde sehen die Himel deiner Finger werck / Den Monden vnd die Sterne die du bereitest.
+8:5 WAs ist der Mensch / das du sein gedenckest / Vnd des Menschen kind / Das du dich sein annimpst?
+XREF: Ebre. 2.
+8:6 Du wirst jn lassen eine kleine zeit von Gott verlassen sein / Aber mit ehren vnd schmuck wirstu jn krönen.
+8:7 Du wirst jn zum Herrn machen vber deiner Hende werck / Alles hastu vnter seine Füsse gethan.
+8:8 Schafe vnd ochsen allzumal / Da zu auch die wilden Thier.
+NOTE: Die Christen sollen auch zu essen haben auff Erden.
+8:9 Die vögel vnter dem Himel / vnd die fisch im Meer / Vnd was im meer gehet.
+8:10 HERR vnser Herrscher / Wie herrlich ist dein Name in allen Landen.

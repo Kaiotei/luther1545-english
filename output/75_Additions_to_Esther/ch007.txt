@@ -1,0 +1,15 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 7
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 And Mardocheus said, God has ordered everything.
+7:2 I remember my dream, and it has gone just as I dreamed.
+7:3 The little spring, which became a great water-stream, when the sun shone and it became bright, that is Esther, whom the king has taken as spouse, and made queen.
+7:4 The two dragons are I and Haman.
+7:5 The one means the heathen, who came together, and would wipe out the name of the Jews.
+7:6 The other means my people Jsrael, which called to the LORD, and the LORD helped his people, and redeemed us from this misfortune. He does great signs and wonders among the heathen; for he has always kept a distinction between his people and the heathen. And when the little hour has come, that the heathen have been at their proudest, and we at our weakest, and that God should judge, he has thought of his people, and given his inheritance the victory.
+7:7 And these days one shall keep in the month Adar, on the fourteenth and fifteenth day of that same month, in all joys, and with high diligence, when the people comes together. And it shall be kept so forever in the people of Jsrael. - End of the pieces in Esther.

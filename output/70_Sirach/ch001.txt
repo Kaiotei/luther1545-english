@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 1
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 All wisdom is from God the LORD, and is with him forever.
+1:2 Who has thought beforehand how much sand in the sea, how many drops in the rain, and how many days of the world there should be?
+1:3 Who has measured beforehand how high the heaven, how broad the earth, how deep the sea should be? Who has ever taught God what he should make?
+1:4 For his wisdom is before all things.
+1:5 The word of God the All-highest is the spring of wisdom, and the eternal commandment is her source.
+1:6 Who else could know how one should obtain wisdom and cleverness?
+1:7 There is one, the All-highest, the Creator of all things, almighty, a mighty king, and very terrible,
+1:8 who sits on his throne, a ruling God.
+1:9 He has proclaimed her through his Holy Spirit. He has thought, known, and measured everything beforehand.
+1:10 And he has poured out wisdom over all his works, and over all flesh, according to his grace, and gives her to those who love him.
+1:11 The fear of the LORD is honor and fame, joy, and a beautiful crown.
+1:12 The fear of the LORD makes the heart glad, and gives joy and delight forever.
+1:13 Whoever fears the LORD, it will go well with him in the last need, and he will at last keep the blessing.
+1:14 To love God, that is the most beautiful wisdom of all,
+1:15 and whoever sees her loves her; for he sees what great wonders she does.
+1:16 The fear of the LORD is the beginning of wisdom, and is in the heart's ground alone with the believers, and dwells alone with the elect women, and one finds her alone with the righteous and the believers.
+XREF: Psal. 111; Prouer. 1.
+1:17 The fear of the LORD is the right service of God.
+1:18 It guards and makes the heart pious, and gives joy and delight.
+1:19 Whoever fears the LORD, it will go well with him, and when he needs comfort, he will be blessed.
+1:20 To fear God is the wisdom that makes rich, and brings all good with it.
+1:21 She fills the whole house with her gifts, and every chamber with her treasure.
+1:22 The fear of the LORD is a crown of wisdom,
+1:23 and gives rich peace and salvation.
+1:24 This wisdom makes rightly clever people, and whoever holds fast to her, she helps him out with honor.
+1:25 To fear the LORD is the root of wisdom, and her branches green forever.
+1:26 The fear of the LORD wards off sin.
+1:27 For whoever goes without fear does not please God, and his impudence will hurl him down.
+1:28 But a humble one waits for the time that will comfort him.
+1:29 For though his cause is pressed down for a time,
+1:30 yet the pious will praise his wisdom.
+1:31 To the godless, God's word is an abomination; for it is a treasure of wisdom that is hidden from him.
+1:32 My son, if you will become wise, learn the commandments. So God will give you wisdom.
+1:33 For the fear of the LORD is the right wisdom and discipline, and faith and patience please God well.
+1:34 See to it that your fear of God not be hypocrisy, and do not serve him with a false heart.
+1:35 Do not seek fame with the people through hypocrisy, and see to it what you speak, believe, or intend.
+1:36 And do not lift yourself up, so that you not fall, and come to shame,
+1:37 and the LORD reveal your tricks, and hurl you down publicly before the people,
+1:38 because you have not served God in right fear, and your heart has been false.

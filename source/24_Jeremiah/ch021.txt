@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 21
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 DJs ist das wort / so vom HERRN geschach / zu Jeremia / da der könig Zedekia zu jm sandte / Pashur / den son Malchia / vnd Zephanja der son Maeseja des Priesters / vnd lies jm sagen /
+21:2 Frage doch den HERRN fur vns / Denn NebucadNezar / der könig zu Babel / streit wider vns / Das der HERR doch mit vns thun wolle nach allen seinen Wundern / damit er von vns abzöge.
+NOTE: Dieser könig wird hie vnd offt hernach NebucadRezar (der doch sonst NebucadNezar) genennet.
+21:3 JEremia sprach zu jnen / So sagt Zedekia /
+21:4 das spricht der HERR der Gott Jsrael / Sihe / Jch wil die Waffen zurück wenden / die jr in ewren Henden habt / damit jr streitet wider den könig zu Babel / vnd wider die Chaldeer / welche euch draussen an der Mauren belegert haben / vnd wil sie zu hauff samlen mitten in der Stad.
+21:5 Vnd ich wil wider euch streiten / mit ausgereckter Hand / mit starckem Arm / mit grossem zorn / grim vnd vnbarmhertzigkeit /
+21:6 Vnd wil die bürger dieser Stad schlahen / beide Menschen vnd Vieh / das sie sterben sollen / durch eine grosse Pestilentz.
+21:7 Vnd darnach (spricht der HERR) wil ich Zedekia den könig Juda / sampt seinen Knechten vnd dem Volck / das in dieser Stad fur der Pestilentz / Schwert vnd Hunger / vberbleiben wird / geben in die hende NebucadNezar dem könige zu Babel / vnd in die hende jrer Feinde / vnd in die hende dere / so jnen nach dem Leben stehen / Das er sie mit der scherffe des Schwerts also schlahe / das kein schonen noch gnade / noch barmhertzigkeit da sey.
+21:8 VND sage diesem volck / so spricht der HERR / Sihe / Jch lege euch fur den weg zum Leben / vnd den weg zum Tode.
+21:9 Wer in dieser Stad bleibt Der wird sterben müssen durchs Schwert / Hunger vnd Pestilentz / Wer aber hinaus sich gibt zu den Chaldeern / die euch belegern / der sol lebendig bleiben / vnd sol sein Leben / als eine Ausbeute behalten.
+21:10 Denn ich hab mein Angesicht vber diese Stad gericht / zum vnglück vnd zu keinem guten / spricht der HERR / Sie sol dem Könige zu Babel vbergeben werden / das er sie mit Fewer verbrenne.
+21:11 VND höret des HERRN wort / vom Hause des königes Juda.
+21:12 Du haus Dauid / so spricht der HERR / Haltet des morgens Gericht vnd errettet den beraubten aus des Freuelers hand / Auff das mein grim nicht ausfare / wie ein Fewr / vnd brenne also / das niemand lesschen müge / vmb ewr böses wesen willen.
+21:13 Sihe spricht der HERR / Jch sage dir / die du wonest im Grunde / in dem Felsen / vnd auff der Ebene / vnd sprichst / Wer wil vns vberfallen / oder in vnser Feste komen?
+21:14 Jch wil euch heimsuchen (spricht der HERR) nach der frucht ewers thun / Jch wil ein Fewr anzünden in jrem walde / Das sol alles vmbher verzeren.
+XREF: Jere. 38.

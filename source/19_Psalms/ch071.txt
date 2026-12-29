@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 71
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+71:1 HERR ich trawe auff dich / Las mich nimer mehr zu schanden werden.
+71:2 Errette mich durch deine Gerechtigkeit / vnd hilff mir aus / Neige deine Ohren zu mir / vnd hilff mir.
+71:3 Sey mir ein starcker Hort / da hin ich jmer fliehen müge / Der du zugesagt hast mir zu helffen / Denn du bist mein Fels vnd meine Burg.
+71:4 MEin Gott hilff mir aus der hand des Gottlosen / Aus der hand des Vnrechten vnd Tyrannen.
+71:5 Denn du bist meine Zuuersicht / HErr HERR / meine Hoffnung von meiner Jugent an.
+71:6 Auff dich hab ich mich verlassen von Mutter leibe an / Du hast mich aus meiner Mutter leibe gezogen / Mein rhum ist jmer von dir.
+71:7 JCh bin fur vielen wie ein Wunder / Aber du bist meine starcke Zuuersicht.
+71:8 Las meinen mund deines rhumes / Vnd deines preises vol sein teglich.
+71:9 Verwirff mich nicht in meinem Alter / Verlas mich nicht wenn ich schwach werde.
+71:10 Denn meine Feinde reden wider mich / Vnd die auff meine Seele halten / beraten sich mit einander.
+71:11 Vnd sprechen / Gott hat jn verlassen / Jaget nach vnd ergreifft jn / Denn da ist kein Erretter.
+71:12 GOtt sey nicht ferne von mir / Mein Gott eile mir zu helffen.
+71:13 Schemen müssen sich vnd vmbkomen / die meiner Seele wider sind / Mit schand vnd hohn müssen sie vberschüttet werden / die mein Vnglück suchen.
+71:14 JCh aber wil jmer harren / Vnd wil jmer deines Rhumes mehr machen.
+71:15 Mein mund sol verkündigen deine Gerechtigkeit / Teglich dein Heil / die ich nicht alle zelen kan.
+71:16 Jch gehe ein her in der Krafft des HErrn HERRN / Jch preise deine Gerechtigkeit allein.
+71:17 Gott du hast mich von Jugent auff geleret / Darumb verkündige ich deine Wunder.
+71:18 AVch verlas mich nicht Gott im Alter / wenn ich graw werde / Bis ich deinen Arm verkündige Kinds kindern / vnd deine Krafft allen die noch komen sollen.
+71:19 Gott deine Gerechtigkeit ist hoch / der du grosse ding thust / Gott wer ist dir gleich?
+71:20 DEnn du lessest mich erfaren viel vnd grosse Angst / Vnd machst mich wider lebendig / Vnd holest mich wider aus der tieffe der Erden erauff.
+71:21 Du machest mich seer gros / Vnd tröstest mich wider.
+71:22 SO dancke ich auch dir mit Psalterspiel fur deine Trewe / mein Gott / Jch lobsinge dir auff der Harffen du Heiliger in Jsrael.
+71:23 MEine Lippen vnd meine Seele / die du erlöset hast / Sind frölich / vnd lobsingen dir.
+71:24 Auch tichet meine Zunge teglich von deiner Gerechtigkeit / Denn schemen müssen sich vnd zu schanden werden / die mein Vnglück suchen.

@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 120
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+120:1 A song in the higher choir. I call to the LORD in my distress, and he hears me.
+120:2 LORD, rescue my soul from the lying mouths and from the false tongues.
+120:3 What can the false tongue do to you? And what can it accomplish?
+120:4 It is like sharp arrows of a strong man, like fire in juniper.
+NOTE: It blazes and burns greatly, for it is fat and burns readily. So the heretical teaching also takes hold with great force, and burns very readily.
+120:5 Woe is me, that I am a stranger among Mesech; I must dwell among the huts of Kedar.
+120:6 It becomes long for my soul to dwell with those who hate peace.
+120:7 I keep peace; but when I speak, they begin war.

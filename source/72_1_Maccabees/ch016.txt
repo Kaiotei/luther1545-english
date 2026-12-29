@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 16
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 DArumb zog Johannes von Gaza hinauff zu seinem vater Simon vnd zeiget jm an / das jnen Cendebeus ins Land gefallen were / vnd hette schaden gethan.
+16:2 DA foddert Simon seine zween eltesten Söne fur sich / Judam vnd Johannem / vnd sprach zu jnen. Jch vnd meine Brüder vnd meins Vaters haus / haben von Jugent auff bis zu dieser zeit Kriege gefürt / wider die Feinde des volcks Jsrael / vnd Gott hat vns glück gegeben / das Jsrael offt durch vnser hende errettet ist.
+16:3 Dieweil ich aber nu alt vnd schwach bin / So solt jr an mein vnd meiner Brüder stat tretten / vnd solt ausziehen / vnd fur ewer Volck streiten / Gott wolle euch von Himel helffen / vnd bey euch sein.
+16:4 VND er lies im Lande wehlen zwenzig tausent Man / vnd etliche Reisigen / Mit diesem Hauffen / zogen Johannes vnd Judas wider Cendebeum / vnd lagen vber nacht zu Modin.
+16:5 Morgens aber da sie von Modin ins Blachfeld kamen / zog ein gros Heer zu ross vnd fuss gegen jnen daher / Nu war ein Bach zwischen beiden Heern.
+16:6 Da zog Johannes an den Bach / vnd keret sich gegen den Feinden. Da er aber sahe / das das Volck eine schew hatte / sich in das wasser zubegeben / da wagt er sich erstlich hinein / vnd kam vber das wasser / Da der Hauffe dieses sahe / folgeten sie jm nach.
+16:7 DArnach machet Johannes seine ordnung zur Schlacht / vnd ordnet die reisigen neben das fussuolck / Aber die Feinde hatten viel einen mechtigern reisigen Zeug.
+16:8 Da aber Johannes drometen lies / mit der Priester posaunen / vnd die Feinde angreiff / Da gab Cendebeus die flucht / sampt seinem Heer / vnd worden viel verwundet vnd erstochen / Die vbrigen aber flohen in einen festen Flecken.
+16:9 Jn dieser Schlacht / ward Judas Johannes bruder auch verwundet. Aber Johannes jaget den Feinden nach / bis an die festung Cedron /
+16:10 Vnd die Feinde flohen auff die Festungen / auff dem lande bey Azod. Da verbrennet Johannes die selbigen Festungen / das den Feinden bey zwey tausent Man vmbkamen. Darnach zog Johannes wider heim ins land Juda.
+16:11 ES war aber ein Heubtman vber das land Jeriho / mit namen Ptolemeus / der son Abobi / der war seer reich /
+16:12 Vnd der Hohepriester Simon hatte jm eine Tochter gegeben.
+16:13 Darumb war er stoltz / vnd trachtet darnach / das er Herr im lande würde / vnd vnterstund sich den Simon vnd seine Söne mit listen vmbzubringen.
+16:14 DA nu Simon vmbher zog im lande Juda / die Regiment zu besehen vnd zubestellen / vnd gen Jericho kam mit zween Sönen / Matathia vnd Juda / im hundert vnd sieben vnd siebenzigsten jar / im eilfften monden / welcher heisst Sabat /
+NOTE: Jst der monat Januarius
+16:15 Da empfienge sie der son Abobi in seine Burg / welche heisst Doch / vnd richtet jnen ein herrlich Mahl zu / Aber es war eitel betrug / Denn heimlich versteckt er Kriegsuolck darein.
+16:16 Vnd da Simon vnd seine Söne frölich waren / vnd wol getruncken hatten / macht sich Ptolemeus auff mit seinen Knechten / vnd namen jre Waffen / vnd fielen ein zu Simon ob dem Mahl / vnd schlugen jn sampt den zween Sönen vnd Knechten tod.
+16:17 Diese schendliche vntrew that Ptolemeus in Jsrael / vnd thet jm solche bosheit fur seine wolthat
+16:18 DArnach schreib er solchs dem könig Antiocho / vnd bat / das er jm Kriegsvolck zu hülffe schicken wolt / das Land vnd die Stedte mit aller nützung einzunemen.
+16:19 Er sendet auch einen Hauffen gen Gaza / den Johannem vmb zu bringen / Vnd schreib an die Heubtleute / das sie zu jm komen solten / so wolt er jnen grossen Sold vnd Geschencke geben.
+16:20 Auch schicket er Kriegsuolck / Jerusalem vnd das Heiligthum einzunemen.
+16:21 ABer ein Bot kam zuuor gen Gaza / Der saget Johanni / das sein Vater vnd seine Brüder vmbkomen waren / vnd das bestellet were / das man jn auch vmbbringen solte.
+16:22 Da Johannes solchs höret / entsatzt er sich seer / vnd lies die Leute fahen / die geschickt waren jn vmbzubringen. Vnd da er befand / das sie jn wolten ermordet haben / lies er sie tödten.
+16:23 WAS aber Johannes ernach weiter gethan hat / vnd die Kriege / die er gefurt hat / vnd wie er regiert vnd gebawet hat /
+16:24 Das ist alles beschrieben in einem eigen Buch / von der zeit seines Regiments / so lange er nach seinem Vater Hoherpriester gewesen ist. - Ende des ersten Buchs Maccabeorum.

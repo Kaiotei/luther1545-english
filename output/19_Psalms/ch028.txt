@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 28
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 A Psalm of Dauid. When I call to you, LORD my refuge, do not keep silent toward me; lest, if you keep silent, I become like those who go down into hell.
+28:2 Hear the voice of my pleading when I cry to you, when I lift up my hands to your holy choir.
+28:3 Do not draw me away among the godless and among the evildoers, who speak friendly with their neighbor and have evil in their heart.
+28:4 Give to them according to their deed and according to their evil being; give to them according to the works of their hands; repay them what they have deserved.
+28:5 For they will not heed the doing of the LORD, nor the works of his hands; therefore he will break them down and not build them up.
+28:6 Praised be the LORD, for he has heard the voice of my pleading.
+28:7 The LORD is my strength and my shield; in him my heart hopes, and I am helped; and my heart is joyful, and I will thank him with my song.
+28:8 The LORD is their strength; he is the strength that helps his Anointed.
+28:9 Help your people and bless your inheritance, and pasture them and lift them up forever.

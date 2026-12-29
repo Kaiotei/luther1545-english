@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 7
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 VND sie kereten zum Raguel ein / vnd Raguel empfieng sie mit freuden.
+7:2 Vnd er sahe Tobiam an / vnd sprach zu der Hanna seinem Weibe / wie gleich sihet der junge Gesell vnserm Vetter.
+7:3 Vnd als er das saget / sprach er / Von wanne seid jr / lieben Brüder?
+7:4 Sie sprachen aus dem stam Naphthali sind wir / von den Gefangenen in Nineue.
+7:5 Raguel sprach zu jnen / Kennet jr Tobiam meinen Bruder? Sie sprachen / Ja wir kennen jn wol.
+7:6 Vnd als er nu viel guts von Tobia redet / sprach der Engel zu Raguel / Der Tobias / nach dem du fragest / ist dieses Jünglings Vater.
+7:7 Vnd Raguel neiget sich gegen jm / weinet / vnd fiel jm vmb den hals / vnd küsset jn / vnd sprach / O mein lieber Son / Gesegnet seiestu / Denn du bist eines rechten fromen Mannes son.
+7:8 Vnd Hanna sein weib / vnd Sara jre tochter fiengen auch an zu weinen.
+7:9 DArnach hies Raguel einen Scheps schlachten / vnd das Mal bereiten.
+7:10 Vnd als sie sie baten / das sie sich wolten zu Tisch setzen / sprach Tobias / Jch wil heute nicht essen noch trincken / du gewerest mich denn einer Bitte / vnd sagest mir zu / Saram deine tochter zu geben.
+7:11 Da das Raguel höret / erschrack er / Denn er dachte / was den sieben Mennern widerfaren war / welchen er zuuor seine Tochter gegeben hatte / vnd furchte sich / es möchte diesem auch also gehen.
+7:12 Vnd da er nicht antworten wolt / sprach der Engel zu jm / Schewe dich nicht / jm die Magd zu geben / Deine tochter ist jm bescheret zum Weibe / weil er Gott fürchtet / Darumb hat deine Tochter keinem andern werden mögen.
+7:13 DA sprach Raguel / Jch zweiuel nicht / das Gott meine heisse threnen vnd Gebet erhöret habe /
+7:14 vnd gleube / das er euch habe darumb lassen zu mir komen / das meine Tochter diesen kriegen wird / aus jrem Geschlecht nach dem gesetz Mose / Vnd nu hab keinen zweiuel / ich wil dir sie geben.
+7:15 Vnd nam die Hand der Tochter / vnd schlug sie Tobie in die hand / vnd sprach / Der Gott Abraham / der Gott Jsaac / der Gott Jacob / sey mit euch / vnd helffe euch zusamen / vnd gebe seinen Segen reichlich vber euch.
+7:16 Vnd sie namen einen Brieff / vnd schrieben die Ehestifftung /
+7:17 vnd lobten Gott / vnd hielten Malzeit.
+7:18 Vnd Raguel rieff zu sich Hannam sein weib / vnd hies sie die ander Kamer zurichten.
+7:19 Vnd füreten hinein Saram seine tochter / vnd sie weinet.
+7:20 Vnd er sprach zu jr / Sey getrost meine Tochter / Der HERR des Himels gebe dir freude / fur das leid / das du erlidden hast.

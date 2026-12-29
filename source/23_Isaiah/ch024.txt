@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 24
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 SJhe der HERR macht das Land lehr vnd wüste / vnd wirfft vmb was drinnen ist / vnd zustrewet seine Einwoner.
+24:2 Vnd gehet dem Priester wie dem Volck / dem Herrn wie dem Knecht / der Frawen wie der Magd / dem Verkeuffer wie dem Keuffer / dem Leiher wie dem Borger / dem Manenden wie dem Schüldiger.
+24:3 Denn das Land wird lehr vnd beraubet sein / Denn der HERR hat solchs geredt.
+24:4 Das Land stehet jemerlich vnd verderbt / der Erdboden nimpt abe vnd verdirbt / die Höhesten des volcks im Lande nemen abe.
+24:5 Das Land ist entheiliget von seinen Einwonern / Denn sie vbergehen das Gesetz / vnd endern die Gebot / Vnd lassen faren den ewigen Bund.
+XREF: Osee. 4.
+24:6 DArumb frisset der Fluch das Land / denn sie verschuldens die drinnen wonen / Darumb verdorren die Einwoner des Lands / das wenig Leute vber bleiben.
+24:7 Der Most verschwindet / der Weinstock verschmacht / vnd alle die von hertzen frölich waren seufftzen.
+24:8 Die freude der Paucken feiret / das jauchtzen der Frölichen ist aus / vnd die freude der Harffen hat ein ende.
+24:9 Man singet nicht beim Weintrincken / vnd gut Getrenck ist bitter denen so es trincken.
+24:10 Die lehre Stad ist zubrochen / alle Heuser sind zugeschlossen / das niemand hin ein gehet.
+24:11 Man klagt wein auff den Gassen / das alle Freude weg ist / alle wonne des Landes da hin ist.
+24:12 Eitel wüstung ist in der Stad blieben / vnd die Thor stehen öde.
+24:13 DEnn es gehet im Lande vnd im Volck eben / Als wenn ein Olebawm ab gepflockt ist / Als wenn man nachlieset / so die Weinerndte aus ist.
+24:14 Die selbigen heben jre stimme auff / vnd rhümen / vnd jautzen vom Meer her / vber der herrligkeit des HERRN.
+24:15 So spreiset nu der HERRN in Gründen / in den Jnsulen des Meeres den namen des HERRN / des Gottes Jsrael.
+XREF: Sup. 17.
+24:16 WJr hören Lobesang vom ende der Erden / zu ehren dem Gerechten. Vnd ich mus sagen / Wie bin ich aber so Mager? Wie bin ich aber so mager? Weh mir / Denn die Verechter verachten / ja die Verechter verachten.
+NOTE: Die Heiden loben Gott mit hauffen vnd vnser Volck ist so dünne vnd wenig die solchs thun.
+24:17 DArumb kompt vber euch Einwoner des Landes / schrecken / grube vnd strick.
+24:18 Vnd ob einer entflöhe fur dem geschrey des schreckens. So wird er doch in die Gruben fallen / Kompt er aus der gruben / So wird er doch im Strick gefangen werden. Denn die fenster in der Höhe sind auffgethan / vnd die grundfeste der Erden beben.
+24:19 Es wird dem Lande vbel gehen vnd nichts gelingen / vnd wird zufallen.
+24:20 Das Land wird daumeln wie ein Trunckener / vnd weggefürt / wie eine hütte / Denn seine missethat drückt es / das es fallen mus / vnd kan nicht stehen bleiben.
+24:21 ZV der zeit wird der HERR heimsuchen die hohe Ritterschafft / so in der höhe sind / vnd die Könige der erden / so auff Erden sind.
+24:22 Das sie versamlet werden in ein Bündlin zur Gruben / vnd verschlossen werden im Kercker / Vnd nach langer zeit wider heim gesucht werden.
+24:23 Vnd der Mond wird sich schemen / vnd die Sonne mit schanden bestehen / Wenn der HERR Zebaoth König sein wird auff dem berg Zion vnd zu Jerusalem / vnd fur seinen Eltesten / in der Herrligkeit.

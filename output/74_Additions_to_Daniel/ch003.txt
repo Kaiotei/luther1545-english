@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Additions to Daniel (xDaniel) 3
+# German short name: xDan
+# Folder: 74_Additions_to_Daniel
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 And Assaria stood in the middle in the glowing oven, and opened his mouth, prayed, and said,
+3:2 Praised be you, LORD, the God of our fathers, and your name must be praised and honored forever.
+3:3 For you are righteous in everything that you have done to us. All your works are upright, and what you do, that is right, and all your judgments are blameless.
+3:4 You do us right, that you have punished us with such a punishment, which you have let go over us, and over Jerusalem, the holy city of our fathers. Yes, you do right and well at it, for the sake of our sin.
+3:5 For we have sinned, and done ill, in that we have turned away from you, and done against you everywhere,
+3:6 and have not obeyed your commandments, nor regarded them, so that we did according to them, as you have commanded us, so that it might go well with us.
+3:7 Therefore you have done right, that you have let all such go over us,
+3:8 and given us into the hands of our enemies, the godless evil people, and to the unrighteous most gruesome king on earth.
+3:9 And we dare not open our mouth. So we have become a shame and a mockery before your servants, and before all who fear you.
+3:10 But yet do not cast us off entirely, for the sake of your holy name, and do not reject your covenant,
+3:11 and do not take your mercy from us, for the sake of Abraham your beloved friend, and of your servant Jsaac, and Jsrael your holy one,
+3:12 to whom you have promised to multiply their seed, like the stars in heaven, and like the sand by the sea.
+3:13 For we have become smaller than all heathen, and are now the most despised on earth, for the sake of our sins,
+3:14 so that we now have no prince, prophet, nor teacher any more, and neither burnt offering nor daily offering, nor meal offering, nor incense-spice, and have no place where we might offer before you, and find grace.
+3:15 But with a troubled heart and a broken spirit we come before you,
+3:16 as if we brought burnt offerings of rams and cattle, and many thousand fat sheep. So you would let our offering count before you today, and be acceptable; for you do not let those come to shame who hope in you.
+3:17 So we now come with a whole heart, and seek your face with fear.
+3:18 Therefore do not let us come to shame, but do to us, LORD, according to your grace, and according to your great mercy,
+3:19 and rescue us according to your wonder-deeds, and give your name the honor,
+3:20 so that all must be ashamed who do your servants harm, and come to shame before your great might and power, so that their might be destroyed,
+3:21 so that they learn that you are the LORD, the only God, glorious on the ground of the earth.
+3:22 And the servants of the king, who had thrown them into the oven, did not leave off, and always threw in sulfur and pitch and tow, and dry twigs,
+3:23 so that the flame struck up out of the oven, about forty-nine ells high,
+3:24 and ate about itself, and burned the Chaldeans whom it reached before the oven.
+3:25 But the angel of the LORD stepped with those who were with Asaria into the oven,
+3:26 and thrust the flame of the fire out of the oven, and made it in the oven like a cool dew, so that the fire did not touch them at all, nor pain or harm them.

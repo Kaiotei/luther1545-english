@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — 1 Corinthians (1 Korinther) 12
+# German short name: 1Kor
+# Folder: 46_1_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 But of the spiritual gifts, dear brothers, I will not keep you uninformed.
+12:2 You know that you have been Gentiles, and gone off to the dumb idols, as you were led.
+NOTE: That is, when you were Gentiles, you knew nothing, neither of Christo nor of the Holy Spirit. But now you should know the Spirit's gifts, without which no one knows Christum, but much rather curses him.
+12:3 Therefore I make known to you that no one who speaks through the Spirit of God curses Jhesum. And no one can call Jhesum a Lord except through the Holy Spirit.
+12:4 There are various gifts, but there is one Spirit.
+NOTE: There is in all Christians one Spirit, wisdom, knowledge, faith, power, and so on. But to practice and demonstrate such toward others is not everyone's. Rather, to speak of wisdom: those who teach to know God. To speak of knowledge: those who teach outward being and Christian freedom. To demonstrate faith: those who confess it openly with words and works, as the martyrs. To distinguish spirits: those who test the prophecies and teachings.
+12:5 And there are various offices, but there is one Lord.
+12:6 And there are various powers, but there is one God who works all in all.
+12:7 In each one the gifts of the Spirit show themselves, for the common profit.
+12:8 To one is given through the Spirit to speak of wisdom; to the other is given to speak of knowledge, according to the same Spirit.
+12:9 To another faith, in the same Spirit. To another the gift to make healthy, in the same Spirit.
+12:10 To another to do wonders. To another prophecy. To another to distinguish spirits. To another various tongues. To another to interpret the tongues.
+12:11 But all this the same one Spirit works, and deals out his own to each one, as he wills.
+12:12 For just as a body is one, and yet has many members, but all members of one body, although they are many, are yet one body, so also Christus.
+12:13 For we are all baptized through one Spirit into one body, whether we be Jews or Greeks, servants or free, and are all given to drink into one Spirit.
+NOTE: We drink one and the same sacrament, that we also receive one and the same Spirit, just as we receive one and the same baptism, that we may be one body.
+12:14 For the body also is not one member, but many.
+12:15 But if the foot were to say, I am not a hand, therefore I am not the body's member, should it for that reason not be the body's member?
+12:16 And if the ear were to say, I am not an eye, therefore I am not the body's member, should it for that reason not be the body's member?
+12:17 If the whole body were eye, where would the hearing remain? If it were wholly the hearing, where would the smell remain?
+12:18 But now God has set the members, each one specially in the body, as he has willed.
+12:19 But if all members were one member, where would the body remain?
+12:20 But now the members are many, but the body is one.
+12:21 The eye cannot say to the hand, I do not need you. Or again the head to the feet, I do not need you.
+12:22 But much rather, the members of the body that seem to us to be the weakest are the most needful,
+12:23 and those that seem to us to be the least honorable, on those same we put the most honor. And those that suit us ill, one adorns the most.
+12:24 For those that suit us well do not need it. But God has so mingled the body, and given the most honor to the needy member,
+12:25 So that there be no division in the body, but the members care alike for one another.
+12:26 And if one member suffers, then all members suffer with it. And if one member is held glorious, then all members rejoice with it.
+12:27 But you are the body of Christi and members, each one according to his part.
+12:28 And God has set in the congregation first the apostles, second the prophets, third the teachers, after that the wonder-workers, after that the gifts to make healthy, helpers, governors, various tongues.
+12:29 Are they all apostles? Are they all prophets? Are they all teachers? Are they all wonder-workers?
+12:30 Do they all have gifts to make healthy? Do they all speak with various tongues? Can they all interpret?
+12:31 But strive after the best gifts. And I will show you yet a more precious way.
+XREF: Ephe. 5.

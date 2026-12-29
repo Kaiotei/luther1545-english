@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 46
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+46:1 JSrael zoch hin mit allem das er hatte. Vnd da er gen BerSeba kam / opfferte er Opffer dem Gott seines vaters Jsaac.
+NOTE: Jacob zeucht in Egypten.
+46:2 Vnd Gott sprach zu jm des nachts im gesicht / Jacob / Jacob. Er sprach / Hie bin ich.
+46:3 Vnd er sprach / Jch bin Gott / der Gott deines vaters / Fürcht dich nicht in Egypten hinab zu ziehen / Denn daselbs wil ich dich zum grossen Volck machen.
+46:4 Jch wil mit dir hinab in Egypten ziehen / vnd wil auch dich erauff füren / Vnd Joseph sol seine hende auff deine augen legen.
+46:5 DA macht sich Jacob auff von BerSaba / vnd die kinder Jsrael füreten Jacob jren Vater mit jren Kindlin vnd Weibern auff den wagen die Pharao gesand hatte jn zufüren.
+46:6 Vnd namen jr Vieh vnd habe / die sie im lande Canaan erworben hatten / vnd kamen also in Egypten / Jacob vnd alle sein Same mit jm /
+46:7 seine Kinder vnd seine Kindskinder mit jm / seine Töchter vnd seiner Kinds töchter / vnd alle sein Same / die bracht er mit sich in Egypten.
+46:8 Djs sind die namen der kinder jsrael die in Egypten kamen. Jacob vnd seine Söne. Der erstgeborne Jacobs son / Ruben.
+NOTE: Jacobs Geschlecht.
+46:9 Die kinder Ruben / Hanoch / Pallu / Hezron vnd Charmi.
+46:10 Die kinder Simeon / Jemuel / Jamin / Ohad / Jachin / Zohar / vnd Saul der son von dem Cananischen weibe.
+46:11 Die kinder Leui / Gerson / Cahath vnd Merari.
+46:12 Die kinder Juda / Ger / Onan / Sela / Perez vnd Serah. Aber Ger vnd Onan waren gestorben im lande Canaan. Die kinder aber Perez / Hezron vnd Hamul.
+46:13 Die kinder Jsaschar / Thola / Phua / Job vnd Semrom.
+46:14 Die kinder Sebulon / Sered / Elon vnd Jahleel.
+46:15 Das sind die kinder von Lea / die sie Jacob gebar in Mesopotamia / mit seiner tochter Dina / die machen allesampt mit Sönen vnd Töchtern / drey vnd dreissig Seelen.
+NOTE: Kinder von Lea. 33.
+XREF: Gen. 38.
+46:16 DJE kinder Gad / Ziphion / Haggi / Suni / Ezbon / Eri / Arodi vnd Areli.
+46:17 Die kinder Asser / Jemna / Jesua / Jesui / Bria / vnd Serah jre Schwester. Aber die kinder Bria / Heber vnd Malchiel.
+46:18 Das sind die kinder von Silpa / die Laban gab Lea seiner Tochter / vnd gebar Jacob diese sechzehen Seelen.
+NOTE: Kinder von Silpa. 16.
+46:19 DJe kinder Rahel Jacobs weib / Joseph vnd BenJamin.
+46:20 Vnd Joseph wurden geboren in Egyptenland / Manasse vnd Ephraim / die jm gebar Asnath die tochter Potiphera / des Priesters zu On.
+46:21 Die kinder BenJamin / Bela / Becher / Asbel / Gera / Naaman / Ehi / Ros / Mupim / Hupim vnd Ard.
+46:22 Das sind kinder von Rahel / die Jacob geboren sind / allesampt vierzehen Seelen.
+NOTE: Kinder von Rahel. 14.
+46:23 DJe kinder Dan / Husim.
+46:24 Die kinder Naphthali / Jahzeel / Guni / Jezer vnd Sillem.
+46:25 Das sind die kinder Bilha die Laban seiner tochter Rahel gab / vnd gebar Jacob die sieben seelen.
+NOTE: Kinder Bilha. 7.
+46:26 Alle seelen die mit Jacob in Egypten kamen / die aus seinen Lenden komen waren (ausgenomen die weiber seiner Kinder) sind alle zusamen sechs vnd sechzig seelen.
+46:27 Vnd die kinder Joseph die in Egypten geboren sind / waren zwo Seelen / Also das alle seelen des hauses Jacob / die in Egypten kamen / waren siebenzig.
+46:28 Vnd er sandte juda fur jm hin zu joseph / das er jn anweiset zu Gosen / vnd kamen in das land Gosen.
+46:29 Da spannet Joseph seinen Wagen an / vnd zoch hin auff seinem vater Jsrael entgegen gen Gosen / Vnd da er jn sahe / fiel er vmb seinen Hals / vnd weinet lange an seinem halse.
+46:30 Da sprach Jsrael zu Joseph / Jch wil nu gerne sterben / nach dem ich dein angesicht gesehen habe / das du noch lebest.
+46:31 JOseph sprach zu seinen Brüdern vnd seines Vaters hause / Jch wil hin auff ziehen / vnd Pharao ansagen vnd zu jm sprechen / Meine brüder vnd meines Vaters haus ist zu mir komen aus dem lande Canaan /
+46:32 vnd sind Viehhirten / Denn es sind Leute die mit vieh vmbgehen / Jre klein vnd gros Vieh / vnd alles was sie haben / haben sie mit bracht.
+46:33 Wenn euch nu Pharao wird ruffen / vnd sagen / Was ist ewr narung?
+46:34 So solt jr sagen / Deine knechte sind Leute die mit Vieh vmbgehen / von vnser Jugent auff bisher / beide wir vnd vnsere Veter / Auff das jr wonen mügt im lande Gosen / Denn was Viehhirten sind / das ist den Egyptern ein grewel.

@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 32
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+32:1 Ein Vnterweisung Dauids. WOl dem / dem die vbertrettung vergeben sind / Dem die Sünde bedecket ist.
+XREF: Rom. 4.
+32:2 Wol dem Menschen / dem der HERR die Missethat / nicht zurechnet / Jn des Geist kein falsch ist.
+32:3 Denn da ichs wolt verschweigen / verschmachten meine Gebeine / Durch mein teglich heulen.
+NOTE: Das ist / Da ich nicht wolt bekennen das eitel sünde mit mir were / hatte mein Gewissen kein ruge / bis ichs muste bekennen vnd allein auff Gottes güte trawen.
+32:4 Denn deine Hand war tag vnd nacht schweer auff mir / Das mein Safft vertrockete / wie es im sommer dürer wird / Sela.
+32:5 Darumb bekenne ich dir meine Sünde / vnd verhele meine missethat nicht / Jch sprach / Jch wil dem HERRN meine Vbertrettung bekennen / Da vergabstu mir die missethat meiner sünde / Sela.
+32:6 DA fur werden dich alle Heiligen bitten / zur rechten zeit / Darumb wenn grosse Wasserflut komen / werden sie nicht an die selbigen gelangen.
+32:7 DV bist mein Schirm / Du woltest mich fur angst behüten / Das ich errettet gantz frölich rhümen künde / Sela.
+32:8 JCh wil dich vnterweisen / vnd dir den Weg zeigen / den du wandeln solt / Jch wil dich mit meinen Augen leiten.
+32:9 SEid nicht wie Ross vnd Meuler / die nicht verstendig sind / Welchen man Zeum vnd Gebis mus ins Maul legen / wenn sie nicht zu dir wöllen.
+32:10 Der Gottlose hat viel plage / Wer aber auff den HERRN hoffet / den wird die Güte vmbfahen.
+32:11 Frewet euch des HERRN vnd seid frölich jr Gerechten / Vnd rhümet alle jr Fromen.

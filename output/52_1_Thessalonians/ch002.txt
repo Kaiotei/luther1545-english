@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 1 Thessalonians (1 Thessalonicher) 2
+# German short name: 1Thes
+# Folder: 52_1_Thessalonians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 For you yourselves know, dear brothers, of our entrance to you, that it has not been in vain,
+2:2 But when we had suffered before and had been reviled at Philippi (as you know), we were nevertheless bold in our God to speak the Gospel of God to you with great fights.
+2:3 For our admonition has not been to error, nor to uncleanness, nor with cunning,
+2:4 But as we are proven by God, that the Gospel is entrusted to us to preach, so we speak, not as if we wanted to please humans, but God, who tests our heart.
+XREF: Act. 16.
+2:5 For we have never dealt with flattering words (as you know), nor set ourselves to greed; God is witness of it.
+2:6 Nor have we sought honor from the people, neither from you nor from others,
+2:7 We could also have been heavy to you, as Christi apostles. But we have been motherly among you, just as a nurse cares for her children.
+2:8 So we had heart's delight in you, and were willing to share with you not alone the Gospel of God, but also our life, because we have come to hold you dear.
+2:9 You are well mindful, dear brothers, of our labor and our toil. For day and night we labored, that we would be burdensome to no one among you, and preached the Gospel of God among you.
+2:10 Of this you are witnesses, and God, how holy and righteous and blameless we have been among you (who were believing).
+2:11 As you then know that we, as a father his children, have admonished and comforted each one among you,
+2:12 and testified that you should walk worthily before God, who has called you to his kingdom and to his glory.
+XREF: 2. Thes. 3 Act. 20.
+2:13 Therefore we also thank God without ceasing that you, when you received from us the Word of divine preaching, took it up not as men's word, but (as it then truly is) as God's word, which also works in you who believe.
+2:14 For you have become followers, dear brothers, of the congregation of God in Judea in Christo Jhesu, in that you have suffered the very same from your blood-kin as those from the Jews,
+2:15 Who also have killed the Lord Jhesum and their own prophets, and have persecuted us, and do not please God, and are against all humans,
+2:16 hinder us from speaking to the Gentiles, that they might be saved, so that they fill up their sins always. For the wrath has already finally come upon them.
+2:17 But we, dear brothers, after we have been bereft of you for a while according to the face, not according to the heart, have hurried all the more to see your face with great longing.
+2:18 Therefore we wanted to come to you (I, Paulus) twice, and Satanas has hindered us.
+2:19 For who is our hope or joy, or crown of boasting? Are not you also it before our Lord Jhesu Christo at his coming?
+2:20 You are indeed our honor and joy.

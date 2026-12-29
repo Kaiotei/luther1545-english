@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 9
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 But Saulus still snorted with threatening and murder against the disciples of the Lord, and went to the high priest,
+NOTE: He was fiercely stormy, and sprayed.
+9:2 and asked him for letters to Damascus, to the schools, so that if he found any of this way, men and women, he might lead them bound to Jerusalem.
+9:3 And as he was on the way, and came near Damascus, a light from heaven suddenly shone around him,
+NOTE: Paulus' conversion.
+9:4 and he fell on the earth, and heard a voice that said to him, Saul, Saul, why do you persecute me?
+9:5 But he said, Lord, who are you? The Lord said, I am Jhesus, whom you persecute. It will be hard for you to kick against the goad.
+NOTE: Paulus called without works.
+9:6 And he said with trembling and dismay, Lord, what do you will that I do? The Lord said to him, Stand up, and go into the city. There one will tell you what you shall do.
+NOTE: Paulus called and enlightened, yet he is sent to Ananias, that he have witnesses, and so on.
+XREF: Gal. 1; Jnf. 22.
+9:7 But the men who were his companions stood, and were stunned, for they heard his voice, and saw no one.
+9:8 But Saulus raised himself up from the earth, and when he opened his eyes, he saw no one. But they took him by the hand, and led him to Damascus,
+9:9 and he was three days not seeing, and did not eat, and did not drink.
+9:10 But there was a disciple at Damascus named Ananias. To him the Lord said in a vision, Ananias. And he said, Here I am, Lord.
+9:11 The Lord said to him, Stand up, and go into the street that is called the Right one, and ask in the house of Judas for one named Saulus of Tarsus, for see, he prays.
+9:12 And he has seen in a vision a man named Ananias coming in to him, and laying the hand on him, that he become seeing again.
+NOTE: He is therefore not sent that he be called, but that he be healed.
+9:13 But Ananias answered, Lord, I have heard from many of this man, how much evil he has done to your saints at Jerusalem.
+9:14 And he has power here from the high priests to bind all who call on your name.
+9:15 The Lord said to him, Go, for this one is for me a chosen-out ready-tool, that he carry my name before the Gentiles, and before the kings, and before the children of Jsrael.
+9:16 I will show him how much he must suffer for my name's sake.
+9:17 And Ananias went, and came into the house, and laid the hands on him, and said, Dear brother Saul, the Lord has sent me, who appeared to you on the way as you came, that you become seeing again, and be filled with the Holy Spirit.
+9:18 And at once it fell from his eyes like scales, and he became seeing again.
+9:19 And he stood up, let himself be baptized, and took food to himself, and strengthened himself. But Saulus was some days with the disciples at Damascus,
+9:20 and at once he preached Christum in the schools, that that same one is God's Son.
+NOTE: Saulus preaches Christ soon after his conversion.
+9:21 But all who heard it were dismayed, and said, Is this not he who at Jerusalem ruined all who call on this name, and has come here that he lead them bound to the high priests?
+9:22 But Paulus became ever more powerful, and drove in the Jews who dwelt at Damascus, and proved that this is the Christ.
+9:23 And after many days the Jews held a council together, that they kill him.
+9:24 But it was made known to Saulus that they lay in wait for him. But they watched day and night at the gates, that they kill him.
+9:25 Then the disciples took him by night, and put him through the wall, and let him down in a basket.
+XREF: 2. Cor. 11.
+9:26 But when Saulus came to Jerusalem, he tried to join himself to the disciples. And they all feared him, and did not believe that he was a disciple.
+9:27 But Barnabas took him to himself, and led him to the apostles, and told them how he had seen the Lord on the road, and he had spoken with him, and how he had freely preached the name of Jhesu at Damascus.
+NOTE: One must have testimony because of false brothers.
+9:28 And he was with them, and went out and in at Jerusalem, and preached the name of the Lord Jhesu freely.
+9:29 He also spoke and questioned with the Greeks. But they lay in wait for him, that they kill him.
+9:30 When the brothers learned that, they escorted him to Cesarea, and sent him to Tarsus.
+9:31 So the congregation now had peace through all Judea and Galilee and Samaria, and built itself, and walked in the fear of the Lord, and was filled with comfort of the Holy Spirit.
+9:32 But it happened, as Petrus went through everywhere, that he also came to the saints who dwelt at Lydda.
+NOTE: Petrus.
+9:33 There he found a man named Eneas, who had lain eight years on the bed, who was gout-broken.
+NOTE: Eneas.
+9:34 And Petrus said to him, Eneas, Jhesus Christus make you healthy. Stand up, and make your bed yourself. And at once he stood up.
+9:35 And all who dwelt at Lydda and at Sarona saw him. They converted themselves to the Lord.
+NOTE: By the word, without the Law and works.
+9:36 But at Joppa there was a woman disciple named Tabea, which interpreted means a roe. She was full of good works and alms that she did.
+NOTE: First she is believing, and a woman disciple. After that she does much good.
+9:37 But it happened at that same time that she became sick, and died. Then they washed that same one, and laid her on the upper room.
+9:38 But now Lydda is near by Joppa. When the disciples heard that Petrus was there, they sent to him, and urged him that he not let it vex him to come to them.
+9:39 But Petrus stood up, and came with them. And when he had come there, they led him up onto the upper room, and all the widows stood around him, wept, and showed him the coats and clothes that the roe made while she was with them.
+9:40 And when Petrus had driven them all out, he knelt down, prayed, and turned himself to the corpse, and said, Tabea, stand up. And she opened her eyes, and when she saw Petrum, she sat herself up again.
+9:41 But he gave her the hand, and raised her up, and called the saints and the widows, and set her there living.
+9:42 And it became known through all Joppa, and many became believing in the Lord.
+NOTE: By the word, without the Law and works.
+9:43 And it happened that he stayed a long time at Joppa, with one Simon who was a tanner.

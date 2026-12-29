@@ -1,0 +1,72 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 2
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 DJS sind die kinder Jsrael / Ruben / Simeon / Leui / Juda / Jsaschar / Sebulon /
+2:2 Dan / Joseph / BenJamin / Naphthali / Gad / Asser.
+2:3 DJe kinder Juda sind Ger / Onan / Sela / Die drey wurden jm geborn von der Cananitin der tochter Suha. Ger aber der erste son Juda / war böse fur dem HERRN / Darumb tödtet er jn.
+2:4 Thamar aber seine Schnur gebar jm / Perez vnd Serah / Das aller kinder Juda waren fünffe.
+XREF: Gen. 38.; Gen. 46.; Math. 1.
+2:5 DJe kinder Perez sind / Hezron vnd Hamul.
+2:6 Die kinder aber Serah sind Simri / Ethan / Heman / Chalcol / Dara / der aller sind fünffe.
+2:7 DJe kinder Charmi sind / Achar / welcher betrübet Jsrael / da er sich am Verbanten vergreiff.
+2:8 Die kinder Ethan sind / Asarja.
+XREF: Josu. 7.
+2:9 DJe kinder aber Hezron die jm geborn sind / Jerahmeel / Ram / Chalubai.
+NOTE: Hezron.
+2:10 Ram aber zeuget AmmiNadab. AmmiNabab zeuget Nahesson den Fürsten der kinder Juda.
+2:11 Nahesson zeuget Salma. Salma zeuget Boas.
+2:12 Boas zeuget Obed. Obed zeuget Jsai.
+2:13 Jsai zeuget seinen ersten son Eliab / AbiNadab den andern / Simea den dritten /
+NOTE: Jsai.
+2:14 Nethaneel den vierden / Raddai den fünfften /
+2:15 Ozem den sechsten / Dauid den siebenden.
+NOTE: Dauid.
+2:16 Vnd jre Schwestern waren / Zeruja vnd Abigail. Die kinder Zeruja sind / Abisai / Joab / Asahel / die drey.
+NOTE: Zeruja. Abigail.
+2:17 Abigail aber gebar Amasa. Der vater aber Amasa war Jether ein Jsmaeliter.
+XREF: Ruth. 4.; Math. 1.; 1. Reg. 16.
+2:18 CAleb der son Hezron zeuget Asuba seiner frawen / vnd Jerigoth / Vnd dis sind der selben kinder / Jeser / Sobab vnd Ardon.
+NOTE: Caleb.
+2:19 Da aber Asuba starb / nam Caleb / Ephrath / die gebar jm Hur.
+2:20 Hur gebar Vri. Vri gebar Bezaleel.
+2:21 DArnach beschlieff Hezron die tochter Machir / des vaters Gilead / vnd er nam sie / da er war sechzig jar alt / vnd sie gebar jm Segub.
+2:22 Segub aber gebar Jair / der hatte drey vnd zwenzig stedte im lande Gilead.
+2:23 Vnd er kriegt aus denselben Gesur vnd Aram / die flecken Jair. Dazu Kenath mit jren töchtern / sechzig stedte / Das sind alle kinder Machir des vaters Gilead.
+2:24 Nach dem tod Hezron in Caleb in Ephrata / lies Hezron Abia sein weib / die gebar jm / Ashur den vater Thekoa.
+2:25 JErahmeel der erste son Hezron hatte kinder / den ersten Ram / Buna / Oren / vnd Ozem / vnd Ahia.
+2:26 Vnd Jerahmeel hatte noch ein ander weib / die hies Atara / die ist die mutter Onam.
+2:27 Die kinder aber Ram des ersten Sons Jerahmeel sind / Maaz / Jamin vnd Eker.
+2:28 ABer Onam hatte kinder / Samai vnd Jada. Die kinder aber Samai sind / Nadab vnd Abisur.
+2:29 Das weib aber Abisur hies Abihail / die jm gebar Ahban vnd Molid.
+2:30 Die kinder aber Nadab sind / Seled / vnd Appaim / vnd Seled starb on kinder.
+2:31 Die kinder Appaim sind Jesei. Die kinder Jesei sind Sesan. Die kinder der Sesan sind Ahelai.
+2:32 Die kinder aber Jada des bruders Samai sind Jether vnd Jonathan / Jether aber starb on kinder.
+2:33 Die kinder aber Jonathan sind / Peleth vnd Sasa. Das sind die kinder Jerahmeel.
+2:34 SEsan aber hatte nicht söne / sondern töchter. Vnd Sesan hatte einen Egyptischen knecht / der hies Jarha /
+2:35 vnd Sesan gab Jarha seinem knecht seine Tochter zum weibe / die gebar jm Athai.
+2:36 Athai zeuget Nathan. Nathan zeuget Sabad.
+2:37 Sabad zeuget Ephlal. Ephlal zeuget Obed.
+2:38 Obed zeuget Jehu. Jehu zeuget Asarja.
+2:39 Asarja zeuget Halez. Halez zeuget Elleasa.
+2:40 Elleasa zeuget Sissemai. Sissemai zeuget Sallum.
+2:41 Sallum zeuget Jekamia. Jekamia zeuget Elisama.
+2:42 DJE kinder Caleb des bruders Jerahmeel sind / Mesa sein erster Son / der ist der vater Siph / vnd der kinder Maresa des vaters Hebron.
+2:43 Die kinder aber Hebron sind / Korah / Thapuah / Rekem vnd Sama.
+2:44 Sama aber zeuget Raham den vater Jarkaam. Rekem zeuget Samai.
+2:45 Der son aber Samai hies Maon / vnd Maon war der vater Bethzur.
+2:46 EPha aber das Kebsweib Caleb / gebar Haran / Moza / vnd Gases. Haran aber zeuget Gases.
+2:47 Die kinder aber Jahdai sind / Rekem / Jotham / Gesan / Peleth / Epha vnd Saaph.
+2:48 Aber Maecha das Kebsweib Caleb gebar Seber vnd Thirhena.
+2:49 Vnd gebar auch Saaph den vater Madmanna / vnd Sewa den vater Machbena / vnd den vater Gibea. Aber Achsa war Calebs tochter.
+2:50 DJS waren die kinder Caleb / Hur der erste son von Ephrata / Sobal der vater Kiriath Jearim /
+2:51 Salma der vater Bethlehem / Hareph der vater Bethgader.
+2:52 Vnd Sobal der vater Kiriath Jearim hatte Söne / der sahe die helfft Manuhoth.
+NOTE: Die Propheten heissen Seher oder Schawer in der Schrifft / Vnd sehen / heisst leren oder predigen. Also ist dieser Sobal ein Prophet oder Prediger gewest in dem halben Manuhoth / das ist / ein name eines Lendlins / das vieleicht stil vnd wol gelegen ist / Darumb es Manuhoth / das ist / ruge heisset.
+2:53 DJE Freundschafften aber zu Kiriath Jearim waren die Jethriter / Puthiter / Sumahiter vnd Misraiter. Von diesen sind auskomen die Zaregathiter vnd Esthaoliter.
+2:54 Die kinder Salma sind Bethlehem vnd die Netophatiter / die Krone des hauses Joab / vnd die helfft der Manahthiter von dem Zareither.
+2:55 Vnd die Freundschafft der Schreiber / die zu Jaebez woneten / sind / die Thireathiter / Simeathiter / Suchathiter. Das sind die Kiniter / die da komen sind von Hamath des vaters Bethrechab.

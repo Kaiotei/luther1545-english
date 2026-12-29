@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 13
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 Thus Abram went up out of Egypten with his wife and with everything that he had, and Lot also with him, toward the midday.
+NOTE: Abram moves back out of Egypt into Canaan.
+13:2 But Abram was very rich in livestock, silver, and gold.
+13:3 And he moved ever on from the midday, as far as BethEl, to the place where his hut was at first, between BethEl and Ai,
+13:4 even at the place where he had previously made the altar. And he preaches there the name of the LORD.
+XREF: Gen. 12.
+13:5 But Lot, who moved with Abram, also had sheep and cattle and huts.
+NOTE: Lot.
+13:6 And the land could not bear it, that they live together. For their goods were great, and they could not live with one another.
+13:7 And there was continual quarrel between the herdsmen over Abram's livestock, and between the herdsmen over Lot's livestock. The Canaanites and Perizzites also lived in the land at that time.
+NOTE: Canaanites. Perizzites.
+13:8 Then Abram said to Lot, Dear one, let there not be quarrel between me and you, and between my herdsmen and yours, for we are brothers.
+13:9 Does not all the land stand open to you? Dear one, separate yourself from me. If you will to the left, then I will to the right. Or if you will to the right, then I will to the left.
+13:10 Then Lot lifted his eyes up, and looked at the whole region at the Jordan. For before the LORD corrupted Sodoma and Gomorra, it was rich in water, until one comes to Zoar, as a garden of the LORD, like the land of Egypten.
+NOTE: Region by the Jordan.
+13:11 Then Lot chose for himself the whole region at the Jordan, and moved toward the morning. Thus one brother separated himself from the other,
+13:12 so that Abram lived in the land Canaan, and Lot in the cities of that same region, and set his huts toward Sodom.
+13:13 But the people at Sodom were evil, and sinned greatly against the LORD.
+XREF: Ezech. 16.
+13:14 When Lot had separated himself from Abram, the LORD said to Abram, Lift your eyes up, and see from the place where you live, toward midnight, toward the midday, toward the morning, and toward the evening.
+13:15 For all the land that you see, I will give to you and to your seed eternally.
+13:16 And I will make your seed like the dust upon the earth. If a human can count the dust upon the earth, he will also count your seed.
+13:17 Therefore get yourself up, and move through the land, in the length and the breadth, for I will give it to you.
+13:18 Thus Abram took up his huts, came and lived in the grove Mamre, which is at Hebron, and builds there an altar to the LORD.
+NOTE: Grove of Mamre.
+XREF: Gen. 12.

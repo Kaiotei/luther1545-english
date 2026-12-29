@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 14
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 DJS ist aber / das die kinder Jsrael eingenomen haben im lande Canaan / das vnter sie ausgeteilet haben / der Priester Eleasar vnd Josua der son Nun / vnd die öbersten Veter vnter den Stemmen der kinder Jsrael /
+14:2 Sie teileten es aber durchs Los vnter sie / wie der HERR durch Mose geboten hatte zu geben den zehendhalben Stemmen.
+14:3 Denn den zweien vnd dem halben Stam / hatte Mose erbteil gegeben jenseid dem Jordan / Den Leuiten aber hatte er kein Erbteil vnter jnen gegeben /
+14:4 Denn der kinder Joseph worden zween stemme / Manasse vnd Ephraim / Darumb gaben sie den Leuiten kein teil im lande / sondern Stedte / drinnen zu wonen / vnd Vorstedte fur jr vieh vnd habe.
+14:5 Wie der HERR Mose geboten hatte / So theten die kinder Jsrael / vnd teileten das Land.
+14:6 DA tratten erzu die kinder Juda zu Josua zu Gilgal / vnd Caleb der son Jephunne der Kenisiter sprach zu jm / Du weissest / was der HERR zu Mose dem man Gottes sagete von meinen vnd deinen wegen in KadesBarnea.
+NOTE: Calebs Erbteil.
+14:7 Jch war vierzig jar alt / das mich Mose der knecht des HERRN aussandte von KadesBarnea / das Land zuuerkundschaffen / vnd ich jm widersagt / nach meinem gewissen.
+14:8 Aber meine Brüder / die mit mir hinauff gegangen waren / machten dem Volck das hertz verzagt / Jch aber folgete dem HERRN meinem Gott trewlich.
+14:9 Da schwur Mose desselben tages / vnd sprach / Das Land / darauff du mit deinem fuss getretten hast / sol dein vnd deiner kinder Erbteil sein ewiglich / Darumb das du dem HERRN meinem Gott trewlich gefolget hast.
+XREF: Num. 14.
+14:10 VND nu sihe / der HERR hat mich leben lassen / wie er geredt hat. Es sind nu fünff vnd vierzig jar / das der HERR solchs zu Mose sagt / die Jsrael in der wüsten gewandelt hat / Vnd nu sihe / Jch bin heute fünff vnd achzig jar alt /
+14:11 vnd bin noch heutes tages so starck / als ich war des tages / da mich Mose aussandte / Wie meine krafft war dazumal / Also ist sie auch jtzt zu streiten / vnd aus vnd ein zugehen.
+14:12 So gib mir nu dis Gebirge / dauon der HERR geredt hat an jenem tage / denn du hast gehört am selben tage / Denn es wonen die Enakim droben / vnd sind grosse vnd feste Stedte / Ob der HERR mit mir sein wolt / das ich sie vertriebe / wie der HERR geredt hat.
+XREF: Eccl. 46.
+14:13 DA segenet jn Josua / vnd gab also Hebron Caleb dem son Jephunne zum Erbteil.
+14:14 Daher ward Hebron Calebs / des sons Jephunne des Kenisiters erbteil / bis auff diesen tag / darumb / das er dem HERRN dem Gott Jsrael trewlich gefolget hatte.
+14:15 Aber Hebron hies vorzeiten KiriathArba / der ein grosser Mensch war vnter den Enakim / Vnd das Land hatte auffgehöret mit kriegen.
+NOTE: Von solchem Arba heisst die Stad KiriathArba / das ist / Arbastad Wie wir Deudschen sagen / Karlstad / Arnstad etc.
+XREF: Josua. 21.

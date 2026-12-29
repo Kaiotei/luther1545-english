@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Judges (Richter) 1
+# German short name: Ri
+# Folder: 07_Judges
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 After the death of Josua the children of Jsrael asked the LORD and said: Who shall lead the war for us against the Canaanites?
+1:2 The LORD said: Juda shall lead it. See, I have given the land into his hand.
+1:3 Then Juda said to his brother Simeon: Move up with me into my lot, and let us fight against the Canaanites; then I will move with you in turn into your lot. So Simeon moved with him.
+1:4 Now when Juda moved up, the LORD gave the Canaanites and Perizzites into their hands, and they struck ten thousand men at Besek.
+1:5 And they found AdoniBesek at Besek, and fought against him, and struck the Canaanites and Perizzites.
+NOTE: AdoniBesek.
+1:6 But AdoniBesek fled, and they chased after him. And when they seized him, they hewed off the thumbs on his hands and feet.
+1:7 Then AdoniBesek said: Seventy kings with hewn-off thumbs of their hands and feet gathered up under my table. As I now have done, so God has repaid me in turn. And they brought him to Jerusalem; there he died.
+1:8 But the children of Juda fought against Jerusalem and won it, and struck it with the edge of the sword, and set the city on fire.
+NOTE: Jerusalem conquered.
+1:9 After that the children of Juda moved down to fight against the Canaanites who dwelt on the mountains and toward midday and in the lowlands.
+XREF: Josu. 10.; Josu. 15.
+1:10 And Juda moved against the Canaanites who dwelt at Hebron (but Hebron was called KiriathArba in former times), and struck Sesai and Ahiman and Thalmai,
+1:11 and moved from there against the inhabitants of Debir (but Debir was called KiriathSepher in former times).
+1:12 And Caleb said: Whoever strikes and wins KiriathSepher, to him I will give my daughter Achsa as wife.
+NOTE: Caleb. Athniel.
+1:13 Then Athniel won it, the son of Kenas, Caleb's youngest brother; and he gave him his daughter Achsa as wife.
+1:14 And it came to pass, when she moved in, she was advised to ask her father for a field. And she fell from the donkey. Then Caleb said to her: What is the matter with you?
+1:15 She said: Give me a blessing; for you have given me a midday land; give me also a watery one. Then he gave her a watery one above and below.
+XREF: Josu. 15.
+1:16 And the children of the Kenite, Mose's brother-in-law, moved up out of the city of palms with the children of Juda into the wilderness of Juda, which lies toward midday of the city Arad, and went and dwelt among the people.
+XREF: Num. 10.; Exo. 18.
+1:17 And Juda went with his brother Simeon, and they struck the Canaanites at Zephath and banned them, and named the city Harma.
+1:18 In addition Juda won Gaza with what belongs to it, and Asklon with what belongs to it, and Ekron with what belongs to it.
+1:19 And the LORD was with Juda, so that he took the mountains; for he could not take the inhabitants in the lowland, because they had iron chariots.
+1:20 And they gave Hebron to Caleb, as Mose had said; and he drove out from there the three sons of Enak.
+XREF: Josu. 15.
+1:21 But the children of BenJamin did not drive out the Jebusites who dwelt at Jerusalem, but the Jebusites dwelt with the children of BenJamin at Jerusalem until this day.
+1:22 In the same way the children of Joseph also moved up to BethEl, and the LORD was with them.
+1:23 And the house of Joseph spied out BethEl (which before was called Lus).
+1:24 And the watchmen saw a man going out of the city, and said to him: Show us where we may come into the city, and we will do mercy to you.
+1:25 And when he showed them where they might come into the city, they struck the city with the edge of the sword; but the man and all his family they let go.
+1:26 Then that same man moved into the land of the Hittites, and built a city and called it Lus; it is still called so today.
+1:27 And Manasse did not drive out BethSean with its daughters, nor Thaenach with its daughters, nor the inhabitants at Dor with its daughters, nor the inhabitants at Jebleam with its daughters, nor the inhabitants at Megiddo with its daughters; and the Canaanites began to dwell in that same land.
+1:28 But when Jsrael became mighty, he made the Canaanites tributary, and did not drive them out.
+1:29 Likewise Ephraim also did not drive out the Canaanites who dwelt at Gaser, but the Canaanites dwelt among them at Gaser.
+1:30 Sebulon also did not drive out the inhabitants at Kitron and Nahalol, but the Canaanites dwelt among them and were tributary.
+1:31 Aser did not drive out the inhabitants at Ako, nor the inhabitants at Zidon, at Ahelab, at Achsib, at Helba, at Aphik, and at Rehob,
+1:32 but the Asherites dwelt among the Canaanites who dwelt in the land; for they did not drive them out.
+1:33 Naphthali did not drive out the inhabitants at BethSemes nor at BethAnath, but dwelt among the Canaanites who dwelt in the land; but those at BethSemes and at BethAnath became tributary.
+1:34 And the Amorites pressed the children of Dan onto the mountains, and did not allow them to come down into the lowland.
+1:35 And the Amorites began to dwell on the mountain Heres, at Aialon and at Saalbim. Yet the hand of the house of Joseph became too heavy for them, and they became tributary.
+1:36 And the border of the Amorites was where one goes up toward Akrabbim, and from the rock and from the height.

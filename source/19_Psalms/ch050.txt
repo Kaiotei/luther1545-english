@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 50
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+50:1 Ein Psalm Assaph. GOtt der HERR der mechtige redet / vnd ruffet der Welt / Von auffgang der Sonnen bis zu nidergang.
+50:2 AVs Zion bricht an / Der schöne glantz Gottes.
+50:3 Vnser Gott kompt vnd schweiget nicht / Fressend Fewr gehet fur jm her / Vnd vmb jn her ein gros Wetter.
+50:4 Er ruffet Himel vnd Erden / Das er sein Volck richte.
+NOTE: Regiere / helffe rette / von dem Teufel / Menschen / Tod / Sünden etc.
+50:5 VErsamlet mir meine Heiligen / Die den Bund mehr achten / denn Opffer.
+50:6 Vnd die Himel werden seine Gerechtigkeit verkündigen / Denn Gott ist Richter / Sela.
+50:7 HOre mein volck / Las mich reden / Jsrael las mich vnter dir zeugen / Jch Gott / bin dein Gott.
+50:8 DEines Opffers halben straffe ich dich nicht / Sind doch deine Brandopffer sonst jmer fur mir.
+50:9 Jch wil nicht von deinem hause Farren nemen / Noch Böcke aus deinen Stellen.
+50:10 Denn alle Thier im Walde sind mein / Vnd Vieh auff den Bergen da sie bey tausent gehen.
+50:11 Jch kenne alles Geuögel auff den Bergen / Vnd allerley Thier auff dem felde ist fur mir.
+50:12 Wo mich hungerte / wolt ich dir nicht dauon sagen / Denn der Erdboden ist mein / vnd alles was drinnen ist.
+50:13 Meinstu das ich Ochssenfleisch essen wölle / Oder Bocksblut trincken?
+50:14 OPffere Gott Danck / Vnd bezale dem Höhesten deine Gelübde.
+NOTE: Das du jm gelobet hast / Er solle dein Gott sein / Jm ersten Gebot.
+50:15 Vnd ruffe Mich an in der Not / So wil ich dich erretten / so soltu mich preisen.
+50:16 ABer zum Gottlosen spricht Gott / Was verkündigestu meine Rechte / vnd nimpst meinen Bund in deinen mund?
+50:17 So du doch zucht hassest / Vnd wirffest meine Wort hinder dich.
+50:18 Wenn du einen Dieb sihest / so leuffestu mit jm / Vnd hast gemeinschafft mit den Ehebrechern.
+50:19 Dein Maul lessestu böses reden / Vnd deine Zunge treibet falscheit.
+50:20 Du sitzest vnd redest wider deinen Bruder / Deiner Mutter son verleumbdestu.
+50:21 Das thustu / vnd ich schweige / Da meinestu / Jch werde sein gleich wie du / Aber ich wil dich straffen / vnd wil dirs vnter augen stellen.
+50:22 Mercket doch das / die jr Gottes vergesset / Das ich nicht ein mal hinreisse / vnd sey kein Retter mehr da.
+50:23 WEr Danck opffert / der preiset mich / Vnd da ist der weg / das ich jm zeige das heil Gottes.

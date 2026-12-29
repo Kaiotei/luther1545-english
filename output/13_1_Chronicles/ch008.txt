@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 8
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 But BenJamin begot Bela his first son, Asbal the second, Ahrah the third,
+NOTE: Children of BenJamin.
+8:2 Noha the fourth, Rapha the fifth.
+8:3 And Bela had children: Addar, Gera, Abihud,
+8:4 Abisua, Naeman, Ahoah,
+8:5 Gera, Sphuphan, and Huram.
+XREF: Gen. 46.
+8:6 These are the children of Ehud, who were heads of the fathers among the citizens at Geba. And they moved away to Mahanath,
+8:7 namely Naeman, Ahia, and Gera; he led them away, and he begot Vsa and Ahihud.
+8:8 And Seharaim begot in the land of Moab (when he had let those go from him) of Husim and Baera his wives.
+8:9 And he begot of Hodes his wife Jobab, Zibja, Mesa, Malcham,
+8:10 Jeuz, Sachja, and Mirma. Those are his children, heads of the fathers.
+8:11 But of Husim he begot Abitob and Elpaal.
+8:12 But the children of Elpaal were: Eber, Miseam, and Samed. He built Ono, and Lod and its daughters.
+8:13 And Bria and Sama were heads of the fathers among the citizens at Aialon; they drove away those at Gath.
+8:14 But his brother: Sasak, Jeremoth,
+8:15 Sebadia, Arad, Ader,
+8:16 Michael, Jespa, and Joha. Those are children of Bria.
+8:17 Sebadja, Mesullam, Hiski, Heber,
+8:18 Jesinerai, Jeslia, Jobab. Those are children of Elpaal.
+8:19 Jakim, Sichri, Sabdi,
+8:20 Elioenai, Zilthai, Eliel,
+8:21 Adaia, Braia, and Simrath. Those are the children of Simei.
+8:22 Jespan, Eber, Eliel,
+8:23 Abdon, Sichri, Hanan,
+8:24 Hananja, Elam, Anthothja,
+8:25 Jephdeja, and Pnuel. Those are the children of Sasak.
+8:26 Samserai, Seharja, Athalja,
+8:27 Jaeresja, Elia, and Sichri. Those are children of Jeroham.
+8:28 Those are the heads of the fathers of their lineages, who dwelt at Jerusalem.
+8:29 But at Gibeon dwelt the father of Gibeon, and his wife was called Maecha,
+8:30 and his first son was Abdon, Zur, Kis, Baal, Nadab,
+8:31 Gedor, Ahio, and Secher.
+8:32 But Mikloth begot Simea, and they dwelt opposite their brothers at Jerusalem, with them.
+XREF: Jnf. 9.; 1. Reg. 14.
+8:33 Ner begot Kis; Kis begot Saul. Saul begot Jonathan, Melchisua, Abinadab, and Esbaal.
+NOTE: Saul. Jonathan.
+8:34 But the son of Jonathan was Meribaal. Meribaal begot Micha.
+8:35 The children of Micha were Pithon, Melech, Thaerea, and Ahas.
+8:36 But Ahas begot Joadda. Joadda begot Alemeth, Asmaueth, and Simri. Simri begot Moza.
+8:37 Moza begot Binea; his son was Rapha; his son was Eleasa; his son was Azel.
+8:38 But Azel had six sons, who were called Esrikam, Bochru, Jesmael, Searja, Abadja, Hanan; these were all sons of Azel.
+8:39 The children of Esek his brother were: Vlam his first son, Jeus the second, Elipelet the third.
+8:40 But the children of Vlam were mighty people, and skilled with the bow, and had many sons and sons' sons, a hundred and fifty. These are all of the children of BenJamin.

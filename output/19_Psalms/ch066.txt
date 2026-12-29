@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 66
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+66:1 A Psalm-song, to sing before. Shout for joy to God, all lands;
+66:2 sing praise to the honor of his name; boast of him gloriously.
+66:3 Say to God: How wondrous are your works! Your enemies will fail before your great might.
+NOTE: That is, what they undertake against you.
+66:4 Let all the land worship you and sing praise to you, sing praise to your name. Sela.
+66:5 Come here and look at the works of God, who is so wondrous with his doing among the children of men.
+66:6 He turns the sea into dry land, so that one goes over the water on foot; therefore we rejoice in him.
+66:7 He rules with his power forever; his eyes behold the peoples; the apostates will not be able to exalt themselves. Sela.
+NOTE: They shall not conquer or prevail, however high they rise up.
+66:8 Praise our God, you peoples; let his fame resound far.
+66:9 who keeps our souls in life and does not let our feet slip.
+66:10 For you, God, have tested us and refined us, as silver is refined.
+66:11 You have let us be thrown into the tower; you have laid a burden on our loins.
+66:12 You have let humans ride over our head; we have come into fire and water; but you have led us out and refreshed us.
+66:13 Therefore I will go into your house with burnt offerings, and pay you my vows,
+66:14 as I opened my lips and my mouth spoke in my distress.
+66:15 I will make you fat burnt offerings of burnt rams; I will offer cattle with goats. Sela.
+66:16 Come here, listen, all you who fear God; I will tell what he has done for my soul.
+66:17 To him I called with my mouth, and praised him with my tongue.
+66:18 If I had purposed wrong in my heart, the LORD would not hear.
+66:19 Therefore God hears me, and attends to my pleading.
+66:20 Praised be God, who does not reject my prayer, nor turn his goodness from me.

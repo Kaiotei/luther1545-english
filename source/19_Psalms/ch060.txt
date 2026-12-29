@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 60
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+60:1 Ein gülden Kleinot Dauids / vor zu singen / von einem gülden Rosenspahn zu leren /
+NOTE: Das ist / Ein gehenge oder köstlich Kleinot in einer Rosen gestalt. Also nennet er hie sein Königreich / welchs ein göttlich Kleinot oder Spahn ist.
+60:2 Da er gestritten hatte / mit den Syrer zu Mesopotamia / vnd mit den Syrer von Zoba. Da Joab vmbkeret / vnd schlug der Edomiter im Saltztal zwelff tausent.
+XREF: 2. Reg. 8.; 2. Reg. 10.
+60:3 GOtt / der du vns verstossen vnd zustrewet hast / vnd zornig warest / Tröste vns wider.
+60:4 Der du die Erde bewegt vnd zurissen hast / Heile jre brüche / die so zurschellet ist.
+60:5 Denn du hast deinem Volck ein hartes erzeigt / Du hast vns einen trunck Weins geben / das wir daumelten.
+NOTE: Historia Iudic. et Regum testatur, subinde Duces suscitatos, qui quietem darent et liberarent hunc populum.
+60:6 DV hast aber doch ein Zeichen gegeben / denen / die dich fürchten / Welchs sie auffwurffen / vnd sie sicher machet / Sela.
+60:7 Auff das deine Lieben erledigt werden / So hilff nu mit deiner Rechten / vnd erhöre vns.
+60:8 GOtt redet in seinem Heiligthum / des bin ich fro / Vnd wil teilen Sichem / vnd abmessen das tal Suchoth.
+NOTE: Das ist / Jch rechne was ich fur Volck habe.
+60:9 Gilead ist mein / mein ist Manasse / Ephraim ist die macht meines Heubts / Juda ist mein Fürst.
+NOTE: Qui tempore pacis legibus non armis gubernat.
+60:10 Moab ist mein wasschtöpffen / Meinen schuch strecke ich vber Edom / Philistea jauchzet zu mir.
+NOTE: Das ist / meine Vnterthanen.
+60:11 Wer wil mich füren in eine feste Stad? Wer geleitet mich bis in Edom?
+NOTE: Heisst alles was sicher ist vnd macht.
+60:12 Wirstu es nicht thun Gott / der du vns verstössest? Vnd zeuchst nicht aus Gott auff vnser Heer?
+NOTE: Das ist / Nicht auff vnser macht / sondern auff deine macht thustu was du vns thust.
+60:13 Schaff vns beystand in der Not / Denn Menschen hülffe ist kein nutz.
+60:14 MJt Gott wöllen wir Thaten thun / Er wird vnser Feinde vntertretten.

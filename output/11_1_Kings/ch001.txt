@@ -1,0 +1,64 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 1
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 And when King Dauid was old and well on in days, he could not become warm, even though one covered him with clothes.
+1:2 Then his servants said to him: Let them seek for my lord king a girl, a virgin, who may stand before the king and take care of him, and sleep in his arms and warm my lord the king.
+1:3 And they sought a beautiful girl in all the borders of Jsrael, and found Abisag of Sunem, and brought her to the king.
+1:4 And she was a very beautiful girl, and took care of the king and served him; but the king did not know her.
+1:5 But Adonia the son of Hagith exalted himself and said: I will become king. And he made himself chariots and horsemen, and fifty men as guards before him.
+NOTE: Adonia aspires to the kingdom.
+1:6 And his father would not trouble him in his time, so as to have said: Why do you do so? And he also was a very handsome man, and he had begotten him next after Absalom.
+1:7 And he held his counsel with Joab the son of ZeruJa and with AbJathar the priest; they helped Adonia.
+1:8 But Zadok the priest, and Benaia the son of Joiada, and Nathan the prophet, and Simei and Rei, and Dauid's heroes were not with Adonia.
+1:9 And when Adonia sacrificed sheep and cattle and fatted livestock by the stone Soheleth, which lies beside the well Rogel, he invited all his brothers, the king's sons, and all the men of Juda, the king's servants.
+1:10 But the prophet Nathan and Benaia and the heroes and Salomo his brother he did not invite.
+1:11 Then Nathan said to BathSeba, Salomo's mother: Have you not heard that Adonia the son of Hagith has become king, and our lord Dauid knows nothing of it?
+1:12 So come now; I will give you a counsel, that you may rescue your soul and the soul of your son Salomo.
+1:13 Go, and go in to King Dauid and say to him: My lord king, have you not sworn to your maid and said: Your son Salomo shall be king after me, and he shall sit on my throne? Why then has Adonia become king?
+1:14 See, while you are still there speaking with the king, I will come in after you and finish speaking your words.
+1:15 And BathSeba went in to the king into the chamber; and the king was very old, and Abisag of Sunem served the king.
+1:16 And BathSeba bowed and worshiped the king. But the king said: What is the matter with you?
+1:17 She said to him: My lord, you have sworn to your maid by the LORD your God: Your son Salomo shall be king after me and sit on my throne.
+1:18 But now see, Adonia has become king, and you, my lord king, know nothing of it.
+1:19 He has sacrificed oxen and fatted livestock and many sheep, and has invited all the sons of the king, in addition AbJathar the priest and Joab the field-headman; but your servant Salomo he has not invited.
+1:20 But you are my lord king; the eyes of all Jsrael look to you, that you show them who shall sit on the throne of my lord king after him.
+1:21 But when my lord king has fallen asleep with his fathers, then I and my son Salomo will have to be sinners.
+1:22 But while she was still speaking with the king, the prophet Nathan came.
+NOTE: Nathan the prophet.
+1:23 And they told the king: See, there is the prophet Nathan. And when he came in before the king, he worshiped the king on his face to the earth,
+1:24 and said: My lord king, have you said: Adonia shall be king after me and sit on my throne?
+1:25 For he has gone down today and sacrificed oxen and fatted livestock and many sheep, and has invited all the sons of the king, and the headmen, in addition the priest AbJathar. And see, they are eating and drinking before him, and saying: Good fortune to King Adonia!
+1:26 But me, your servant, and Zadok the priest, and Benaia the son of Joiada, and your servant Salomo he has not invited.
+1:27 Is this commanded by my lord king, and you have not let your servants know who shall sit on the throne of my lord king after him?
+1:28 King Dauid answered and said: Call BathSeba to me. And she came in before the king. And when she stood before the king,
+1:29 the king swore and said: As truly as the LORD lives, who has redeemed my soul out of all distress,
+1:30 I will do today as I swore to you by the LORD, the God of Jsrael, and said: that Salomo your son shall be king after me, and he shall sit on my throne in my place.
+1:31 Then BathSeba bowed with her face to the earth and worshiped the king, and said: Good fortune to my lord King Dauid forever!
+1:32 And King Dauid said: Call to me the priest Zadok, and the prophet Nathan, and Benaia the son of Joiada. And when they came in before the king,
+1:33 the king said to them: Take with you your lord's servants, and set my son Salomo on my mule, and lead him down to Gihon.
+1:34 And let the priest Zadok together with the prophet Nathan anoint him there as king over Jsrael, and blow the trumpets and say: Good fortune to King Salomo!
+1:35 And go up after him, and come; then he shall sit on my throne and be king in my place. And I will command him to be prince over Jsrael and Juda.
+1:36 Then Benaia the son of Joiada answered the king and said: Amen. May the LORD, the God of my lord king, also say so.
+1:37 As the LORD has been with my lord king, so may he also be with Salomo, that his throne may become greater than the throne of my lord King Dauid.
+1:38 Then the priest Zadok went down, and the prophet Nathan, and Benaia the son of Joiada, and Crethi and Plethi, and they set Salomo on King Dauid's mule and led him to Gihon.
+1:39 And the priest Zadok took the oil-horn out of the hut and anointed Salomo. And they blew the trumpet, and all the people said: Good fortune to King Salomo!
+NOTE: Salomo anointed king by the priest Zadok.
+1:40 And all the people went up after him, and the people piped with pipes and were very joyful, so that the earth resounded from their cry.
+1:41 And Adonia heard it, and all whom he had invited who were with him, and they had already eaten. And when Joab heard the sound of the trumpet, he said: What does the cry and tumult of the city mean?
+1:42 But while he was still speaking, see, there came Jonathan the son of AbJathar the priest. And Adonia said: Come in, for you are an honest man and bring good news.
+1:43 Jonathan answered and said to Adonia: Yes, our lord King Dauid has made Salomo king,
+1:44 and has sent with him the priest Zadok, and the prophet Nathan, and Benaia the son of Joiada, and Crethi and Plethi, and they have set him on the king's mule.
+1:45 And Zadok the priest together with the prophet Nathan has anointed him king at Gihon, and they have gone up from there with joy, so that the city is in tumult. That is the cry that you have heard.
+1:46 In addition Salomo sits on the royal throne.
+1:47 And the king's servants have gone in to bless our lord King Dauid, and have said: Your God make Salomo a better name than your name is, and make his throne greater than your throne. And the king has worshiped on the bed.
+1:48 The king has also said thus: Praised be the LORD, the God of Jsrael, who today has let one sit on my throne, so that my eyes have seen it.
+1:49 Then all who were invited with Adonia were terrified and got up and went, each one his way.
+1:50 But Adonia was afraid of Salomo, and got up, went, and took hold of the horns of the altar.
+1:51 And it was told to Salomo: See, Adonia fears King Salomo, and see, he has taken hold of the horns of the altar and says: Let King Salomo swear to me today that he will not kill his servant with the sword.
+1:52 Salomo said: If he will be honest, then not a hair of him shall fall to the earth; but if evil is found in him, then he shall die.
+1:53 And King Salomo sent and had him fetched down from the altar. And when he came, he worshiped King Salomo. But Salomo said to him: Go into your house.

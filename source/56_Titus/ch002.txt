@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Titus (Titus) 2
+# German short name: Tit
+# Folder: 56_Titus
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 DV aber rede / wie sichs zimet nach der heilsamen Lere.
+2:2 Den Alten / das sie nüchtern seien / erbar / züchtig / gesund im Glauben / in der Liebe in der Gedult.
+NOTE: Allenthalben wo hie zucht oder züchtig stehet / da vernim / das sie sollen vernünfftig / messig vnd fein sich halten / Denn ich thar des wortes vernünfftig nicht brauchen.
+2:3 Den alten Weibern desselbigen gleichen / Das sie sich stellen / wie den Heiligen zimet / nicht Lesterin seien / nicht Weinseufferin / gute Lererin /
+2:4 Das sie die jungen Weiber leren züchtig sein / jre Menner lieben / Kinder lieben /
+2:5 sittig sein / keusch / heuslich / gütig / jren Mennern vnterthan / Auff das nicht das wort Gottes verlestert werde.
+2:6 Desselbigen gleichen die jungen Menner ermane / das sie züchtig seien.
+XREF: 1. Tim. 6.
+2:7 ALlenthalben aber stelle dich selbs zum Furbilde guter werck / mit vnuer felschter lere / mit erbarkeit /
+2:8 mit heilsamem vnd vntaddelichem wort / Auff das der Widerwertige sich scheme / vnd nichts habe / das er von vns müge böses sagen.
+2:9 Den Knechten / das sie jren HErrn vnterthenig seien / in allen dingen zugefallen thun / Nicht widerbellen /
+2:10 nicht veruntrewen / sondern alle gute trew erzeigen / Auff das sie die lere Gottes vnsers Heilandes zieren in allen stücken.
+2:11 Denn es ist erschienen die heilsame gnade Gottes allen Menschen /
+2:12 vnd züchtiget vns / Das wir sollen verleugnen / das vngöttliche wesen / vnd die weltlichen lüsten / Vnd züchtig / gerecht vnd Gottselig leben in dieser welt /
+NOTE: Das ist / messig / vernünfftig etc.
+2:13 Vnd warten auff die selige Hoffnung vnd erscheinung der Herrligkeit des grossen Gottes / vnd vnsers Heilandes Jhesu Christi /
+2:14 Der sich selbs fur vns gegeben hat / Auff das er vns erlösete von aller Vngerechtigkeit / vnd reiniget jm selbs ein Volck zum Eigenthum / das vleissig were zu guten wercken.
+2:15 Solches rede vnd ermane / vnd straffe mit gantzem ernst. Las dich niemand verachten.
+NOTE: Das ist / Das sie wissen / Es sey Gottes gebot / vnd kein schertz / Er wolle es ernstlich haben.

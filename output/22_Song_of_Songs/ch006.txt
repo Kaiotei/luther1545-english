@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 6
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 Where then has your friend gone, O you fairest among women? Where has your friend turned? Then we will seek him with you.
+6:2 My friend has gone down into his garden, to the spice-beds, to pasture himself in the gardens and to pick roses.
+6:3 My friend is mine and I am his, who pastures himself among the roses.
+6:4 You are beautiful, my friend, like Thirza; lovely as Jerusalem; terrible as the army's vanguards
+6:5 (turn your eyes from me, for they inflame me). Your hair is like a flock of goats that are shorn on the mountain Gilead.
+6:6 Your teeth are like a flock of sheep that come up from the washing, which all bear twins, and none among them is barren.
+6:7 Your cheeks are like a slit in the pomegranate, between your braids.
+6:8 There are sixty queens, and eighty concubines, and of virgins there is no number.
+6:9 But one is my dove, my pious one; she is the dearest of her mother, and the chosen one of her mother. When the daughters saw her, they called her blessed; the queens and concubines praised her.
+6:10 Who is she who breaks forth like the dawn, beautiful as the moon, chosen as the sun, terrible as the army's vanguards?
+6:11 I went down into the nut garden, to look at the shrubs by the brook, to see whether the vine was blooming, whether the pomegranates were growing green.
+6:12 My soul did not know it, that he had set me at the chariot of AmiNadib.

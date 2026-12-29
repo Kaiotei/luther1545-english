@@ -1,0 +1,62 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 7
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 But after he had finished speaking before the people, he went to Capernaum.
+7:2 And a head-man's servant lay sick to death, whom he held worthy.
+7:3 But when he heard of Jhesu, he sent the elders of the Jews to him, and asked him that he come and make his servant healthy.
+7:4 But when they came to Jhesu, they asked him carefully, and said, He is worthy that you show him this.
+7:5 For he loves our people, and he has built the school for us.
+7:6 But Jhesus went with them. Matthew 8. But when they were now not far from the house, the head-man sent friends to him, and had him told, Ah, Lord, do not trouble yourself. I am not worthy that you go under my roof.
+7:7 Therefore I have also not reckoned myself worthy that I come to you. But speak a word, and my boy will become healthy.
+7:8 For I also am a human subject to the authority, and have war-servants under me, and say to one, Go, and he goes. And to another, Come here, and he comes. And to my servant, Do that, and he does it.
+7:9 But when Jhesus heard that, he wondered at him, and turned around, and said to the people that followed after him, I say to you, such faith I have not found in Jsrael.
+7:10 And when the messengers came back home, they found the sick servant healthy.
+7:11 And it happened after that, that he went into a city named Nain, and many of his disciples went with him, and much people.
+7:12 But when he came near the city-gate, see, they carried a dead one out, who was an only son of his mother, and she was a widow. And much people from the city went with her.
+7:13 And when the Lord saw her, he pitied her, and said to her, Do not weep.
+7:14 And he stepped up, and touched the coffin. And the bearers stood. And he said, Young man, I say to you, stand up.
+7:15 And the dead one raised himself up, and began to speak. And he gave him to his mother.
+7:16 And a fear came upon them all, and they praised God, and said, A great prophet has risen among us, and God has visited his people.
+7:17 And this speech of him sounded into the whole Jewish land, and into all the surrounding lands.
+7:18 And his disciples announced all this to Johannes. And he called two of his disciples to himself,
+7:19 and sent them to Jhesu, and had him asked, Are you the one who is to come, or shall we wait for another?
+7:20 But when the men came to him, they said, Johannes the baptizer has sent us to you, and lets you be asked, Are you the one who is to come, or shall we wait for another?
+7:21 But at that same hour he made many healthy from plagues and torments and evil spirits, and to many blind he gifted the sight.
+7:22 And Jhesus answered and said to them, Go, and announce to Johannes what you have seen and heard. The blind see, the lame walk, the set-out ones become clean, the deaf hear, the dead stand up, to the poor the Gospel is preached.
+7:23 And blessed is the one who is not offended at me.
+XREF: Matt. 11; Jesa. 35.
+7:24 But when the messengers of Johannes went, Jhesus began to speak to the people of Johannes. What did you go out into the wilderness to see? Did you want to see a reed that is moved by the wind?
+7:25 Or what did you go out to see? Did you want to see a human in soft clothes? See, those who live in glorious clothes and in pleasures are in the royal courts.
+7:26 Or what did you go out to see? Did you want to see a prophet? Yes, I say to you, one who is more than a prophet.
+7:27 He is the one of whom it stands written, See, I send my angel before your face, who shall prepare your way before you.
+7:28 For I say to you, among those who are born of women, there is no greater prophet than Johannes the baptizer. But he who is smaller in the kingdom of God is greater than he.
+XREF: Mal. 3.
+7:29 And all the people that heard him, and the toll-collectors, gave God right, and let themselves be baptized with the baptism of Johannes.
+7:30 But the Pharisees and Scripture-learned despised God's counsel against themselves, and did not let themselves be baptized by him.
+7:31 But the Lord said, To whom shall I compare the humans of this generation? And whom are they like?
+7:32 They are like the children who sit at the market, and call to one another, and say, We have piped to you, and you have not danced. We have lamented to you, and you have not wept.
+7:33 For Johannes the baptizer has come, and ate no bread, and drank no wine. Then you say, He has the devil.
+7:34 The son of man has come, eats and drinks. Then you say, See, the human is a glutton and a wine-drinker, a friend of the toll-collectors and sinners.
+7:35 And wisdom must let itself be justified by all its children.
+XREF: Matt. 11.
+7:36 But one of the Pharisees asked him that he eat with him. And he went in into the Pharisee's house, and sat at table.
+7:37 And see, there was a woman in the city who was a sinner. When she learned that he sat at table in the Pharisee's house, she brought a glass of ointment,
+7:38 and stepped behind at his feet, and wept, and began to wet his feet with tears, and to dry them with the hair of her head, and kissed his feet, and anointed them with ointment.
+NOTE: That is, with precious water.
+7:39 But when the Pharisee who had invited him saw that, he said to himself, If this one were a prophet, he would know who and what kind of woman this is who touches him, for she is a sinner.
+7:40 Jhesus answered and said to him, Simon, I have something to say to you. But he said, Master, say it.
+7:41 A usurer had two debtors. One owed five hundred groschen, the other fifty.
+7:42 But when they did not have it to pay, he forgave it to both. Tell me, which of them will love him most?
+7:43 Simon answered and said, I reckon, the one to whom he forgave the most. But he said to him, You have judged right.
+7:44 And he turned to the woman, and said to Simon, Do you see this woman? I came into your house. You have not given me water for my feet. But this one has wet my feet with tears, and dried them with the hair of her head.
+7:45 You have not given me a kiss. But this one, after she came in, has not left off kissing my feet.
+7:46 You have not anointed my head with oil. But she has anointed my feet with ointment.
+7:47 Therefore I say to you, many sins are forgiven her, for she has loved much. But to whom little is forgiven, he loves little.
+7:48 And he said to her, Your sins are forgiven you.
+7:49 Then those who sat at table with him began, and said among themselves, Who is this, who also forgives sins?
+7:50 But he said to the woman, Your faith has helped you. Go with peace.

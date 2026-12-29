@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 15
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 ES naheten aber zu jm allerley Zölner vnd Sünder / das sie jn höreten.
+15:2 Vnd die Phariseer vnd Schrifftgelerten murreten / vnd sprachen / Dieser nimpt die Sünder an / vnd isset mit jnen.
+15:3 Er saget aber zu jnen dis Gleichnis / vnd sprach /
+15:4 Welcher Mensch ist vnter euch der hundert Schafe hat / vnd so er der eines verleuret / der nicht lasse die neun vnd neuntzig in der Wüsten / vnd hin gehe nach dem verlornen / bis das ers finde?
+15:5 Vnd wenn ers funden hat / so leget ers auff seine Achseln mit freuden.
+15:6 Vnd wenn er heim kompt / ruffet er seinen Freunden vnd Nachbarn / vnd spricht zu jnen / Frewet euch mit mir / Denn ich habe mein Schaf funden / das verloren war.
+15:7 Jch sage euch / Also wird auch freude im Himel sein / vber einen Sünder / der busse thut / fur neun vnd neunzig Gerechten / die der busse nicht bedürffen.
+15:8 ODer / welch Weib ist / die zehen Grosschen hat / so sie der einen verleuret / Die nicht ein Liecht anzünde / vnd kere das Haus / vnd suche mit vleis / bis das sie jn finde?
+15:9 Vnd wenn sie jn funden hat / ruffet sie jren Freundinnen vnd Nachbarinnen / vnd spricht / Frewet euch mit mir / Denn ich habe meinen Grosschen funden / den ich verloren hatte.
+15:10 Also auch / sage ich euch / wird freude sein fur den Engeln Gottes / vber einen Sünder / der busse thut.
+15:11 VND er sprach / ein mensch hatte zween Söne /
+15:12 vnd der Jüngste vnter jnen sprach zu dem Vater / Gib mir Vater das teil der Güter / das mir gehört. Vnd er teilet jnen das gut.
+15:13 Vnd nicht lang darnach samlet der jüngste Son alles zusamen / vnd zoch ferne vber Land / vnd daselbs bracht er sein Gut vmb mit brassen.
+15:14 Da er nu alle das seine verzeret hatte / ward eine grosse Thewrung durch dasselbige gantze Land / vnd er fieng an zu darben.
+15:15 Vnd gieng hin / vnd henget sich an einen Bürger desselbigen Landes / der schicket jn auff seinen acker der Sew zu hüten.
+15:16 Vnd er begerte seinen Bauch zu füllen mit trebern / die die Sew assen / vnd niemand gab sie jm.
+15:17 DA schlug er in sich / vnd sprach / Wie viel Taglöner hat mein Vater / die Brot die fülle haben / Vnd ich verderbe im Hunger.
+15:18 Jch wil mich auffmachen vnd zu meinem Vater gehen / vnd zu jm sagen / Vater / Jch habe gesündiget in den Himel vnd fur dir /
+15:19 vnd bin fort nicht mehr werd / das ich dein Son heisse / Mache mich als einer deiner Taglöner.
+15:20 Vnd er machet sich auff / vnd kam zu seinem Vater. Da er aber noch ferne von dannen war / sahe jn sein Vater / vnd jamert jn / lieff vnd fiel jm vmb seinen Hals / vnd küsset jn.
+15:21 Der Son aber sprach zu jm / Vater / Jch hab gesündiget in den Himel vnd fur dir / Jch bin fort nicht mehr werd / das ich dein Son heisse.
+15:22 Aber der Vater sprach zu seinen Knechten / Bringet das beste Kleid erfür / vnd thut jn an / vnd gebet jm einen Fingerreiff an seine hand / vnd Schuch an seine füsse /
+15:23 vnd bringet ein gemestet Kalb her / vnd schlachtets Lasset vns essen vnd frölich sein /
+15:24 Denn dieser mein Son war tod / vnd ist wider lebendig worden / Er war verloren / vnd ist funden worden. Vnd fiengen an frölich zu sein.
+15:25 ABer der elteste Son war auff dem felde / Vnd als er nahe zum Hause kam höret er das Gesenge / vnd den Reigen /
+15:26 vnd rieff zu sich der Knechte einen vnd fraget / was das were?
+15:27 Der aber saget jm / Dein Bruder ist komen / vnd dein Vater hat ein gemestet Kalb geschlachtet / das er jn gesund wider hat.
+15:28 Da ward er zornig / vnd wolt nicht hin ein gehen. Da gieng sein Vater her aus / vnd bat jn.
+15:29 Er antwortet aber / vnd sprach zum Vater / Sihe / so viel jar diene ich dir / vnd habe dein Gebot noch nie vbertreten / vnd du hast mir nie einen Bock gegeben / das ich mit meinen Freunden frölich were.
+15:30 Nu aber dieser dein son komen ist / der sein Gut mit Huren verschlungen hat / hastu jm ein gemestet Kalb geschlachtet.
+15:31 Er aber sprach zu jm / Mein son / Du bist allezeit bey mir / vnd alles was mein ist / das ist dein.
+15:32 Du soltest aber frölich vnd guts muts sein / Denn dieser dein Bruder war tod / vnd ist wider lebendig worden / Er war verloren / vnd ist wider funden.

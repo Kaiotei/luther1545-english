@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 85
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+85:1 A Psalm of the children of Korah, to sing before.
+85:2 LORD, you who were formerly gracious to your land, and have redeemed the captives of Jacob;
+85:3 you who formerly forgave the misdeed of your people, and covered all their sin. Sela.
+85:4 You who formerly lifted up all your wrath, and turned from the fury of your wrath:
+85:5 comfort us, God our Savior, and leave off your disfavor over us.
+85:6 Will you then be angry over us forever, and let your wrath go on and on?
+85:7 Will you then not refresh us again, that your people may rejoice in you?
+85:8 LORD, show us your grace, and help us.
+85:9 Ah, that I should hear that God the LORD speaks, that he promised peace to his people and to his saints, so that they do not fall into a folly.
+NOTE: That they do not at last despair or become impatient and blaspheme God.
+85:10 Yet indeed his help is near to those who fear him, that honor may dwell in our land.
+NOTE: That things go praiseworthily, that people are pious toward one another. With religion and civil order flourishing under the whole heaven.
+85:11 That goodness and faithfulness meet one another, righteousness and peace kiss each other;
+85:12 that faithfulness grow on the earth, and righteousness look down from heaven;
+85:13 that the LORD also do us good, so that our land give its growth;
+85:14 that righteousness yet remain before him, and be in full swing.

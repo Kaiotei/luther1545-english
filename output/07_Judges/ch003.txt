@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Judges (Richter) 3
+# German short name: Ri
+# Folder: 07_Judges
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 These are the heathen whom the LORD let remain, that he might test Jsrael by them, those who did not know of the wars of Canaan,
+NOTE: Heathen who remained among Jsrael.
+3:2 and that the generations of the children of Jsrael might know and learn to fight, who before knew nothing of it,
+3:3 namely the five princes of the Philistines, and all the Canaanites and Sidonians, and the Hivites who dwelt at the mountain Libanon, from the mountain BaalHermon on until one comes to Hemath.
+3:4 These same remained, to test Jsrael by them, that it might become known whether they would obey the commandments of the LORD that he had commanded their fathers through Mosen.
+XREF: Num. 33.
+3:5 Now when the children of Jsrael thus dwelt among the Canaanites, Hittites, Amorites, Perizzites, Hivites, and Jebusites,
+3:6 they took their daughters as wives, and gave their own daughters to their sons, and served their gods,
+3:7 and did evil before the LORD, and forgot the LORD their God, and served the Baalim and the groves.
+3:8 Then the wrath of the LORD grew fierce over Jsrael, and he sold them under the hand of CusanRisathaim, the king of Mesopotamia; and so the children of Jsrael served CusanRisathaim eight years.
+NOTE: Cusan Risathaim.
+XREF: Deut. 7.
+3:9 Then the children of Jsrael cried to the LORD. And the LORD raised up for them a Savior who redeemed them, Athniel, the son of Kenas, Caleb's youngest brother.
+NOTE: Athniel. 40 years.
+3:10 And the Spirit of the LORD was in him, and he became judge in Jsrael and went out to battle. And the LORD gave the king of Syria, CusanRisathaim, into his hand, so that his hand became too strong over him.
+3:11 Then the land was still forty years. And Athniel the son of Kenas died.
+3:12 But the children of Jsrael did further evil before the LORD. Then the LORD strengthened Eglon the king of the Moabites against Jsrael, because they did evil before the LORD.
+3:13 And he gathered to himself the children of Ammon and the Amalekites, and he moved out and struck Jsrael, and took the city of palms.
+3:14 And the children of Jsrael served Eglon the Moabites' king eighteen years.
+3:15 Then they cried to the LORD. And the LORD raised up for them a Savior, Ehud the son of Gera, the son of Jemini, who was left-handed. And when the children of Jsrael sent a gift through him to Eglon the Moabites' king,
+3:16 Ehud made himself a two-edged sword, a cubit long, and girded it under his garment on his right hip,
+3:17 and brought the gift to Eglon the Moabites' king. But Eglon was a very fat man.
+3:18 And when he had handed over the gift, he let the people go who had carried the gift.
+3:19 And he turned back from the idols at Gilgal, and had it announced: I have something secret to tell you, O king. But he bade silence, and all who stood around him went out from him.
+3:20 And Ehud came in to him; but he was sitting in the summer-arbor. And Ehud said: I have God's word for you. Then he stood up from his chair.
+3:21 But Ehud stretched out his left hand and took the sword from his right hip, and thrust it into his belly,
+3:22 so that the hilt also went in after the blade, and the fat closed over the hilt (for he did not draw the sword out of his belly), so that the dung went from him.
+3:23 But Ehud went out through the hall, and shut the door behind him and locked it.
+NOTE: The council-room, where they were appointed and there were seats, etc.
+3:24 Now when he was out, his servants came in and saw that the door of the summer-arbor was locked, and said: He has perhaps gone to the stool in the chamber at the summer-arbor.
+3:25 But when they waited so long that they were ashamed, for no one opened the door of the arbor, they took the key and unlocked it. See, there their lord lay dead on the earth.
+3:26 But Ehud had escaped while they lingered, and passed by the idols, and escaped as far as Seirath.
+3:27 And when he came in, he blew the trumpet on the mountains of Ephraim. And the children of Jsrael moved with him from the mountains, and he went before them.
+3:28 And he said to them: Chase after me; for the LORD has given the Moabites, your enemies, into your hands. And they chased after him, and seized the ford at the Jordan that goes toward Moab, and let no one go over,
+3:29 and struck the Moabites at that time, about ten thousand men, all the best and warlike men, so that not one escaped.
+3:30 So at that time the Moabites were subdued under the hand of the children of Jsrael. And the land was still eighty years.
+3:31 After that was Samgar the son of Anath. He struck six hundred Philistines with an ox-goad, and he also redeemed Jsrael.

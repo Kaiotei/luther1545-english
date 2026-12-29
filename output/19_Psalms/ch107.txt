@@ -1,0 +1,59 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 107
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+107:1 Thank the LORD, for he is friendly, and his goodness lasts forever.
+NOTE: This Psalm is a common thanksgiving, how God helps all kinds of humans out of all kinds of distress, as Paul says, j. Tim. 2.: He is a Savior of all humans.
+107:2 Say so, you who are redeemed by the LORD, whom he has redeemed out of distress,
+107:3 and whom he has brought together out of the lands, from the rising, from the going down, from midnight, and from the sea.
+107:4 Those who went astray in the wilderness, on an untrodden way, and found no city where they could dwell,
+NOTE: I. The first are those so poor and miserable that they have neither house nor yard, and know nothing to take up.
+107:5 hungry and thirsty, and their soul wasted away,
+107:6 and they called to the LORD in their distress, and he rescued them out of their anguish,
+107:7 and led them on a straight way, so that they went to the city where they could dwell:
+107:8 these shall thank the LORD for his goodness, and for his wonders that he does for the children of men,
+107:9 that he satisfies the thirsty soul, and fills the hungry soul with good.
+107:10 Those who had to sit in darkness and gloom, captive in constraint and iron,
+NOTE: II. The second are those who are plagued with prison for their misdeed, and become free through God's help.
+107:11 because they had been disobedient to God's commandments, and had dishonored the Law of the Most High;
+107:12 therefore their heart had to be plagued with misfortune, so that they lay there and no one helped them;
+107:13 and they called to the LORD in their distress, and he helped them out of their anguish,
+107:14 and led them out of the darkness and gloom, and tore apart their bonds:
+107:15 these shall thank the LORD for his goodness, and for his wonders that he does for the children of men,
+107:16 that he breaks bronze doors and smashes iron bars.
+107:17 The fools who were plagued for the sake of their transgression and for the sake of their sin,
+NOTE: III. The third are fools, that is, those who do not fear God and live sinfully. They are plagued with sickness, and yet some recover, so that they do not die.
+107:18 so that they loathed all food and became deathly sick,
+107:19 and they called to the LORD in their distress, and he helped them out of their anguish;
+107:20 he sent his Word and made them healthy, and rescued them so that they did not die:
+107:21 these shall thank the LORD for his goodness, and for his wonders that he does for the children of men,
+107:22 and offer thanks, and tell his works with joy.
+107:23 Those who went on the sea with ships, and carried on their trade in great waters,
+NOTE: IIII. The fourth are those who suffer distress on the sea and are rescued.
+107:24 who have experienced the works of the LORD and his wonders in the sea,
+107:25 when he spoke and stirred up a storm-wind, which lifted up the waves,
+107:26 and they went up to heaven and went down into the abyss, so that their soul despaired for anguish,
+107:27 so that they reeled and staggered like a drunkard, and knew no more counsel,
+107:28 and they cried to the LORD in their distress, and he led them out of their anguish,
+107:29 and stilled the tempest, so that the waves lay down,
+107:30 and they were glad that it had become still, and he brought them to land as they wished:
+107:31 these shall thank the LORD for his goodness, and for his wonders that he does for the children of men,
+107:32 and praise him in the congregation, and boast of him among the elders.
+107:33 Those whose brooks dried up, and whose water-springs had run dry,
+NOTE: V. The fifth are those who are plagued with unfruitful weather, and get rain and fruit again.
+107:34 so that a fruitful land bore nothing, for the wickedness of those who dwelt in it,
+107:35 and he made the dry land rich in water again, and water-springs in the parched land,
+107:36 and has set the hungry there, that they might prepare a city where they could dwell,
+107:37 and might sow fields and plant vineyards, and get the yearly fruits,
+107:38 and he blessed them so that they multiplied greatly, and gave them many cattle.
+107:39 Those who were pressed down and weakened by the evil one who had forced and pressed them,
+NOTE: VI. The sixth are those who are plagued with tyrants or uproar, and get peace and unity again.
+107:40 when contempt was poured on the princes, so that everything stood confused and desolate,
+107:41 and he protected the poor from misery, and multiplied his family like a flock.
+107:42 The pious will see such things and rejoice, and the mouth of all wickedness will be stopped.
+107:43 Who is wise and keeps this? Then they will notice how many benefits the LORD shows.
+NOTE: Thinks of it and deals with it.

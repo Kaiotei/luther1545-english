@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 4
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 When the children of Jsrael who dwelt in the land of Juda heard such, they feared greatly before him,
+4:2 and trembling and terror came on them; for they were anxious that he might also do thus to the city of Jerusalem and to the temple of the LORD, as he had done to the other cities and their idol-houses.
+4:3 Therefore they sent into the whole land of Samaria round about, as far as Jeriho, and manned the fortresses on the mountains,
+4:4 and made walls about their towns, and provided store for the war.
+4:5 And the priest Joiakim wrote to all who dwelt toward Esdrelom, that is, toward the great field by Dothaim, and to all where the enemies might come through, that they should guard the cliffs on the mountain toward Jerusalem.
+4:6 And the children of Jsrael did as Joiakim, the priest of the LORD, had commanded them.
+XREF: Jnfr. 15.
+4:7 And all the people cried earnestly to the LORD, and they and their women humbled themselves with fasting and praying.
+4:8 But the priests put on sacks, and the children lay before the temple of the LORD, and one covered the altar of the LORD with a sack.
+4:9 And they cried to the LORD, the God of Jsrael, with one mind, that their children and women not be led away, their cities not destroyed, their sanctuary not defiled, and they not be violated by the heathen.
+4:10 And Joiakim, the high priest of the LORD, went about and admonished the whole people of Jsrael,
+4:11 and said, You shall indeed know that the LORD will hear your prayer, if you do not leave off fasting and praying before the LORD.
+4:12 Remember Mosen, the servant of the LORD, who struck Amalech not with the sword, but with holy prayer, Amalech who relied on his strength and might, on his army, shield, wagons, and riders.
+4:13 So it shall also go with all the enemies of Jsrael, if you amend yourselves thus, as you have begun.
+XREF: Exod. 17.
+4:14 After such admonition they prayed to the LORD, and remained before the LORD, so that the priests also went in sacks, and had ashes on their head, and so set up burnt offerings to the LORD. And they all prayed to the LORD with a whole heart, that he would visit his people Jsrael.

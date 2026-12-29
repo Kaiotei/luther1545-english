@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 4
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 SJhe meine Freundin / du bist schön / Sihe / schön bistu. Deine Augen sind wie taubenaugen / zwisschen deinen Zöpffen. Dein Har ist wie die Ziegen herd / die beschoren sind auff dem berge Gilead.
+NOTE: Er meinet die Harlocken / welche nach natürlicher alter weise / vngeflochten vnd zurück geschlagen / den Weibsbildern / fast wol stehen / wenn sie mit volligem angesicht vnd rötlichten backen er aus sehen / vnd die Har zu beiden seiten herab hengen vber die ohren vnd achseln.
+4:2 Deine Zeene sind wie die herde mit beschnitten wolle / die aus der schwemme komen / die allzumal Zwilling tragen / vnd ist keine vnter jnen vnfruchtbar.
+4:3 Deine Lippen sind wie eine rosinfarbe schnur / vnd deine Rede lieblich. Deine Wangen sind wie der ritz am Granatapffel / zwisschen deinen zöpffen.
+4:4 Dein Hals ist wie der thurm Dauid / mit brustwehr gebawet / daran tausent Schilde hangen / vnd allerley waffen der Starcken.
+4:5 Deine zwo Brüste sind wie zwey junge Rehe zwillinge / die vnter den rosen weiden /
+4:6 bis der tag küle werde / vnd der schatten weiche. Jch wil zum Myrrhenberge gehen vnd zum Weyrauch hügel.
+4:7 DV bist aller ding schöne / meine Freundin / vnd ist kein flecken an dir.
+4:8 Kom meine Braut vom Libanon / Kom vom Libanon / Gehe er ein / Trit her von der höhe Amana / von der höhe Senir vnd Hermon / von den wonungen der Lewen / von den bergen der Leoparden.
+4:9 Du hast mir das hertz genomen / meine Schwester liebe Braut / mit deiner augen einem / vnd mit deiner Halsketen eine.
+4:10 WJe schön sind deine Brüste meine Schwester / liebe Braut / deine Brüste sind lieblicher denn Wein / vnd der geruch deiner Salben vbertrifft alle Würtze.
+4:11 Deine Lippen / meine Braut / sind wie trieffender honigseim / honig vnd milch ist vnter deiner Zungen / vnd deiner Kleider geruch ist / wie der geruch Libanon.
+4:12 MEine Schwester / liebe Braut / Du bist ein verschlossen Garten / Ein verschlossen Quelle / ein versiegelter Born.
+4:13 Dein Gewechs ist wie ein Lustgarte von Granatepffeln / mit edlen Früchten / Cipern mit Narden /
+4:14 Narden mit Saffran / Kalmus vnd Cynamen mit allerley bewmen des Weyrauchs / Myrrhen vnd Aloes mit allen besten Würtzen /
+4:15 Wie ein Gartenbrun / wie ein Born lebendiger Wasser / die von Libano fliessen.
+4:16 STehe auff Nordwind vnd kom Sudwind / vnd webe durch meinen Garten / das seine Würtze trieffen.
+4:17 MEin Freund kome in seinen Garten / vnd esse seiner edlen Früchten.

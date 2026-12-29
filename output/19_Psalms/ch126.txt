@@ -1,0 +1,15 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 126
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+126:1 A song in the higher choir. When the LORD redeems the captives of Zion, we will be like those who dream.
+NOTE: That is, the joy will be so great that we will hardly believe it, and it will be to us as if we dreamed it and it were not true.
+126:2 Then our mouth will be full of laughing and our tongue full of boasting; then they will say among the heathen: The LORD has done great things for them.
+126:3 The LORD has done great things for us; of this we are joyful.
+126:4 LORD, turn our captivity, as you dry up the waters toward midday.
+126:5 Those who sow with tears will reap with joy.
+126:6 They go forth and weep, and carry noble seed, and come with joy and bring their sheaves.

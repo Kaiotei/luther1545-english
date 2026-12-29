@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 19
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 But you, make a lament over the princes of Jsrael,
+19:2 and say, Why does your mother, the lioness, lie among the lionesses, and bring up her young among the young lions?
+19:3 One of them she raised, and a young lion came of it, who accustomed himself to tear and devour people.
+NOTE: Means Joahas the king of Juda, whom the king of Egypt had carried away.
+19:4 When the heathen heard of him, they caught him in their pits, and led him in chains into the land of Egypt.
+19:5 Now when the mother saw that her hope was lost, since she had hoped long, she took another of her young, and made a young lion of it.
+NOTE: Means Joiakim, the king of Juda, whom NebucadNezar had captured.
+19:6 When he walked among the lionesses, he became a young lion who also accustomed himself to tear and devour people.
+19:7 He came to know their widows, and laid waste their cities, so that the land and what is in it was dismayed at the voice of his roaring.
+NOTE: They have no protection; therefore they must suffer themselves to be fleeced and flayed.
+19:8 Then the heathen from all lands round about lay in wait, and threw a net over him, and caught him in their pits,
+19:9 and thrust him bound into a cage, and led him to the king of Babel; and he was kept in custody, so that his voice would no longer be heard on the mountains of Jsrael.
+19:10 Your mother was like a vine, just like you, planted by the water, and her fruit and branches grew from the great water,
+19:11 so that its branches became so strong that they were good for lords' sceptres, and it grew high among the branches. And when it was seen that it was so high and had many branches,
+19:12 it was torn to the ground in fury and cast away. The east wind dried up its fruit, and its strong branches were broken, so that they withered and were burned.
+19:13 But now she is planted in the wilderness, in a dry, thirsty land.
+19:14 And a fire has gone out from her strong branches, which consumes her fruit, so that there is no longer a strong branch in her for a lord's sceptre. That is a lamentable and miserable thing.

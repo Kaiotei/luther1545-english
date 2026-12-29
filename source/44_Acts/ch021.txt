@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 21
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 ALS nu geschach / das wir von jnen gewand / da hin furen / kamen wir stracks lauffs gen Co / vnd am folgenden tage gen Rodis / von dannen gen Patara.
+21:2 Vnd als wir ein Schiff funden / das in Phenicen fuhr / tratten wir drein / vnd fuhren hin.
+21:3 Als wir aber Cypern ansichtig wurden / liessen wir sie zur lincken hand / vnd schifften in Syrien / vnd kamen an zu Tyro / Denn daselbs solt das Schiff die wahre nidderlegen.
+21:4 VND als wir Jünger funden / blieben wir daselbs sieben tage. Die sagten Paulo durch den Geist / er solte nicht hin auff gen Jerusalem ziehen.
+21:5 Vnd geschach / da wir die tage zubracht hatten / zogen wir aus / vnd wandelten. Vnd sie geleiten vns alle / mit Weib vnd Kinden / bis hin aus fur die Stad / vnd knieten nider am vfer / vnd beteten.
+21:6 Vnd als wir einander gesegneten / tratten wir ins schiff / Jene aber wandten sich wider zu dem jren.
+21:7 Wir aber volzogen die Schiffart von Tyro / vnd kamen gen Ptolemaida / vnd grüsseten die Brüder / vnd blieben einen tag bey jnen.
+21:8 DES andern tages zogen wir aus / die wir vmb Paulo waren / vnd kamen gen Cesarien. Vnd giengen in das haus Philippi des Euangelisten / der einer von den sieben war / vnd blieben bey jm.
+NOTE: Philippus.
+21:9 Derselbige hatte vier Töchter / die waren Jungfrawen vnd weissageten.
+21:10 Vnd als wir mehr tage da blieben / reiset her ab ein Prophet aus Judea mit namen Agabus / vnd kam zu vns.
+21:11 Der nam den gürtel Pauli / vnd band seine hende vnd füsse / vnd sprach / Das saget der heilige Geist / Den Man / des der Gürtel ist / werden die Jüden also binden zu Jerusalem / vnd vberantworten in der Heiden hende.
+21:12 Als wir aber solchs höreten / baten wir jn vnd die desselbigen orts waren / das er nicht hin auff gen Jerusalem zöge.
+21:13 Paulus aber antwortet / Was machet jr / das jr weinet / vnd brechet mir mein Hertz? Denn ich bin bereit / nicht allein mich zu binden lassen / sondern auch zu sterben zu Jerusalem / vmb des Namen willen des HErrn Jhesu.
+21:14 Da er aber sich nicht vberreden lies / schwiegen wir / vnd sprachen / Des HErrn wille geschehe.
+XREF: Sup. 6; Sup. 11.
+21:15 VND nach denselbigen tagen / entledigten wir vns / vnd zogen hin auff gen Jerusalem.
+NOTE: Das ist / Wir legten vnser Geretlin ab / vnd liessens da / Das wir deste fertiger gehen kundten.
+21:16 Es kamen aber mit vns auch etliche Jünger von Cesarien / vnd füreten vns zu einem / mit namen Mnason aus Cypern / der ein alter Jünger war / bey dem wir herbergen solten.
+21:17 Da wir nu gen Jerusalem kamen / namen vns die Brüder gerne auff.
+21:18 DEs andern tages aber gieng Paulus mit vns ein zu Jacobo / vnd kamen die Eltesten alle da hin.
+21:19 Vnd als er sie gegrüsset hatte / erzelete er eines nach dem andern / was Gott gethan hatte vnter den Heiden / durch sein Ampt.
+21:20 Da sie aber das höreten / lobeten sie den HErrn / vnd sprachen zu jm / Bruder / Du sihest / wie viel tausent Jüden sind / die gleubig worden sind / vnd sind alle Eiuerer vber dem Gesetz.
+21:21 Sie sind aber bericht worden wider dich / Das du lerest von Mose abfallen alle Jüden / die vnter den Heiden sind / vnd sagest / Sie sollen jre Kinder nicht beschneiten / auch nicht nach desselbigen weise wandeln.
+21:22 Was ist denn nu? Aller dinge mus die Menge zusamen komen / Denn es wird fur sie komen / das du komen bist /
+21:23 So thu nu das / das wir dir sagen.
+21:24 WJR haben vier Menner / die haben ein Gelübd auff sich / Dieselbigen nim zu dir / vnd las dich reinigen mit jnen / vnd wage die Kost an sie / das sie jr Heubt bescheren / Vnd alle vernemen / das nicht sey / wes sie wider dich berichtet sind / Sondern das du auch ein her gehest vnd haltest das Gesetz.
+21:25 Denn den Gleubigen aus den Heiden / haben wir geschrieben / vnd beschlossen / das sie der keines halten sollen / Denn nur sich bewaren fur dem Götzenopffer / fur Blut / fur Ersticktem / vnd fur Hurerey.
+21:26 Da nam Paulus die Menner zu sich / vnd lies sich des andern tages sampt jnen reinigen / vnd gieng in den Tempel / vnd lies sich sehen / wie er aushielte die tage der Reinigung / Bis das fur einen jglichen vnter jnen das Opffer geopffert ward. Num. 6; Act. 15.
+21:27 ALS aber die sieben tage solten volendet werden / sahen jn die Jüden aus Asia im Tempel / Vnd erregeten das gantze Volck / legten die hende an jn / vnd schrien /
+NOTE: Zetergeschrey der Jüden vber Paulum.
+21:28 Jr Menner von Jsrael / helfft / Dis ist der Mensch / der alle Menschen an allen Enden leret wider dis Volck / wider das Gesetz / vnd wider diese Stete / Auch dazu hat er die Griechen in den Tempel gefüret / vnd diese heilige Stete gemein gemacht.
+21:29 Denn sie hatten mit jm in der Stad Trophimum den Epheser gesehen / denselbigen meineten sie / Paulus hette jn in den Tempel gefüret.
+21:30 Vnd die gantze Stad ward beweget / vnd ward ein zulauff des Volcks. Sie griffen aber Paulum / vnd zogen jn zum Tempel hinaus / vnd als bald wurden die Thür zugeschlossen.
+XREF: Jnf. 24.
+21:31 DA sie jn aber tödten wolten / kam das geschrey hin auff fur den öbersten Heubtman der Schar / wie das gantze Jerusalem sich empöret.
+21:32 Der nam von stund an die Kriegsknechte vnd Heubtleute zu sich / vnd lieff vnter sie. Da sie aber den Heubtman vnd die Kriegsknechte sahen / höreten sie auff Paulum zu schlagen.
+21:33 Als aber der Heubtman nahe her zu kam / nam er jn an / vnd hies jn binden mit zwo Ketten / Vnd fraget / Wer er were / vnd was er gethan hette?
+21:34 Einer aber rieff dis / der ander das / im Volck. Da er aber nichts gewis erfaren kund / vmb des getümels willen / hies er jn in das Lager führen.
+21:35 Vnd als er an die stuffen kam / musten jn die Kriegsknecht tragen / fur gewalt des Volcks /
+21:36 Denn es folgete viel Volcks nach vnd schrey / Weg mit jm.
+21:37 ALs aber Paulus jtzt zum Lager eingefüret ward / sprach er zu dem Heubtman / Thar ich mit dir reden? Er aber sprach / Kanstu Griechisch?
+21:38 Bistu nicht der Egypter / der vor diesen tagen ein Auffrhur gemacht hat / vnd füretest in die Wüsten hin aus vier tausent Meuchelmörder?
+21:39 Paulus aber sprach / Jch bin ein Jüdischer man von Tarsen / ein Bürger einer namhafftigen Stad in Cilicia. Jch bitte dich / erleube mir zu reden zu dem Volck.
+21:40 Als er aber jm erleubet / trat Paulus auff die stuffen / vnd wincket dem Volck / mit der hand. Da nu eine grosse stille ward / redet er zu jnen auff Ebreisch / vnd sprach.

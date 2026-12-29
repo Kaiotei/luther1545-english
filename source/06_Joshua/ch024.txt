@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 24
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 Josua versamlet alle stemme Jsrael gen Sichem / vnd berieff die Eltesten von Jsrael / die Heubter / Richter / vnd Amptleut. Vnd da sie fur Gott getretten waren /
+NOTE: Sichem.
+24:2 sprach er zum gantzen Volck / So sagt der HERR der Gott Jsrael / Ewer Veter woneten vor zeiten jenseid dem wasser / Tharah / Abrahams vnd Nahors vater / vnd dieneten andern Göttern.
+24:3 Da nam ich ewrn vater Abraham jenseid des wassers / vnd lies jn wandern im gantzen land Canaan / vnd mehret jm seinen Samen / Vnd gab jm Jsaac.
+24:4 Vnd Jsaac gab ich Jacob vnd Esau / Vnd gab Esau das gebirge Seir zu besitzen / Jacob aber vnd seine Kinder zogen hinab in Egypten.
+XREF: Gen. 11.; Gen. 21.; Gen. 25.; Gen. 36.; Gen. 46.
+24:5 DA sandte ich Mosen vnd Aaron / vnd plaget Egypten / wie ich vnter jnen gethan habe.
+24:6 Darnach füret ich euch / vnd ewr Veter aus Egypten / Vnd da jr ans Meer kamet / vnd die Egypter ewrn Vetern nachiagten mit wagen vnd reuttern ans Schilffmeer /
+24:7 Da schrien sie zum HERRN / der setzt ein Finsternis zwisschen euch vnd den Egyptern / vnd füret das Meer vber sie / vnd bedecket sie. Vnd ewr augen haben gesehen / was ich in Egypten gethan habe / Vnd jr habet gewonet in der Wüsten eine lange zeit.
+24:8 Vnd ich hab euch bracht in das Land der Amoriter / die jenseid dem Jordan woneten / Vnd da sie wider euch stritten / gab ich sie in ewre hende / das jr jr Land besasset / vnd vertilget sie fur euch her.
+XREF: Exo. 3.; Exo. 12.; Exo. 14.; Num. 21.
+24:9 DA macht sich auff Balak der son Zipor / der Moabiter könig / vnd streit wider Jsrael / Vnd sandte hin vnd lies ruffen Bileam dem son Beor / das er euch verfluchet.
+24:10 Aber ich wolte jn nicht hören / vnd er segenet euch / vnd ich errettet euch aus seinen henden.
+24:11 Vnd da jr vber den Jordan gienget vnd gen Jeriho kamet / stritten wider euch die bürger von Jeriho / die Amoriter / Pheresiter / Cananiter / Hethiter / Girgositer / Heuiter vnd Jebusiter / Aber ich gab sie in ewre hende.
+24:12 Vnd sandte Hornissen fur euch her / die trieben sie aus fur euch her die zween Könige der Amoriter / Nicht durch dein schwert noch durch deinen bogen.
+24:13 Vnd hab euch ein Land gegeben daran jr nicht geerbeitet habt / vnd Stedte die jr nicht gebawet habt / das jr drinnen wonet vnd esset von Weinbergen vnd Olebergen / die jr nicht gepflantzet habt.
+XREF: Num. 22.; Josu. 3.; Josu. 6.; Josu. 11.; Deut. 7.; Exod. 23.
+24:14 SO fürchtet nu den HERRN / vnd dienet jm trewlich vnd rechtschaffen vnd last fahren die Götter / den ewer Veter gedienet haben jenseid dem Wasser / vnd in Egypten / vnd dienet dem HERRN.
+24:15 Gefellet es euch aber nicht / das jr dem HERRN dienet / So erwelet euch heute / welchem jr dienen wolt / dem Gott dem ewr Veter gedienet haben jenseid dem Wasser / Oder den Göttern der Amoriter / in welcher Land jr wonet / Jch aber vnd mein Haus wöllen dem HERRN dienen.
+24:16 DA antwortet das Volck / vnd sprach / Das sey ferne von vns / das wir den HERRN verlassen / vnd andern Göttern dienen /
+24:17 Denn der HERR vnser Gott / hat vns vnd vnser Veter aus Egyptenland gefürt / aus dem Diensthause / Vnd hat fur vnsern augen solche grosse Zeichen gethan / vnd vns behüt auff dem gantzen wege / den wir gezogen sind / vnd vnter allen Völckern / durch welche wir gegangen sind.
+24:18 Vnd hat ausgestossen fur vns her / alle Völcker der Amoriter / die im Lande woneten / Darumb wöllen wir auch dem HERRN dienen / Denn er ist vnser Gott.
+24:19 JOsua sprach zum Volck / Jr künd dem HERRN nicht dienen / Denn er ist ein heiliger Gott / ein eiueriger Gott / der ewer vbertrettung vnd sünde nicht schonen wird.
+24:20 Wenn jr aber den HERRN verlasset vnd eim frembden Gott dienet / So wird er sich wenden / vnd euch plagen / vnd euch vmbbringen / nach dem er euch Guts gethan hat.
+24:21 Das volck aber sprach zu Josua / Nicht also / Sondern wir wöllen dem HERRN dienen.
+24:22 DA sprach Josua zum volck / Jr seid Zeugen vber euch / das jr den HERRN euch erwelet hab / das jr jm dienet. Vnd sie sprachen / Ja.
+24:23 So thut nu von euch die frembden Götter / die vnter euch sind / vnd neiget ewer hertz zu dem HERRN / dem Gott Jsrael.
+24:24 Vnd das volck sprach zu Josua / Wir wöllen dem HERRN vnserm Gott dienen / vnd seiner stimme gehorchen.
+24:25 Also macht Josua desselben tags einen Bund mit dem volck / vnd legt jnen Gesetz vnd Recht fur / zu Sichem.
+24:26 VNd Josua schreib dis alles ins Gesetzbuch Gottes / Vnd nam einen grossen Stein / vnd richtet jn auff daselbs vnter einer Eiche / die bey dem Heiligthum des HERRN war /
+24:27 vnd sprach zum gantzen Volck. Sihe / dieser Stein sol Zeuge sein zwisschen vns / Denn er hat gehöret alle rede des HERRN / die er mit vns geredt hat / vnd sol ein Zeuge vber euch sein / das jr ewrn Gott nicht verleucket.
+24:28 Also lies Josua das Volck / einen jglichen in sein Erbteil.
+24:29 VND es begab sich nach diesem Geschicht / das Josua der son Nun / der knecht des HERRN starb / da er hundert vnd zehen jar alt war /
+NOTE: Josua alter 110. jar.
+24:30 Vnd man begrub jn in der grentze seines Erbteils zu TimnathSerah / die auff dem gebirge Ephraim ligt / von Mitternacht werts / am berge Gaas.
+NOTE: Gaas.
+24:31 Vnd Jsrael dienete dem HERRN / so lange Josua lebt vnd die Eltesten / welche lange zeit lebten nach Josua / die alle werck des HERRN wusten / die er an Jsrael gethan hatte.
+XREF: Jud. 2.
+24:32 DJe gebeine Joseph / welche die kinder Jsrael hatten aus Egypten bracht / begruben sie zu Sichem / in dem Stück feldes / das Jacob kaufft von den kindern Hemor / des vaters Sichem / vmb hundert grosschen / vnd ward der kinder Joseph Erbteil.
+NOTE: Josephs gebeine.
+XREF: Gen. 33.
+24:33 ELeasar der son Aaron starb auch / vnd sie begruben jn zu Gibea seines sons Pinehas / die jm gegeben war auff dem gebirge Ephraim. - Ende des Buchs Josua.
+NOTE: Eleasar stirbet.

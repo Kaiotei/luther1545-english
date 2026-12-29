@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 10
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 VND der HERR redet mit Mose / vnd sprach /
+10:2 Mache dir zwo Drometen von tichtem silber / das du jr brauchest / die Gemeine zu beruffen / vnd wenn das Heer auffbrechen sol.
+10:3 Wenn man mit beiden schlecht bleset / sol sich zu dir versamlen die gantze Gemeine fur die thür der Hütten des Stiffts.
+10:4 Wenn man nur mit einer schlecht bleset / so sollen sich zu dir versamlen die Fürsten vnd die Obersten vber die tausent in Jsrael.
+10:5 Wenn jr aber drometet / so sollen die Lager auffbrechen die gegen Morgen ligen.
+10:6 Vnd wenn jr zum andermal drometet / so sollen die Lager auffbrechen die gegen mittag ligen / Denn wenn sie reisen sollen / so solt jr drometen.
+10:7 Wenn aber die Gemeine zu versamlen ist / solt jr schlecht blasen vnd nicht drometen.
+10:8 Es sollen aber solch blasen mit den Drometen die söne Aarons die Priester thun / Vnd sol ewr Recht sein ewiglich bey ewrn Nachkomen.
+10:9 WENN jr in einen Streit ziehet in ewrem Lande wider ewre Feinde die euch beleidigen / so solt jr drometen mit den Drometen / das ewr gedacht werde fur dem HERRN ewrem Gott / vnd erlöst werdet von ewren Feinden.
+10:10 Desselbigen gleichen / wenn jr frölich seid / an ewren Festen vnd in ewren Newmonden / solt jr mit den Drometen blasen vber ewr Brandopffer vnd Danckopffer / das es sey euch zum gedechtnis fur ewrem Gott / Jch bin der HERR ewr Gott.
+10:11 AM zwenzigsten tage im andern monden des andern jars / erhub sich die Wolcke von der Wonung des Zeugnis.
+10:12 Vnd die kinder Jsrael brachen auff vnd zogen aus der wüsten Sinai / vnd die Wolcke bleib in der wüsten Paran.
+10:13 Es brachen aber auff die ersten / nach dem wort des HERRN durch Mosen /
+10:14 nemlich das panir des Lagers der kinder Juda zoch am ersten mit jrem Heer / vnd vber jr heer war Nahesson der son Amminadab.
+10:15 Vnd vber das Heer des stams der kinder Jsaschar war Nethaneel der son Zuar.
+10:16 Vnd vber das Heer des stams der kinder Sebulon war Eliab der son Helon.
+10:17 Da zu legt man die Wonung / vnd zogen die kinder Gerson vnd Merari / vnd trugen die Wonung.
+10:18 DARnach zoch das panir des Lagers Ruben mit jrem Heer / vnd vber jr Heer war Elizur der son Sedeur.
+10:19 Vnd vber das Heer des stams der kinder Simeon war Selumiel der son ZuriSadai.
+10:20 Vnd Eliasaph der son Deguel vber das Heer des stams der kinder Gad.
+10:21 Da zogen auch die Kahathiten vnd trugen das Heiligthum / Vnd jene richteten die Wonung auff / bis diese hernach kamen.
+NOTE: Jndes die Kahathiten das Heiligthum hernach trugen / waren die weil vor hin die Gersoniter vnd Merariter / vnd richteten die Wonung auff / das die Kahathiten mit der Lade / die Wonung bereit funden.
+10:22 DArnach zoch das panir des Lagers der kinder Ephraim mit jrem Heer vnd vber jr heer war Elisama der son Ammihud.
+10:23 Vnd Gamliel der son PedaZur vber das Heer des stams der kinder Manasse.
+10:24 Vnd Abidan der son Gideoni vber das Heer des stams der kinder BenJamin.
+10:25 DArnach zoch das panir des Lagers der kinder Dan / mit jrem Heer vnd so waren die Lager alle auff / vnd AhiEser der son AmmiSadai war vber jr heer.
+10:26 Vnd Pagiel der son Ochran vber das Heer des stams der kinder Asser.
+10:27 Vnd Ahira der son Enan vber das Heer des stams der kinder Naphthali.
+10:28 So zogen die kinder Jsrael mit jrem Heer.
+10:29 VND Mose sprach zu seinem schwager Hobab dem son Reguel aus Midian / Wir ziehen da hin an die Stet / dauon der HERR gesagt hat / Jch wil sie euch geben / So kom nu mit vns / so wollen wir das beste bey dir thun / Denn der HERR hat Jsrael guts zugesagt.
+10:30 Er aber antwortet / Jch wil nicht mit euch / sondern in mein Land zu meiner Freundschafft ziehen.
+10:31 Er sprach / Lieber verlas vns nicht / denn du weissest wo wir in die wüsten vns lagern sollen / vnd solt vnser Auge sein.
+10:32 Vnd wenn du mit vns zeuchst / was der HERR guts an vns thut / das wollen wir an dir thun.
+10:33 ALso zogen sie von dem Berge des HERRN drey Tagreise / vnd die Lade des Bunds des HERRN zoch fur jnen her die drey Tagreise / jnen zu weisen wo sie rugen solten.
+10:34 Vnd die Wolcke des HERRN war des tages vber jnen / wenn sie aus dem Lager zogen.
+10:35 VND wenn die Lade zoch / so sprach Mose / HERR / Stehe auff / Las deine Feinde zurstrewet / Vnd die dich hassen / flüchtig werden fur dir /
+10:36 Vnd wenn sie ruget / so sprach er / Kom wider HERR zu der menge der tausent Jsrael.
+XREF: Psal. 68.; Psal. 132.

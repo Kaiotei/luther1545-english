@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 143
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+143:1 Ein Psalm Dauids. HERR erhöre mein Gebet / Vernim mein flehen vmb deiner Warheit willen / Erhöre mich vmb deiner Gerechtigkeit willen.
+143:2 Vnd gehe nicht ins Gericht mit deinem Knecht / Denn fur dir ist kein Lebendiger gerecht.
+143:3 DEnn der Feind verfolget meine Seele / vnd zuschlehet mein Leben zu boden / Er legt mich ins finster / wie die Todten in der Welt.
+143:4 Vnd mein Geist ist in mir geengstet / Mein hertz ist mir in meinem Leibe verzeret.
+143:5 Jch gedencke an die vorigen zeiten / Jch rede von allen deinen Thatten / Vnd sage von den Wercken deiner Hende.
+143:6 Jch breite meine hende aus zu dir / Meine Seele dürstet nach dir / wie ein dürre Land / Sela.
+143:7 HERR erhöre mich balde / mein Geist vergehet / Verbirge dein Andlitz nicht von mir / Das ich nicht gleich werde denen / die in die Gruben fahren.
+143:8 Las mich früe hören deine Gnade / denn ich hoffe auff dich / Thu mir kund den weg / darauff ich gehen sol / Denn mich verlanget nach dir.
+NOTE: Das ist / Bald vnd zeitlich / nicht spat noch langsam.
+143:9 Errette mich mein Gott von meinen Feinden / Zu dir hab ich zuflucht.
+143:10 Lere mich thun nach deinem wolgefallen / denn du bist mein Gott / Dein guter Geist füre mich auff ebener Bahn.
+143:11 HERR erquicke mich vmb deines Namens willen / Füre meine Seele aus der not / vmb deiner Gerechtigkeit willen.
+143:12 Vnd verstöre meine Feinde / vmb deiner Güte willen / Vnd bringe vmb alle die meine Seele engsten / Denn ich bin dein Knecht.

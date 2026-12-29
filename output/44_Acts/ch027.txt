@@ -1,0 +1,54 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 27
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 But when it was decided that we should sail into the Welsch land, they handed over Paulus and some other prisoners to the under-head-man named Julius, of the emperor's band.
+27:2 But when we stepped into an Adramyttian ship, that we should sail on toward Asia, we set out from land. And there was with us Aristarchus of Macedonia, from Thessalonica.
+NOTE: Aristarchus.
+27:3 And the next day we landed at Sidon. And Julius held himself friendly toward Paulus, and allowed him to go to his good friends, and be cared for.
+27:4 And from there we pushed off, and sailed under Cyprus, because the winds were against us,
+27:5 and sailed over the sea past Cilicia and Pamphylia, and came to Myra in Lycia.
+27:6 And there the under-head-man found a ship of Alexandria that sailed into the Welsch land, and loaded us onto it.
+27:7 But as we sailed slowly, and in many days scarcely came toward Cnidus (for the wind hindered us), we sailed under Crete, toward the city Salmone,
+27:8 and scarcely drew past. Then we came to a place that is called Fair Havens, near which was the city Lasea.
+27:9 When much time had now passed, and it was now more dangerous to sail, because the fast was also already past, Paulus admonished them,
+27:10 and said to them, Dear men, I see that the voyage will go on with injury and great damage, not of the load and of the ship alone, but also of our life.
+27:11 But the under-head-man believed the ship-lord and the shipman more than what Paulus said.
+27:12 And since the haven was unfit for wintering, the greater part of them stood on the counsel to sail from there, whether they might come to Phenice to winter, which is a haven on Crete, toward the southwest and northwest wind.
+27:13 But when the south wind blew gently, and they meant they now had their purpose, they raised themselves toward Assos, and sailed on along Crete.
+27:14 But not long after that, a wind-bride rose against their purpose, which one names northeast.
+27:15 And when the ship was seized, and could not set itself against the wind, we gave it over, and thus drifted.
+27:16 But we came to an island that is called Clauda. There we could scarcely seize a skiff.
+27:17 That we took up, and used the help, and bound it underneath to the ship. For we feared it might fall into the Syrtes, and let the vessel down under, and thus sailed.
+NOTE: Syrtes are whirlpools at sandy places, at the front of Africa.
+27:18 And when we had suffered a great storm, the next day they made a throw-out.
+27:19 And on the third day we threw out with our hands the gear in the ship.
+27:20 But when for many days neither sun nor stars appeared, and no small storm was against us, all hope of our life was gone.
+27:21 And when one had long not eaten, Paulus stepped into the midst among them, and said, Dear men, one should have obeyed me, and not broken off from Crete, and spared ourselves this harm and damage.
+27:22 And now I urge you that you be undismayed, for none of our lives will perish, except the ship.
+27:23 For this night the angel of God has stood by me, whose I am, and whom I serve,
+27:24 and said, Do not fear, Paulus. You must be set before the emperor. And see, God has given you all who sail with you.
+27:25 Therefore, dear men, be undismayed, for I believe God. It will happen thus, as it has been said to me.
+27:26 But we must run onto an island.
+27:27 But when the fourteenth night came, and we drove in the Adriatic about midnight, the ship-people supposed they were coming somewhere to a land.
+27:28 And they sank the lead-throw, and found twenty fathoms deep. And a little from there they sank it again, and found fifteen fathoms.
+27:29 Then they feared they would strike on hard places, and threw four anchors from the back of the ship, and wished that it become day.
+27:30 But when the ship-people sought flight out of the ship, and let the skiff down into the sea, and gave out that they would let the anchors out from the front of the ship,
+27:31 Paulus said to the under-head-man and to the war-servants, If these do not stay in the ship, you cannot remain alive.
+27:32 Then the war-servants cut off the ropes from the skiff, and let it fall.
+27:33 And when it began to become light, Paulus urged them all that they take food, and said, Today is the fourteenth day that you wait, and have remained without eating, and have taken nothing to yourselves.
+27:34 Therefore I urge you to take food, to refresh yourselves, for not a hair will fall from the head of any of you.
+27:35 And when he had said that, he took the bread, thanked God before them all, and broke it, and began to eat.
+27:36 Then they all became of good courage, and also took food.
+27:37 But we were all together in the ship, two hundred and seventy-six souls.
+27:38 And when they were full, they lightened the ship, and threw the grain into the sea.
+27:39 But when it became day, they did not know the land. But they became aware of a haven that had a shore. There they wanted to drive the ship, if it were possible.
+27:40 And when they had taken up the anchors, they let themselves to the sea, and loosed the rudder-bands, and set the sail-beam according to the wind, and sought the shore.
+27:41 And as we sailed to a place that had sea on both sides, the ship struck, and the front part stayed standing firm, unmoved. But the back part broke from the force of the waves.
+27:42 But the war-servants had a counsel to kill the prisoners, that no one, if he swam out, flee.
+27:43 But the under-head-man wanted to keep Paulus, and hindered their purpose, and ordered those who could swim to let themselves into the sea first, and get away to the land,
+27:44 but the others, some on the boards, some on what was of the ship. And so it happened that they all, kept, came to land.

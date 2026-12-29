@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 2
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 VND der HERR redet mit Mose vnd Aaron / vnd sprach.
+2:2 Die kinder Jsrael sollen für der Hütten des Stiffts vmb her sich lagern / ein jglicher vnter seinem Panir vnd Zeichen / nach jrer Veter haus.
+NOTE: Lager der Stemme Jsrael.
+2:3 GEgen Morgen sol sich lagern Juda mit seinem Panir vnd Heer / Jr Heubtman Nahesson der son Amminadab /
+2:4 vnd sein Heer an der summa / vier vnd siebenzig tausent vnd sechs hundert.
+2:5 Neben jm sol sich lagern der stam Jsaschar / Jr Heubtman Nethaneel der son Zuar /
+2:6 vnd sein Heer an der summa / vier vnd funffzig tausent vnd vier hundert.
+2:7 Da zu der stam Sebulon / Jr Heubtman Eliab der son Helon /
+2:8 sein Heer an der summa / sieben vnd funffzig tausent vnd vier hundert.
+2:9 Das alle / die ins lager Juda gehören / seien an der summa / hundert vnd sechs vnd achzig tausent / vnd vier hundert / die zu jrem Heer gehören / Vnd sollen forn anziehen.
+2:10 GEgen Mittag sol ligen das gezelt vnd panir Ruben mit jrem Heer / Jr Heubtman EliZur der son Sedeur /
+2:11 vnd sein Heer an der summa / sechs vnd vierzig tausent / fünff hundert.
+2:12 Neben jm sol sich lagern der stam Simeon / Jr Heubtman Selumiel der son ZuriSadai /
+2:13 vnd sein Heer an der summa / neun vnd funffzig tausent / drey hundert.
+2:14 Da zu der stam Gad / Jr Heubtman Eliasaph der son Reguel /
+NOTE: Sup. 10. Deguel.
+2:15 vnd sein Heer an der summa / fünff vnd vierzig tausent / sechs hundert vnd funffzig.
+2:16 Das alle / die ins lager Ruben gehören / seien an der summa / hundert vnd ein vnd funffzig tausent / vier hundert vnd funffzig / die zu jrem Heer gehören / Vnd sollen die andern im ausziehen sein.
+2:17 DARnach sol die Hütten des Stiffts ziehen mit dem Lager der Leuiten mitten vnter den Lagern / Vnd wie sie sich lagern / so sollen sie auch ziehen / ein jglicher an seinem Ort vnter seinem Panir.
+NOTE: Lager der Leuiten.
+2:18 GEgen Abend sol ligen das gezelt vnd panir Ehpraim mit jrem Heer / Jr Heubtman sol sein Elisama der son Amihud /
+2:19 vnd sein Heer an der summa / vierzig tausent vnd fünff hundert.
+2:20 Neben jm sol sich lagern der stam Manasse / Jr Heubtman Gamliel der son PedaZur /
+2:21 sein Heer an der summa zwey vnd dreissig tausent vnd zwey hundert.
+2:22 Da zu der stam BenJamin / Jr Heubtman Abidan der son Gideoni /
+2:23 sein Heer an der summa / fünff vnd dreissig tausent vnd vier hundert.
+2:24 Das alle / die ins lager Ephrahim gehören seien an der summa / hundert vnd acht tausent vnd ein hundert / die zu seinem Heer gehören / Vnd sollen die dritten im ausziehen sein.
+XREF: Psal. 80.
+2:25 GEgen Mitternacht sol ligen das gezelt vnd panir Dan / mit jrem Heer / Jr Heubtman Ahieser der son AmmiSadai /
+2:26 sein Heer an der summa / zwey vnd sechzig tausent vnd sieben hundert.
+2:27 Neben jm sol sich lagern der stam Asser / Jr Heubtman Pagiel der son Ochran /
+2:28 sein Heer an der summa / ein vnd vierzig tausent vnd fünff hundert.
+2:29 Da zu der stam Naphthali / Jr Heubtman Ahira der son Enan /
+2:30 sein Heer an der summa / drey vnd funffzig tausent vnd vierhundert.
+2:31 Das alle / die ins Lager Dan gehören / seien an der summa hundert sieben vnd funffzig tausent vnd sechs hundert / Vnd sollen die letzten sein im ausziehen mit jrem Panir.
+2:32 DAS ist die summa der kinder Jsrael nach jrer Veter heuser vnd Lager mit jren Heeren / Sechs hundert tausent vnd drey tausent / fünff hundert vnd funffzig.
+NOTE: Summa der kinder Jsrael.
+2:33 Aber die Leuiten wurden nicht in die summa vnter die kinder Jsrael gezelet / wie der HERR Mose geboten hatte.
+2:34 Vnd die kinder Jsrael theten alles / wie der HERR Mose geboten hatte / vnd lagerten sich vnter jre Panir / vnd zogen aus / ein jglicher in seinem Geschlecht nach jrer Veter haus.

@@ -1,0 +1,11 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 134
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+134:1 A song in the higher choir. See, praise the LORD, all servants of the LORD, you who stand by night in the house of the LORD.
+134:2 Lift up your hands in the sanctuary, and praise the LORD.
+134:3 The LORD bless you out of Zion, who made heaven and earth.

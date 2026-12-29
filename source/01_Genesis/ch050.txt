@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 50
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+50:1 Da fiel Joseph auff seines Vaters angesicht / vnd weinet vber jm / vnd küsset jn.
+50:2 VND Joseph befalh seinen Knechten den Ertzten / das sie seinen Vater salbeten / Vnd die Ertzte salbeten Jsrael /
+50:3 bis das vierzig tage vmb waren / Denn so lange weren die Salbetage / Vnd die Egypter beweineten jn siebenzig tage.
+50:4 DA nu die Leidetage auswaren / redet Joseph mit Pharao gesinde / vnd sprach / hab ich gnade fur euch funden / so redet mit Pharao / vnd sprecht
+50:5 Mein Vater hat einen Eid von mir genomen / vnd gesagt / Sihe / ich sterbe / Begrabe mich in meinem Grabe / das ich mir im lande Canaan gegraben habe. So wil ich nu hin auff ziehen / vnd meinen Vater begraben / vnd widerkomen.
+50:6 Pharao sprach / Zeuch hin auff / vnd begrabe deinen Vater / wie du jm geschworen hast.
+50:7 ALso zoch Joseph hinauff / seinen Vater zu begraben / vnd es zogen mit jm alle knechte Pharao / die Eltesten seines Hauses / vnd alle Eltesten des lands Egypten.
+50:8 Dazu das gantze gesinde Josephs / vnd seine brüder / vnd das gesinde seines Vaters / Alleine jre Kinder / schafe vnd ochsen liessen sie im Lande Gosen.
+50:9 Vnd zogen auch mit jm hin auff Wagen vnd Reisigen / vnd war ein fast grosses Heer.
+50:10 DA sie nu an die tennen Atad kamen / die jenseid dem Jordan ligt / da hielten sie ein seer grosse vnd bittere Klage / Vnd er trug vber seinem Vater leide sieben tage.
+50:11 Vnd da die Leute im lande / die Cananiter / die Klage bey der tennen Atad sahen / sprachen sie / Die Egypter halten da grosse Klage / Daher heisst man den Ort / der Egypter klage / welcher ligt jenseid dem Jordan.
+50:12 VND seine Kinder theten wie er jnen befolhen hatte /
+50:13 vnd füreten jn ins land Canaan / vnd begruben jn in der zwifachen Höle des ackers / die Abraham erkaufft hatte / mit dem acker / zum Erbbegrebnis / von Ephron dem Hethiter gegen Mamre.
+NOTE: Jacob im Land Canaan begraben etc.
+50:14 Als sie jn nu begraben hatten / zoch Joseph wider in Egypten mit seinen Brüdern / vnd mit allen die mit jm hinauff gezogen waren / seinen Vater zu begraben.
+50:15 DJe Brüder aber Joseph furchten sich / da jr Vater gestorben war / vnd sprachen / Joseph möcht vns gram sein / vnd vergelten alle bosheit die wir an jm gethan haben.
+50:16 Darumb liessen sie jm sagen / Dein Vater befalh fur seinem tod / vnd sprach /
+50:17 Also solt jr Joseph sagen / Lieber / vergib deinen Brüdern die missethat vnd jre sünde / das sie so vbel an dir gethan haben. Lieber / So vergib nu diese missethat vns den Dienern des Gottes deines Vaters / Aber Joseph weinet / da sie solchs mit jm redten.
+50:18 Vnd seine Brüder giengen hin / vnd fielen fur jm nider / vnd sprachen / Sihe / Wir sind deine Knechte.
+50:19 Joseph sprach zu jnen / Fürchtet euch nicht / Denn ich bin vnter Gott.
+50:20 Jr gedachtets böse mit mir zumachen / Aber Gott gedachts gut zu machen / das er thet / wie es jtzt am tage ist / zu erhalten viel volcks.
+50:21 So fürchtet euch nu nicht / Jch wil euch versorgen vnd ewre Kinder / Vnd er tröstet sie / vnd redet freundlich mit jnen.
+50:22 ALso wonet Joseph in Egypten mit seines Vaters hause / Vnd lebete hundert vnd zehen jar.
+NOTE: Joseph Alter 110. jar.
+50:23 Vnd sahe Ephraims kinder bis ins dritte Gelied. Desselbigen gleichen die kinder Machir / Manasses son / zeugeten auch Kinder auff Josephs schos.
+50:24 VND Joseph sprach zu seinen Brüdern / Jch sterbe / vnd Gott wird euch heimsuchen / vnd aus diesem Lande füren / in das Land das er Abraham / Jsaac vnd Jacob geschworen hat.
+50:25 Darumb nam er einen Eid von den kindern Jsrael / vnd sprach / Wenn euch Gott heimsuchen wird / So füret mein Gebeine von dannen.
+50:26 Also starb Joseph / da er war hundert vnd zehen jar alt / Vnd sie salbeten jn / vnd legten jn in eine Lade in Egypten. - Ende des Ersten Buchs Mose.

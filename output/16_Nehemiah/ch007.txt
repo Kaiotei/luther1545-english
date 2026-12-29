@@ -1,0 +1,83 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 7
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 Now when we had built the wall, I hung the doors, and the gatekeepers, singers, and Levites were appointed.
+7:2 And I commanded my brother Hanani and Hananja the palace-bailiff at Jerusalem (for he was a faithful man and God-fearing above many others),
+7:3 and said to them: One shall not open the gates of Jerusalem until the sun becomes hot; and while they are still working, one shall shut the doors and bar them. And watchmen were appointed from the citizens of Jerusalem, each one at his watch and around his house.
+7:4 But the city was wide in room and great, but few people in it, and the houses were not built.
+7:5 And my God put it into my heart that I gathered the councillors and the chiefs and the people, to reckon them. And I found a register of their reckoning, of those who had come up before
+7:6 out of the captivity, whom NebucadNezar the king at Babel had carried away, and who dwelt at Jerusalem and in Juda, each one in his city.
+7:7 And they had come with Serubabel, Jesua, Nehemja, Asarja, Raamja, Nahemani, Mardachai, Bilsan, Misperet, Bigeuai, Nehum, and Baena. This is the number of the men of the people Jsrael:
+7:8 The children of Pareos were two thousand one hundred and seventy-two.
+7:9 The children of Sephathja, three hundred and seventy-two.
+7:10 The children of Arah, six hundred and fifty-two.
+7:11 The children of PahathMoab, among the children of Jesua and Joab, two thousand eight hundred and eighteen.
+7:12 The children of Elam, one thousand two hundred and fifty-four.
+7:13 The children of Sathu, eight hundred and forty-five.
+7:14 The children of Sacai, seven hundred and sixty.
+7:15 The children of Benui, six hundred and forty-eight.
+7:16 The children of Bebai, six hundred and twenty-eight.
+7:17 The children of Asgad, two thousand three hundred and twenty-two.
+7:18 The children of Adonikam, six hundred and sixty-seven.
+7:19 The children of Bigeuai, two thousand and sixty-seven.
+7:20 The children of Adin, six hundred and fifty-five.
+7:21 The children of Ater of Hiskia, ninety-eight.
+7:22 The children of Hasum, three hundred and twenty-eight.
+7:23 The children of Bezai, three hundred and twenty-four.
+7:24 The children of Hariph, one hundred and twelve.
+XREF: Esra. 2.
+7:25 The children of Gibeon, ninety-five.
+7:26 The men of Bethlehem and Nethopha, one hundred and eighty-eight.
+7:27 The men of Anathoth, one hundred and twenty-eight.
+7:28 The men of BethAsmaueth, forty-two.
+7:29 The men of KiriathJearim, Caphira, and Beeroth, seven hundred and forty-three.
+7:30 The men of Rama and Gaba, six hundred and twenty-one.
+7:31 The men of Michmas, one hundred and twenty-two.
+7:32 The men of BethEl and Ai, one hundred and twenty-three.
+7:33 The men of the other Nebo, fifty-two.
+7:34 The children of the other Elam, one thousand two hundred and fifty-four.
+7:35 The children of Harim, three hundred and twenty.
+7:36 The children of Jereho, three hundred and forty-five.
+7:37 The children of Lodhadid and Ono, seven hundred and twenty-one.
+7:38 The children of Senaa, three thousand nine hundred and thirty.
+7:39 The priests: the children of Jedaja, of the house of Jesua, nine hundred and seventy-three.
+7:40 The children of Jmmer, one thousand and fifty-two.
+7:41 The children of Pashur, one thousand two hundred and forty-seven.
+7:42 The children of Harim, one thousand and seventeen.
+7:43 The Levites: the children of Jesua of Kadmiel, among the children of Hodua, seventy-four.
+7:44 The singers: the children of Assaph, one hundred and forty-eight.
+7:45 The gatekeepers were: the children of Sallum, the children of Ater, the children of Thalmon, the children of Akub, the children of Hatita, the children of Sobai, all together one hundred and thirty-eight.
+7:46 The Nethinim: the children of Ziha, the children of Hasupha, the children of Tabaoth,
+7:47 the children of Keros, the children of Sia, the children of Padon,
+7:48 the children of Libana, the children of Hagaba, the children of Salmai,
+7:49 the children of Hanan, the children of Giddel, the children of Gahar,
+7:50 the children of Reaia, the children of Rezin, the children of Nekoda,
+7:51 the children of Gasam, the children of Vsa, the children of Passeah,
+7:52 the children of Bessai, the children of Megunim, the children of Nephussim,
+7:53 the children of Bakbuk, the children of Hakupha, the children of Harhur,
+7:54 the children of Bazlith, the children of Mehida, the children of Harsa,
+7:55 the children of Barkos, the children of Sissera, the children of Thamah,
+7:56 the children of Neziah, the children of Hathipha.
+7:57 The children of the servants of Salomo were: the children of Sotai, the children of Sophereth, the children of Prida,
+7:58 the children of Jaela, the children of Darkon, the children of Giddel,
+7:59 the children of Sephatja, the children of Hatil, the children of Pochereth of Zebaim, the children of Amon.
+7:60 All the Nethinim and children of the servants of Salomo were three hundred and ninety-two.
+7:61 And these also went up with them: Mithel, Melah, Thel, Harsa, Cherub, Addon, and Jmmer; but they could not show their fathers' house nor their seed, whether they were of Jsrael.
+7:62 The children of Delaia, the children of Tobia, and the children of Nekoda were six hundred and forty-two.
+7:63 And of the priests were: the children of Habaja, the children of Hakoz, the children of Barsillai, who took a wife of the daughters of Barsillai the Gileadite and was called by their name.
+7:64 These sought their birth register, and when they did not find it, they were loosed from the priesthood.
+7:65 And Hathirsatha said to them that they should not eat of the Most Holy until a priest came up with the Light and Right.
+XREF: Exod. 28.
+7:66 The whole congregation, as one man, was forty-two thousand three hundred and sixty,
+7:67 excepting their servants and maids, of whom there were seven thousand three hundred and thirty-seven; and they had two hundred and forty-five singers and singing-women,
+7:68 seven hundred and thirty-six horses, two hundred and forty-five mules,
+7:69 four hundred and thirty-five camels, six thousand seven hundred and twenty donkeys.
+7:70 And some of the chief fathers gave to the work. Hathirsatha gave to the treasure a thousand gulden, fifty basins, five hundred and thirty priests' robes.
+7:71 And some chief fathers gave to the treasure for the work twenty thousand gulden, two thousand two hundred pounds of silver.
+7:72 And the rest of the people gave twenty thousand gulden and two thousand pounds of silver and sixty-seven priests' robes.
+7:73 And the priests and the Levites, the gatekeepers, the singers, and some of the people, and the Nethinim and all Jsrael, settled in their cities.

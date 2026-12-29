@@ -1,0 +1,54 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 15
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 And some came down from Judea, and taught the brothers, If you do not let yourselves be circumcised after the manner of Moses, you cannot be saved.
+15:2 When an uproar now arose, and Paulus and Barnabas had no small quarrel with them, they ordained that Paulus and Barnabas, and some others from among them, go up to Jerusalem to the apostles and elders, because of this question.
+15:3 And they were escorted by the congregation, and went through Phenicia and Samaria, and told the walk of the Gentiles, and made great joy for all the brothers.
+15:4 But when they came there to Jerusalem, they were received by the congregation, and by the apostles, and by the elders. And they announced how much God had done with them.
+15:5 Then some of the Pharisees' sect, who had become believing, stepped up and said, One must circumcise them, and command them to keep the law of Moses.
+15:6 But the apostles and the elders came together to look at this speech.
+15:7 But when they had quarreled long, Petrus stood up and said to them, You men, dear brothers, you know that God, long before this time, has chosen out among us that through my mouth the Gentiles hear the word of the Gospel, and believe.
+15:8 And God, the knower of hearts, witnessed over them, and gave them the Holy Spirit, just as also to us,
+15:9 and made no distinction between us and them, and cleansed their hearts through faith.
+NOTE: That means, become saved without Law and merit.
+15:10 Why then do you now try God, by laying the yoke on the disciples' necks, which neither our fathers nor we have been able to bear?
+15:11 But we believe that we will be saved through the grace of the Lord Jhesu Christi, in the same way as they also.
+15:12 Then the whole multitude kept silent, and listened to Paulus and Barnabas, who told what great signs and wonders God had done through them among the Gentiles.
+NOTE: Who yet were uncircumcised, and without the Law.
+15:13 After that, when they had fallen silent, Jacobus answered and said, You men, dear brothers, listen to me.
+15:14 Simon has told how at the first God has visited, and taken on a people out of the Gentiles, for his name.
+15:15 And with that the speech of the prophets agrees, as it stands written,
+15:16 After that I will come again, and will build again the hut of Dauid that has fallen down, and its gaps I will build again, and will raise it up,
+15:17 so that what is left of humans ask after the LORD, and also all the Gentiles over whom my name is named, says the LORD, who does all that.
+NOTE: That is, who are named with my name, as a people of God, a congregation of Christ, a servant of the Lord.
+15:18 To God all his works are known from the world on.
+15:19 Therefore I decide that one not make unrest for those who convert themselves to God out of the Gentiles,
+15:20 but write to them that they keep themselves from the uncleanness of the idols, and from fornication, and from what is strangled, and from blood.
+15:21 For Moses has from long times, in all cities, those who preach him, and he is read every Sabbath day in the schools.
+15:22 And it seemed good to the apostles and elders, together with the whole congregation, to choose out men from among them, and send them to Antioch with Paulus and Barnabas, namely, Judas with the surname Barsabas, and Silas, which men were teachers among the brothers.
+15:23 And they gave a writing into their hand, thus, We the apostles and elders and brothers wish well-being to the brothers out of the Gentiles who are at Antioch and Syria and Cilicia.
+15:24 Since we have heard that some of ours have gone out, and have made you stray with teaching, and unsettled your souls, and say, You should let yourselves be circumcised, and keep the Law, to whom we have commanded nothing.
+NOTE: Mark, that the Holy Spirit does not send the works-teachers and Law-teachers, but calls them confusers and troublers of the Christians.
+15:25 It has seemed good to us, gathered of one mind, to choose out men, and send them to you, with our dearest Barnabas and Paulus,
+15:26 which humans have given their souls for the name of our Lord Jhesu Christi.
+15:27 So we have sent Judas and Silas, who will also announce that same thing with words.
+15:28 For it pleases the Holy Spirit and us to lay on you no further burden than only these necessary pieces,
+15:29 that you keep yourselves from idol-offering, and from blood, and from what is strangled, and from fornication. From which, if you keep yourselves, you do right. Fare well.
+15:30 When these were sent off, they came to Antioch, and gathered the multitude, and handed over the letter.
+15:31 When they read it, they became glad of the comfort.
+NOTE: To be free from the Law.
+15:32 But Judas and Silas, who were also prophets, urged the brothers with many speeches, and strengthened them.
+15:33 And when they had stayed a time, they were sent off by the brothers with peace to the apostles.
+15:34 But it pleased Silas that he stay there.
+15:35 But Paulus and Barnabas stayed at Antioch, taught, and preached the word of the Lord, together with many others.
+15:36 But after some days Paulus said to Barnabas, Let us go again, and look after our brothers through all the cities in which we have announced the word of the Lord, how they hold themselves.
+15:37 But Barnabas gave counsel that they take with them Johannes, with the surname Marcus.
+15:38 But Paulus counted it fitting that they not take with them such a one who had departed from them in Pamphylia, and had not gone with them to the work.
+15:39 And they came sharply at one another, so that they went apart from one another. And Barnabas took Marcus to himself, and sailed to Cyprus.
+15:40 But Paulus chose Silas, and went on, commended to the grace of God by the brothers.
+15:41 But he went through Syria and Cilicia, and strengthened the congregation.

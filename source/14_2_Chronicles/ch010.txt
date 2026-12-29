@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 10
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 REhabeam zoch gen Sichem / Denn gantz Jsrael war gen Sichem komen jn König zu machen.
+10:2 Vnd da das Jerobeam höret der son Nebat / der in Egypten war (da hin er fur dem könig Salomo geflohen war) kam er wider aus Egypten.
+10:3 Vnd sie sandten hin / vnd liessen jm ruffen / Vnd Jerobeam kam mit dem gantzen Jsrael vnd redeten mit Rehabeam / vnd sprachen /
+10:4 Dein vater hat vnser Joch zu hart gemacht / So leichtere nu du den harten Dienst deines vaters / vnd das schwere joch / das er auff vns gelegt hat / So wöllen wir dir vnterthenig sein.
+10:5 Er sprach zu jnen / Vber drey tage komet wider zu mir / Vnd das Volck gieng hin.
+XREF: 3. Reg. 12.
+10:6 VND der könig Rehabeam ratfraget die Eltesten die fur seinem vater Salomo gestanden waren / da er beim leben war / vnd sprach / Wie ratet jr / das ich diesem volck antwort gebe?
+10:7 Sie redeten mit jm / vnd sprachen / Wirstu diesem volck freundlich sein / vnd wirst sie handelen gütiglich / vnd jnen gute wort geben / So werden sie dir vnterthenig sein allewege.
+10:8 ER aber verlies den rat der Eltesten / den sie jm gegeben hatten / vnd ratschlug mit den Jungen die mit jm auffgewachsen waren / vnd fur jm stunden /
+10:9 vnd sprach zu jnen / Was ratet jr / das wir diesem volck antworten / die mit mir geredt haben / vnd sagen / Leichtere das joch das dein Vater auff vns gelegt hat?
+10:10 Die Jungen aber die mit jm auffgewachsen waren / redeten mit jm / vnd sprachen / So soltu sagen zu dem volck / das mit dir geredt hat / vnd spricht Dein vater hat vnser joch zu schweer gemacht / Mach du vnser joch leichter / vnd sprich zu jnen / Mein kleinester Finger sol dicker sein / denn meins vaters Lenden.
+10:11 Hat nu mein Vater auff euch zu schwere joch geladen / So wil ich ewrs jochs mehr machen / Mein vater hat euch mit Peitzschen gezüchtiget / Jch aber mit Scorpion.
+10:12 ALS nu Jerobam vnd alles volck zu Rehabeam kam am dritten tage / wie denn der König gesagt hatte / komet wider zu mir am dritten tage /
+10:13 antwortet jnen der König hart. Vnd der könig Rehabeam verlies den rat der Eltesten /
+10:14 vnd redet mit jnen nach dem rat der Jungen / vnd sprach / Hat mein vater ewre joch zu schweer gemacht / So wil ichs mehr dazu machen / Mein vater hat euch mit Peitzschen gezüchtiget / Jch aber mit Scorpion.
+10:15 Also gehorchet der König dem volck nicht / Denn es war also von Gott gewand / Auff das der HERR sein wort bestetiget / das er geredt hatte durch Ahia von Silo zu Jerobeam dem son Nebat.
+XREF: 3. Reg. 11.
+10:16 DA aber das gantze Jsrael sahe / das jnen der König nicht gehorchet / antwortet das volck dem Könige / vnd sprach / Was haben wir teils an Dauid / oder erbe am son Jsai? Jederman von Jsrael zu seiner Hütten / So sihe nu du zu deinem hause Dauid. Vnd das gantze Jsrael gieng in seine Hütten /
+10:17 das Rehabeam nur vber die kinder Jsrael regierte / die in den stedten Juda woneten.
+10:18 Aber der könig Rehabeam sandte Hadoram den Rentmeister / Aber die kinder Jsrael steinigeten jn zu tod / Vnd der könig Rehabeam steig frisch auff seinen wagen / das er flöhe gen Jerusalem.
+NOTE: Hadoram gesteiniget etc.
+10:19 Also fiel Jsrael abe vom Hause Dauids bis auff diesen tag.
+NOTE: Abfall Jsraels von Juda.
+XREF: 3. Reg. 12.

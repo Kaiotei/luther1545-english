@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 24
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 After five days the high priest Ananias went down with the elders, and with the speaker Tertullus. They appeared before the land-keeper against Paulus.
+24:2 But when he was called, Tertullus began to accuse, and said,
+NOTE: Tertullus accuses Paulus, etc.
+24:3 That we live in great peace under you, and many upright deeds befall this people through your foresight, most dear Felix, that we receive at all times and everywhere with all thankfulness.
+24:4 But that I not hold you up too long, I ask you that you hear us briefly, according to your mildness.
+24:5 We have found this man harmful, and one who stirs uproar among all the Jews on the whole earth-floor, and a foremost one of the sect of the Nazarenes,
+24:6 who has also tried to profane the temple, whom we also seized, and wanted to have judged him according to our Law.
+24:7 But Lysias the head-man came upon that, and led him with great force out of our hands,
+24:8 and ordered his accusers to come to you. From whom you can, if you will search it out, learn of all this, of what we accuse him.
+24:9 But the Jews also spoke to that, and said, It held thus.
+24:10 But Paulus, when the land-keeper beckoned to him to speak, answered, Since I know that you have now been a judge in this people many years, I will answer for myself unafraid.
+NOTE: Paulus defends himself.
+24:11 For you can recognize that it is not more than twelve days since I came up to Jerusalem to worship.
+24:12 Also they have not found me speaking with anyone in the temple, or making an uproar in the people, nor in the schools, nor in the cities.
+24:13 They also cannot bring home to me that of which they accuse me.
+24:14 But this I confess to you, that according to this way, which they call a sect, I thus serve the God of my fathers, that I believe everything that stands written in the Law and in the prophets,
+24:15 and have the hope toward God, for which they themselves also wait, namely, that there is to come the resurrection of the dead, both of the righteous and of the unrighteous.
+24:16 But in that same thing I exercise myself to have an unhurt conscience everywhere, both toward God and the humans.
+24:17 But after many years I have come, and have brought an alms to my people, and offerings.
+24:18 Over that they found me, that I let myself be cleansed in the temple, without any rumor and tumult.
+24:19 But those were some Jews from Asia, who should be here before you, and accuse me, if they had something against me.
+24:20 Or let these themselves say whether they have found anything unrighteous in me, while I stand before the council,
+24:21 except for that one word's sake, when I stood among them and cried, Over the resurrection of the dead I am accused by you today.
+XREF: Sup. 21.
+24:22 But when Felix heard such, he drew them on, for he knew quite well about this way, and said, When Lysias the head-man comes down, I will inquire of your matter.
+24:23 But he commanded the under-head-man to keep Paulus, and let him have rest, and hinder none of his own from serving him, or coming to him.
+24:24 But after some days Felix came with his wife Drusilla, who was a Jewess, and had Paulus fetched, and heard him of the faith in Christ.
+NOTE: Felix. Drusilla.
+24:25 But when Paulus spoke of the righteousness, and of chastity, and of the judgment to come, Felix was frightened, and answered, Go for this time. When I have a convenient time, I will have you called here.
+24:26 But he hoped besides that money would be given him by Paulus, that he release him. Therefore he also often had him fetched, and spoke with him.
+24:27 But when two years were past, Porcius Festus came in Felix's place. But Felix wanted to show the Jews a well-doing, and left Paulus behind him in prison.

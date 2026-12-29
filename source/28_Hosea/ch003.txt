@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Hosea (Hosea) 3
+# German short name: Hos
+# Folder: 28_Hosea
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 VND der HERR sprach zu mir / Gehe noch eins hin / vnd bule vmb das bulerisch vnd ehebrecherisch Weib / wie denn der HERR vmb die kinder Jsrael bulet / Vnd sie doch sich zu frembden Göttern keren / vnd bulen vmb eine Kannen weins.
+NOTE: Vmbs Bauchs willen / Ja himel / himel / hette ich hie Mehl / sagen sie.
+3:2 Vnd ich ward mit jr eins / vmb funffzehen Silberlinge / vnd anderhalben Homer gersten.
+3:3 Vnd sprach zu jr / Halt dich mein eine zeit lang / vnd hure nicht / vnd las keinen andern zu dir / Denn ich wil mich auch dein halten.
+3:4 DEnn die kinder Jsrael werden lange zeit on König / on Fürsten / on Opffer / on Altar / on Leibrock / vnd on Heiligthum bleiben.
+NOTE: Jsrael ist nach der Gefengnis nicht wider zum Könige komen / Bis der recht Dauid / Christus kam / aller welt König.
+3:5 Darnach werden sich die kinder Jsrael bekeren / vnd den Herrn jren Gott / vnd jren König Dauid suchen / vnd werden den HERRN vnd seine GNADE ehren / in der letzten zeit.
+XREF: Jere. 30; Ezech. 34.

@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 5
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 A Psalm of Dauid, to sing before, for the inheritance.
+5:2 LORD, hear my word; give heed to my speech.
+5:3 Perceive my crying, my King and my God; for I will pray before you.
+5:4 LORD, early may you hear my voice; early I will prepare myself toward you and give heed to it.
+5:5 For you are not a God who is pleased with godless being; whoever is evil does not remain before you.
+5:6 The boasters do not stand before your eyes; you are hostile to all evildoers.
+5:7 You bring the liars to ruin; the LORD abhors the bloodthirsty and false.
+5:8 But I will go into your house upon your great goodness, and worship toward your holy temple in your fear.
+5:9 LORD, lead me in your righteousness for the sake of my enemies; make your way straight before me.
+5:10 For in their mouth is nothing certain; their inward part is heartache; their throat is an open grave; with their tongues they flatter.
+NOTE: That is, their teaching makes nothing but unrestful, unblessed consciences, because they preach nothing but works and not God's grace.
+5:11 Declare them guilty, God, that they fall from their undertaking; thrust them out for the sake of their great transgression; for they are rebellious against you.
+5:12 Let all who trust in you rejoice; let them boast forever, for you shield them; let those be joyful in you who love your name.
+5:13 For you, LORD, bless the righteous; you crown them with grace as with a shield.

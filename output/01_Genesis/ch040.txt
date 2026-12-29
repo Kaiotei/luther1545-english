@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 40
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+40:1 And it happened after that, that the cupbearer of the king in Egypten and the baker sinned against their lord, the king in Egypten.
+40:2 And Pharao became wrathful over both his chamberlains, over the officer over the cupbearers, and over the officer over the bakers,
+40:3 and had them put in the court-master's house, in the prison where Joseph lay captive.
+40:4 And the court-master set Joseph over them, that he serve them. And they sat some days in the prison.
+40:5 And both of them dreamed, the cupbearer and the baker of the king of Egypten, in one night, each his own dream, and each one's dream had its meaning.
+40:6 When Joseph now came in to them in the morning, and saw that they were sad,
+40:7 he asked them, and said, Why are you so sad today?
+40:8 They answered, We have dreamed, and have no one who will interpret it for us. Joseph said, Interpreting belongs to God. Yet tell it to me.
+NOTE: Joseph interprets for Pharao's chief cupbearer and baker their dreams.
+40:9 Then the chief cupbearer told his dream to Joseph, and said to him, I dreamed that a vine was before me.
+40:10 It had three shoots, and it greened, grew, and blossomed, and its grapes became ripe.
+40:11 And I had Pharao's cup in my hand, and took the berries, and pressed them into the cup, and gave the cup into Pharao's hand.
+40:12 Joseph said to him, This is its interpretation. Three shoots are three days.
+40:13 After three days Pharao will lift up your head, and set you back in your office, that you give the cup into his hand, after the former manner, when you were his cupbearer.
+40:14 But remember me when it goes well with you, and do mercy to me, that you remind Pharao, that he lead me out of this house.
+40:15 For I was stolen secretly out of the land of the Hebrews. Besides, I have also done nothing here, that they have put me in.
+40:16 When the chief baker saw that the interpretation was good, he said to Joseph, I also dreamed. I carried three white baskets on my head,
+40:17 and in the top basket all kinds of baked food for Pharao. And the birds ate out of the basket on my head.
+40:18 Joseph answered and said, This is its interpretation. Three baskets are three days.
+40:19 And after three days Pharao will lift up your head, and hang you on a gallows, and the birds will eat your flesh from you.
+40:20 And it happened on the third day, that Pharao kept his year-day, and he made a meal for all his servants. And he lifted up the head of the chief cupbearer, and the head of the chief baker, among his servants.
+40:21 And he set the chief cupbearer back to his cup-office, that he reach the cup into Pharao's hand.
+40:22 But the chief baker he had hanged, as Joseph had interpreted to them.
+40:23 But the chief cupbearer did not think of Joseph, but forgot him.

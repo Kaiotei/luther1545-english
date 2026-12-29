@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 15
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 VND auff Asarja den son Oded kam der geist Gottes /
+NOTE: Asarja.
+15:2 der gieng hin aus Assa entgegen / vnd sprach zu jm / Höret mir zu Assa vnd gantzes Juda vnd BenJamin. Der HERR ist mit euch / weil jr mit jm seid / vnd wenn jr jn sucht / wird er sich von euch finden lassen / Werdet jr aber jn verlassen / So wird er euch auch verlassen.
+15:3 Es werden aber viel tage sein in Jsrael / das kein rechter Gott / kein Priester der da leret / vnd kein Gesetze sein wird.
+15:4 Vnd wenn sie sich bekeren in jrer not / zu dem HERRN dem Gott Jsrael / vnd werden jn suchen / so wird er sich finden lassen.
+15:5 Zu der zeit / wirds nicht wol gehen / dem / der aus vnd ein gehet / Denn es werden grosse getümel sein vber alle die auff Erden wonen.
+15:6 Denn ein volck wird das ander zuschmeissen / vnd eine Stad die ander / Denn Gott wird sie erschrecken mit allerley angst.
+15:7 Jr aber seid getrost vnd thut ewre hende nicht abe / Denn ewer Werck hat seinen lohn.
+XREF: 1. Cor. 15.
+15:8 DA aber Assa höret diese wort vnd die weissagung Oded des Propheten / ward er getrost / vnd thet weg die Grewel aus dem gantzen lande Juda vnd BenJamin / vnd aus den Stedten / die er gewonnen hatte auff dem gebirge Ephraim / vnd ernewrt den Altar des HERRN / der fur der Halle des HERRN stund.
+15:9 Vnd versamlet das gantze Juda vnd BenJamin vnd die Frembdlinge bey jnen aus Ephraim / Manasse vnd Simeon / Denn es fielen zu jm aus Jsrael die menge / als sie sahen / das der HERR sein Gott mit jm war.
+15:10 VND sie versamleten sich gen Jerusalem / des dritten monden im funffzehenden jar des königreichs Assa /
+15:11 vnd opfferten desselben tags dem HERRN von dem Raub den sie gebracht hatten / sieben hundert ochsen / vnd sieben tausent schaf.
+15:12 Vnd sie tratten in den Bund / das sie suchten den HERRN jrer veter Gott / von gantzem hertzen vnd von gantzer seelen.
+15:13 Vnd wer nicht würde den HERRN den Gott Jsrael suchen / solt sterben / beide klein vnd gros / beide man vnd weib.
+15:14 Vnd sie schwuren dem HERRN mit lauter stimme / mit dönen / mit drometen vnd posaunen /
+15:15 Vnd das gantz Juda war frölich vber dem Eide / Denn sie hatten geschworen von gantzem hertzen / vnd sie suchten jn von gantzem willen / Vnd er lies sich von jnen finden / vnd der HERR gab jnen ruge vmb her.
+15:16 AVch setzt Assa der König ab Maecha seine mutter vom Ampt / das sie gestifftet hatte im Hayne Miplezeth / Vnd Assa rottet jren Miplezeth aus vnd zusties jn / vnd verbrand jn im bach Kidron.
+NOTE: Miplezeth.
+15:17 Aber die Höhen in Jsrael wurden nicht abgethan / Doch war das hertz Assa rechtschaffen sein leben lang.
+15:18 Vnd er bracht ein / was sein Vater geheiliget / vnd was er geheiliget hatte / ins haus Gottes / Silber / Gold vnd Gefesse.
+15:19 Vnd es war kein streit / bis in das fünff vnd dreissigst jar des Königreichs Assa.
+XREF: 3. Reg. 15.

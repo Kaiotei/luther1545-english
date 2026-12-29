@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 28
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 DEr Gottlose fleucht / vnd niemand jaget jn / Der Gerecht aber ist getrost wie ein junger Lew.
+NOTE: Eigen Gewissen ist mehr denn tausent Zeugen.
+XREF: Leui. 26.
+28:2 Vmb des Lands sunde willen / werden viel enderunge der Fürstenthüme / Aber vmb der Leute willen die verstendig vnd vernünfftig sind bleiben sie lang.
+28:3 Ein armer Man der die Geringen beleidigt / Jst wie ein Melthaw der die Frucht verderbt.
+28:4 Die das Gesetz verlassen / loben den Gottlosen / Die es aber bewaren sind vnwillig auff sie.
+28:5 Böse Leute mercken nicht auffs Recht / Die aber nach dem HERRN fragen / mercken auff alles.
+28:6 Es ist besser ein Armer der in seiner frömkeit gehet / Denn ein Reicher der in verkereten wegen gehet.
+XREF: Sup. 19.
+28:7 Wer das Gesetz bewart / ist ein verstendig Kind / Wer aber Schlemmer neeret / schendet seinen Vater.
+28:8 Wer sein Gut mehret mit wucher vnd vbersatz / Der samlet es zu nutz der Armen.
+28:9 Wer sein Ohre abwendet zu hören das Gesetz / Des gebet ist ein grewel.
+28:10 Wer die Fromen verfüret auff bösem wege / Der wird in seine Gruben fallen / Aber die Fromen werden guts ererben.
+28:11 Ein Reicher dünckt sich weise sein / Aber ein armer verstendiger merckt jn.
+28:12 Wenn die Gerechten vberhand haben / so gehets seer fein zu / Wenn aber Gottlosen auffkomen / wendet sichs vnter den Leuten.
+XREF: Jnfr. 29.
+28:13 Wer seine Missethat leugnet / dem wird nicht gelingen / Wer sie aber bekennet vnd lesst / der wird Barmhertzigkeit erlangen.
+28:14 Wol dem der sich allwege fürcht / Wer aber Halstarrig ist / wird in vnglück fallen.
+28:15 Ein Gottloser der vber ein arm Volck regiert / Das ist ein brüllender Lew vnd giriger Beer.
+28:16 Wenn ein Fürst on verstand ist / so geschicht viel vnrechts / Wer aber den Geitz hasset / der wird lange leben.
+28:17 Ein Mensch der am blut einer Seelen vnrecht thut / Der wird nicht erhalten / ob er auch in die Helle füre.
+28:18 Wer from einher gehet / wird genesen / Wer aber verkerets weges ist / wird auff ein mal zufallen.
+28:19 Wer seinen Acker bawet / wird brots gnug haben / Wer aber müssiggang nachgehet / wird Armuts gnug haben.
+XREF: Sup. 12.
+28:20 Ein trewer Man wird viel gesegenet / Wer aber eilet Reich zu werden / wird nicht vnschüldig bleiben.
+NOTE: 1. Timot. 6.
+28:21 Person ansehen ist nicht gut / Denn er thet vbel auch wol vmb ein stück Brots.
+28:22 Wer eilet zum Reichthum vnd ist neidisch / Der weis nicht das jm vnfal begegenen wird.
+28:23 Wer einen Menschen strafft / wird her nach gunst finden / Mehr denn der da heuchelt.
+28:24 Wer seinem Vater oder Mutter nimpt vnd spricht / es sey nicht sünde / Der ist des verderbers Geselle.
+XREF: Matth. 15.
+28:25 Ein Stoltzer erweckt zanck / Wer aber auff den HERRN sich verlesst / wird fett.
+28:26 Wer sich auff sein hertz verlesst / ist ein Narr / Wer aber mit Weisheit gehet / wird entrinnen.
+28:27 Wer dem Armen gibt / dem wird nicht mangeln / Wer aber seine augen ab wendet / Der wird seer verderben.
+XREF: Deut. 15.; 2. Cor. 9.
+28:28 Wenn die Gottlosen auffkomen / so verbergen sich die Leute / Wenn sie aber vmbkomen / wird der Gerechten viel.

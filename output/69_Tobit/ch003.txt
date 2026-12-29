@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 3
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 Then Tobias sighed deeply, and began to weep and to pray, and said,
+3:2 LORD, you are righteous, and all your doing is right, and sheer goodness and faithfulness.
+3:3 And now, my LORD, be gracious to me, and do not avenge my sin. Do not remember my misdeed, or my fathers'.
+3:4 For because we have not kept your commandments, we are also given over to our enemies, that they rob us, hold us captive, and kill us, and we have become a shame and a mockery and a scorn to the strangers, where you have scattered us.
+3:5 And now, LORD, your judgments are terrible, because we have not kept your commandments, and have not walked rightly before you.
+3:6 Ah Lord, show me grace, and take my spirit away in peace; for I would much rather be dead than live.
+3:7 And it happened that same day that Sara, a daughter of Raguel, in the city of the Medes, Rages, was also ill reviled and scolded by a maidservant of her father.
+3:8 One had given her seven men one after another, and an evil spirit named Asmodi had killed them all, as soon as they were to lie with her.
+3:9 Therefore her father's maidservant scolded her and said,
+3:10 God grant that we never see a son or a daughter from you on earth, you man-murderess.
+3:11 Will you kill me also, as you have killed the seven men?
+3:12 At such words she went into a chamber up in the house, and ate and drank nothing for three days and three nights, and continued with praying and weeping, and asked God that he would redeem her from the shame.
+3:13 After that, on the third day, when she had finished her prayer, she praised God and said,
+3:14 Praised be your name, LORD, a God of our fathers; for when you are angry, you show grace and goodness, and in the trouble you forgive sin to those who call on you.
+3:15 To you, my LORD, I turn my face. To you I lift up my eyes,
+3:16 and ask you that you redeem me out of this heavy shame, or take me from here.
+3:17 You know, LORD, that I have desired no husband, and have kept my soul clean from all evil pleasure,
+3:18 and have never held myself to unchaste and frivolous company.
+3:19 But to take a husband I have consented, in your fear, and not out of meddlesomeness.
+3:20 And either I was not worthy of them, or they of me, and you have perhaps kept me for another husband.
+3:21 For your counsel does not stand in human power.
+3:22 But this I know for true: whoever serves God is comforted after the spiritual trial, and redeemed out of the trouble, and after the chastening he finds grace.
+3:23 For you have no pleasure in our destruction. For after the storm you let the sun shine again, and after the howling and weeping you pour joy over us. To your name be honor and praise forever, you God of Jsrael.
+3:24 In that hour the prayer of these two was heard by the LORD in heaven.
+3:25 And the holy Raphael, the angel of the LORD, was sent, that he help them both, because their prayer was brought before the LORD at one and the same time.

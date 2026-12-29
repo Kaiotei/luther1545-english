@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Judges (Richter) 13
+# German short name: Ri
+# Folder: 07_Judges
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 And the children of Jsrael did further evil before the LORD, and the LORD gave them into the hands of the Philistines forty years.
+13:2 But there was a man at Zarea, of a family of the Danites, named Manoah; and his wife was barren and bore nothing.
+13:3 And the angel of the LORD appeared to the woman and said to her: See, you are barren and bear nothing; but you will become pregnant and bear a son.
+13:4 So now guard yourself, that you drink no wine nor strong drink, and eat nothing unclean.
+13:5 For you will become pregnant and bear a son, on whose head no razor shall come; for the boy will be a vowed one of God from the mother's womb, and he will begin to redeem Jsrael out of the hand of the Philistines.
+13:6 Then the woman came and told it to her husband and said: A man of God came to me, and his form was to look at like an angel of God, very terrifying, so that I did not ask him from where or to where, and he did not tell me what he was called.
+13:7 But he said to me: See, you will become pregnant and bear a son. So now drink no wine nor strong drink, and eat nothing unclean; for the boy shall be a vowed one of God from the mother's womb on until his death.
+13:8 Then Manoah begged the LORD and said: Ah LORD, let the man of God whom you have sent come to us again, that he may teach us what we shall do with the boy who is to be born.
+13:9 And God heard the voice of Manoah. And the angel of God came again to the woman; but she was sitting in the field, and her husband Manoah was not with her.
+13:10 Then she ran hastily and told it to her husband and said to him: See, the man has appeared to me who came to me today.
+13:11 Manoah got up and went after his wife, and came to the man and said to him: Are you the man who spoke with the woman? He said: Yes.
+13:12 And Manoah said: Now when what you have spoken comes, what shall be the boy's manner and work?
+13:13 The angel of the LORD said to Manoah: He shall guard himself against all that I have said to the woman.
+13:14 He shall not eat what comes from the vine, and shall drink no wine nor strong drink, and eat nothing unclean; all that I have commanded her he shall keep.
+XREF: Num. 6.
+13:15 Manoah said to the angel of the LORD: Dear one, let yourself be held; we will first offer a little kid-goat.
+13:16 But the angel of the LORD answered Manoah: Even if you hold me here, I will still not eat of your food; but if you will make a burnt offering to the LORD, then you may offer it. For Manoah did not know that it was an angel of the LORD.
+13:17 And Manoah said to the angel of the LORD: What are you called, that we may praise you when what you have spoken comes?
+13:18 But the angel of the LORD said to him: Why do you ask after my name, which is indeed wondrous?
+13:19 Then Manoah took a little kid-goat and food offering, and offered it on a rock to the LORD. And he did it wonderfully; but Manoah and his wife looked on.
+NOTE: It went wondrously, as follows: that the angel vanished and went up in the flame.
+13:20 And when the blaze went up from the altar toward heaven, the angel of the LORD went up in the blaze of the altar. When Manoah and his wife saw that, they fell to the earth on their face.
+13:21 And the angel of the LORD did not appear any more to Manoah and his wife. Then Manoah knew that it was an angel of the LORD,
+13:22 and said to his wife: We must die the death, because we have seen God.
+13:23 But his wife answered him: If the LORD had a desire to kill us, then he would not have taken the burnt offering and food offering from our hands; he also would not have shown us all this, nor let us hear such, as has now happened.
+13:24 And the woman bore a son and called him Simson. And the boy grew, and the LORD blessed him.
+13:25 And the Spirit of the LORD began to drive him in the camp of Dan, between Zarea and Esthaol.

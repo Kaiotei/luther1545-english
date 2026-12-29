@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 11
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And it happened, when Jhesus had completed such a command to his twelve disciples, he went on from there, to teach and to preach in their cities.
+11:2 But when Johannes in prison heard the works of Christ, he sent two of his disciples,
+11:3 and had him asked, Are you the one who is to come, or shall we wait for another?
+11:4 Jhesus answered and said to them, Go, and tell Johannes again what you see and hear.
+11:5 The blind see, and the lame walk, the set-out ones become clean, and the deaf hear, the dead stand up, and to the poor the Gospel is preached.
+11:6 And blessed is the one who is not offended at me.
+XREF: Luc. 7; Jesa. 35.
+11:7 When they went, Jhesus began to speak to the people about Johannes. What did you go out into the wilderness to see? Did you want to see a reed that the wind blows here and there?
+11:8 Or what did you go out to see? Did you want to see a human in soft clothes? See, those who wear soft clothes are in the kings' houses.
+11:9 Or what did you go out to see? Did you want to see a prophet? Yes, I say to you, one who is also more than a prophet.
+11:10 For this is he of whom it stands written, See, I send my angel before you, who shall prepare your way before you.
+XREF: Mal. 3.
+11:11 Truly I say to you, among all who are born of women, none has arisen who is greater than Johannes the baptizer. But he who is the smallest in the kingdom of heaven is greater than he.
+NOTE: Christ.
+11:12 But from the days of Johannes the baptizer until now, the kingdom of heaven suffers force, and those who do the force tear it to themselves.
+NOTE: The consciences, when they perceive the Gospel, press on, so that no one can hinder them.
+11:13 For all the prophets and the Law have prophesied until Johannes.
+11:14 And if you will receive it, he is Elias, who is to come.
+11:15 Whoever has ears to hear, let him hear.
+XREF: Luc. 16; Matt. 17; Marc. 9; Mal. 4.
+11:16 But to whom shall I compare this generation? It is like the little children who sit at the market, and call to their companions,
+11:17 and say, We have piped to you, and you would not dance. We have lamented to you, and you would not weep.
+11:18 Johannes has come, ate not, and drank not. Then they say, He has the devil.
+11:19 The son of man has come, eats and drinks. Then they say, See, what a glutton and a wine-drinker the human is, a companion of the toll-collectors and the sinners. And wisdom must let itself be justified by its children.
+XREF: Luc. 7.
+11:20 Then he began to scold the cities in which most of his deeds had happened, and yet they had not bettered themselves.
+11:21 Woe to you, Chorazin. Woe to you, Bethsaida. If such deeds had happened at Tyre and Sidon as have happened among you, they would long ago have done repentance in sack and in ashes.
+11:22 Yet I say to you, it will go more bearably for Tyre and Sidon at the last judgment than for you.
+11:23 And you, Capernaum, who are lifted up to heaven, you will be thrust down into hell. For if the deeds had happened at Sodom that have happened among you, it would still stand this very day.
+11:24 Yet I say to you, it will go more bearably for the land of the Sodomites at the last judgment than for you.
+XREF: Luc. 10.
+11:25 At that same time Jhesus answered and said, I praise you, Father and LORD of heaven and earth, that you have hidden such things from the wise and the clever, and have revealed them to the unspeaking.
+NOTE: the Gospel and faith.
+11:26 Yes, Father, for it has thus been well-pleasing before you.
+11:27 All things are handed over to me by my Father. And no one knows the Son except only the Father. And no one knows the Father except only the Son, and the one to whom the Son will reveal it.
+XREF: Luc. 10; Joh. 1.
+11:28 Come here to me, all you who are toil-weary and burdened. I will refresh you.
+11:29 Take my yoke upon you, and learn from me. For I am gentle-minded, and humble from the heart. Then you will find rest for your soul.
+NOTE: The cross is quite a light burden to those who taste and feel the Gospel.
+11:30 For my yoke is soft, and my burden is light.

@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 2
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 And the LORD spoke with Mose and Aaron and said:
+2:2 The children of Jsrael shall camp round about before the hut of the foundation, each one under his banner and sign, according to their fathers' house.
+NOTE: Camp of the tribes of Jsrael.
+2:3 Toward the morning Juda shall camp with his banner and army; their captain Nahesson the son of Amminadab,
+2:4 and his army in sum seventy-four thousand and six hundred.
+2:5 Beside him the tribe of Jsaschar shall camp; their captain Nethaneel the son of Zuar,
+2:6 and his army in sum fifty-four thousand and four hundred.
+2:7 In addition the tribe of Sebulon; their captain Eliab the son of Helon,
+2:8 his army in sum fifty-seven thousand and four hundred.
+2:9 So that all who belong to the camp of Juda be in sum a hundred and eighty-six thousand and four hundred, who belong to their army. And they shall move out in front.
+2:10 Toward midday shall lie the tent and banner of Ruben with their army; their captain EliZur the son of Sedeur,
+2:11 and his army in sum forty-six thousand, five hundred.
+2:12 Beside him the tribe of Simeon shall camp; their captain Selumiel the son of ZuriSadai,
+2:13 and his army in sum fifty-nine thousand, three hundred.
+2:14 In addition the tribe of Gad; their captain Eliasaph the son of Reguel,
+NOTE: Above 10. Deguel.
+2:15 and his army in sum forty-five thousand, six hundred and fifty.
+2:16 So that all who belong to the camp of Ruben be in sum a hundred and fifty-one thousand, four hundred and fifty, who belong to their army. And they shall be the second in moving out.
+2:17 After that the hut of the foundation shall move with the camp of the Levites in the midst of the camps. And as they camp, so they shall also move, each one in his place under his banner.
+NOTE: Camp of the Leuites.
+2:18 Toward evening shall lie the tent and banner of Ehpraim with their army; their captain shall be Elisama the son of Amihud,
+2:19 and his army in sum forty thousand and five hundred.
+2:20 Beside him the tribe of Manasse shall camp; their captain Gamliel the son of PedaZur,
+2:21 his army in sum thirty-two thousand and two hundred.
+2:22 In addition the tribe of BenJamin; their captain Abidan the son of Gideoni,
+2:23 his army in sum thirty-five thousand and four hundred.
+2:24 So that all who belong to the camp of Ephrahim be in sum a hundred and eight thousand and one hundred, who belong to his army. And they shall be the third in moving out.
+XREF: Psal. 80.
+2:25 Toward midnight shall lie the tent and banner of Dan with their army; their captain Ahieser the son of AmmiSadai,
+2:26 his army in sum sixty-two thousand and seven hundred.
+2:27 Beside him the tribe of Asser shall camp; their captain Pagiel the son of Ochran,
+2:28 his army in sum forty-one thousand and five hundred.
+2:29 In addition the tribe of Naphthali; their captain Ahira the son of Enan,
+2:30 his army in sum fifty-three thousand and four hundred.
+2:31 So that all who belong to the camp of Dan be in sum a hundred fifty-seven thousand and six hundred. And they shall be the last in moving out with their banner.
+2:32 That is the sum of the children of Jsrael according to their fathers' houses and camps with their armies: six hundred thousand and three thousand, five hundred and fifty.
+NOTE: Sum of the children of Jsrael.
+2:33 But the Levites were not counted in the sum among the children of Jsrael, as the LORD had commanded Mose.
+2:34 And the children of Jsrael did all as the LORD had commanded Mose, and camped under their banners, and moved out, each one in his family according to their fathers' house.

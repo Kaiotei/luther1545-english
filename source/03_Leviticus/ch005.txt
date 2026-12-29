@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 5
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 WENN eine Seele sundigen würde / das er einen Fluch höret vnd er des Zeuge ist / oder gesehen oder erfaren hat / vnd nicht angesagt / der ist einer missethat schüldig.
+5:2 Oder wenn eine Seele etwas vnreines anrüret / es sey ein Ass eines vnreinen Thiers oder Viehs / oder Gewürmes / vnd wüste es nicht / der ist vnrein / vnd hat sich verschuldet.
+5:3 Oder wenn er einen vnreinen Menschen anrüret / in waserley vnreinigkeit / der Mensch vnrein werden kan / Vnd wüste es nicht / vnd wirds innen / der hat sich verschuldet.
+5:4 Oder wenn eine Seele schweret / das jm aus dem mund entferet / schaden oder guts zu thun / wie denn einem Menschen ein Schwur entfaren mag / ehe ers bedecht / vnd wirds innen / der hat sich an der einem verschuldet.
+5:5 WEns nu geschicht / das er sich der eines verschuldet / vnd erkennet sich das er daran gesündiget hat /
+5:6 So sol er fur seine schuld dieser seiner sunde die er gethan hat / dem HERRN bringen von der Herd / ein schaf oder zigenmutter / zum Sündopffer / So sol jm der Priester seine sunde versünen.
+5:7 VErmag er aber nicht ein schaf / So bringe er dem HERRN fur seine schuld die er gethan hat / zwo Dordeltauben / oder zwo Jungetauben / Die erste zum Sündopffer / die ander zum Brandopffer.
+5:8 Vnd bringe sie dem Priester / Der sol die erste zum Sündopffer machen / vnd jr den Kopff abkneipen hinder dem genick / vnd nicht abbrechen /
+5:9 Vnd sprenge mit dem blut des Sündopffers / an die seite des Altars / vnd lasse das vbrige blut ausbluten / an des Altars boden / Das ist das Sündopffer.
+5:10 Die ander aber sol er zum Brandopffer machen / nach seinem Recht / Vnd sol also der Priester jm seine Sunde versünen / die er gethan hat / so wirds jm vergeben.
+5:11 VErmag er aber nicht zwo Dordeltauben / oder zwo Jungetauben / So bringe er fur seine sunde sein Opffer / ein zehenden teil Ephi semelmelh zum Sündopffer / Er sol aber kein öle drauff legen / noch weyrauch drauff thun / denn es ist ein Sündopffer.
+5:12 Vnd sols zum Priester bringen / Der Priester aber sol ein hand vol dauon nemen zum gedechtnis / vnd anzünden auff dem Altar zum Fewr dem HERRN / das ist ein Sündopffer.
+5:13 Vnd der Priester sol also seine sünde die er gethan hat / jm versünen / so wirds jm vergeben / Vnd sol des Priesters sein / wie ein Speisopffer.
+5:14 VND der HERR redet mit Mose / vnd sprach /
+5:15 Wenn sich eine Seele vergreifft / das sie es versihet / vnd sich versündigt / an dem / das dem HERRN geweihet ist / Sol sie jr Schuldopffer dem HERRN bringen / einen Widder on wandel von der Herd / der zween sekel silbers werd sey / nach dem sekel des Heiligthums / zum Schuldopffer.
+5:16 Da zu was er gesündiget hat an dem geweiheten / sol er widergeben / vnd das fünffte teil darüber geben / vnd sols dem Priester geben / Der sol jn versünen / mit dem Widder des Schuldopffers / so wirds jm vergeben.
+5:17 WEnn eine Seele sundigt / vnd thut wider jrgent ein Gebot des HERRN das sie nicht thun solt / vnd hats nicht gewust / die hat sich verschuldet / vnd ist einer missethat schüldig.
+5:18 Vnd sol bringen einen Widder von der Herd on wandel / der eines Schuldopffers werd ist / zum Priester / Der sol jm seine vnwissenheit versünen / die er gethan hat / vnd wuste es nicht / so wirds jm vergeben.
+5:19 Das ist das Schuldopffer / das er dem HERRN verfallen ist.
+5:20 VND der HERR redet mit Mose / vnd sprach /
+5:21 Wenn eine Seele sündigen würde / vnd sich an dem HERRN vergreiffen / das er seinem neben Menschen verleugnet / was er jm befolhen hat / Oder das jm zu trewer hand gethan ist / Oder das er mit gewalt genomen / Oder mit vnrecht zu sich bracht /
+5:22 Oder das verloren ist / funden hat / vnd leugnet solchs mit einem falschen Eid / wie es der eines ist / darin ein Mensch wider seinen Nehesten sunde thut.
+5:23 Wens nu geschicht / das er also sundiget / vnd sich verschuldet / So sol er wider geben / was er mit gewalt genomen / oder mit vnrecht zu sich bracht / oder was jm befolhen ist / oder was er funden hat /
+5:24 oder wor vber er den falschen Eid gethan hat / das sol er alles gantz widergeben / Dazu das fünffte teil drüber geben / dem des gewest ist / des tages / wenn er sein Schuldopffer gibt.
+5:25 Aber fur seine schuld sol er dem HERRN zu dem Priester einen Widder / von der Herd on wandel bringen / der eines Schuldopffers werd ist /
+5:26 So sol jn der Priester versünen fur dem HERRN / so wirds jm vergeben / alles was er gethan hat / daran er sich verschuldet hat.
+XREF: Num. 5.

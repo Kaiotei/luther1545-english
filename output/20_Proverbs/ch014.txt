@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 14
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 Through wise women the house is built up, but a foolish woman breaks it down with her doings.
+NOTE: The man must go to ruin who has an undomestic wife.
+14:2 Whoever fears the LORD goes on the right track, but whoever despises him turns aside from his way.
+14:3 Fools speak tyrannically, but the wise guard their mouth.
+14:4 Where there are no oxen, the manger is clean; but where the ox is busy, there is much income.
+NOTE: Where one does not work, there one also gains nothing.
+14:5 A faithful witness does not lie, but a false witness boldly speaks lies.
+14:6 The mocker seeks wisdom and does not find it, but to the understanding knowledge is easy.
+NOTE: Loose people do not seek wisdom in earnest, but for their own profit, fame, and pomp.
+14:7 Go away from the fool, for you learn nothing from him.
+14:8 This is the wisdom of the prudent, that he pays heed to his way; but this is the folly of fools, that it is mere deceit with them.
+14:9 The fools make a mockery of sin, but the pious have delight in the pious.
+14:10 When the heart is sad, no outward joy helps.
+14:11 The house of the godless will be exterminated, but the hut of the pious will flourish.
+14:12 Many a one is well pleased with a way, but in the end it brings him to death.
+14:13 After laughing comes mourning, and after joy comes sorrow.
+NOTE: As one says: drunken joy, sober sorrow. No love without sorrow.
+14:14 With a loose human it will go as he deals, but a pious human will be over him.
+14:15 A simple man believes everything, but a clever man pays heed to his going.
+14:16 A wise man is afraid and avoids evil, but a fool rushes through boldly.
+14:17 An impatient man acts foolishly, but a thoughtful man hates it.
+14:18 The simple inherit folly, but it is the crown of the clever to act circumspectly.
+14:19 The evil must bow before the good, and the godless in the gates of the righteous.
+14:20 Even his neighbors hate a poor man, but the rich have many friends.
+14:21 The sinner despises his neighbor, but well for him who has mercy on the miserable.
+14:22 Those who go about with evil schemes will fail, but those who think good, faithfulness and goodness will befall them.
+NOTE: Faithlessness strikes its own lord.
+14:23 Where one works, there is enough; but where one deals in words, there is want.
+NOTE: Many words, nothing behind them.
+14:24 To the wise their riches are a crown, but the folly of fools remains folly.
+14:25 A faithful witness rescues life, but a false witness deceives.
+14:26 Whoever fears the LORD has a sure fortress, and his children too will be shielded.
+14:27 The fear of the LORD is a spring of life, that one may avoid the snares of death.
+14:28 Where a king has many people, that is his glory; but where there are few people, that makes a lord timid.
+14:29 Whoever is patient is wise, but whoever is impatient reveals his folly.
+14:30 A kindly heart is the life of the body, but envy is pus in the bones.
+14:31 Whoever does violence to the lowly blasphemes his Creator, but whoever has mercy on the poor honors God.
+XREF: Jnfr. 17.
+14:32 The godless does not stand in his misfortune, but the righteous is comforted even in his death.
+14:33 Wisdom rests in the heart of the understanding, and becomes manifest among the fools.
+14:34 Righteousness exalts a people, but sin is the ruin of the people.
+14:35 A prudent servant pleases the king well, but he is an enemy to a shameful servant.
+NOTE: To bring the household to nothing.

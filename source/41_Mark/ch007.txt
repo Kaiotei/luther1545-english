@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 7
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 VND es kamen zu jm die Phariseer / vnd etliche von den Schrifftgelerten / die von Jerusalem komen waren.
+7:2 Vnd da sie sahen etliche seiner Jünger mit gemeinen / das ist / mit vngewasschen henden das brot essen / versprachen sie es.
+NOTE: Heilig nennet das Gesetz / was aus gesondert war zu Gottesdienst / Dagegen gemein / was vnrein vnd vntüchtig zu Gottesdienst war.
+7:3 Denn die Phariseer vnd alle Jüden essen nicht / sie wasschen denn die hende manchmal / Halten also die auffsetze der Eltesten /
+7:4 Vnd wenn sie vom Marckt komen / essen sie nicht / sie wasschen sich denn. Vnd des dings ist viel / das sie zu halten haben angenomen von Trinckgefessen / vnd Krügen / vnd ehrnen Gefessen / vnd Tisch zu wasschen.
+XREF: Matt. 15.
+7:5 Da fragten jn nu die Phariseer vnd Schrifftgelerten / Warumb wandeln deine Jünger nicht nach den auffsetzen der Eltesten / sondern essen das Brot mit vngewasschenen henden?
+7:6 Er aber antwortet / vnd sprach zu jnen / Wolfein hat von euch Heuchlern Jsaias geweissaget / wie geschrieben stehet / Dis Volck ehret mich mit den Lippen / Aber jr Hertz ist ferne von mir.
+7:7 Vergeblich aber ists / das sie mir dienen / dieweil sie leren solche Lere / die nichts ist denn menschen Gebot.
+7:8 Jr verlasset Gottes gebot / vnd haltet der menschen Auffsetze / von Krügen vnd Trinckgefessen zu wasschen / vnd des gleichen thut jr viel.
+XREF: Jesa. 29.
+7:9 VND er sprach zu jnen / Wol fein habt jr Gottes gebot auffgehaben auff das jr ewer Auffsetze haltet.
+7:10 Denn Moses hat gesagt / Du solt deinen Vater vnd deine Mutter ehren / vnd wer vater oder mutter fluchet / der sol des tods sterben.
+7:11 Jr aber leret / Wenn einer spricht zum Vater oder Mutter (Corban / das ist / Wenn ichs opffere / so ist dirs viel nützer) der thut wol.
+NOTE: Heisset ein opffer / vnd ist kurtz gesagt / so viel / Lieber Vater / ich gebe dirs gerne. Aber es ist Corban / Jch lege es besser an / das ichs Gott gebe / denn dir / Vnd hilfft dich auch besser.
+7:12 Vnd so lasst jr hinfurt jn nichts thun seinem Vater oder seiner Mutter /
+7:13 vnd hebt auff Gottes wort durch ewer auffsetze die jr auffgesetzt habt. Vnd des gleichen thut jr viel.
+XREF: Exod. 20; Leui. 20; Deut. 5; Matt. 15.
+7:14 VND er rieff zu jm das gantze Volck / vnd sprach zu jnen / Höret mir alle zu / vnd vernemets.
+7:15 Es ist nichts ausser dem Menschen / das jn künde gemein machen / so es in jn gehet / Sondern das von jm ausgehet / das ists / das den Menschen gemein macht.
+7:16 Hat jemand ohren zu hören der höre.
+XREF: Matt. 15.
+7:17 VND da er von dem Volck ins haus kam / Fragten jn seine Jünger vmb diese Gleichnis.
+7:18 Vnd er sprach zu jnen / Seid jr denn auch so vnuerstendig? Vernemet jr noch nicht / Das alles was aussen ist / vnd in den Menschen gehet / das kan jn nicht gemein machen?
+7:19 Denn es gehet nicht in sein Hertze / sondern in den Bauch / vnd gehet aus durch den natürlichen Gang / der alle speise ausfeget.
+7:20 Vnd er sprach / Was aus dem Menschen gehet / das macht den menschen gemein.
+7:21 Denn von innen aus dem hertzen der Menschen / gehen heraus / böse gedancken / ehebruch / hurerey / mord /
+7:22 dieberey / geitz / schalckheit / list / vnzucht / schalcksauge / Gotteslesterung / hoffart / vnuernunfft.
+NOTE: Das ist / grobheit vnd vnbescheidenheit gegen dem Nehesten. Als die da bawerkündig vnd stoltziglich ander verachten.
+7:23 Alle diese böse stück gehen von innen heraus / vnd machen den Menschen gemein.
+7:24 VND er stund auff vnd gieng von dannen / in die grentze Tyri vnd Sidon vnd gieng in ein Haus / vnd wolt es niemand wissen lassen / Vnd kund doch nicht verborgen sein.
+7:25 Denn ein Weib hatte von jm gehört / welcher Töchterlin einen vnsaubern Geist hatte / vnd sie kam / vnd fiel nider zu seinen füssen
+7:26 (vnd es war ein Griechisch weib aus Syrophenice) Vnd sie bat jn / das er den Teufel von jrer Tochter austriebe. /
+7:27 Jhesus aber sprach zu jr / Las zuuor die Kinder sat werden. Es ist nicht fein / das man der Kinder brot neme / vnd werffs fur die Hunde.
+7:28 Sie antwortet aber / vnd sprach zu jm / Ja HErr / Aber doch essen die Hündlin vnter dem tisch / von den brosamen der Kinder.
+7:29 Vnd er sprach zu jr / Vmb des worts willen / so gehe hin / der Teufel ist von deiner Tochter ausgefaren.
+7:30 Vnd sie gieng hin in jr Haus / vnd fand / das der Teufel war ausgefaren / vnd die Tochter auff dem bette ligend.
+XREF: Matt. 15.
+7:31 VND da er wider ausgieng von den grentzen Tyri vnd Sidon / kam er an das Galileische meer / mitten vnter die grentze der zehen Stedte.
+7:32 Vnd sie brachten zu jm einen Tauben / der Stum war / vnd sie baten jn / das er die Hand auff jn legte.
+7:33 Vnd er nam jn von dem Volck besonders / vnd legete jm die Finger in die Ohren / vnd spützet / vnd rüret seine Zunge /
+7:34 vnd sahe auff gen Himel / seufftzet / vnd sprach zu jm / Hephethath das ist / thu dich auff.
+7:35 Vnd als bald thaten sich seine Ohren auff / vnd das band seiner Zungen ward los / vnd redet recht.
+7:36 Vnd er verbot jnen / sie soltens niemand sagen. Je mehr er aber verbot je mehr sie es ausbreiteten /
+7:37 vnd wunderten sich vber die mass / vnd sprachen / Er hats alles wol gemacht / Die Tauben macht er hörend / vnd die Sprachlosen redend.

@@ -1,0 +1,3 @@
+# No packages to install.
+# Python 3.9 or newer and its standard library run every script in this kit,
+# including the xAI API path in translate.py (it uses urllib).

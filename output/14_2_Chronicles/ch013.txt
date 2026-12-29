@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 13
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 In the eighteenth year of King Jerobeam, Abia became king in Juda,
+NOTE: Abia king in Juda 3 years.
+13:2 and reigned three years at Jerusalem. His mother was called Michaia, a daughter of Vriel of Gibea. And a war arose between Abia and Jerobeam.
+13:3 And Abia armed himself for the battle with four hundred thousand of young manhood, strong people for war. But Jerobeam armed himself to fight with him with eight hundred thousand of young manhood, strong people.
+XREF: 3. Reg. 15.
+13:4 And Abia set out, up on the mountain Zemaraim, which lies on the mountains of Ephraim, and said: Listen to me, Jerobeam and all Jsrael.
+NOTE: Zemaraim.
+13:5 Do you not know that the LORD the God of Jsrael has given the kingdom over Jsrael to Dauid forever, to him and his sons, a covenant of salt?
+13:6 But Jerobeam the son of Nebat, the servant of Salomo the son of Dauid, threw himself up and became rebellious against his lord.
+13:7 And loose people, children of Belial, have joined themselves to him, and have strengthened themselves against Rehabeam the son of Salomo; for Rehabeam was young and of a timid heart, so that he did not defend himself against them.
+13:8 Now you think to set yourselves against the kingdom of the LORD under the sons of Dauid, because you are a great heap, and have golden calves that Jerobeam made for you as gods.
+13:9 Have you not thrust out the priests of the LORD, the children of Aaron, and the Levites, and have made yourselves your own priests like the peoples in the lands? Whoever comes to fill his hand with a young bull and seven rams becomes a priest of those who are not gods.
+XREF: 3. Reg. 12.
+13:10 But with us is the LORD our God, whom we do not forsake; and the priests who serve the LORD, the children of Aaron, and the Levites in their business,
+13:11 and kindle burnt offerings to the LORD every morning and every evening, besides the good incense, and prepared bread on the pure table, and the golden lampstand with its lamps, that they are kindled every evening. For we keep the watch of the LORD our God; but you have forsaken him.
+13:12 See, with us at the head is God and his priests, and the trumpets to trumpet, that one may trumpet against you. You children of Jsrael, do not fight against the LORD, the God of your fathers; for you will not succeed.
+13:13 But Jerobeam made an ambush round about, that he might come at them from behind, so that they were before Juda and the ambush behind them.
+NOTE: Jerobeam.
+13:14 Now when Juda turned around, see, there was battle in front and behind. Then they cried to the LORD, and the priests trumpeted with trumpets,
+13:15 and every man in Juda shouted. And when every man in Juda shouted, God plagued Jerobeam and all Jsrael before Abia and Juda.
+13:16 And the children of Jsrael fled before Juda, and God gave them into their hands,
+13:17 so that Abia with his people made a great slaughter on them, and there fell slain out of Jsrael five hundred thousand of young manhood.
+NOTE: Jsrael laid low, etc.
+13:18 So the children of Jsrael were humbled at that time; but the children of Juda took courage, for they relied on the LORD the God of their fathers.
+13:19 And Abia chased after Jerobeam and won cities from him: Bethel with its daughters, Jesana with its daughters, and Ephron with its daughters,
+13:20 so that Jerobeam did not come to strength again while Abia lived. And the LORD plagued him so that he died.
+13:21 Now when Abia was strengthened, he took fourteen wives and begot twenty-two sons and sixteen daughters.
+13:22 But what more is to be said of Abia, and his ways and his doing, that is written in the history of the prophet Jddo.
+13:23 And Abia fell asleep with his fathers, and they buried him in the city of Dauid. And Assa his son became king in his place. In his days the land was quiet ten years.
+XREF: 3. Reg. 15.

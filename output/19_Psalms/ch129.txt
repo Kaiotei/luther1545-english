@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 129
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+129:1 A song in the higher choir. They have often pressed me from my youth up, let Jsrael say;
+129:2 they have often pressed me from my youth up, but they have not prevailed over me.
+129:3 The ploughmen have ploughed on my back, and drawn their furrow long.
+129:4 The LORD, who is righteous, has hewn off the ropes of the godless.
+129:5 Ah, that all who are hostile to Zion would come to shame and turn back.
+129:6 Ah, that they would be like the grass on the roofs, which withers before one pulls it up,
+129:7 with which the reaper does not fill his hand, nor the sheaf-binder his arm,
+129:8 and those who pass by do not say: The blessing of the LORD be over you; we bless you in the name of the LORD.

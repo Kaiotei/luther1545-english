@@ -1,0 +1,63 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 20
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 VND es begab sich der tage einen / da er das Volck leret im Tempel vnd predigt das Euangelium / Da tratten zu jm die Hohenpriester vnd Schrifftgelerten mit den Eltesten /
+20:2 vnd sagten zu jm / vnd sprachen / Sage vns / Aus waser macht thustu das? Oder wer hat dir die Macht gegeben?
+20:3 Er aber antwortet / vnd sprach zu jnen / Jch wil euch auch ein wort fragen / saget mirs.
+20:4 Die tauffe Johannis / war sie vom Himel oder von Menschen?
+20:5 Sie aber gedachten bey sich selbs / vnd sprachen / Sagen wir vom Himel / so wird er sagen / Warumb habt jr jm denn nicht gegleubt?
+20:6 Sagen wir aber / von Menschen / So wird vns alles Volck steinigen / Denn sie stehen drauff / das Johannes ein Prophet sey.
+20:7 Vnd sie antworten / Sie wüstens nicht / wo sie her were.
+20:8 Vnd Jhesus sprach zu jnen / So sage ich euch auch nicht / Aus waser macht ich das thu.
+XREF: Matt. 21; Mar. 11.
+20:9 ER fieng aber an zu sagen dem Volck diese Gleichnis / Ein Mensch pflantzet einen Weinberg / vnd thet jn den Weingartnern aus / vnd zoch vber Land eine gute zeit.
+20:10 Vnd zu seiner zeit sandte er einen Knecht zu den Weingartnern / das sie jm geben von der Frucht des Weinberges. Aber die Weingartner steupten jn / vnd liessen jn leer von sich.
+20:11 Vnd vber das / sandte er noch einen andern Knecht. Sie aber steupten denselbigen auch / vnd höneten jn / vnd liessen jn leer von sich.
+20:12 Vnd vber das sandte er den dritten. Sie aber verwundeten den auch / vnd stiessen jn hinaus.
+XREF: Mat. 21; Mar. 12.
+20:13 DA sprach der Herr des weinberges / Was sol ich thun? Jch wil meinen lieben Son senden / vieleicht / wenn sie den sehen / werden sie sich schewen.
+20:14 Da aber die Weingartner den Son sahen / dachten sie bey sich selbs / vnd sprachen / Das ist der Erbe / komet / lasset vns jn tödten / das das Erbe vnser sey.
+20:15 Vnd sie stiessen jn hinaus fur den Weinberg / vnd tödten jn. Was wird nu der Herr des weinberges den selbigen thun?
+20:16 Er wird komen / vnd diese Weingartner vmbbringen / vnd seinen Weinberg andern austhun. Da sie das höreten / sprachen sie / Das sey ferne.
+20:17 ER aber sahe sie an / vnd sprach / Was ist denn das / das geschrieben stehet / Der Stein den die Bawleute verworffen haben / ist zum Eckstein worden?
+20:18 Welcher auff diesen Stein fellet / der wird zuschellen / Auff welchen aber er fellet / den wird er zumalmen.
+20:19 Vnd die Hohenpriester vnd Schrifftgelerten trachten darnach / wie sie die Hende an jn legten zu der selbigen stunde / vnd furchten sich fur dem Volck / Denn sie vernamen / das er auff sie diese Gleichnis gesagt hatte.
+XREF: Matt. 21; Mar. 12; Psal. 118.
+20:20 VND sie hielten auff jn / vnd sandten Laurer aus / die sich stellen solten / als weren sie frum / Auff das sie jn in der Rede fiengen / da mit sie jn vber antworten kundten der Oberkeit vnd gewalt des Landpflegers.
+20:21 Vnd sie fragten jn vnd sprach / Meister / wir wissen das du auffrichtig redest / vnd lerest / vnd achtest keines Menschen ansehen / Sondern du lerest den weg Gottes recht.
+20:22 Jsts recht / Das wir dem Keiser den Schos geben oder nicht?
+20:23 Er aber mercket jre liste / vnd sprach zu jnen / Was versuchet jr mich?
+20:24 Zeiget mir den Grosschen / Wes bilde vnd vberschrifft hat er? Sie antworten vnd sprachen / des Keisers.
+20:25 Er aber sprach zu jnen / So gebet dem Keiser / was des Keisers ist / vnd Gotte / was Gottes ist.
+20:26 Vnd sie kundten sein wort nicht taddeln fur dem Volck / Vnd verwunderten sich seiner antwort / vnd schwiegen stille.
+XREF: Mat. 22; Mar. 12.
+20:27 DA tratten zu jm etliche Saduceer (welche da halten / es sey kein Aufferstehen) vnd fragten jn /
+20:28 vnd sprachen / Meister / Moses hat vns geschrieben / So jemands Bruder stirbt / der ein Weib hat / vnd stirbet erblos / So sol sein Bruder das Weib nemen / vnd seinem bruder einen Samen erwecken.
+20:29 Nu waren sieben Brüder / Der erste nam ein weib / vnd starb erblos.
+20:30 Vnd der ander nam das weib / vnd starb auch erblos.
+20:31 Vnd der dritte nam sie. Desselbigen gleichen alle sieben / vnd liessen keine Kinder / vnd storben /
+20:32 Zuletzt nach allen / starb auch das Weib.
+20:33 Nu in der Aufferstehung / welches weib wird sie sein vnter denen? Denn alle sieben haben sie zum weibe gehabt.
+XREF: Mat. 22; Mar. 12; Deut. 25.
+20:34 VND Jhesus antwortet / vnd sprach zu jnen / Die Kinder dieser welt freien vnd lassen sich freien /
+20:35 Welche aber wirdig sein werden / jene welt zu erlangen / vnd die aufferstehung von den Todten / die werden weder freien noch sich freien lassen /
+20:36 Denn sie können hinfurt nicht sterben. Denn sie sind den Engeln gleich vnd Gottes kinder / dieweil sie Kinder sind der aufferstehung.
+20:37 Das aber die Todten aufferstehen / hat auch Moses gedeutet bey dem Pusch / da er den HERRN heisset / Gott Abraham vnd Gott Jsaac / vnd Gott Jacob.
+20:38 Gott aber ist nicht der Todten / sondern der Lebendigen Gott / denn sie leben jm alle.
+20:39 Da antworten etliche der Schrifftgelerten / vnd sprachen / Meister / du hast recht gesagt.
+20:40 Vnd sie thursten jn fürder nichts mehr fragen.
+XREF: Exo. 3.
+20:41 ER sprach aber zu jnen / Wie sagen sie / Christus sey Dauids son?
+20:42 Vnd er selbs Dauid spricht im Psalmbuch / Der HERR hat gesagt zu meinem Herrn / setze dich zu meiner Rechten /
+20:43 Bis das ich lege deine Feinde zum schemel deiner Füsse.
+20:44 Dauid nennet jn einen HErrn / wie ist er denn sein Son?
+XREF: Mat. 22; Mar. 12; Psal. 110.
+20:45 DA aber alles Volck zuhöret / sprach er zu seinen Jüngern /
+20:46 Hütet euch fur den Schrifftgelerten / die da wollen einher tretten in langen Kleidern / vnd lassen sich gerne grüssen auff dem Marckte / vnd sitzen gerne oben an in den Schulen / vnd vber tisch.
+20:47 Sie fressen der Widwen heuser / vnd wenden lange Gebet fur / Die werden deste schwerer verdamnis empfahen.
+XREF: Mat. 23; Mar. 12.

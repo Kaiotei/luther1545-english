@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 27
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 RHüme dich nicht des morgendes tages / Denn du weissest nicht was heute sich begeben mag.
+XREF: Jaco. 4.
+27:2 Las dich einen andern loben / vnd nicht deinen Mund / Einen frembden / vnd nicht deine eigen lippen.
+27:3 Stein ist schweer / vnd sand ist last / Aber des Narren zorn ist schwerer denn die beide.
+27:4 Zorn ist ein wütig ding / vnd Grim ist vngestüm / Vnd wer kan fur dem Neid bestehen?
+27:5 Offentliche straffe ist besser / Denn heimliche liebe.
+27:6 Die schlege des Liebhabers meinens recht gut / Aber das küssen des Hassers ist ein gewessch.
+XREF: Hiob. 6.
+27:7 Ein volle Seele zutrittet wol honigseim / Aber einer hungerigen Seel ist alles bitter süsse.
+27:8 Wie ein Vogel ist der aus seinem nest weicht / Also ist der von seiner Stete weicht.
+NOTE: Las dich kein anfechtung von deinem Befehl treiben / Halt feste / es wirds Gott wol gut machen.
+27:9 DAS hertz frewet sich der Salben vnd Reuchwerg / Aber ein Freund ist lieblich / vmb rats willen der Seelen.
+27:10 Deinen Freund vnd deines Vaters freund verlas nicht / Vnd gehe nicht ins haus deines Bruders / wenn dirs vbel gehet / Denn ein Nachbar ist besser in der nehe / weder ein Bruder in der ferne.
+NOTE: Alte Freunde die besten.
+NOTE: Frembde thun mehr guts / denn eigen Freunde.
+27:11 SEy weise mein Son / so frewet sich mein hertz / So wil ich antworten dem der mich schmehet.
+NOTE: Hüt dich fur der That / der Lügen wird wol rat.
+27:12 Ein Witziger sihet das vnglück / vnd verbirget sich / Aber die Albern gehen durch / vnd leiden schaden.
+XREF: Sup. 21.; Sup. 22.
+27:13 Nim dem sein Kleid / der fur ein andern Bürge wird / vnd pfende jn vmb der Frembden willen.
+27:14 Wer seinen Nehesten mit lauter stim segenet vnd früe auffstehet / Das wird jm fur ein Fluch gerechnet.
+NOTE: Das ist / Wer seer schilt / der lobt / vnd wer seer lobt / der schilt. Denn man gleubt jnen nicht / weil sie es zu gros machen.
+27:15 EJn zenckisch weib vnd stetigs trieffen wens seer regent / Werden wol mit einander vergleicht.
+27:16 Wer sie auff helt / der helt den Wind / Vnd wil das Ole mit der hand fassen.
+27:17 Ein Messer wetzt das ander / Vnd ein Man den andern.
+27:18 Wer seinen Feigenbawm bewaret / der isset Früchte dauon / Vnd wer seinen Herrn bewaret / wird geehret.
+27:19 Wie der Scheme im wasser ist gegen das Angesicht / Also ist eins Menschen hertz gegen dem andern.
+NOTE: Das ist / Wie der scheme im wasser wackelt vnd vngewis ist. Also sind auch die hertzen. Es heisset / Trawe nicht.
+27:20 Helle vnd Verderbnis werden nimer vol / Vnd der Menschen augen sind auch vnsettig.
+XREF: Jnfr. 30.
+27:21 Ein Man wird durch den mund des Lobers bewert / Wie das Silber im tigel / vnd das Gold im ofen.
+NOTE: Wer sich gern loben höret / wird billich betrogen / Denn er beweiset da mit das er ein loser Man sey / der sein ehre vber alles recht liebt.
+XREF: Eccl. 14.
+27:22 Wenn du den Narren im Mörser zu stiessest mit dem stempffel wie grütze / So liesse doch seine Narrheit nicht von jm.
+27:23 AVff deine Schafe hab acht / Vnd nim dich deiner Herde an.
+27:24 Denn Gut weret nicht ewiglich / Vnd die Krone weret nicht fur vnd fur.
+NOTE: Das ist / Die herrschaft im hause / Als solt er sagen / Las dir gnügen an dem / das fur handen ist / hie ist nicht bleibens.
+27:25 Das hew ist auffgangen / vnd ist da das gras / Vnd wird kraut auff den bergen gesamlet.
+27:26 Die Lemmer kleiden dich / Vnd die Böck geben dir das ackergelt.
+27:27 Du hast Ziegen milch gnug zur speise deins hauses / Vnd zur narung deiner Dirnen.

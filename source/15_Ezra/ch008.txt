@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 8
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 DJS sind die Heubter jrer Veter die gerechnet wurden / die mit mir er auff zogen von Babel / zun zeiten / da der könig Arthahsastha regierte.
+8:2 Von den kindern Pinehas / Gersom. Von den kindern Jthamar / Daniel. Von den kindern Dauid / Hattus.
+8:3 Von den kindern Sechanja der kinder Pareos / Sacharja / vnd mit jm Mansbilde gerechnet hundert vnd funffzig.
+8:4 Von den kindern PahathMoab / Elioenai der son Serahja / vnd mit jm zwey hundert Mansbilde.
+8:5 Von den kindern Sechanja der son Jehasiel / vnd mit jm drey hundert Mansbilde.
+8:6 Von den kindern Adin / Ebed / der son Jonathan / vnd mit jm funffzig Mansbilde.
+8:7 VON den kindern Elam / Jesaja der son Athalja / vnd mit jm siebenzig Mansbilde.
+8:8 Von den kindern Sephatja / Sebadja der son Michael / vnd mit jm achzig Mansbilde.
+8:9 Von den kindern Joab / Obadja der son Jehiel / vnd mit jm zwey hundert vnd achzehen Mansbilde.
+8:10 Von den kindern Selomith / der son Josiphja / vnd mit jm hundert vnd sechzig Mansbilde.
+8:11 Von den kindern Bebai / Sacharja der son Bebai / vnd mit jm acht vnd zwenzig Mansbilde.
+8:12 Von den kindern Asgad / Johanan der jüngst son / vnd mit jm hundert vnd zehen Mansbilde.
+8:13 Von den letzten kindern Adonikam / vnd hiessen also / Eliphelet / Jehiel vnd Semaja / vnd mit jnen sechzig Mansbilde.
+8:14 Von den kindern Bigeuai / Vthai vnd Sabud / vnd mit jm siebenzig Mansbilde.
+8:15 VND ich versamlet sie ans wasser das gen Aheua kompt / vnd blieben drey tage daselbs / Vnd da ich acht hatte auffs volck vnd die Priester / fand ich keine Leuiten daselbs.
+8:16 Da sandte ich hin Elieser / Ariel / Semaja / Elnathan / Jarib / Elnathan / Nathan / Sacharja / vnd Mesullam die Obersten / vnd Joiarib vnd Elnathan die Lerer.
+8:17 Vnd sand sie aus zu Jddo dem Obersten / gen Casphia / das sie vns holeten Diener im Hause vnsers Gottes / Vnd ich gab jnen ein / was sie reden solten mit Jddo vnd seinen brüdern den Nethinim zu Casphia.
+8:18 Vnd sie brachten vns / nach der guten hand vnsers Gottes vber vns / einen klugen Man aus den kindern Maheli / des sons Leui / des sons Jsrael / Serebja mit seinen sönen vnd brüdern / achzehen.
+8:19 Vnd Hasabja / vnd mit jm Jesaja von den kindern Merari / mit seinen brüdern vnd jren sönen / zwenzig.
+8:20 Vnd von den Nethinim / die Dauid vnd die Fürsten gaben zu dienen den Leuiten / zwey hundert vnd zwenzig / alle mit namen genennet.
+8:21 VND ich lies daselbs am wasser bey Aheua eine Fasten ausruffen / das wir vns demütigeten fur vnserm Gott / zu suchen von jm einen richtigen weg fur vns vnd vnser Kinder vnd alle vnser Habe.
+8:22 Denn ich schemete mich vom könige Geleit vnd Reuter zu foddern / vnd wider die Feinde zu helffen auff dem wege / Denn wir hatten dem Könige gesagt / Die hand vnsers Gottes ist zum besten vber allen / die jn suchen / Vnd seine sterck vnd zorn vber alle die jn verlassen.
+8:23 Also fasteten wir / vnd suchten solchs an vnserm Gott / Vnd er höret vns.
+8:24 VND ich sonderte zwelff aus den öbersten Priestern / Serebja vnd Hasabja / vnd mit jnen jrer Brüder zehen /
+8:25 vnd wug jnen dar das silber vnd gold / vnd gefesse zur Hebe dem hause vnsers Gottes / welche der König vnd seine Ratherrn vnd Fürsten vnd gantz Jsrael das fur handen war / zur Hebe gegeben hatten.
+8:26 Vnd wug jnen dar vnter jre hand sechs hundert vnd funffzig Centner silbers / vnd an silbern gefesse hundert Centner / vnd an golde hundert Centner /
+8:27 zwenzig gülden becher / die hatten tausent gülden / vnd zwey gute eherne köstliche gefesse / lauter wie gold.
+8:28 Vnd sprach zu jnen / Jr seid heilig dem HERRN / so sind die Gefesse auch heilig / dazu das frey gegeben silber vnd gold dem HERRN ewr veter Gott.
+8:29 So wachet vnd bewaret es / bis das jrs dar weget fur den öbersten Priestern vnd Leuiten vnd öbersten Vetern vnter Jsrael zu Jerusalem / in den Kasten des Hauses des HERRN.
+8:30 Da namen die Priester vnd Leuiten das gewogen silber vnd gold vnd gefesse / das sie es brechten gen Jerusalem zum Hause vnsers Gottes.
+8:31 ALso brachen wir auff von dem wasser Aheua am zwelfften tage des ersten monden / das wir gen Jerusalem zögen / Vnd die Hand vnsers Gottes war vber vns / vnd errettet vns von der hand der Feinde vnd die auff vns hielten auff dem wege.
+8:32 Vnd kamen gen Jerusalem / vnd blieben daselbs drey tage.
+8:33 Aber am vierden tage ward gewogen das silber vnd gold vnd gefesse / ins Haus vnsers Gottes / vnter die hand Meremoth / des sons Vria des Priesters / vnd mit jm Eleasar dem son Pinehas / vnd mit jnen Josabad dem son Jesua / vnd Noadja dem son Benui dem Leuiten /
+8:34 nach der zal vnd gewicht eins jglichen / vnd das gewicht ward zu der zeit alles beschrieben.
+8:35 VND die kinder des Gefengnis / die aus dem gefengnis komen waren / opfferten Brandopffer dem Gott Jsrael / zwelff farren / fur das gantz Jsrael / sechs vnd neunzig wider / sieben vnd siebenzig lemmer / zwelff böcke zum Sündopffer / alles zum Brandopffer dem HERRN.
+8:36 Vnd sie vberantworten des Königes befelh den Amptleuten des Königes / vnd den Landpflegern disseid des wassers / Vnd sie erhuben das Volck vnd das haus Gottes.

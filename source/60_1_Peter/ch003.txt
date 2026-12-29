@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — 1 Peter (1 Petrus) 3
+# German short name: 1Petr
+# Folder: 60_1_Peter
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 DEsselbigen gleichen / sollen die Weiber jren Mennern vnterthan sein / Auff das auch die / so nicht gleuben an das wort / durch der Weiber wandel / on wort / gewonnen werden /
+3:2 wenn sie ansehen ewren keuschen Wandel / in der furcht /
+3:3 Welcher Geschmuck sol nicht auswendig sein / mit harflechten vnd gold vmbhengen / oder Kleider anlegen /
+3:4 Sondern der verborgen Mensch des hertzen vnuerrückt / mit sanfftem vnd stillem Geiste / Das ist köstlich fur Gott.
+NOTE: Das sie rein vnd rechtschaffen im Glauben seien.
+3:5 Denn also haben sich auch vorzeiten die heiligen Weiber geschmückt / die jre hoffnung auff Gott satzten / vnd jren Mennern vnterthan waren /
+3:6 wie die Sara Abraham gehorsam war / vnd hies jn Herr / welcher Töchter jr worden seid / So jr wolthut / vnd nicht so schüchter seid.
+NOTE: Weiber sind natürlich schüchter / vnd erschrecken leicht. Sie sollen aber feste sein / vnd ob sich ein leiden erhübe nicht so weibisch erschrecken.
+XREF: Ephe. 5; Coloss. 3; 1. Tim. 2; Gen. 18.
+3:7 DEsselbigen gleichen jr Menner / wonet bey jnen mit vernunfft / Vnd gebt dem weibischen / als dem schwechsten Werckzeuge / seine Ehre / als auch Miterben der gnade des Lebens / Auff das ewere Gebet nicht verhindert werden.
+NOTE: Alle Christen sind Gottes werckzeug. Aber das weib ist beide am leib vnd am mut schwecher denn der man / darumb sein mit vernunfft zu schonen ist das nicht vneinigkeit sich erhebe / da durch denn alle Gebet verhindert werden.
+3:8 ENdlich aber / seid allesampt gleich gesinnet / mitleidig / brüderlich / barmhertzig / freundlich.
+3:9 Vergeltet nicht böses mit bösem / oder scheltwort mit scheltwort / sondern da gegen segenet / Vnd wisset das jr dazu beruffen seid / das jr den Segen beerbet.
+3:10 Denn wer leben wil vnd gute tage sehen / Der schweige seine Zunge / das sie nichts böses rede / vnd seine Lippen / das sie nicht triegen.
+3:11 Er wende sich vom bösen / vnd thue gutes / Er suche Friede vnd jage jm nach.
+3:12 Denn die augen des HERRN sehen auff die Gerechten / vnd seine ohren auff jr gebet. Das angesichte aber des HERRN sihet auff die da böses thun.
+XREF: Rom. 1; Psal. 34.
+3:13 VND wer ist / der euch schaden kündte / so jr dem guten nachkomet?
+3:14 Vnd ob jr auch leidet vmb Gerechtigkeit willen / so seid jr doch selig. Fürchtet euch aber fur jrem trotzen nicht / vnd erschreckt nicht /
+3:15 Heiliget aber Gott den HERRN in ewrem hertzen. Seid aber allezeit bereit zur Verantwortung jederman / der grund foddert der Hoffnung / die in euch ist /
+3:16 vnd das mit sanfftmütigkeit vnd furcht / Vnd habt ein gut gewissen / Auff das sie / so von euch affterreden / als von Vbelthetern / zuschanden werden / das sie geschmecht haben ewern guten wandel in Christo.
+XREF: Jesa. 8.
+3:17 DEnn es ist besser / so es Gottes wille ist / das jr von Wolthat wegen leidet / denn von Vbelthat wegen.
+3:18 Sintemal auch Christus ein mal fur vnser sünde gelidden hat / der Gerechte fur die Vngerechten / Auff das er vns Gotte opfferte / Vnd ist getödtet nach dem Fleisch / Aber lebendig gemacht nach dem Geist.
+3:19 JN demselbigen / ist er auch hin gegangen / vnd hat geprediget den Geistern im gefengnis /
+3:20 die etwa nicht gleubten / da Gott eins mals harret / vnd gedult hatte zu den zeiten Noe / da man die Archa zurüstet / in welcher wenig / das ist / acht Seelen behalten wurden / durchs wasser.
+3:21 Welchs nu auch vns selig macht / in der Tauffe / die durch jenes bedeutet ist / Nicht das abthun des vnflats am fleisch / Sondern der Bund eines guten Gewissens mit Gott / durch die aufferstehung Jhesu Christi /
+NOTE: Stipulatio / das Gott sich vns mit gnaden verpflichtet vnd wirs annemen.
+3:22 welcher ist zur rechten Gottes in den Himel gefaren / vnd sind jm vnterthan die Engel / vnd die Gewaltigen / vnd die Krefften.
+XREF: Gen. 8.

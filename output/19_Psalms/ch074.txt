@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 74
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+74:1 An instruction of Assaph. God, why do you cast us off so entirely, and are so fiercely angry over the sheep of your pasture?
+74:2 Remember your congregation, which you acquired of old and redeemed for your inheritance, Mount Zion, on which you dwell.
+74:3 Tread on them with feet and push them entirely to the ground; the enemy has destroyed everything in the sanctuary.
+74:4 Your adversaries roar in your houses, and set up their idols in them.
+NOTE: Schools and synagogues, where God's Word is taught.
+74:5 One sees the axes flash from above, as when one hews into a forest,
+74:6 and they hew down all its paneling with hatchet and broadaxe.
+74:7 They burn your sanctuary; they profane the dwelling of your name to the ground.
+XREF: 4. Reg. 25.
+74:8 They say in their heart: Let us plunder them. They burn all the houses of God in the land.
+NOTE: That is, the places where God has his Word, as in the schools.
+74:9 Our signs we do not see, and no prophet preaches anymore, and no teacher teaches us anymore.
+74:10 Ah God, how long shall the adversary revile, and the enemy blaspheme your name so entirely?
+74:11 Why do you turn away your hand, and your right hand from your bosom so entirely?
+NOTE: That is the Temple, in which God gathers and teaches his people, as a mother carries her child and nurses it.
+74:12 But God is my King of old, who does all the help that happens on earth.
+74:13 You divide the sea through your strength, and break the heads of the dragons in the water.
+NOTE: Tyrants, as Pharao and his princes. So also the whales.
+74:14 You smash the heads of the whales, and give them as food to the people in the desert.
+74:15 You let springs and brooks well up; you let mighty streams dry up.
+NOTE: God builds lands and cities; he also destroys them again.
+74:16 Day and night are yours; you make both sun and stars have their certain course.
+74:17 You set its boundary for every land; summer and winter you make.
+74:18 Remember then this, that the enemy reviles the LORD, and a foolish people blasphemes your name.
+74:19 Would you not give the soul of your turtledove to the beast, and not forget your miserable animals so entirely.
+74:20 Remember the covenant; for the land is pitifully ravaged everywhere, and the houses are torn down.
+74:21 Do not let the lowly go away in shame, for the poor and miserable boast of your name.
+74:22 Rise up, God, and carry out your cause; remember the reproach that comes to you daily from the fools.
+74:23 Do not forget the crying of your enemies; the raging of your adversaries becomes greater the longer it goes.

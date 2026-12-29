@@ -1,0 +1,12 @@
+SIRACH 42-51
+2026-12-02. Checker passed: py check.py --book Sirach --range 42-51. No warn lines. Sirach is finished.
+
+RENDERINGS
+allein = alone: 42:18, 45:4 note, 45:16, 45:31, 46:10.
+Gnade = grace: 44:17, 49:3, 50:26.
+Heiland = Savior: 46:1 note, 51:1.
+Jesus where the print has Jesus: 46:1, 49:14, 50:29. End line keeps Jesu.
+Dauid not David. Elias not Elijah. Esaiam / Esaias not Isaiah.
+Busse in 44:16 = repentance. Gottesdienst = service of God.
+Gemeine = congregation. Herr of Joseph = lord. HERR = the LORD.
+erwelet / auserkorn / ausserwelet = elect when God chooses.

@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 31
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 But the Philistines fought against Jsrael, and the men of Jsrael fled before the Philistines, and fell slain on the mountains of Gilboa.
+NOTE: Saul perishes with three sons, etc.
+31:2 And the Philistines hung on Saul and his sons, and struck Jonathan, and AbiNadab, and Malchisna, the sons of Saul.
+31:3 And the battle went hard against Saul, and the archers hit him with bows, and he was badly wounded by the archers.
+XREF: 1. Par. 10.
+31:4 Then Saul said to his weapon-bearer: Draw out your sword and stab me with it, so that these uncircumcised do not come and stab me and make a mockery of me. But his weapon-bearer would not, for he was greatly afraid. Then Saul took the sword and fell into it.
+31:5 Now when his weapon-bearer saw that Saul was dead, he also fell into his sword and died with him.
+31:6 So Saul died, and his three sons and his weapon-bearer, and all his men together on this day.
+31:7 But when the men of Jsrael who were beyond the valley and beyond the Jordan saw that the men of Jsrael had fled, and that Saul and his sons were dead, they left the cities and fled also. So the Philistines came and dwelt in them.
+31:8 On the next day the Philistines came to strip the slain, and found Saul and his three sons lying on the mountains of Gilboa.
+31:9 And they cut off his head and stripped off his weapons, and sent them around into the land of the Philistines, to proclaim it in the house of their idols and among the people.
+31:10 And they laid his armor in the house of Astaroth; but his corpse they hung on the walls at Bethsan.
+31:11 When those at Jabes in Gilead heard what the Philistines had done to Saul,
+31:12 they got up, whoever were men fit for war, and went the whole night, and took the corpses of Saul and his sons from the wall at Bethsan, and brought them to Jabes, and burned incense over them there.
+31:13 And they took their bones and buried them under the tree at Jabes, and fasted seven days. - End of the First Book of Samuel.
+XREF: 2. Reg. 21.; 2. Par. 16.

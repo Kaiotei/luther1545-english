@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 16
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 Keep the month Abib, that you keep Passah to the LORD your God; for in the month Abib the LORD your God led you out of Egypten by night.
+NOTE: Passah.
+16:2 And you shall slaughter the Passah to the LORD your God, sheep and cattle, at the place that the LORD will choose, that his name dwell there.
+16:3 You shall eat nothing leavened at the feast. Seven days you shall eat unleavened bread, the bread of misery; for with fear you moved out of Egypt-land, so that you remember the day of your going out of Egypt-land your life long.
+16:4 In seven days nothing leavened shall be seen in all your borders. And also nothing of the flesh that is slaughtered in the evening on the first day shall remain overnight until the morning.
+XREF: Ex. 12.; Ex. 23.; Leuit. 23.; Nu. 9.; Nu. 28.
+16:5 You cannot slaughter the Passah in any one of your gates that the LORD your God has given you,
+16:6 but at the place that the LORD your God will choose, that his name dwell there, there you shall slaughter the Passah, in the evening when the sun has gone down, at the time when you moved out of Egypt-land.
+16:7 And you shall cook it and eat it at the place that the LORD your God will choose for you, and after that turn in the morning and go home into your huts.
+16:8 Six days you shall eat unleavened things, and on the seventh day is the assembly of the LORD your God; then you shall do no work.
+XREF: 2. Par. 35.
+16:9 Seven weeks you shall count for yourself, and begin to count when one begins with the sickle in the grain.
+NOTE: Pentecost.
+16:10 And you shall keep the feast of weeks to the LORD your God, that you give a free-will gift of your hand, according as the LORD your God has blessed you.
+16:11 And you shall be joyful before God your LORD, you and your son, your daughter, your servant, your maid, and the Levite who is within your gate, the stranger, the orphan, and the widow who are among you, at the place that the LORD your God has chosen, that his name dwell there.
+16:12 And remember that you have been a servant in Egypten, that you keep and do according to these commandments.
+16:13 The feast of leaf-huts you shall keep seven days, when you have gathered in from your threshing floor and from your winepress.
+NOTE: Feast of leaf-huts.
+16:14 And you shall be joyful at your feast, you and your son, your daughter, your servant, your maid, the Levite, the stranger, the orphan, and the widow who are within your gate.
+16:15 Seven days you shall keep the feast to the LORD your God at the place that the LORD will choose; for the LORD your God will bless you in all your yield and in all the works of your hands; therefore you shall be joyful.
+16:16 Three times in the year all that is male among you shall appear before the LORD your God at the place that the LORD will choose: at the feast of the unleavened bread, at the feast of weeks, and at the feast of leaf-huts. But it shall not appear empty before the LORD,
+16:17 each one according to the gift of his hand, according to the blessing that the LORD your God has given you.
+XREF: Exo. 23.; Exo. 34.; Leuit. 23.
+16:18 Judges and officers you shall set for yourself in all your gates that the LORD your God will give you, among your tribes, that they judge the people with right judgment.
+16:19 You shall not bend the right, and you shall also regard no person, nor take gifts; for the gifts make the wise blind and pervert the causes of the righteous.
+16:20 What is right, that you shall chase after, so that you may live and take the land that the LORD your God will give you.
+XREF: Exo. 23.; Leuit. 19.
+16:21 You shall plant no grove of trees beside the altar of the LORD your God that you make for yourself.
+16:22 You shall set up for yourself no pillar, which the LORD your God hates.

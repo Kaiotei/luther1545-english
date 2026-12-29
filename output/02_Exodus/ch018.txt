@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 18
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 And when Jethro, the priest in Midian, Moses' father-in-law, heard all that God had done with Mose and his people Jsrael, that the LORD had led Jsrael out of Egypten,
+18:2 he took Zipora, Moses' wife, whom he had sent back,
+18:3 together with her two sons, of whom the one was called Gersom, for he said, I have become a guest in a foreign land,
+18:4 and the other Elieser, for he said, The God of my father has been my help, and has rescued me from the sword of Pharao.
+XREF: Exod. 2.
+18:5 Now when Jethro, Moses' father-in-law, and his sons and his wife came to him into the wilderness, to the mountain of God, where he had camped,
+18:6 he had Mose told, I, Jethro, your father-in-law, have come to you, and your wife, and her two sons with her.
+18:7 Then Mose went out to meet him, and bowed before him and kissed him. And when they had greeted one another, they went into the hut.
+18:8 Then Mose told his father-in-law all that the LORD had done to Pharao and the Egyptians for Jsrael's sake, and all the toil that had met them on the way, and that the LORD had rescued them.
+18:9 But Jethro rejoiced over all the good that the LORD had done to Jsrael, that he had rescued them from the hand of the Egyptians.
+18:10 And Jethro said, Praised be the LORD, who has rescued you from the hand of the Egyptians and of Pharao, who knows how to rescue his people from Egypten's hand.
+18:11 Now I know that the LORD is greater than all gods, because they practiced arrogance on them.
+18:12 And Jethro, Moses' father-in-law, took burnt offerings and offered to God. Then Aaron and all the elders in Jsrael came with Moses' father-in-law to eat the bread before God.
+18:13 The next morning Mose sat down to judge the people, and the people stood around Mose from morning until evening.
+18:14 But when his father-in-law saw all that he did with the people, he said, What is this that you do with the people? Why do you sit alone, and all the people stand around you from morning until evening?
+18:15 Mose answered him, The people come to me and ask God for counsel.
+18:16 For when they have something to settle, they come to me, that I judge between each one and his neighbor, and show them God's right and his laws.
+18:17 His father-in-law said to him, It is not good what you do.
+18:18 You make yourself too weary, and the people too that is with you. The business is too heavy for you; you cannot carry it out alone.
+18:19 But obey my voice; I will counsel you, and God will be with you. Tend the people before God, and bring the matters before God,
+18:20 And set them rights and laws, that you teach them the way to walk in, and the works that they shall do.
+NOTE: Jethro's counsel.
+18:21 But look around among all the people for honest people who fear God, truthful, and enemies of greed; set them over them, some over a thousand, over a hundred, over fifty, and over ten,
+18:22 that they judge the people at all times. But where there is a great matter, that they bring that same to you, and they judge all small matters. So it will become lighter for you, and they bear with you.
+18:23 If you will do that, then you can carry out what God commands you, and all this people can come to its place in peace.
+XREF: Deut. 1.
+18:24 Mose obeyed his father-in-law's word, and did all that he said,
+18:25 And chose honest people out of all Jsrael, and made them heads over the people, some over a thousand, over a hundred, over fifty, and over ten,
+18:26 that they judge the people at all times; but what were heavy matters they brought to Mose, and the small matters they judged.
+18:27 So Mose let his father-in-law go into his land.

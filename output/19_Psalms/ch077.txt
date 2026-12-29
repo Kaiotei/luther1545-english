@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 77
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+77:1 A Psalm of Assaph, for Jeduthun, to sing before.
+77:2 I cry with my voice to God; to God I cry, and he hears me.
+77:3 In the time of my distress I seek the Lord; my hand is stretched out by night and does not cease; for my soul will not let itself be comforted.
+77:4 When I am troubled, I think of God; when my heart is in anguish, I speak. Sela.
+77:5 You hold my eyes, that they keep awake; I am so powerless that I cannot speak.
+77:6 I think of the old time, of the former years.
+77:7 I think by night of my stringed instrument, and speak with my heart; my spirit must search.
+77:8 Will the Lord then cast off forever, and show no more grace?
+77:9 Is it then entirely over with his goodness? And has the promise an end?
+77:10 Has God then forgotten to be gracious, and shut up his mercy for wrath? Sela.
+77:11 But yet I said: I must suffer this; the right hand of the Most High can change everything.
+NOTE: That is, I may worry myself to death over it, but still I cannot change it.
+77:12 Therefore I remember the deeds of the LORD; yes, I remember your former wonders,
+77:13 and speak of all your works, and tell of your doing.
+77:14 God, your way is holy; where is so mighty a God as you, God, are?
+NOTE: It is hidden, as when God gives life in death, and is near when he is far, which reason does not grasp; it is too holy and hidden.
+XREF: Exod. 14.
+77:15 You are the God who does wonders; you have shown your might among the peoples.
+77:16 You have redeemed your people mightily, the children of Jacob and Joseph. Sela.
+77:17 The waters saw you, God, the waters saw you and were in anguish, and the depths raged.
+77:18 The thick clouds poured water, the clouds thundered, and the lightning-shafts went along.
+77:19 It thundered in heaven; your lightnings lit up the earth; the earth moved and quaked at it.
+77:20 Your way was in the sea, and your path in great waters, and yet one did not trace your foot.
+77:21 You led your people like a flock of sheep, through Mosen and Aaron.

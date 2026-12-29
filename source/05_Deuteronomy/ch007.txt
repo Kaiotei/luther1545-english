@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 7
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 WEnn dich der HERR dein Gott ins Land bringet / darein du komen wirst dasselb ein zunemen / vnd ausrottet viel Völcker fur dir her / die Hethiter / Girgositer / Amoriter / Cananiter / Pheresiter / Heuiter vnd Jebusiter / sieben Völcker die grösser vnd stercker sind denn du /
+7:2 vnd wenn sie der HERR dein Gott fur dir gibt / das du sie schlechst / So soltu sie verbannen / das du keinen Bund mit jnen machest / nach jnen gonst erzeigest.
+7:3 Vnd solt dich mit jnen nicht befreunden / Ewr Töchter soltu nicht geben jren Sönen / vnd jre Töchter solt jr nicht nemen ewren Sönen.
+7:4 Denn sie werden ewre Söne mir abfellig machen / das sie andern Göttern dienen / So wird denn des HERRN zorn ergrimmen vber euch vnd euch bald vertilgen.
+XREF: Exo. 23.; Exo. 34.; Josu. 23.
+7:5 SOndern also solt jr mit jnen thun / Jre Altar solt jr zureissen / jre Seulen zubrechen / jre Hayne abhawen / vnd jre Götzen mit fewr verbrennen.
+7:6 Denn du bist ein heilig Volck Gott deinem HERRN / Dich hat Gott dein HERR erwelet zum volck des Eigenthums / aus allen Völckern die auff Erden sind.
+7:7 Nicht hat euch der HERR angenomen vnd euch erwelet / das ewr mehr were denn alle Völcker / Denn du bist das wenigst vnter allen völckern.
+7:8 Sondern das er euch geliebet hat / vnd das er seinen Eid hielte / den er ewren Vetern geschworen hat / hat er euch ausgefüret mit mechtiger Hand / vnd hat dich erlöset von dem Hause des diensts / aus der hand Pharao des königes in Egypten.
+XREF: Exo. 19.
+7:9 SO soltu nu wissen / das der HERR dem Gott ein Gott ist / ein trewer Gott / der den Bund vnd Barmhertzigkeit helt / denen / die jn lieben vnd seine Gebot halten / in tausent Glied.
+NOTE: Gesetzs verheissunge.
+7:10 Vnd vergilt denen die jn hassen / fur seim Angesicht / das er sie vmbbringe / vnd seumet sich nicht / das er denen vergelte fur seinem Angesicht / die jn hassen.
+7:11 So behalte nu die Gebot / vnd Gesetz / vnd Rechte / die ich dir heute gebiete / das du darnach thust.
+XREF: Exo. 20.; Exo. 34.; Deut. 13.
+7:12 VND wenn jr diese Rechte höret vnd haltet sie vnd darnach thut / So wird der HERR dein Gott auch halten den Bund vnd Barmhertzigkeit / die er deinen Vetern geschworen hat /
+7:13 vnd wird dich lieben vnd segenen vnd mehren. Vnd wird die Frücht deines Leibs segenen / vnd die Frücht deines Landes / dein getreide / most vnd öle / die frücht deiner Kühe / vnd die frücht deiner Schafe / auff dem Lande / das er deinen Vetern geschworen hat dir zu geben.
+7:14 Gesegnet wirstu sein vber allen Völckern / Es wird niemand vnter dir vnfruchtbar sein noch vnter deinem Vieh.
+7:15 Der HERR wird von dir thun alle Kranckheit / vnd wird keine böse Seuche der Egypter dir aufflegen / die du erfaren hast / vnd wird sie allen deinen Hessern aufflegen.
+7:16 Du wirst alle Völcker fressen / die der HERR dein Gott dir geben wird / Du solt jr nicht schonen / vnd jren Göttern nicht dienen / denn das würde dir ein Strick sein.
+XREF: Exo. 23.; Leui. 26.; Deut. 28.
+7:17 WJrstu aber in deinem hertzen sagen / Dieses volcks ist mehr denn ich bin / Wie kan ich sie vertreiben?
+7:18 So fürcht dich nicht fur jnen / Gedenck was der HERR dein Gott Pharao vnd allen Egyptern gethan hat /
+7:19 durch grosse Versuchung / die du mit augen gesehen hast / vnd durch Zeichen vnd Wunder / durch eine mechtige Hand vnd ausgerecktem Arm / da mit dich der HERR dein Gott ausfüret. Also wird der HERR dein Gott allen Völckern thun fur denen du dich fürchtest.
+7:20 DA zu wird der HERR dein Gott Hornissen vnter sie senden / bis vmbbracht werde / was vberig ist / vnd sich verbirget fur dir.
+7:21 Las dir nicht grawen fur jnen / Denn der HERR dein Gott ist vnter dir / der grosse vnd schreckliche Gott.
+7:22 Er der HERR dein Gott wird diese Leute ausrotten fur dir / einzelen nach einander / Du kanst sie nicht eilend vertilgen / Auff das sich nicht wider dich sich mehren die Thier auff dem felde.
+7:23 Der HERR dein Gott wird sie fur dir geben / vnd wird sie mit grosser Schlacht erschlagen / bis er sie vertilge.
+7:24 Vnd wird dir jre Könige in deine hende geben / vnd solt jren namen vmbbringen vnter dem Himel / Es wird dir niemand widerstehen / bis du sie vertilgest.
+XREF: Ex. 23.; Ex. 33.; Josu. 24.; Josu. 10.; Josu. 11.; Josu. 12.
+7:25 DJe Bilde jrer Götter soltu mit fewr verbrennen / vnd solt nicht begeren des silbers oder golds das dran ist / oder zu dir nemen / das du dich nicht drinnen verfehest. Denn solchs ist dem HERRN deinem Gott ein grewel /
+7:26 Darumb soltu nicht in dein Haus den grewel bringen / das du nicht verbannet werdest / wie das selb ist / Sondern du solt einen ekel vnd grewel daran haben / denn es ist verbannet.
+XREF: Deut. 13.

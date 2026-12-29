@@ -1,0 +1,54 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 15
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 DA kamen zu jm die Schrifftgelerten vnd Phariseer von Jerusalem / vnd sprachen /
+15:2 Warumb vbertretten deine Jünger der eltesten Auffsetze? Sie wasschen jre Hende nicht / wenn sie Brot essen.
+15:3 Er antwortet / vnd sprach zu jnen / Warumb vbertrettet denn jr Gottes gebot / vmb ewer Auffsetze willen?
+15:4 Gott hat geboten / Du solt Vater vnd Mutter ehren. Wer aber vater vnd mutter fluchet / Der sol des Tods sterben.
+15:5 Aber jr leret / Wer zum Vater oder zur Mutter spricht (wenn ichs opffere / so ists dir viel nützer)der thut wol /
+NOTE: (Alij sic) Sol dir das nutzen / das ich opffern mus? (Nützet) Das ist / Gott wird dir viel anders dafur bescheren.
+15:6 Da mit geschicht es / das niemand hinfurt seinen Vater oder seine Mutter ehret / Vnd habt also Gottes gebot auffgehaben vmb ewer Auffsetze willen.
+15:7 Jr Heuchler / Es hat wol Jsaias von euch geweissaget / vnd gesprochen /
+15:8 Dis Volck nahet sich zu mir mit seinem Munde / vnd ehret mich mit seinen Lippen / Aber jr Hertz ist ferne von mir /
+15:9 Aber vergeblich dienen sie mir / die weil sie leren solche Lere / die nichts den menschen Gebot sind.
+XREF: Mar. 7; Exo. 20; Leui. 19; Deut. 5; Jesa. 29.
+15:10 VND er rieff das Volck zu sich / vnd sprach zu jm / Höret zu / vnd vernemets.
+15:11 Was zum munde eingehet / das verunreiniget den Menschen nicht / Sondern was zum munde ausgehet / das verunreiniget den Menschen.
+15:12 Da tratten seine Jünger zu jm / vnd sprachen / Weistu auch / das sich die Phariseer ergerten / da sie das wort höreten?
+15:13 Aber er antwortet vnd sprach / Alle Pflantzen die mein himlischer Vater nicht pflantzet / die werden ausgereu.
+NOTE: Alle lere vnd werck die Gott nicht wircket im Menschen / sind sünde. Vnd hie sihet man / wie gar nichts der Frey wille vermag.
+15:14 Lasset sie faren / Sie sind blind / vnd Blindeleiter. Wenn aber ein Blinder den anderen leitet / so fallen sie beide in die Gruben.
+XREF: Luc. 6.
+15:15 DA antwortet Petrus / vnd sprach zu jm / Deute vns diese Gleichnis.
+15:16 Vnd Jhesus sprach zu jnen / Seid jr denn auch noch vnuerstendig?
+15:17 Mercket jr noch nicht? Das / alles was zum munde eingehet / das gehet in den Bauch / vnd wird durch den natürlichen Gang ausgeworffen.
+15:18 Was aber zum munde eraus gehet / das kompt aus dem Hertzen / vnd das verunreiniget den Menschen.
+15:19 Denn aus dem hertzen komen arge Gedancken / Mord / Ehebruch / Hurerey / Dieberey / falsche Gezeugnis / Lesterung.
+15:20 Das sind die stück / die den Menschen verunreinigen. Aber mit vngewasschen Henden essen / verunreiniget den Menschen nicht.
+XREF: Mar. 7.
+15:21 VND Jhesus gieng aus von dannen / vnd entweich in die gegend Tyro vnd Sidon /
+15:22 Vnd sihe / ein Cananeisch weib gieng aus derselbigen grentze vnd schrey jm nach vnd sprach / AH HErr / don son Dauid / erbarm dich mein / Meine Tochter wird vom Teufel vbel geplaget.
+15:23 Vnd er antwortet jr kein wort. Da traten zu jm seine Jünger / baten jn / vnd sprachen / Las sie doch von dir / denn sie schreiet vns nach.
+15:24 Er antwortet aber / vnd sprach / Jch bin nicht gesand / denn nur zu den verloren Schafen / von dem hause Jsrael.
+15:25 Sie kam aber / vnd fiel fur jm nider / vnd sprach / HErr hilff mir.
+15:26 Aber er antwortet vnd sprach / Es ist nicht fein / das man den Kindern jr Brot neme / vnd werff es fur die Hunde.
+15:27 Sie sprach / Ja HErr / Aber doch essen die Hündlin von den brossamlen / die von jrer Herrn tisch fallen.
+15:28 Da antwortet Jhesus / vnd sprach zu jr / O weib / Dein glaube ist gros / Dir geschehe wie du wilt. Vnd jre Tochter ward gesund zu der selbigen stunde.
+XREF: Mar. 7; Mat. 8.
+15:29 VNd Jhesus gieng von dannen furbas / vnd kam an das Galileische meer / vnd gieng auff einen Berg / vnd satzte sich alda.
+15:30 Vnd es kam zu jm viel Volcks / die hatten mit sich Lamen / Blinden / Stummen / Krüpler / vnd viel andere / vnd wurffen sie Jhesu fur die füsse / vnd er heilet sie /
+15:31 Das sich das Volck verwunderte / da sie sahen / das die Stummen redeten / die Krüpler gesund waren / die Lamen giengen / die Blinden sahen / Vnd preiseten den Gott Jsrael.
+15:32 VND Jhesus rieff seine Jünger zu sich / vnd sprach / Es jamert mich des Volcks / Denn sie nu wol drey tage bey mir beharren / vnd haben nichts zu essen / Vnd ich wil sie nicht vngessen von mir lassen / Auff das sie nicht verschmachten auff dem wege.
+15:33 Da sprachen zu jm seine Jüngere / Wo her mügen wir so viel Brots nemen in der wüsten / das wir so viel Volcks settigen?
+15:34 Vnd Jhesus sprach zu jnen / Wie viel Brots habt jr? Sie sprachen / sieben / vnd ein wenig Fischlin.
+15:35 Vnd er hies das Volck sich lagern auff die erden /
+15:36 Vnd nam die sieben Brot / vnd die Fische / dancket / brach sie / vnd gab sie seinen Jüngern / Vnd die Jünger gaben sie dem Volck.
+15:37 Vnd sie assen alle / vnd worden sat / Vnd huben auff / was vberbleib von Brocken / sieben Körbe vol.
+15:38 Vnd die da gessen hatten / der war vier tausent Man / ausgenomen weiber vnd kinder.
+15:39 Vnd da er das Volck hatte von sich gelassen / trat er in ein Schiff / vnd kam in die grentze Magdala.
+XREF: Mar. 8.

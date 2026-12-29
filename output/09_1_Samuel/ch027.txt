@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 27
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 But Dauid thought in his heart: One of these days I will fall into Saul's hands. There is nothing better for me than that I escape into the land of the Philistines, so that Saul leaves off seeking me any more in all the borders of Jsrael; so I will escape his hands.
+27:2 And he got up and went over, with the six hundred men who were with him, to Achis the son of Maoch, king of Gath.
+27:3 So Dauid stayed with Achis at Gath with his men, each one with his household, Dauid also with his two wives, Ahinoam the Jesreelitin, and Abigail, Nabal's wife, the Charmelitin.
+27:4 And when it was told to Saul that Dauid had fled to Gath, he sought no more.
+27:5 And Dauid said to Achis: If I have found grace before your eyes, then let a place be given me in one of the cities in the country, that I may dwell in it. Why should your servant dwell with you in the royal city?
+27:6 Then Achis gave him Ziklag that day. From this Ziklag is the kings' of Juda to this day.
+27:7 But the time that Dauid dwelt in the land of the Philistines is a year and four months.
+27:8 But Dauid went up with his men and fell into the land of the Gessurites and Girsites and Amalekites; for these were the inhabitants of this land from of old, as one comes to Sur, as far as the land of Egypten.
+27:9 But when Dauid struck the land, he let neither man nor woman live, and took sheep, cattle, donkeys, camels, and clothes, and turned back and came to Achis.
+27:10 When then Achis said: Have you not made a raid today? Then Dauid said: Toward the south of Juda, and toward the south of the Jerahmeelites, and toward the south of the Kenites.
+27:11 But Dauid let neither man nor woman come alive to Gath, and thought: They might speak and chatter against us. So Dauid did, and that was his way as long as he dwelt in the land of the Philistines.
+27:12 Therefore Achis believed Dauid and thought: He has made himself stink before his people Jsrael; therefore he shall be my servant always.

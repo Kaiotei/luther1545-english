@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 9
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 And on the eighth day Mose called Aaron and his sons and the elders in Jsrael,
+9:2 and said to Aaron: Take to yourself a young calf as a sin offering, and a ram as a burnt offering, both without blemish, and bring them before the LORD.
+9:3 And speak with the children of Jsrael and say: Take a he-goat as a sin offering, and a calf and a sheep, both a year old and without blemish, as a burnt offering,
+9:4 and an ox and a ram as a thank offering, that we offer before the LORD, and a food offering mixed with oil; for today the LORD will appear to you.
+9:5 And they took what Mose had commanded, before the door of the hut of the foundation, and the whole congregation stepped near and stood before the LORD.
+9:6 Then Mose said, This is what the LORD has commanded that you shall do; so the glory of the LORD will appear to you.
+9:7 And Mose said to Aaron, Step to the altar and make your sin offering and your burnt offering, and reconcile yourself and the people. After that make the people's offering, and reconcile them also, as the LORD has commanded.
+9:8 And Aaron stepped to the altar and slaughtered the calf for his sin offering.
+NOTE: Aaron's first offerings for himself and the people.
+9:9 And his sons brought the blood to him, and he dipped his finger into the blood and put it on the horns of the altar, and poured the blood at the bottom of the altar.
+9:10 But the fat and the kidneys, and the net from the liver of the sin offering, he burned on the altar, as the LORD had commanded Mose.
+9:11 And the flesh and the hide he burned with fire outside the camp.
+9:12 After that he slaughtered the burnt offering. And Aaron's sons brought the blood to him, and he sprinkled it on the altar round about.
+9:13 And they brought the burnt offering to him cut in pieces, and the head. And he burned it on the altar,
+9:14 and he washed the entrails and the legs and burned them on top of the burnt offering on the altar.
+9:15 After that he brought near the people's offering, and took the goat, the sin offering of the people, and slaughtered it, and made a sin offering of it like the former,
+9:16 and brought the burnt offering near and did to it its right.
+9:17 And he brought near the food offering, and took his hand full, and burned it on the altar, besides the burnt offering of the morning.
+9:18 After that he slaughtered the ox and ram as the thank offering of the people. And his sons brought him the blood; he sprinkled that on the altar round about.
+9:19 But the fat of the ox, and of the ram the tail, and the fat on the entrails, and the kidneys, and the net over the liver,
+9:20 all such fat they laid on the breast, and he burned the fat on the altar.
+9:21 But the breast and the right shoulder Aaron waved as a wave before the LORD, as the LORD had commanded Mose.
+9:22 And Aaron lifted his hand up toward the people and blessed them, and he climbed down when he had made the sin offering, burnt offering, and thank offering.
+9:23 And Mose and Aaron went into the hut of the foundation, and when they came out again, they blessed the people. Then the glory of the LORD appeared to all the people.
+9:24 For the fire came out from the LORD and consumed on the altar the burnt offering and the fat. When all the people saw that, they rejoiced and fell on their faces.

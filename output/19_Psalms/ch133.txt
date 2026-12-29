@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 133
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+133:1 A song of Dauid in the higher choir. See, how fine and lovely it is that brothers dwell together in unity.
+NOTE: That is, when the rich, great, holy, wise take up the poor, small sinner-fools.
+XREF: Rom. 14.
+133:2 Like the costly balsam that flows down from Aaron's head into his whole beard, which flows down into his garment.
+133:3 Like the dew that falls down from Hermon onto the mountains of Zion; for there the LORD promises blessing and life forever and ever.

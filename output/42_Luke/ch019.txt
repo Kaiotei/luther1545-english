@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 19
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 And he went in, and went through Jericho.
+19:2 And see, there was a man named Zacheus, who was a chief of the toll-collectors, and was rich.
+19:3 And he desired to see Jhesum, who he was, and could not for the people, for he was small of person.
+19:4 And he ran ahead, and climbed up a mulberry-tree, so that he might see him, for he was to come through there.
+NOTE: Sykaminos is the mulberry, above cap. 17. Sykomorea is the Egyptian fig, not the wild fig, named from fig and mulberry. See Athenaeus, book 2.
+19:5 And when Jhesus came to that same place, he looked up, and became aware of him, and said to him, Zachee, climb down in haste, for I must turn in at your house today.
+19:6 And he climbed down in haste, and received him with joy.
+19:7 When they saw that, they all murmured that he turned in with a sinner.
+19:8 But Zacheus stepped forward, and said to the Lord, See, Lord, the half of my goods I give to the poor. And if I have deceived anyone, that I give back fourfold.
+19:9 But Jhesus said to him, Today salvation has come to this house, since he also is Abraham's son.
+19:10 For the son of man has come to seek and to save what is lost.
+19:11 When they now listened, he told further a parable, because he was near Jerusalem, and they thought the kingdom of God should be revealed so soon.
+19:12 And he said, A noble one traveled far into a land, that he take a kingdom, and then come back.
+19:13 This one demanded ten of his servants, and gave them ten pounds, and said to them, Trade until I come back.
+19:14 But his citizens were hostile to him, and sent a message after him, and had him told, We do not want this one to rule over us.
+XREF: Mat. 25.
+19:15 And it happened, when he came back, after he had taken the kingdom, he had those same servants demanded, to whom he had given the money, that he might know what each one had traded.
+19:16 Then the first stepped up and said, Lord, your pound has earned ten pounds.
+19:17 And he said to him, Ah, you pious servant, since you have been faithful in the least, you shall have power over ten cities.
+19:18 The other also came, and said, Lord, your pound has borne five pounds.
+19:19 To him he also said, And you shall be over five cities.
+19:20 And the third came, and said, Lord, see there, here is your pound, which I have kept in a sweat-cloth.
+19:21 I feared before you, for you are a hard man. You take what you have not laid, and harvest what you have not sown.
+19:22 He said to him, Out of your mouth I judge you, you rogue. Did you know that I am a hard man, take what I have not laid, and harvest what I have not sown?
+19:23 Why then have you not given my money into the exchange-bank? And when I had come, I would have demanded it with interest.
+19:24 And he said to those who stood by, Take the pound from him, and give it to the one who has ten pounds.
+19:25 And they said to him, Lord, he already has ten pounds.
+19:26 But I say to you, Whoever has, to him it will be given. But from the one who does not have, even what he has will be taken.
+19:27 Yet those my enemies, who did not want me to rule over them, bring them here, and slay them before me.
+19:28 And when he had said this, he went on, and traveled up to Jerusalem.
+19:29 And it happened, when he drew near to bethphage and Bethanien, and came to the oil-mountain, he sent two of his disciples,
+19:30 and said, Go into the market-town that lies opposite you. And when you come in, you will find a foal tied, on which no human has ever yet sat. Loose it, and bring it.
+19:31 And if anyone asks you, Why do you loose it? then say thus to him, The Lord needs it.
+19:32 And those who were sent went, and found it as he had said to them.
+19:33 But when they loosed the foal, its lords said to them, Why do you loose the foal?
+19:34 But they said, The Lord needs it.
+19:35 And they brought it to Jhesu, and threw their clothes on the foal, and set Jhesum on it.
+19:36 When he now went on, they spread their clothes on the way.
+XREF: Math. 21; Mar. 11; Joh. 12.
+19:37 And when he came near, and went down the oil-mountain, the whole crowd of his disciples began to praise God with joy, with a loud voice, over all the deeds that they had seen,
+19:38 and said, Praised be he who comes, a king, in the name of the LORD. Peace be in heaven, and honor in the height.
+19:39 And some Pharisees in the people said to him, Master, do punish your disciples.
+19:40 He answered and said to them, I say to you, if these become silent, then the stones will cry.
+19:41 And when he came near, he looked at the city, and wept over it,
+19:42 and said, If you knew it, you would also consider, at this your time, what serves for your peace. But now it is hidden before your eyes.
+19:43 For the time will come over you, that your enemies will strike a wagon-fort around you, and your children with you, besiege you, and press you hard at all places,
+19:44 and will drag you down, and leave no stone upon the other, because you have not recognized the time in which you were visited.
+19:45 And he went into the temple, and began to drive out those who sold and bought in it,
+19:46 and said to them, It stands written, My house is a house of prayer. But you have made it a murderers' pit.
+19:47 And he taught daily in the temple. But the high priests and Scripture-learned, and the foremost in the people, sought after him, that they might bring him to ruin,
+19:48 and did not find how they should do to him. For all the people hung on him, and heard him.
+XREF: Matt. 21; Mar. 11; Jesa. 56.

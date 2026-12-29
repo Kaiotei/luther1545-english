@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — 1 Timothy (1 Timotheus) 2
+# German short name: 1Tim
+# Folder: 54_1_Timothy
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 SO ermane ich nu / Das man fur allen dingen zu erst thue / Bitte / Gebet / Furbit vnd Dancksagung / fur alle Menschen /
+2:2 fur die Könige vnd fur alle Oberkeit / Auff das wir ein gerüglich vnd stilles Leben füren mögen / in aller Gottseligkeit vnd erbarkeit.
+2:3 Denn solches ist gut / dazu auch angeneme fur Gott vnserm Heiland /
+2:4 Welcher wil / das allen Menschen geholffen werde / vnd zur erkentnis der warheit komen.
+2:5 Denn es ist ein Gott vnd ein Mitler zwischen Gott vnd den Menschen / nemlich / der Mensch Christus Jhesus /
+2:6 Der sich selbs gegeben hat fur alle / zur Erlösung / das solches zu seiner zeit geprediget würde.
+2:7 Dazu ich gesetzt bin ein Prediger vnd Apostel (Jch sage die warheit in Christo / vnd liege nicht) ein Lerer der Heiden / im glauben vnd in der warheit.
+XREF: 2. Tim. 3.
+2:8 SO wil ich nu / Das die Menner beten an allen Orten / vnd auffheben heilige Hende / on zorn vnd zweiuel.
+NOTE: Das sie nicht murren wider Gott noch zweiueln an seiner Gnade im gewissen / Phil. 2.
+2:9 Desselbigen gleichen die Weiber / das sie in zierlichem kleide / mit scham vnd zucht sich schmücken / nicht mit zöpffen oder gold / oder perlen / oder köstichem Gewand /
+2:10 Sondern wie sichs zimet den Weibern / die da Gottseligkeit beweisen / durch gute werck.
+2:11 Ein Weib lerne in der stille / mit aller vnterthenigkeit.
+2:12 Einem Weibe aber gestatte ich nicht das sie lere / auch nicht / das sie des Mannes Herr sey sondern stille sey.
+2:13 Denn Adam ist am ersten gemacht / darnach Heua.
+2:14 Vnd Adam ward nicht verfüret / das Weib aber ward verfüret / vnd hat die Vbertrettung eingefüret.
+2:15 Sie wird aber selig werden durch Kinder zeugen / So sie bleiben im Glauben / vnd in der Liebe / vnd in der Heiligung / sampt der zucht.
+NOTE: Man lese bleibet / oder bleiben / gilt gleich viel / Denn es ist von Weibern in gemein geredet / nicht von Kindern dazu wie etliche sich hie on vrsach martern.
+XREF: 1. Pet. 3; 1. Cor. 14; Gen. 1; Gen. 3.

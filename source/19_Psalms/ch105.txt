@@ -1,0 +1,76 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 105
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+105:1 DAncket dem HERRN vnd prediget seinen Namen / Verkündiget sein Thun vnter den Völckern.
+105:2 Singet von jm vnd lobet jn / Redet von allen seinen Wundern.
+105:3 Rhümet seinen heiligen Namen / Es frewe sich das Hertz / dere die den HERRN suchen.
+105:4 Fraget nach dem HERRN vnd nach seiner Macht / Suchet sein Andlitz alle wege.
+105:5 Gedencket seiner Wunderwerck / die er gethan hat / Seiner Wunder vnd seines Worts.
+105:6 Jr der samen Abrahams seines Knechts / Jr kinder Jacob seines Ausserweleten.
+105:7 ER ist der HERR vnser Gott / Er richtet in aller Welt.
+105:8 Er gedenckt ewiglich an seinen Bund / Des Worts / das er verheissen hat auff viel Tausent fur vnd fur.
+105:9 Den er gemacht hat mit Abraham / Vnd des Eides mit Jsaac.
+XREF: Gen. 12.; Gen. 26.; Gen. 28.
+105:10 Vnd stellet dasselbige Jacob zu einem Rechte / Vnd Jsrael zum ewigen Bunde.
+105:11 Vnd sprach / Dir wil ich das land Canaan geben / Das los ewers Erbes.
+105:12 Da sie wenig vnd geringe waren / Vnd Frembdlinge drinnen.
+105:13 Vnd sie zogen von Volck zu volck / Von einem Königreiche zum andern volck.
+105:14 Er lies keinen Menschen jnen schaden thun / Vnd straffet Könige vmb jren willen.
+XREF: Gen. 12.; Gen. 20.
+105:15 Tastet meine Gesalbeten nicht an / Vnd thut meinen Propheten kein leid.
+105:16 Vnd er lies eine Thewrunge ins Land komen / Vnd entzoch allen vorrat des Brots.
+XREF: Gen. 41.
+105:17 ER sandte einen Man fur jnen hin / Joseph ward zum Knecht verkaufft.
+XREF: Gen. 37.
+105:18 Sie zwungen seine Füsse im stock / Sein Leib muste in Eisen ligen.
+XREF: Gen. 39.
+105:19 Bis das sein wort kam / Vnd die Rede des HERRN jn durchleutert.
+105:20 DA sandte der König hin / vnd lies jn los geben / Der Herr vber Völcker hies jn auslassen.
+XREF: Gen. 41.
+105:21 Er satzt jn zum Herrn vber sein Haus / Zum Herrscher vber alle seine Güter.
+105:22 Das er seine Fürsten vnterweiset nach seiner Weise / Vnd seine Eltesten weisheit lerete.
+105:23 VND Jsrael zoch in Egypten / Vnd Jacob ward ein Frembdling im lande Ham.
+XREF: Gen. 46.
+105:24 Vnd er lies sein Volck seer wachsen / Vnd machet sie mechtiger denn jre Feinde.
+XREF: Exo. 1.; Act. 7.
+105:25 Er verkeret jener hertz / Das sie seinem Volck gram worden / Vnd dachten seine Knechte mit list zu dempffen.
+105:26 ER sandte seinen knecht Mosen / Aaron den er hatte erwelet.
+XREF: Exo. 3.; Exo. 4.; Exo. 5.
+105:27 Die selben theten seine Zeichen vnter jnen / Vnd seine Wunder im lande Ham.
+XREF: Exo. 7.
+105:28 Er lies Finsternis komen / vnd machts finster / Vnd waren nicht vngehorsam seinen worten.
+NOTE: Mose vnd Aaron.
+XREF: Exo. 10.
+105:29 Er verwandelt jre Wasser in Blut / Vnd tödtet jre Fische.
+XREF: Exo. 7.; Psal. 78.; Exo. 8.
+105:30 Jr Land wimmelte Kröten er aus / Jn den Kamern jrer Könige.
+105:31 ER sprach / Da kam Vnzifer / Leuse in allen jren grentzen.
+XREF: Exo. 8.
+105:32 Er gab jnen Hagel zum Regen / Fewr flammen in jrem Lande.
+XREF: Exod. 9.
+105:33 Vnd schlug jre Weinstöcke vnd Feigenbewme / Vnd zubrach die Bewme in jren grentzen.
+105:34 Er sprach / da kamen Hewschrecken / Vnd Kefer on zal.
+XREF: Exo. 10.
+105:35 Vnd sie frassen alles gras in jrem Lande / Vnd frassen die Früchte auff jrem Felde.
+105:36 Vnd schlug alle Erstegeburt in Egypten / Alle jre erste Erben.
+XREF: Exod. 12.
+105:37 VND füret sie aus mit silber vnd golde / Vnd war kein Gebrechlicher vnter jren Stemmen.
+XREF: Exod. 12.
+105:38 Egypten ward fro / das sie auszogen / Denn jr furcht war auff sie gefallen.
+105:39 ER breitet eine Wolcken aus zur decke / Vnd Fewr des nachts zu leuchten.
+XREF: Exod. 13.; Psal. 78.
+105:40 SJE baten / Da lies er Wachteln komen / Vnd er settiget sie mit Himelbrot.
+XREF: Exod. 16.
+105:41 ER öffenet den Felsen / Da flossen wasser aus / Das Beche lieffen in der dürren wüsten.
+XREF: Exod. 17.; Num. 20.
+105:42 Denn er gedacht an sein heiliges Wort / Abraham seinem knechte geredt.
+XREF: Gen. 22.
+105:43 ALso füret er sein Volck aus mit freuden / Vnd seine Ausserweleten mit wonne.
+105:44 Vnd gab jnen die Lender der Heiden / Das sie die Güter der Völcker einnamen.
+XREF: Josu. 3.
+105:45 Auff das sie halten sollen seine Rechte / Vnd seine Gesetz bewaren / Halelu ia.

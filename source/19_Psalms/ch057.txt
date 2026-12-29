@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 57
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+57:1 Ein gülden Kleinod Dauids / vor zu singen (Das er nicht vmbkeme) da er fur Saul flohe in die Höle.
+XREF: 1. Reg. 22.; 1. Reg. 24.
+57:2 SEy mir gnedig Gott / sey mir gnedig / denn auff dich trawet meine Seele / Vnd vnter dem schatten deiner Flügel habe ich zuflucht / Bis das das vnglück fur vber gehe.
+NOTE: Schade / leid / das sie mir thun.
+57:3 Jch ruffe zu Gott dem Allerhöhesten / Zu Gott der meines jamers ein ende macht.
+57:4 ER sendet vom Himel vnd hilfft mir von der schmach meines Versenckers / Sela / Gott sendet seine Güte vnd Trewe.
+57:5 Jch lige mit meiner Seelen vnter den Lewen / Die Menschen kinder sind flammen / Jre Zeene sind spies vnd pfeile / vnd jre Zungen scharffe schwerter.
+57:6 ERhebe dich Gott vber den Himel / Vnd deine Ehre vber alle welt.
+57:7 Sie stellen meinem gange Netze / vnd drücken meine Seele nider / Sie graben fur mir eine Gruben / vnd fallen selbs drein / Sela.
+57:8 MEin hertz ist bereit / Gott / mein hertz ist bereit / Das ich singe vnd lobe.
+57:9 Wach auff meine Ehre / wach auff Psalter vnd Harffe / Früe wil ich auffwachen.
+NOTE: Das ist / mein Psalter vnd Lied / da ich Gott mit ehre.
+57:10 HERR ich wil dir dancken vnter den Völckern / Jch wil dir lobsingen vnter den Leuten.
+57:11 Denn deine Güte ist so weit der Himel ist / Vnd deine Warheit so weit die Wolcken gehen.
+57:12 Erhebe dich Gott vber den Himel / Vnd deine Ehre vber alle Welt.

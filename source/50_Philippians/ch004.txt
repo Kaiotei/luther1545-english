@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Philippians (Philipper) 4
+# German short name: Phil
+# Folder: 50_Philippians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 ALso / meine lieben vnd gewündschte Brüder / meine Freude vnd meine Krone / bestehet also in dem HErrn / jr lieben.
+4:2 Die Euodian ermane ich / vnd die Syntichen ermane ich / Das sie eines sinnes seien in dem HErrn.
+4:3 Ja ich bitte auch dich / mein trewer Geselle / stehe jnen bey / die sampt mir vber dem Euangelio gekempffet haben / mit Clemen vnd den andern meinen Gehülffen / welcher namen sind in dem Buch des lebens.
+NOTE: Das ist / mein sonderlicher trewer Geselle fur andern der es von hertzen meinet / wie ich im Euangelio zu predigen. Jch acht aber / er meinet den furnemesten Bischoff zu Philippen.
+4:4 Frewet euch in dem HErrn allwege / vnd abermal / sage ich / frewet euch.
+4:5 Ewer Lindigkeit lasset kund sein allen Menschen. Der HErr ist nahe.
+4:6 Sorget nichts / Sondern in allen dingen lasset ewre Bitte im Gebet vnd Flehen / mit Dancksagung fur Gott kund werden.
+4:7 Vnd der friede Gottes / welcher höher ist / denn alle vernunfft / beware ewre hertzen vnd sinne in Christo Jhesu.
+4:8 WEiter / lieben Brüder / was warhafftig ist / was erbar / was gerecht / was keusch / was lieblich / was wol lautet / Jst etwa eine tugent / ist etwa ein lob / dem dencket nach /
+4:9 Welchs jr auch gelernet vnd empfangen vnd gehöret vnd gesehen habt an mir / das thut / So wird der HErr des Friedes mit euch sein.
+4:10 JCH bin aber höchlich erfrewet / in dem HErrn / das jr wider wacker worden seid / fur mich zu sorgen / wiewol jr allweg gesorget habt / Aber die zeit hats nicht wollen leiden.
+4:11 Nicht sage ich das des mangels halben / Denn ich habe gelernet / bey welchen ich bin / mir genügen lassen.
+4:12 Jch kan nidrig sein / vnd kan hoch sein / Jch bin in allen dingen vnd bey allen geschickt / beide sat sein vnd hungern / beide vberig haben vnd mangel leiden.
+4:13 Jch vermag alles / durch den / der mich mechtig macht / Christus.
+4:14 Doch jr habt wolgethan / das jr euch meines trübsals angenomen habt.
+4:15 JR aber von Philippen wisset / Das von anfang des Euangelij / da ich auszoch aus Macedonia / keine Gemeine mit mir geteilet hat / nach der Rechnung der ausgab vnd einam / denn jr alleine /
+4:16 Denn gen Thessalonich sandtet jr zu meiner Notdurfft / ein mal / vnd darnach aber ein mal.
+4:17 Nicht das ich das Geschencke suche / Sondern ich suche die Frucht / das sie vberflüssig in ewr rechnung sey /
+4:18 Denn ich habe alles vnd habe vberflüssig. Jch bin erfüllet / da ich empfieng durch Epaphroditum / das von euch kam ein süsser geruch / ein angenem Opffer / Gotte gefellig.
+4:19 Mein Gott aber erfülle alle ewre Notdurfft / nach seinem Reichthum / in der herrligkeit in Christo Jhesu.
+4:20 DEm Gott aber vnd vnserm Vater / sey Ehre von ewigkeit zu ewigkeit / Amen.
+4:21 Grüsset alle Heiligen in Christo Jhesu. Es grüssen euch die Brüder / die bey mir sind.
+4:22 Es grüssen euch alle Heiligen / sonderlich aber die von des Keisers hause.
+4:23 Die gnade vnsers HErrn Jhesu Christi sey mit euch allen / AMEN. - Geschrieben von Rom / Durch Epaphroditum.

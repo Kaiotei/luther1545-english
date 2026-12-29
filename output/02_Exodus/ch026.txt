@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 26
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 The dwelling you shall make of ten curtains, of white twisted silk, of yellow silk, of scarlet and rose-red; cherubim you shall make on them artfully.
+NOTE: Dwelling.
+26:2 The length of one curtain shall be twenty-eight ells, the breadth four ells, and all ten shall be alike,
+26:3 and five each shall be joined together, one to the other.
+26:4 And you shall make little loops of yellow silk at the edges of each curtain, where they are to be joined together, that two and two be fastened together at their edges,
+26:5 fifty little loops on each curtain, that one take hold of the other together.
+26:6 And you shall make fifty golden clasps with which one fastens the curtains together, one to the other, so that it becomes one dwelling.
+XREF: Exod. 36.
+26:7 You shall also make a covering of goats' hair for the hut over the dwelling, of eleven curtains.
+26:8 The length of one curtain shall be thirty ells, but the breadth four ells, and all eleven shall be equally great.
+26:9 Five you shall join to one another, and six also to one another, so that you make the sixth curtain double at the front of the hut.
+26:10 And you shall make fifty little loops on each curtain at their edges, that they be joined to one another at the ends.
+26:11 And you shall make fifty brass clasps, and put the clasps into the little loops, that the hut be joined together and become one hut.
+26:12 But of the overlength on the curtains of the hut, you shall let the half hang over at the hut,
+26:13 on both sides an ell long, that the remainder be at the side of the hut, and cover it on both sides.
+26:14 Over this covering you shall make a covering of reddish ram-skins, and over that a covering of badger-skins.
+26:15 You shall also make boards for the dwelling of fir-wood, which shall stand;
+26:16 ten ells long shall a board be, and one and a half ells broad.
+26:17 A board shall have two tenons, that one may be set against the other; so you shall make all the boards of the dwelling.
+26:18 Twenty of them shall stand toward midday;
+26:19 they shall have forty silver feet below, yes, two feet under each board, at its two tenons.
+26:20 So also on the other side, toward midnight, twenty boards shall stand,
+26:21 and forty silver feet, yes, two feet under each board.
+26:22 But behind at the dwelling, toward the evening, you shall make six boards,
+26:23 besides two boards behind at the two corners of the dwelling,
+26:24 that each of the two join itself with its corner-board from below upward, and at the top come together evenly with a clamp,
+26:25 so that there are eight boards with their silver feet, of which there are sixteen, yes, two under one board.
+XREF: Exod. 36.
+26:26 And you shall make bars of fir-wood, five for the boards on one side of the dwelling,
+26:27 and five for the boards on the other side of the dwelling, and five for the boards behind at the dwelling toward the evening.
+26:28 And you shall push the bars through in the middle of the boards, and hold everything together from one end to the other.
+26:29 And you shall overlay the boards with gold, and make their rings of gold, that one may put the bars in them,
+26:30 And the bars you shall overlay with gold. And so you shall then set up the dwelling after the manner that you have seen on the mountain.
+26:31 And you shall make a curtain of yellow silk, scarlet and rose-red, and twisted white silk, and you shall make cherubim on it artfully,
+NOTE: Curtain.
+26:32 and you shall hang it on four pillars of fir-wood that are overlaid with gold and have golden knobs and four silver feet.
+26:33 And you shall fasten the curtain with clasps, and set the ark of the Witness inside the curtain, that it may be a separation for you between the Holy and the Most Holy.
+NOTE: Ark.
+26:34 And you shall put the mercy seat on the ark of the Witness in the Most Holy.
+NOTE: Mercy seat.
+26:35 But set the table outside the curtain, and the lampstand opposite the table, toward the midday side of the dwelling, so that the table stands toward midnight.
+NOTE: Table. Lampstand.
+26:36 And you shall make a cloth for the door of the hut, woven of yellow silk, rose-red, scarlet, and twisted white silk.
+26:37 And for that same cloth you shall make five pillars of fir-wood overlaid with gold, with golden knobs, and you shall cast five brass feet for them.

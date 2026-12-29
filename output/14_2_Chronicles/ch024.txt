@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 24
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 Joas was seven years old when he became king, and reigned forty years at Jerusalem. His mother was called Zibja, of Berseba.
+NOTE: Joas king in Juda 40 years.
+24:2 And Joas did what pleased the LORD as long as the priest Joiada lived.
+24:3 And Joiada gave him two wives, and he begot sons and daughters.
+XREF: 4. Reg. 12.
+24:4 After that Joas resolved to renew the house of the LORD.
+24:5 And he gathered the priests and Levites and said to them: Go out to all the cities of Juda and gather money out of all Jsrael to repair the house of your God yearly, and hurry to do this. But the Levites did not hurry.
+24:6 Then the king called Joiada, the foremost, and said to him: Why do you not take heed to the Levites, that they bring in from Juda and Jerusalem the levy that Mose the servant of the LORD appointed, which one gathers among Jsrael for the hut of the foundation?
+24:7 For the godless Athalja and her sons have torn down the house of God, and all that was sanctified for the house of the LORD they have bestowed on Baalim.
+24:8 Then the king commanded that one should make a chest, and set it outside in the gate at the house of the LORD.
+24:9 And he had it proclaimed in Juda and at Jerusalem that one should bring in to the LORD the levy laid on Jsrael by Mose the servant of God in the wilderness.
+24:10 Then all the chiefs and all the people rejoiced, and brought it and threw it into the chest until it became full.
+24:11 And when it was time that one should bring the chest by the Levites, according to the king's command (when they saw that there was much money in it), then the scribe of the king came, and whoever had command from the foremost priest, and they emptied the chest and carried it back to its place. So they did every day, so that they brought together money in multitude.
+24:12 And the king and Joiada gave it to the workers who worked at the house of the LORD; these hired stonecutters and carpenters to renew the house of the LORD, also masters in iron and ore to repair the house of the LORD.
+24:13 And the workers worked, so that the repair in the work increased through their hand, and they made the house of God wholly finished and well prepared.
+24:14 And when they had finished it, they brought the remaining money before the king and Joiada. From it one made vessels for the house of the LORD, vessels for service and for burnt offerings, spoons and golden and silver implements. And they offered burnt offerings at the house of the LORD always, as long as Joiada lived.
+24:15 And Joiada became old and full of life, and died; and he was a hundred and thirty years old when he died.
+NOTE: Joiada 130 years old.
+24:16 And they buried him in the city of Dauid among the kings, because he had done well in Jsrael, and toward God and his house.
+24:17 And after the death of Joiada the chiefs in Juda came and worshiped the king. Then the king obeyed them.
+24:18 And they forsook the house of the LORD, the God of their fathers, and served the groves and idols. Then the wrath came over Juda and Jerusalem for the sake of this their guilt.
+24:19 But he sent prophets to them, that they should turn to the LORD, and they testified to them; but they did not take it to their ears.
+24:20 And the Spirit of God clothed Zacharja the son of Joiada the priest. He stepped up above the people and said to them: Thus says God: Why do you transgress the commandments of the LORD, so that it will not succeed for you? For you have forsaken the LORD, so he will forsake you in turn.
+NOTE: Zacharja stoned.
+24:21 But they made a covenant against him and stoned him at the command of the king, in the court at the house of the LORD.
+24:22 And King Joas did not remember the mercy that Joiada his father had done to him, but slew his son. But when he died, he said: The LORD will see it and seek it out.
+XREF: Matt. 23.
+24:23 And when the year was around, the army of the Syrians moved up, and they came into Juda and Jerusalem, and destroyed all the chiefs among the people, and all their plunder they sent to the king at Damascon.
+24:24 For the might of the Syrians came with few men; yet the LORD gave into their hand a very great might, because they had forsaken the LORD the God of their fathers. They also exercised punishment on Joas.
+24:25 And when they went away from him, they left him in great sicknesses. But his servants made a covenant against him for the sake of the blood of the children of Joiada the priest, and slew him on his bed, and he died. And one buried him in the city of Dauid, but not among the graves of the kings.
+24:26 But those who made the covenant against him were these: Sabad the son of Simeath the Ammonitin, and Josabad the son of Simrith the Moabitin.
+24:27 But his sons, and the sum that was gathered under him, and the building of the house of God, see, they are written in the history in the book of the kings. And his son Amazja became king in his place.

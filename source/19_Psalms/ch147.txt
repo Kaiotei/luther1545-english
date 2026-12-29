@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 147
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+147:1 LObet den HERRN / Denn vnsern Gott loben / das ist ein köstlich ding / Solch lob ist lieblich vnd schön.
+147:2 Der HERR bawet Jerusalem / Vnd bringet zusamen die Veriagten in Jsrael.
+147:3 Er heilet die zubrochens Hertzen sind / Vnd verbindet jre schmertzen.
+147:4 Er zelet die Sternen / Vnd nennet sie alle mit namen.
+147:5 Vnser Herr ist gros vnd von grosser Krafft / Vnd ist vnbegreifflich / wie er regieret.
+147:6 Der HERR richtet auff die Elenden / Vnd stösset die Gottlosen zu boden.
+147:7 SJnget vmb einander dem HERRN mit dancke / Vnd lobet vnsern Gott mit Harffen.
+147:8 DER den Himel mit wolcken verdeckt / Vnd gibt regen auff Erden / Der gras auff Bergen wachsen lesst.
+147:9 Der dem Vieh sein Futter gibt / Den jungen Raben die jn anruffen.
+147:10 Er hat nicht lust an der stercke des Rosses / Noch gfallen an jemandes Beinen.
+147:11 Der HERR hat gefallen an denen die jn fürchten / Die auff seine Güte hoffen.
+147:12 PReise Jerusalem den HERRN / Lobe Zion deinen Gott.
+147:13 Denn er macht feste die Rigel deiner Thor / Vnd segenet deine Kinder drinnen.
+147:14 Er schaffet deinen grentzen Friede / Vnd settiget dich mit dem besten Weitzen.
+147:15 Er sendet seine Rede auff Erden / Sein Wort leufft schnell.
+147:16 Er gibt Schnee / wie wolle / Er strewet Reiffen / wie asschen.
+147:17 Er wirfft seine Schlossen / wie bissen / Wer kan bleiben fur seinem frost?
+NOTE: Er machet solchen winter vnd frost das man fewr mus haben / Es künd sonst niemand da fur bleiben.
+147:18 Er spricht / so zeschmeltzet es / Er lesst seinen Wind wehen / so thawets auff.
+147:19 ER zeiget Jacob sein Wort / Jsrael seine Sitten vnd Rechte.
+147:20 So thut er keinen Heiden / Noch lesst sie wissen seine Rechte / Halelu ia.

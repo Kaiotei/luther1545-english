@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 9
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 A Psalm of Dauid, of the beautiful youth, to sing before.
+9:2 I thank the LORD with my whole heart, and recount all your wonders.
+9:3 I rejoice and am joyful in you, and praise your name, you Most High,
+9:4 that you have driven my enemies back; they have fallen and perished before you.
+9:5 For you carry out my right and cause; you sit on the seat, a right judge.
+9:6 You rebuke the heathen and bring the godless to ruin; their name you blot out forever and ever.
+9:7 The swords of the enemy have an end; the cities you have overturned; their remembrance has perished together with them.
+9:8 But the LORD remains forever; he has prepared his seat for judgment.
+9:9 And he will judge the earth's ground rightly, and govern the people uprightly.
+9:10 And the LORD is the protection of the poor, a protection in distress.
+9:11 Therefore those who know your name hope in you; for you do not forsake those who seek you, LORD.
+9:12 Praise the LORD who dwells at Zion; proclaim among the people his doing.
+9:13 For he remembers and asks after their blood; he does not forget the crying of the poor.
+9:14 LORD, be gracious to me; look at my misery among the enemies, you who lift me up out of the gates of death,
+9:15 so that I may recount all your praise in the gates of the daughter of Zion, that I may be joyful over your help.
+9:16 The heathen have sunk into the pit that they had prepared; their foot is caught in the net that they had set.
+9:17 So one recognizes that the LORD creates right; the godless is entangled in the work of his hands, through the word. Sela.
+NOTE: By meditation, namely of the word; without force, sword, arm of flesh. In silence and hope shall be your strength.
+9:18 Ah, that the godless had to be turned to hell, all the heathen who forget God.
+9:19 For he will not so entirely forget the poor, and the hope of the miserable will not be lost forever.
+9:20 LORD, arise, that humans do not get the upper hand; let all the heathen be judged before you.
+9:21 Give them, LORD, a master, that the heathen may know that they are humans. Sela.

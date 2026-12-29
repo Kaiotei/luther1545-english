@@ -1,0 +1,76 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 5
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 But when the heathen round about heard that the altar was set up again, and the sanctuary cleansed, they were greatly enraged,
+5:2 and undertook to root out the whole family of Jacob, and began to kill all Jews on their borders.
+5:3 But Judas went into Idumea against the children of Esau, and fell upon them at Arabath, where they had besieged the children of Jsrael, and struck many Idumeans dead, and plundered them.
+5:4 Meanwhile, because the children of Bean had also practised unfaithfulness and murder on the streets against Jsrael,
+5:5 Judas also remembered it to them, and besieged and burned them, and burned their castle, with all who were in it.
+5:6 After that he went against Ammon. They were well armed, and had much war-people, and a captain, Timotheus.
+5:7 Therefore Judas made many battles with them, and had victory,
+5:8 and won the city Jazer, with other villages lying round about. After that he went home again into Judea.
+5:9 But the heathen were also up in Gilead, against Jsrael on their border, to wipe them out. But the people fled onto the castle Datheman,
+5:10 and wrote to Judas and his brothers thus:
+5:11 The heathen round about have all gathered against us, so that they kill us all. Their captain is Timotheus, and they will storm our castle, into which we have fled.
+5:12 Therefore we ask, you would come to our help, and rescue us; for we are few. For the enemies have killed many,
+5:13 and at Tubin killed about a thousand men, and led away their wives, children, and goods.
+5:14 While one read this letter, more messengers came out of Galilee, who tore their clothes,
+5:15 and told pitifully that the heathen out of all cities round about had overrun Galilee with might, out of Ptolemais, Tyre, and Sidon, and that all Galilee was full of enemies, to root out Jsrael.
+5:16 When Judas and the people heard such, one held counsel how they could help their brothers in this need.
+5:17 And Judas commanded his brother Simon that he should choose a separate heap for him, and go into Galilee, to rescue the brothers there. So he and his brother Jonathan would go into Gilead.
+5:18 And he made Joseph the son of Zacharia, and Azaria, captains over the remaining people at home, to guard Judea.
+5:19 And he commanded them, they should rule the people, and not go out to lay hold of the enemies, until he came back.
+5:20 And Simon went into Galilee with three thousand men, Judas into Gilead with eight thousand.
+5:21 Now when Simon came into Galilee, he made many battles with the heathen, and was victorious, and chased them as far as Ptolemais, to the gate,
+5:22 so that about three thousand heathen perished, and Simon plundered them.
+5:23 After that he came back to his brothers in Galilee, and to Arabath, and told them to go with him into Judea with wife and child, and led them there with great joy.
+5:24 But Judas Maccabeus and Jonathan his brother went over the Jordan into the wilderness, three days' journey.
+5:25 Then the Nabateans came to them, and received them kindly, and showed them how it went with their brothers in Gilead,
+5:26 and that many had been led away captive to Barasa, Bosor, Alima, Casbon, Mageth, and Carnaim, which were sheer great and fortified cities,
+5:27 that many also lay captive in other cities in Gilead. Therefore they resolved that in the morning they would at once overrun and storm those same fortified cities.
+5:28 And Judas turned back one day's journey, and stormed the city Bosor before they expected it, and conquered it, and had all males in it stabbed, and plundered and burned the city.
+5:29 After that he traveled on by night to the castle where his brothers were besieged.
+5:30 And when he came there in the morning, he saw a great mighty multitude of people without number there, who carried ladders and wagons, and began the storm.
+5:31 And in the city there was a pitiful cry, which sounded into heaven.
+5:32 Then Judas admonished his people, that they would fight for their brothers, to rescue them.
+5:33 And he made three points, and attacked them from behind in the storm, and had the trombones blown. And the people cried aloud, and prayed to God.
+5:34 But when the army of Timotheus saw that Judas was behind them, they fled, and were struck hard, so that about eight thousand of them remained dead that day.
+5:35 After that Judas went to Maspha, stormed and conquered it, and had all males in it killed, and plundered and burned the city.
+5:36 After that he won Casbon, Mageth, Bosor, and the other cities in Gilead.
+5:37 But Timotheus brought a great army together again, and camped toward Raphon, on the other side of the brook.
+5:38 Then Judas sent scouts there, and had them look how strong the enemies were, and how they lay. These told him again that there was a very great multitude, out of all heathen round about,
+5:39 that they also had war-servants from Arabia with them, to whom they had to give pay, and that the army had camped on the other side of the brook, and were armed for battle. Therefore Judas went out against them.
+5:40 And Timotheus said to his captains, If Judas comes to the brook, and is so courageous that he dares to go over, we cannot withstand him, but he will strike us.
+5:41 LORD God, when the messengers of king Sennaherib blasphemed you, you sent an angel, who struck dead a hundred and eighty-five thousand men.
+5:42 But if he fears, and does not dare over the brook, we will go over the water, and attack him, and strike him.
+5:43 Now when Judas came to the brook, he set the priests at the water, and commanded them, they should drive all the people over, so that they helped strike the enemies, and no one should remain behind.
+5:44 Now when Judas and his army so came over the water first, the enemies fled, and let their weapons fall, and came into a temple in the city Carnaim.
+5:45 But Judas conquered the city, and burned the temple and all who were in it. And Carnaim was destroyed, and could not protect itself from Juda.
+5:46 After that Judas had all the people of Jsrael who were in Gilead, small and great, wife and child, come together, so that it went with him into Judea.
+5:47 And on the way they came to a great fortified city, Ephron, which lay on the street, where one had to go through, and could not go beside it.
+5:48 Now the people at Ephron would not let Judas through.
+5:49 But Judas sent to them, promised them peace, and asked kindly
+5:50 that one let them through; for no harm should happen to them from his own. He desired nothing except alone to pass through. But those of Ephron would not let them in.
+5:51 Then Judas had it cried out in the whole army, that the war-people should make an order, and run the storm, each heap at its place. So they stormed the city the whole day and the whole night, and conquered it.
+5:52 And Judas had all males in it stabbed, plundered and destroyed it, and went through, over the dead bodies. And they came over the Jordan onto the plain field.
+5:53 And Judas drove the people on, who delayed behind, and comforted them the whole journey through, until he brought them into the land of Judea.
+5:54 Then they went up onto the mountain Zion with great joy, and offered burnt offerings, that God had given them victory, and had brought them home again with joy.
+5:55 But while Judas and Jonathan were in Gilead, and Simon their brother in Galilee before Ptolemais,
+5:56 and Joseph the son of Zacharias, and Azaria, the captains, heard of their victory and great deeds, they said,
+5:57 We also will lay in honor, and attack the heathen round about us.
+5:58 And they commanded their war-people that they should be up, and went toward Jamnia.
+5:59 Then Gorgias went out against them with his army,
+5:60 and struck Joseph and Azaria into flight, and chased them into the land of Juda. And Jsrael lost much people that day, namely about two thousand men.
+5:61 For this, that they had not obeyed the command of Juda and of his brother, and out of their own presumption undertook to hunt a fame.
+5:62 Though they were yet not the people to whom God had granted that Jsrael would be helped through them.
+5:63 But Judas and his brothers were greatly regarded by all Jsrael, and by all heathen,
+5:64 and where one named them, they were praised.
+5:65 And Judas went out with his brothers against the children of Esau, toward midday, and conquered Hebron, and the villages round about, and burned their walls and towers.
+5:66 And he turned into the land of the heathen, to Samaria.
+5:67 Then many priests perished, who were also too daring, and attacked the enemies without counsel and command.
+5:68 After that Judas went toward Asdod in the land of the heathen, and tore down the idol-altars, and burned the idols, and plundered the cities, and came home again into the land of Juda.

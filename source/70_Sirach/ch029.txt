@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 29
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 WEr seinem Nehesten leihet / Der thut ein werck der Barmhertzigkeit / Vnd wer Güter hat / der sol solchs thun.
+29:2 LEihe deinem Nehesten wenn ers bedarff / Vnd du ander gibs auch wider zu bestimpter zeit.
+29:3 Halt was du geredt hast / vnd handel nicht betrieglich mit jm / So findestu allezeit deine notdurfft.
+29:4 MAncher meinet / Es sey gefunden / was er borget / vnd machet den vnwillig / so jm geholffen hat.
+29:5 Er küsset einem die Hand / die weil man jm leihet / vnd redet so demütiglich vmb des Nehesten geld /
+29:6 Aber wenn ers sol widergeben / so verzeucht ers / vnd klagt seer / Es sey schwere zeit.
+29:7 Vnd ob ers wol vermag / gibt ers kaum die helffte wider / vnd rechents jenem fur einen gewin zu.
+29:8 Vermag ers aber nicht / so bringt er jenen vmbs Geld / Der selb hat jm denn selber einen Feind gekaufft mit seinem eigen gelde.
+29:9 Vnd jener bezalet jn mit fluchen vnd schelten / vnd gibt jm Schmehewort fur danck.
+29:10 MAncher leihet vngerne / aus keiner bösen meinung / Sondern er mus fürchten / er kome vmb das seine.
+29:11 DOch habe gedult mit deinem Nehesten in der not / Vnd thu das Almosen dazu / das du jm zeit lassest.
+29:12 HJlff dem Armen / vmb des Gebots willen / Vnd las jn in der Not nicht lehr von dir.
+NOTE: Weil die Not da ist.
+29:13 VErleur gerne dein Geld / vmb deines Bruders vnd Nehesten willen / Vnd vergrabe es nicht vnter einen Stein / da es doch vmbkompt.
+29:14 SAmle dir einen Schatz nach dem gebot des Allerhöhesten / Der wird dir besser sein / denn kein Gold.
+29:15 LEge dein Almosen an einen sondern ort / Dasselb wird dich erretten / aus allem vnglück /
+NOTE: Zele es ab / was du zugeben gedenckest / vom an dern gut / wie Moses leret / die Zehenden beylegen vnd absondern / auff künfftige wolthat. Vnd S. Paulus
+29:16 Es wird fur dich streitten wider deinen Feind /
+29:17 besser denn kein Schild oder Spies.
+XREF: 2. Cor. 8; 2. Cor. 9.
+29:18 EJn fromer Man wird bürge fur seinen Nehesten /
+29:19 Aber ein Vnuerschempter / lesst seinen Bürgen stehen.
+29:20 VErgiss nicht der Wolthat deines Bürgen /
+29:21 Denn er hat sich selbs fur dich versetzt.
+29:22 DEr Gottlose bringt seinen Bürgen in schaden /
+29:23 Vnd ein Vndanckbarer / lesst seinen Erlöser stecken.
+29:24 BVrge werden / hat viel reiche Leute verderbt / Vnd hin vnd wider geworffen / wie die wellen im Meer.
+29:25 Es hat grosse Leute vertrieben / das sie in frembden Landen musten in der jrre gehen.
+29:26 EJn Gottloser / so er Bürge ist worden / vnd gehet mit rencken vmb / das er sich auswickele / Der wird der straffe nicht entgehen.
+29:27 HJlffe deinem Nehesten aus / so viel du kanst / Vnd sihe dich für / das du nicht selbs drüber zu schaden kompst.
+29:28 ES ist gnug zu diesem Leben / wer wasser vnd brot / kleider vnd haus hat / Damit er sein Notdurfft decken kan.
+NOTE: Es ist nicht not borgen oder leihen / ausser der notdurfft des lebens / als zur pracht / zu grossem baw oder kauff. Wil sagen / wenn man leihen vnd borgen sol / nemlich / in der not / Sonst heben viel Leute / gros ding an / vnd wöllens mit borgen / vnd ander Leute beschwerung thun.
+29:29 ES ist besser geringe Narung vnter einem bretern eigen Dach / Denn köstlicher Tisch vnter den Frembden.
+29:30 LAs dirs gefallen / du habest wenig oder viel / Denn es ist ein schendlich Leben / von haus zu haus ziehen.
+29:31 Vnd wo einer Frembde ist / that er sein maul nicht auffthun /
+29:32 Er mus zu sich lassen / vnd mit jm trincken lassen / vnd keinen danck haben.
+29:33 Mus dazu bittere wort hören / nemlich / Gast / gehe hin vnd bereite den Tisch / las mich mit dir essen / was du hast.
+29:34 Jtem / zeuch aus / ich hab einen ehrlichen Gast kriegen / Jch mus das haus haben / Mein Bruder zeucht zu mir ein.
+29:35 Solchs ist schweer einem vernünfftigen Man / das er vmb der Herberge willen / solche wort fressen mus / vnd das man jm auffrücket / wenn man jm gelihen hat.
+NOTE: Solchs geschicht auch denen die borgen / vnd gros hendel vnd baw anfahen / vnd darnach dasselbe andern lassen müssen.

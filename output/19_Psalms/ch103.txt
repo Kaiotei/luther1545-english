@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 103
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+103:1 A Psalm of Dauid. Praise the LORD, my soul, and what is in me, his holy name.
+103:2 Praise the LORD, my soul, and do not forget what good he has done me;
+103:3 who forgives you all your sins, and heals all your infirmities;
+103:4 who redeems your life from destruction, who crowns you with grace and mercy;
+103:5 who makes your mouth joyful, and you become young again like an eagle.
+103:6 The LORD works righteousness and judgment for all who suffer wrong.
+103:7 He has let Mose know his ways, the children of Jsrael his doing.
+103:8 Merciful and gracious is the LORD, patient and of great goodness.
+XREF: Exo. 34.; Psal. 145.
+103:9 He will not always quarrel, nor keep wrath forever.
+NOTE: Be ungracious.
+103:10 He does not deal with us according to our sins, and does not repay us according to our misdeed.
+103:11 For as high as heaven is above the earth, so he lets his grace reign over those who fear him.
+103:12 As far as the morning is from the evening, he lets our transgression be from us.
+103:13 As a father has mercy on children, so the LORD has mercy on those who fear him.
+103:14 For he knows what kind of a making we are; he remembers that we are dust.
+NOTE: Like a weak, loose building or timberwork, of a short, poor life.
+103:15 A human in his life is like grass; he blooms like a flower on the field.
+103:16 When the wind goes over it, it is there no more, and its place knows it no more.
+NOTE: That is, it knows no more of the flower, nor thinks of it anymore. That is, no trace or memory is left.
+103:17 But the grace of the LORD lasts from eternity to eternity over those who fear him, and his righteousness to children's children,
+103:18 with those who keep his covenant, and remember his commandments, to do them.
+103:19 The LORD has prepared his throne in heaven, and his kingdom rules over all.
+103:20 Praise the LORD, you his angels, you strong heroes, who carry out his commands, so that one hears the voice of his Word.
+XREF: Ebre. 1.
+103:21 Praise the LORD, all his hosts, his servants, you who do his will.
+103:22 Praise the LORD, all his works, in all places of his dominion. Praise the LORD, my soul.

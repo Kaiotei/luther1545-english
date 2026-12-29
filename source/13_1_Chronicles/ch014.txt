@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 14
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 VND Hiram der könig zu Thyro sandte boten zu Dauid vnd Cedern holtz / Meurer vnd Zimmerleute / das sie jm ein Haus baweten.
+14:2 Vnd Dauid merckt / das jn der HERR zum Könige vber Jsrael bestettiget hatte / Denn sein Königreich steig auff vmb seins volcks Jsrael willen.
+14:3 Vnd Dauid nam noch mehr Weiber zu Jerusalem vnd zeuget noch mehr Söne vnd Töchter.
+14:4 Vnd die jm zu Jerusalem geboren wurden / hiessen also / Sammua / Sobab / Nathan / Salomo /
+NOTE: Kinder Dauids zu Jerusalem geboren.
+14:5 Jebehar / Elisua / Elipalet /
+14:6 Noga / Nepheg / Japhia /
+14:7 Elisamma / BaelJada / Eliphalet.
+14:8 VNd da die Philister höreten / das Dauid zum Könige gesalbet war vber gantz Jsrael / zogen sie alle er auff Dauid zu suchen / Da das Dauid höret / zoch er aus gegen sie.
+14:9 Vnd die Philister kamen vnd liessen sich nider im grund Rephaim.
+14:10 Dauid aber fragt Gott / vnd sprach / Sol ich hin auff ziehen wider die Philister / vnd wiltu sie in mein hand geben? Der HERR sprach zu jm / Zeuch hin auff / Jch hab sie in deine hende gegeben.
+NOTE: Philister von Dauid geschlagen.
+14:11 Vnd da sie hin auff zogen gen BaalPrazim / schlug sie Dauid daselbs / Vnd Dauid sprach / Gott hat meine Feind durch meine hand zutrennet / wie sich das wasser trennet / Da her hiessen sie die stet BaalPrazim.
+NOTE: Baal heisst ein Hauswirt oder man. Perez heisst ein riss oder fach / Darumb mus diese stet BaalPrazim heissen / weil die Philister da zutrennet vnd zurissen sind.
+14:12 Vnd sie liessen jre Götter daselbs / Da hies sie Dauid mit fewr verbrennen.
+XREF: Jesa. 28.
+14:13 ABer die Philister machten sich wider dran / vnd theten sich nider im grunde.
+14:14 Vnd Dauid fraget aber mal Gott / Vnd Gott sprach zu jm / Du solt nicht hin auff ziehen hinder jnen her / Sondern lencke dich von jnen / das du an sie komest gegen den Maulberbewmen.
+14:15 Wenn du denn wirst hören das rausschen oben auff den Maulberbewmen einher gehen / So far er aus zum streit / Denn Gott ist da fur dir ausgezogen zuschlahen der Philister heer.
+14:16 Vnd Dauid thet wie jm Gott geboten hatte / vnd sie schlugen das Heer der Philister von Gibeon an bis gen Gaser.
+14:17 Vnd Dauids namen brach aus in allen Landen / vnd der HERR lies seine furcht vber alle Heiden komen.

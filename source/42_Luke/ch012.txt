@@ -1,0 +1,80 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 12
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 ES lieff das volck zu vnd kamen etliche viel tausent zusamen / also / das sie sich vnternander tratten. Da fieng er an vnd saget zu seinen Jüngern / zum ersten / Hütet euch fur dem Sawerteig der Phariseer / welchs ist die heucheley.
+12:2 Es ist aber nichts verborgen / das nicht offenbar werde / noch heimlich / das man nicht wissen werde.
+12:3 Darumb was jr im finsternis saget / das wird man im Liecht hören / Was jr redet ins ohr / in den Kamern / das wird man auff den Dechern predigen.
+XREF: Mat. 16; Mar. 8; Matt. 10; Mar. 4.
+12:4 JCH sage euch aber meinen Freunden / Fürchtet euch nicht fur denen die den Leib tödten / vnd darnach nichts mehr thun können.
+12:5 Jch wil euch aber zeigen / fur welchem jr euch fürchten solt / Fürchtet euch fur Dem / der nach dem er getödtet hat / auch macht hat zu werffen in die Helle / Ja / Jch sage euch / fur dem fürchtet euch.
+12:6 Verkeufft man nicht fünff Sperlinge vmb zween pfennige? Noch ist fur Gott der selbigen nicht eines vergessen.
+12:7 Auch sind die Hare auff ewrem Heubt alle gezelet. Darumb fürchtet euch nicht / Denn jr seid besser / denn viel Sperlinge.
+12:8 Jch sage euch aber / Wer mich bekennet fur den Menschen / Den wird auch des menschen Son bekennen fur den Engeln Gottes.
+12:9 Wer mich aber verleugnet fur den Menschen / Des wird verleugnet werden fur den Engeln Gottes.
+12:10 Vnd wer da redet ein wort wider des menschen Son / dem sol es vergeben werden. Wer aber lestert den heiligen Geist / Dem sol es nicht vergeben werden.
+XREF: Matt. 10; Mat. 12; Mar. 3.
+12:11 WEnn sie euch aber füren werden in jre Schulen / vnd fur die Oberkeit vnd fur die Gewaltigen / So sorget nicht / wie oder was jr antworten / oder was jr sagen solt /
+12:12 Denn der heilige Geist wird euch zu derselbigen stunde leren / was jr sagen solt.
+XREF: Mat. 10; Mar. 13.
+12:13 ES sprach aber einer aus dem Volck zu jm / Meister / sage meinem Bruder / das er mit mir das Erbe teile.
+12:14 Er aber sprach zu jm / Mensch / wer hat mich zum Richter oder Erbschichter vber euch gesetzt?
+12:15 Vnd sprach zu jnen / Sehet zu / vnd hütet euch fur dem Geitz / Denn niemand lebet dauon / das er viel Güter hat.
+12:16 VND er saget jnen ein Gleichnis / vnd sprach / Es war ein reicher Mensch / des Feld hatte wol getragen /
+12:17 Vnd er gedachte bey jm selbs / vnd sprach / Was sol ich thun? Jch habe nicht da ich meine Früchte hin samle.
+12:18 Vnd sprach / Das wil ich thun / Jch wil meine Schewnen abbrechen / vnd grössere bawen / vnd wil drein samlen / alles was mir gewachsen ist / vnd meine Güter.
+12:19 Vnd wil sagen zu meiner Seelen / Liebe seele / du hast einen grossen Vorrat auff viel jar / Habe nu ruge / iss / trinck / vnd habe guten mut.
+12:20 Aber Gott sprach zu jm / Du narr / Diese nacht wird man deine Seele von dir foddern / Vnd wes wirds sein / das du bereitet hast?
+12:21 Also gehet es / wer jm Schetze samlet / vnd ist nicht Reich in Gott.
+XREF: Eccl. 11.
+12:22 ER sprach aber zu seinen Jüngern / Darumb sage ich euch / Sorget nicht fur ewer Leben / was jr essen sollet / Auch nicht fur ewern Leib / was jr anthun sollet.
+12:23 Das Leben ist mehr denn die Speise / vnd der Leib mehr / denn die Kleidung.
+12:24 Nemet war der Raben / die seen nicht / sie erndten auch nicht / sie haben auch keinen Keller noch Schewnen / vnd Gott neeret sie doch. Wie viel aber seid jr besser denn die Vögel?
+XREF: Mat. 6.
+12:25 WElcher ist vnter euch / ob er schon darumb sorget / der da künde eine Elle lang seiner grösse zusetzen?
+12:26 So jr denn das geringste nicht vermöget / Warumb sorget jr fur das ander?
+12:27 Nemet war der Lilien auff dem felde / wie sie wachsen / Sie erbeiten nicht / so spinnen sie nicht. Jch sage euch aber / das auch Salomon / in aller seiner Herrligkeit nicht ist bekleidet gewesen / als der eines.
+12:28 SO denn das Gras / das heute auff dem felde stehet / vnd morgen in den ofen geworffen wird / Gott also kleidet / Wie viel mehr wird er euch kleiden / jr Kleingleubigen?
+12:29 Darumb auch jr / fraget nicht darnach / was jr essen / oder was jr trincken solt / Vnd faret nicht hoch her /
+12:30 Nach solchem allen trachten die Heiden in der welt. Aber ewer Vater weis wol / das jr des bedürffet.
+12:31 Doch trachtet nach dem reich Gottes so wird euch das alles zufallen.
+12:32 FVrchte dich nicht du kleine Herd / Denn es ist ewrs Vaters wolgefallen / euch das Reich zu geben.
+12:33 Verkeuffet was jr habt / vnd gebt Almosen. Machet euch Seckel / die nicht veralten / einen Schatz der nimer abnimpt im Himel / Da kein Dieb zu kompt / vnd den keine Motten fressen.
+NOTE: Verkeuffen / verlassen / absagen / hassen / nicht besitzen / nicht schetze samlen / nichts haben etc. Jst alles gesaget auff die meinung / das mans nicht vber Gott vnd sein wort lieben noch suchen sol / Sondern wie S. Paulus sagt. 1. Cor. 7 Tanquam non habentes.
+12:34 Denn wo ewer Schatz ist / da wird auch ewr Hertz sein.
+12:35 LAsset ewre Lenden vmbgürtet sein / vnd ewre Liechter brennen /
+12:36 Vnd seid gleich den Menschen / die auff jren Herrn warten / wenn er auffbrechen wird von der Hochzeit / Auff das / wenn er kompt / vnd anklopffet / sie jm bald auffthun.
+12:37 Selig sind die Knechte / die der Herr / so er kompt / wachend findet / Warlich / Jch sage euch / er wird sich auffschürtzen / vnd wird sie zu tisch setzen / vnd fur jnen gehen / vnd jnen dienen.
+12:38 Vnd so er kompt in der andern wache / vnd in der dritten wache / vnd wirds also finden / Selig sind diese Knechte.
+12:39 Das solt jr aber wissen / Wenn ein Hausherr wüste / zu welcher stunde der Dieb keme / so wachet er / vnd lies nicht in sein Haus brechen.
+12:40 Darumb seid jr auch bereit / Denn des menschen Son wird komen zu der stunde / da jr nicht meinet.
+XREF: Mat. 24.
+12:41 PEtrus aber sprach zu jm / HErr / sagestu dis Gleichnis zu vns / oder auch zu allen?
+12:42 Der HErr aber sprach / Wie ein gros ding ists vmb einen trewen vnd klugen Haushalter / welchen sein Herr setzet vber sein Gesinde / das er jnen zu rechter zeit jr Gebür gebe?
+12:43 Selig ist der Knecht / welchen sein Herr findet also thun / wenn er kompt /
+12:44 Warlich / Jch sage euch / er wird jn vber alle seine Güter setzen.
+12:45 So aber derselbige Knecht in seinem hertzen sagen wird / Mein Herr verzeucht zu komen / Vnd fehet an zu schlahen Knechte vnd Megde / auch zu essen vnd zu trincken / vnd sich vol zu sauffen /
+12:46 So wird desselben Knechtes Herr komen an dem tage / da er sichs nicht versihet / vnd zu der stunde / die er nicht weis / Vnd wird jn zuscheittern / vnd wird jm seinen Lohn geben / mit den Vngleubigen.
+XREF: Mat. 24.
+12:47 DEr Knecht aber / der seines Herrn willen weis / vnd hat sich nicht bereitet / auch nicht nach seinem willen gethan / Der wird viel streiche leiden müssen.
+12:48 Der es aber nicht weis / hat doch gethan / das der streiche werd ist / wird wenig streiche leiden. Denn welchem viel gegeben ist / bey dem wird man viel suchen / Vnd / welchem viel befolhen ist / von dem wird man viel foddern.
+12:49 JCH bin komen / das ich ein Fewer anzünde auff Erden / Was wolt ich lieber / denn es brennete schon?
+NOTE: Er redet nach dem Sprichwort / Jch wil ein Fewr anzünden / das ist / Jch wil einen vnfried anrichten / durchs Euangelium etc. Vnd wolt es were schon geschehen. Aber ich mus zuuor mein Leben daran sezten / Vnd mich verlanget darnach.
+12:50 Aber ich mus mich zuuor teuffen lassen / mit einer Tauffe / Vnd wie ist mir so bange / bis sie volendet werde?
+12:51 Meinet jr / das ich her komen bin Friede zu bringen auff Erden? Jch sage nein / sondern zwitracht.
+12:52 Denn von nu an / werden fünff in einem Hause vneins sein / drey wider zwey / vnd zwey wider drey.
+12:53 Es wird sein der Vater wider den Son / vnd der Son wider den Vater / die Mutter wider die Tochter / vnd die Tochter wider die Mutter / die Schwiger wider die Schnur / vnd die Schnur wider die Schwiger.
+XREF: Matt. 10.
+12:54 ER sprach aber zu dem Volck / Wenn jr eine wolcken sehet auffgehen vom Abend / so sprecht jr bald / Es kompt ein Regen / vnd es geschicht also.
+12:55 Vnd wenn jr sehet den Sudwind wehen / so sprecht jr / Es wird heis werden / vnd es geschicht also.
+12:56 Jr Heuchler / Die gestalt der Erden vnd des Himels künd jr prüfen / Wie prüfet jr aber diese zeit nicht?
+12:57 Warumb richtet jr aber nicht an euch selber / was recht ist.
+NOTE: Künd jr sehen / wie es an den Creaturn gehet / Warumb sehet jr nicht auch / wo es euch feilet.
+XREF: Matt. 16.
+12:58 SO du aber mit deinem Widersacher fur den Fürsten gehest / so thu vleis auff dem wege / das du sein los werdest / Auff das er nicht etwa dich fur den Richter ziehe / vnd der Richter vberantworte dich dem Stockmeister / vnd der Stockmeister werffe dich ins Gefengnis.
+12:59 Jch sage dir / Du wirst von dannen nicht her aus komen / bis du den aller letzten Scherff bezalest.
+XREF: Mat. 5.

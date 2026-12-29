@@ -1,0 +1,67 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 2
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 ALS nu die zeit er bey kam / das Dauid sterben solt / gebot er seinem son Salomo / vnd sprach /
+NOTE: Dauids befelh an Salomo fur seinem ende.
+2:2 Jch gehe hin den weg aller Welt. So sey getrost / vnd sey ein Man /
+2:3 vnd warte auff die Hut des HERRN deines Gottes / das du wandelst in seinen wegen vnd haltest seine Sitten / Gebot / Rechte / Zeugnisse / wie geschrieben stehet im gesetze Mose / Auff das du klug seiest in allem das du thust / vnd wo du dich hin wendest.
+2:4 Auff das der HERR sein wort erwecke / das er vber mich geredt hat / vnd gesagt / Werden deine Kinder jre wege behüten / da sie fur mir trewlich vnd von gantzem hertzen vnd von gantzer seelen wandeln / So sol von dir nimer gebrechen ein Man auff dem Stuel Jsrael.
+XREF: Deut. 17.
+2:5 AVch weistu wol / was mir gethan hat Joab der son ZeruJa / was er thet den zweyen Feldheubtmenner Jsrael / Abner der son Ner / vnd Amasa dem son Jether / die er erwürget hat / vnd vergos Kriegsblut im frieden / vnd thet Kriegsblut an seinen gürtel / der vmb seine Lenden war / vnd an seine schuch die an seinen füssen waren.
+NOTE: Joab.
+2:6 Thu nach deiner weisheit / das du seine grawe Har nicht mit frieden hinunter zur Helle bringest.
+XREF: 2. Reg. 3.; 2. Reg. 20.
+2:7 AVch den kindern Barsillai des Gileaditers soltu barmhertzigkeit beweisen das sie auff deinem Tisch essen / Denn also theten sie sich zu mir / da ich fur Absalom deinem Bruder floh.
+NOTE: Barsillai.
+XREF: 2. Reg. 17.; 2. Reg. 19.
+2:8 VND sihe / Du hast bey dir Simei den son Gera des sons Jemini von Bahurim / Der mir schendlich flucht zur zeit / da ich gen Mahanaim gieng. Er aber kam er ab mir entgegen am Jordan / Da schwur ich jm bey dem HERRN / vnd sprach / Jch wil dich nicht tödten mit dem Schwert.
+NOTE: Simei.
+2:9 Du aber las jn nicht vnschüldig sein / Denn du bist ein weiser Man / vnd wirst wol wissen / was du jm thun solt / Das du seine grawe Har mit blut hinunter in die Helle bringest.
+XREF: 2. Reg. 16.; 2. Reg. 19.
+2:10 ALso entschlieff Dauid mit seinen Vetern / vnd ward begraben in der Stad Dauid.
+2:11 Die zeit aber die Dauid könig gewesen ist vber Jsrael / ist vierzig jar / Sieben jar war er König zu Hebron / vnd drey vnd dreissig jar zu Jerusalem.
+NOTE: Dauid hat 70. jar gelebt. 2. Reg. 5. vnd 40. jar regirt.
+2:12 Vnd Salomo sas auff dem Stuel seines vaters Dauid / vnd sein Königreich ward seer bestendig.
+XREF: 1. Par. 3.
+2:13 Aber adonia der son hagith kam hin ein zu BathSeba der mutter Salomo. Vnd sie sprach / Kompstu auch mit frieden? Er sprach / Ja.
+NOTE: Adonia.
+2:14 Vnd sprach / Jch hab mit dir zu reden. Sie sprach / Sage her.
+2:15 Er sprach / Du weissest / das das Königreich mein war / vnd gantz Jsrael hatte sich auff mich gericht / das ich König sein solt / Aber nu ist das Königreich gewand vnd meines Bruders worden / von dem HERRN ists jm worden.
+2:16 Nu bitte ich eine bitte von dir / du woltest mein angesicht nicht beschemen. Sie sprach zu jm / Sage her.
+2:17 Er sprach / Rede mit dem könige Salomo / denn er wird dein angesicht nicht beschemen / das er mir gebe Abisag von Sunem zum weibe.
+2:18 BathSeba sprach / Wol / Jch wil mit dem Könige deinet halben reden.
+2:19 VND BathSeba kam hin ein zum könige Salomo mit jm zu reden Adonias halben. Vnd der König stund auff vnd gieng jr entgegen / vnd betet sie an / vnd satzt sich auff seinen Stuel / Vnd es ward des Königs mutter ein Stuel gesetzt / das sie sich satzt zu seiner Rechten.
+2:20 Vnd sie sprach / Jch bitte eine kleine bitte von dir / du woltest mein angesicht nicht beschemen. Der König sprach zu jr / Bitte meine mutter / Jch wil dein angesicht nicht beschemen. Sie sprach /
+2:21 Las Abisag von Sunem deinem bruder Adonia zum weibe geben.
+2:22 Da antwortet der könig Salomo / vnd sprach zu seiner Mutter / Warumb bittestu vmb Abisag von Sunem dem Adonia? Bitte jm das Königreich auch / Denn er ist mein gröster Bruder / vnd hat den Priester AbJathar vnd Joab den son ZeruJa.
+2:23 Vnd der könig Salomo schwur bey dem HERRN / vnd sprach / Gott thu mir dis vnd das / Adonia sol das wider sein Leben geredt haben.
+2:24 Vnd nu / so war der HERR lebt / der mich bestetigt hat / vnd sitzen lassen auff dem Stuel meins vaters Dauid / vnd der mir ein Haus gemacht hat / wie er geredt hat / heute sol Adonia sterben.
+2:25 Vnd der König Salomo sandte hin durch Benaia den son Joiada / der schlug jn das er starb.
+2:26 VND zu dem Priester AbJathar sprach der König / Gehe hin gen Anathot zu deinem Acker / denn du bist des tods. Aber ich wil dich heute nicht tödten / Denn du hast die Lade des HErrn HERRN fur meinem vater Dauid getragen / vnd hast mit gelidden wo mein Vater gelidden hat.
+2:27 Also versties Salomo den AbJathar / das er nicht muste Priester des HERRN sein / Auff das erfüllet würde des HERRN wort / das er vber das Haus Eli geredt hatte zu Silo.
+XREF: 1. Reg. 2.
+2:28 VND dis gerüchte kam fur Joab / Denn Joab hatte an Adonia gehangen wiewol nicht an Absalom. Da floh Joab in die Hütten des HERRN vnd fasset die hörner des Altars.
+2:29 Vnd es ward dem könige Salomo angesagt / das Joab zur Hütten des HERRN geflohen were / vnd sihe / er stehet am Altar. Da sandte Salomo hin Benaia den son Joiada / vnd sprach / Gehe / schlahe jn.
+2:30 Vnd da Benaia zur Hütten des HERRN kam / sprach er zu jm / So sagt der König / Gehe er aus. Er sprach / Nein / hie wil ich sterben. Vnd Benaia sagt solchs dem Könige wider / vnd sprach / So hat Jacob geredt / vnd so hat er mir geantwortet.
+2:31 DEr König sprach zu jm / Thue wie er geredt hat / vnd schlag jn vnd begrabe jn / Das du das blut / das Joab vmb sonst vergossen hat / von mir thust vnd von meines Vaters hause /
+2:32 vnd der HERR jm bezale sein Blut auff seinen Kopff / Das er zween Menner geschlagen hat / die gerechter vnd besser waren denn er / vnd hat sie erwürget mit dem Schwert / das mein vater Dauid nichts drumb wuste / nemlich / Abner den son Ner / den Feldheubtman vber Jsrael / vnd Amasa den son Jether / den Feldheubtman vber Juda /
+2:33 das jr blut bezalet werde auff den kopff Joab vnd seins samens ewiglich / Aber Dauid vnd sein same / sein Haus vnd sein Stuel Friede habe ewiglich von dem HERRN.
+2:34 VND Benaia der son Joiada gieng hin auff / vnd schlug jn vnd tödtet jn. Vnd er ward begraben in seinem hause in der wüsten.
+2:35 Vnd der König setzet Benaia den son Joiada an seine stat vbers Heer / vnd Zadock den Priester setzet der König an die stat AbJathar.
+2:36 VNd der König sandte hin vnd lies Simei ruffen / vnd sprach zu jm / Bawe dir ein haus zu Jerusalem / vnd wone daselbs / vnd gehe von dannen nicht eraus / weder hie noch da her.
+2:37 Welches tags du wirst hin aus gehen vnd vber den bach Kidron gehen / So wisse / das du des tods sterben must / dein Blut sey auff deinem kopff.
+2:38 Simei sprach zum Könige / Das ist eine gute meinung / wie mein Herr der könig geredt hat / so sol dein knecht thun / Also wonet Simei zu Jerusalem lange zeit.
+2:39 ES begab sich aber vber drey jar / das zween knechte dem Simei entlieffen zu Achis dem son Maecha dem könige zu Gath / Vnd es ward Simei angesagt / Sihe / deine knechte sind zu Gath.
+2:40 Da macht sich Simei auff vnd sattelt seinen Esel / vnd zoch hin gen Gath zu Achis / das er seine knechte suchet / Vnd da er hin kam / bracht er seine knechte von Gath.
+2:41 VND es ward Salomo angesagt / das Simei hin gezogen were von Jerusalem gen Gath / vnd widerkomen.
+2:42 Da sandte der König hin vnd lies Simei ruffen / vnd sprach zu jm / Hab ich dir nicht geschworen bey dem HERRN / vnd dir bezeuget vnd gesagt / Welchs tages du würdest ausziehen / vnd hie oder dahin gehen / Das du wissen soltest / du müsstest des tods sterben? Vnd du sprachst zu mir / Jch hab eine gute meinung gehöret.
+2:43 Warumb hastu denn nicht dich gehalten nach dem Eid des HERRN vnd Gebot / das ich dir geboten habe?
+2:44 VND der König sprach zu Simei / Du weist alle die bosheit / der dir dein hertz bewust ist / die du meinem vater Dauid gethan hast / Der HERR hat deine bosheit bezalet auff deinem Kopff.
+2:45 Vnd der könig Salomo ist gesegenet vnd der Stuel Dauid wird bestendig sein fur dem HERRN ewiglich.
+2:46 Vnd der König gebot Benaia dem son Joiada / Der gieng hin aus vnd schlug jn / das er starb / Vnd das Königreich ward bestetigt durch Salomo hand.
+XREF: 2. Reg. 16.

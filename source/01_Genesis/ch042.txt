@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 42
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+42:1 DA aber Jacob sahe / das Getreide in Egypten veil war / sprach er zu seinen Sönen / Was sehet jr euch lang vmb?
+42:2 Sihe / Jch höre / es sey in Egypten getreide veil / Zihet hinab / vnd keufft vns getreid / das wir leben vnd nicht sterben.
+42:3 Also zogen hinab zehen Brüder Joseph / das sie in Egypten getreide keufften.
+NOTE: Jacobs x. Söne ziehen in Egypten getreide zu keuffen.
+42:4 Aber BenJamin Josephs bruder lies Jacob nicht mit seinen Brüdern ziehen / Denn er sprach / Es möchte jm ein vnfal begegnen.
+42:5 Also kamen die kinder Jsrael getreide zu keuffen / sampt andern / die mit jnen zogen / Denn es war im lande Canaan auch thewr.
+42:6 Aber joseph war der regent im lande / vnd verkeufft getreide allem Volck im Lande. Da nu seine Brüder zu jm kamen / fielen sie fur jm nider zur Erden auff jr andlitz.
+42:7 Vnd er sahe sie an / vnd kandte sie / vnd stellet sich frembd gegen sie / vnd redet hart mit jnen / vnd sprach zu jnen / Woher kompt jr? Sie sprachen / Aus dem lande Canaan / speise zu keuffen.
+42:8 Aber wiewol er sie kennet / kandten sie jn doch nicht.
+42:9 VND Joseph gedacht an die Treume / die jm von jnen getreumet hatten / vnd sprach zu jnen / Jr seid Kundschaffer / vnd seid komen zu sehen / wo das Land offen ist.
+42:10 Sie antworten jm / Nein / mein Herr / Deine knechte sind komen Speise zu keuffen.
+42:11 Wir sind alle eins Mans söne / wir sind redlich / vnd deine knechte sind nie Kundschaffer gewesen.
+42:12 Er sprach zu jnen / Nein / Sondern jr seid komen zu besehen / wo das Land offen ist.
+42:13 Sie antworten jm / Wir deine knechte sind zwelff Brüder eins mans Söne im lande Canaan / vnd der Jüngste ist noch bey vnserm Vater / Aber der eine ist nicht mehr furhanden.
+XREF: Gen. 37.
+42:14 JOseph sprach zu jnen / Das ists / das ich euch gesagt habe / Kundschaffer seid jr.
+42:15 Daran wil ich euch prüfen / bey dem leben Pharaonis / Jr solt nicht von dannen komen / es kome denn her ewer jüngster Bruder.
+42:16 Sendet einen vnter euch hin / der ewrn Bruder hole / Jr aber solt gefangen sein. Also wil ich prüfen ewer rede / ob jr mit warheit vmbgehet oder nicht / Denn wo nicht / so seid jr / bey dem leben Pharaonis / Kundschaffer.
+42:17 Vnd lies sie bey samen verwaren drey tage lang.
+42:18 AM dritten tage aber sprach er zu jnen / Wolt jr leben / so thut also / denn ich fürchte Gott.
+42:19 Seid jr redlich / so lasst ewer Brüder einen gebunden liegen in ewrem Gefengnis / Jr aber ziehet hin / vnd bringet heim was jr gekaufft habt fur den Hunger /
+42:20 Vnd bringet ewren jüngsten Bruder zu mir / So wil ich ewren worten gleuben / das jr nicht sterben müsset / Vnd sie theten also.
+42:21 SJE aber sprachen vnternander / Das haben wir an vnserm Bruder verschuldet / das wir sahen die angst seiner Seelen / da er vns flehet / vnd wir wolten jn nicht erhören / Darumb kompt nu diese trübsal vber vns.
+42:22 Ruben antwortet jnen / vnd sprach / Sagt ich euchs nicht / da ich sprach / Versündiget euch nicht an dem Knaben / vnd jr woltet nicht hören? Nu wird sein Blut gefoddert.
+42:23 Sie wusten aber nicht das Joseph verstund / Denn er redet mit jnen durch einen Dolmetscher /
+42:24 Vnd er wand sich von jnen / vnd weinet. Da er nu sich wider zu jnen wand / vnd mit jnen redet / Nam er aus jnen Simeon / vnd band jn fur jren augen.
+42:25 VND Joseph thet befelh / das man jre Secke mit getreide füllet / vnd jr Geld widergebe / einem jglichen in seinen sack / Dazu auch Zerung auff den weg / Vnd man thet jnen also.
+42:26 Vnd sie luden jre Wahr auff jre Esel / vnd zogen von dannen.
+42:27 Da aber einer seinen Sack auffthet / das er seinem Esel futter gebe in der Herberge / ward er gewar seines Gelds / das oben im sack lag /
+42:28 vnd sprach zu seinen Brüdern / Mein geld ist mir wider worden / sihe / in meinem sack ist es. Da entfiel jnen jr hertz / vnd erschrocken vnternander / vnd sprachen / Warumb hat vns Gott das gethan? Gen. 37.
+42:29 DA sie nu heim kamen zu jrem vater jacob ins land Canaan / sagten sie jm alles / was jnen begegnet war / vnd sprachen /
+42:30 Der Man / der im lande Herr ist / redet hart mit vns / vnd hielt vns fur Kundschaffer des Lands.
+42:31 Vnd da wir jm antworten / Wir sind redlich / vnd nie Kundschaffer gewesen /
+42:32 sondern zwelff Brüder vnsers Vaters söne / Einer ist nicht mehr fur handen / vnd der Jüngst ist noch bey vnserm Vater im lande Canaan /
+42:33 Sprach der Herr im Lande zu vns / Daran wil ich mercken ob jr redlich seid / Einen ewer Brüder lasset bey mir / vnd nemet die Notdurfft fur ewer Haus / vnd ziehet hin /
+42:34 vnd bringet ewern jüngsten Bruder zu mir / So mercke ich / das jr nicht Kundschaffer / sondern redlich seid / So wil ich euch auch ewren Bruder geben / vnd mügt im Lande werben.
+42:35 VND da sie die Secke ausschutten / fand ein jglicher sein Bündlin gelds in seinem sack. Vnd da sie sahen / das es Bündlin jres gelds waren / sampt jrem Vater erschracken sie.
+42:36 DA sprach Jacob jr Vater zu jnen / Jr beraubt mich meiner Kinder. Joseph ist nicht mehr fur handen / Simeon ist nicht mehr fur handen / BenJamin wolt jr hin nemen / Es gehet alles vber mich.
+42:37 Ruben antwortet seinem Vater / vnd sprach / Wenn ich dir jn nicht wider bringe / so erwürge meine zween Söne / Gib jn nur in meine Hand / ich wil jn dir wider bringen. Er sprach /
+42:38 Mein Son sol nicht mit euch hinabziehen / denn sein Bruder ist tod / vnd er ist allein vberblieben / Wenn jm ein vnfal auff dem wege begegnete / da jr auff reiset / würdet jr meine grawe Har mit hertzeleide in die Gruben bringen.

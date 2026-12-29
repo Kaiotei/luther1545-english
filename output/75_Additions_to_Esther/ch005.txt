@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 5
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 Artaxerxes the great king, from India as far as the land of the Moors, sends his greeting to the hundred and twenty-seven princes, together with the subjects.
+5:2 We find that there are many who misuse the grace of the princes, and become proud and evil from the honors that befall them, so that they not alone boast at the subjects, but also think to tread under their feet the lords themselves, by whom they have been exalted.
+NOTE: So a margrave at Meissen has said, A prince need not fear so greatly those who were far from him, as those who go after him at the foot; for those same would gladly tread on his head.
+5:3 And they do not alone act against natural fairness, through ingratitude, but are so blinded through haughtiness that they also think God, who looks on the pious, does not punish such unfaithfulness.
+5:4 They also deceive pious princes, so that they shed innocent blood, and might bring those who serve them so faithfully and honestly into all misfortune.
+5:5 Of which example one finds not alone in the old histories, but also still learns daily, how much such unfaithful counselors found misfortune.
+5:6 Now because it is due us to see to this, that peace remain in the kingdom henceforth,
+5:7 we must, according to the occasion of the matters, sometimes change the commandments, where we find it otherwise than we were reported, and not go too quickly.
+5:8 Now after Haman, the son of Hamadathi, out of Macedonia, and not of the blood of the Persians, also not of our kind goodness, but a guest with us, to whom we, as we are wont toward every nation, have shown all grace, and so exalted him that we named him our father, and he was honored by everyone as the nearest after the king, has become so proud that he has undertaken to bring us about our kingdom and life.
+5:9 For he has falsely and wickedly accused Mardocheus, who has rescued our life through his faithfulness and good deed, and our innocent spouse, queen Esther, together with her whole people, so that they should all be killed. And then, when those were away who guard us, he has thought to slay us also, and bring the kingdom of the Persians to the Macedonians.
+5:10 But we find that the Jews, whom the driven-out knave would have killed, are innocent, have good laws, and are children of the highest, greatest, and eternal God, who has given our forefathers and us this kingdom, and still upholds it.
+5:11 Therefore you shall not hold yourselves according to the letter that Haman has obtained,
+5:12 for for the sake of such a deed he, with all his family, has been hanged on the gallows before the gate at Susa. And so God has soon repaid him, as he has deserved it.
+5:13 But this commandment, which we now send you, you shall proclaim in all cities, so that the Jews may keep their laws freely.
+5:14 And where one would do them violence, on the thirteenth day of the twelfth month, which is called Adar, there you shall protect them, so that they may avenge themselves on those; for that same day the almighty God has made for joy to them, on which they, the elect people, were to have perished.
+5:15 Therefore you also shall, beside other feast-days, celebrate this day, in all joys, so that it go well with us, and with all who are faithful to the Persians, and be an example how unfaithfulness is punished.
+5:16 But whatever land or city will not keep this commandment, that shall be wiped out with sword and fire, so that neither human nor beast nor bird can dwell in it henceforth.

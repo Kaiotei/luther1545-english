@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 12
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 These also came to Dauid at Ziklag, when he was still shut up before Saul the son of Kis. And they were also among the heroes who helped in battle,
+NOTE: That is, hidden.
+12:2 and were skilled with the bow with both hands, at stones, arrows, and bow. Of the brothers of Saul who were of BenJamin:
+12:3 the foremost Ahieser and Joas, the children of Samaa the Gibeathiter; Jesiel and Pelet, the children of Asmaueth; Baracha and Jehu the Anthothite;
+12:4 Jesinaja the Gibeonite, mighty among thirty and over thirty; Jeremia, Jahesiel, Johanan, Josabad the Gederathite;
+12:5 Eleusai, Jerimoth, Bealja, Samarja, Saphatja the Harophite;
+12:6 Elkana, Jesija, Asareel, Joeser, Jasabeam, the Korahite;
+12:7 Joela and Sabadja, the children of Jeroham of Gedor.
+12:8 Of the Gadites there separated themselves to Dauid, into the stronghold in the wilderness, strong heroes and war-people, who carried shield and spear, and their faces like those of lions, and swift like the roes on the mountains:
+12:9 the first Eser, the second Obadja, the third Eliab,
+12:10 the fourth Masmanna, the fifth Jeremja,
+12:11 the sixth Athai, the seventh Eliel,
+12:12 the eighth Johanan, the ninth Elsabad,
+12:13 the tenth Jeremja, the eleventh Machbanai.
+12:14 These were of the children of Gad, heads in the army, the smallest over a hundred and the greatest over a thousand.
+12:15 These are the ones who went over the Jordan in the first month, when it was full at both banks, so that all the valleys were level, both toward morning and toward evening.
+12:16 But there also came of the children of BenJamin and Juda to the stronghold of Dauid.
+12:17 But Dauid went out to them, and answered and said to them: If you come in peace to me and to help me, then my heart shall be with you. But if you come with cunning, and to be against me, though there is no wrong in me, then let the God of our fathers look into it and punish it.
+12:18 But the Spirit clothed Amasai, the captain among thirty: Yours we are, Dauid, and with you we hold, you son of Jsai. Peace, peace be with you; peace be with your helpers, for your God helps you. Then Dauid received them and set them as heads over the war-people.
+12:19 And from Manasse there fell away to Dauid, when he came with the Philistines against Saul to battle, and did not help them; for the princes of the Philistines sent him away from them with counsel and said: If he fell away to his lord Saul, it might cost us our necks.
+12:20 Now when he went to Ziklag, there fell away to him from Manasse: Adna, Jobasad, Jediael, Michael, Josabad, Elihu, Zilthai, heads over thousands in Manasse.
+12:21 And they helped Dauid against the war-people; for they were all honest heroes and became captains over the army.
+12:22 Also some came to Dauid every day to help him, until it became a great army, like an army of God.
+XREF: 1. Reg. 29.
+12:23 And this is the number of the heads equipped for the army, who came to Dauid at Hebron to turn the kingdom of Saul to him, according to the word of the LORD.
+12:24 Of the children of Juda, who carried shield and spear, there were six thousand eight hundred equipped for the army.
+12:25 Of the children of Simeon, honest heroes for the army, seven thousand one hundred.
+12:26 Of the children of Leui, four thousand six hundred.
+12:27 And Joiada the prince among those of Aaron, with three thousand seven hundred.
+12:28 Zadok the boy, an honest hero, with his father's house, twenty-two chiefs.
+12:29 Of the children of BenJamin, Saul's brothers, three thousand; for until that time many of them still held to the house of Saul.
+12:30 Of the children of Ephraim, twenty thousand eight hundred, honest heroes and famous men in the house of their fathers.
+12:31 Of the half tribe of Manasse, eighteen thousand, who were named by name, that they should come and make Dauid king.
+12:32 Of the children of Jsaschar, who were understanding and counseled what Jsrael should do at each time, two hundred captains; and all their brothers followed their word.
+NOTE: Understanding in war.
+12:33 Of Sebulon, who went into the army to battle, equipped with all kinds of weapons for battle, fifty thousand, to set themselves in order with one accord.
+12:34 Of Naphthali, a thousand captains, and with them those who carried shield and spear, thirty-seven thousand.
+12:35 Of Dan, equipped for battle, twenty-eight thousand six hundred.
+12:36 Of Asser, who went into the army equipped for battle, forty thousand.
+12:37 From beyond the Jordan, of the Reubenites, Gadites, and half tribe of Manasse, with all kinds of weapons for battle, a hundred and twenty thousand.
+12:38 All these war-people, to order the host, came with the whole heart to Hebron, to make Dauid king over all Jsrael. Also all the rest of Jsrael was of one heart, that one should make Dauid king.
+12:39 And they were there with Dauid three days, ate and drank; for their brothers had prepared for them.
+12:40 Also those who were nearest around them, as far as Jsaschar, Sebulon, and Naphthali, brought bread on donkeys, camels, mules, and cattle to eat: meal, figs, raisins, wine, oil, cattle, sheep in multitude. For there was joy in Jsrael.

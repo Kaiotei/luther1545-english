@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 22
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 VND die zu Jerusalem machten zum Könige Ahasja / seinen jüngsten Son an seine stat / Denn die Kriegsleute / die aus den Arabern mit dem Heer kamen / hatten die ersten alle erwürget / Darumb ward könig Ahasja der son Joram des königes Juda.
+22:2 Zwey vnd vierzig jar alt war Ahasja da er König ward / vnd regierte ein jar zu Jerusalem / Seine mutter hies Athalja / die tochter Amri.
+NOTE: Ahasja 1. jar König in Juda.
+22:3 Vnd er wandelt auch in den wegen des hauses Ahab / denn seine mutter hielt jn dazu / das er Gottlos war.
+22:4 Darumb thet er das dem HERRN vbel gefiel / wie das haus Ahab / Denn sie waren seine Ratgeben nach seines Vaters tod / das sie jn verderbeten /
+22:5 vnd er wandelt nach jrem Rat. Vnd er zoch hin mit Joram dem son Ahab dem könige Jsrael in den streit gen Ramoth in Gilead / wider Hasael den könig zu Syria. Aber die Syrer schlugen Joram /
+XREF: 4. Reg. 8.
+22:6 das er vmbkeret sich heilen zu lassen zu Jesreel / denn er hatte wunden / die jm geschlagen waren zu Rama / da er streit mit Hasael dem könige zu Syria. Vnd Ahasja der son Joram / der könig Juda / zoch hin ab zu besehen Joram den son Ahab zu Jesreel / der kranck lag.
+NOTE: Hasael. Ahasja.
+22:7 Denn es war von Gott Ahasja der vnfal zugefügt / das er zu Joram keme / vnd also mit Joram auszöge wider Jehu den son Nimsi / welchen der HERR gesalbet hatte / auszurotten das haus Ahab.
+XREF: 4. Reg. 9.
+22:8 DA nu Jehu straffe vbet am hause Ahab / fand er etliche Obersten aus Juda / vnd die kinder der brüder Ahasja / die Ahasja dieneten / vnd erwürget sie.
+22:9 Vnd er suchte Ahasja / vnd gewan jn / da er sich versteckt hatte zu Samaria / Vnd er ward zu Jehu gebracht / der tödtet jn / Vnd man begrub jn / Denn sie sprachen / Er ist Josaphats son der nach dem HERRN trachtet von gantzem hertzen. Vnd es war niemand mehr aus dem hause Ahasja der König würde.
+22:10 DA aber Athalja / die mutter Ahasja sahe / das jr Son tod war / macht sie sich auff / vnd bracht vmb allen königlichen Samen im hause Juda.
+NOTE: Athalja.
+22:11 Aber Josabeath des Königs schwester nam Joas den son Ahasja / vnd stal jn vnter den kindern des Königs die getödtet worden / vnd thet jn mit seiner Ammen in eine Schlaffkamer. Also verbarg jn Josabeath / die tochter des königs Joram / des Priesters Joiada weib (denn sie war Ahasja schwester) fur Athalja / das er nicht getödtet ward.
+NOTE: Josabeath.
+22:12 Vnd er ward mit jnen im hause Gottes versteckt sechs jar / weil Athalja königin war im Lande.
+XREF: 4. Reg. 11.

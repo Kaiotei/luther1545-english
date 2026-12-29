@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 1 Corinthians (1 Korinther) 2
+# German short name: 1Kor
+# Folder: 46_1_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 VND ich lieben Brüder / da ich zu euch kam / kam ich nicht mit hohen worten oder hoher weisheit / euch zu verkündigen die göttliche predigt.
+2:2 Denn ich hielt mich nicht dafur / das ich etwas wüste vnter euch / On allein Jhesum Christum / den gecreutzigeten.
+2:3 Vnd ich war bey euch / mit schwacheit / vnd mit furcht / vnd mit grossem zittern /
+2:4 Vnd mein wort vnd meine predigt war nicht in vernünfftigen Reden menschlicher weisheit / Sondern in beweisung des Geists vnd der krafft /
+2:5 Auff das ewer glaube bestehe / nicht auff Menschen weisheit / sondern auff Gottes krafft.
+NOTE: Darumb können Menschenlere nicht ein grund des Gewissens oder Glaubens sein.
+XREF: Gal. 6.
+2:6 DA wir aber von reden / das ist dennoch weisheit / bey den Volkomen / Nicht eine weisheit dieser Welt / auch nicht der Obersten dieser welt / welche vergehen /
+2:7 Sondern wir reden von der heimlichen verborgenen weisheit Gottes / welche Gott verordnet hat vor der welt / zu vnser herrligkeit /
+NOTE: Denn es ligt vnter der torheit vnd dem Creutz verborgen / vnd scheinet nicht in ehren vnd reichthum.
+2:8 Welche keiner von den Obersten dieser welt erkand hat / Denn wo sie die erkand hetten / hetten sie den HErrn der Herrligkeit nicht gecreutziget.
+2:9 Sondern wie geschrieben stehet / Das kein Auge gesehen hat / vnd kein Ohre gehöret hat / vnd in keines Menschen hertz komen ist / das Gott bereitet hat / denen / die jn lieben.
+XREF: Jesa. 64.
+2:10 VNs aber hat es Gott offenbaret durch seinen Geist / Denn der Geist erforschet alle ding / auch die tieffe der Gottheit.
+2:11 Denn welcher Mensch weis / was im menschen ist / on der geist des menschen / der in jm ist? Also auch / niemand weis / was in Gott ist / on der geist Gottes.
+2:12 Wir aber haben nicht empfangen den Geist der welt / sondern den Geist aus Gott / das wir wissen können / was vns von Gott gegeben ist /
+2:13 Welchs wir auch reden / nicht mit worten / welche menschliche weisheit leren kan / Sondern mit worten / die der heilige Geist leret / vnd richten geistliche sachen geistlich.
+2:14 Der natürliche Mensch aber vernimpt nichts vom geist Gottes / Es ist jm eine torheit / vnd kan es nicht erkennen / Denn es mus geistlich gerichtet sein.
+NOTE: Der natürliche Mensch ist / wie er außer der gnaden ist / mit aller vernunfft / kunst / sinnen vnd vermü gen / auch auffs beste geschickt.
+2:15 Der Geistliche aber richtet alles / vnd wird von niemand gerichtet.
+NOTE: (Richter) Verstehet / fület / findet / ist gewis / etc. welchs die Vernunfft nicht vermag / weis auch nichts / was glaube oder Euangelium ist. Hie hat S. Paulus das Bapstum vnd alle Secten verdampt.
+2:16 Denn wer hat des HERRN sinn erkand? Oder wer wil jn vnterweisen? Wir aber haben Christus sinn.
+XREF: Jesa. 40.

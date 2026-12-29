@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Jonah (Jona) 3
+# German short name: Jon
+# Folder: 32_Jonah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 And it happened, the word of the LORD a second time to Jona, and said,
+3:2 Get up, go into the great city Nineue, and preach to her the preaching that I tell you.
+3:3 Then Jona got up and went to Nineue, as the LORD had said. But Nineue was a city of God, three days' journey large.
+3:4 And when Jona began to go in, one day's journey into the city, he preached and said, There are still forty days, then Nineue will go under.
+3:5 Then the people at Nineue believed in God, and had it preached that one should fast, and put on sacks, both great and small.
+XREF: Mat. 12; Luc. 11.
+3:6 And when that came before the king at Nineue, he stood up from his throne, and laid off his purple, and wrapped a sack about himself, and sat down in the ashes.
+3:7 And he had it cried out and said at Nineue, by command of the king and of his mighty ones, thus: Neither human nor beast, neither oxen nor sheep, shall taste anything, and one shall not pasture them, nor let them drink water.
+3:8 And they shall wrap sack about themselves, both humans and beast, and call to God mightily. And let each one turn from his evil way, and from the outrage of his hands.
+3:9 Who knows? God might turn and repent, and turn himself from his furious wrath, that we not perish.
+XREF: Joel. 2.
+3:10 But when God saw their works, that they turned from their evil way, the evil repented him, which he had said he would do to them, and he did it not.

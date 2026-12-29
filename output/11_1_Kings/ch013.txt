@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 13
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 And see, a man of God came from Juda, through the word of the LORD, to BethEl, and Jerobeam stood by the altar to burn incense.
+NOTE: A prophet prophesies against the altar at BethEl, etc.
+13:2 And he cried against the altar through the word of the LORD and said: Altar, altar, thus says the LORD: See, a son will be born to the house of Dauid, by name Josia; he will sacrifice on you the priests of the high place who burn incense on you, and will burn human bones on you.
+13:3 And he gave on that day a wonder and said: This is the wonder that the LORD has spoken such: See, the altar will split, and the ashes that are on it will be spilled.
+XREF: 4. Reg. 23.
+13:4 But when the king heard the word of the man of God, who cried against the altar at BethEl, he stretched out his hand by the altar and said: Seize him. And his hand withered, which he had stretched out against him, and he could not draw it back to himself.
+13:5 And the altar split, and the ashes were spilled from the altar, according to the wonder that the man of God had given through the word of the LORD.
+13:6 And the king answered and said to the man of God: Entreat the face of the LORD your God, and pray for me, that my hand may come back to me. Then the man of God entreated the face of the LORD. And the king's hand was brought back to him and became as it was before.
+13:7 And the king spoke with the man of God: Come home with me and refresh yourself; I will give you a gift.
+13:8 But the man of God said to the king: Even if you gave me half your house, I would still not come with you. For I will eat no bread nor drink water at this place.
+13:9 For so it has been commanded me through the word of the LORD, and said: You shall eat no bread and drink no water, and not come back by the way that you have gone.
+13:10 And he went away by another way, and did not come back by the way by which he had come to BethEl.
+13:11 But an old prophet dwelt at BethEl; to him came his son and recounted to him all the works that the man of God had done that day at BethEl, and the words that he had spoken to the king.
+13:12 And their father said to them: Where is the way that he has gone? And his sons showed him the way that the man of God had gone, who had come from Juda.
+13:13 But he said to his sons: Saddle the ass for me. And when they saddled the ass for him, he rode on it,
+13:14 and went after the man of God, and found him sitting under an oak. And he said to him: Are you the man of God who has come from Juda? He said: Yes.
+13:15 He said to him: Come home with me and eat bread.
+13:16 But he said: I cannot turn back with you and come with you; I will also not eat bread nor drink water with you at this place.
+13:17 For it has been spoken with me through the word of the LORD: You shall neither eat bread nor drink water there; you shall not go back by the way that you have gone.
+13:18 He said to him: I am also a prophet like you, and an angel has spoken with me through the word of the LORD and said: Lead him back home with you, that he may eat bread and drink water. But he lied to him,
+13:19 and led him back, so that he ate bread and drank water in his house.
+13:20 And when they sat at the table, the word of the LORD came to the prophet who had led him back,
+13:21 and he cried out to the man of God who had come from Juda, and said: Thus says the LORD: Because you have been disobedient to the mouth of the LORD, and have not kept the commandment that the LORD your God commanded you,
+13:22 and have turned back, have eaten bread and drunk water at the place of which he said to you: You shall neither eat bread nor drink water, your corpse shall not come into the grave of your fathers.
+13:23 And after he had eaten bread and drunk, one saddled the ass for the prophet whom he had led back.
+13:24 And when he went away, a lion found him on the way and killed him. And his corpse lay thrown in the way, and the ass stood beside him, and the lion stood beside the corpse.
+NOTE: A prophet who is disobedient to God's voice is killed by a lion.
+13:25 And when people passed by, they saw the corpse thrown in the way, and the lion standing by the corpse. And they came and told it in the city in which the old prophet dwelt.
+13:26 When the prophet who had led him back heard that, he said: It is the man of God who has been disobedient to the mouth of the LORD; therefore the LORD has given him to the lion, which has broken him and killed him, according to the word that the LORD said to him.
+13:27 And he said to his sons: Saddle the ass for me. And when they had saddled it,
+13:28 he went and found his corpse thrown in the way, and the ass and the lion standing beside the corpse. The lion had eaten nothing of the corpse, and had not broken the ass.
+13:29 Then the prophet lifted up the corpse of the man of God and laid it on the ass, and brought it back, and came into the city of the old prophet, that they might lament him and bury him.
+13:30 And he laid the corpse in his own grave, and they lamented him: Ah, brother!
+13:31 And when they had buried him, he said to his sons: When I die, then bury me in the grave in which the man of God is buried, and lay my bones beside his bones.
+13:32 For what he has cried through the word of the LORD against the altar at BethEl, and against all the houses of the high places that are in the cities of Samaria, will happen.
+13:33 But after this event Jerobeam did not turn from his evil way, but perverted himself and made priests of the high places from the lowest of the people. Whoever he had pleasure in, his hand he filled, and that one became priest of the high place.
+13:34 And this turned into sin for the house of Jerobeam, so that it was ruined and wiped out from the earth.

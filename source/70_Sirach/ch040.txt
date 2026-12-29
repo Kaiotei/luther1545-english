@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 40
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+40:1 ES ist ein elend jemerlich ding / vmb aller Menschen leben von Mutterleib an / bis sie in die Erden begraben werden / die vnser aller Mutter ist.
+40:2 Da ist jmer sorge / furcht / hoffnung / vnd zu letzt der Tod /
+NOTE: Gegen Gott vnd das zukünfftige Leben.
+40:3 So wol bey dem / der in hohen Ehren sitzt / als bey dem geringsten auff Erden.
+40:4 So wol bey dem / der Seiden vnd Kron tregt / als bey dem / der einen groben Kittel an hat. Da ist jmer zorn / eiuer / widerwertigkeit / vnfriede vnd Todes fahr / neid vnd zanck.
+NOTE: Gegen vnd vnter den Leuten / in diesem Leben.
+40:5 VNd wenn einer des nachts auff seinem Bette rugen vnd schlaffen sol / fallen jm mancherley Gedancken für.
+40:6 Wenn er gleich ein wenig ruget / so ists doch nichts / Denn er erschrickt im trawm / als sehe er die Feinde komen.
+40:7 Vnd wenn er auffwacht / vnd sihet das er sicher ist / so ist jm / als der aus der Schlacht entrunnen ist / vnd ist wunder fro / das die furcht nichts ists gewesen.
+40:8 Solchs widerferet allem Fleisch / beide Menschen vnd Vieh / Aber den Gottlosen siebenmal mehr.
+40:9 MOrd / blut / hadder / schwert / vnglück / hunger / verderben vnd plage /
+40:10 Solchs alles ist geordent wider die Gottlosen / Denn auch die Sindflut vmb jren willen komen muste.
+40:11 ALles was aus der Erden kompt / mus wider zu erden werden / Wie alle wasser wider ins Meer fliessen.
+40:12 ALle Geschencke vnd vnrecht Gut müssen vntergehen / Aber die Warheit bleibet ewiglich.
+40:13 DEr Gottlosen güter versiegen / wie ein Bach / Wie ein Donner verrausscht im Regen.
+40:14 SJe sind frölich / so lange sie Geschenck nemen / Aber zu letzt gehen sie doch zu boden.
+40:15 DJe Nachkomen der Gottlosen / werden keine Zweige kriegen / Vnd der Vngerechten wurtzel stehet auff einem blosen Felsen.
+40:16 Vnd wenn sie gleich seer feucht vnd am Wasser stünden / werden sie doch ausgerottet / ehe es reiff wird.
+40:17 WOlthun aber ist / wie ein gesegneter Garte / Vnd barmhertzigkeit bleibt ewiglich.
+40:18 WEr sich mit seiner Erbeit neeret / vnd lesst jm genügen / der hat ein fein rügig Leben / Das heisst einen Schatz vber alle schetze finden.
+40:19 KJnder zeugen vnd Stad bessern / machet ein ewig Gedechtnis / Aber ein ehrlichs Weib / mehr denn die alle beide.
+40:20 WEin vnd Seitenspiel erfrewen das hertz / Aber die Weisheit ist lieblicher / denn die beide.
+40:21 PFeiffen vnd Harffen lauten wol / Aber eine freundliche Rede / besser denn die beide.
+40:22 DEin Auge sihet gern / was lieblich vnd schön ist / Aber eine grüne Saat lieber denn die beide.
+40:23 EJn Freunde kompt zum andern in der not / Aber Man vnd Weib viel mehr.
+40:24 EJn Bruder hilfft dem andern in der not / Aber Barmhertzigkeit hilfft viel mehr.
+40:25 GOld vnd Silber erhalten einen Man / Aber viel mehr ein guter Rat.
+40:26 GEld vnd Gut / machet mut / Aber viel mehr die Furcht des HERRN.
+40:27 DEr furcht des HERRN mangelt nichts / Vnd sie bedarff keiner Hülffe.
+40:28 DJe furcht des HERRN / ist ein gesegneter Garte / Vnd nichts so schöne / als sie ist.
+40:29 MEin Kind gib dich nicht auffs betteln / Es ist besser sterben / denn betteln.
+NOTE: Das sind die Thellerlecker / Suchentrüncke / vnd Gerngeste / die faulen schelmen / die nichts thun wöllen etc.
+40:30 WEr sich auff eins andern Tisch verlesst / der gedenckt sich nicht mit Ehren zu neeren / Denn er mus sich versündigen / vmb frembder Speise willen.
+NOTE: Er mus heucheln / reden / loben / was sein Herr wil.
+40:31 Aber dauor hütet sich ein vernünfftiger / weiser Man.
+40:32 Betteley schmeckt wol dem vnuerschampten Maul / Aber er wird zu letzt ein böse Fieber dauon kriegen.

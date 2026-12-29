@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Lamentations (Klagelieder) 1
+# German short name: Kla
+# Folder: 25_Lamentations
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 WJe ligt die Stad so wüste: die vol Volcks war? Sie ist wie ein widwe / Die eine Fürstin vnter den Heiden / vnd ein Königin in den Lendern war / mus nu dienen.
+1:2 Sie weinet des nachts / das jr die Threnen vber die Backen lauffen / Es ist niemand vnter allen jren Freunden / der sie tröste / Alle jre Nehesten verachten sie / vnd sind jre Feinde worden.
+1:3 Juda ist gefangen im elend vnd schwerem dienst / Sie wonet vnter den Heiden / vnd findet keine ruge / Alle jre Verfolger halten sie vbel.
+1:4 Die strassen gen Sion ligen wüst / weil niemand auff kein Fest komet / Alle jre Thore stehen öde / Jre Priester seufftzen / Jre Jungfrawen sehen jemerlich vnd sie ist betrübt.
+1:5 Jre Widersacher schweben empor / Jren Feinden gehets wol / Denn der HERR hat sie vol jamers gemacht / Vmb jrer grossen sünde willen / Vnd sind jre Kinder gefangen fur dem Feinde hin gezogen.
+1:6 Es ist von der tochter Zion aller Schmuck dahin / Jre Fürsten sind / wie die Wider / die keine weide finden / vnd matt fur dem Treiber her gehen.
+1:7 Jerusalem denckt in dieser zeit / wie elend vnd verlassen sie ist / vnd wie viel Guts sie von alters her gehabt hat / weil alle jr Volck darnider ligt / vnter dem Feinde / vnd jr niemand hilfft / Jre Feinde sehen jre Lust an jr / vnd spotten jrer Sabbathen.
+1:8 Jerusalem hat sich versündigt / Darumb mus sie sein / wie ein vnrein Weib / Alle die sie ehreten / verschmehen sie jtzt / weil sie jre scham sehen / Sie aber seufftzet / vnd ist zu rück gekeret.
+1:9 Jr vnflat klebt an jrem saum / Sie hette nicht gemeinet / das jr zu letzt so gehen würde / Sie ist ja zu grewlich herunter gestossen / vnd hat dazu niemand / der sie tröstet / Ah HERR sihe an mein Elend / Denn der Feind pranget seer.
+1:10 Der Feind hat seine hand an alle jre Kleinod gelegt / Denn sie muste zusehen / das die Heiden in jr Heiligthum giengen / Dauon du geboten hast / Sie solten nicht in deine Gemeine komen.
+1:11 Alle jr Volck seufftzet vnd gehet nach brot / Sie geben jre Kleinot vmb speise / das sie die Seele laben / Ah HERR / sihe doch vnd schaw / wie schnöde ich worden bin.
+1:12 Euch sage ich / allen / die jr fur vber gehet / Schawet doch vnd sehet / Ob jrgend ein schmertzen sey / wie mein schmertzen / der mich troffen hat / Denn der HERR hat mich vol jamers gemacht / am tage seines grimmigen zorns.
+1:13 Er hat ein Fewr aus der Höhe in meine Beine gesand / vnd das selbige lassen walten / Er hat meinen füssen ein Netze gestellet / vnd mich zurück geprellet / Er hat mich zur Wüsten gemacht / das ich teglich trawren mus.
+1:14 Meine schwere Sünde sind durch seine straffe erwachet / vnd mit hauffen mir auff den Hals komen / das mir alle meine Krafft vergehet / Der HErr hat mich also zugericht / das ich nicht auffkomen kan.
+1:15 Der HErr hat zutretten alle meine Starcken / so ich hatte / Er hat vber mich ein Fest ausruffen lassen / meine junge Manschafft zuuerderben / Der HErr hat der Jungfrawen tochter Juda / eine Kelter tretten lassen.
+1:16 Darumb weine ich so / vnd meine beide Augen fliessen mit wasser / Das der Tröster / der meine Seele solt erquicken / ferne von mir ist / Meine Kinder sind dahin / Denn der Feind hat die vberhand kriegt.
+1:17 Zion streckt jre Hende aus / Vnd ist doch niemand / der sie tröste / Denn der HERR hat rings vmb Jacob her / seinen Feinden geboten / Das Jerusalem mus zwischen jnen sein / wie ein vnrein Weib.
+1:18 Der HERR ist gerecht / Denn ich bin seinem munde vngehorsam gewest / Höret alle Völcker / vnd schawet meinen schmertzen / Meine Jungfrawen vnd Jünglinge / sind ins Gefengnis gegangen.
+1:19 Jch rieff meine Freunde an / Aber sie haben mich betrogen / Meine Priester vnd Eltesten in der Stad / sind verschmachtet / Denn sie gehen nach Brot / damit sie jre Seelen laben.
+1:20 Ah HERR / sihe doch / wie bange ist mir / das mirs im Leibe dauon weh thut / Mein hertz wallet mir in meinem Leibe / denn ich bin hoch betrübt / Draussen hat mich das Schwert / vnd im Hause hat mich der Tod zur Widwe gemacht.
+1:21 Man hörets wol / das ich seufftze / Vnd habe doch keinen tröster / Alle meine Feinde hören mein Vnglück / vnd frewen sich / das machstu / So las doch den tag komen / den du ausrüffest / das jnen gehen sol / wie mir.
+1:22 Lasse alle jre bosheit fur dich komen / vnd richte sie zu / wie du mich vmb aller meiner missethat willen / zugericht hast / Denn meins seufftzens ist viel / vnd mein hertz ist betrübt.

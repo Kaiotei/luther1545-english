@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 2
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 WEnn eine Seele dem HERRN ein Speisopffer thun wil / So sol es von Semelmelh sein / vnd sol Ole drauff giessen / vnd Weyrauch drauff legen /
+2:2 vnd also bringen zu den Priestern Aarons sönen. Da sol der Priester seine hand vol nemen von demselben Semelmelh vnd Ole / sampt dem gantzen Weyrauch / vnd anzünden zum Gedechtnis auff dem Altar / Das ist ein Fewr zum süssen geruch dem HERRN.
+2:3 Das vbrige aber vom Speisopffer sol Aarons vnd seiner Söne sein / Das sol das Allerheiligst sein von den Fewrn des HERRN.
+2:4 WJl er aber sein Speisopffer thun vom gebacken im ofen / So neme er Kuchen von Semelmelh vngesewrt / mit Ole gemenget / vnd vngesewrte Fladen mit öle bestrichen.
+2:5 Jst aber dein Speisopffer etwas vom gebacken in der pfannen / So sols von vngesewrtem Semelmelh / mit öle gemenget sein /
+2:6 Vnd solts in stück zuteilen / vnd öle darauff giessen / so ists ein Speisopffer.
+2:7 Jst aber dein Speisopffer etwas auff dem rost geröstet / So soltu es von Semelmelh mit öle machen /
+2:8 Vnd solt das Speisopffer / das du von solcherley machen wilt dem HERRN / zu dem Priester bringen / der sols zu dem Altar bringen /
+2:9 vnd desselben Speisopffer Heben zum Gedechtnis / vnd anzünden auff dem Altar / Das ist ein Fewr zum süssen geruch dem HERRN.
+2:10 Das vbrige aber sol Aarons vnd seiner Söne sein / Das sol das Allerheiligst sein von den Fewrn des HERRN.
+2:11 ALle Speisopffer / die jr dem HERRN opffern wolt / solt jr on sawrteig machen / Denn kein sawrteig / noch Honig sol drunter dem HERRN zum Fewr angezündet werden.
+2:12 Aber zum Erstling solt jr sie dem HERRN bringen / Aber auff keinen Altar sollen sie komen zum süssen geruch.
+2:13 Alle deine Speisopffer soltu saltzen / vnd dein Speisopffer sol nimer on saltz des Bundes deines Gottes sein / Denn in alle deinem Opffer soltu saltz opffern.
+XREF: Marc. 9.
+2:14 WJltu aber ein Speisopffer dem HERRN thun von den ersten früchten / Soltu die Sangen am fewr gederret klein zustossen / vnd also das Speisopffer deiner ersten Früchte opffern /
+2:15 vnd solt Ole drauff thun / vnd Weyrauch draufflegen / so ists ein Speisopfer.
+2:16 Vnd der Priester sol von dem zustossen / vnd vom öle mit dem gantzen weyrauch / anzünden zum Gedechtnis / Das ist ein Fewr dem HERRN.

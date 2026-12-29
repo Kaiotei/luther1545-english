@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 21
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 This is the word which came from the LORD to Jeremia, when King Zedekia sent to him Pashur, the son of Malchia, and Zephanja the son of Maeseja the priest, and had him told,
+21:2 Inquire of the LORD for us, for NebucadNezar, the king of Babel, fights against us, that the LORD would indeed deal with us according to all his wonders, so that he would withdraw from us.
+NOTE: This king is called here and often hereafter NebucadRezar (who is otherwise NebucadNezar).
+21:3 Jeremia said to them, Say thus to Zedekia,
+21:4 thus says the LORD, the God of Jsrael, Behold, I will turn back the weapons that you have in your hands, with which you fight against the king of Babel and against the Chaldeans, who besiege you outside at the wall, and will gather them together in the midst of the city.
+21:5 And I will fight against you with outstretched hand, with strong arm, with great wrath, fury and mercilessness,
+21:6 and will strike the citizens of this city, both humans and beast, so that they shall die by a great pestilence.
+21:7 And afterward (says the LORD) I will give Zedekia the king of Juda, together with his servants and the people who remain in this city from the pestilence, sword and hunger, into the hands of NebucadNezar the king of Babel, and into the hands of their enemies, and into the hands of those who seek their life, so that he shall strike them with the edge of the sword in such a way that there shall be no sparing nor grace nor mercy.
+21:8 And say to this people, Thus says the LORD, Behold, I set before you the way to life and the way to death.
+21:9 Whoever stays in this city will have to die by sword, hunger and pestilence; but whoever goes out and gives himself up to the Chaldeans who besiege you shall remain alive, and shall keep his life as a booty.
+21:10 For I have set my face against this city for calamity and for no good, says the LORD. It shall be handed over to the king of Babel, that he may burn it with fire.
+21:11 And hear the word of the LORD concerning the house of the king of Juda.
+21:12 You house of Dauid, thus says the LORD, Hold judgment in the morning, and deliver the robbed out of the hand of the oppressor, lest my fury go out like a fire, and burn so that no one can quench it, because of your evil ways.
+21:13 Behold, says the LORD, I tell you who dwell in the valley, on the rock, and on the plain, and say, Who will fall upon us, or come into our stronghold?
+21:14 I will visit you (says the LORD) according to the fruit of your doings. I will kindle a fire in her forest; it shall consume everything round about.
+XREF: Jere. 38.

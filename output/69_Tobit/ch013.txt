@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 13
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 But Tobias opened his mouth, praised God, and said,
+13:2 LORD, you are a great strong God, and your kingdom lasts forever. You chasten, and comfort again. You can thrust into hell, and lead out again. No one can flee your hand.
+XREF: 1. Reg. 2.
+13:3 You children of Jsrael, praise the LORD, and praise him before the heathen. For therefore he has scattered you among the heathen, who do not know him, that you proclaim his wonders, and the heathen recognize that there is no almighty God than he alone.
+13:4 He has chastened us for the sake of our sins, and through his goodness he helps us again.
+13:5 See what he has done to us. With fear and trembling praise him in his works, and praise him who rules forever.
+13:6 And I also will praise him in this land in which we are captive; for he has shown his wonders over a sinful people.
+13:7 Therefore turn, you sinners, and do good before God, and believe that he shows you goodness.
+13:8 And I will now rejoice from the heart in God.
+13:9 Praise the LORD, you his elect. Hold days of joy, and praise him.
+13:10 Jerusalem, you city of God, God will chasten you for the sake of your works, but he will have mercy on you again.
+13:11 Praise the LORD for his gift, and praise the eternal God, that he build your huts again, and fetch all your captives back, so that you may rejoice forever.
+13:12 You will shine like a bright gleam, and at all ends on earth one will honor you.
+13:13 From far lands one will come to you, and bring gifts.
+13:14 In you they will worship the LORD, and you will be called the sanctuary. They will call on the great name of the LORD in you.
+13:15 Cursed will be all who despise you. Condemned will be all who blaspheme you. Blessed will be all who build you.
+13:16 But you will rejoice over your children; for they will all be blessed, and brought to the LORD.
+13:17 Well for those who love you, and who wish you that it go well with you.
+13:18 My soul, praise the LORD; for the LORD our God will redeem the city Jerusalem from all troubles.
+13:19 Well for me, if the remnant of my seed will see Jerusalem in its glory.
+13:20 The gates of Jerusalem will be built of sapphire and emerald, and of precious stones, round about all her walls.
+XREF: Apoc. 21.
+13:21 With white and clean marble all her lanes will be paved, and in all the streets one will sing Haleluia.
+13:22 Praised be God, who has heard them, and his kingdom remain forever over them. Amen.

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 42
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+42:1 Then all the captains of the army came forward, Johanan the son of Kareah, Jesanja the son of Hosaja, together with the whole people, both small and great,
+42:2 and said to the prophet Jeremia, Pray, let our petition prevail before you, and pray for us to the LORD your God for all this remnant (for alas, few of us have remained out of many, as you yourself see us with your eyes),
+42:3 that the LORD your God would show us where we should go and what we should do.
+42:4 And the prophet Jeremia said to them, Well, I will obey; and behold, I will pray to the LORD your God as you have said, and all that the LORD will answer you I will show you, and will keep nothing back from you.
+42:5 And they said to Jeremia, The LORD be a sure and true witness between us, if we will not do all that the LORD your God will command you concerning us.
+42:6 Whether it be good or evil, we will obey the voice of the LORD our God, to whom we send you, that it may go well with us when we obey the voice of the LORD our God.
+42:7 And after ten days the word of the LORD came to Jeremia.
+42:8 Then he called Johanan the son of Kareah and all the captains of the army who were with him, and all the people, both small and great,
+42:9 and said to them, Thus says the LORD, the God of Jsrael, to whom you sent me to bring your petition before him:
+42:10 If you will remain in this land, then I will build you and not break you down; I will plant you and not root you out; for I already repent of the evil that I have done to you.
+42:11 You shall not be afraid of the king of Babel, of whom you are afraid, says the LORD; you shall not be afraid of him, for I will be with you to help you and deliver you from his hand.
+42:12 I will show you mercy, and have mercy on you, and bring you back into your land.
+42:13 But if you say, We will not remain in this land, so that you surely do not obey the voice of the LORD your God,
+42:14 but say, No, we will go into the land of Egypt, where we shall see no war, nor hear the sound of the trumpet, and not have to suffer hunger for want of bread; there we will remain,
+42:15 now then, hear the word of the LORD, you remnant of Juda: Thus says the LORD Zebaoth, the God of Jsrael, If you set your face to go into the land of Egypt, to remain there,
+42:16 then the sword of which you are afraid shall strike you in the land of Egypt, and the hunger that you dread shall always be behind you in Egypt, and you shall die there.
+42:17 For whoever they may be who set their face to go into Egypt to remain there, they shall die by sword, hunger and pestilence, and none shall remain nor escape the evil that I will let come upon them.
+42:18 For thus says the LORD Zebaoth, the God of Jsrael, Just as my wrath and fury has gone over the inhabitants of Jerusalem, so shall it also go over you if you go into Egypt, so that you become a curse, a wonder, an oath and a shame, and shall see this place no more.
+42:19 The word of the LORD is for you, you remnant of Juda, that you do not go into Egypt. Therefore know that I testify to you today,
+42:20 otherwise you will forfeit your lives. For you sent me to the LORD your God, and said, Pray to the LORD our God for us, and all that the LORD our God will say, show it to us, then we will do accordingly.
+42:21 This I have made known to you today; but you will not obey the voice of the LORD your God, nor all that he has commanded me concerning you.
+42:22 So now you shall know that you must die by sword, hunger and pestilence in the place to which you think to go, to dwell there.

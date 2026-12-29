@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 5
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 And Mose called all Jsrael and said to them: Hear, Jsrael, the commandments and rights that I speak before your ears today, and learn them and keep them, that you do according to them.
+5:2 The LORD our God has made a covenant with us at Horeb,
+5:3 and has not made this covenant with our fathers, but with us, who are here today and all alive.
+5:4 He has spoken with us face to face out of the fire on the mountain.
+5:5 I stood at that same time between the LORD and you, to tell you the LORD's word; for you were afraid of the fire and did not go up onto the mountain. And he said:
+XREF: Exo. 19.
+5:6 I am the LORD your God, who has led you out of Egypt-land, out of the house of service.
+NOTE: Ten Commandments.
+5:7 You shall have no other gods beside me.
+5:8 You shall make yourself no image of any likeness, neither above in heaven, nor below on earth, nor in the water under the earth.
+5:9 You shall not worship them nor serve them. For I am the LORD your God, a zealous God, who visits the misdeed of the fathers on the children into the third and fourth generation, of those who hate me,
+5:10 and shows mercy to many thousands who love me and keep my commandments.
+XREF: Exo. 20.
+5:11 You shall not misuse the name of the LORD your God; for the LORD will not leave him unpunished who misuses his name.
+5:12 The Sabbath day you shall keep, that you sanctify it, as the LORD your God has commanded you.
+5:13 Six days you shall work and do all your works.
+5:14 But on the seventh day is the Sabbath of the LORD your God. On it you shall do no work, nor your son, nor your daughter, nor your servant, nor your maid, nor your ox, nor your donkey, nor all your livestock, nor the stranger who is within your gates, so that your servant and your maid may rest, just as you.
+5:15 For you shall remember that you also were a servant in Egypt-land, and the LORD your God led you out from there with a mighty hand and outstretched arm. Therefore the LORD your God has commanded you that you shall keep the Sabbath day.
+5:16 You shall honor your father and your mother, as the LORD your God has commanded you, so that you live long and that it go well with you in the land that the LORD your God will give you.
+XREF: Exod. 20.; Ephe. 6.
+5:17 You shall not kill.
+XREF: Matt. 5.
+5:18 You shall not commit adultery.
+5:19 You shall not steal.
+5:20 You shall speak no false witness against your neighbor.
+5:21 Do not let yourself lust for your neighbor's wife. You shall not covet your neighbor's house, field, servant, maid, ox, donkey, nor all that is his.
+5:22 These are the words that the LORD spoke to your whole congregation on the mountain, out of the fire and the cloud and the gloom, with a great voice; and he added nothing to them, and wrote them on two stone tablets and gave them to me.
+5:23 But when you heard the voice out of the darkness, and saw the mountain burning with fire, you stepped to me, all the chiefs among your tribes and your elders,
+5:24 and said: See, the LORD our God has let us see his glory and his majesty, and we have heard his voice out of the fire. Today we have seen that God speaks with humans and they remain alive.
+5:25 And now, why should we die, that this great fire consume us? If we hear the voice of the LORD our God any more, then we must die.
+5:26 For what is all flesh, that it may hear the voice of the living God speaking out of the fire, as we have, and remain alive?
+5:27 You step near and hear all that the LORD our God says, and tell it to us. All that the LORD our God will speak with you, that we will hear and do.
+XREF: Exo. 20.
+5:28 But when the LORD heard your words that you spoke with me, he said to me: I have heard the words of this people that they have spoken with you. All that they have spoken is good.
+5:29 Ah, that they had such a heart, to fear me and to keep all my commandments their life long, so that it went well with them and with their children forever!
+5:30 Go and tell them: Go home into your huts.
+5:31 But you shall stand here before me, that I speak with you all laws and commandments and rights that you shall teach them, that they do according to them in the land that I will give them to take.
+5:32 So now keep it, that you do as the LORD your God has commanded you, and turn aside neither to the right nor to the left,
+5:33 but walk in all the ways that the LORD your God has commanded you, so that you may live, and it go well with you, and you live long in the land that you will take.

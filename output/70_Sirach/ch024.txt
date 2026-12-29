@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 24
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 Wisdom praises herself, and among the people she boasts herself.
+24:2 She preaches in the congregation of God,
+24:3 and praises herself in his kingdom,
+24:4 and speaks thus: I am God's word,
+24:5 and hover over the whole earth like the clouds.
+24:6 My tent is in the height, and my seat in the clouds.
+24:7 I alone am everywhere, as far as the heaven is,
+24:8 and as deep as the abyss is.
+24:9 Everywhere in the sea, everywhere on earth,
+24:10 among all people, among all heathen,
+24:11 with all these I have sought a dwelling, that I might find a place somewhere.
+24:12 Then the Creator of all things commanded me, and he who created me appointed me a dwelling,
+24:13 and said, In Jacob you shall dwell, and Jsrael shall be your inheritance.
+24:14 Before the world, from the beginning, I am created, and will remain forever.
+24:15 And I have served before him in the hut, and afterward got a sure place at Zion. And he has set me in the holy city, that I should rule at Jerusalem.
+24:16 I have rooted in with an honored people, which is God's inheritance.
+24:17 I have grown high, like a cedar on Libano, and like a cypress on the mountain Hermon.
+24:18 I have grown up like a palm tree by the water, and like the rose-bushes that one raises at Hiericho,
+24:19 like a beautiful olive tree on the open field. I have grown up like maples.
+24:20 I gave a lovely smell from me, like cinnamon and costly spice, and like the best myrrh.
+NOTE: The best myrrh is the first sap, which flows of itself out of the myrrh-tree, and is called Stacte, drops. The other is called plain myrrh, which flows from the cut of the tree.
+24:21 like galbanum and onyx and myrrh, and like the incense in the temple.
+24:22 I spread out my branches like an oak, and my branches were beautiful and delightful.
+24:23 I gave a lovely smell from me, like the vine,
+24:24 and my blossom brought honorable and rich fruit.
+24:25 Come here to me, all who desire me,
+24:26 and satiate yourselves with my fruits.
+24:27 My preaching is sweeter than honey, and my gift sweeter than honeycomb.
+24:28 Whoever eats of me hungers always after me,
+24:29 and whoever drinks of me thirsts always after me.
+24:30 Whoever obeys me will not come to shame,
+24:31 and whoever follows me will remain innocent.
+24:32 All this is just the book of the covenant made with the highest God,
+24:33 namely the Law, which Moses commanded to the house of Jacob as a treasure.
+24:34 From that wisdom has flowed, like the water Phison when it is great,
+24:35 and like the water Tygris when it overflows in the spring.
+24:36 From that understanding has flowed, like the Euphrates when it is great, and like the Jordan in the harvest.
+24:37 Out of that same discipline has broken forth, like the light, and like the water Nilus in the autumn.
+24:38 He has never been who had learned it out, and will nevermore be who might fathom it.
+24:39 For its sense is richer than any sea, and its word deeper than any abyss.
+24:40 Many little brooks flow from me into the gardens, as one leads the water in.
+24:41 There I water my gardens,
+24:42 and give drink to my meadow.
+24:43 There my little brooks become great streams,
+24:44 and my streams become a great sea.
+24:45 For my teaching shines as far as the bright morning, and shines far.
+24:46 Also my teaching pours out prophecy, which must remain forever.
+24:47 There you see that I do not labor alone for myself, but for all who desire wisdom.

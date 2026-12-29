@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 18
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 And the word of the LORD came to me, and said,
+18:2 Why do you use this proverb among you in the land of Jsrael, and say, The fathers have eaten sour grapes, but the children's teeth have been set on edge from it?
+18:3 As truly as I live, says the Lord LORD, such a proverb shall no longer go about among you in Jsrael.
+18:4 For behold, all souls are mine; the father's soul is as much mine as the son's soul. The soul that sins, it shall die.
+XREF: Jere. 31.
+18:5 Now if someone is righteous, who does right and well;
+18:6 who does not eat on the mountains; who does not lift up his eyes to the idols of the house of Jsrael; and does not defile his neighbour's wife, and does not lie with the woman in her sickness;
+18:7 who harms no one; who gives back to the debtor his pledge; who takes nothing from anyone by force; who shares his bread with the hungry, and clothes the naked;
+18:8 who does not practise usury; who does not overcharge anyone; who turns his hand from wrong; who judges rightly between people;
+18:9 who walks in my statutes, and keeps my commandments, so that he earnestly does them: that is a righteous man; he shall have life, says the Lord LORD.
+18:10 But if he begets a son, and that one becomes a murderer who sheds blood, or does one of these things,
+18:11 and does none of the other things, but eats on the mountains, and defiles his neighbour's wife, harms
+18:12 the poor and miserable, takes something by force, does not give back the pledge, lifts up his eyes to the idols, by which he commits an abomination,
+18:13 gives on usury, overcharges: should he live? He shall not live; but because he has done all such abominations, he shall die the death; his blood shall be upon him.
+18:14 But if he begets a son who sees all such sins that his father does, and is afraid, and does not do likewise,
+18:15 does not eat on the mountains, does not lift up his eyes to the idols of the house of Jsrael, does not defile his neighbour's wife,
+18:16 harms no one, does not keep the pledge, takes nothing by force, shares his bread with the hungry, and clothes the naked,
+18:17 who turns his hand from wrong, takes no usury nor overcharge, but keeps my commandments and lives by my statutes: he shall not die because of his father's iniquity, but live.
+18:18 But his father, who practised violence and wrong, and did among his people what is no good, behold, that one shall die because of his iniquity.
+18:19 So you say, Why then shall a son not bear his father's iniquity? Because he has done right and well, and has kept and done all my statutes, he shall live.
+18:20 For the soul that sins, it shall die. The son shall not bear the iniquity of the father, and the father shall not bear the iniquity of the son; but the righteousness of the righteous shall be upon him, and the unrighteousness of the unrighteous shall be upon him.
+XREF: Deut. 24; 4. Reg. 14; 2. Par. 25.
+18:21 But if the godless turns from all his sins that he has done, and keeps all my statutes, and does right and well, then he shall live and not die.
+18:22 None of his transgressions that he has committed shall be remembered, but he shall live because of the righteousness that he does.
+18:23 Do you think that I have pleasure in the death of the godless (says the Lord LORD), and not much rather that he turn from his ways and live?
+18:24 And if the righteous turns from his righteousness, and does evil, and lives after all the abominations that a godless man does, should he live? Yes, none of his righteousness that he has done shall be remembered, but in his transgression and sins that he has done, he shall die.
+18:25 Yet you say, The LORD does not deal rightly. So hear now, you of the house of Jsrael: is it not so, that I am right, and you are wrong?
+18:26 For when the righteous turns from his righteousness and does evil, then he must die; but he must die because of his wickedness that he has done.
+18:27 Again, when the godless turns from his unrighteousness that he has done, and now does right and well, he will keep his soul alive.
+18:28 For because he sees, and turns from all his wickedness that he has done, he shall live and not die.
+18:29 Yet those of the house of Jsrael say, The LORD does not deal rightly. Should I be wrong? You of the house of Jsrael are wrong.
+18:30 Therefore I will judge you, you of the house of Jsrael, each one according to his ways, says the Lord LORD. Therefore turn from all your transgression, so that you need not fall because of the iniquity.
+18:31 Cast away from you all your transgressions with which you have transgressed, and make yourselves a new heart and a new spirit. For why will you die so, you house of Jsrael?
+18:32 For I have no pleasure in the death of the dying, says the Lord LORD; therefore turn, and you will live.

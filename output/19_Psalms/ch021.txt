@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 21
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 A Psalm of Dauid, to sing before.
+21:2 LORD, the King rejoices in your strength, and how greatly joyful he is over your help.
+21:3 You give him his heart's wish, and do not refuse what his mouth asks. Sela.
+21:4 For you pour good blessings over him; you set a golden crown on his head.
+21:5 He asks you for life; then you give him long life forever and ever.
+21:6 He has great honor in your help; you lay praise and adornment on him.
+21:7 For you set him as a blessing forever; you make him glad with the joy of your face.
+21:8 For the King hopes in the LORD, and through the goodness of the Highest he will remain firm.
+21:9 Your hand will find all your enemies; your right hand will find those who hate you.
+21:10 You will make them like a fiery oven when you look into it; the LORD will swallow them in his wrath; fire will eat them.
+21:11 Their fruit you will destroy from the earth's ground, and their seed from the children of men.
+21:12 For they thought to do you evil, and made plans that they could not carry out.
+21:13 For you will make them into a shoulder; with your bowstring you will aim at their face.
+NOTE: So that they must always carry and suffer misfortune.
+21:14 LORD, exalt yourself in your strength; then we will sing and praise your might.

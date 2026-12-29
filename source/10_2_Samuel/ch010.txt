@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 10
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 VND es begab sich darnach / das der König der kinder Ammon starb / vnd sein Son Hanon ward König an sein stat.
+10:2 Da sprach Dauid / Jch wil barmhertzigkeit thun an Hanon dem son Nahas wie sein Vater an mir barmhertzigkeit gethan hat. Vnd sandte hin vnd lies jn trösten durch seine Knechte vber seinen Vater. DA nu die knechte Dauids ins land der kinder Ammon kamen /
+XREF: 1. Par. 19.
+10:3 sprachen die Gewaltigen der kinder Ammon zu jrem Herrn Hanon / Meinstu das Dauid deinen Vater ehre fur deinen augen / das er Tröster zu dir gesand hat? Meinstu nicht / das er darumb hat seine Knechte zu dir gesand / das er die Stad erforsche vnd erkunde vnd vmbkere?
+10:4 DA nam Hanon die knechte Dauid vnd beschur jnen den Bart halb / vnd schneit jnen die Kleider halb ab bis an den gürtel / vnd lies sie gehen.
+10:5 Da das Dauid ward angesagt / sandte er jnen entgegen / Denn die Menner waren seer geschendet / Vnd der König lies jnen sagen / Bleibt zu Jeriho bis ewr Bart gewechset / so kompt denn wider.
+10:6 DA aber die kinder Ammon sahen / das sie fur Dauid stinckend waren worden / sandten sie hin / vnd dingeten die Syrer des hauses Rehob / vnd die Syrer zu Zoba / zwenzig tausent man Fusuolcks / vnd von dem könige Maacha tausent man / vnd von Jstob zwelff tausent man.
+10:7 Da das Dauid höret / sandte er Joab mit dem gantzen Heer der Kriegsleute.
+10:8 Vnd die kinder Ammon zogen aus / vnd rüsteten sich zum streit fur der thür des thors / Die Syrer aber von Zoba / von Rehob / von Jstob / vnd von Maacha waren allein im felde.
+10:9 DA Joab nu sahe / das der streit auff jn gestellet war / fornen vnd hinden / erwelet er aus aller jungen Manschafft in Jsrael / vnd rüstet sich wider die Syrer /
+10:10 Vnd das vbrige Volck thet er vnter die hand seines bruders Abisai / das er sich rüstet wider die kinder Ammon /
+10:11 vnd sprach / Werden mir die Syrer vberlegen sein / so kom mir zu hülffe / Werden aber die kinder Ammon dir vberlegen sein / so wil ich dir zu hülffe komen.
+10:12 Sey getrost / vnd las vns starck sein fur vnser Volck / vnd für die Stedte vnsers Gottes / Der HERR aber thu was jm gefellet.
+10:13 Vnd Joab macht sich erzu mit dem Volck das bey jm war / zu streitten wider die Syrer / Vnd sie flohen fur jm.
+NOTE: Syrer vnd Ammoniter geschlagen etc.
+10:14 Vnd da die kinder Ammon sahen / das die Syrer flohen / flohen sie auch fur Abisai / vnd zogen in die Stad. Also keret Joab vmb von den kindern Ammon / vnd kam gen Jerusalem.
+XREF: 1. Par. 19.
+10:15 VND da die Syrer sahen / das sie geschlagen waren fur Jsrael / kamen sie zu hauffe.
+10:16 Vnd HadadEser sandte hin vnd bracht er aus die Syrer jenseid des Wassers / vnd füret er ein jre macht / vnd Sobach der Feldheubtman HadadEser zoch fur jnen her.
+NOTE: HadadEser.
+10:17 Da das Dauid ward angesagt / samlet er zu hauff das gantze Jsrael / vnd zoch vber den Jordan vnd kam gen Helam. Vnd die Syrer rüsteten sich wider Dauid / mit jm zu streitten.
+10:18 Aber die Syrer flohen fur Jsrael / Vnd Dauid erwürget der Syrer sieben hundert Wagen vnd vierzig tausent Reuter / Dazu Sobach den Feldheubtman schlug er / das er da selbs starb.
+10:19 Da aber die Könige / die vnter HadadEser waren / sahen / das sie geschlagen waren fur Jsrael / machten sie Friede mit Jsrael / vnd wurden jnen vnterthan / Vnd die Syrer furchten sich den kindern Ammon mehr zu helffen.

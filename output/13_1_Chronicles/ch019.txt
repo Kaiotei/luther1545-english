@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 19
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 And after this Nahas the king of the children of Ammon died, and his son became king in his place.
+19:2 Then Dauid thought: I will do mercy to Hanon the son of Nahas, for his father did mercy to me. And he sent messengers to comfort him over his father. And when the servants of Dauid came into the land of the children of Ammon to Hanon to comfort him,
+XREF: 2. Reg. 10.
+19:3 the princes of the children of Ammon said to Hanon: Do you think that Dauid honors your father before your eyes, that he has sent comforters to you? Yes, his servants have come to you to search, and to turn over, and to spy out the land.
+NOTE: As one turns a thing and looks at it behind and in front, when one wants to search it out precisely.
+19:4 Then Hanon took the servants of Dauid and shaved them, and cut off their clothes halfway up to the loins, and let them go.
+19:5 And they went away and had it told to Dauid through men. But he sent to meet them (for the men were greatly disgraced), and the king said: Stay at Jeriho until your beard grows; then come back.
+19:6 But when the children of Ammon saw that they stank before Dauid, both Hanon and the children of Ammon sent a thousand hundredweight of silver to hire chariots and horsemen out of Mesopotamia, out of Maecha, and out of Zoba,
+19:7 and hired thirty-two thousand chariots, and the king of Maecha with his people. Those came and camped before Medba. And the children of Ammon also gathered out of their cities and came to the battle.
+19:8 When Dauid heard that, he sent Joab with the whole army of the heroes.
+19:9 But the children of Ammon had gone out and armed themselves for battle before the city gate; but the kings who had come held in the field by themselves.
+19:10 Now when Joab saw that there was battle against him in front and behind him, he chose out of all the young manhood in Jsrael and armed himself against the Syrians.
+19:11 But the rest of the people he put under the hand of Abisai his brother, that they might arm themselves against the children of Ammon,
+19:12 and said: If the Syrians become too strong for me, then come to my help; but if the children of Ammon become too strong for you, I will help you.
+19:13 Be of good courage, and let us act with good courage for our people and for the cities of our God; let the LORD do what pleases him.
+19:14 And Joab came up with the people who were with him, to fight against the Syrians; and they fled before him.
+19:15 But when the children of Ammon saw that the Syrians fled, they also fled before Abisai his brother, and went into the city. But Joab came to Jerusalem.
+19:16 But when the Syrians saw that they were struck before Jsrael, they sent messengers and brought out the Syrians beyond the water; and Sophach, the field-headman of HadadEser, went before them.
+19:17 When that was told to Dauid, he gathered all Jsrael together and went over the Jordan; and when he came upon them, he armed himself against them. And Dauid armed himself against the Syrians for battle, and they fought with him.
+19:18 But the Syrians fled before Jsrael, and Dauid slew of the Syrians seven thousand chariots and forty thousand men on foot; besides, he killed Sophach the field-headman.
+19:19 And when the servants of HadadEser saw that they were struck before Jsrael, they made peace with Dauid and his servants. And the Syrians would no longer help the children of Ammon.

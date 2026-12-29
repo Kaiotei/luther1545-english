@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 15
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 This is the burden over Moab. By night devastation comes over Ar in Moab; it is gone. By night devastation comes over Kir in Moab; it is gone.
+15:2 They go up to Baith and Dibon to the altars, to weep, and howl over Nebo and Medba in Moab. Every head is shorn, every beard is cut off.
+15:3 In their streets they go girded with sacks; on their roofs and streets they all howl and go down weeping.
+15:4 Hesbon and Eleale cry out so that one hears it at Jahza. Therefore the armed men in Moab wail, for it goes ill with their soul.
+XREF: Jere. 48; Ezech. 25; Zeph. 2.
+15:5 My heart cries out to Moab; her fugitives flee from the three-year-old cow as far as Zoar, for they go up toward Luhith and weep. And on the way toward Horonaim a cry of misery rises.
+NOTE: He calls Moab a three-year-old cow because it was a fine land, a rich people, as a young cow is fruitful and gives much milk.
+15:6 For the waters at Nimrim dry up, so that the hay withers and the grass wilts, and no green herb grows.
+15:7 For the goods that they have gathered and the people that they have armed are carried over the willow brook.
+15:8 A cry goes round in the borders of Moab; they howl as far as Eglaim, and howl at the well Elim.
+15:9 For the waters at Dimon are full of blood. Moreover I will let still more come over Dimon, both the lion over those who are preserved in Moab, and over the remnant in the land.
+NOTE: The lions of Moab he calls the great Hanses. He means: that both lords and subjects who so remain shall have still more misfortune.

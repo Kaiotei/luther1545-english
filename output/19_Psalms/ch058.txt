@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 58
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+58:1 A golden jewel of Dauid, to sing before, that he not perish.
+58:2 Are you then mute, that you will not speak what is right and judge what is fair, you children of men?
+58:3 Yes, willfully you do wrong in the land, and go straight through with your hands to outrage.
+58:4 The godless are perverse from their mother's womb on; the liars go astray from their mother's womb on.
+NOTE: That is, the breed is not good and does not leave off its breed.
+58:5 Their raging is just like the raging of a serpent, like a deaf adder that stops up its ear,
+58:6 so that it does not hear the voice of the sorcerer, of the charmer who can charm well.
+58:7 God, break their teeth in their mouth; smash, LORD, the jaw-teeth of the young lions.
+58:8 They will melt away like water that flows off; they aim with their arrows, but those break.
+58:9 They pass away as a snail wastes away; like the untimely birth of a woman, they do not see the sun.
+58:10 Before your thorns ripen on the thornbush, your wrath will tear them away so fresh.
+NOTE: That is, before they bring it halfway to where they wanted to have it, God's wrath will destroy them and help the righteous.
+58:11 The righteous will rejoice when he sees such vengeance, and will bathe his feet in the blood of the godless.
+NOTE: That is, the vengeance will become greater than anyone desires, so that where he desires a drop of blood and vengeance, there will be so much that he could bathe in it.
+58:12 So that people will say: The righteous will indeed have the benefit of it; there is indeed still a God who is judge on earth.

@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 11
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And all Jsrael gathered to Dauid at Hebron and said: See, we are your bone and your flesh.
+NOTE: Dauid anointed king over Jsrael.
+11:2 Also before, when Saul was king, you led Jsrael out and in. So the LORD your God has spoken to you: You shall pasture my people Jsrael, and you shall be prince over my people Jsrael.
+11:3 Also all the elders of Jsrael came to the king at Hebron. And Dauid made a covenant with them at Hebron before the LORD. And they anointed Dauid king over Jsrael, according to the word of the LORD through Samuel.
+XREF: 2. Reg. 5.; 1. Reg. 16.
+11:4 And Dauid went, and all Jsrael, to Jerusalem (that is Jebus); for the Jebusites dwelt in the land.
+11:5 And the citizens at Jebus said to Dauid: You shall not come in. But Dauid won the stronghold Zion; that is Dauid's city.
+11:6 And Dauid said: Whoever strikes the Jebusites first shall be a head and chief. Then Joab the son of Zeruja climbed it first and became captain.
+11:7 But Dauid dwelt in the stronghold; from that one calls it Dauid's city.
+NOTE: Dauid's city.
+11:8 And he built the city round about, from Millo on, all the way round. But Joab let the rest in the city live.
+11:9 And Dauid went on and increased, and the LORD Zebaoth was with him.
+XREF: 2. Reg. 5.
+11:10 These are the chiefs among the heroes of Dauid, who held honestly with him in his kingdom, with all Jsrael, that one should make him king, according to the word of the LORD over Jsrael.
+NOTE: The heroes of Dauid.
+11:11 And this is the number of the heroes of Dauid: Jasabeam the son of Hachmoni, the foremost among thirty. He lifted up his spear and struck three hundred at one time.
+NOTE: Jasabeam.
+NOTE: 2. Reg. 23. stands eight hundred. Whoever attacks a heap of eight hundred and strikes three hundred dead, and the five hundred to flight, he has struck all eight hundred. So where here stands (among thirty), above, 2. Reg. 23., the text has among three. For whoever is the foremost among the best three is also the foremost among all the thirty.
+XREF: 2. Reg. 23.
+11:12 After him was Eleasar the son of Dodo, the Ahohite, and he was among the three heroes.
+NOTE: Eleasar.
+11:13 He was with Dauid when they scorned, and the Philistines had gathered there for battle. And there was a piece of field full of barley, and the people fled before the Philistines.
+11:14 And they stepped into the middle of the piece and rescued it, and struck the Philistines. And the LORD gave a great salvation.
+11:15 And the three foremost out of the thirty went down to the rock, to Dauid, into the cave Adullam. But the camp of the Philistines lay in the valley Rephaim.
+11:16 But Dauid was in the stronghold, and the people of the Philistines were at that time at Bethlehem.
+11:17 And Dauid became desirous and said: Who will give me to drink of the water from the well at Bethlehem under the gate?
+11:18 Then the three broke into the camp of the Philistines and drew of the water from the well at Bethlehem under the gate, and carried it and brought it to Dauid. But he would not drink it, but poured it out to the LORD,
+NOTE: That is, he offered it to God as a drink offering.
+11:19 and said: Let God keep it far from me that I should do such a thing and drink the blood of these men in the peril of their life; for they have brought it here at the peril of their life. Therefore he would not drink it. That the three heroes did.
+11:20 Abisai the brother of Joab, he was the foremost among three. And he lifted up his spear and struck three hundred. And he was famous among three,
+11:21 and he the third, more glorious than the two, and was their chief; but he did not come up to the three.
+11:22 Benaia the son of Joiada, the son of Jshail, of great deeds, from Kabzeel. He struck two lions of the Moabites, and went down and struck a lion in the middle of the well in the snow-time.
+11:23 He also struck an Egyptian man who was five ells tall and had a spear in his hand like a weaver's beam. But he went down to him with a stick and took the spear out of his hand and slew him with his own spear.
+11:24 That Benaia the son of Joiada did, and became famous among three heroes,
+11:25 and was the most glorious among thirty; but he did not come up to the three. But Dauid made him his secret counsel.
+11:26 The warlike heroes are these: Asahel the brother of Joab. Elhanan the son of Dodo of Bethlehem.
+11:27 Samoth the Harorite. Helez the Pelonite.
+11:28 Jra the son of Ekes, the Thekoite. Abieser the Anthothite.
+11:29 Sibechai the Husathite. Jlai the Ahohite.
+11:30 Maherai the Netophatite. Heled the son of Baena, the Nethophatite.
+11:31 Jthai the son of Ribai of Gibea, of the children of BenJamin. Benaia the Pirgathonite.
+11:32 Hurai of the brooks of Gaas. Abiel the Arbathite.
+11:33 Asmaueth the Baherumite. Eliahba the Saalbonite.
+11:34 The children of Hasem the Gisoniter. Jonathan the son of Sage, the Hararite.
+11:35 Ahiam the son of Sachar, the Hararite. Eliphal the son of Vr.
+11:36 Hepher the Macherathite. Ahia the Pelonite.
+11:37 Hezro the Carmelite. Naerai the son of Asbai.
+11:38 Joel the brother of Nathan. Mibehar the son of Hagri.
+11:39 Zeleg the Ammonite. Naherai the Berothite, weapon-bearer of Joab the son of Zeruja.
+11:40 Jra the Jethrite. Gareb the Jethrite.
+11:41 Vria the Hittite. Sabad the son of Ahelai.
+11:42 Adina the son of Sisa, the Reubenite, a captain of the Reubenites, and thirty were under him.
+11:43 Hanan the son of Maecha. Josaphat the Mathonite.
+11:44 Vsia the Asthrathite. Sama and Jaiel, the sons of Hotham the Aroeriter.
+11:45 Jediael the son of Simri. Joha his brother, the Thizites.
+11:46 Eliel the Maheuite. Jeribai and Josawia, the sons of Elnaam. Jethma the Moabite.
+11:47 Eliel, Obed, Jaesiel of Mezobaia.

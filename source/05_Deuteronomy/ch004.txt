@@ -1,0 +1,76 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 4
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 VND nu höre Jsrael die Gebot vnd Rechte / die ich euch lere / das jr sie thun solt / Auff das jr lebet / vnd hinein komet / vnd das Land einnemet / das euch der HERR ewr veter Gott gibt.
+NOTE: Ermanung zu halten das Gesetz etc.
+4:2 Jr solt nichts dazu thun / das ich euch gebiete / Vnd solt auch nichts dauon thun / Auff das jr bewaren mügt die Gebot des HERRN ewrs Gottes / die ich euch gebiete.
+NOTE: Denn Menschen lere hindert Gottes Gebot / vnd füret von der warheit. Titum 1.
+4:3 Ewre augen haben gesehen / was der HERR gethan hat wider den BaalPeor / Denn alle die dem BaalPeor folgeten / hat der HERR dein Gott vertilget vnter euch.
+NOTE: Baal Peor.
+4:4 Aber jr / die jr dem HERRN ewrem Gott anhienget / lebet alle heuts tages.
+4:5 Sihe / ich hab euch geleret Gebot vnd Rechte / wie mir der HERR mein Gott geboten hat / das jr also thun solt im Lande / darein jr komen werdet / das jrs einnemet.
+XREF: Num. 25.
+4:6 SO behaltets nu vnd thuts / Denn das wird ewr weisheit vnd verstand sein bei allen Völckern / wenn sie hören werden alle diese Gebot / das sie müssen sagen / Ey / welch weise vnd verstendige Leute sind das / vnd ein herrlich Volck.
+4:7 Denn wo ist so ein herrlich Volck / zu dem Götter also nahe sich thun / als der HERR vnser Gott / so offt wir jn anruffen?
+4:8 Vnd wo ist so ein herrlich Volck / das so gerechte Sitten vnd Gebot habe / als alle dis Gesetz / das ich euch heuts tags fürlege?
+XREF: Titum. 1.; Psal. 147.
+4:9 HVt dich nu vnd beware deine Seele wol / das du nicht vergessest der Geschicht / die deine Augen gesehen haben / vnd das sie nicht aus deinem Hertzen komen alle dein lebenlang. Vnd solt deinen Kindern vnd Kindskindern kund thun
+4:10 den tag / da du fur dem HERRN deinem Gott stundest an dem berge Horeb / da der HERR zu mir sagt / Versamle mir das Volck / das sie meine wort hören / vnd lernen mich fürchten alle jr lebetag auff Erden / vnd leren jre Kinder.
+XREF: Exod. 19.
+4:11 VND jr trattet erzu / vnd stundet vnten an dem Berge / Der berg brandte aber bis mitten an den Himel / vnd war da finsternis / wolcken vnd tunckel.
+4:12 Vnd der HERR redet mit euch mitten aus dem Fewr / Die stim seiner wort höretet jr / Aber kein Gleichnis sahet jr ausser der stim.
+4:13 Vnd verkündigt euch seinen Bund / den er euch gebot zu thun / nemlich / die zehen wort / vnd schreib sie auff zwo steinern Tafeln.
+4:14 Vnd der HERR gebot mir zur selbigen zeit / das ich euch leren solt / Gebot vnd Rechte / das jr darnach thetet im Land darein jr ziehet / das jrs einnemet.
+XREF: Exod. 19.; Exo. 34.
+4:15 SO bewaret nu ewr Seelen wol / Denn jr habt kein Gleichnis gesehen des tages / da der HERR mit euch redet aus dem Fewr auff dem berge Horeb.
+NOTE: Bilder verboten zu machen so man anbeet etc.
+4:16 Auff das jr euch nicht verderbet / vnd macht euch jrgend ein Bilde / das gleich sey einem Man / oder Weib /
+4:17 oder Vieh auff erden / oder Vogel vnter dem Himel /
+4:18 oder Gewürm auff dem lande / oder fisch im wasser vnter der erden.
+4:19 Das du auch nicht deine augen auffhebest gen Himel / vnd sehest die Sonne vnd den Mond / vnd die Sterne / das gantze Heer des Himels / vnd fallest ab / vnd bettest sie an vnd dienest jnen / welche der HERR dein Gott verordent hat / allen Völckern vnter dem gantzen Himel.
+XREF: Exod. 20.
+4:20 EVch aber hat der HERR angenomen / vnd aus dem eisern Ofen / nemlich / aus Egypten gefüret / das jr sein Erbuolck solt sein / wie es ist an diesem tag.
+4:21 Vnd der HERR war so erzürnet vber mich / vmb ewrs thuns willen / Das er schwur / ich solt nicht vber den Jordan gehen / noch in das gute Land komen / das dir der HERR dein Gott zum Erbteil geben wird /
+4:22 Sondern ich mus in diesem Lande sterben / vnd werde nicht vber den Jordan gehen / Jr aber werdet hinüber gehen / vnd solch gut Land einnemen.
+XREF: Deut. 1.; Deut. 3.; Num. 20.; Deut. 34.
+4:23 SO hütet euch nu / das jr des Bunds des HERRN ewrs Gottes nicht vergesset / den er mit euch gemacht hat / vnd nicht Bilder machet einicher gleichnis / wie der HERR dein Gott geboten hat.
+4:24 Denn der HERR dein Gott ist ein verzehrend Fewr / vnd ein eiueriger Gott.
+XREF: Ebre. 12.
+4:25 WEnn jr nu Kinder zeuget vnd Kindskinder / vnd im Lande wonet / vnd verderbet euch / vnd machet euch Bilder einicherley gleichnis / das jr vbel thut fur dem HERRN ewrn Gott / vnd jr jn erzürnet.
+4:26 So ruffe ich heuts tages vber euch zu zeugen Himel vnd Erden / Das jr werdet bald vmbkomen von dem Lande / in welchs jr gehet vber den Jordan / das jrs einnemet / Jr werdet nicht lange drinnen bleiben / sondern werdet vertilget werden.
+4:27 Vnd der HERR wird euch zustrewen vnter die Völcker / vnd werdet ein geringe Pöbel vbrig sein vnter den Heiden / dahin euch der HERR treiben wird.
+4:28 Daselbs wirstu dienen den Göttern / die Menschen hende werck sind / holtz vnd stein / die weder sehen noch hören / noch essen / noch riechen.
+XREF: Leui. 26.; Deut. 28.
+4:29 WEnn du aber daselbs den HERRN deinen Gott suchen wirst / So wirstu jn finden / wo du jn wirst von gantzem Hertzen vnd von gantzer Seelen suchen.
+4:30 Wenn du geengstet sein wirst / vnd dich treffen werden alle diese ding in den letzten tagen / So wirstu dich bekeren zu dem HERRN deinem Gott / vnd seiner stimme gehorchen.
+4:31 Denn der HERR dein Gott ist ein barmhertziger Gott / Er wird dich nicht lassen noch verderben / wird auch nicht vergessen des Bundes den er deinen Vetern geschworen hat.
+4:32 DEnn frage nach den vorigen zeiten / die vor dir gewesen sind / von dem tage an / da Gott den Menschen auff erden geschaffen hat / von einem ende des Himels zum andern / Ob je ein solch gros ding geschehen / oder desgleichen je gehört sey /
+4:33 Das ein volck Gottes stimme gehört habe aus dem Fewr reden / wie du gehört hast / vnd dennoch lebest?
+4:34 Oder ob Gott versucht habe hinein zugehen / vnd jm ein Volck mitten aus einem Volck zu nemen / durch versuchung / durch zeichen / durch wunder / durch streit / vnd durch eine mechtige Hand vnd durch einen ausgereckten Arm / vnd durch seer schreckliche Thatten / wie das alles der HERR ewr Gott für euch gethan hat in Egypten fur deinen augen?
+NOTE: Das ist / vmb ewren willen.
+XREF: Exo. 19.
+4:35 DV hasts gesehen / Auff das du wissest / das der HERR allein Gott ist / vnd keiner mehr.
+4:36 Vom Himel hat er dich seine stimme hören lassen / das er dich züchtiget / Vnd auff erden hat er dir gezeiget sein grosses Fewr / vnd seine Wort hastu aus dem Fewr gehöret /
+4:37 Darumb / das er deine Veter geliebet vnd jren Samen nach jnen erwelet hat. Vnd hat dich ausgefürt mit seinem Angesicht / durch seine grosse krafft aus Egypten /
+NOTE: Faciebus suis scilicet nube et columna.
+4:38 Das er vertriebe fur dir her grosse Völcker / vnd stercker / denn du bist / Vnd dich hinein brechte / das er dir jr Land gebe zum Erbteil / wie es heuts tages stehet.
+XREF: Exo. 19.
+4:39 SO soltu nu heuts tags wissen vnd zu hertzen nemen / das der HERR ein Gott ist oben im Himel / vnd vnten auff Erden / vnd keiner mehr.
+4:40 Das du haltest seine Rechte vnd Gebot / die ich dir heute gebiete / So wird dirs vnd deinen Kindern nach dir wolgehen / das dein leben lange were in dem Lande / das dir der HERR dein Gott gibt ewiglich.
+4:41 DA sonderte Mose drey Stedte aus jenseid dem Jordan / gegen der Sonnen auffgang /
+NOTE: Drey Freystedte.
+4:42 Das daselbs hin flöhe / wer seinen Nehesten tod schlegt vnuersehens / vnd jm vorhin nicht feind gewesen ist / der sol in der Stedte eine fliehen / das er lebendig bleibe.
+4:43 Bezer in der wüsten im eben Lande vnter den Rubenitern / vnd Ramoth in Gilead vnter den Gadditern / vnd Golan in Basan vnter den Manassitern.
+XREF: Num. 35.; Deut. 19.; Josu. 20.
+4:44 DAS ist das Gesetz / das Mose den kindern Jsrael furlegete /
+4:45 Das ist das Zeugnis vnd Gebot vnd Rechte / die Mose den kindern Jsrael sagte / da sie aus Egypten gezogen waren /
+4:46 Jenseid dem Jordan im tal gegen dem hause Peor / Jm lande Sihon des königs der Amoriter der zu Hesbon sas / den Mose vnd die kinder Jsrael schlugen / da sie aus Egypten gezogen waren /
+4:47 vnd namen sein Land ein. Da zu das land Og des königs zu Basan / der zweier könige der Amoriter / die jenseid dem Jordan waren gegen der Sonnen auffgang /
+4:48 Von Aroer an / welche an dem vfer ligt des bachs bey Arnon / bis an den berg Sion / das ist der Hermon.
+4:49 Vnd alles blachfeld jenseid dem Jordan gegen dem Auffgang der sonnen / bis an das Meer im blachfeld vnten am berge Pisga.
+XREF: Num. 21.

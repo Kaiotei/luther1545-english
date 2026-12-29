@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 6
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 ES ist ein vnglück das ich sahe vnter der Sonnen / vnd ist gemein bey den Menschen.
+6:2 Einer dem Gott reichthum / güter vnd ehre gegeben hat / vnd mangelt jm keins / das sein hertz begert / Vnd Gott doch jm nicht macht gibt desselben zu geniessen / Sondern ein ander verzehret es / Das ist eitel vnd eine böse Plage.
+6:3 Wenn er gleich hundert Kinder zeugete / vnd hette so langes Leben / das er viel jar vberlebete / vnd seine Seele settiget sich des guts nicht / vnd bliebe on Grab / Von dem spreche ich / Das ein vnzeitige Geburt besser sey denn er.
+NOTE: Des man gern los ist / vnd sein Begrebnis nicht ehret.
+6:4 Denn in eitelkeit kompt er / vnd im finsternis feret er da hin / vnd sein name bleibt im finsternis bedeckt /
+6:5 Wird der Sonnen nicht fro / vnd weis kein Ruge weder hie noch da.
+6:6 Ob er auch zwey tausent Jar lebete / so hat er nimer keinen guten mut / Kompts nicht alles an einen Ort?
+6:7 EJm jglichen Menschen ist Erbeit auffgelegt / nach seiner masse / Aber das Hertz kan nicht dran bleiben.
+6:8 Denn was richt ein Weiser mehr aus weder ein Narr? Was vnterstehet sich der Arme / das er vnter den Lebendigen wil sein?
+NOTE: Sie sind beide Narren / der weise vnd der arme / Der weise wils mit seiner sorge ausrichten. So meinet der arme / O were ich in dem oder dem Stande / wie fein solt es zu gehen / Ja hinder sich.
+NOTE: Die wolleben vnd zeren.
+6:9 Es ist besser das gegenwertig Gut gebrauchen / Denn nach anderm gedencken / Das ist auch eitelkeit vnd jamer.
+6:10 WAs ists / wenn einer gleich hoch berhümbt ist / So weis man doch das er ein Mensch ist / Vnd kan nicht haddern mit dem das jm zu mechtig ist.
+6:11 Denn es ist des eitel dings zu viel / Was hat ein Mensch mehr dauon?
+6:12 DEnn wer weis / was dem Menschen nütz ist im Leben / so lange er lebet in seiner eitelkeit / welchs dahin feret / wie eine schatten? Oder wer wil dem Menschen sagen / was nach jm komen wird vnter der Sonnen?
+NOTE: Wie sein Thun geraten vnd ein ende nemen wird.

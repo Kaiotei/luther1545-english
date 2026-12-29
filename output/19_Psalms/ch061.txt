@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 61
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+61:1 A Psalm of Dauid, to sing before, on a stringed instrument.
+61:2 Hear, God, my crying, and attend to my prayer.
+61:3 Here below on earth I call to you when my heart is in anguish; would you lead me onto the high rock.
+61:4 For you are my confidence, a strong tower before my enemies.
+61:5 I will dwell in your hut forever, and trust under your wings. Sela.
+61:6 For you, God, hear my vows; you reward well those who fear your name.
+NOTE: That I praise you and call on you as a God, which we vow to God in the first commandment.
+61:7 You give a king long life, that his years last always, on and on,
+61:8 that he remains sitting always before God; show him goodness and faithfulness, which guard him.
+61:9 So I will sing praise to your name forever, that I pay my vows daily.

@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 11
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 A Psalm of Dauid, to sing before. I trust in the LORD; how then do you say to my soul: It shall fly like a bird to your mountains?
+11:2 For see, the godless bend the bow and lay their arrows on the strings, with which to shoot secretly at the pious.
+11:3 For they tear down the foundation; what should the righteous accomplish?
+NOTE: Should the fool restrain or teach us?
+11:4 The LORD is in his holy temple; the LORD's seat is in heaven; his eyes look on it; his eyelids test the children of men.
+11:5 The LORD tests the righteous; his soul hates the godless and those who gladly commit outrage.
+11:6 He will let lightning, fire, and brimstone rain over the godless, and will give them a storm as wages.
+11:7 The LORD is righteous and loves righteousness; therefore their faces look on what is right.
+NOTE: That is, of the pious.
+NOTE: They are not broken by persecution, but persevere by looking on what is just; therefore they experience that God is gracious and just.

@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 23
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 And after a long time, when the LORD had brought Jsrael to rest from all their enemies round about, and Josua was now old and well advanced in days,
+23:2 he called all Jsrael and their elders, heads, judges, and officers, and said to them: I am old and well advanced in days,
+23:3 and you have seen all that the LORD your God has done to all these peoples before you; for the LORD your God has himself fought for you.
+23:4 See, I have allotted to you by lot the remaining peoples, to each tribe its inheritance, from the Jordan on, and all the peoples that I have rooted out, and at the great sea toward the sunset.
+23:5 And the LORD your God will thrust them out before you and drive them away from you, that you take their land, as the LORD your God has spoken to you.
+XREF: Josu. 21.
+23:6 So now be of very good courage, that you keep and do all that stands written in the law-book of Mose, that you do not turn aside from it, neither to the right nor to the left,
+23:7 so that you do not come among these remaining peoples that are with you, and do not mention nor swear by the name of their gods, nor serve them nor worship them,
+23:8 but cling to the LORD your God, as you have done until this day.
+23:9 So the LORD will drive out before you great and mighty peoples, and no one has withstood you until this day.
+23:10 One of you will chase a thousand; for the LORD your God fights for you, as he has spoken to you.
+23:11 Therefore guard your souls most diligently, that you love the LORD your God.
+XREF: Exo. 23.; Lev. 26.; Deut. 28.
+23:12 But if you turn around and cling to these remaining peoples, and intermarry with them, so that you come among them and they among you,
+23:13 then know that the LORD your God will no longer drive out all these peoples before you, but they will become to you a snare and net, and a scourge in your sides, and a goad in your eyes, until he destroys you from the good land that the LORD your God has given you.
+23:14 See, today I am going the way of all the world. And you shall know with your whole heart and with your whole soul that not one word has failed of all the good that the LORD your God has spoken to you. It has all come, and none has remained behind.
+23:15 Just as now all the good has come that the LORD your God has spoken to you, so the LORD will also let all evil come over you, until he destroys you from this good land that the LORD your God has given you,
+23:16 if you transgress the covenant of the LORD your God that he has commanded you, and go and serve other gods and worship them, so that the wrath of the LORD grows fierce over you and soon destroys you from the good land that he has given you.

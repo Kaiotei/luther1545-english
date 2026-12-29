@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 113
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+113:1 Halelu ia. Praise, you servants of the LORD, praise the name of the LORD.
+113:2 Praised be the name of the LORD from now on to eternity.
+113:3 From the rising of the sun to its going down, let the name of the LORD be praised.
+113:4 The LORD is high above all heathen; his honor goes as far as the heavens are.
+113:5 Who is like the LORD our God, who has set himself so high,
+113:6 and looks on the lowly in heaven and on earth;
+113:7 who raises up the lowly out of the dust, and exalts the poor out of the dung,
+113:8 that he may set him beside the princes, beside the princes of his people;
+113:9 who makes the barren woman dwell in the house, so that she becomes a joyful mother of children. Halelu ia.

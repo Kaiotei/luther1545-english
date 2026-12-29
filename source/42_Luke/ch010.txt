@@ -1,0 +1,58 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 10
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 DArnach sondert der HErr ander siebentzig aus / vnd sandte sie / ja zween vnd zween / fur jm her / in alle Stedte vnd Ort / da er wolt hin komen.
+10:2 Vnd sprach zu jnen / Die Erndte ist gros / der Erbeiter aber ist wenig / Bittet den Herrn der erndten / das er Erbeiter aussende in seine erndte.
+10:3 Gehet hin / sihe / Jch sende euch / Als die Lemmer mitten vnter die Wolffe.
+10:4 Traget keinen Beutel / noch Tasschen / noch Schuch / vnd grüsset niemand auff der strassen.
+XREF: Matt. 9; Matt. 10; Mar. 6.
+10:5 WO jr in ein Haus kompt / da sprecht zu erst / Friede sey in diesem hause /
+10:6 Vnd so da selbst wird ein Kind des friedes sein / so wird ewer Friede auff jm berugen / Wo aber nicht / so wird sich ewer Friede wider zu euch wenden.
+10:7 Jn dem selbigen Hause aber bleibet / esset vnd trincket / was sie haben. Denn ein Erbeiter ist seines Lohns werd. Jr solt nicht von einem Hause zum andern gehen.
+XREF: 1. Tim. 5.
+10:8 VND wo jr in eine Stad kompt / vnd sie euch auffnemen / da esset was euch wird furgetragen /
+10:9 vnd heilet die Krancken / die da selbs sind / Vnd saget jnen / Das reich Gottes ist nahe zu euch komen.
+10:10 Wo jr aber in eine Stad komet /da sie euch nicht auffnemen / Da gehet heraus auff jre Gassen / vnd sprecht /
+10:11 Auch den staub / der sich an vns gehenget hat von ewer Stad / schlahen wir abe auff euch / Doch solt jr wissen / das euch das reich Gottes nahe gewesen ist.
+10:12 Jch sage euch / Es wird der Sodoma treglicher ergehen an jenem tage / denn solcher Stad.
+XREF: Matt. 10.
+10:13 WEh dir Chorazin / weh dir Bethsaida / Denn weren solche Thaten zu Tyro vnd Sidon geschehen / die bey euch geschehen sind / sie hetten vorzeiten im Sack vnd in der Asschen gesessen / vnd busse gethan.
+10:14 Doch es wird Tyro vnd Sidon treglicher ergehen am Gerichte / denn euch.
+10:15 Vnd du Capernaum / die du bis an den Himel erhaben bist / Du wirst in die Helle hinunter gestossen werden.
+10:16 Wer euch höret / der höret Mich / Vnd wer Euch verachtet / der veracht Mich / Wer aber Mich verachtet / der verachtet Den / der mich gesand hat.
+XREF: Matt. 11; Matt. 10.
+10:17 DJe Siebenzig aber kamen wider mit freuden / vnd sprachen / HErr / Es sind vns auch die Teufel vnterthan in deinem Namen.
+10:18 Er sprach aber zu jnen / Jch sahe wol den Satanas vom Himel fallen / als einen blitz.
+10:19 Sehet / Jch habe euch macht gegeben / zu tretten auff Schlangen vnd Scorpion / vnd vber alle gewalt des Feindes / vnd nichts wird euch beschedigen.
+10:20 Doch darin frewet euch nicht / das euch die Geister vnterthan sind / Frewet euch aber / das ewre namen im Himel geschrieben sind.
+10:21 ZV der stund frewet sich Jhesus im geist / vnd sprach / Jch preise dich Vater vnd HERR Himels vnd der Erden / Das du solchs verborgen hast den Weisen vnd Klugen / Vnd hast es offenbart den Vnmündigen. Ja Vater / also war es wolgefellig fur dir.
+10:22 Es ist mir alles vbergeben von meinem Vater. Vnd niemand weis wer der Son sey / denn nur der Vater / Noch wer der Vater sey / denn nur der Son / vnd welchem es der Son wil offenbaren.
+XREF: Matt. 11; Joh. 1.
+10:23 VND er wandte sich zu seinen Jüngern / vnd sprach in sonderheit / Selig sind die augen / die da sehen / das jr sehet.
+10:24 Denn ich sage euch / viel Propheten vnd Könige wolten sehen / das jr sehet / vnd habens nicht gesehen / vnd hören das jr höret / vnd habens nicht gehöret.
+XREF: Matt. 13.
+10:25 VND sihe / da stund ein Schrifftgelerter auff / versucht jn / vnd sprach / Meister / Was mus ich thun / das ich das ewige Leben ererbe?
+10:26 Er aber sprach zu jm / Wie stehet im Gesetz geschrieben? Wie liesestu?
+10:27 Er antwortet / vnd sprach / Du solt Gott deinen HERRN lieben / von gantzem hertzen / von gantzer seele / von allen krefften / vnd von gantzem gemüte / Vnd deinen Nehesten / als dich selbs.
+10:28 Er aber sprach zu jm / Du hast recht geantwortet / Thue das / so wirstu leben.
+XREF: Deut. 6.
+10:29 ER aber wolt sich selbs rechtfertigen / vnd sprach zu Jhesu / Wer ist denn mein Nehester?
+10:30 Da antwortet Jhesus / vnd sprach / Es war ein Mensch / der gieng von Jerusalem hin ab gen Jericho / vnd fiel vnter die Mörder / Die zogen jn aus / vnd schlugen jn / vnd giengen dauon / vnd liessen jn halb tod liegen.
+10:31 Es begab sich aber on gefehr / das ein Priester dieselbige strasse hin ab zoch / vnd da er jn sahe / gieng er fur vber.
+10:32 Desselbigen gleichen auch ein Leuit / da er kam bey die Stet / vnd sahe jn / gieng er fur vber.
+10:33 EJn Samariter aber reiset / vnd kam da hin / vnd da er jn sahe / jamerte jn sein /
+10:34 gieng zu jm / verband jm seine Wunden / vnd gos drein Ole vnd Wein / vnd hub jn auff sein Thier vnd füret jn in die Herberge / vnd pfleget sein.
+10:35 Des andern tages reiset er / vnd zoch eraus zween Grosschen / vnd gab sie dem Wirte / vnd sprach zu jm / Pflege sein / Vnd so du was mehr wirst darthun / wil ich dirs bezalen / wenn ich widerkome.
+10:36 Welcher dünckt dich / der vnter diesen dreien der Nehest sey gewesen / dem / der vnter die Mörder gefallen war?
+NOTE: Der Nehest ist nicht allein der wol thut / sondern auch der wolthat bedarff / Denn wir sind alle vnternander Nehesten.
+10:37 Er sprach / Der die barmhertzigkeit an jm that. Da sprach Jhesus zu jm / So gehe hin / vnd thu des gleichen.
+10:38 ES begab sich aber / da sie wandelten / gieng er in einen Marckt / da war ein Weib / mit namen Martha / die nam jn auff in jr Haus /
+10:39 Vnd sie hatte eine Schwester / die hies Maria / die satzte sich zu Jhesus füssen / vnd höret seiner Rede zu.
+10:40 Martha aber machet jr viel zu schaffen jm zu dienen / Vnd sie trat hin zu / vnd sprach / HErr / fragestu nicht darnach / das mich meine Schwester lesst alleine dienen? Sage jr doch / das sie es auch angreiffe.
+10:41 Jhesus aber antwortet / vnd sprach zu jr / Martha / Martha / du hast viel sorge vnd mühe.
+10:42 Eines aber ist not. Maria hat das gute Teil erwelet / das sol nicht von ir genomen werden.

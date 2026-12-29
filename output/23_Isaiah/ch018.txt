@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 18
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 Woe to the land that travels under sails in the shadow, this side of the waters of Moor-land,
+NOTE: The land lies between Egypt and the Red Sea, whom one calls Troglodytes, Egyptians, Arabs, Ismaelites. A wild, savage, robbing people, who also boast that they are to feed themselves by robbery and outrage.
+18:2 that sends embassies on the sea, and travels in reed ships on the waters. Go, you swift messengers, to the people that is torn apart and plundered, to the people that is more dreadful than any other, to the people that is measured out here and there and trampled, whose land the water streams take over.
+18:3 All you who dwell on earth and who sit in the land will see how the banner will be raised on the mountains, and hear how the trumpets will be blown.
+18:4 For thus the LORD says to me: I will hold still and watch in my seat, like a heat that dries up the rain, and like a mildew in the heat of the harvest.
+18:5 For before the harvest the growth will diminish, and the unripe fruit wither in the blossom, so that one must cut off the stalks with sickles, and take away and hew off the vines,
+18:6 so that one must let it all lie together for the birds on the mountains and for the animals in the land, so that in summer the birds nest in it, and in winter every kind of animal in the land lies in it.
+18:7 At that time the torn and plundered people, that is more dreadful than any other, that is measured out here and there and trampled, whose land the water streams take over, will bring gifts to the LORD Zebaoth, to the place where the name of the LORD Zebaoth is, to mount Zion.

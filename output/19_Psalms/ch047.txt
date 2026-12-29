@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 47
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+47:1 A Psalm, to sing before, of the children of Korah.
+47:2 Clap with hands, all peoples, and shout to God with joyful sound.
+47:3 For the LORD, the Most High, is terrible, a great King over the whole earth.
+47:4 He will force the peoples under us, and the people under our feet.
+47:5 He chooses us for an inheritance, the glory of Jacob, whom he loves. Sela.
+47:6 God goes up with shouting, and the LORD with the clear trumpet.
+47:7 Sing praise, sing praise to God; sing praise, sing praise to our King.
+47:8 For God is King over the whole earth; sing praise to him wisely.
+NOTE: That in preaching one handle the Word with diligence and stay with it, not cry and chatter along, like the wild, coarse screamers and spitters and brazen preachers who say whatever seems right to them.
+47:9 God is King over the heathen; God sits on his holy throne.
+47:10 The princes among the peoples are gathered to a people of the God of Abraham; for God is greatly exalted among the shields on earth.
+NOTE: Princes too must be Christians, who are here called shields on earth.

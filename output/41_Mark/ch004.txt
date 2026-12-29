@@ -1,0 +1,55 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 4
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 And he began again to teach at the sea. And much people gathered to him, so that he had to step into a ship, and sit on the water. And all the people stood on the land at the sea.
+4:2 And he preached to them long through parables. And in his preaching he said to them,
+4:3 Hear. See, a sower went out to sow.
+4:4 And it happened, while he sowed, some fell on the way. Then the birds under the heaven came and ate it up.
+4:5 Some fell on the stony place, where it did not have much earth, and it came up soon, because it did not have deep earth.
+4:6 When the sun now came up, it withered, and because it had no root, it dried up.
+4:7 And some fell among the thorns, and the thorns grew up, and choked it, and it brought no fruit.
+4:8 And some fell on a good land, and brought fruit that increased and grew. And some bore thirtyfold, and some sixtyfold, and some a hundredfold.
+4:9 And he said to them, Whoever has ears to hear, let him hear.
+XREF: Mat. 13; Luc. 8.
+4:10 And when he was alone, those who were around him, together with the twelve, asked him about these parables.
+4:11 And he said to them, To you it is given to know the secret of the kingdom of God. But to those outside, it all happens through parables,
+4:12 so that they see it with seeing eyes, and yet do not recognize it, and hear it with hearing ears, and yet do not understand, so that they not at some time turn, and their sins be forgiven them.
+4:13 And he said to them, Do you not understand this parable? How then will you understand all the others?
+XREF: Mat. 13; Jesa. 6.
+4:14 The sower sows the Word.
+4:15 But these are the ones on the way: where the Word is sown, and they have heard it, then at once Satan comes, and takes away the Word that was sown in their heart.
+4:16 So also, these are the ones sown on the stony place: when they have heard the Word, they soon receive it with joy,
+4:17 and have no root in them, but are weather-turning. When trouble or persecution rises for the Word's sake, they are soon offended.
+4:18 And these are the ones sown among the thorns, who hear the word,
+4:19 and the care of this world, and the deceitful riches, and many other lusts, go in, and choke the word, and it remains without fruit.
+4:20 And these are the ones sown on a good land, who hear the word, and receive it, and bring fruit, one thirtyfold, and one sixtyfold, and one a hundredfold.
+4:21 And he said to them, Does one also light a light, that one set it under a measure, or under a table? By no means, but that one set it on a lamp-stand.
+4:22 For there is nothing hidden that will not become manifest, and nothing secret that will not come forth.
+4:23 Whoever has ears to hear, let him hear.
+4:24 And he said to them, See to it what you hear. With whatever measure you measure, one will measure back to you, and one will yet add to you who hear this.
+4:25 For whoever has, to him it will be given. And whoever does not have, from him one will take even what he has.
+XREF: Mat. 5; Luc. 8; Luc. 11; Mat. 10; Luc. 8; Mat. 7; Mat. 13; Mat. 25; Luc. 6; Luc. 8; Luc. 19.
+4:26 And he said, The kingdom of God is thus, as when a human throws seed on the land,
+4:27 and sleeps, and stands up, night and day, and the seed comes up and grows, so that he does not know it.
+4:28 For the earth brings of itself first the grass, after that the ears, after that the full wheat in the ears.
+4:29 But when it has brought the fruit, he soon sends the sickles, for the harvest is there.
+XREF: Mat. 13; Luc. 8.
+4:30 And he said, To whom shall we compare the kingdom of God? And through what parable shall we picture it?
+4:31 Like a mustard-seed: when it is sown on the land, it is the smallest among all seed on earth.
+4:32 And when it is sown, it increases, and becomes greater than all the cabbage-herbs, and gains great branches, so that the birds under the heaven can live under its shadow.
+4:33 And through many such parables he told them the word, according as they could hear it,
+4:34 and without a parable he spoke nothing to them. But in particular he laid it all out to his disciples.
+XREF: Mat. 13; Luc. 8.
+4:35 And on that same day, in the evening, he said to them, Let us cross over.
+4:36 And they let the people go, and took him as he was in the ship, and there were more ships with him.
+4:37 And a great whirl of wind rose, and threw the waves into the ship, so that the ship became full.
+4:38 And he was at the back of the ship, and slept on a cushion. And they woke him, and said to him, Master, do you ask nothing about it, that we perish?
+4:39 And he stood up, and threatened the wind, and said to the sea, Be silent and be mute. And the wind lay down, and there was a great stillness.
+4:40 And he said to them, Why are you so fearful? How is it that you have no faith?
+4:41 And they feared greatly, and said among themselves, Who is this? For wind and sea are obedient to him.
+XREF: Mat. 8; Luc. 8.

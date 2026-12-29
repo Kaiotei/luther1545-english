@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 17
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 My breath is weak, and my days are cut short; the grave is there.
+17:2 No one has been deceived by me, nor must my eye therefore remain in grief.
+17:3 Even if you wanted a surety for me, who will pledge for me?
+17:4 You have hidden understanding from their hearts; therefore you will not exalt them.
+17:5 He indeed boasts to his friends of the booty; but his children's eyes will languish.
+17:6 He has set me as a byword among the people, and I must be a wonder among them.
+17:7 My form has become dark from mourning, and all my limbs are like a shadow.
+17:8 At this the righteous will look ill, and the innocent will set themselves against the hypocrites.
+17:9 The righteous will keep his way, and the one of clean hands will remain strong.
+17:10 Well then, turn here all of you and come; I will still find no wise one among you.
+17:11 My days have passed away; my schemes are torn apart, which possessed my heart,
+17:12 and have made day out of night, and night out of day.
+17:13 Even if I wait long, yet hell is my house, and in darkness my bed is made.
+17:14 Corruption I call my father, and the worms my mother and my sister.
+17:15 What shall I wait for? And who regards my hoping?
+17:16 Down into hell it will go, and will lie with me in the dust.

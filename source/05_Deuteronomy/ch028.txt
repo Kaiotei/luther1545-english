@@ -1,0 +1,83 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 28
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 VND wenn du der stim des HERRN deines Gottes gehorchen wirst / das du haltest vnd thust alle seine Gebot / die ich dir heute gebiete / So wird dich der HERR dein Gott das höhest machen vber alle Völcker auff Erden.
+28:2 Vnd werden vber dich komen alle diese Segen / vnd werden dich treffen / Darumb das du der stim des HERRN deines Gottes bist gehorsam gewest.
+28:3 Gesegnet wirstu sein in der Stad / gesegnet auff dem Acker.
+28:4 Gesegnet wird sein die Frucht deines Leibs / die frucht deines Lands / vnd die frucht deins Viehs / vnd die früchte deiner ochsen / vnd die früchte deiner schaf.
+28:5 Gesegenet wird sein dein Korb vnd dein vbriges.
+NOTE: Das ist / alles was du gegenwertiglich brauchest / vnd was du beseit legest zubehalten.
+28:6 Gesegenet wirstu sein / wenn du eingehest / gesegenet / wenn du ausgehest.
+28:7 VND der HERR wird deine Feinde / die sich wider dich aufflehnen / fur dir schlahen / Durch einen weg sollen sie ausziehen wider dich / vnd durch sieben wege fur dir fliehen.
+28:8 Der HERR wird gebieten dem Segen / das er mit dir sey in deinem Keller vnd in allem das du furnimpst / vnd wird dich segenen / in dem Land das dir der HERR dein Gott gegeben hat.
+28:9 DEr HERR wird dich jm zum heiligen Volck auffrichten / wie er dir geschworen hat / darumb das du die Gebot des HERRN deines Gottes heltest / vnd wandelst in seinen wegen.
+28:10 Das alle Völcker auff Erden werden sehen / das du nach dem Namen des HERRN genennet bist / vnd werden sich fur dir fürchten.
+28:11 Vnd der HERR wird machen / das du vberflus an Güttern haben wirst / an der Frucht deines Leibs / an der frucht deines Viehs / vnd an der frucht deines Ackers / auff dem Land / das der HERR deinen Vetern geschworen hat dir zu geben.
+28:12 VND der HERR wird dir seinen guten Schatz auffthun / den Himel / das er deinem Land Regen gebe zu seiner zeit / vnd das er segene alle werck deiner hende. Vnd du wirst vielen Völckern leihen / Du aber wirst von niemand borgen.
+28:13 Vnd der HERR wird dich zum Heubt machen / vnd nicht zum Schwantz / vnd wirst oben schweben / vnd nicht vnten ligen / Darumb / das du gehorsam bist den Geboten des HERRN deines Gottes / die ich dir heute gebiete zuhalten vnd zu thun.
+28:14 Vnd das du nicht weichest / von jrgent einem wort das ich euch heute gebiete / weder zur rechten noch zur lincken / damit du andern Göttern nachwandeltest jnen zu dienen.
+28:15 Wenn du aber nicht gehorchen wirst der stim des HERRN deines Gottes / das du haltest vnd thust alle seine Gebot vnd Rechte / die ich dir heute gebiete / So werden alle diese Flüche vber dich komen vnd dich treffen.
+28:16 Verflucht wirstu sein in der Stad / verflucht auff dem Acker.
+28:17 Verflucht wird sein dein Korb vnd dein vbrigs.
+28:18 Verflucht wird sein die Frucht deines Leibs / die frucht deines Lands / die frucht deiner ochsen / vnd die frucht deiner schaf.
+28:19 Verflucht wirstu sein / wenn du eingehest / verflucht / wenn du ausgehest.
+XREF: Leui. 26.
+28:20 DEr HERR wird vnter dich senden vnfal / vnrat vnd vnglück in allem das du fur die hand nimpst / das du thust / Bis du vertilget werdest / vnd bald vntergehest / vmb deines bösen wesens willen / das du mich verlassen hast.
+28:21 Der HERR wird dir die Sterbedrüse anhengen / bis das er dich vertilge / in dem Lande da hin du komest dasselbe einzunemen.
+28:22 Der HERR wird dich schlahen mit Schwulst / Fiber / Hitze / Brunst / Durre / gifftiger Lufft / vnd Geelsucht / vnd wird dich verfolgen / bis er dich vmbbringe.
+28:23 DEin Himel der vber deinem heubt ist / wird ehrnen sein / vnd die Erden vnter dir eisern.
+28:24 Der HERR wird deinem Lande / staub vnd asschen fur Regen geben vom Himel auff dich / bis du vertilget werdest.
+28:25 Der HERR wird dich fur deinen Feinden schlahen / Durch einen weg wirstu zu jnen ausziehen / vnd durch sieben wege wirstu fur jnen fliehen / vnd wirst zustrewet werden vnter alle Reich auff Erden.
+28:26 Dein Leichnam wird ein speise sein allem Geuögel des Himels / vnd allem Thier auff Erden / vnd niemand wird sein der sie scheucht.
+28:27 DEr HERR wird dich schlahen mit Drüsen Egypti / mit Feigwartzen / mit Grind vnd Kretz / das du nicht kanst heil werden.
+28:28 Der HERR wird dich schlahen mit Wahnsin / Blindheit vnd Rasen des hertzen /
+28:29 vnd wirst tappen im Mittag / wie ein Blinder tappet im tunckeln / vnd wirst auff deinem wege kein glück haben. VND wirst gewalt vnd vnrecht leiden müssen dein leben lang / vnd niemand wird dir helffen.
+XREF: Exod. 9.; Rom. 1.
+28:30 Ein Weib wirstu dir vertrawen lassen / Aber ein ander wird bey jr schlaffen. Ein Haus wirstu bawen / Aber du wirst nicht drinnen wonen. Einen Weinberg wirstu pflantzen / Aber du wirst jn nicht gemein machen.
+28:31 Dein ochse wird fur deinen augen geschlachtet werden / Aber du wirst nicht dauon essen. Dein esel wird fur deinem angesichte mit gewalt genomen / Vnd dir nicht wider gegeben werden. Dein schaf wird deinen Feinden gegeben werden / Vnd niemand wird dir helffen.
+28:32 DEine Söne vnd deine Töchter werden einem andern Volck gegeben werden / das deine augen zusehen vnd verschmachten vber jnen teglich / Vnd wird keine stercke in deinen henden sein.
+28:33 Die Früchte deines Lands / vnd alle deine Erbeit wird ein Volck verzeren / das du nicht kennest / vnd wirst vnrecht leiden / vnd zustossen werden dein lebenlang.
+28:34 Vnd wirst vnsinnig werden fur dem das deine augen sehen müssen.
+28:35 DEr HERR wird dich schlahen mit einer bösen Drüs an den knien vnd waden / Das du nicht kanst geheilet werden / von den fussolen an / bis auff die scheitel.
+28:36 DEr HERR wird dich vnd deinen König den du vber dich gesetzt hast / treiben vnter ein Volck / das du nicht kennest noch dein Veter / vnd wirst daselbs dienen andern Göttern / holtz vnd steinen.
+28:37 Vnd wirst ein Schewsal / vnd ein Sprichwort vnd Spot sein vnter allen Völckern / da dich der HERR hin getrieben hat.
+28:38 DV wirst viel Samens ausfüren auff das feld / vnd wenig einsammelen / Denn die Hewschrecken werdens abfressen.
+28:39 Weinberge wirstu pflantzen vnd bawen / Aber keinen Wein trincken noch lesen / Denn die Würme werdens verzeren.
+28:40 Olebewm wirstu haben in allen deinen Grentzen / Aber du wirst dich nicht salben mit Ole / denn dein Olebawm wird ausgerissen werden.
+28:41 Söne vnd Töchter wirstu zeugen / vnd doch nicht haben / Denn sie werden gefangen weggefürt werden.
+28:42 Alle deine Bewme / vnd Früchte deines Lands wird das Vnzifer fressen.
+XREF: Mich. 6.; Hag. 2.
+28:43 DEr Frembdling der bey dir ist / wird vber dich steigen vnd jmer oben schweben / Du aber wirst erunter steigen / vnd jmer vnterligen.
+28:44 Er wird dir leihen / Du aber wirst jm nicht leihen / Er wird das Heubt sein / Vnd du wirst der Schwantz sein.
+28:45 VND werden alle diese Flüche vber dich komen vnd dich verfolgen vnd treffen / bis du vertilget werdest / Darumb / das du der stim des HERRN deines Gottes nicht gehorchet hast / das du seine Gebot vnd Rechte hieltest / die er dir geboten hat.
+28:46 Darumb werden Zeichen vnd Wunder an dir sein / vnd an deinem Samen ewiglich /
+28:47 Das du dem HERRN deinem Gott nicht gedienet hast mit freude vnd lust deines hertzen / da du allerley gnug hattest.
+28:48 Vnd wirst deinem Feinde / den dir der HERR zuschicken wird / dienen in hunger vnd durst / in blösse vnd allerley mangel / Vnd wird ein eisern Joch auff deinen Hals legen / bis das er dich vertilge.
+28:49 DEr HERR wird ein Volck vber dich schicken / von ferne von der Welt ende / wie ein Adeler fleugt / des sprache du nicht verstehest /
+28:50 ein frech Volck / das nicht ansihet die person des Alten / noch schonet der Jünglingen.
+28:51 Vnd wird verzehren die frucht deines Viehs / vnd die frucht deines Landes / bis du vertilget werdest / Vnd wird dir nichts vberlassen an Korn / most / öle / an Früchten der ochsen vnd schafen / bis das dichs vmbbringe.
+28:52 Vnd wird dich engsten in alle deinen Thoren / bis das es niderwerffe deine hohe vnd feste Mauren / darauff du dich verlessest / in alle deinem Lande / Vnd wirst geengstet werden in allen deinen Thoren / in deinem gantzen Lande / das dir der HERR dein Gott gegeben hat.
+28:53 DV wirst die Frucht deines Leibs fressen / das fleisch deiner Söne vnd deiner Töchter / die dir der HERR dein Gott gegeben hat / in der angst vnd not / da mit dich dein Feind drengen wird.
+28:54 Das ein Man der zuuor seer zertlich vnd in lüsten gelebt hat vnter euch / wird seinem Bruder / vnd dem Weib in seinen armen / vnd dem Son der noch vbrig ist von seinen Sönen / vergönnen
+28:55 zu geben jmand vnter jnen von dem fleisch seiner Söne / das er frisset / Sintmal jm nichts vbrig ist von allem gut / in der angst vnd not / da mit dich dein feind drengen wird in allen deinen Thoren.
+XREF: 4. Reg. 6.; 1. Thre. 4.
+28:56 EJn Weib vnter euch / das zuuor zertlich / vnd in lüsten gelebet hat / das sie nicht versucht hat jre Fussolen auff die erden zusetzen fur zertligkeit vnd wollust / Die wird dem Man in jren armen / vnd jrem son vnd jrer Tochter vergönnen /
+28:57 die Affterburt die zwisschen jr eigen Beinen sind ausgangen / dazu jre Söne / die sie geboren hat / Denn sie werden sie fur allerley mangel heimlich essen / in der angst vnd not / damit dich dein Feind drengen wird in deinen Thoren.
+NOTE: Alij Jnfantes / recens natos.
+28:58 WO du nicht wirst halten / das du thust alle wort dieses Gesetzs / die in diesem Buch geschrieben sind / das du fürchtest diesen herrlichen vnd schrecklichen Namen / den HERRN deinen Gott /
+28:59 So wird der HERR wünderlich mit dir vmbgehen / mit plagen auff dich vnd deinen Samen / mit grossen vnd langwerigen Plagen / mit bösen vnd langwerigen Kranckheiten.
+28:60 Vnd wird dir zuwenden alle Seuche Egypti / da fur du dich fürchtest / vnd werden dir anhangen.
+28:61 Dazu alle Kranckheit vnd alle Plage / die nicht geschrieben sind in dem Buch dieses Gesetzs / wird der HERR vber dich komen lassen / bis du vertilget werdest.
+28:62 Vnd wird ewr wenig Pöbels vberbleiben / die jr vorhin gewesen seid / wie die Stern am Himel nach der menge / Darumb das du nicht gehorchet hast der stim des HERRN deines Gottes.
+28:63 VND wie sich der HERR vber euch zuuor frewete / das er euch guts thet vnd mehret euch / Also wird er sich vber euch frewen / das er euch vmbbringe vnd vertilge / Vnd werdet verstöret werden von dem Land da du einzeuchst jtzt einzunemen.
+28:64 Denn der HERR wird dich zustrewen vnter alle Völcker / von eim ende der Welt bis ans ander / Vnd wirst daselbs andern Göttern dienen / die du nicht kennest / noch deine Veter / holtz vnd steinen.
+28:65 DAzu wirstu vnter den selben Völckern kein bleibend wesen haben / vnd deine Fussolen werden keine ruge haben. Denn der HERR wird dir daselbs ein bebendes Hertz geben / vnd verschmachte Augen / vnd verdorrete Seele /
+28:66 das dein Leben wird fur dir schweben. Nacht vnd tag wirstu dich fürchten / vnd deines Lebens nicht sicher sein.
+28:67 Des morgens wirstu sagen / Ah / das ich den abend erleben möchte / Des abends wirstu sagen / Ah / das ich den morgen erleben möchte / fur furcht deines Hertzen / die dich schrecken wird / vnd fur dem das du mit deinen Augen sehen wirst.
+28:68 VND der HERR wird dich mit Schiff vol wider in Egypten füren / durch den weg / dauon ich gesagt hab / Du solt jn nicht mehr sehen. Vnd jr werdet daselbs ewrn Feinden zu Knechten vnd Megden verkaufft werden / vnd wird kein Keuffer da sein.
+28:69 DJS sind die wort des Bunds / den der HERR Mose geboten hat / zu machen mit den kindern Jsrael in der Moabiter land / zum andern mal / nach den er den selben mit jnen gemacht hatte in Horeb.

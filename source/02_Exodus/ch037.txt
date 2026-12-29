@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 37
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+37:1 VND Bezaleel machet die Lade von foern holtz / drithalb ellen lang / anderhalb ellen breit vnd hoch.
+37:2 Vnd vberzog sie mit feinem golde / inwendig vnd auswendig / Vnd macht jr einen gülden Krantz vmbher.
+37:3 Vnd gos vier gülden Rincken an jre vier Ecken / auff jglicher seiten zween.
+37:4 Vnd machet Stangen von foern holtz / vnd vberzog sie mit golde /
+37:5 vnd thet sie in die Rincken an der Laden seiten / das man sie tragen kund.
+XREF: Exo. 25.
+37:6 VND machet den Gnadenstuel von feinem golde / drithalb ellen lang / vnd anderhalb ellen breit /
+NOTE: Gnadenstuel.
+37:7 Vnd machet zween Cherubim / von tichtem golde / an die zwey ende des Gnadenstuels /
+37:8 Einen Cherub an diesem ende / den andern an jenem ende.
+37:9 Vnd die Cherubim breiten jre Flügel aus / von oben her / vnd deckten da mit den Gnadenstuel. Vnd jre Andlitz stunden gegen ander / vnd sahen auff den Gnadenstuel.
+37:10 VND er macht den Tisch von foern holtz / zwo ellen lang / eine elle breit / vnd anderhalb ellen hoch /
+NOTE: Tisch.
+37:11 vnd vberzog jn mit feinem golde / Vnd macht jm einen gülden Krantz vmbher.
+37:12 Vnd macht jm eine Leisten vmbher einer hand breit hoch / vnd macht einen gülden Krantz vmb die Leisten her.
+37:13 Vnd gos dazu vier gülden Rincken / vnd thet sie an die vier Ort / an seinen vier Füssen /
+37:14 hart an der Leisten / das die Stangen drinnen weren / da mit man den Tisch trüge.
+37:15 Vnd macht die Stangen von foern holtz / vnd vberzog sie mit gold / das man den Tisch da mit trüge.
+37:16 Vnd macht auch von feinem golde das gerete auff den Tisch / Schüsseln / Becher / Kannen vnd Schalen / da mit man aus vnd einschencket.
+37:17 VND macht den Leuchter von feinem tichtem golde / Daran waren / der schafft mit rhören / schalen / kneuffen vnd blumen.
+NOTE: Leuchter.
+37:18 Sechs Rhören giengen zu seinen seiten aus / zu jglicher seiten drey rhören /
+37:19 drey Schalen waren an jglichem rhor mit Kneuffen vnd Blumen.
+37:20 An dem Leuchter aber waren vier schalen mit kneuffen vnd blumen /
+37:21 ja vnter zwo rhören ein knauff / Das also sechs rhören aus jm giengen /
+37:22 vnd jre kneuffe vnd rhören daran / Vnd war alles aus tichtem feinem gold.
+37:23 Vnd macht die sieben Lampen / mit jren Liechtschneutzen / vnd Lesschnepffen von feinem gold /
+NOTE: VII. Lampen.
+37:24 Aus einem Centner feines golds macht er jn / vnd alle sein Gerete.
+37:25 ER macht auch den Reuchaltar von foern holtz / ein ellen lang vnd breit / gleich vierecket / vnd zwo ellen hoch / mit seinen Hörnern.
+NOTE: Reuchaltar.
+37:26 Vnd vberzog jn mit feinem golde / sein dach vnd seine wende rings vmbher / vnd seine Hörner. Vnd macht jm ein Krantz vmb her von golde /
+37:27 vnd zween gülden Rincken vnter dem krantz / zu beiden seiten / Das man Stangen drein thet / vnd jn da mit trüge /
+37:28 Aber die stangen macht er von foern holtz / vnd vberzog sie mit golde.
+37:29 Vnd macht die heilige Salbe / vnd Reuchwerg von reiner specerey / nach Apoteker kunst.
+XREF: Exo. 30.

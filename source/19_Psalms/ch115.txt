@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 115
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+115:1 NJcht vns HERR / nicht vns / sondern deinem Namen gib Ehre / Vmb deine gnade vnd warheit.
+115:2 Warumb sollen die Heiden sagen / Wo ist nu jr Gott?
+115:3 Aber vnser Gott ist im Himel / Er kan schaffen was er wil.
+115:4 JEner Götzen aber sind silber vnd gold / Von Menschen henden gemacht.
+XREF: Psal. 135.
+115:5 Sie haben Meuler vnd reden nicht / Sie haben Augen vnd sehen nicht.
+115:6 Sie haben Ohren vnd hören nicht / Sie haben Nasen vnd riechen nicht.
+115:7 Sie haben Hende vnd greiffen nicht / Füsse haben sie vnd gehen nicht / Vnd reden nicht durch jren Hals.
+115:8 Die solche machen sind gleich also / Vnd alle die auff sie hoffen.
+115:9 ABer Jsrael hoffe auff den HERRN / Der ist jr Hülffe vnd Schild.
+115:10 Das haus Aaron hoffe auff den HERRN / Der ist jr Hülffe vnd Schild.
+115:11 Die den HERRN fürchten / hoffen auch auff den HERRN / Der ist jr Hülffe vnd Schild.
+115:12 DEr HERR dencket an vns / vnd segenet vns / Er segenet das haus Jsrael / Er segenet das haus Aaron.
+115:13 Er segnet die den HERRN fürchten / Beide kleine vnd grosse.
+115:14 Der HERR segene euch je mehr vnd mehr / Euch vnd ewre Kinder.
+115:15 Jr seid die gesegneten des HERRN / Der Himel vnd Erden gemacht hat.
+115:16 Der Himel allenthalben ist des HERRN / Aber die Erden hat er den menschen Kindern gegeben.
+115:17 Die Todten werden dich HERR nicht loben / Noch die hinunter faren in die Stille.
+115:18 Sondern wir loben den HErrn / Von nu an bis in ewigkeit / Halelu ia.

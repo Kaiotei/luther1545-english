@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 15
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 When the war-people now heard that the head of Holoferni was struck off, they were terrified, and became confused, and could not hold counsel what they should do, so their courage had fallen from them.
+15:2 And they took flight, that they might escape the Hebrews, whom they saw drawing along against them.
+15:3 And when the children of Jsrael saw that the enemies fled,
+15:4 they hurried after them with a great cry and trombones.
+15:5 But because the order of the Assyrians was torn apart, and the children of Jsrael went in their order, they struck all whom they could overtake.
+15:6 And Osias sent to all the cities in the land of Jsrael,
+15:7 that one was up in all the cities, and chased after the enemies, out to the end of the land.
+15:8 But the rest of the people at Bethulia fell into the camp of the Assyrians, and plundered, and carried away what the Assyrians had left there, and brought great goods from it.
+15:9 But the others, when they came back, brought with them everything that those had carried with them, of cattle and other things, and the whole land became rich from such plunder.
+15:10 After that Joiakim the high priest came from Jerusalem to Bethulien, with all the priests, that they might see Judith.
+15:11 And she went out to them. Then they all alike praised her, and said,
+15:12 You are the crown of Jerusalem. You are the delight of Jsrael. You are an honor of the whole people, that you have done such a praiseworthy deed, and have shown Jsrael so great a good deed, that God has rescued them again. Blessed are you before God forever.
+15:13 And all the people said, Amen, Amen.
+XREF: Sup. 4.
+15:14 And when one had now divided the booty for thirty days,
+15:15 they gave Judith costly gear that Holofernes had had, of gold, silver, clothes, and precious stones.
+15:16 And everyone was glad, sang and leaped, both young and old.

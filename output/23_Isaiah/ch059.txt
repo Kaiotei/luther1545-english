@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 59
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+59:1 Behold, the hand of the LORD is not short, that he cannot help, and his ears have not become thick, that he does not hear.
+59:2 But your iniquities separate you and your God from one another, and your sins hide the face from you, so that you are not heard.
+59:3 For your hands are stained with blood, and your fingers with iniquity; your lips speak falsehood, your tongue devises wrong.
+59:4 There is no one who preaches of righteousness or judges faithfully. One trusts in vanity and speaks nothing sound; they are pregnant with mischief and give birth to toil.
+NOTE: That is, teaching; for he speaks here of false, poisonous teachers.
+XREF: Sup. 1; Psal. 7.
+59:5 They hatch basilisk eggs and weave spider webs. If one eats of their eggs, one must die; but if one treads on it, an adder comes out.
+59:6 Their spider web is no good for clothes, and their weaving is no good for a covering; for their work is toil, and in their hands is outrage.
+59:7 Their feet run to evil and are swift to shed innocent blood. Their thoughts are toil; their way is nothing but ruin and harm.
+59:8 They do not know the way of peace, and there is no justice in their goings. They are perverse on their roads; whoever goes on them never has any peace.
+XREF: Pro. 1; Rom. 3.
+59:9 Therefore justice is far from us, and we do not attain righteousness. We wait for the light, behold, then it becomes dark; for the brightness, behold, then we walk in gloom.
+59:10 We grope for the wall like the blind, and grope like those who have no eyes. We stumble at midday as in the twilight; we are in the gloom like the dead.
+59:11 We all growl like the bears, and moan like the doves; for we wait for justice, and it is not there; for salvation, and it is far from us.
+XREF: Deut. 28.
+59:12 For our transgression before you is too much, and our sins answer against us. For our transgressions are with us, and we feel our sins,
+59:13 with transgressing and lying against the LORD, and turning back from our God, and with speaking to outrage and disobedience, devising and inventing false words from the heart.
+59:14 Therefore justice has also given way backward, and righteousness has stepped far off; for truth falls in the street, and right cannot go along.
+59:15 And truth is gone, and whoever turns from evil must be everyone's prey. The LORD sees this, and it displeases him that there is no justice.
+59:16 And he sees that there is no one there, and marvels that no one intercedes for them. Therefore he helps himself with his arm, and his righteousness upholds him.
+59:17 For he puts on righteousness like a breastplate, and sets a helmet of salvation on his head, and puts on clothing for vengeance, and clothes himself with zeal as with a coat,
+59:18 as one who will repay his adversaries and pay his enemies with fury; yes, the islands he will pay.
+59:19 So that the name of the LORD will be feared from the setting, and his glory from the rising of the sun, when he will come like a pent-up stream which the wind of the LORD drives.
+XREF: Ephe. 6; 1. Thess. 5.
+59:20 For to those at Zion a Redeemer will come, and to those who turn from the sins in Jacob, says the LORD.
+59:21 And I make such a covenant with them, says the LORD: My Spirit that is upon you, and my words that I have put in your mouth, shall not depart from your mouth, nor from the mouth of your seed and children's children (says the LORD), from now on into eternity.
+XREF: Rom. 11.

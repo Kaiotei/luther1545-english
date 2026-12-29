@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Amos (Amos) 1
+# German short name: Am
+# Folder: 30_Amos
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJs ists: das Amos: der vnter den Hirten zu Thekoa war / gesehen hat vber Jsrael. Zur zeit Vsia des königes Juda / vnd Jerobeam des sons Joas / des königes Jsrael / zwey jar vor dem Erdbeben.
+1:2 Vnd sprach / Der HERR wird aus Zion brüllen / vnd seine stim aus Jerusalem hören lassen / Das die awen der Hirten jemerlich stehen werden / vnd der Chermel oben verdorren wird.
+XREF: Zach. 14.
+1:3 SO spricht der HERR / Vmb drey vnd vier Laster willen Damasci / wil ich jr nicht schonen? Darumb / das sie Gilead mit eisenen Zacken gedrosschen haben.
+1:4 Sondern ich wil ein Fewr schicken in das haus Hasael / das sol die pallast Benhadad verzeren.
+1:5 Vnd ich wil die Rigel zu Damasco zubrechen / vnd die Einwoner auff dem felde Auen / sampt dem / der den Scepter helt / aus dem Lusthause ausrotten / Das das volck in Syria sol gen Kir / weggefurt werden / spricht der HERR.
+1:6 SO spricht der HERR / Vmb drey vnd vier Laster willen Gasa / wil ich jr nicht schonen / Darumb / das sie die Gefangenen / weiter gefangen / vnd ins land Edom vertrieben haben /
+1:7 Sondern / Jch wil ein Fewr in die mauren zu Gasa schicken / das sol jre Pallast verzehren.
+1:8 Vnd wil die Einwoner zu Asdod / sampt dem / der den Scepter helt / aus Ascalon ausrotten / vnd meine Hand wider Akron keren / Das vmbkomen sol / was von den Philistern noch vbrig ist / spricht der HErr HERR.
+1:9 SO spricht der HERR / Vmb drey vnd vier Laster willen der stad Zor / wil ich jr nicht schonen / Darumb / das sie die Gefangene weiter ins land Edom vertrieben haben / vnd nicht gedacht an den Bund der brüder.
+1:10 Sondern ich wil ein Fewr in die mauren zu Zor schicken / das sol jre Pallast verzeren.
+1:11 SO spricht der HERR / Vmb drey vnd vier Laster willen Edom / wil ich sein nicht schonen / Darumb / das er seinen Bruder mit dem schwert verfolget hat / vnd das er jre Schwangere vmbbracht / vnd jmer zurissen in seinem zorn / vnd seinen grim ewig helt.
+1:12 Sondern ich wil ein Fewr schicken gen Theman / das sol die Pallast zu Bazra verzehren.
+1:13 SO spricht der HERR / Vmb drey vnd vier Laster willen der kinder Ammon / wil ich jr nicht schonen / Darumb / das sie die Schwangere in Gilead zurissen haben / da mit sie jre grentze weiter macheten.
+1:14 Sondern ich wil ein Fewr anzünden in den mauren Rabba / das sol jre Pallast verzehren / wenn man ruffen wird / zur zeit des streits / vnd wenn das Wetter komen wird / zur zeit des sturms.
+1:15 Da wird denn jr König / sampt seinen Fürsten / gefangen weggefurt werden / spricht der HERR.

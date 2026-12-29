@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 5
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 VErlas dich nicht auff deinen Reichthum / vnd dencke nicht / Jch habe gnug fur mich.
+5:2 Folge deinem mutwillen nicht / ob du es gleich vermagst / vnd thu nicht was dich gelüstet /
+5:3 Vnd dencke nicht / Wer wil mirs weren? Denn der HERR der öberst Recher wirds rechen.
+5:4 DEncke nicht / Jch habe wol mehr gesündiget / vnd ist mir nichts böses widerfaren. Denn der HERR ist wol gedültig / Aber er wird dich nicht vngestrafft lassen.
+5:5 Vnd sey nicht so sicher / ob deine sünde noch nicht gestrafft ist / das du darumb für vnd für sündigen woltest.
+5:6 Dencke auch nicht / Gott ist seer barmhertzig / Er wird mich nicht straffen / ich sündige wie viel ich wil.
+5:7 Er kan balde also Zornig werden / als Gnedig er ist / Vnd sein zorn vber die Gottlosen / hat kein auffhören.
+5:8 DArumb verzeuch nicht / dich zum HERRN zubekeren / Vnd schieb es nicht von einem tage auff den andern.
+5:9 Denn sein zorn kompt plötzlich / vnd wirds rechen / vnd dich verderben.
+5:10 AVff vnrecht Gut verlas dich nicht / Denn es hilfft dich nicht wenn die Anfechtungen komen werden.
+5:11 LAS dich nicht einen jglichen Wind füren / vnd folge nicht einem jglichen wege / wie die vnbestendigen Hertzen thun /
+5:12 Sondern sey bestendig in deinem wort / vnd bleibe bey einerley rede.
+5:13 Sey bereit zu hören / vnd antworte was recht ist / vnd vbereile dich nicht.
+5:14 Verstehestu die Sache / so vnterrichte deinen Nehest / Wo nicht / so halt dein maul zu.
+5:15 Denn reden bringet ehre / Vnd reden bringet auch schande / Vnd den Menschen fellet seine eigen Zunge.
+5:16 SEy nicht ein Ohrenbleser / vnd verleumbde nicht mit deiner Zungen.
+5:17 Ein Dieb ist ein schendlich ding / Aber ein Verleumbder / ist viel schendlicher /
+5:18 Achts nicht geringe / es sey klein oder gros /

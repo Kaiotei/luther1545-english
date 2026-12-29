@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 40
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+40:1 This is the word that came from the LORD to Jeremia, when NebusarAdan the captain let him go at Rama; for he too was bound with chains among all those who were captive at Jerusalem and in Juda, that they should be carried away to Babel.
+40:2 Now when the captain had had Jeremia fetched to him, he said to him, The LORD your God has spoken this calamity against this place,
+40:3 and has also let it come and done as he has spoken; for you have sinned against the LORD, and have not obeyed his voice; therefore this has befallen you.
+40:4 Now behold, I have loosed you today from the chains with which your hands were bound. If it pleases you to go with me to Babel, then come; you shall be committed to me. But if it does not please you to go with me to Babel, then let it be. Behold, there you have the whole land before you; wherever it seems good to you and pleases you, go there.
+40:5 For further off there will be no returning. Therefore you may turn to Gedalja the son of Ahikam, the son of Saphan, whom the king of Babel has set over the cities in Juda, and remain with him among the people; or go wherever it pleases you. And the captain gave him provisions and gifts, and let him go.
+NOTE: Gedalja.
+40:6 So Jeremia came to Gedalja the son of Ahikam at Mizpa, and remained with him among the people that were still left in the land.
+40:7 Now when the captains who kept themselves in the field, together with their men, learned that the king of Babel had set Gedalja the son of Ahikam over the land, and over both men and women, children, and the lowly of the land, who had not been carried away to Babel,
+40:8 they came to Gedalja at Mizpa, namely, Jsmael the son of Nethanja, Johanan and Jonathan the sons of Kareah, and Seraja the son of Thanhumeth, and the sons of Ephai of Nethophath, and Jesanja the son of Maachathi, together with their men.
+40:9 And Gedalja the son of Ahikam, the son of Saphan, swore an oath to them and their men, and said, Do not be afraid to be subject to the Chaldeans. Remain in the land, and be subject to the king of Babel; then it will go well with you.
+40:10 Behold, I dwell here at Mizpa, to serve the Chaldeans who come to us. Therefore gather in the wine and figs and oil, and put them in your vessels, and dwell in your cities which you have obtained.
+40:11 Also all the Jews who were in the land of Moab and of the children of Ammon, and in Edom, and in all the lands, when they heard that the king of Babel had let some remain in Juda, and had set over them Gedalja the son of Ahikam, the son of Saphan,
+40:12 they all came back from all the places to which they had been driven, into the land of Juda to Gedalja at Mizpa, and gathered in very much wine and summer fruit.
+40:13 But Johanan the son of Kareah, together with all the captains who had kept themselves in the field, came to Gedalja at Mizpa,
+NOTE: Johanan.
+40:14 and said to him, Do you also know that Baelim the king of the children of Ammon has sent Jsmael the son of Nethanja to slay you? But Gedalja the son of Ahikam would not believe them.
+40:15 Then Johanan the son of Kareah spoke to Gedalja secretly at Mizpa, Pray, I will go and strike Jsmael the son of Nethanja, so that no one shall know. Why should he slay you, so that all the Jews who are gathered to you are scattered, and those still left of Juda perish?
+40:16 But Gedalja the son of Ahikam said to Johanan the son of Kareah, You shall not do that; it is not true what you say of Jsmael.

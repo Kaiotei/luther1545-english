@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 27
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 A Psalm of Dauid. The LORD is my light and my salvation; of whom should I be afraid? The LORD is the strength of my life; before whom should I dread?
+27:2 Therefore, when the evil ones, my adversaries and enemies, come at me to eat my flesh, they must stumble and fall.
+27:3 Even if an army encamps against me, yet my heart does not fear; if war rises against me, I rely on him.
+27:4 One thing I ask of the LORD, that I would gladly have: that I may remain in the house of the LORD all my life long, to behold the beautiful worship of the LORD and to visit his temple.
+27:5 For he covers me in his hut in the evil time; he hides me secretly in his tent, and lifts me up on a rock.
+27:6 And he will now lift up my head over my enemies who are around me; then I will offer praise in his hut; I will sing and say praise to the LORD.
+27:7 LORD, hear my voice when I call; be gracious to me and hear me.
+27:8 My heart holds your word before you: You shall seek my face. Therefore I also seek, LORD, your face.
+27:9 Do not hide your face from me, and do not thrust away your servant in wrath; for you are my help. Do not leave me, and do not take your hand off me, God my salvation.
+27:10 For my father and my mother forsake me, but the LORD takes me up.
+27:11 LORD, show me your way, and lead me on a straight track for the sake of my enemies.
+27:12 Do not give me over to the will of my enemies; for false witnesses stand against me and do me wrong without shame.
+27:13 But I still believe that I will see the good of the LORD in the land of the living.
+NOTE: That is, those with whom it goes well.
+27:14 Wait for the LORD; be confident and undismayed, and wait for the LORD.

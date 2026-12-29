@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Galatians (Galater) 2
+# German short name: Gal
+# Folder: 48_Galatians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 DArnach vber vierzehen jar / zoch ich abermal hin auff gen Jerusalem mit Barnaba / vnd nam Titum auch mit mir.
+2:2 Jch zoch aber hinauff / aus einer Offenbarung / vnd besprach mich mit jnen vber dem Euangelio / das ich predige vnter den Heiden / Besonders aber mit denen / die das ansehen hatten / Auff das ich nicht vergeblich lieffe oder gelauffen hette.
+2:3 Aber es ward auch Titus nicht gezwungen / sich zu beschneiten / der mit mir war / ob er wol ein Grieche war.
+2:4 Denn da etliche falsche Brüder / sich mit eingedrungen / vnd neben eingeschlichen waren / zu verkundschafften vnser Freiheit / die wir haben in Christo Jhesu / das sie vns gefangen nemen /
+2:5 Wichen wir denselbigen nicht eine stunde / vnterthan zu sein / Auff das die warheit des Euangelij bey euch bestünde.
+NOTE: Denn es dazumal sie dauchte vrsach sein / den Halsstarrigen zu weichen / das sie sich nicht ergerten.
+2:6 VON denen aber / die das Ansehen hatten / welcherley sie weiland gewesen sind / da ligt mir nichts an. Denn Gott achtet das ansehen der Menschen nicht. Mich aber haben die / so das ansehen hatten / nichts anders geleret.
+NOTE: Die falschen Apostel zogen an / das die zwelff Apostel mit Christo selbst gewandelt hatten darumb sie mehr denn Paulus gülten. Das widerleget S. Paul. vnd spricht / Es liege daran nicht / wie gros oder herrlich sie seien / Es ist im Euangelio ein Prediger wie der ander. j. Cor. 3
+2:7 Sondern widerumb / da sie sahen / das mir vertrawet war das Euangelium an die Vorhaut / Gleich wie Petro das Euangelium an die Beschneitung /
+NOTE: Die Heiden heisset er Vorhaut / darumb das sie nicht beschnitten sind.
+2:8 (Denn der mit Petro krefftig ist gewesen zum Apostelampt vnter die Beschneitung / Der ist mit mir auch krefftig gewesen vnter die Heiden)
+2:9 vnd erkandten die gnade / die mir gegeben war / Jacobus vnd Kephas vnd Johannes / die fur Seulen angesehen waren / Gaben sie mir vnd Barnaba die rechte Hand / vnd wurden mit vns eins / Das wir vnter die Heiden / sie aber vnter die Beschneitung predigeten /
+2:10 Allein das wir der Armen gedechten / welches ich auch vleissig bin gewesen zu thun.
+2:11 DA aber Petrus gen Antiochan kam / widerstund ich jm vnter augen / Denn es war Klage vber jn komen.
+2:12 Denn zuuor ehe etliche von Jacobo kamen / ass er mit den Heiden. Da sie aber kamen / entzoch er sich / vnd sondert sich / Darumb das er die von der Beschneitung furchte.
+2:13 Vnd heuchelten mit jm die andern Jüden / also / das auch Barnabas verfüret ward / mit jnen zu heucheln.
+2:14 ABer da ich sahe / das sie nicht richtig wandelten / nach der warheit des Euangelij / sprach ich zu Petro fur allen öffentlich / So du / der du ein Jüde bist / Heidnisch lebest / vnd nicht Jüdisch / Warumb zwingestu denn die Heiden Jüdisch zu leben?
+2:15 Wiewol wir von Natur Jüden / vnd nicht Sünder aus den Heiden sind /
+2:16 Doch weil wir wissen / das der Mensch durch des Gesetzes werck nicht gerecht wird / Sondern durch den Glauben an Jhesum Christ / So gleuben wir auch an Christum Jhesum / Auff das wir gerecht werden durch den glauben an Christum / Vnd nicht durch des Gesetzes werck / Denn durch des Gesetzes werck wird kein Fleisch gerecht.
+XREF: Rom. 3.
+2:17 SOlten wir aber / die da suchen durch Christum gerecht zu werden / auch noch selbs Sünder erfunden werden / So were Christus ein Sündendiener. Das sey ferne.
+NOTE: Wer durch werck wil from werden / der thut eben als macht vns Christus durch seinen dienst ampt / predigen / vnd leiden aller erst zu Sünder / die durchs gesetze müsten frum werden / Das ist Christum verleugnet / gecreutziget / verlestert / vnd die sünde widerbawet / die zuuor durchs glaubens predigt abgethan war.
+2:18 Wenn ich aber das / so ich zubrochen habe / widerumb bawe / So mache ich mich selbs zu einem Vbertretter.
+2:19 Jch bin aber durchs Gesetz dem gesetz gestorben / auff das ich Gotte lebe / Jch bin mit Christo gecreutziget.
+NOTE: Durch den glauben / der ein geistlich / lebendig Gesetz ist / sind wir dem Gesetze des buchstabens gestorben / das wir jm nicht mehr schüldig sind / Rom. 7
+2:20 Jch lebe aber / doch nu nicht ich / sondern Christus lebet in mir. Denn was ich jtzt lebe im Fleisch / das lebe ich in dem glauben des Sons Gottes / Der mich geliebet hat / Vnd sich Selbs fur mich dargegeben.
+2:21 Jch werffe nicht weg die gnade Gottes. Denn so durch das Gesetz die gerechtigkeit kompt / So ist Christus vergeblich gestorben.

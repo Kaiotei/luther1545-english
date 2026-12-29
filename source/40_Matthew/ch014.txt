@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 14
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 ZV der zeit kam das gerüchte von Jhesu fur den vierfürsten Herodes /
+NOTE: Judea mit jrer zugehör war in vier Herrschafften geteilet. Daher man die Herrn Tetrarchas / das ist / Vierfürsten nennet.
+14:2 Vnd er sprach zu seinen Knechten / Dieser ist Johannes der Teuffer. Er ist von den todten aufferstanden / darumb thut er solche Thatten.
+14:3 Denn Herodes hatte Johannem gegriffen / gebunden vnd in das Gefengnis gelegt / von wegen der Herodias / seines bruders Philippus weib.
+14:4 Denn Johannes hatte zu jm gesagt / Es ist nicht recht / das du sie habest.
+14:5 Vnd er hette jn gerne getödtet / Furchte sich aber fur dem Volck / Denn sie hielten jn fur einen Propheten.
+XREF: Mar. 6; Luc. 3; Luc. 9.
+14:6 DA aber Herodes seinen Jarstag begieng / Da tanzte die Tochter der Herodias fur jnen. Das gefiel Herodes wol /
+14:7 Darumb verhies er jr mit einem Eide / er wolt jr geben / was sie foddern würde.
+14:8 Vnd als sie zuuor von jrer Mutter zugerichtet war / sprach sie. Gib mir her auff eine Schüssel das heubt Johannis des Teuffers.
+14:9 Vnd der König ward trawrig / Doch vmb des Eides willen / vnd dere die mit jm zu Tisch sassen / befalh ers jr zu geben.
+14:10 Vnd schicket hin / vnd entheubtet Johannes im gefengnis.
+14:11 Vnd sein Heubt ward her getragen in einer Schüsseln / vnd dem Meidlin gegeben / vnd sie bracht es jrer Mutter.
+14:12 Da kamen seine Jünger / vnd namen seinen Leib vnd begruben jn / Vnd kamen vnd verkündigten das Jhesu.
+14:13 DA das Jhesus hörete / weich er von dannen auff einem Schiff in eine wüsten alleine. Vnd da das Volck das hörete / folgete es jm nach zu fuss aus den Stedten.
+14:14 Vnd Jhesus gieng erfür / vnd sahe das grosse Volck / vnd es jamerte jn der selbigen / vnd heilete jre Krancken.
+XREF: Mar. 6; Luc. 9; Joh. 6.
+14:15 AM abend aber traten seine Jünger zu jm / vnd sprachen / Dis ist eine wüste / vnd die nacht fellet da her / Las das Volck von dir / das sie hin in die Merckte gehen / vnd jnen Speise keuffen.
+14:16 Aber Jhesus sprach zu jnen / Es ist nicht not / das sie hin gehen / Gebt jr jnen zu essen.
+14:17 Sie sprachen / Wir haben hie nichts / denn fünff Brot vnd zween Fische.
+14:18 Vnd er sprach / Bringet mir sie her.
+14:19 Vnd er hies das Volck sich lagern / auff das Gras. Vnd nam die fünff Brot / vnd die zween Fisch / sahe auff gen Himel / vnd dancket / vnd brachs / vnd gab die Brot den Jüngern / vnd die Jünger gaben sie dem Volck.
+14:20 Vnd sie assen alle / vnd wurden sat / Vnd huben auff was vberig bleib von Brocken / zwelff Körbe vol.
+14:21 Die aber gessen hatten / der waren bey fünff tausent Man / on Weiber vnd Kinder.
+14:22 VND als bald treib Jhesus seine Jünger / das sie in das Schiff tratten / vnd fur jm herüber füren / Bis er das Volck von sich liesse.
+14:23 Vnd da er das Volck von sich gelassen hatte / steig er auff einen Berg alleine das er betet. Vnd am abend war er alleine daselbs.
+14:24 Vnd das Schiff war schon mitten auff dem Meer vnd leid not von den Wellen / Denn der wind war jnen wider.
+14:25 Aber in der vierden Nachtwache kam Jhesus zu jnen / vnd gieng auff dem Meer.
+NOTE: Die nacht teilet man vorzeiten in vier Wache / der jgliche drey stunden hatte.
+14:26 Vnd da jn die Jünger sahen auff dem Meer gehen / erschracken sie / vnd sprachen / Es ist ein Gespenst / vnd schrien fur furcht.
+14:27 Aber als bald redete Jhesus mit jnen / vnd sprach / Seid getrost / Jch bins / Fürchtet euch nicht.
+XREF: Marc. 6; Joh. 6.
+14:28 PEtrus aber antwortet jm / vnd sprach / HErr bistu es / so heis mich zu dir komen auff dem Wasser.
+14:29 Vnd er sprach / Kom her. Vnd Petrus trat aus dem Schiff / vnd gieng auff dem Wasser / das er zu Jhesu keme.
+14:30 Er sahe aber einen starcken Wind / da erschrack er / vnd hub an zu sincken / schrey vnd sprach / HErr / hilff mir.
+14:31 Jhesus aber recket bald die Hand aus / vnd ergreiff jn / vnd sprach zu jm / O du Kleingleubiger / warumb zweiueltestu?
+14:32 Vnd sie tratten in das Schiff / vnd der Wind leget sich.
+14:33 Die aber im Schiff waren / kamen vnd fielen fur jn nider / vnd sprachen / Du bist warlich Gottes son.
+14:34 VND sie schifften hinüber / vnd kamen in das land Genezareth.
+14:35 Vnd da die Leute am selbigen Ort sein gewar worden / schickten sie aus in das gantze Land vmb her / vnd brachten allerley Vngesunden zu jm /
+14:36 vnd baten jn / Das sie nur seines Kleids saum anrüreten. Vnd alle die da anrüreten / wurden gesund.

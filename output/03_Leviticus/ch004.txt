@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 4
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 And the LORD spoke with Mose and said,
+4:2 Speak with the children of Jsrael and say: When a soul would sin by oversight against any commandment of the LORD, doing what it should not do,
+4:3 namely, if a priest who is anointed would sin, so that he offends the people, he shall bring for his sin that he has done a young bull that is without blemish, to the LORD as a sin offering.
+NOTE: Sin offering.
+NOTE: That is, with teaching or living unintentionally gives cause for sin and guilt.
+4:4 And he shall bring the bull before the door of the hut of the foundation before the LORD, and lay his hand on its head, and slaughter it before the LORD.
+4:5 And the priest who is anointed shall take of the bull's blood and bring it into the hut of the foundation,
+4:6 and shall dip his finger into the blood, and sprinkle with it seven times before the LORD, before the curtain in the Holy.
+4:7 And he shall put of that same blood on the horns of the incense altar that stands before the LORD in the hut of the foundation, and pour all the blood at the bottom of the burnt-offering altar that stands before the hut's door of the foundation.
+4:8 And all the fat of the sin offering he shall heave, namely the fat on the entrails,
+4:9 the two kidneys with the fat that is on them at the loins, and the net over the liver, torn off at the kidneys,
+4:10 just as he heaves it from the ox in the thank offering; and he shall burn it on the burnt-offering altar.
+4:11 But the hide of the bull, with all the flesh, together with the head and legs, and the entrails and the dung,
+4:12 that he shall carry all out outside the camp, to a clean place where one pours out the ashes, and shall burn it on the wood with fire.
+XREF: Leui. 9.; Num. 15.
+4:13 If a whole congregation in Jsrael would err by oversight, and the deed were hidden before their eyes, so that they had done anything against a commandment of the LORD which they should not do, and so became guilty,
+4:14 and afterward became aware of their sin that they had done, they shall bring a young bull as a sin offering, and set it before the door of the hut of the foundation.
+4:15 And the elders of the congregation shall lay their hands on its head before the LORD, and slaughter the bull before the LORD.
+4:16 And the priest who is anointed shall bring of the blood of the bull into the hut of the foundation,
+4:17 and dip into it with his finger, and sprinkle seven times before the LORD, before the curtain.
+4:18 And he shall put of the blood on the horns of the altar that stands before the LORD in the hut of the foundation. And all the other blood he shall pour at the bottom of the burnt-offering altar that stands before the door of the hut of the foundation.
+4:19 But all its fat he shall heave and burn on the altar.
+4:20 And he shall do with the bull as he has done with the bull of the sin offering. And so the priest shall reconcile them, so it will be forgiven them.
+4:21 And he shall carry the bull outside the camp and burn it, as he burned the former bull. That shall be the sin offering of the congregation.
+4:22 But if a prince sins, and does anything against the commandment of the LORD his God which he should not do, and errs by oversight, so that he becomes guilty,
+4:23 and becomes aware of his sin that he has done, he shall bring as an offering a he-goat without blemish,
+4:24 and lay his hand on the goat's head, and slaughter it at the place where one slaughters the burnt offerings before the LORD. That be his sin offering.
+4:25 Then the priest shall take of the blood of the sin offering with his finger, and put it on the horns of the burnt-offering altar, and pour the other blood at the bottom of the burnt-offering altar.
+4:26 But all its fat he shall burn on the altar, just as the fat of the thank offering. And so the priest shall reconcile his sin, so it will be forgiven him.
+4:27 But if a soul of the common people errs by oversight and sins, so that it does anything against one of the commandments of the LORD which it should not do, and so becomes guilty,
+4:28 and becomes aware of its sin that it has done, it shall bring as an offering a she-goat without blemish, for the sin that it has done,
+4:29 and shall lay its hand on the head of the sin offering, and slaughter it at the place of the burnt offering.
+4:30 And the priest shall take of the blood with his finger, and put it on the horns of the altar of the burnt offering, and pour all the blood at the bottom of the altar.
+4:31 But all its fat he shall tear off, as he has torn off the fat of the thank offering, and shall burn it on the altar for a sweet smell to the LORD. And so the priest shall reconcile the soul, so it will be forgiven it.
+4:32 But if he will bring a sheep as a sin offering, then let him bring one that is a female, without blemish,
+4:33 and lay his hand on the head of the sin offering, and slaughter it as a sin offering at the place where one slaughters the burnt offerings.
+4:34 And the priest shall take of the blood with his finger, and put it on the horns of the burnt-offering altar, and pour all the blood at the bottom of the altar.
+4:35 But all its fat he shall tear off, as he has torn off the fat of the sheep of the thank offering, and shall burn it on the altar, as a fire to the LORD. And so the priest shall reconcile his sin that he has done, so it will be forgiven him.

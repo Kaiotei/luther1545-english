@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 2
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 JM dreizehenden jar NebucadNezar des Königs / am zwey vnd zwenzigsten tag des ersten Mondes / ward geratschlagt im hause NebucadNezar / des königs von Assyrien / das er sich wolte rechen.
+2:2 Vnd er fodderte alle seine Rete / Fürsten vnd Heubtleute /
+2:3 vnd ratschlaget heimlich mit jnen / vnd hielt jnen fur / wie er gedechte / alle diese Lande vnter sein Reich zu bringen.
+2:4 DA solches jnen allen wolgefiel / fodderte der könig NebucadNezar Holofernen seinen Feldheubtman / vnd sprach /
+2:5 Zeuch aus wider alle Reich / die gegen Abend ligen / vnd sonderlich wider die / so mein Gebot verachtet haben.
+2:6 Du solt keinem Reich verschonen / vnd alle feste Stedte soltu mir vnterthenig machen.
+2:7 DA fodderte Holofernes die Heubtleute / vnd die Obersten des Assyrischen Kriegsuolcks / vnd rüstete das volck zum Kriege / wie jm der König geboten hatte / Hundert vnd zwenzig tausent zu fusse / vnd zwelff tausent Schützen zu rosse.
+2:8 Vnd er lies all sein Kriegsuolck / fur jm hin ziehen / mit vnzelichen Kamelen / gros Vorrat / da zu mit ochsen vnd schafen on zal / fur sein Volck.
+2:9 Vnd lies aus gantz Syrien Korn zufüren / zu seinem Zug.
+2:10 Gold vnd geld aber / nam er aus der massen viel mit sich / aus des Königes kamer.
+2:11 Vnd zoch also fort mit dem gantzen Heer / mit Wagen / Reutern vnd Schützen / welche den Erdbodem bedeckten / wie Hewschrecken.
+2:12 DA er nu vber die grentze des Assyrisschen landes gezogen war / kam er zu dem grossen gebirge Ange / an der lincken seiten Cilicien / vnd eröberte alle jre Flecken vnd feste Stedte.
+2:13 Vnd zerstörete Melothi eine berümbte stad / vnd beraubete alle Leute in Tharsis / vnd die kinder Jsmael / die da woneten gegen der Wüsten / vnd gegen mittag des landes Chellon.
+2:14 Er zoch auch vber den Phrat / vnd kam in Mesopotamien / vnd zerstörete alle hohe Stedte die er fand / vom bach Mambre an / bis ans Meer /
+2:15 Vnd nam da die Grentzen ein / von Cilicien an / bis an die grentzen Joppe / die gegen mittag ligen.
+2:16 Vnd fürete auch weg die kinder Midian / vnd raubete all jr Gut / vnd schluge alle die jm widerstrebten / mit der scherffe des schwerts.
+2:17 Darnach reiset er hin ab ins land Damasken / in der Erndte / vnd verbrandte all jr Getreide / vnd lies nider hawen alle Bewme vnd Weinberge /
+2:18 Vnd das gantze Land furchte sich fur jm.

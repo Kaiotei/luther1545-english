@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 19
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 JOsaphat aber der könig Juda / kam wider heim mit frieden gen Jerusalem.
+19:2 Vnd es gieng jm entgegen hin aus Jehu / der son Hanani der Schawer / vnd sprach zum könige Josaphat / Soltu so dem Gottlosen helffen / vnd lieben die den HERRN hassen? Vnd vmb des willen ist vber dir der zorn vom HERRN.
+19:3 Aber doch ist was guts an dir funden / das du die Hayne hast ausgefegt aus dem Lande / vnd hast dein hertz gerichtet Gott zu suchen.
+19:4 Also bleib Josaphat zu Jerusalem. VND er zoch widerumb aus vnter das Volck / von Berseba an bis auffs gebirge Ephraim / vnd bracht sie wider zu dem HERRN jrer veter Gott
+XREF: Sup. 16.
+19:5 Vnd er bestellet Richter im Lande in allen festen stedten Juda / in einer jglichen Stad etliche.
+19:6 Vnd sprach zu den Richtern / Sehet zu was jr thut / Denn jr haltet das Gericht nicht den Menschen / sondern dem HERRN / vnd er ist mit euch im Gericht.
+NOTE: Ermanung an die Richter.
+19:7 Darumb lasst die furcht des HERRN bey euch sein / vnd hütet euch vnd thuts / Denn bey dem HERRN vnserm Gott ist kein vnrecht / noch ansehen der Person / noch annemen des Geschencks.
+19:8 AVch bestellet Josaphat zu Jerusalem aus den Leuiten vnd Priestern / vnd aus den öbersten Vetern vnter Jsrael / vber das Gericht des HERRN / vnd vber die sachen / vnd lies sie zu Jerusalem wonen.
+19:9 Vnd gebot jnen / vnd sprach / Thut also in der furcht des HERRN / trewlich vnd mit rechtem hertzen.
+19:10 Jn allen Sachen die zu euch komen von ewrn Brüdern / die in jren Stedten wonen / zwisschen blut vnd blut / zwisschen Gesetz vnd Gebot / zwisschen Sitten vnd Rechten / solt jr sie vntterrichten / das sie sich nicht verschüldigen am HERRN / vnd ein zorn vber euch vnd ewre Brüder kome / Thut jm also / so werdet jr euch nicht verschüldigen.
+19:11 Sihe / Amarja der Priester ist der öberst vber euch in allen sachen des HERRN / So ist Sabadja / der son Jsmael / Fürst im hause Juda in allen sachen des Königs / So habt jr Amptleute die Leuiten fur euch / Seid getrost vnd thuts / vnd der HERR wird mit dem guten sein.

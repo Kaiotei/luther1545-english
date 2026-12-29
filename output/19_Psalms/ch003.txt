@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 3
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 A Psalm of Dauid, when he fled before his son Absalom.
+3:2 Ah LORD, how many are my enemies, and so many set themselves against me.
+3:3 Many say of my soul: It has no help with God. Sela.
+3:4 But you, LORD, are the shield for me, and the one who sets me in honor and lifts up my head.
+3:5 I call with my voice to the LORD; then he hears me from his holy mountain. Sela.
+3:6 I lie and sleep and awake; for the LORD holds me.
+3:7 I am not afraid of many hundred thousands who lay themselves round about against me.
+3:8 Up, LORD, and help me, my God; for you strike all my enemies on the cheek, and shatter the teeth of the godless.
+3:9 With the LORD one finds help, and your blessing over your people. Sela.

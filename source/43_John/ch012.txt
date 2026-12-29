@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 12
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 SEchs tage vor den Ostern kam Jhesus gen Bethania / da Lazarus war der verstorbene / welchen Jhesus aufferwecket hatte von den todten.
+12:2 Daselbs machten sie jm ein Abendmal / vnd Martha dienete / Lazarus aber war der einer die mit jm zu tissche sassen.
+XREF: Mat. 26; Mar. 14.
+12:3 DA nam Maria ein pfund Salben / von vngefelschster köstlicher Narden / vnd salbete die füsse Jhesu / vnd trücket mit jrem hare seine Füsse / das Haus aber ward vol vom geruch der Salben.
+12:4 Da sprach seiner Jünger einer / Judas Simonis son Jschariothes / der jn hernach verrhiet /
+12:5 Warumb ist diese Salbe nicht verkaufft vmb drey hundert Grosschen / vnd den Armen gegeben?
+NOTE: Ein grossch hat zu der zeit fast 30. lawen pfennig vnser Meisnisschen müntze gegolten.
+12:6 Das saget er aber nicht / das er nach den Armen fraget / sondern er war ein Dieb / vnd hatte den Beutel / vnd trug was gegeben ward.
+12:7 Da sprach Jhesus / Las sie mit frieden / solchs hat sie behalten / zum tage meiner Begrebnis.
+12:8 Denn Armen habt jr allezeit bey euch / Mich aber habt jr nicht alle zeit.
+12:9 DA erfur viel volcks der Jüden / das er daselbs war / vnd kamen / nicht vmb Jhesus willen allein / sondern das sie auch Lazarum sehen / welchen er von den Todten erweckt hatte.
+12:10 Aber die Hohenpriester trachten darnach / das sie auch Lazarum tödten /
+12:11 Denn vmb seinen willen giengen viel Jüden hin / vnd gleubten an Jhesum.
+12:12 DEs andern tages / viel Volcks das auffs Fest komen war / da es höret / das Jhesus kompt gen Jerusalem /
+12:13 namen sie Palmen zweige / vnd giengen hin aus jm entgegen / vnd schrien / Hosianna / Gelobet sey / der da kompt in dem Namen des HERRN / ein König von Jsrael.
+12:14 Jhesus aber vberkam ein Eselin / vnd reit drauff / Wie denn geschrieben stehet /
+12:15 Fürchte dich nicht du tochter Zion / Sihe / dein König kompt reitende auff einem Eselsfüllen.
+12:16 Solchs aber verstunden seine Jünger zuuor nicht / sondern da Jhesus verkleret ward / da dachten sie dran / das solchs war von jm geschrieben / vnd solchs jm gethan hatten.
+XREF: Matt. 21; Mar. 11; Luc. 19; Psal. 118; Zach. 9.
+12:17 DAs Volck aber das mit jm war / da er Lazarum aus dem Grabe rieff / vnd von den Toddten aufferwecket / rhümete die that.
+12:18 Darumb gieng jm auch das Volck entgegen / das sie höreten / er hette solches Zeichen gethan.
+12:19 Die Phariseer aber sprachen vnternander / Jr sehet / das jr nichts ausrichtet / sihe / alle Welt leufft jm nach.
+12:20 ES waren aber etliche Griechen vnter denen / die hin auff komen waren / das sie anbeteten auff das Fest.
+12:21 Die tratten zu Philippo / der von Bethsaida aus Galilea war / baten jn / vnd sprachen / Herr / wir wolten Jhesum gerne sehen.
+12:22 Philippus kompt vnd sagets Andreas / vnd Philippus vnd Andreas sagtens weiter Jhesu.
+12:23 Jhesus aber antwortet jnen / vnd sprach / Die zeit ist komen / das des menschen Son verkleret werde.
+12:24 Warlich / warlich / Jch sage euch / Es sey denn / das das Weitzenkorn in die erden falle / vnd ersterbe / so bleibts alleine. Wo es aber erstirbet / so bringets viel Früchte.
+12:25 Wer sein Leben lieb hat / der wirds verlieren. Vnd wer sein Leben auff dieser Welt hasset / der wirds erhalten zum ewigen leben.
+12:26 Wer mir dienen wil / der folge mir nach / Vnd wo ich bin / da sol mein Diener auch sein. Vnd wer mir dienen wird / den wird mein Vater ehren.
+XREF: Mat. 16; Mar. 8; Luc. 9.
+12:27 JTzt ist meine Seele betrübet. Vnd was sol ich sagen? Vater hilff mir aus dieser stunde. Doch darumb bin ich in diese stunde komen.
+12:28 Vater verklere deinen Namen. Da kam eine stimme vom Himel / Jch hab jn verkleret / vnd wil jn abermal verkleren.
+12:29 Da sprach das volck das da bey stunde / vnd zuhöret / Es donnerte. Die andern sprachen / Es redte ein Engel mit jm.
+12:30 Jhesus antwortet vnd sprach / Diese stimme ist nicht vmb meinet willen geschehen / sondern vmb ewren willen.
+12:31 JTzt gehet das Gerichte vber die Welt / Nu wird der Fürst dieser welt ausgestossen werden.
+12:32 Vnd ich / wenn ich erhöhet werde / von der erden / so wil ich sie alle zu mir ziehen.
+12:33 Das saget er aber / zu deuten / welchs todes er sterben würde.
+12:34 Da antwortet jm das volck / Wir haben gehöret im Gesetz / das Christus ewiglich bleibe / vnd wie sagestu denn / Des menschen Son mus erhöhet werden? Wer ist dieser menschen Son?
+12:35 Da sprach Jhesus zu jnen / Es ist das Liecht noch eine kleine zeit bey euch. Wandelt die weil jr das Liecht habt / das euch die Finsternisse nicht vberfallen. Wer im finsternis wandelt / der weis nicht wo er hin gehet.
+12:36 Gleubet an das Liecht / die weil jrs habt / Auff das jr des liechtes Kinder seid.
+XREF: Psal. 117.
+12:37 SOlchs redet Jhesus / vnd gieng weg / vnd verbarg sich fur jnen. Vnd ob er wol solche Zeichen fur jnen thet / gleubten sie doch nicht an jn /
+12:38 Auff das erfüllet würde der Spruch des Propheten Jsaia / den er saget / HERR / wer gleubet vnserm predigen / vnd wem ist der Arm des HERRN offenbaret?
+12:39 Darumb kundten sie nicht gleuben / Denn Jsaias saget abermal /
+12:40 Er hat jre Augen verblendet / vnd jr Hertz verstocket / das sie mit den augen nicht sehen / noch mit dem hertzen vernemen / vnd sich bekeren / vnd ich jnen hülffe.
+12:41 Solchs saget Jsaias / da er seine Herrligkeit sahe / vnd redete von jm.
+12:42 Doch der Obersten gleubten viel an jn / Aber vmb der Phariseer willen bekandten sie es nicht / das sie nicht in den Bann gethan würden.
+12:43 Denn sie hatten lieber die ehre bey den Menschen / denn die ehre bey Gott.
+XREF: Jesa. 53; Jesa. 6.
+12:44 JHesus aber rieff / vnd sprach / Wer an mich gleubet / der gleubet nicht an mich / sondern an den / der mich gesand hat.
+12:45 Vnd wer mich sihet / der sihet den / der mich gesand hat.
+12:46 Jch bin komen in die Welt ein Liecht / auff das / wer an Mich gleubet / nicht im finsternis bleibe.
+12:47 Vnd wer meine Wort höret / Vnd gleubet nicht / den werde ich nicht richten / Denn ich bin nicht komen / das ich die Welt richte / sondern das ich die welt selig mache.
+12:48 Wer mich verachtet / vnd nimpt meine wort nicht auff / Der hat schon der jn richtet / das wort / welches ich geredt habe / das wird jn richten am Jüngsten tage.
+12:49 Denn ich habe nicht von mir selber geredt / sondern der Vater der mich gesand hat / der hat mir ein Gebot gegeben / was ich thun vnd reden sol.
+12:50 Vnd ich weis / das sein Gebot / ist das ewige Leben. Darumb das ich rede / das rede ich also / wie mir der Vater gesagt hat.
+XREF: Joh. 5.

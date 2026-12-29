@@ -1,0 +1,14 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 125
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+125:1 A song in the higher choir. Those who hope in the LORD will not fall, but remain forever, like Mount Zion.
+125:2 Around Jerusalem are mountains, and the LORD is around his people, from now on to eternity.
+125:3 For the scepter of the godless will not remain over the little flock of the righteous, so that the righteous do not stretch out their hand to unrighteousness.
+XREF: Psal. 85.
+125:4 LORD, do good to the good and pious hearts.
+125:5 But those who turn aside onto their crooked ways, the LORD will drive away with the evildoers. But peace be over Jsrael.

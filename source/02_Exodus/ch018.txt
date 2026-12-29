@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 18
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 VND da Jethro der Priester in Midian Moses Schweher höret alles was Gott gethan hatte mit Mose / vnd seinem volck Jsrael / das der HERR Jsrael hette aus Egypten gefürt /
+18:2 Nam er Zipora Moses Weib / die er hatte zu rück gesand /
+18:3 sampt jren zween Sönen / Der einer hies Gersom / denn er sprach / Jch bin ein Gast worden in frembden Lande /
+18:4 Vnd der ander Elieser / denn er sprach / Gott meines vaters ist mein Hülffe gewesen / vnd hat mich errettet von dem schwert Pharao.
+XREF: Exod. 2.
+18:5 DA nu Jethro Moses schweher vnd seine Söne vnd sein Weib zu jm kamen in die wüsten / an den berg Gottes / da er sich gelagert hatte /
+18:6 lies er Mose sagen / Jch Jethro dein Schweher bin zu dir komen / vnd dein Weib / vnd jre beide Söne mit jr.
+18:7 Da gieng jm Mose entgegen hinaus / vnd neigt sich fur jm / vnd küsset jn. Vnd da sie sich vnternander gegrüsset hatten / giengen sie in die Hütten.
+18:8 Da erzelet Mose seinem Schweher alles was der HERR Pharao vnd den Egyptern gethan hatte Jsraels halben / vnd alle die mühe / die jnen auff dem wege begegnet war / vnd das sie der HERR errettet hette.
+18:9 JEthro aber frewet sich alle des Guten / das der HERR Jsrael gethan hatte / das er sie errettet hatte von der Egypter hand.
+18:10 Vnd Jethro sprach / Gelobt sey der HERR / der euch errettet hat von der Egypter vnd Pharao hand / der weis sein Volck von Egypten hand zu erretten.
+18:11 Nu weis ich / das der HERR grösser ist denn alle Götter / darumb das sie hohmut an jnen geübt haben.
+18:12 Vnd Jethro Moses schweher nam Brandopffer / vnd opfferte Gott / Da kam Aaron vnd alle Eltesten in Jsrael mit Moses schweher das Brot zu essen fur Gott.
+18:13 Des andern morgens satzt sich Mose / das Volck zu richten / Vnd das volck stund vmb Mose her / von morgen an bis zu abend.
+18:14 Da aber sein Schweher sahe alles was er mit dem Volck thet / sprach er / Was ist das du thust mit dem volck? Warumb sitzest du allein / vnd alles Volck stehet vmb dich her von morgen an bis zu abend?
+18:15 Mose antwortet jm / Das volck kompt zu mir / vnd fragen Gott vmb rat /
+18:16 Denn wo sie was zu schaffen haben / komen sie zu mir / das ich richte zwisschen einem jglichen vnd seinem Nehesten / vnd zeige jnen Gottes Recht vnd seine Gesetz.
+18:17 SEin Schweher sprach zu jm / Es ist nicht gut das du thust /
+18:18 du machest dich zu müde / da zu das Volck auch das mit dir ist / Das gescheffte ist dir zu schweer / du kansts allein nicht ausrichten.
+18:19 Aber gehorche meiner stim / ich wil dir raten / vnd Gott wird mit dir sein. Pflege du des volcks fur Gott / vnd bringe die gescheffte fur Gott /
+18:20 Vnd stelle jnen Rechte vnd Gesetze / das du sie lerest den weg darin zu wandeln / vnd die werck die sie thun sollen.
+NOTE: Jethro rat.
+18:21 SJhe dich aber vmb vnter allem Volck nach redlichen Leuten / die Gott fürchten / warhafftig / vnd dem Geitz feind sind / die setze vber sie / Etliche vber tausent / vber hundert / vber funffzig / vnd vber zehen /
+18:22 das sie das Volck allezeit richten. Wo aber eine grosse Sache ist / das sie die selb an dich bringen / vnd sie alle geringe sachen richten / So wird dirs leichter werden / vnd sie mit dir tragen.
+18:23 Wirstu das thun / so kanstu ausrichten was dir Gott gebeut / vnd alle dis Volck kan mit frieden an seinen Ort komen.
+XREF: Deut. 1.
+18:24 MOse gehorcht seines Schwehers wort / vnd thet alles was er saget /
+18:25 Vnd erwelet redliche Leute aus gantzem Jsrael / vnd macht sie zu Heubter vber das volck / Etliche vber tausent / vber hundert / vber funffzig / vnd vber zehen /
+18:26 das sie das volck alle zeit richten / Was aber schwere Sachen weren / zu Mose brechten / vnd die kleinen sachen sie richten.
+18:27 Also lies Mose seinen Schweher in sein Land ziehen.

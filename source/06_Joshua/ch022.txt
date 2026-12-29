@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 22
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 DA rieff Josua die Rubeniter vnd Gadditer vnd den halben stam Manasse /
+22:2 vnd sprach zu jnen / Jr habt alles gehalten / was euch Mose der knecht des HERRN geboten hat / vnd gehorcht meiner stim in allem das ich euch geboten habe.
+22:3 Jr habt ewr Brüder nicht verlassen eine lange zeit her / bis auff diesen tag / vnd habt gehalten an dem Gebot des HERRN ewrs Gottes.
+22:4 Weil nu der HERR ewr Gott / hat ewre Brüder zu ruge bracht / wie er jnen geredt hat / So wendet euch nu vnd ziehet hin in ewre hütten im Lande ewrs Erbes / das euch Mose der knecht des HERRN gegeben hat jenseid dem Jordan.
+XREF: Num. 32.
+22:5 HAltet aber nur an mit vleis / das jr thut nach dem Gebot vnd Gesetze / das euch Mose der knecht des HERRN geboten hat / Das jr den HERRN ewrn Gott liebet / vnd wandelt auff allen seinen Wegen / vnd seine Gebot haltet / vnd jm anhanget / vnd jm dienet von gantzem hertzen / vnd von gantzer seelen.
+22:6 Also segnet sie Josua / vnd lies sie gehen / Vnd sie giengen zu jren Hütten.
+22:7 DEm halben stam Manasse hatte Mose gegeben zu Basan / die ander helfft gab Josua vnter jren Brüdern disseid dem Jordan gegen abend. Vnd da er sie lies gehen zu jren Hütten / vnd sie gesegenet hatte /
+22:8 sprach er zu jnen / Jr kompt wider heim mit grossem Gut zu ewren Hütten / mit seer viel viehs / silber / gold / ertz / eisen vnd kleidern / So teilet nu den Raub ewrer Feinde aus / vnter ewre Brüder.
+22:9 Also jereten vmb die Rubeniter / Gadditer / vnd der halbe stam Manasse / vnd giengen von den kindern Jsrael aus Silo / die im lande Canaan ligt / das sie ins land Gilead zögen / zum Lande jres Erbes / das sie erbten aus befelh des HERRN durch Mose.
+XREF: Josu. 17.; Num. 32.
+22:10 Vnd da sie kamen an die hauffen am jordan / die im lande Canaan ligen / baweten dieselben Rubeniter / Gadditer / vnd der halbe stam Manasse / daselbs am Jordan einen grossen schönen Altar.
+NOTE: Altar gebawet von den Rubenitern etc.
+22:11 Da aber die kinder Jsrael höreten sagen / Sihe / die kinder Ruben / die kinder Gad / vnd der halbe stam Manasse / haben einen Altar gebawet gegen das land Canaan / an den hauffen am Jordan disseid der kinder Jsrael /
+22:12 Da versamleten sie sich mit der gantzen Gemeine zu Silo / das sie wider sie hinauff zögen mit einem Heer.
+22:13 Vnd sandten zu jnen ins land Gilead / Pinehas den son Eleasar des Priesters /
+NOTE: Pinehas.
+22:14 vnd mit jm zehen öberste Fürsten / vnter den heusern jrer Veter / aus jglichem stam Jsreal einen /
+22:15 Vnd da sie zu jnen kamen ins land Gilead / redten sie mit jnen / vnd sprachen /
+22:16 So lesst euch sagen die gantze Gemeine des HERRN. Wie versündigt jr euch also an dem Gott Jsrael? das jr euch heute keret von dem HERRN / da mit das jr euch einen Altar bawet / das jr abfallet von dem HERRN.
+22:17 Jsts vns zu wenig an der missethat Peor? von welcher wir noch auff diesen tag nicht gereinigt sind / vnd kam ein Plage vnter die Gemeine des HERRN.
+22:18 Vnd jr wendet euch heute von dem HERRN weg / vnd seid heute abtrünnig worden von dem HERRN / das er heute oder morgen vber die gantze gemeine Jsrael erzürne.
+22:19 Duncket euch das Land ewrs Erbes vnreine / So kompt er vber ins Land das der HERR hat / da die Wonung des HERRN stehet / vnd erbet vnter vns / vnd werdet nicht abtrünnig von dem HERRN / vnd von vns / das jr euch einen Altar bawet / ausser dem Altar des HERRN vnsers Gottes.
+22:20 Versündiget sich nicht Achan der son Serah am Verbanten / Vnd der zorn kam vber die gantze gemeine Jsrael / vnd er gieng nicht alleine vnter vber seiner missethat?
+XREF: Josu. 7.
+22:21 DA antworten die kinder Ruben vnd die kinder Gad vnd der halbe stam Manasse / vnd sagten zu den Heubtern vnd Fürsten Jsrael.
+22:22 Der starcke Gott der HERR / der starcke Gott der HERR weis / So weis Jsrael auch / Fallen wir abe oder sündigen wider den HERRN / so helffe er vns heute nicht.
+22:23 Vnd so wir darumb den Altar gebawet haben / das wir vns von dem HERRN wenden wolten / Brandopffer oder Speisopffer drauff opffern / oder Danckopffer drauff thun dem HERRN / So foddere er es.
+22:24 Vnd so wirs nicht viel mehr aus sorge des dings gethan haben / vnd sprachen / Heut oder morgen möchten ewre Kinder zu vnsern Kindern sagen / Was gehet euch der HERR der Gott Jsrael an?
+22:25 Der HERR hat den Jordan zur Grentze gesetzt zwischen vns vnd euch kindern Ruben vnd Gad / jr habt kein teil am HERRN Da mit würden ewr kinder vnser kinder / von der furcht des HERRN weisen.
+22:26 DArumb sprachen wir / Last vns einen Altar bawen / nicht zum Opffer / noch zum Brandopffer /
+22:27 Sondern das er ein Zeuge sey zwisschen vns vnd euch vnd vnsern Nachkomen / das wir dem HERRN dienst thun mögen für jm / mit vnsern Brandopffern / Danckopffern vnd andern Opffern / Vnd ewr kinder heut oder morgen nicht sagen dürffen zu vnsern kindern / Jr habt kein Teil an dem HERRN.
+22:28 Wenn sie aber also zu vns sagen würden / oder zu vnsern Nachkomen heut oder morgen / So künden sie sagen / Sehet die gleichnis des Altars des HERRN / den vnser Veter gemacht haben / nicht zum Opffer / noch zum Brandopffer / Sondern zum Zeugen zwisschen vns vnd euch.
+22:29 Das sey ferne von vns / das wir abtrünnig werden von dem HERRN / das wir vns heute wolten von jm wenden / vnd einen Altar bawen / zum Brandopffer / vnd zum Speisopffer / vnd andern Opffern / ausser dem Altar des HERRN vnsers Gottes / der fur seiner Wonung stehet.
+22:30 DA aber Pinehas der Priester vnd die Obersten der Gemeine / die Fürsten Jsrael / die mit jm waren / höreten diese wort / die die kinder Ruben / Gad vnd Manasse sagten / gefielen sie jnen wol.
+22:31 Vnd Pinehas der son Eleasar des Priesters sprach zu den kindern Ruben / Gad vnd Manasse / Heute erkennen wir / das der HERR vnter vns ist / das jr euch nicht an dem HERRN versündigt habt in dieser that / Nu habt jr die kinder Jsrael errettet aus der Hand des HERRN.
+22:32 DA zoch Pinehas / der son Eleasar des Priesters / vnd die Obersten / aus dem land Gilead / von den kindern Ruben vnd Gad wider ins Land Canaan zu den kindern Jsrael / vnd sagtens jnen an.
+22:33 Das gefiel den kindern Jsrael wol / vnd lobten den Gott der kinder Jsrael / Vnd sagten nicht mehr / das sie hinauff wolten ziehen / mit einem Heer wider sie / zuuerderben das Land / da die kinder Ruben vnd Gad innen woneten.
+22:34 Vnd die kinder Ruben vnd Gad hiessen den Altar / Das er Zeuge sey zwisschen vns / vnd / Das der HERR Gott sey.

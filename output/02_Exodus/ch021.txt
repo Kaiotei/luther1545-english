@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 21
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 These are the rights that you shall lay before them.
+XREF: Leu. 25.; Deut. 15.; Jer. 34.
+21:2 If you buy a Hebrew servant, he shall serve you six years; in the seventh year he shall go out free and loose.
+21:3 If he has come without a wife, then he shall also go out without a wife; but if he has come with a wife, then his wife shall go out with him.
+21:4 But if his master has given him a wife, and she has borne sons or daughters, then the wife and the children shall be her master's, but he shall go out without a wife.
+21:5 But if the servant says, I hold my master dear, and my wife and child; I will not become free,
+21:6 then let his master bring him before the gods, and hold him to the door or post, and bore through his ear with an awl, and he shall be his servant eternally.
+21:7 If anyone sells his daughter as a maidservant, she shall not go out as the servants do.
+21:8 But if she does not please her master, and he will not help her to marriage, then he shall let her be redeemed; but he has no power to sell her among a foreign people, since he has scorned her.
+21:9 But if he betroths her to his son, then he shall do daughter's right to her.
+21:10 But if he gives him another, then he shall not cut short her food, covering, and marriage due.
+21:11 If he does not do these three, then she shall go out free, without ransom.
+21:12 Whoever strikes a human so that he dies shall die the death.
+21:13 But if he has not lain in wait for him, but God has let him fall into his hands without intent, then I will appoint you a place to which he shall flee.
+21:14 But where anyone acts outrageously against his neighbor and slays him with cunning, you shall take that same one from my altar, that one may kill him.
+XREF: Gen. 9.; Leui. 24.; Num. 35.; Deut. 19.
+21:15 Whoever strikes his father or mother shall die the death.
+21:16 Whoever steals a human and sells him, or he is found with him, shall die the death.
+XREF: Deut. 24.
+21:17 Whoever curses father and mother shall die the death.
+XREF: Leu. 20.; Deut. 21.; Deut. 27.; Math. 15.; Mar. 7.
+21:18 If men quarrel with one another, and one strikes the other with a stone or with a fist, so that he does not die, but lies in bed,
+21:19 if he gets up, so that he goes out on his staff, then he who struck him shall be innocent, except that he pay him what he has lost and give the physician's money.
+21:20 Whoever strikes his servant or maidservant with a staff, so that he dies under his hands, shall be punished for it.
+21:21 But if he remains a day or two, then he shall not be punished for it, for it is his money.
+21:22 If men quarrel and injure a pregnant woman, so that her fruit goes from her, and no harm befalls her, then one shall punish him with money, as much as the woman's husband lays upon him, and he shall give it according to the judgment of the arbiters.
+21:23 But if harm comes to her from it, then he shall give soul for soul,
+21:24 eye for eye, tooth for tooth, hand for hand, foot for foot,
+21:25 burn for burn, wound for wound, bruise for bruise.
+XREF: Leu. 24.; Deut. 19.; Math. 5.
+21:26 If anyone strikes his servant or his maidservant in an eye and ruins it, he shall let them go free for the eye.
+21:27 In the same way, if he knocks out a tooth of his servant or maidservant, he shall let them go free for the tooth.
+21:28 If an ox gores a man or woman so that he dies, then one shall stone the ox and not eat its flesh; so the owner of the ox is innocent.
+21:29 But if the ox has been goring before, and it has been told its owner, and he has not secured it, and it kills a man or woman over this, then one shall stone the ox, and its owner shall die.
+21:30 But if a money is laid upon him, then he shall give to redeem his life whatever is laid upon him.
+21:31 In the same way one shall deal with him if it gores a son or daughter.
+21:32 But if it gores a servant or maidservant, then he shall give their master thirty silver shekels, and one shall stone the ox.
+21:33 If anyone opens a pit, or digs a pit, and does not cover it, and an ox or donkey falls into it,
+21:34 then the owner of the pit shall pay it back to the other with money; but the carcass shall be his.
+21:35 If someone's ox gores another's ox so that it dies, then they shall sell the living ox and divide the money, and divide the carcass also.
+21:36 But if it has been known that the ox has been goring before, and its owner has not secured it, then he shall repay an ox for the other, and have the carcass.
+21:37 If anyone steals an ox or sheep, and slaughters it or sells it, he shall give back five oxen for one ox, and four sheep for one sheep.

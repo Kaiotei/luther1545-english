@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 36
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 VND es begab sich im vierzehenden jar des königs Hiskia / zoch der könig zu Assyrien Sanherib er auff wider alle feste Stedte Juda / vnd gewan sie.
+NOTE: Sanherib.
+36:2 Vnd der König zu Assyrien sandte den Rabsake von Lachis gen Jerusalem zu dem könige Hiskia mit grosser macht / Vnd er trat an die wasserrhören des Obernteichs am wege bey dem acker des Ferbers.
+NOTE: Heisst auff deudsch / Ein Ertzschenke.
+XREF: 4. Reg. 18; 2. Par. 32.
+36:3 VND es gieng zu jm er aus Eliakim der son Hilkia / der Hofemeister / vnd Sebena der Cantzler / vnd Joah der son Assaph der Schreiber.
+36:4 Vnd der Ertzschencke sprach zu jnen / Saget doch dem Hiskia / so spricht der grosse König der könig zu Assyrien. Was ist das fur ein Trotz / darauff du dich verlessest?
+36:5 Jch acht / du lessest dich bereden / Das du noch rat vnd macht wissest zu streiten? Auff wen verlessestu denn dich / das du mir bist abfellig worden?
+36:6 Verlessestu dich auff den zubrochen Rohrstab Egypten? welcher so jemand sich drauff lehnet / gehet er jm in die hand vnd durchboret sie. Also thut Pharao der könig zu Egypten allen die sich auff jn verlassen?
+36:7 Wiltu aber mir sagen / Wir verlassen vns auff den HERRN vnsern Gott. Jsts denn nicht der / welchs Höhen vnd Altar der Hiskia hat abgethan? Vnd zu Juda vnd Jerusalem gesagt / Fur diesem Altar solt ir anbeten.
+36:8 WOlan / So nims an mit meinem HERRN dem könige zu Assyrien / Jch wil dir zwey tausent Rosse geben / Las sehen / ob du bey dir kündtest ausrichten die drauff reiten.
+36:9 Wie wiltu denn bleiben fur einem Heubtman der geringsten Diener einem meines Herrn? Vnd du verlesst dich auff Egypten vmb der Wagen vnd Reuter willen.
+36:10 Dazu / meinstu das ich on den HERRN bin er auff gezogen in dis Land / dasselbige zuuerderben? Ja der HERR sprach zu mir / Zeuch hin auff in dis Land / vnd verderbe es.
+36:11 ABer Eliakim vnd Sebena vnd Joah sprachen zum Ertzschencken / Lieber rede mit deinen Knechten auff Syrisch / denn wir verstehens wol / vnd rede nicht auff Jüdisch mit vns fur den ohren des Volcks / das auff der Mauren ist.
+36:12 Da sprach der Ertzschencke / Meinstu / das mein Herr mich zu deinem Herrn oder zu dir gesand habe / solche wort zu reden / vnd nicht viel mehr zu den Mennern die auff der mauren sitzen / das sie sampt euch jren eigen Mist fressen vnd jren Harm sauffen.
+36:13 Vnd der Ertzschencke stund vnd rieff laut auff Jüdisch / vnd sprach / Höret die wort des grossen Königes / des königes zu Assyrien /
+36:14 so spricht der König / Lasst euch Hiskia nicht betriegen / Denn er kan euch nicht erretten.
+36:15 Vnd last euch Hiskia nicht vertrösten auff den HERRN / das er sagt / Der HERR wird vns erretten / vnd diese Stad wird nicht in die hand des Königes zu Assyrien gegeben werden.
+36:16 GEhorcht Hiskia nicht / Denn so spricht der König zu Assyrien. Thut mir zu dancke / vnd gehet zu mir er aus / So solt jr ein jglicher von seinem Weinstock vnd von seinem Feigenbaum essen / vnd aus seinem Brun trincken.
+36:17 Bis das ich kome vnd hole euch in ein Land / wie ewer land ist / ein land / da Korn vnd Most innen ist / ein land / da Brot vnd Weinberge innen sind.
+36:18 LAsst euch Hiskia nicht bereden / das er sagt / Der HERR wird vns erlösen. Haben auch der Heiden Götter ein jglicher sein Land errettet von der hand des Königes zu Assyrien?
+36:19 Wo sind die Götter zu Hamath vnd Arpad? Wo sind die Götter Sepharuaim? Haben sie auch Samaria errettet von meiner hand?
+36:20 Welcher vnter allen Göttern dieser Lande hat sein land errettet von meiner hand? das der HERR solte Jerusalem erretten von meiner hand?
+XREF: Sup. 10.
+36:21 SJE schwiegen aber stille vnd antworten jm nichts / Denn der König hatte geboten vnd gesagt / Antwortet jm nichts.
+36:22 Da kamen Eliakim der son Hilkia der Hofemeister / vnd Sebna der Cantzler / vnd Joah der son Assaph der Schreiber mit zurissen Kleidern / vnd zeigten jm an die wort des Ertzschencken.

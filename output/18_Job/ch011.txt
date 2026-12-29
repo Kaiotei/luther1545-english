@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 11
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 Then Zophar of Naema answered and said:
+NOTE: Zophar.
+11:2 When one has spoken long, must he not also listen? Must a babbler then always be right?
+11:3 Must people keep silent before your great chatter, so that you mock and no one shames you?
+11:4 You say: My speech is pure, and I am clean before your eyes.
+11:5 Ah, that God would speak with you and open his lips,
+11:6 and show the secret wisdom; for he would still have much more to do with you, so that you may know that he does not remember all your sin.
+11:7 Do you think that you know as much as God knows, and will hit on everything as perfectly as the Almighty?
+11:8 He is higher than heaven; what will you do? Deeper than hell; what can you know?
+11:9 Longer than the earth, and broader than the sea.
+11:10 If he overturns them or hides them or throws them into a heap, who will hinder him?
+11:11 For he knows the loose people; he sees the wickedness, and should he not notice it?
+11:12 A useless man puffs himself up, and a born human wants to be like a young wild beast.
+NOTE: That is, free and of his own will.
+11:13 If you had directed your heart and spread out your hands to him;
+11:14 if you had put far from you the wickedness that is in your hand, so that no wrong remained in your hut;
+11:15 then you might lift up your face without blame, and would be firm and not be afraid.
+11:16 Then you would forget the toil, and remember it as little as the water that passes by.
+11:17 And the time of your life would rise like the midday, and the darkness would become a bright morning.
+11:18 And you could comfort yourself that there is hope, and would come to the grave with rest.
+11:19 And you would lie down, and no one would startle you, and many would plead before you.
+11:20 But the eyes of the godless will languish, and they will not be able to escape; for their hope will fail their soul.

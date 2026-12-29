@@ -1,0 +1,68 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 10
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 VND er rieff seine zwelff Jüngere zu sich / vnd gab jnen macht / vber die vnsaubern Geister / Das sie die selbigen austrieben / vnd heileten allerley Seuche vnd allerley Kranckheit.
+XREF: Marc. 6; Luc. 9.
+10:2 DJe namen aber der zwelff Apostel sind diese / Der erst / Simon / genant Petrus / vnd Andreas sein bruder / Jacobus Zebedei son / vnd Johannes sein bruder /
+10:3 Philippus vnd Bartholomeus / Thomas vnd Mattheus der Zölner / Jacobus Alphei son / Lebbeus mit dem zunamen Thaddeus /
+NOTE: Jst der frome Judas.
+10:4 Simon von Cana / Vnd Judas Jscharioth / welcher jn veriet.
+XREF: Marc. 3; Luc. 6; Act. 1.
+10:5 DJese zwelffe sandte Jhesus / gebot jnen / vnd sprach / Gehet nicht auff der Heiden strassen / vnd ziehet nicht in der Samariter stedte /
+10:6 Sondern gehet hin zu den verloren Schafen / aus dem hause Jsrael.
+10:7 Gehet aber vnd predigt / vnd sprecht / Das Himelreich ist nahe her bey komen.
+10:8 Machet die Krancken gesund / Reiniget die Aussetzigen / Wecket die Todten auff / Treibet die Teufel aus / Vmb sonst habt jrs empfangen / vmb sonst gebet es auch.
+XREF: Mar. 6; Luc. 9.
+10:9 JR solt nicht Gold / noch Silber / noch Ertz in ewren Gürteln haben /
+NOTE: Das heisst hie haben / wie die Geitzigen den Mammon haben / welche mit dem hertzen daran hangen / vnd sorgen / welchs hindert das Predigampt. Aber zur not vnd brauch hatte Christus selbs Gelt / Beutel vnd Brotkörbe.
+10:10 auch keine Taschen zur wegfart / auch nicht zween Röcke / keinen Schuch / auch keinen Stecken. Denn ein Erbeiter ist seiner Speise werd.
+10:11 WO jr aber in eine Stad oder Marck gehet / da erkündiget euch / Ob jemand darinnen sey / der es werd ist / Vnd bey dem selben bleibet / bis jr von dannen ziehet.
+10:12 Wo jr aber in ein Haus gehet / so grüsset dasselbige /
+10:13 Vnd so es dasselbig Haus werd ist / wird ewer Friede auff sie komen. Jst es aber nicht werd / So wird sich ewer Friede wider zu euch wenden.
+XREF: Luc. 10.
+10:14 VND wo euch jemand nicht annemen wird / noch ewer Rede hören / So gehet eraus / von dem selben Hause oder Stad / vnd schüttelt den staub von ewren Füssen.
+NOTE: Also gar nichts solt jr von jnen nemen / das jr auch jren staub von schuhen schüttelt / Das sie erkennen / das jr nicht ewren nutz / sondern jre seligkeit gesucht habt.
+10:15 Warlich / Jch sage euch / dem Lande der Sodomer vnd Gomorrer wird es treglicher ergehen am jüngsten Gericht / denn solcher Stad.
+XREF: Act. 13.
+10:16 SJhe / Jch sende euch wie Schafe / mitten vnter die Wolffe. Darumb seid klug / wie die Schlangen / vnd on falsch / wie die Tauben.
+10:17 Hüttet euch aber für den Menschen / Denn sie werden euch vberantworten fur jre Ratheuser / vnd werden euch geisseln in jren Schulen.
+10:18 Vnd man wird euch fur Fürsten vnd Könige füren / vmb meinen willen / Zum zeugnis vber sie vnd vber die Heiden.
+XREF: Luc. 10.
+10:19 WEnn sie euch nu vberantworden werden / So sorget nicht / wie oder was jr reden solt / Denn es sol euch zu der stunde gegeben werden / was jr reden solt.
+10:20 Denn jr seid es nicht die da reden / Sondern ewers Vaters geist ist es / der durch euch redet.
+10:21 ES wird aber ein Bruder den andern zum tod vberantworten / vnd der Vater den Son / vnd die Kinder werden sich empören wider jre Eltern / vnd jnen zum tode helffen /
+10:22 Vnd müsset gehasset werden von jederman / vmb meines Namens willen. Wer aber bis an das ende beharret / der wird selig.
+XREF: Joh. 15.
+10:23 WEnn sie euch aber in einer Stad verfolgen / So fliehet in eine andere. Warlich / Jch sage euch / Jr werdet die stedte Jsrael nicht ausrichten / bis des Menschen Son komet.
+NOTE: Als wolt er sprechen / Jch weis wol das sie euch verfolgen werden / Denn dis Volck wird das Euangelium verfolgen / vnd nicht bekeret werden / bis zum ende der welt.
+10:24 DEr Jünger ist nicht vber seinen Meister / noch der Knecht vber den Herrn.
+10:25 Es ist dem Jünger gnug / das er sey wie sein Meister / vnd der Knecht wie sein Herr. Haben sie den Hausvater Beelzebub geheissen / Wie viel mehr werden sie seine Hausgenossen also heissen?
+10:26 Darumb fürchtet euch nicht fur jnen. Es ist nichts verborgen / das nicht offenbar werde / Vnd ist nichts heimlich / das man nicht wissen werde.
+XREF: Luc. 6; Joh. 13; Joh. 15.
+10:27 Was ich euch sage im finsternis / das redet im liecht / Vnd was jr höret in das ohre / Das predigt auff den Dechern.
+XREF: Marc. 4; Luc. 8; Luc. 12.
+10:28 VND fürchtet euch nicht fur denen / die den Leib tödten / vnd die Seele nicht mögen tödten. Fürchtet euch aber viel mehr fur dem / der Leib vnd Seele verderben mag / in die Helle.
+10:29 Kaufft man nicht zween Sperlinge vmb einen pfennig? Noch felt der selbigen keiner auff die erden / on ewrn Vater.
+10:30 Nu aber sind auch ewre hare auff dem Heubt alle gezelet.
+10:31 Darumb fürchtet euch nicht / Jr seid besser denn viel Sperlinge.
+XREF: Luc. 12.
+10:32 DArumb / Wer mich bekennet fur den Menschen / Den wil ich bekennen fur meinem himlischen Vater.
+10:33 Wer mich aber verleugnet fur den Menschen / Den wil ich auch verleugnen fur meinem himlischen Vater.
+XREF: Marc. 8; Luc. 9; Luc. 12.
+10:34 JR solt nicht wehnen / Das ich komen sey / Friede zu senden auff Erden / Jch bin nicht komen Friede zu senden / Sondern das Schwert.
+10:35 Denn ich bin komen / den Menschen zu erregen wider seinen Vater / vnd die Tochter wider jre Mutter / vnd die Schnur wider jre Schwiger.
+10:36 Vnd des menschen Feinde werden seine eigen Hausgenossen sein.
+XREF: Luc. 12; Mich. 7.
+10:37 WEr Vater vnd Mutter mehr liebet / denn Mich / Der ist mein nicht werd. Vnd wer Son vnd Tochter mehr liebet / denn Mich / Der ist mein nicht werd.
+10:38 Vnd wer nicht sein Creutz auff sich nimpt / vnd folget mir nach / Der ist mein nicht werd.
+10:39 Wer sein Leben findet / der wirds verlieren / Vnd wer sein Leben verleurt vmb meinen willen / der wirds finden.
+XREF: Luc. 14; Luc. 17; Joh. 12.
+10:40 WEr euch auffnimpt / der nimpt Mich auff / Vnd wer Mich auffnimpt / der nimpt Den auff / der Mich gesand hat.
+10:41 Wer einen Propheten auffnimpt / in eines Propheten namen / Der wird eines Propheten lohn empfahen. Wer einen Gerechten auffnimpt / in eines Gerechten namen / Der wird eines gerechten lohn empfahen.
+10:42 Vnd wer dieser Geringsten einen nur mit einem Becher kaltes Wassers trenckt / in eines Jünger namen / Warlich ich sage euch / Es wird jm nicht vnbelohnet bleiben.
+XREF: Marc. 9; Luc. 10; Joh. 13.

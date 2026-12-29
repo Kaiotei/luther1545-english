@@ -1,0 +1,75 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 13
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 But there were at Antioch in the congregation prophets and teachers, namely, Barnabas, and Simon called Niger, and Lucius of Cyrene, and Manaen, raised with Herodes the four-prince, and Saulus.
+13:2 But as they served the Lord and fasted, the Holy Spirit said, Set apart for me Barnabas and Saulus, for the work to which I have called them.
+NOTE: Barnabas, Saulus.
+13:3 Then they fasted and prayed, and laid the hands on them, and let them go.
+13:4 And as they were sent out by the Holy Spirit, they came to Seleucia, and from there they sailed to Cyprus.
+13:5 And when they came into the city Salamis, they announced the word of God in the Jews' schools. But they also had Johannes as a servant.
+13:6 And when they had gone through the island as far as the city Paphos, they found a sorcerer and false prophet, a Jew who was called BarJehu,
+NOTE: That is in German, a son of God. For the Hebrew speech names God Jehu, that is, the name Tetragrammaton, of which the Jews invent much wonder. So this sorcerer will also have used that same name, as now the sorcerers use the cross and other holy words and signs.
+13:7 who was with Sergius Paulus the land-governor, an understanding man. That same one called Barnabas and Saulus to himself, and desired to hear the word of God.
+NOTE: Sergius.
+13:8 Then the sorcerer Elymas stood against them (for so his name is interpreted), and sought to turn the land-governor from the faith.
+NOTE: It sounds in Hebrew almost as if he had named himself Eli Messia, that is, God's king, or one anointed of God. For the Jews, and especially such people, are accustomed to carry high divine names.
+13:9 But Saulus, who is also called Paulus, full of the Holy Spirit, looked at him,
+13:10 and said, O you child of the devil, full of all cunning and all knavery, and enemy of all righteousness, you do not cease to turn away the right ways of the Lord.
+13:11 And now see, the hand of the Lord comes over you, and you shall be blind, and not see the sun for a time. And at once darkness and gloom fell on him, and he went about and sought hand-leaders.
+13:12 When the land-governor saw what happened, he believed, and wondered at the teaching of the Lord.
+NOTE: He is indeed also, without Law and merit, a Christian and holy, although he is a Gentile and a worldly lord.
+13:13 But when Paulus and those who were about him sailed from Paphos, they came to Perga in the land Pamphylia. But Johannes departed from them, and went again to Jerusalem.
+13:14 But they went on from Perga, and came to Antioch in the land Pisidia, and went into the school on the Sabbath day, and sat themselves.
+13:15 But after the reading of the Law and the prophets, the chiefs of the school sent to them, and had it said to them, Dear brothers, if you will speak something, and admonish the people, then say it.
+13:16 Then Paulus stood up, and beckoned with the hand, and said, You men of Jsrael, and you who fear God, listen.
+NOTE: Paulus preaches at Antioch in Pisidia, etc.
+13:17 The God of this people has chosen out our fathers, and lifted up the people when they were strangers in the land of Egypt, and with a high arm he led them out of the same,
+13:18 and for forty years long he bore with their ways in the wilderness.
+13:19 And he wiped out seven peoples in the land Canaan, and dealt out those lands among them by lot.
+13:20 After that he gave them judges about four hundred and fifty years, until the prophet Samuel.
+NOTE: Some texts have four hundred. But the histories and the reckoning of the years do not allow it. It is the writer's error, who has written four for three, which has easily happened in the Greek.
+13:21 And from then on they asked for a king. And God gave them Saul, the son of Kish, a man of the lineage of Benjamin, forty years.
+XREF: Exod. 13; Josu. 13; 1. Reg. 8.
+13:22 And when he did that same one away, he raised up Dauid over them as king, of whom he witnessed, I have found Dauid, the son of Jesse, a man after my heart. He shall do all my will.
+13:23 Out of this one's seed God, as he has promised, has fathered Jhesum for the people of Jsrael as Savior.
+13:24 As then Johannes beforehand preached to the people of Jsrael the baptism of repentance, before he began.
+13:25 But when Johannes fulfilled his course, he said, I am not he for whom you hold me. But see, he comes after me, whose shoes of his feet I am not worthy to loose.
+XREF: 1. Reg. 16; Matt. 3; Mar. 1; Joh. 1.
+13:26 You men, dear brothers, you children of the lineage of Abraham, and those among you who fear God, to you the word of this salvation is sent.
+13:27 For those who dwell at Jerusalem, and their chiefs, because they did not know this one, nor the voice of the prophets (which are read on all Sabbaths), have fulfilled those same ones with their judging.
+NOTE: See there, that one can well chatter much of Christ, and yet deny and kill that same one.
+13:28 And although they found no cause of death in him, they still asked Pilatus to kill him.
+13:29 And when they had completed everything that is written of him, they took him from the wood, and laid him in a grave.
+13:30 But God has raised him from the dead,
+13:31 and he has appeared many days to those who had gone up with him from Galilee to Jerusalem, who are his witnesses to the people.
+13:32 And we also announce to you the promise that has happened to our fathers,
+13:33 that God has fulfilled that same one to us, their children, in that he has raised Jhesum, as it stands written in the first psalm, You are my Son. Today I have fathered you.
+13:34 But that he has raised him from the dead, that he shall decay no more, he speaks thus, I will promise you the grace of Dauid, and keep it faithfully.
+13:35 Therefore he also says in another place, You will not allow it, that your Holy One see the decay.
+13:36 For Dauid, when he had served the will of God in his time, fell asleep, and was laid to his fathers, and has seen the decay.
+13:37 But he whom God has raised has not seen the decay.
+XREF: Psal. 2; Jesa. 55; Psal. 16.
+13:38 So let it now be known to you, dear brothers, that forgiveness of sins is announced to you through this one, and of all that through which you could not become righteous in the law of Moses.
+13:39 But whoever believes in this one is righteous.
+13:40 See to it now, that there not come over you what is said in the prophets,
+13:41 See, you despisers, and wonder, and become nothing. For I do a work in your times which you will not believe, if someone tells it to you.
+XREF: Aba. 1.
+13:42 But when the Jews went out of the school, the Gentiles asked that between Sabbaths they tell them the words.
+13:43 And when the congregation of the school went apart, many Jews and God-fearing Jewish companions followed after Paulus and Barnabas. But they spoke to them, and admonished them that they should remain in the grace of God.
+13:44 But on the following Sabbath almost the whole city came together to hear the word of God.
+13:45 But when the Jews saw the people, they became full of envy, and contradicted what was said by Paulus, contradicted, and blasphemed.
+13:46 But Paulus and Barnabas spoke freely, openly, To you the word of God had to be said first. But now you push it from you, and do not count yourselves worthy of eternal life. See, so we turn ourselves to the Gentiles.
+13:47 For thus the LORD has commanded us, I have set you as a light for the Gentiles, that you be the salvation to the end of the earth.
+XREF: Jesa. 49.
+13:48 But when the Gentiles heard it, they became glad, and praised the word of the Lord, and became believing, as many of them as were ordained to eternal life.
+NOTE: By the word, without the Law and works, these are converted.
+13:49 And the word of the Lord was spread through the whole region.
+13:50 But the Jews stirred the devout and honorable women, and the chiefs of the city, and raised up a persecution over Paulus and Barnabas, and pushed them out to their borders.
+13:51 But they shook the dust from their feet over them, and came to Iconium.
+13:52 But the disciples became full of joy and of the Holy Spirit.
+XREF: Matt. 10.

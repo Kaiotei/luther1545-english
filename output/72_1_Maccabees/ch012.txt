@@ -1,0 +1,64 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 12
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 But when Jonathan saw that he had now gained room, he chose some whom he sent to Rome, to renew the covenant with the Romans, and set it up again.
+12:2 He also wrote to those of Sparta, and to other places besides.
+12:3 Now when the messengers came to Rome, they went before the council, and said, Jonathan the high priest, and the Jewish people, have sent us, to renew again the covenant that was once made between us.
+12:4 And the Romans gave them letters and safe-conduct, so that they might go home again securely.
+XREF: Sup. 8.
+12:5 And Jonathan wrote thus to those of Sparta:
+12:6 Jonathan the high priest, and the elders of the people, and the priests, and the Jewish people, send their greeting to their brothers, those of Sparta.
+12:7 Some years ago your king Areus wrote to our high priest Onias, that you are our brothers, as that same letter reads.
+12:8 And Onias received your messenger honorably, and took on the friendship and the covenant of which it was written in the letter.
+12:9 Though we now do not need foreign help, and have comfort in God's word, which we read daily,
+12:10 yet nonetheless we send a message to you, to renew and confirm the brotherhood and friendship between us, so that we not forget that same; for it is now a long time since you sent to us.
+12:11 Therefore know that we always, on feast-days and all other days, when one offers, remember you in our prayer and offering, as it is due, to remember the brothers.
+12:12 And your honor and welfare is a joy to us.
+12:13 But we have meanwhile suffered great need, and had hard wars with the kings round about.
+12:14 But we have not wanted to trouble you and other our friends and covenant-companions in these our wars,
+12:15 for we have had help from heaven, and God has protected us against our enemies, and pressed the enemies down.
+12:16 But since we now send these our messengers, Numenius the son of Antiochi, and Antipater the son of Jasonis, to the Romans, to renew the friendship and alliance with them again,
+12:17 we have commanded them besides, that they should also go to you, and say you our greeting, and hand over this letter, to renew our brotherhood,
+12:18 and ask for an answer.
+12:19 But this is the copy of the letter which Areus the king at Sparta had once sent us:
+12:20 Areus the king at Sparta sends his greeting to Onias the high priest.
+NOTE: Areus was the third king at Sparta before the last, and had made great wars with the kings out of Macedonia, and had good luck, and helped those of Athens against Antigonus, and reached the time of Antiochus the Great. Shortly after this Areus, Sparta came under the Romans.
+12:21 We find in our old writings that those of Sparta and the Jews are brothers, since both peoples come from Abraham.
+12:22 Now that we know such, we ask, you would write to us how it goes with you.
+12:23 And if it pleases you, our cattle, goods, and property, and what we can, shall be as if it were your own, and what is yours shall be as if it were our own. This we have commanded to be shown to you.
+12:24 After that Jonathan heard that the captains of Demetrius came again with greater might than before, and would overrun him.
+12:25 Therefore he went out from Jerusalem against them into the land of Hemath; for he would not wait, so that they fell into his land before him.
+12:26 Now when he sent scouts into the enemies' camp, they came and said that the enemies had resolved to fall upon him this night.
+12:27 Therefore Jonathan commanded his army in the evening, that they should watch, and be in armor and armed the whole night. And he appointed people round about the camp into the shield-watch.
+12:28 But when the enemies saw that Jonathan was armed for battle, a fear came on them, so that they broke up, and went away. And so that one should not mark such, they had many fires made here and there in the camp.
+12:29 Therefore Jonathan did not think that they were going away, until early in the morning; for he saw the fires here and there in the camp.
+12:30 But in the morning he chased after them, and could not overtake them; for they were already over the water Eleutherus.
+12:31 Then Jonathan turned against the Arabs, who are called Zabdei, struck and plundered them,
+12:32 and turned again to Damasco, and laid waste all the land round about.
+12:33 But Simon went to Ascalon, and into the fortified cities by it. After that he turned to Joppe,
+12:34 for he learned that they would give themselves over to the captains of Demetrius. Therefore he came beforehand, and took in Joppe, and laid war-people in it, to guard the city.
+12:35 After that Jonathan came home again, and held counsel with the elders in the people, that one should fortify some cities in Judea,
+12:36 and make the walls at Jerusalem higher, and build a high wall between the castle and the city, so that the city would be separated from the castle, so that those on the castle could not fall out into the city, and that one might lead and sell them nothing.
+12:37 Now when the people came together and began to build, since the wall over the brook toward morning had fallen in, they built that same piece again, which is called Caphnatha.
+12:38 And Simon built the castle Adida at Sephela, and made it firm, and guarded it with a strong gate.
+12:39 Now Tryphon intended to bring the kingdom of Asie to himself, and set the crown on, and kill the young Antiochum the king.
+12:40 But since he feared Jonathan would bar it, and go against him, he also strove after how he might catch Jonathan, and kill him. Therefore he went to Bethsan.
+12:41 Then Jonathan also came there with forty thousand men, well armed.
+12:42 But when Tryphon saw that Jonathan had a great might with him, he feared, and dared not undertake anything publicly against him,
+12:43 but received him gloriously, and commanded his friends to hold him honorably, and gave him gifts, and commanded his army that they should be obedient to Jonathan, as to himself.
+12:44 And he said to Jonathan, Why do you make the people such toil, when we yet have no war?
+12:45 Let them go home again. Alone, choose yourself few people, who remain with you, and go with me to Ptolemais. This city I will give in to you, and the other fortified cities, and I will command to you all the war-people and officers; for I must go away again. Also I alone have now come here for that. Therefore you would go with me.
+12:46 Jonathan believed him, and let his people go home from him, into the land of Juda,
+12:47 and kept alone three thousand with him. Of those he sent two thousand into Galileam, but the one thousand went with him.
+12:48 Now when Jonathan came into the city of Ptolemais, Tryphon had the gates shut, and took Jonathan captive, and had his people stabbed.
+12:49 And he sent foot-people and horsemen into Galilee, onto the wide field, to kill the other war-people of Jonathan also.
+12:50 But when they learned that Jonathan was captive and had perished, together with his people, they admonished one another, and armed themselves for battle, and went confidently against the enemies.
+12:51 But when the enemies saw that their life should count for them, since these would defend themselves,
+12:52 they turned again, and went away. Then the people also went home again into the land of Juda, with peace, and lamented Jonathan and the others who had perished with him. And all Jsrael mourned greatly for Jonathan.
+12:53 And all the heathen round about began to boast at the people, and plague them, and said,
+12:54 They have no head and no protection any more. Now we will overrun them, and root them out, and wipe out their name on earth.

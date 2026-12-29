@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — 2 Maccabees (2 Makkabäer) 11
+# German short name: 2Makk
+# Folder: 73_2_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 Now when Lysias, the king's guardian and cousin and chief counselor, learned all this, it hurt him greatly,
+11:2 and he brought together eighty thousand men, and the whole horsemen's gear, and went against the Jews, with the opinion that he would set heathen in the city,
+11:3 and use the temple for his yearly profit, like other heathen-churches, and lend out the priesthood yearly.
+11:4 But he did not think that God was yet mightier, but swaggered on the great heap that he had on horse and foot, and on the eighty elephants.
+11:5 Now when he came into Judea, he camped before a village named Bethzura, which lay about five field-ways from Jerusalem, in a mountain.
+11:6 But when Maccabeus and his own heard that he stormed the village, they and the whole heap asked the LORD, with sighs and tears, that he would send a good angel, who would help Jsrael.
+11:7 And Maccabeus was the first who armed himself, and admonished the others, that they would wager themselves with him, and help their brothers,
+11:8 and so went out with one another. But as soon as they came out before the city of Jerusalem, one appeared to them on horseback, in a white garment and golden armor, and went before them.
+11:9 Then they all praised the merciful God, and became bold, so that they would strike their enemies, even if they were the wildest beasts, and had iron walls before them.
+11:10 With such a courage the whole gear traveled on, together with their helper, whom the merciful God had sent them from heaven,
+11:11 and attacked their enemies like the lions, and slew eleven thousand of them on foot, and sixteen hundred on horse.
+11:12 And they drove all the others into flight, so that the greatest heap, which got away, was wounded. And Lysias himself also fled shamefully, and escaped.
+11:13 But Lysias was an understanding man. Now when he considered with himself the battle that he had lost, and saw that the Jewish people was invincible, because God the Almighty so stood by them, he sent to them, and offered them peace,
+11:14 and promised them besides, he would move the king to this, that he became their good friend.
+11:15 Maccabeus let it please him well; for he saw that it was the best. And the king consented to the treaty that Lysias had made with Maccabeus and the Jews.
+XREF: 1. Mac. 6.
+11:16 And the letter that Lysias wrote to the Jews reads thus: Lysias sends his greeting to the Jews.
+11:17 John and Absolom, your envoys, have brought a letter, and asked about the matter for which they were sent.
+11:18 What has now been to be shown to the king, I have done. And he has consented to everything that is useful.
+11:19 If you will now keep faithfulness and faith, I will also henceforth apply myself, so that I accomplish what is best for you.
+11:20 And of each article in particular, your envoys and mine have command to instruct you further. Herewith, God be commanded.
+11:21 Dated in the 148th year, on the 24th day of the month Dioscorus.
+11:22 The king's letter reads thus: King Antiochus sends his greeting to his brother Lysias.
+11:23 After our father has departed from here, and become a god, nothing is dearer to us than that there be peace in our kingdom, so that everyone can wait on what is his.
+11:24 Now we hear that the Jews have not wanted to consent to the changing of their service of God into the heathen manner, but will remain with their faith, and therefore ask that one would let them remain with it.
+11:25 Now because we regard it as good, that this people also live in peace, and be quiet, our opinion is that one give them their temple in again, and let them remain with their government and being, as their forefathers have kept it.
+11:26 Therefore you would send some to them, and set up peace with them, so that they, when they know our opinion, be secure, and may wait on their doings without any care.
+11:27 The king's letter to the Jews reads thus: King Antiochus sends his greeting to the council and the congregation of the Jews.
+11:28 If it went well with you all, that we would gladly hear. It still goes well with us.
+11:29 Menelaus has reported to us how you desire to travel into our land, and practise your trade with us.
+11:30 Therefore all the Jews who will travel between here and the thirtieth day of April shall have free safe-conduct,
+11:31 to hold themselves with eating and other things according to their Law, as before. No harm shall also befall anyone, for the sake of what has been done against us till now.
+11:32 For a witness of that, I have wanted to send Menelaus to you, to report to you further of it.
+11:33 Herewith, God be commanded. In the 148th year, on the 15th day of April.
+11:34 The Romans also wrote to the Jews, as follows: Quintus Mutius and Titus Manlius, the messengers of the Romans, send their greeting to the Jews.
+11:35 Everything that Lysias, the king's cousin, has granted you, we also consent to.
+11:36 But because he regards it as good that one let some articles come to the king, consult among yourselves, and send someone to us as soon as possible, so that we agree with one another; for we now go to Antioch.
+11:37 Therefore hurry yourselves, and send some, so that we know what you are minded.
+11:38 Herewith, God be commanded.

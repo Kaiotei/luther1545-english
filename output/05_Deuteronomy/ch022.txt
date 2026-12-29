@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 22
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 When you see your brother's ox or sheep going astray, then you shall not withdraw yourself from them, but shall lead them back to your brother.
+22:2 But if your brother is not near you, and you do not know him, then you shall take them into your house, that they be with you until your brother seeks them, and then give them back to him.
+22:3 So you shall do with his donkey, with his garment, and with everything lost that your brother loses and you find it; you cannot withdraw yourself.
+XREF: Exo. 23.
+22:4 When you see your brother's donkey or ox fall on the way, then you shall not withdraw yourself from it, but shall help it up.
+XREF: Matt. 12.; Luc. 14.
+22:5 A woman shall not wear man's gear, and a man shall not put on women's garments; for whoever does such is an abomination to the LORD your God.
+22:6 When you find a bird's nest on the way, on a tree or on the ground, with young or with eggs, and the mother sits on the young or on the eggs, then you shall not take the mother with the young,
+22:7 but you shall let the mother fly and take the young, so that it go well with you and you live long.
+22:8 When you build a new house, then make a railing around it on your roof, so that you do not load blood on the house if anyone fell down from it.
+22:9 You shall not sow your vineyard with various kinds, so that you do not sanctify to the fullness such seed (which you have sown) beside the yield of the vineyard.
+22:10 You shall not plow with an ox and a donkey together.
+22:11 You shall not put on a garment of wool and linen mixed together.
+22:12 You shall make yourself little flaps at the four corners of your mantle with which you cover yourself.
+XREF: Leui. 19.; Num. 15.
+22:13 When anyone takes a wife and becomes hostile to her when he has lain with her,
+22:14 and lays something shameful on her, and brings out an evil report over her, and says: This woman I have taken, and when I went to her, I did not find her a virgin,
+22:15 then the father and mother of the girl shall take her and bring out the girl's virginity before the elders of the city in the gate.
+22:16 And the girl's father shall say to the elders: I have given my daughter to this man as wife; now he has become hostile to her,
+22:17 and lays a shameful thing on her and says, I have not found your daughter a virgin. Here is the virginity of my daughter. And they shall spread out the garments before the elders of the city.
+22:18 Then the elders of the city shall take the man and discipline him,
+22:19 and fine him a hundred shekels of silver and give them to the girl's father, because he has defamed a virgin in Jsrael; and he shall have her as wife, so that he may not let her go his life long.
+22:20 But if it is the truth that the girl is not found a virgin,
+22:21 then one shall lead her out before the door of her father's house, and the people of the city shall stone her to death, because she has committed a folly in Jsrael and has whored in her father's house; and you shall put the evil away from you.
+XREF: Num. 5.
+22:22 When anyone is found who sleeps with a woman who has a husband, then they shall both die, the man and the woman with whom he has slept; and you shall put the evil away from Jsrael.
+XREF: Leui. 20.
+22:23 When a girl is betrothed to someone, and a man gets her in the city and sleeps with her,
+22:24 then you shall lead them both out to the city gate and stone them both, that they die: the girl because she did not cry out, since she was in the city; the man because he has disgraced his neighbor's wife; and you shall put the evil away from you.
+22:25 But when anyone gets a betrothed girl in the field, and seizes her and sleeps with her, then the man alone who has slept with her shall die,
+22:26 and to the girl you shall do nothing; for she has done no sin worthy of death. But just as when anyone rose against his neighbor and struck his soul dead, so is this also.
+22:27 For he found her in the field, and the betrothed girl cried out, and there was no one who helped her.
+22:28 When anyone comes upon a virgin who is not betrothed, and seizes her and sleeps with her, and it is so found,
+22:29 then he who has lain with her shall give her father fifty shekels of silver, and shall have her as wife, because he has weakened her; he cannot let her go his life long.

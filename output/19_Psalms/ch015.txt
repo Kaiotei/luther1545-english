@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 15
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 A Psalm of Dauid. LORD, who will dwell in your hut? Who will remain on your holy mountain?
+15:2 Whoever goes along blameless, and does right, and speaks the truth from the heart;
+15:3 whoever does not slander with his tongue, and does no harm to his neighbor, and does not revile his neighbor;
+15:4 whoever regards the godless as nothing, but honors the God-fearing; whoever swears to his neighbor and keeps it;
+15:5 whoever does not give his money at usury, and does not take gifts against the innocent. Whoever does this will remain well.

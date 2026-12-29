@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 16
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 DEr Mensch setzt jm wol fur im hertzen / Aber vom HERRN kompt was die zunge reden sol.
+16:2 Ein jglichen düncken seine wege rein sein / Aber allein der HERR macht das hertz gewis.
+16:3 Befilh dem HERRN deine werck / So werden deine anschlege fort gehen.
+16:4 Der HERR macht alles vmb sein selbs willen / Auch den Gottlosen zum bösen tage.
+16:5 Ein stoltz Hertz ist dem HERRN ein grewel / Vnd wird nicht vngestrafft bleiben / wenn sie sich gleich alle an einander hengen.
+16:6 Durch güte vnd trew wird Missethat versünet / Vnd durch die furcht des HERRN meidet man das Böse.
+NOTE: Bey Gott vnd Menschen / Denn Gott wendet die straffe / vnd Menschen werden freunde dadurch.
+16:7 Wenn jemands wege dem HERRN wolgefallen / So macht er auch seine Feinde mit jm zu frieden.
+16:8 Es ist besser wenig mit gerechtigkeit / Denn viel einkomens mit vnrecht.
+16:9 Des Menschen hertz schlehet seinen weg an / Aber der HERR allein gibt / das er fort gehe.
+16:10 WEissagung ist in dem munde des Königs / Sein mund feilet nicht im Gericht.
+NOTE: Denn er richtet nach dem Recht oder Gesetz / welches Gott bestetigt vnd gebeut / als ein öffentlich Ampt.
+16:11 Rechte Wage vnd Gewicht ist vom HERRN / Vnd alle Pfunde im sack sind seine werck.
+16:12 Fur den Königen vnrecht thun / ist ein Grewel / Denn durch gerechtigkeit wird der Thron bestetigt.
+16:13 Recht raten gefellet den Königen / Vnd wer gleich zuret / wird geliebet.
+16:14 Des Königes grim ist ein Bote des todes / Aber ein weiser Man wird jn versünen.
+16:15 Wenn des Königes angesicht freundlich ist / das ist leben / Vnd sein gnade ist wie ein Abendregen.
+16:16 NJm an die Weisheit / denn sie ist besser weder gold / Vnd Verstand haben / ist edler denn silber.
+16:17 Der Fromen weg meidet das arge / Vnd wer seinen weg bewaret / der behelt sein Leben.
+16:18 Wer zu grund gehen sol / Der wird zuuor Stoltz / Hoffertig vnd stoltzer mut / kompt fur dem fall.
+16:19 Es ist besser nidriges gemüts sein mit den Elenden / Denn Raub austeilen mit den Hoffertigen.
+16:20 Wer eine Sache klüglich füret / der findet glück / Vnd wol dem / der sich auff den HERRN verlesst.
+16:21 Ein verstendiger wird gerhümet fur einen weisen Man / Vnd liebliche rede leren wol.
+16:22 Klugheit ist ein lebendiger brun / dem der sie hat / Aber die zucht der Narren ist narheit.
+NOTE: Jre Lere / Weisheit / Heiligkeit etc.
+16:23 Ein weise Hertz redet klüglich / Vnd leret wol.
+16:24 Die rede des Freundlichen sind honig seim / Trösten die seele vnd erfrischen die gebeine.
+16:25 Manchem gefelt ein weg wol / Aber sein letztes reicht zum Tode.
+16:26 Mancher kompt zu grossem vnglück / Durch sein eigen maul.
+16:27 Ein loser Mensch grebet nach vnglück / Vnd in seinem maul brennet fewr.
+16:28 Ein verkereter Mensch richtet hadder an / Vnd ein Verleumbder macht Fürsten vneins.
+16:29 Ein Freueler locket seinen Nehesten / Vnd füret jn auff keinen guten weg.
+16:30 Wer mit den augen wincket / denckt nichts guts / Vnd wer mit den lippen deutet / volbringet böses.
+16:31 Grawe har sind ein Kron der ehren / Die auff dem weg der gerechtigkeit funden werden.
+16:32 Ein Gedültiger ist besser denn ein Starcker / Vnd der seines muts herr ist / denn der Stedte gewinnet.
+16:33 Los wird geworffen in den schos / Aber es fellet wie der HERR wil.

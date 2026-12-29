@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 27
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 VND Hiob fur fort vnd hub an feine Sprüche / vnd sprach /
+27:2 So war Gott lebt / der mir mein Recht nicht gehen lesst / vnd der Allmechtige / der mein Seel betrübt.
+27:3 So lange mein odem in mir ist / vnd das schnauben von Gott in meiner nasen ist /
+27:4 meine lippen sollen nichts vnrechts reden / vnd mein zunge sol keinen betrug sagen.
+27:5 Das sey ferne von mir / das ich euch recht gebe / Bis das mein ende kompt / wil ich nicht weichen von meiner frömkeit.
+27:6 Von meiner gerechtigkeit die ich habe / wil ich nicht lassen / Mein gewissen beisset mich nicht meines gantzen Lebens halben.
+27:7 Aber mein Feind wird erfunden werden ein Gottloser / vnd der sich wider mich aufflehnet / ein vnrechter.
+27:8 Denn was ist die hoffnung des Heuchlers / das er so geitzig ist / vnd Gott doch seine seele hin reisset?
+NOTE: Heuchler heisset in diesem Buch allenthalben / einen falschen Menschen / Wie sie alle sind fur Gott on glauben.
+27:9 Meinstu / das Gott sein schreien hören wird / wenn die angst vber jn kompt?
+27:10 Wie kan er an dem Allmechtigen lust haben / vnd Gott etwa anruffen?
+27:11 JCh wil euch leren von der hand Gottes / vnd was bey dem Allmechtigen gilt / wil ich nicht verhelen.
+27:12 Sihe jr haltet euch alle fur klug / Warumb gebt jr denn solch vnnütze ding fur?
+27:13 Das ist der lohn eins gottlosen Menschen bey Gott / vnd das erbe der Tyrannen / das sie von dem Allmechtigen nemen werden.
+27:14 Wird er viel Kinder haben / so werden sie des Schwerts sein. Vnd seine Nachkömlinge werden des Brots nicht sat haben.
+27:15 Seine Vbrigen werden im Tod begraben werden / Vnd seine Widwe werden nicht weinen.
+NOTE: Sie werden fro werden / das der tod ist.
+27:16 Wenn er geld zusamen bringet wie erden / vnd samlet Kleider wie leimen.
+27:17 So wird er es wol bereiten / Aber der Gerecht wird es anziehen / vnd der Vnschüldige wird das geld austeilen.
+27:18 Er bawet sein Haus wie eine Spinne / vnd wie ein Hütter eine Schawr macht.
+27:19 DEr Reiche wenn er sich legt / wird ers nicht mit raffen / Er wird seine augen auff thun / vnd da wird nichts sein.
+27:20 Es wird jn schrecken vberfallen / wie Wasser / des nachts wird jn das vngewitter wegnemen.
+27:21 Der Ostwind wird jn wegfüren / das er da hin feret / Vnd vngestüm wird jn von seinem ort treiben.
+27:22 Er wird solchs vber jn füren / vnd wird sein nicht schonen / Es wird jm alles aus seinen henden entpfliehen.
+27:23 Man wird vber jn mit den henden klappen / vnd vber jn zisschen da er gewesen ist.

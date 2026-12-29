@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Malachi (Maleachi) 1
+# German short name: Mal
+# Folder: 39_Malachi
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJs ist die Last: die der HERR redet wider Jsrael / durch Maleachi.
+1:2 Jch hab euch lieb / spricht der HERR / So sprecht jr / Wo mit hastu vns lieb? Jst nicht Esau Jacobs bruder / spricht der HERR? Noch hab ich Jacob lieb /
+1:3 Vnd hasse Esau / vnd hab sein Gebirge öde gemacht / vnd sein Erbe den Drachen zur wüsten.
+1:4 Vnd ob Edom sprechen würde / Wir sind verderbt / Aber wir wollen das wüste wider erbawen / So spricht der HERR Zebaoth also / Werden sie bawen / So wil ich abbrechen / Vnd sol heissen die verdampte Grentze / vnd ein Volck / vber das der HERR zürnet ewiglich /
+1:5 Das sollen ewer Augen sehen / vnd werdet sagen / Der HERR ist herrlich in den grentzen Jsrael.
+XREF: Gen. 25; Rom. 9; Obad. 1.
+1:6 EJn Son sol seinen Vater ehren / vnd ein Knecht seinen Herrn / Bin ich nu Vater / Wo ist meine ehre? Bin ich Herr / Wo fürcht man mich / spricht der HERR Zebaoth / zu euch Priestern / die meinen Namen verachten. So sprecht jr / Wo mit verachten wir deinen Namen?
+1:7 Da mit / das jr opffert auff meinem Altar vnrein Brot. So sprecht jr / Wo mit opffern wir dir vnreines? Da mit / das jr sagt / Des HERRN Tisch ist veracht.
+1:8 Vnd wenn jr ein Blinds opffert / So mus nicht böse heissen / vnd wenn jr ein Lames oder Kranckes opffert / so mus auch nicht böse heissen / Bring es deinem Fürsten / Was gilts / ob du jm gefallen werdest / Oder ob er deine Person ansehen werde? spricht der HERR Zebaoth.
+XREF: Exod. 20.
+1:9 SO bittet nu Gott / das er vns gnedig sey / Denn solchs ist geschehen von euch / Meinet jr / Er werde ewr Person ansehen / spricht der HERR Zebaoth?
+1:10 Wer ist auch vnter euch / der eine Thür zuschliesse? Jr zündet auch meinem Altar kein fewr an vmb sonst / Jch habe kein gefallen an euch / spricht der HERR Zebaoth / Vnd das Speisopffer von ewren henden ist mir nicht angeneme.
+1:11 Aber von auffgang der sonnen bis zum niddergang / sol mein Name herrlich werden vnter den Heiden / vnd an allen Orten sol meinem Namen gereuchert / vnd ein rein Speisopffer geopffert werden / Denn mein Name sol herrlich werden vnter den Heiden / spricht der HERR Zebaoth.
+1:12 JR aber entheiliget jn / da mit / das jr sagt / Des HERRN Tissch ist vnheilig / vnd sein Opffer ist veracht / sampt seiner Speise.
+1:13 Vnd jr sprecht / Sihe / Es ist nur müde / vnd schlahets in den Wind / spricht der HERR Zebaoth. Vnd jr opffert / das geraubt / lam vnd kranck ist / vnd opffert denn Speisopffer her / Solt mir solchs gefallen von ewr hand / spricht der HERR?
+1:14 Verflucht sey der Vortelischer / der in seiner Herd ein Menlin hat / vnd wenn er ein Gelübd thut / opffert er dem HERRN ein vntüchtiges / Denn Jch bin ein grosser König / spricht der HERR Zebaoth / Vnd mein Name ist schrecklich vnter den Heiden.

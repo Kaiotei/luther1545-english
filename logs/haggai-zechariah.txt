@@ -1,0 +1,15 @@
+HAGGAI 1-2 AND ZECHARIAH 1-8
+2026-12-01. Checker passed: py check.py --book Haggai --range 1-2 and --book Zechariah --range 1-8. No warn lines.
+
+RENDERINGS
+SeruBabel, Sealthiel, Jesua, Jozadac, Darij, Sacharja / SacharJa, Berechja, Jddo, Josua, Zemah, Heldai, Helem, Hen kept as printed.
+Mein Herr to the angel = my lord, not LORD. HERR = the LORD.
+Zechariah 8:19 Allein = Alone. erwelet, when God chooses, = elect.
+Trost = comfort. Christus / Christo kept. Geist of God = Spirit.
+Zemah kept; the note says it means a growth. Zinenmas = tin-measure. Olekinder = oil-children.
+Brieue = letter. The odd sense in 5:3, thieves declared pious according to the letter, kept.
+Latin notes put into English. Alexandrum Magnum kept.
+
+FOR REVIEW
+Haggai 1:15 and 2:1 kept as one sentence split across the chapter break.
+Zechariah 5:3 not smoothed away from "declared pious."

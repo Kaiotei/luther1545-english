@@ -1,0 +1,81 @@
+# Luther 1545 (Letzte Hand) — Baruch (Baruch) 6
+# German short name: Bar
+# Folder: 71_Baruch
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 DJS ist die abschrifft der Epistel / die Jeremias gesand hat / An die so gefangen weggefüret solten werden gen Babel / von dem könig zu Babel / Darin er jnen solches verkündiget / wie jm Gott befolhen hatte.
+6:2 VMb ewr Sünde willen / die jr gethan habt wider Gott / werdet jr gen Babel gefangen weggefüret werden / von NebucadNezar dem könige zu Babel.
+6:3 Vnd jr werdet zu Babel bleiben müssen eine lange zeit / nemlich / siebenzig jar / Darnach wil ich euch von dannen wider er aus füren mit friede.
+6:4 VNter des aber werdet jr sehen zu Babel / Das man auff den achseln tragen wird / die silbern / gülden vnd hültzen Götzen / Fur welchen sich die Heiden fürchten.
+6:5 Darumb sehet euch fur / das jr jnen solchs nicht nachthut / vnd den Heiden nicht gleich werdet.
+6:6 Vnd wenn jr sehet das Volck / das vor vnd nach gehet / die Götzen anbeten / So sprecht in ewrem hertzen / HERR / Dich sol man anbeten /
+6:7 Denn mein Engel sol bey euch sein / Vnd ich wil ewer Seelen rechen.
+6:8 JRe Zunge ist vom Werckmeister fein gemacht / vnd sie sind mit gold vnd silber gezieret / vnd haben geschnitzte Zungen / Aber es sind nicht rechte zungen / vnd können nicht reden.
+6:9 Sie schmücken sie mit gold / wie eine Metze zum tantz / vnd setzen jnen kronen auff.
+6:10 Vnd die Pfaffen stelen das gold vnd silber von den Götzen / vnd bringens vmb mit den Huren im Hurhaus.
+6:11 Vnd schmücken die silbern / gülden vnd hültzern Götzen mit Kleidern / als werens Menschen.
+6:12 Sie können sich aber nicht verwaren fur dem Rost vnd Motten /
+6:13 Vnd wenn man jnen ein Purpurkleid anzeucht / so mus man jnen den staub abwischen / der auff jnen ligt.
+6:14 VND er tregt ein Scepter in der hand / wie ein König / Vnd kan doch niemand straffen / der jm leid thut.
+6:15 Er hat auch ein Schwert vnd ein Axte in der hand / Er kan sich aber der Diebe vnd Reuber nicht erwelen. Daran sihet man wol / das sie nicht Götter sind / Darumb fürchtet sie nicht.
+6:16 GLeich wie ein Gefess / das ein Mensch brauchet / wenn es zubrochen wird / vnnütze ist / Eben so sind jre Götzen.
+6:17 Wenn man sie in jre Heuslin setzt / werden sie vol staubs / von den füssen dere / die hin ein gehen.
+6:18 Die Priester verwaren der Götzen tempel mit thüren / schlossen vnd rigeln / das sie von den Reubern nicht gestolen werden. Eben als wenn man einen gefangen legt vnd verwaret / der sich am König vergriffen hat / vnd zum tode verurteilt ist.
+6:19 Sie zünden jnen Lampen an / vnd der viel mehr / denn sie fur sich selbs anzünden / Vnd sehen doch nichts.
+6:20 Sie sind wie die Balcken im hause / Vnd die würm so auff der Erden kriechen / fressen jr Hertz vnd jre Kleider / vnd sie fülens doch nicht.
+6:21 VNter jrem angesicht sind sie schwartz vom rauch im Hause /
+6:22 vnd die Nachteulen / Schwalben vnd ander Vogel / setzen sich auff jre Köpffe / des gleichen auch die Katzen.
+6:23 Daran jr ja mercken könnet / das es nicht Götter sind / Darumb fürchtet sie nicht.
+6:24 DAs Gold das man vmb sie henget / sie da mit zu schmücken / gleisset nicht / wenn man den rost nicht abwüschet. Da man sie gegossen hat / fületen sie es nicht /
+6:25 Aus allerley köstlicher materien hat man sie gezeuget / Vnd ist doch kein Leben darin.
+6:26 Weil sie nicht gehen können / mus man sie auff den achseln tragen. Daran die Leute sehen können / das es schendliche Götter seien.
+6:27 ES müssen sich auch jrer schemen / die sie ehren / Darumb / das sie weder von jnen selber können auffstehen / so sie auff die erden fallen / Noch sich regen / so man sie auffgericht hinsetzet / Noch sich auffrichten / so man sie lehnet. Vnd wie man den Todten opffer fursetzet / Also setzet mans jnen auch fur.
+6:28 Jre Priester aber bringen das vmb / das jnen gegeben wird / Desgleichen auch jre Weiber brassen dauon / vnd geben weder dem Armen noch dem Krancken etwas dauon.
+6:29 Vnreine Weiber vnd Sechswöchnerin rüren jre Opffer an. Daran jr ja mercken könnet / das es nicht Götter sind / Darumb fürchtet sie nicht.
+6:30 VND woher sollen sie Götter heissen? Denn die Weiber pflegen der silbern / gülden vnd hültzern Götzen.
+6:31 Vnd die Priester sitzen in jren Tempeln / mit weiten Chorröcken / scheren den Bart ab / vnd tragen Platten / sitzen da mit blossen Köpffen /
+6:32 heulen vnd schreien fur jren Götzen / wie man pflegt in der todten Begengnissen /
+6:33 Die Pfaffen stelen jnen jre Kleider / vnd kleiden jre Weiber vnd kinder dauon.
+6:34 MAn thu jnen böses vnd gutes / so können sie es doch nicht vergelten. Sie vermügen weder einen König einzusetzen / noch abzusetzen.
+6:35 Sie können weder gelt noch gut geben. Gelobet jnen jemand etwas / vnd helt es nicht / So foddern sie es nicht.
+6:36 Sie können einen Menschen vom tod nicht erretten / noch einem Schwechern helffen wider den Starcken.
+6:37 Sie können keinen Blinden nicht sehend machen. Sie können einem Menschen in der not nicht helffen.
+6:38 Sie erbarmen sich der Widwen nicht / vnd helffen den Waisen nicht.
+6:39 Denn sie sind hültzern / mit gold vnd silber gezieret / den Steinen gleich / die man aus dem Berg bawet / Darumb die sie ehren / müssen zu schanden werden.
+6:40 WJe sol man sie denn fur Götter halten / oder so heissen? weil auch die Chaldeer nicht gros von jnen halten.
+6:41 Denn wenn sie einen Stummen sehen / der nicht reden kan / bringen sie den Bel / vnd sagen / der Stumme sol jn anruffen / gleich als verstünde ers /
+6:42 Vnd wiewol sie wissen / das kein Leben in jnen ist / noch lauffen sie jnen nach.
+6:43 Die Weiber aber sitzen fur der Kirchen mit stricken vmbgürtet / vnd bringen Obs zum opffer.
+6:44 Vnd wenn jemand fur vbergehet / vnd eine von jnen hin weg nimpt / vnd bey jr schlefft / Rhümet sie sich wider die andern / das jene nicht sey werd gewest / wie sie / das jr der Gurt auffgelöset würde.
+6:45 Alles was durch sie geschicht / ist eitel triegerey / Wie sol man sie denn fur Götter halten / oder so heissen?
+6:46 VOn Werckmeistern vnd Goldschmiden sind sie gemacht / vnd was die Werckmeister wollen / mus draus werden / vnd nichts anders.
+6:47 Vnd die so sie gemacht haben / können nicht lange leben / Wie solten denn das Götter sein / so von jnen gemacht sind?
+6:48 Darumb geben sie den Nachkomen nur ergernis vnd ursache zur schendlichen Abgötterey.
+6:49 Denn wenn Krieg oder sonst ein vnglück vber sie komet / ratschlahen die Pfaffen vnternander / Wo sie sich zu gleich mit den Götzen verbergen wollen.
+6:50 Darumb kan man wol mercken / das es keine Götter sind / weil sie sich selber weder fur Krieg noch anderm vnglück schützen können /
+6:51 Denn es sind doch nur hültzern / vergüldet vnd vbersilberte Götzen. DArumb kan man nu fort wol erkennen / das es triegerey ist / allen Heiden vnd Königen offenbar / vnd nicht Götter / sondern von Menschen henden gemacht / vnd ist keine Gottheit in jnen.
+6:52 Darumb kan jederman wol mercken / das es nicht Götter sind.
+6:53 Denn sie erwecken keinen König im Lande / Sie geben den Menschen nicht regen /
+6:54 vnd nemen sich keins regierens noch straffens an / So wenig als die Vogel / so in der Lufft hin vnd wider fliegen.
+6:55 WEnn das Haus der hültzern / vergüldeten vnd vbersilberten Götzen vom fewr angehet / So lauffen die Pfaffen dauon / vnd verwaren sich fur schaden / Sie aber verbrennen / wie ander Balcken.
+6:56 Sie können weder Königen noch keinem Kriegsuolck nicht widerstehen / Wie sol man sie denn fur Götter halten oder nennen?
+6:57 DJe hültzern / vbersilberte vnd vergüldete Götzen können sich nicht schützen fur Dieben vnd Reubern /
+6:58 Denn sie sind jnen zu starck / das sie sie berauben vnd ausziehen / nemen jnen gold / silber vnd kleider weg / vnd komen dauon / So können sie jnen selber nicht helffen.
+6:59 Darumb ist viel besser ein König sein / der seine macht beweisen kan / Oder ein nützlich Hausrat sein / das im Hause nütze ist / Oder eine Thür / die das Haus verwaret / oder eine Hültzerne Seule in einem königlichen Saal / denn ein solcher onmechtiger Götze.
+6:60 SOnn / Mond vnd Sterne scheinen / vnd sind gehorsam / wie sie Gott heisst /
+6:61 Desgleichen der Blitz leuchtet / das man jn sihet / Der Wind wehet in allen Landen /
+6:62 Vnd die Wolcken faren durch die gantze welt / vnd thun was sie Gott heisst.
+6:63 Also auch das Fewr von oben her / schlegt berge vnd welde / vnd thut was jm geboten ist.
+6:64 Die Götzen aber können sich weder regen noch etwas thun. Darumb sol man sie nicht fur Götter halten / oder so heissen / Denn sie können weder straffen noch helffen.
+6:65 WEil jr denn wisset / das es nicht Götter sind / So fürchtet euch nicht fur jnen /
+6:66 Denn sie können die Könige weder verfluchen noch segenen.
+6:67 Sie können auch kein Zeichen am Himel den Heiden anzeigen. Sie können es nicht liecht machen / wie die Sonne / noch einen schein geben / wie der Monde.
+6:68 Die vnuernünfftigen Thier sind besser denn sie / die können doch in eine Hüle fliehen / vnd sich verwaren.
+6:69 DARumb ist aller ding offenbar / das sie keine Götter sind.
+6:70 Denn wie ein Schewsal im Garten nichts verwaren kan / Also sind auch jre hültzern / vergüldete vnd vbersilberte Götzen kein nütz.
+6:71 Vnd wie eine Hecken im Garten ist / darauff allerley Vogel nisten / oder / wie ein Todter der im Grabe ligt / Also sind jre hültzern / vergüldete vnd vbersilberte Götzen.
+6:72 AVch kan man es daran mercken / das sie nicht Götter sind / Denn der Scharlacken / den sie vmbhaben / wird von den Motten zufressen / vnd sie selbs endlich auch dazu / das jr jederman spottet.
+6:73 Wol dem Menschen der Gerecht ist / vnd keine Götzen hat / Der wird nicht zu spot. - Ende des Buchs Baruch.

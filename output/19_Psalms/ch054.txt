@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 54
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+54:1 An instruction of Dauid, to sing before on stringed instruments,
+54:2 when those of Siph came and said to Saul: Dauid has hidden himself with us.
+54:3 Help me, God, through your name, and get me justice through your power.
+54:4 God, hear my prayer; perceive the speech of my mouth.
+54:5 For proud men set themselves against me, and defiant men stand after my soul, and do not have God before their eyes. Sela.
+54:6 See, God stands by me; the LORD upholds my soul.
+54:7 He will pay back the wickedness to my enemies; destroy them through your faithfulness.
+54:8 Then I will make you a joy-offering, and thank your name, LORD, that it is so comforting.
+54:9 For you rescue me out of all my distress, so that my eye sees its delight on my enemies.

@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 45
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+45:1 ER hat aus jm komen lassen / den heiligen man Mosen / der aller Welt lieb vnd werd war / vnd beide Gott vnd Menschen jm hold waren / Des name hoch gepreiset wird.
+45:2 Er hat jn auch geehret / wie die heiligen Veter / vnd hoch erhaben / das jn die Feinde fürchten musten / vnd lies jn mit worten viel Zeichen thun.
+45:3 Er machte jn herrlich fur den Königen / vnd gab jm Befelh an sein Volck / vnd zeiget jm seine Herrligkeit.
+45:4 Er hat jn auserkorn zum heiligen Stand / vmb seiner trew vnd sanfftmut willen / vnd aus allen Menschen erwelet.
+NOTE: Das er Gottes allein pflegen solt.
+45:5 Er lies jn hören seine stim / vnd füret jn in die finster Wolcken.
+45:6 Er hat jm gegenwertig die Gebot gegeben / nemlich / das Gesetze des lebens vnd der weisheit / Das er Jacob solt den Bund leren / vnd Jsrael seine Rechte.
+XREF: Exo. 7; Exo. 8.
+45:7 Er hat aaron seinen bruder aus demselben stam Leui auch erhöhet / vnd jm gleich auserkorn.
+45:8 Er machet einen ewigen Bund mit jm / vnd gab jm das Priesterthum im volck.
+45:9 Er hat jn ehrlich vnd schön gekleidet / vnd legt jm einen herrlichen Rock an / vnd zoch jm allerley Schmuck an.
+45:10 Er rüstet jn mit köstlichem Geschmeide / vnd legt jm an die Niderwad / den Lagenrock vnd Leibrock.
+45:11 Vnd hieng viel güldener Schellen vnd Kneuffe vmb her an jn / Das es klünge / wenn er aus vnd eingienge / vnd der klang gehört würde im Heiligthum / damit seines Volcks fur Gott gedacht würde.
+XREF: Exod. 4; Exod. 28.
+45:12 JA / den heiligen Rock mit golde / geler seiden vnd scharlacken gestickt.
+45:13 Das Machtschiltlin auff der brust / mit dem Liecht vnd Recht / künstlich gewirckt / mit den edlen Steinen / darinn die Namen der zwelff stemme Jsrael gegraben / vnd in Gold gefasset / durch die Steinschneiter / das jr gedacht würde fur Gott.
+45:14 Das güldene Stirnblat an dem Hut / darin die heiligkeit gegraben war / welchs alles war herrlich / köstlich / lieblich vnd schön /
+45:15 Man hat des gleichen vor jm nie gesehen.
+45:16 Es muste sie auch kein ander anziehen / On seine Kinder allein / vnd Kindskinder fur vnd fur.
+45:17 Seine Opffer wurden teglich zweimal volbracht.
+45:18 Moses füllet jm die hende / vnd salbete jn mit dem heiligen Ole.
+XREF: Leui. 8.
+45:19 ES ward der Bund mit jm gemacht / das er vnd seine Söne / ewiglich / so lange die tage des Himels weren / jm dienen / Priester sein / vnd sein Volck in seinem Namen segenen solten.
+45:20 Er hat jn erwelet aus allen Lebendigen / das er dem HERRN opffern solte / Speisopffer vnd Reuchopffer / zum süssen geruch vnd gedechtnis / das Volck zuuersünen.
+45:21 Er befalh jm das Ampt seines worts / das er Jacob seine Zeugnis leren / vnd Jsrael mit seinem Gesetze erleuchten solt.
+45:22 ES rotteten sich wol andere wider jn / vnd neideten jn in der wüsten / nemlich / die mit Dathan vnd Abiram waren / vnd die wütende rotte Korah.
+45:23 Aber der HERR sahe es / Vnd gefiel jm nicht. Vnd sie wurden verschlungen im grimmigen zorn /
+45:24 Er beweiset ein schrecklich Wunder an jnen / vnd verschlang sie mit seinem Fewr.
+XREF: Num. 16.
+45:25 ER ehret Aaron noch weiter / vnd gab jm ein Erbteil / nemlich / alle Erstlinge teilet er jm zu. Fur allen andern verordent er jnen / zum ersten Brots gnug /
+45:26 Denn sie solten essen des HERRN Opffer / die er jm vnd seinem Samen gab.
+45:27 Aber sie musten kein teil am Lande haben / noch mit dem Volck erben / Sondern der HERR war jr Teil vnd Erbe.
+45:28 Pjnehas der son eleasar war der dritte in solcher Ehre / Der eiuerte in Gottes furcht /
+45:29 Vnd da das Volck abfiel / stund er trewlich / fest vnd keck / vnd versünet Jsrael.
+45:30 Darumb ward jm gegeben der Bund des friedes / das er dem Heiligthum vnd dem Volck furstehen / vnd er vnd sein Same die priesterliche wirdigkeit / ewiglich haben solt.
+45:31 Gleich wie mit Dauid aus dem stam Juda / der Bund gemacht ist / das allein aus seinen Sönen einer König sein sol.
+45:32 Also sollen auch Aaron vnd sein Same die Erben sein / Das man vns Weisheit lere / vnd sein Volck recht regiere / Auff das jr stand vnd herrligkeit nicht vntergehe / sondern fur vnd fur bey jnen bleibe.
+XREF: Num. 25.

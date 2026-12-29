@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 4
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 What then do we say of our father Abraham, that he found according to the flesh?
+4:2 This we say: If Abraham is righteous through the works, then he has boasting indeed, but not before God.
+4:3 But what does the Scripture say? Abraham believed God, and that is reckoned to him for righteousness.
+4:4 But to him who deals with works, the wage is not reckoned out of grace, but out of obligation.
+4:5 But to him who does not deal with works, but believes in him who makes the godless righteous, to him his faith is reckoned for righteousness.
+4:6 In which manner Dauid also says that the blessedness is alone the human's to whom God reckons the righteousness without the addition of works, when he says,
+4:7 Blessed are they whose unrighteousnesses are forgiven, and whose sins are covered.
+4:8 Blessed is the man to whom God reckons no sin.
+NOTE: Here he shows with two examples that merit is nothing, but alone God's grace.
+XREF: Psal. 32.
+4:9 Now this blessedness, does it go over the circumcision, or over the foreskin? We must indeed say that to Abraham his faith is reckoned for righteousness.
+4:10 How then is it reckoned to him? In the circumcision, or in the foreskin? Without doubt not in the circumcision, but in the foreskin.
+NOTE: For Abraham believed and was praised as righteous before he was circumcised, Gen. 15, so that grace must indeed be before the work.
+4:11 But the sign in the circumcision he received as a seal of the righteousness of faith, which he had while still in the foreskin, so that he might become a father of all who believe in the foreskin, that the same may also be reckoned to them for righteousness,
+4:12 And might also become a father of the circumcision, not alone of those who are of the circumcision, but also of those who walk in the footsteps of the faith which was in the foreskin of our father Abraham.
+4:13 For the promise, that he should be the world's heir, did not happen to Abraham or to his seed through the Law, but through the righteousness of faith.
+4:14 For where those of the Law are heirs, then faith is nothing, and the promise is off.
+4:15 Since the Law only brings about wrath. For where the Law is not, there is also no transgression.
+4:16 Therefore the righteousness must come through faith, so that it may be out of grace, and the promise remain firm to all the seed, not to him alone who is under the Law, but also to him who is of the faith of Abraham, who is the father of us all.
+NOTE: Both of the Jews and Gentiles. For the believing Gentiles are Abraham's seed as well as the Jews.
+4:17 As it is written, I have set you as a father of many Gentiles, before God, whom you have believed, who makes the dead alive, and calls to that which is not, that it be.
+XREF: Gen. 17.
+4:18 And he believed upon hope, when there was nothing to hope, so that he might become a father of many Gentiles. As indeed was said to him, So shall your seed be.
+NOTE: Whoever believes God gives him his honor, as that he is truthful, almighty, wise, good. Thus faith fulfills the first three commandments, and makes human righteous before God. That is then the right service of God.
+4:19 And he did not become weak in faith, nor did he look at his own body, which was already died away, since he was almost a hundred years old, nor at the died-away body of Sara.
+4:20 For he did not doubt the promise of God through unbelief, but became strong in faith, and gave God the honor,
+4:21 and knew most certainly of all that what God promises, that he can also do.
+4:22 Therefore it is also reckoned to him for righteousness.
+XREF: Gen. 15.
+4:23 But that is not written alone for his sake, that it is reckoned to him,
+4:24 But also for our sake, to whom it shall be reckoned, if we believe in him who has raised our Lord Jhesum from the dead,
+4:25 Who is given over for the sake of our sins, and raised for the sake of our righteousness.

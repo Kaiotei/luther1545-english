@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 23
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 You shall not believe false accusation, so that you give assistance to a godless one and are a false witness.
+23:2 You shall not follow the crowd to evil, and not answer in court so that you turn aside from the right after the crowd.
+23:3 You shall not adorn the lowly one in his matter.
+XREF: Leui. 19.
+23:4 If you meet your enemy's ox or donkey going astray, then you shall lead it back to him.
+23:5 If you see the donkey of him who hates you lying under its burden, guard yourself and do not leave him, but gladly neglect your own for his sake.
+XREF: Deut. 22.
+23:6 You shall not bend the right of your poor one in his matter.
+23:7 Be far from false matters. The innocent and righteous you shall not slay, for I do not let the godless be in the right.
+23:8 You shall not take gifts, for gifts make the seeing blind and pervert the matters of the righteous.
+XREF: Deut. 16.
+23:9 The strangers you shall not oppress, for you know the heart of the strangers, since you also have been strangers in Egypt-land.
+XREF: Exod. 22.; Leui. 20.
+23:10 Six years you shall sow your land and gather in its fruits;
+23:11 in the seventh year you shall let it rest and lie, that the poor among your people may eat of it; and what remains over, let the wild animals in the field eat. So you shall also do with your vineyard and olive-mountain.
+NOTE: Church rights.
+XREF: Leui. 25.
+23:12 Six days you shall do your labor, but on the seventh day you shall rest, so that your ox and donkey may rest, and your maidservant's son and the stranger refresh themselves.
+23:13 All that I have said to you, keep. And you shall not remember the names of other gods, and they shall not be heard out of your mouth.
+NOTE: You shall preach of no saints as of gods who help you, nor give thanks for that, but to God alone. For remembering means here as much as preaching, boasting, thanking, tending service of God; as, Do this in my remembrance.
+XREF: Exod. 20.; Exod. 34.; Exod. 35.; Deut. 5.
+23:14 Three times in the year you shall keep feast to me, namely:
+NOTE: That is, the Passover feast in April, Pentecost in the fallow-month, and the feast of leaf-huts in the wine-month. Of this read in the 23rd chapter of the 3rd book.
+23:15 the feast of the unleavened bread you shall keep, that you eat unleavened bread seven days (as I have commanded you) about the time of the month Abib, for in that same you went out of Egypten. But do not appear before me empty.
+23:16 And the feast of the first harvest, of the fruits that you have sown in the field, and the feast of the gathering in at the going-out of the year, when you have gathered in your labor from the field.
+NOTE: The going-out of the year he calls the wine-month, since then it is over with fruit growing and gathering.
+XREF: Leui. 23.; Deu. 16.; Ex. 12.; Ex. 13.
+23:17 Three times in the year all your males shall appear before the LORD, the Ruler.
+23:18 You shall not offer the blood of my offering beside the sourdough, and the fat of my feast shall not remain until morning.
+NOTE: That is, you shall not offer the Passover lamb before all leavened bread is out of your house.
+XREF: Exo. 34.; Deut. 16.
+23:19 The firstling of the first fruit on your field you shall bring into the house of the LORD your God. And you shall not cook the kid while it is at its mother's milk.
+XREF: Exo. 34.; Deut. 26.
+23:20 See, I send an angel before you, who will guard you on the way and bring you to the place that I have prepared.
+23:21 Therefore guard yourself before his face, and obey his voice, and do not embitter him; for he will not forgive your transgressing, and my name is in him.
+23:22 But if you will hear his voice and do all that I will tell you, then I will be an enemy to your enemies and an adversary to your adversaries.
+XREF: Exod. 13.; Exod. 32.; Exod. 33.
+23:23 Now when my angel goes before you and brings you to the Amorites, Hittites, Perizzites, Canaanites, Hivites, and Jebusites, and I wipe them out,
+23:24 then you shall not worship their gods nor serve them, and not do as they do; but you shall tear down and break their idols.
+23:25 But you shall serve the LORD your God; so he will bless your bread and your water, and I will turn all sickness away from you.
+23:26 And nothing shall be barren nor unfruitful in your land, and I will let you grow old.
+XREF: Deu. 7.; Deu. 31.
+23:27 I will send my terror before you, and make all the people faint-hearted where you come, and will give you all your enemies in flight.
+23:28 I will send hornets before you, which will chase out before you the Henites, Canaanites, and Hittites.
+23:29 I will not thrust them out before you in one year, so that the land does not become waste and wild animals multiply against you;
+23:30 one by one after another I will thrust them out before you, until you grow and possess the land.
+XREF: Deut. 7.
+23:31 And I will set your border: the Reed Sea and the Philistines sea, and the wilderness as far as the water. For I will give into your hand the inhabitants of the land, that you shall thrust them out before you.
+NOTE: Border of the promised land.
+23:32 You shall make no covenant with them or with their gods,
+23:33 but do not let them dwell in your land, so that they do not lead you astray against me. For if you serve their gods, it will turn to an offense for you.
+XREF: Exo. 34.; Deut. 7.

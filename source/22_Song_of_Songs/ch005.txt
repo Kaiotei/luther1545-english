@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 5
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 Jch kom / meine Schwester / liebe Braut / in meinem Garten / Jch habe meine Myrrhen sampt meinen Würtzen abgebrochen / Jch hab meins Seims sampt meinem Honige gessen / Jch hab meins Weins sampt meiner Milch getruncken. Esset meine Lieben / vnd trincket meine Freunde vnd werdet truncken.
+5:2 JCH schlaff / Aber mein hertz wacht / Da ist die stim meins Freundes der anklopffet. Thu mir auff liebe Freundin meine schwester / meine Taube / meine frome / Denn mein heubt ist vol tawes / vnd meine locken vol nachtstropffen.
+5:3 Jch habe meinen Rock ausgezogen / wie sol ich jn wider anziehen? Jch habe meine Füsse gewasschen / wie sol ich sie wider besuddeln?
+5:4 ABer mein Freund steckt seine Hand durchs loch / Vnd mein Leib erzittert da für.
+5:5 Da stund ich auff / das ich meinem Freunde auffthet / Meine hende troffen mit Myrrhen / vnd Myrrhen lieffen vber meine Finger an dem rigel am schlos /
+5:6 Vnd da ich meim Freund auffgethan hatte / war er weg vnd hin gegangen. Da gieng meine Seele er aus nach seinem wort / Jch sucht jn / Aber ich fand jn nicht / Jch rieff / Aber er antwortet mir nicht.
+5:7 Es funden mich die Hüter die in der Stad vmbgehen / die schlugen mich wund / Die Hüter auff der mauren namen mir meinen Schleier.
+5:8 Jch beschwere euch jr Töchter Jerusalem / findet jr meinen Freund / so saget jm / das ich fur Liebe kranck lige.
+5:9 WAS ist dein Freund fur andern Freunden / O du schönst vnter den Weibern? Was ist dein Freund fur andern Freunden / das du vns so beschworen hast?
+5:10 Mein Freund ist weis vnd rot / auserkoren vnter viel tausent.
+5:11 Sein Heubt ist das feinest Gold. Seine Locken sind kraus / schwartz wie ein Rabe.
+5:12 Seine Augen sind wie Taubenaugen an den wasserbechen / mit milch gewasschen / vnd stehen in der fülle.
+NOTE: Vollige angesicht vnd augen / nicht verfallen oder rüntzlicht.
+5:13 Seine Backen sind wie die wachsende wurtzgertlin der Apoteker. Seine Lippen sind wie Rosen die mit fliessenden Myrrhen trieffen.
+5:14 Seine Hende sind wie güldene Ringe vol Türkissen. Sein Leib ist wie rein Elphenbein mit Saphiren geschmückt.
+5:15 Seine Beine sind wie Marmelseulen / gegründet auff gülden füssen. Seine gestalt ist wie Libanon / ausserwelt wie Cedern.
+5:16 Seine Kele ist süsse vnd gantz lieblich / Ein solcher ist mein Freund / mein Freund ist ein solcher / jr töchter Jerusalem.

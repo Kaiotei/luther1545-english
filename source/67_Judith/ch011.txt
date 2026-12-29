@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 11
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VND Holofernes sprach zu jr / Sey getrost / vnd fürcht dich nicht / Denn ich habe nie keinem Menschen leid gethan / der sich vnter den König NebucadNezar ergeben hat.
+11:2 Vnd hette mich dein Volck nicht veracht / So hette ich nie keinen Spies auffgehaben wider sie.
+11:3 Nu sage an / Warumb du bist von jnen gewichen / vnd zu mir komen.
+11:4 JVdith antwortet jm / vnd sprach / Du woltest deine Magd gnediglich hören / Wirstu thun wie dir deine Magd anzeigen wird / so wird dir der HERR glück vnd sieg geben.
+11:5 Gott gebe NebucadNezar glück vnd heil / dem Könige des gantzen Lands / der dich ausgeschickt hat / alle Vngehorsame zu straffen / Denn du kanst jm vnterthan machen / nicht allein die Leute / sondern auch alle Thiere auff dem Lande.
+11:6 Denn deine vernunfft vnd weisheit / ist hoch berümbt in aller welt / Vnd jederman weis / das du der gewaltigst Fürst bist / im gantzen Königreich / vnd dein gut Regiment wird vberal gepreiset.
+11:7 So wissen wir auch / was Achior geredt hat / vnd wie du da gegen mit jm gethan hast.
+11:8 Denn vnser Gott ist also erzürnet vber vnser sunde / das er durch seine Propheten hat verkündigen lassen / Er wolle das Volck straffen / vmb seiner sunde willen.
+11:9 WEil nu das volck Jsrael weis / das sie jren Gott erzürnet haben / sind sie erschrocken fur dir.
+11:10 Da zu leiden sie grossen Hunger / vnd müssen fur Durst verschmachten.
+11:11 Vnd haben jtzund fur / jr Vieh zu schlachten / das sie desselben Blut trincken / vnd das heilige Opffer zu essen / an korn / wein vnd öle / das jnen Gott verboten hat / das sie es auch nicht anrüren solten / Darumb ist gewis / das sie müssen vmbkomen / weil sie solchs thun.
+11:12 Vnd weil ich das weis / bin ich von jnen geflohen / Vnd der HERR hat mich zu dir gesand / das ich dir solchs solt anzeigen.
+11:13 Denn ob ich wol zu dir bin komen / so bin ich doch nicht darumb von Gott abgefallen / sondern wil meinem Gott noch dienen bey dir. Vnd deine Magd wird hinaus gehen / vnd Gott anbeten / der wird mir offenbaren / wenn er jnen jren Lohn geben wil / fur jre sunde / So wil ich denn komen / vnd wil dirs anzeigen / vnd dich mitten durch Jerusalem füren / Das du alles volck Jsrael habest / wie Schafe die keinen Hirten haben. Vnd wird nicht ein Hund dich thüren anbellen / Denn das hat mir Gott offenbart /
+11:14 weil er vber sie erzürnet ist / vnd hat mich gesand / das ich dirs anzeige.
+11:15 DJese rede gefiel Holoferni vnd seinen Knechten wol / Vnd sie wunderten sich jrer weisheit / vnd sprachen vnternander /
+11:16 Des Weibs gleiche ist nicht auff Erden / von schöne vnd weisheit.
+11:17 Vnd Holofernes sprach zu jr / Das hat Gott also geschickt / das er dich her gesand hat / ehe denn das Volck in meine hand keme. Wird nu dein Gott solches ausrichten / wie du gesagt hast / So sol er auch mein Gott sein / Vnd du solt gros werden / beim König NebucadNezar / vnd dein name sol gepreiset werden im gantzen Königreich.

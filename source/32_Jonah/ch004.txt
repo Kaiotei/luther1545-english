@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Jonah (Jona) 4
+# German short name: Jon
+# Folder: 32_Jonah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 DAS verdros Jona fast seer / vnd ward zornig /
+4:2 Vnd betet zum HERRN vnd sprach / Ah HERR / Das ists / das ich saget / da ich noch in meinem Lande war / darumb ich auch wolte zuuor komen zufliehen auffs Meer / Denn ich weis / das du Gnedig / Barmhertzig / Langmütig vnd von grosser Güte bist / vnd lesst dich des Vbels rewen.
+4:3 So nim doch nu HERR meine Seele von mir / Denn ich wolt lieber tod sein denn leben.
+4:4 Aber der HERR sprach / Meinstu / das du billich zürnest.
+XREF: Psal. 103; Psal. 145; Joel. 2.
+4:5 VND Jona gieng zur Stad hin aus / vnd satzt sich gegen Morgen werds der Stad / vnd macht jm daselbs eine Hütten / da satzt er sich vnter / in den schatten / Bis er sehe / was der Stad widerfaren würde.
+4:6 GOtt der HERR aber verschafft einen Kürbis / der wuchs vber Jona / das er schatten gab vber sein Heubt / vnd errettet jn von seinem vbel / vnd Jona frewet sich seer vber dem Kürbis.
+4:7 Aber der HERR verschaffte einen Wurm / des morgens / da die Morgenröte anbrach / der stach den Kürbis / das er verdorrete.
+4:8 Als aber die Sonne auffgegangen war / verschaffte Gott einen dürren Ostwind / vnd die Sonne stach Jona auff den Kopff / das er matt ward. Da wündschet er seiner Seelen den tod / vnd sprach / Jch wolt lieber tod sein denn leben.
+4:9 DA sprach Gott zu Jona / Meinstu / das du billich zürnest vmb den Kürbis? Vnd er sprach / Billich zürne ich / bis an den tod.
+4:10 Vnd der HERR sprach / Dich jamert des Kürbis / daran du nicht geerbeitet hast / hast jn auch nicht auff gezogen / welcher in einer nacht ward / vnd in einer nacht verdarb.
+4:11 Vnd Mich solt nicht jamern Nineue solcher grossen Stad / Jn welcher sind mehr denn hundert vnd zwenzig tausent Menschen / die nicht wissen vnterscheid / was recht oder linck ist / Dazu auch viel Thiere. - Ende des Propheten Jona.

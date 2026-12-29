@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 17
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 ES ist ein trocken bissen / dar an man sich genügen lesst / besser / Denn ein Haus vol Geschlachts mit hadder.
+XREF: Sup. 15.; Sup. 16.
+17:2 Ein kluger Knecht wird herrschen vber vnuleissige Erben / Vnd wird vnter den Brüdern das erbe austeilen.
+17:3 Wie das fewer silber / vnd der ofen gold / Also prüfet der HERR die hertzen.
+17:4 Ein Böser achtet auff böse Meuler / Vnd ein Falscher gehorchet gern schedlichen Zungen.
+17:5 Wer des dürfftigen spottet / Der hönet desselben Schepffer / Vnd wer sich seins vnfals frewet / wird nicht vngestrafft bleiben.
+17:6 Der Alten krone sind Kindes kinder / Vnd der Kinder ehre sind jre Veter.
+17:7 Es stehet einem Narren nicht wol an / von hohen dingen reden / Viel weniger einem Fürsten / das er gern leugt.
+17:8 Wer zu schencken hat / dem ists wie ein Edelstein / Wo er sich hin keret / ist er klug geacht.
+17:9 Wer Sünde zudeckt / der macht Freundschafft / Wer aber die sache euert / Der macht Fürsten vneins.
+NOTE: Widerholen / wider anziehen / wider regen etc.
+XREF: Sup. 10.
+17:10 Schelten schreckt mehr an dem Verstendigen / Denn hundert schlege an dem Narren.
+17:11 Ein bitter Mensch trachtet schaden zu thun / Aber es wird ein grausamer Engel vber jn komen.
+17:12 Es ist besser eim Beren begegen / dem die Jungen geraubt sind / denn eim Narren in seiner narrheit.
+17:13 Wer guts mit Bösem vergilt / Von des Hause wird böses nicht lassen.
+17:14 Wer Hadder anfehet / ist gleich als der dem Wasser den tham auffreisst / Las du vom hadder / ehe du drein gemenget wirst.
+17:15 Wer den Gottlosen recht spricht / Vnd den Gerechten verdampt / Die sind beide dem HERRN ein Grewel.
+XREF: Jesa. 5.
+17:16 Was sol dem Narren geld in der hand Weisheit zu keuffen / So er doch ein Narr ist?
+17:17 Ein Freund liebet allezeit / Vnd ein Bruder wird in der Not erfunden.
+17:18 Es ist ein Narr der an die hand gelobt / Vnd Bürge wird fur seinen Nehesten.
+XREF: Sup. 6.; Sup. 11.
+17:19 Wer Zanck liebt / der liebt Sünde / Vnd wer seine Thür hoch machet ringt nach vnglück.
+17:20 Ein verkeret Hertz findet nichts guts / Vnd der verkereter Zungen ist / wird in vnglück fallen.
+17:21 Wer einen narren zeuget / der hat gremen / Vnd eins Narren vater hat keine Freude.
+XREF: Sup. 15.
+17:22 Ein frölich Hertz macht das Leben lüstig / Aber ein betrübter Mut vertrocket das gebeine.
+XREF: Sup. 15.; Jnfr. 22.
+17:23 Der Gottlose nimpt heimlich gern Geschencke / Zu beugen den weg des Rechts.
+XREF: Exo. 23.
+17:24 Ein Verstendiger geberdet weislich / Ein Narr wirfft die augen hin vnd her.
+17:25 Ein nerrichter son ist seines Vaters trawren / Vnd betrübnis seiner Mutter die jn geborn hat.
+XREF: Sup. 15.; Jnfr. 19.
+17:26 Es ist nicht gut das man den Gerechten schindet / Den Fürsten zu schlahen der recht regiert.
+17:27 Ein Vernünfftiger messiget seine rede / Vnd ein verstendiger Man ist ein thewre Seele.
+NOTE: Werde / edle.
+XREF: Jacob. 1.
+17:28 Ein Narr wenn er schwiege / würde auch Weise gerechnet / Vnd verstendig / wenn er das maul hielte.

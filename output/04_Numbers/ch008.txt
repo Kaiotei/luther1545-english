@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 8
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 And the LORD spoke with Mose and said:
+8:2 Speak with Aaron and say to him: When you set up the lamps, you shall set them so that all seven shine forward from the lampstand.
+NOTE: That is, the wicks or spouts on the lamps he shall turn toward the curtain, so that it be light before the lampstand, or between the lampstand and curtain.
+8:3 And Aaron did so, and set up the lamps to shine forward from the lampstand, as the LORD commanded Mose.
+8:4 But the lampstand was solid gold, both its shaft and its flowers, according to the vision that the LORD had shown Mose; so he made the lampstand.
+8:5 And the LORD spoke with Mose and said:
+8:6 Take the Levites from among the children of Jsrael and cleanse them.
+NOTE: Cleansing of the Leuites.
+8:7 But so you shall do with them, that you cleanse them: you shall sprinkle sin-water on them, and they shall shave off all their hair clean and wash their garments; so they are clean.
+NOTE: To un-sin is as much as to absolve or pronounce free. Hence the water with which they were absolved is called sin-water.
+8:8 Then they shall take a young bull and its food offering, fine flour mixed with oil; and another young bull you shall take as a sin offering.
+8:9 And you shall bring the Levites before the hut of the foundation, and gather the whole congregation of the children of Jsrael,
+8:10 and bring the Levites before the LORD. And the children of Jsrael shall lay their hands on the Levites,
+8:11 and Aaron shall wave the Levites before the LORD from the children of Jsrael, so that they may serve in the office of the LORD.
+8:12 And the Levites shall lay their hands on the head of the bulls, and the one shall be made a sin offering, the other a burnt offering to the LORD, to reconcile the Levites.
+8:13 And you shall set the Levites before Aaron and his sons and wave them before the LORD,
+8:14 and you shall so separate them from the children of Jsrael, that they be mine.
+8:15 After that they shall go in to serve in the hut of the foundation. So you shall cleanse them and wave them,
+8:16 for they are my gift from the children of Jsrael, and I have taken them to myself for all that breaks its mother, namely for the firstborn of all the children of Jsrael.
+8:17 For all the firstborn among the children of Jsrael is mine, both of humans and of livestock, since the time I struck all the firstborn in Egypt-land and sanctified them to myself,
+8:18 and I took the Levites for all the firstborn among the children of Jsrael,
+8:19 and gave them as a gift to Aaron and his sons from the children of Jsrael, that they serve in the office of the children of Jsrael in the hut of the foundation, to reconcile the children of Jsrael, so that there be no plague among the children of Jsrael if they would come near to the sanctuary.
+XREF: Num. 3.; Exod. 13.
+8:20 And Mose with Aaron, together with the whole congregation of the children of Jsrael, did with the Levites all as the LORD had commanded Mose.
+8:21 And the Levites un-sinned themselves and washed their garments, and Aaron waved them before the LORD and reconciled them, that they became clean.
+8:22 After that they went in to do their office in the hut of the foundation before Aaron and his sons. As the LORD had commanded Mose concerning the Levites, so they did with them.
+8:23 And the LORD spoke with Mose and said:
+8:24 This is what is due to the Levites: from twenty-five years and over they are fit for the army and service in the hut of the foundation.
+8:25 But from the fiftieth year on they shall be free from the office of the service, and shall serve no more,
+8:26 but wait on the service of their brothers in the hut of the foundation; but the office they shall not tend. So you shall do with the Levites, that each one keep his watch.

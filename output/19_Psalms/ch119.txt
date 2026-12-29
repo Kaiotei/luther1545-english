@@ -1,0 +1,194 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 119
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+119:1 Well for those who live without blemish, who walk in the Law of the LORD.
+119:2 Well for those who keep his testimonies, who seek him with their whole heart.
+119:3 For those who walk in his ways do no evil.
+119:4 You have commanded your precepts to be kept diligently.
+119:5 O that my life kept your statutes with all earnestness.
+119:6 When I look alone to your commandments, I do not come to shame.
+119:7 I thank you with an upright heart, that you teach me the judgments of your righteousness.
+119:8 Your statutes I will keep; never forsake me.
+119:9 How will a young man walk his way blamelessly? When he keeps himself according to your words.
+119:10 I seek you with my whole heart; do not let me fail of your commandments.
+119:11 I keep your Word in my heart, so that I do not sin against you.
+119:12 Praised are you, LORD; teach me your statutes.
+119:13 With my lips I will tell all the judgments of your mouth.
+119:14 I rejoice in the way of your testimonies as over all kinds of riches.
+119:15 I speak of what you have commanded, and look to your ways.
+119:16 I have delight in your statutes, and do not forget your words.
+119:17 Do good to your servant, that I may live and keep your Word.
+119:18 Open my eyes, that I may see the wonders in your Law.
+119:19 I am a guest on earth; do not hide your commandments from me.
+119:20 My soul is crushed with longing for your judgments at all times.
+119:21 You rebuke the proud; cursed are those who fail of your commandments.
+119:22 Turn from me reproach and contempt, for I keep your testimonies.
+119:23 Princes also sit and speak against me, but your servant speaks of your statutes.
+119:24 I have delight in your testimonies; they are my counselors.
+119:25 My soul lies in the dust; refresh me according to your Word.
+119:26 I tell my ways, and you hear me; teach me your statutes.
+119:27 Instruct me in the way of your precepts; then I will speak of your wonders.
+119:28 I grieve so that my heart wastes away; strengthen me according to your Word.
+119:29 Turn the false way from me, and grant me your Law.
+119:30 I have chosen the way of truth; your judgments I have set before me.
+119:31 I cling to your testimonies; LORD, do not let me come to shame.
+119:32 When you comfort my heart, I run the way of your commandments.
+119:33 Show me, LORD, the way of your statutes, that I may keep them to the end.
+119:34 Instruct me, that I may keep your Law and hold it with my whole heart.
+119:35 Lead me on the path of your commandments, for I have delight in it.
+119:36 Incline my heart to your testimonies, and not to greed.
+119:37 Turn away my eyes, that they do not look after useless teaching, but refresh me on your way.
+119:38 Let your servant hold your commandment firmly for your Word, that I fear you.
+119:39 Turn from me the reproach that I shun, for your judgments are lovely.
+119:40 See, I desire your precepts; refresh me with your righteousness.
+119:41 LORD, let your grace come to me, your help according to your Word,
+119:42 that I may answer my blasphemer; for I rely on your Word.
+119:43 And do not take the word of truth from my mouth at all, for I hope in your judgments.
+119:44 I will keep your Law always, forever and ever.
+119:45 And I walk joyfully, for I seek your precepts.
+119:46 I speak of your testimonies before kings, and am not ashamed,
+119:47 and have delight in your commandments, and they are dear to me,
+119:48 and lift up my hands to your commandments, which are dear to me, and speak of your statutes.
+119:49 Remember your Word to your servant, on which you let me hope.
+119:50 That is my comfort in my misery, for your Word refreshes me.
+119:51 The proud have their mockery of me; yet I do not depart from your Law.
+119:52 LORD, when I remember how you have judged from the world's beginning, then I am comforted.
+119:53 I am kindled over the godless, who forsake your Law.
+119:54 Your statutes are my song in my house.
+119:55 LORD, I think of your name by night, and keep your Law.
+119:56 That is my treasure, that I keep your precepts.
+119:57 I have said: LORD, this shall be my inheritance, that I keep your ways.
+119:58 I plead before your face with my whole heart; be gracious to me according to your Word.
+119:59 I consider my ways, and turn my feet to your testimonies.
+119:60 I hurry and do not delay to keep your commandments.
+119:61 The band of the godless robs me, but I do not forget your Law.
+NOTE: Coloss. 2. Let no one rob you.
+XREF: Colloss. 2.
+119:62 At midnight I rise to thank you for the judgments of your righteousness.
+119:63 I hold to those who fear you and keep your precepts.
+119:64 LORD, the earth is full of your goodness; teach me your statutes.
+119:65 You do good to your servant, LORD, according to your Word.
+119:66 Teach me wholesome manners and knowledge, for I believe your commandments.
+NOTE: That is, discretion.
+XREF: 2. Pet. 1.
+119:67 Before I was humbled, I went astray; but now I keep your Word.
+119:68 You are good and friendly; teach me your statutes.
+119:69 The proud devise lies against me, but I keep your precepts with my whole heart.
+119:70 Their heart is thick as lard, but I have delight in your Law.
+119:71 It is dear to me that you have humbled me, that I may learn your statutes.
+119:72 The Law of your mouth is dearer to me than many thousand pieces of gold and silver.
+119:73 Your hand has made me and prepared me; instruct me, that I may learn your commandments.
+119:74 Those who fear you see me and rejoice, for I hope in your words.
+119:75 LORD, I know that your judgments are right, and you have faithfully humbled me.
+119:76 Let your grace be my comfort, as you have promised your servant.
+119:77 Let your mercy come to me, that I may live, for I have delight in your Law.
+119:78 Ah, that the proud would come to shame, who press me down with lies; but I speak of your precepts.
+119:79 Ah, that those who fear you and know your testimonies would hold to me.
+119:80 Let my heart remain upright in your statutes, that I not come to shame.
+119:81 My soul longs for your salvation; I hope in your Word.
+119:82 My eyes yearn for your Word, and say: When will you comfort me?
+119:83 For I am like a skin in the smoke; your statutes I do not forget.
+NOTE: In which one carries oil, wine, water, like a bag.
+119:84 How long shall your servant wait? When will you hold judgment over my persecutors?
+119:85 The proud dig pits for me, which are not according to your Law.
+119:86 Your commandments are nothing but truth; they persecute me with lies; help me.
+119:87 They have almost killed me on earth, but I do not forsake your precepts.
+119:88 Refresh me through your grace, that I may keep the testimonies of your mouth.
+119:89 LORD, your Word remains forever, as far as heaven is.
+119:90 Your truth lasts on and on; you have prepared the earth, and it remains standing.
+119:91 It remains daily according to your Word, for everything must serve you.
+119:92 If your Law had not been my comfort, I would have perished in my misery.
+119:93 I will never forget your precepts, for with them you refresh me.
+119:94 I am yours, help me, for I seek your precepts.
+119:95 The godless wait for me to kill me, but I attend to your testimonies.
+119:96 I have seen an end of all things, but your commandment lasts.
+119:97 How I love your Law! Daily I speak of it.
+119:98 With your commandment you make me wiser than my enemies are, for it is forever my treasure.
+119:99 I am more learned than all my teachers, for your testimonies are my speech.
+119:100 I am wiser than the old, for I keep your precepts.
+119:101 I ward my foot from all evil ways, that I may keep your Word.
+119:102 I do not depart from your judgments, for you teach me.
+119:103 Your Word is sweeter to my mouth than honey.
+119:104 Your Word makes me wise; therefore I hate all false ways.
+119:105 Your Word is a lamp to my foot and a light on my way.
+119:106 I swear and will keep it, that I will keep the judgments of your righteousness.
+119:107 I am greatly humbled; LORD, refresh me according to your Word.
+119:108 Let the willing offering of my mouth please you, LORD, and teach me your judgments.
+119:109 I always carry my soul in my hands, and I do not forget your Law.
+119:110 The godless lay snares for me, but I do not stray from your precepts.
+119:111 Your testimonies are my everlasting inheritance, for they are the delight of my heart.
+119:112 I incline my heart to do according to your statutes forever and ever.
+119:113 I hate the flutter-spirits, and love your Law.
+NOTE: Here those are so called who are unsteady spirits, who always find and undertake something new, as heretics are wont to do.
+119:114 You are my shelter and shield; I hope in your Word.
+119:115 Depart from me, you wicked; I will keep the commandments of my God.
+119:116 Uphold me through your Word, that I may live, and do not let me come to shame over my hope.
+119:117 Strengthen me, that I may recover; then I will always have my delight in your statutes.
+119:118 You trample all who fail of your statutes, for their deceit is nothing but lies.
+119:119 You throw away all the godless on earth like dross; therefore I love your testimonies.
+119:120 I fear before you, so that my skin shudders, and I am appalled at your judgments.
+119:121 I hold over right and righteousness; do not give me over to those who would do me violence.
+119:122 Stand in for your servant and comfort him, that the proud do not do me violence.
+119:123 My eyes yearn for your salvation, and for the word of your righteousness.
+119:124 Deal with your servant according to your grace, and teach me your statutes.
+119:125 I am your servant; instruct me, that I may know your testimonies.
+119:126 It is time that the LORD act; they have torn up your Law.
+119:127 Therefore I love your commandment above gold and above fine gold.
+119:128 Therefore I keep all your precepts straight; I hate every false way.
+119:129 Your testimonies are wondrous; therefore my soul keeps them.
+119:130 When your Word is revealed, it gladdens and makes the simple wise.
+119:131 I open my mouth and desire your commandments, for I long for them.
+119:132 Turn to me and be gracious to me, as you are wont to do to those who love your name.
+119:133 Let my going be certain in your Word, and let no wrong rule over me.
+119:134 Redeem me from the outrage of humans; then I will keep your precepts.
+119:135 Let your face shine over your servant, and teach me your statutes.
+119:136 My eyes flow with water, that people do not keep your Law.
+119:137 LORD, you are righteous, and your Word is right.
+119:138 You have firmly commanded the testimonies of your righteousness and the truth.
+119:139 I have almost consumed myself to death with zeal, that my adversaries forget your words.
+NOTE: Not alone leave them out of regard, but disregard them so entirely, as if there had never been any Word of God.
+119:140 Your Word is well refined, and your servant loves it.
+119:141 I am lowly and despised, but I do not forget your precepts.
+119:142 Your righteousness is an everlasting righteousness, and your Law is truth.
+119:143 Anguish and distress have struck me, but I have delight in your commandments.
+119:144 The righteousness of your testimonies is eternal; instruct me, then I live.
+119:145 I call with my whole heart; hear me, LORD, that I may keep your statutes.
+119:146 I call to you; help me, that I may keep your testimonies.
+119:147 I come early and cry; in your words I hope.
+119:148 I wake early, that I may speak of your Word.
+119:149 Hear my voice according to your grace; LORD, refresh me according to your judgments.
+119:150 My wicked persecutors draw near to me, and are far from your Law.
+119:151 LORD, you are near, and your commandments are nothing but truth.
+119:152 But I knew beforehand that you have founded your testimonies forever.
+119:153 See my misery and rescue me; help me out, for I do not forget your Law.
+119:154 Lead my cause and redeem me; refresh me through your Word.
+119:155 Salvation is far from the godless, for they do not regard your statutes.
+119:156 LORD, your mercy is great; refresh me according to your judgments.
+119:157 My persecutors and adversaries are many, but I do not depart from your testimonies.
+119:158 I see the despisers, and it hurts me that they do not keep your Word.
+119:159 See, I love your precepts; Lord, refresh me according to your grace.
+119:160 Your Word is nothing but truth; all the judgments of your righteousness last forever.
+119:161 The princes persecute me without cause, and my heart fears before your words.
+119:162 I rejoice over your Word like one who gets a great spoil.
+119:163 I am hostile to lies and have an abomination of them, but your Law I love.
+NOTE: To hypocrites and false people.
+119:164 I praise you seven times a day for the judgments of your righteousness.
+119:165 Great peace have those who love your Law, and they will not stumble.
+NOTE: They will not go astray or fail, nor be turned away either by force or by cunning.
+119:166 LORD, I wait for your salvation, and do according to your commandments.
+119:167 My soul keeps your testimonies, and loves them greatly.
+119:168 I keep your precepts and your testimonies, for all my ways are before you.
+119:169 LORD, let my lament come before you; instruct me according to your Word.
+119:170 Let my pleading come before you; rescue me according to your Word.
+119:171 My lips shall praise, when you teach me your statutes.
+119:172 My tongue shall have its talk of your Word, for all your commandments are right.
+119:173 Let your hand stand by me, for I have chosen your precepts.
+119:174 LORD, I long for your salvation, and have delight in your Law.
+119:175 Let my soul live, that it may praise you, and let your judgments help me.
+119:176 I am like a strayed and lost sheep; seek your servant, for I do not forget your commandments.
+NOTE: No one takes up my cause.

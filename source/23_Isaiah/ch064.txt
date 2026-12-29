@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 64
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+64:1 AH das du den Himel zuriessest vnd fürest herab / Das die Berge fur dir zerflössen /
+64:2 wie ein heis Wasser vom hefftigen Fewr verseudet. Das dein Name kund würde vnter deinen Feinden / Vnd die Heiden fur dir zittern müsten.
+64:3 Durch die Wunder die du thust / der man sich nicht versihet / Da du herab furest / vnd die Berge fur dir zuflossen.
+64:4 Wie denn von der Welt her nicht gehöret ist / noch mit Ohren gehöret / hat auch kein Auge gesehen / On dich Gott / was denen geschicht / die auff jn harren.
+XREF: 1. Cor. 2.
+64:5 DV begegnetest den Frölichen / vnd denen so Gerechtigkeit vbeten / Vnd auff deinen wegen dein gedachten. Sihe / Du zörnetest wol / da wir sündigeten vnd lang drinnen blieben / Vns ward aber dennoch geholffen.
+64:6 ABer nu sind wir alle sampt wie die Vnreinen / Vnd alle vnser Gerechtigkeit ist / wie ein vnfletig Kleid. Wir sind alle verwelckt wie die Bletter / Vnd vnser Sünde füren vns dahin wie ein Wind.
+64:7 Niemand rufft deinen Namen an / Oder machet sich auff / das er dich halte. Denn du verbirgest dein Angesicht fur vns / Vnd lessest vns in vnser Sunden verschmachten.
+64:8 ABer nu HERR / du bist vnser Vater / Wir sind Thon / Du bist vnser Töpffer / vnd wir alle sind deiner Hende werck.
+XREF: Rom. 9.
+64:9 HERR zörne nicht zu seer / vnd dencke nicht ewig der Sünden / Sihe doch das an / das wir alle dein Volck sind.
+XREF: Psal. 79.
+64:10 Die stedte deines Heiligthums sind zur Wüsten worden / Zion ist zur Wusten worden / Jemsalem ligt zurstöret.
+64:11 Das Haus vnser Heiligkeit vnd Herrligkeit / darinn dich vnser Veter gelobt haben / ist mit Fewr verbrand / vnd alles was wir Schönes hatten / ist zu schanden gemacht.
+64:12 HERR wiltu so hart sein zu solchem / vnd schweigen / Vnd vns so seer niderschlagen.

@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 18
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 WEH dem Lande / das vnter den segeln im schatten feret / disseids den wassern des Morenlands /
+NOTE: Das Land ligt zwischen Egypten vnd dem Rotenmeer / die man heist Troglodyten Egyptios / Arabes / Jsmaeliten. Ein wüste / wild / reubisch Volck / die sich auch rhümen / das sie von Reuberey vnd freuel sich neeren sollen.
+18:2 Das Botschafften auff dem Meer sendet / vnd in Rhorschiffen auff den wassern feret. Gehet hin / jr schnelle Boten / zum Volck / das zurissen vnd geplündert ist / zum Volck das grewlicher ist denn sonst jrgend eins / zum Volck / das hie vnd da ausgemessen vnd zutretten ist / welchem die Wasserströme sein Land einnemen.
+18:3 Alle die jr auff Erden wonet / vnd die im Lande sitzen / werdet sehen / wie man des Panir auff den Bergen auffwerffen wird / vnd hören / wie man die Drometen blasen wird.
+18:4 DEnn so spricht der HERR zu mir / Jch wil stille halten vnd schawen in meinem Sitz / Wie eine Hitze / die den Regen austrocket / vnd wie ein Melthaw in der hitze der Erndten.
+18:5 Denn fur der Erndte wird das Gewechs abnemen / vnd die vnreiffe Frucht in der blüt verdorren / Das man die stengel mus mit Sicheln abschneiten / vnd die Reben wegthun vnd abhawen /
+18:6 Das mans mit einander mus lassen ligen / dem Geuögel auff den Bergen / vnd den Thieren im Lande / Das des Sommers die Vogel drinnen nisten / vnd des winters allerley Thiere im Lande drinne ligen.
+18:7 Zv der zeit / wird das zurissen vnd geplündert Volck / das grewlicher ist / denn sonst jrgend eins / das hie vnd da abgemessen vnd zutretten ist / welchem die Wasserströme sein Land einnemen / Geschencke bringen dem HERRN Zebaoth / an den Ort / da der Name des HERRN Zebaoth ist / zum berge Zion.

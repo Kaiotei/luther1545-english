@@ -1,0 +1,12 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 123
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+123:1 Ein Lied im höhern Chor. Jch hebe meine augen auff zu dir / Der du im Himel sitzest.
+123:2 Sihe / Wie die augen der Knechte / Auff die hende jrer Herrn sehen. Wie die augen der Magd / Auff die hende jrer Frawen. Also sehen vnser augen auff den HERRN vnsern Gott / Bis er vns gnedig werde.
+123:3 Sey vns gnedig HERR / sey vns gnedig / Denn wir sind seer vol verachtung.
+123:4 Seer vol ist vnser seele / der Stoltzen spott / Vnd der Hoffertigen verachtung.

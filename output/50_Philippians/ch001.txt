@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Philippians (Philipper) 1
+# German short name: Phil
+# Folder: 50_Philippians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Paulus and Timotheus, servants of Jhesu Christi. To all saints in Christo Jhesu at Philippi, together with the bishops and servants.
+NOTE: Timotheus.
+1:2 Grace be with you and peace, from God our Father and the Lord Jhesu Christo.
+1:3 I thank my God as often as I remember you
+1:4 (which I do at all times in all my prayer for you all, and make the prayer with joy)
+1:5 over your fellowship in the Gospel, from the first day on until now,
+1:6 And am in good confidence of this same thing, that he who has begun the good work in you will also carry it through until the day of Jhesu Christi,
+1:7 As indeed it is fair for me that I think in such measure of you all, because I have you in my heart, in this my imprisonment, in which I answer for and confirm the Gospel, as you who all with me are partakers of the grace.
+1:8 For God is my witness how I long after you all from the heart's ground in Jhesu Christo,
+1:9 And for that very thing I pray, that your love may become ever more and more rich in all kinds of knowledge and experience,
+1:10 that you may test what is the best, so that you are pure and without offense until the day of Christi,
+1:11 filled with fruits of righteousness that happen through Jhesum Christum (in you) to the honor and praise of God.
+1:12 But I let you know, dear brothers, that how it stands with me has only turned out more to the furtherance of the Gospel,
+1:13 So that my bonds have become manifest in Christo in the whole judgment-house and among all the others,
+1:14 And many brothers in the Lord, having gained confidence from my bonds, have become all the bolder to speak the word without fear.
+1:15 Some indeed preach Christum also for the sake of hatred and quarreling, but some out of good intent.
+1:16 Those proclaim Christum out of strife and not purely, for they think they will add a tribulation to my bonds.
+1:17 But these out of love, for they know that I lie here for the answering of the Gospel.
+1:18 But what is it then? That only Christus be proclaimed in every way, whether it happen by chance or in the right way, so I rejoice in it nevertheless, and will also rejoice.
+1:19 For I know that this same thing will turn out for my salvation through your prayer and through the handing-over of the Spirit of Jhesu Christi,
+1:20 As I finally wait and hope that I will come to shame in no piece, but that with all boldness, just as otherwise at all times, so also now, Christus will be highly praised in my body, whether it be through life or through death.
+1:21 For Christus is my life, and dying is my gain.
+1:22 But since living in the flesh serves to create more fruit, I do not know which I shall choose.
+1:23 For both press hard on me. I have desire to depart and to be with Christo, which also would be much better.
+1:24 But it is more needful to remain in the flesh for your sake.
+1:25 And in good confidence I know that I will remain and be with you all, for your furtherance and for the joy of faith,
+1:26 So that you may boast greatly in Christo Jhesu of me through my coming again to you.
+1:27 Only walk worthily of the Gospel of Christi, so that, whether I come and see you, or, absent, hear of you, that you stand in one spirit and one soul, and fight together with us for the faith of the Gospel.
+1:28 And do not let yourselves be frightened in any way by the adversaries, which is a sign to them of damnation, but to you of salvation, and that same from God.
+1:29 For to you it is given, for Christus sake, to do this: that you not alone believe in him, but also suffer for his sake,
+1:30 And have the same fight which you have seen in me, and now hear of me.

@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 6
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 MEin Kind / Wirstu bürge fur deinen Nehesten / vnd hast deine hand bey einem Frembden verhefftet /
+6:2 So bistu verknüpfft mit der rede deines mundes / vnd gefangen mit den reden deines mundes.
+6:3 So thu doch / mein Kind also / vnd errette dich / Denn du bist deinem Nehesten in die hende komen / Eile / drenge vnd treibe deinen Nehesten.
+6:4 Las deine augen nicht schlaffen / noch deine augenlied schlummern.
+6:5 Errette dich wie ein Rehe von der hand / vnd wie ein Vogel aus der hand des Voglers.
+XREF: Jnfr. 11.
+6:6 GEhe hin zur Emmeissen du Fauler / sihe jre weise an / vnd lerne.
+6:7 Ob sie wol keinen Fürsten noch Heubtman noch Herrn hat /
+6:8 bereit sie doch jr brot im Sommer / vnd samlet jre speise in der Erndte.
+6:9 Wie lange ligestu Fauler? Wenn wiltu auffstehen von deinem schlaff?
+6:10 Ja schlaff noch ein wenig / schlummer ein wenig / schlahe die hende in einander ein wenig / das du schlaffest.
+6:11 So wird dich das Armut vbereilen / wie ein Fusgenger / Vnd der mangel / wie ein gewaptneter Man.
+XREF: Jnfr. 24.
+6:12 EJn loser Mensch / ein schedlicher Man / gehet mit verkeretem munde /
+NOTE: Füret keine bestendige rede sihet keinen recht an.
+6:13 wincket mit augen / deutet mit füssen / zeiget mit fingern /
+6:14 trachtet allezeit böses vnd verkerets in seim hertzen / vnd richtet hadder an.
+6:15 Darumb wird jm plötzlich sein Vnfal komen / vnd wird schnell zubrochen werden / das keine Hülffe da sein wird.
+6:16 DJese sechs stück hasset der HERR / vnd am siebenden hat er einen grewel.
+6:17 Hohe augen / falsche Zungen / Hende die vnschüldig Blut vergiessen /
+6:18 Hertze das mit bösen tücken vmbgehet / Füsse die behende sind schaden zu thun /
+6:19 falscher Zeuge der frech lügen redet / Vnd der hadder zwisschen Brüdern anricht.
+6:20 MEin kind / Beware die gebot deines Vaters / vnd las nicht faren das gesetze deiner Mutter.
+6:21 Binde sie zusamen auff dein Hertz allewege / vnd henge sie an deinen Hals.
+6:22 Wenn du gehest / das sie dich geleiten / Wenn du dich legest / das sie dich bewaren / Wenn du auffwachst / das sie dein gespreche seien.
+6:23 Denn das Gebot ist eine leuchte / vnd das Gesetz ein liecht / vnd die straff der zucht ist ein weg des Lebens.
+6:24 Auff das du bewaret werdest fur dem bösen Weibe / fur der glatten zungen der Frembden.
+6:25 LAs dich jre schöne nicht gelüsten in deinem hertzen / vnd verfahe dich nicht an jren Augenlieden.
+6:26 Denn eine Hure bringt einen vmbs Brot / Aber ein Eheweib fehet das edle Leben.
+NOTE: Wer sich mit Huren neeret / vnd mit Karren feret / Dem ist vnglück bescheret.
+NOTE: Quia adulterium est capitale.
+6:27 Kan auch jemand ein Fewr im bosem behalten / das seine Kleider nicht brennen?
+6:28 Wie solt jemand auff Kolen gehen / das seine füsse nicht verbrand würden?
+6:29 Also gehets / wer zu seines Nehesten weib gehet / Es bleibt keiner vngestrafft der sie berüret.
+6:30 ES ist einem Diebe nicht so grosse schmach / ob er stilet / seine Seele zu settigen / weil jn hungert /
+6:31 Vnd ob er begriffen wird / gibt ers siebenfeltig wider / vnd legt dar alles gut in seinem hause.
+6:32 Aber der mit einem Weibe die Ehe bricht der ist ein Narr / der bringt sein Leben ins verderben.
+6:33 Dazu trifft jn plage vnd schande / vnd seine schande wird nicht ausgetilget.
+6:34 Denn der grim des Mans eiuert vnd schonet nicht / zur zeit der rache /
+6:35 Vnd sihet kein Person an / die da versüne / vnd nimpts nicht an / ob du viel schencken woltest.

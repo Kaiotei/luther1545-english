@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 12
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 WER sich gern lesst straffen / der wird klug werden / Wer aber vngestrafft sein wil / Der bleibt ein Narr.
+12:2 Wer From ist / der bekompt trost vom HERRN / Aber ein Ruchloser verdampt sich selbs.
+12:3 Ein Gottlos wesen fordert den Menschen nicht / Aber die wurtzel der Gerechten wird bleiben.
+12:4 Ein vleissig weib ist ein krone jres Mannes / Aber ein vnuleissige / ist ein Eiter in seinem gebeine.
+NOTE: Heuslich
+NOTE: Vnheuslich / Die sich nichts annimpt / als were sie ein Gast im hause.
+XREF: Jnfr. 14.
+12:5 Was die Gerechten raten / das ist gewis ding / Aber was die Gottlosen raten / das treuget.
+12:6 Der Gottlosen predigt richten Blutuergiessen an / Aber der Fromen mund errettet.
+12:7 Die Gottlosen werden vmbgestürtzt vnd nicht mehr sein / Aber das haus der Gerechten bleibt stehen.
+12:8 Eins weisen Mans rat wird gelobt / Aber die tücken werden zu schanden.
+NOTE: Vincit ueritas.
+12:9 Wer gering ist / vnd wartet des seinen / Der ist besser / Denn der gros sein wil / dem des brots mangelt.
+12:10 Der Gerechte erbarmet sich seins viehs / Aber das hertz der Gottlosen ist vnbarmhertzig.
+12:11 Wer seinen acker bawet / der wird Brots die fülle haben / Wer aber vnnötigen sachen nachgehet / Der ist ein Narr.
+NOTE: Wer des seinen wartet / in seinem beruff oder stande. Sonst heisst es 14. handwerk / 15. vnglück.
+12:12 Des Gottlosen Lust ist schaden zu thun / Aber die wurtzel der Gerechten wird frucht bringen.
+12:13 Der Böse wird gefangen in seinen eigen falschen worten / Aber der Gerecht entgehet der angst.
+12:14 Viel guts kompt einem durch die frucht des mundes / Vnd dem Menschen wird vergolten / nach dem seine hende verdienet haben.
+12:15 Dem Narren gefelt seine weise wol / Aber wer Rat gehorcht der ist Weise.
+12:16 Ein Narr zeigt seinen zorn balde / Aber wer die Schmach birget / ist witzig.
+12:17 Wer warhafftig ist / der saget frey was recht ist / Aber ein falscher Zeuge betreugt.
+12:18 Wer vnuorsichtig er aus feret / sticht wie ein Schwert / Aber die zunge der Weisen ist heilsam.
+NOTE: Die nicht acht haben auff jre wort / oder wen sie treffen. Welchs geschicht beide im predigen / gerichten / vnd sonst in versamlungen.
+12:19 Warhafftiger mund bestehet ewiglich / Aber die falsche Zunge bestehet nicht lange.
+12:20 Die so böses raten / betriegen / Aber die zum Friede raten / machen freude.
+12:21 Es wird dem Gerechten kein leid geschehen / Aber die Gottlosen werden vol vnglücks sein.
+12:22 Falsche Meuler sind dem HERRN ein grewel / Die aber trewlich handeln / gefallen jm wol.
+12:23 Ein witziger Man gibt nicht klugheit fur / Aber das hertz der Narren rüffet seine narrheit aus.
+12:24 Vleissige hand wird herrschen / Die aber Lessig ist / wird müssen zinsen.
+12:25 Sorge im hertzen / krencket / Aber ein freundlich wort erfrewet.
+12:26 Der Gerechte hats besser denn sein Nehester / Aber der Gottlosen weg verfüret sie.
+NOTE: Ob er schon viel leidet vnd dem Gottlosen wolgehet.
+12:27 Eim Lessigen geret sein handel nicht / Aber ein vleissiger Mensch wird reich.
+12:28 Auff dem rechten wege ist Leben / Vnd auff dem gebeenten Pfad ist kein Tod.
+NOTE: Landstrasse sicher / holtzweg ist ferlich. Gottes wort füret zum leben / Aber eigen dünckel zum tode.

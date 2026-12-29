@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 46
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+46:1 Jesus Naue was a hero in the battle, and a prophet after Mose,
+NOTE: Jesus means a Savior, or victory-man, whom one otherwise calls Siegmund, but wrongly.
+46:2 who kept the great victory for the elect of God (as his name gives), and avenged them on the enemies by whom they had been attacked, so that Jsrael got their inheritance.
+46:3 He obtained honor when he stretched out the hand, and drew the sword against the cities.
+46:4 Who has ever stood so boldly? He caught the enemies of the LORD.
+46:5 For his sake the sun stood, and a day became as long as two.
+XREF: Josu. 10.
+46:6 He called on the Highest and mighty, when he pressed his enemies on every side. And the LORD, the Great, heard him, and let very great hailstones fall on the enemies,
+46:7 and struck the adversaries dead, when they came down. And the heathen became aware what ordnance these had,
+46:8 and that the LORD himself was present in the battle. And he chased after the mighty.
+46:9 And in the time of mose, he and caleb the son of Jephunne did a good work. Then they stood against the heap, and barred the people the sin, and stilled the harmful uproar.
+46:10 Therefore those two alone are preserved, among six hundred thousand men, and have brought the people to the inheritance into the land where milk and honey flow in it.
+46:11 And the LORD upheld caleb in bodily strength until his age, so that he went up onto the mountain in the land, and his seed possessed the inheritance,
+46:12 so that all the children of Jsrael see how good it is to obey the LORD.
+XREF: Num. 14; Josu. 14.
+46:13 And the judges, each one by his name, who did not practise idolatry, nor fell away from the LORD, are also praised.
+46:14 Their bones still green, where they lie,
+46:15 and their name is praised in their children, on whom it is inherited.
+46:16 And samuel, the prophet of the LORD, loved by his God, set up a kingdom, and anointed princes over his people.
+46:17 He judged the congregation according to the Law of the LORD, and the LORD looked on Jacob again.
+46:18 And the prophet was found upright and faithful, and one recognized that his prophecy surely came true.
+46:19 He called on the LORD, the Mighty, when he pressed his enemies on every side, and offered young lambs.
+46:20 And the LORD thundered down from heaven, and let himself be heard in a great storm,
+46:21 and smashed the princes at Tyro, and all the lords of the Philistines.
+46:22 And before his end, before he died, he testified before the LORD and his anointed, that he had taken money from no human, not even a shoe. And no human could accuse him of anything.
+46:23 And when he had now fallen asleep, he prophesied, and proclaimed to the king his end, and let himself be heard out of the earth, and prophesied that the godless people should perish.
+NOTE: Samuel did not do that, as he thinks from the Jewish understanding, but a spirit in Samuel's name.
+XREF: 1. Reg. 12; 1. Reg. 25.

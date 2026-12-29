@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 3
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 VND er gieng abermal in die Schule / Vnd es war da ein Mensch / der hatte eine verdorrete Hand.
+3:2 Vnd sie hielten auff jn / ob er auch am Sabbath jn heilen würde / Auff das sie eine sache zu jm hetten.
+3:3 Vnd er sprach zu dem Menschen mit der verdorreten hand / Trit erfur.
+3:4 Vnd er sprach zu jnen / Sol man am Sabbath gutes thun / oder böses thun? Das Leben erhalten oder tödten? Sie aber schwigen stille.
+3:5 Vnd er sahe sie vmbher an mit zorn / vnd war betrübet vber jrem verstockten Hertzen / vnd sprach zu dem Menschen / Strecke deine hand aus. Vnd er strackte sie aus / Vnd die hand ward jm gesund wie die ander.
+XREF: Mat. 12; Luc. 6.
+3:6 VND die Phariseer giengen hin aus / vnd hielten als bald einen Rat mit Herodis diener / vber jn / wie sie jn vmbbrechten.
+3:7 Aber Jhesus entweich mit seinen Jüngern an das Meer / Vnd viel Volcks folgete jm nach aus Galilea / vnd aus Judea /
+3:8 vnd von Jerusalem / vnd aus Jdumea / vnd von jenseid des Jordans / vnd die vmb Tyro vnd Sidon wonen / eine grosse menge / die seine Thaten höreten / vnd kamen zu jm.
+3:9 Vnd er sprach zu seinen Jüngern / Das sie jm ein Schifflin hielten / vmb des Volcks willen / das sie jn nicht drüngen.
+3:10 Denn er heilete jrer viel / also / das sie jn vberfielen / alle die geplaget waren / auff das sie jn anrüreten.
+3:11 Vnd wenn jn die vnsaubern Geister sahen / fielen sie fur jm nider / schrien / vnd sprachen / Du bist Gottes son.
+3:12 Vnd er bedrawete sie hart / das sie jn nicht offenbar machten.
+XREF: Luc. 6.
+3:13 VND er gieng auff einen Berg / vnd rieff zu sich / welche er wolte / vnd die giengen hin zu jm.
+3:14 Vnd er ordenete die Zwelffe / das sie bey jm sein solten / vnd das er sie aussendte zu predigen /
+3:15 Vnd das sie macht hetten / die Seuche zu heilen / vnd die Teufel aus zu treiben.
+3:16 Vnd gab Simon den namen Petrus /
+3:17 vnd Jacoben den son Zebedei vnd Johannes den bruder Jacobi / vnd gab jnen den namen Bnehargem / das ist gesagt / Donnerskinder /
+NOTE: Das ist / Kinder des donners / Bedeut / das Johannes sonderlich das rechte Euangelium schreiben solt / Welchs ist eine gewaltige predigt / die alles erschreckt / bricht / vnd vmbkeret / vnd die Erde fruchtbar macht.
+3:18 vnd Andream / vnd Philippum / vnd Bartholomeum / vnd Mattheum / vnd Thomam / vnd Jacobum Alphei son / vnd Thadeum / vnd Simon von Cana /
+3:19 vnd Judas Jscharioth / der in verrhiet.
+XREF: Mat. 10; Luc. 6; Luc. 9.
+3:20 VND sie kamen zu hause / Vnd da kam abermal das Volck zusamen / also das sie nicht raum hatten zu essen.
+3:21 Vnd da es höreten die vmb jn waren / giengen sie hinaus / vnd wolten jn halten / Denn sie sprachen / Er wird von sinnen komen.
+NOTE: Sie furchten / Er thet jm zu viel mit erbeiten / wie man spricht / Du wirst den Kopff toll machen.
+3:22 DJe Schrifftgelerten aber die von Jerusalem ab her komen waren / sprachen / Er hat den Beelzebub / vnd durch den öbersten Teufel / treibt er den Teufel aus.
+NOTE: Jst so viel / als ein Ertzfliege / humel oder Fliegen König. Denn also lesset sich der Teufel durch die seinen verachten / als die grossen Heiligen.
+3:23 Vnd er rieff sie zusamen / vnd sprach zu jnen in gleichnissen / Wie kan ein Satan den andern austreiben?
+3:24 Wenn ein Reich mit jm selbs vnternander vneins wird / mag es nicht bestehen.
+3:25 Vnd wenn ein Haus mit jm selbs vnternander vneins wird / mag es nicht bestehen.
+3:26 Setzet sich nu der Satan widersich selbs / vnd ist mit jm selbs vneins / So kan er nicht bestehen / sondern es ist aus mit jm.
+3:27 Es kan niemand einem Starcken in sein Haus fallen / vnd seinen Hausrat rauben / Es sey denn / das er zuuor den Starcken binde / vnd als denn sein Haus beraube.
+XREF: Mat. 12; Luc. 11.
+3:28 WArlich / Jch sage euch / Alle sünde werden vergeben den Menschenkindern / auch die Gotteslesterung / damit sie Gott lestern.
+3:29 Wer aber den heiligen Geist lestert / der hat keine vergebung ewiglich / Sondern ist schüldig des ewigen Gerichts.
+3:30 Denn sie sagten / Er hat einen vnsaubern Geist.
+XREF: Mat. 12; Luc. 11.
+3:31 VND es kam seine Mutter / vnd seine Brüder / vnd stunden haussen / schickten zu jm / vnd liessen jm ruffen
+3:32 (vnd das Volck sass vmb jn) Vnd sie sprachen zu jm / Sihe / deine Mutter vnd deine Brüder draussen / fragen nach dir.
+3:33 Vnd er antwortet jnen / vnd sprach / Wer ist meine Mutter vnd meine Brüder?
+3:34 Vnd er sahe rings vmb sich auff die Jünger / die vmb jn im kreise sassen / vnd sprach / Sihe / das ist meine Mutter / vnd meine Brüdere.
+3:35 Denn wer Gottes willen thut / der ist mein Bruder vnd mein Schwester vnd meine Mutter.
+XREF: Mat. 12; Luc. 8.

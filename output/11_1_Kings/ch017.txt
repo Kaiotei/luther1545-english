@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 17
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 And Elia the Thisbite, of the citizens of Gilead, said to Ahab: As truly as the LORD the God of Jsrael lives, before whom I stand, there shall come neither dew nor rain these years, unless I say it.
+NOTE: Famine in Elia's times.
+XREF: Eccl. 48.
+17:2 And the word of the LORD came to him, and said,
+17:3 Go away from here, and turn toward the morning, and hide yourself at the brook Crith, which flows toward the Jordan.
+17:4 And you shall drink from the brook, and I have commanded the ravens that they shall provide for you there.
+17:5 But he went and did according to the word of the LORD, and went away and sat down at the brook Crith, which flows toward the Jordan.
+17:6 And the ravens brought him bread and flesh in the morning and in the evening, and he drank of the brook.
+17:7 And it happened after some days that the brook dried up, for there was no rain in the land.
+17:8 Then the word of the LORD came to him, and said,
+17:9 Get up and go to Zarpath, which lies by Zidon, and stay there. For I have commanded a widow there that she provide for you.
+NOTE: Widow at Zarpath.
+XREF: Luc. 4.
+17:10 And he got up and went to Zarpath. And when he came to the door of the city, see, there was a widow there, and she was gathering wood. And he called to her and said: Fetch me a little water in the vessel, that I may drink.
+17:11 But when she went to fetch it, he called to her and said: Bring me also a bite of bread with you.
+17:12 She said: As truly as the LORD your God lives, I have nothing baked, except a handful of meal in the Cad and a little oil in the jug. And see, I have gathered a stick or two, and am going in, and will prepare it for me and my son, that we may eat, and die.
+17:13 Elia said to her: Do not fear. Go and do as you have said. But first make me a small baked thing of it, and bring it out to me. But for yourself and your son you shall make some afterward also.
+17:14 For thus says the LORD the God of Jsrael: The meal in the Cad shall not be used up, and the oil-jug shall lack nothing, until the day when the LORD will let rain come upon the earth.
+17:15 She went and did as Elia had said. And he ate, and she also, and her house, for a while.
+17:16 The meal in the Cad was not used up, and the oil-jug lacked nothing, according to the word of the LORD that he had spoken through Elia.
+17:17 And after these events the son of the woman, his householder, became sick, and his sickness was so very hard that no breath remained in him any more.
+NOTE: Elia makes his hostess's son alive.
+17:18 And she said to Elia: What have I to do with you, you man of God? You have come in here to me so that my iniquity would be remembered and my son killed.
+17:19 He said to her: Give me your son here. And he took him from her lap, and went up onto the hall where he dwelt, and laid him on his bed,
+17:20 and called on the LORD and said: LORD my God, have you also done so ill to the widow with whom I am a guest, that you kill her son?
+17:21 And he measured himself over the child three times, and called on the LORD and said: LORD my God, let the soul of this child come back to him.
+17:22 And the LORD heard the voice of Elia, and the soul of the child came back to him, and he became alive.
+17:23 And Elia took the child and brought it down from the hall into the house, and gave it to its mother, and said: See there, your son lives.
+17:24 And the woman said to Elia: Now I know that you are a man of God, and the LORD's word in your mouth is truth.

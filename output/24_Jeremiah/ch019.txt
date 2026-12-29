@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 19
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 Thus says the LORD, Go and buy yourself an earthen jug from the potter, together with some of the elders of the people and of the eldest of the priests,
+19:2 and go out into the valley of BenHinnom, which lies before the Brick Gate, and preach there the words that I tell you,
+NOTE: BenHinnom's valley.
+19:3 and say, Hear the word of the LORD, you kings of Juda and citizens of Jerusalem, thus says the LORD Zebaoth, the God of Jsrael, Behold, I will let such a calamity come over this place that whoever hears it, his ears shall ring.
+19:4 Because they have forsaken me, and given this place to a strange god, and burned incense in it to other gods, whom neither they, nor their fathers, nor the kings of Juda have known, and have made this place full of innocent blood.
+19:5 For they have built high places to Baal, to burn their children as burnt offerings to Baal, which I neither commanded them nor spoke of, nor did it ever come into my heart.
+XREF: 1. Reg. 3; Jere. 7.
+19:6 Therefore behold, the time will come, says the LORD, that this place will no more be called Thopheth, nor the valley of BenHinnom, but the Valley of Slaughter.
+19:7 For I will destroy the worship of Juda and Jerusalem in this place, and will let them fall by the sword before their enemies, under the hand of those who seek their life, and will give their corpses to the birds of heaven and to the beasts on earth to devour.
+NOTE: Hebr. counsel. The prophets commonly call idolatry or false worship a vain, empty thing, as Christ also does, Matth. 15. Likewise the counsel or teaching of the godless, Psal. 1. Likewise lies, false deceit, etc., which for the most part we have translated idolatry.
+19:8 And I will make this city waste and a mockery, so that all who pass by will be astonished at all her plagues, and mock her.
+19:9 I will make them devour the flesh of their sons and daughters, and one shall devour the flesh of another in the need and anguish with which their enemies and those who seek their life will press them.
+XREF: Deut. 28; Luc. 19.
+19:10 And you shall break the jug before the men who have gone with you,
+19:11 and say to them, Thus says the LORD Zebaoth, Just as one breaks a potter's vessel, which cannot be made whole again, so will I also break this people and this city; and they shall moreover be buried in Thopheth, because otherwise there will be no room to bury.
+19:12 So will I deal with this place (says the LORD) and its inhabitants, that the city shall become just like Thopheth.
+19:13 Moreover the houses of Jerusalem and the houses of the kings of Juda shall become just as unclean as the place Thopheth; yes, all the houses on whose roofs they have burned incense to all the host of heaven, and poured out drink offerings to other gods.
+19:14 And when Jeremia came back from Thopheth, where the LORD had sent him to prophesy, he stepped into the court of the house of the LORD, and said to all the people,
+19:15 thus says the LORD Zebaoth, the God of Jsrael, Behold, I will bring upon this city and upon all her towns all the calamity that I have spoken against her, because they are stiff-necked and will not hear my words.

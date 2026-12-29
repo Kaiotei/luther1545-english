@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 4
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 When Mardachai learned all that had happened, he tore his clothes and put on a sack and ashes, and went out into the midst of the city and cried aloud and bitterly,
+NOTE: Mardachai.
+4:2 and came before the king's gate; for no one might go in at the king's gate who had a sack on.
+4:3 And in all the lands, in whatever place the king's word and command reached, there was a great lamenting among the Jews, and many fasted, wept, mourned, and lay in sacks and in the ashes.
+4:4 Then Esther's girls and her chamberlains came and told it to her. Then the queen was greatly frightened. And she sent clothes, that Mardachai might put them on and lay the sack off him; but he did not take them.
+4:5 Then Esther called Hathach, of the king's chamberlains, who stood before her, and sent him with a charge to Mardachai, that she might learn what that was and why he did so.
+4:6 Then Hathach went out to Mardachai on the street in the city, which was before the king's gate.
+4:7 And Mardachai told him all that had befallen him, and the sum of the silver that Haman had spoken of weighing out into the king's chamber for the sake of the Jews, to destroy them;
+4:8 and gave him the copy of the command that was posted at Susan to destroy them, that he might show it to Esther and tell her, and command her that she go in to the king and make a request to him, and make a request to him for her people.
+4:9 And when Hathach came in and told Esther the words of Mardachai,
+4:10 Esther spoke to Hathach and gave him a charge to Mardachai:
+4:11 All the king's servants and the people in the king's lands know that whoever goes in to the king inside the court, be it man or woman, who is not called, shall die by straight command (unless the king holds out the golden scepter toward him, so that he stays alive). But I have now not been called these thirty days to come in to the king.
+4:12 And when Esther's words were told to Mardachai,
+4:13 Mardachai had Esther told in return: Do not think that you will save your life because you are in the king's house, above all the Jews.
+4:14 For if you keep silent at this time, a help and rescue will arise for the Jews from another place, and you and your father's house will perish. And who knows whether you have come to the kingdom for the sake of this time?
+4:15 Esther had Mardachai answered:
+4:16 Then go and gather all the Jews who are present at Susan, and fast for me, so that you do not eat or drink for three days, neither day nor night. I and my girls will also fast so. And so I will go in to the king against the command. If I perish, I perish.
+4:17 Mardachai went and did all that Esther had commanded him.

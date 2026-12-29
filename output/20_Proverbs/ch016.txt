@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 16
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 A human indeed purposes in his heart, but from the LORD comes what the tongue shall speak.
+16:2 Everyone thinks his ways are pure, but the LORD alone makes the heart sure.
+16:3 Commit your works to the LORD, and your plans will go forward.
+16:4 The LORD makes everything for his own sake, even the godless for the evil day.
+16:5 A proud heart is an abomination to the LORD, and will not remain unpunished, even if they all hang on to one another.
+16:6 Through goodness and faithfulness misdeed is atoned for, and through the fear of the LORD one avoids evil.
+NOTE: With God and humans. For God turns away the punishment, and humans become friends through it.
+16:7 When anyone's ways please the LORD, he makes even his enemies at peace with him.
+16:8 Better is a little with righteousness than much income with wrong.
+16:9 A man's heart plans his way, but the LORD alone grants that he goes forward.
+16:10 Prophecy is in the mouth of the king; his mouth does not fail in judgment.
+NOTE: For he judges according to the right or law, which God confirms and commands, as a public office.
+16:11 Right balance and weight are from the LORD, and all the weights in the bag are his work.
+16:12 To do wrong is an abomination before kings, for the throne is established through righteousness.
+16:13 Right counsel pleases kings, and whoever advises straight is loved.
+16:14 The king's fury is a messenger of death, but a wise man will appease it.
+16:15 When the king's face is friendly, that is life, and his grace is like an evening rain.
+16:16 Take on wisdom, for it is better than gold; and to have understanding is nobler than silver.
+16:17 The way of the pious avoids evil, and whoever keeps his way preserves his life.
+16:18 Whoever is to go to ruin first becomes proud; a haughty and proud spirit comes before the fall.
+16:19 It is better to be of lowly mind with the miserable than to divide plunder with the proud.
+16:20 Whoever conducts a matter prudently finds fortune, and well for him who relies on the LORD.
+16:21 An understanding man is praised as a wise man, and lovely speech teaches well.
+16:22 Prudence is a living fountain to him who has it, but the discipline of fools is folly.
+NOTE: Their teaching, wisdom, holiness, etc.
+16:23 A wise heart speaks prudently, and teaches well.
+16:24 The speeches of the friendly are honeycomb; they comfort the soul and refresh the bones.
+16:25 Many a one is well pleased with a way, but its end reaches to death.
+16:26 Many a one comes into great misfortune through his own mouth.
+16:27 A loose human digs after misfortune, and in his mouth burns fire.
+16:28 A perverse human stirs up quarrels, and a slanderer makes princes disunited.
+16:29 An outrageous man entices his neighbor, and leads him on no good way.
+16:30 Whoever winks with the eyes thinks nothing good, and whoever signals with the lips accomplishes evil.
+16:31 Gray hairs are a crown of honor, which are found on the way of righteousness.
+16:32 A patient man is better than a strong man, and he who is lord of his temper better than he who wins cities.
+16:33 The lot is cast into the lap, but it falls as the LORD wills.

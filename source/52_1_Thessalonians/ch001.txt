@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — 1 Thessalonians (1 Thessalonicher) 1
+# German short name: 1Thes
+# Folder: 52_1_Thessalonians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 PAulus vnd Siluanus vnd Timotheus. Der Gemeinen zu Thessalonich / in Gott dem Vater / vnd dem HErrn Jhesu Christo. Gnade sey mit euch vnd Friede von Gott vnserm Vater / vnd dem HErrn Jhesu Christo.
+NOTE: Siluanus. Timotheus.
+1:2 WJR dancken Gott allezeit fur euch alle / vnd gedencken ewer in vnserm Gebet / on vnterlas /
+1:3 Vnd dencken an ewer werck im glauben / vnd an ewer erbeit in der Liebe / vnd an ewr gedult in der Hoffnung / welche ist vnser HErr Jhesus Christus fur Gott vnd vnserm Vater.
+1:4 Denn lieben Brüder / von Gott geliebet / wir wissen / wie jr ausserwelet seid /
+1:5 das vnser Euangelium ist bey euch gewesen / nicht allein im wort / sondern beide in der Krafft vnd in dem heiligen Geist / vnd in grosser gewisheit / Wie jr wisset / welcherley wir gewesen sind vnter euch / vmb ewren willen.
+1:6 VND jr seid vnser Nachfolger worden vnd des HErrn / vnd habt das Wort auffgenomen vnter vielen trübsaln mit freuden im heiligen Geist /
+1:7 Also / das jr worden seid ein Furbilde allen gleubigen in Macedonia vnd Achaia.
+1:8 Denn von euch ist auserschollen das wort des HErrn / nicht allein in Macedonia vnd Achaia / sondern an allen Orten ist auch ewer glaube an Gott ausgebrochen / also / das nicht not ist / euch etwas zusagen.
+1:9 Denn sie selbs verkündigen von euch / was fur einen Eingang wir zu euch gehabt haben / vnd wie jr bekeret seid zu Gott / von den Abgöttern / Zu dienen dem lebendigen vnd waren Gott /
+1:10 vnd zu warten seines Sons vom Himel / welchen er aufferwecket hat von den Todten / Jhesum / Der vns von dem zukünfftigen Zorn erlöset hat.

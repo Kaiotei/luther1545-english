@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 19
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 A laborer who gladly drinks himself full will not become rich, and whoever does not hold a small thing to counsel decreases on and on.
+19:2 Wine and women befool the wise,
+19:3 and those who hang on harlots become wild, and get moths and worms for a wage, and wither, for a notable example to the others.
+NOTE: The French disease, lice, and other sickness of beggars.
+19:4 Whoever believes soon is frivolous, and does himself harm when he lets himself be so seduced.
+19:5 Whoever rejoices that he can practise knavery will be despised. But whoever hates such useless babblers prevents harm.
+NOTE: As Vlenspiegel, Vincentius, the priest of Kalenberg.
+19:6 If you hear something evil, do not tell it afterward; for silence does not harm you.
+19:7 You shall tell it neither to friend nor enemy,
+19:8 and do not reveal it, where you can do it without an evil conscience.
+19:9 For one does listen to you, and marks it, but one hates you nonetheless.
+19:10 If you have heard something, let it die with you. So you have a quiet conscience; for you will indeed not burst from it.
+19:11 But a fool breaks out, as a ripe child will come out.
+19:12 When a word sticks in the fool, it is just as when an arrow sticks in the hip.
+19:13 Speak to your neighbor about it. Perhaps he has not done it. Or if he has done it, that he do it no more.
+19:14 Speak to your neighbor about it. Perhaps he has not said it. But if he has said it, that he do it no more.
+19:15 Speak to your friend about it; for one gladly lies about the people. Therefore do not believe everything that you hear.
+19:16 A word often slips from one, and yet he does not mean it so. For who is there from whom a word does not sometimes slip?
+19:17 Speak to your neighbor about it, before you swagger with him, and think of God's commandment.
+19:18 For the fear of God makes one act wisely in all matters, and God's commandment teaches one to go cleverly in all dealing.
+19:19 Cunning is not wisdom, and the tricks of the godless are no cleverness,
+19:20 but it is a wickedness, and idolatry, and sheer folly and unwisdom.
+19:21 It is better, small cleverness with the fear of God, than great cleverness with the despising of God.
+19:22 There is many a sharp-witted one, and yet a knave, and he can turn the matters as he will have them.
+19:23 That same knave can hang his head and look earnest, and yet it is sheer deceit.
+19:24 He strikes his eyes down, and listens with knave's ears. And where you do not have regard for him, he will overtake you.
+19:25 And though he is weak to do you harm, yet he will trick you when he sees his time.
+19:26 One well sees it on one, and an understanding one marks the man by his gestures.
+19:27 For his clothing, laughing, and walk show him.

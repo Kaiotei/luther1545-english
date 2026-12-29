@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Revelation (Offenbarung) 12
+# German short name: Offb
+# Folder: 66_Revelation
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 Vnd es erschein ein gros zeichen im himel / Ein Weib mit der Sonnen bekleidet / vnd der Mond vnter jren Füssen / vnd auff jrem Heubt eine Krone von zwelff sternen.
+12:2 Vnd sie war schwanger / vnd schrey / vnd war in Kindesnöten / vnd hatte grosse qual zur Geburt.
+12:3 VND es erschein ein ander Zeichen im Himel / vnd sihe ein grosser roter Drach / der hatte sieben Heubter vnd zehen Hörner / vnd auff seinen Heubten sieben Kronen /
+12:4 vnd sein Schwantz zoch den dritten teil der Sternen / vnd warff sie auff die erden. Vnd der Drach trat fur das Weib / die geberen solt / auff das / wenn sie geboren hette / er jr Kind fresse.
+12:5 Vnd sie gebar einen Son ein Kneblin / der alle Heiden solt weiden mit der eisern Ruten / Vnd jr Kind ward entrückt zu Gott vnd seinem Stuel /
+12:6 Vnd das Weib entflohe in die Wüsten / da sie hat einen Ort bereit von Gott / das sie daselbs erneeret würde / tausent / zwey hundert / vnd sechzig tage.
+12:7 VND es erhub sich ein streit im Himel / Michael vnd seine Engel stritten mit dem Drachen / Vnd der Drach streit vnd seine Engel /
+12:8 vnd siegeten nicht / Auch ward jre Stete nicht mehr funden im Himel.
+12:9 Vnd es ward ausgeworffen der gros Drach / die alte Schlange / die da heisst der Teufel vnd Satanas / der die gantze Welt verfüret / vnd ward geworffen auff die Erden vnd seine Engel wurden auch da hin geworffen.
+12:10 VND ich höret eine grosse stimme / die sprach im Himel / Nu ist das Heil vnd die Krafft / vnd das Reich / vnd die Macht vnsers Gottes / seines Christus worden / weil der verworffen ist / der sie verklaget tag vnd nacht fur Gott.
+12:11 Vnd sie haben jn vberwunden durch des Lambs blut / vnd durch das wort jrer Zeugnis / vnd haben jr Leben nicht geliebet / bis an den tod.
+12:12 Darumb frewet euch jr Himel / vnd die darinnen wonen. Weh denen / die auff Erden wonen / vnd auff dem Meer / Denn der Teufel kompt zu euch hinab / vnd hat einen grossen zorn / vnd weis / das er wenig zeit hat.
+12:13 VNd da der Drache sahe / das er verworffen war auff die Erden / verfolget er das Weib / die das Kneblin geboren hatte.
+12:14 Vnd es wurden dem Weibe zween Flügel gegeben / wie eines grossen Adelers / das sie in die Wüsten flöge / an jren Ort / da sie erneeret würde eine zeit / vnd zwo zeit / vnd eine halbe zeit / fur dem angesichte der Schlangen.
+12:15 Vnd die Schlange schos nach dem Weibe aus jrem Munde ein wasser / wie ein Strom / das er sie erseuffet.
+12:16 Aber die Erde halff dem Weibe / vnd thet jren mund auff vnd verschlang den strom / den der Drach aus seinem munde schos.
+12:17 Vnd der Drach ward zornig vber das Weib / vnd gieng hin zu streiten / mit den Vbrigen von jrem Samen / die da Gottes gebot halten / vnd haben das zeugnis Jhesu Christi.

@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 7
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 DJeweil wir nu solche Verheissung haben / meine Liebesten / So lasset vns von aller befleckung des fleischs vnd des geistes vns reinigen vnd fort faren mit der Heiligung / in der furcht Gottes.
+NOTE: Das ist der lere vnd glaubens befleckung / wie die falschen Apostel lereten.
+7:2 Fasset vns / wir haben niemand leid gethan / wir haben niemand verletzt / wir haben niemand verforteilet.
+7:3 Nicht sage ich solches / euch zu verdamnen / Denn ich habe droben zuuor gesagt / das jr in vnserm hertzen seid / mit zu sterben vnd mit zu leben.
+7:4 Jch rede mit grosser freidigkeit zu euch / Jch rhüme viel von euch / Jch bin erfüllet mit trost / Jch bin vberschwenglich in freuden / in alle vnserm trübsal.
+7:5 DEnn da wir in Macedoniam kamen / hatte vnser Fleisch keine ruge / sondern allenthalben waren wir in trübsal / Auswendig streit / inwendig furcht.
+7:6 Aber Gott der die geringen tröstet / der tröstet vns durch die zukunfft Titi.
+NOTE: Titus.
+7:7 Nicht allein aber durch seine zukunfft / sondern auch durch den trost / damit er getröstet war an euch / vnd verkündiget vns ewer verlangen / ewer weinen / ewern eiuer vmb mich / also / das ich mich noch mehr frewete.
+7:8 DEnn das ich euch durch den Brieff hab trawrig gemacht / rewet mich nicht. Vnd obs mich rewete / so ich aber sehe / das der Brieff vieleicht eine weile euch betrübt hat /
+7:9 so frewe ich mich doch nu / Nicht dauon / das jr seid betrübt worden / sondern das jr betrübt seid worden zur rewe. Denn jr seid göttlich betrübet worden / das jr von vns ja keinen schaden jrgent inne nemet.
+7:10 Denn die göttliche trawrigkeit wircket zur seligkeit eine Rewe / die niemand gerewet / Die trawrigkeit aber der welt wircket den tod.
+7:11 SJhe / Dasselbige das jr göttlich seid betrübet worden / welchen vleis hat es in euch gewircket / da zu verantwortung / zorn / furcht / verlangen / eiuer / rache. Jr habt euch beweiset in allen stücken / das jr rein seid an der that.
+7:12 Darumb ob ich euch geschrieben habe / so ists doch nicht geschehen vmb des willen / der beleidiget hat / auch nicht vmb des willen / der beleidiget ist / Sondern vmb des willen / das ewer vleis gegen vns offenbar würde bey euch / fur Gott.
+7:13 DErhalben sind wir getröstet worden / das jr getröstet seid. Vberschwenglicher aber haben wir vns noch mehr gefrewet / vber der freude Titi / Denn sein Geist ist erquicket an euch allen.
+7:14 Denn was ich fur jm von euch gerhümet habe bin ich nicht zuschanden worden / Sondern gleich wie alles war ist / das ich mit euch geredt habe / Also ist auch vnser rhum bey Tito war worden.
+7:15 Vnd er ist vber aus hertzlich wol an euch / wenn er gedencket an ewer aller gehorsam / wie jr jn mit furcht vnd zittern habt auffgenomen.
+7:16 Jch frewe mich / das ich mich zu euch alles versehen thar.
+NOTE: Jch kans mit euch nicht verderben.

@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — 2 Maccabees (2 Makkabäer) 6
+# German short name: 2Makk
+# Folder: 73_2_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 NJcht lange darnach / sandte der König einen alten Man von Antiochia / das er die Jüden zwingen solte / Das sie von jrer veter Gesetz abfielen / vnd Gottes gesetz nicht mehr hielten /
+6:2 Vnd das er den Tempel zu Jerusalem solt verunreinigen / vnd jn heissen des Jouis Olimpij Kirchen / vnd den Tempel zu Garizim / des Jouis Xenij Kirchen / dieweil frembde Leute da selbs woneten.
+6:3 Aber solch wüste wesen thet jederman seer wehe /
+6:4 Denn die Heiden schwelgeten vnd prasseten im Tempel / Vnd trieben allerley vnzucht mit den Weibern an der heiligen Stet / vnd trugen viel hin ein / das sich nicht gebüret.
+6:5 MAn opffert auff dem Altar verbotene Opffer im Gesetz /
+6:6 vnd hielt weder Sabbath noch andere gewöhnliche Feier / Vnd durfft sich gar niemand mercken lassen / das er ein Jüde were /
+6:7 Sondern man treib sie mit gewalt / alle monden zum Opffer / wenn des Königs geburtstag war. Wenn man aber des Bacchi Fest begieng / da zwang man die Jüden / Das sie in Krentzen von Ephaw / dem Baccho zu ehren / einher gehen musten.
+6:8 MAn hatte auch aus des Ptolemei angeben / ein Gebot lassen ausgehen / an die Stedte der Heiden / die vmb Jerusalem waren / Das sie die Jüden allenthalben zum Opffer zwingen solten.
+6:9 Vnd so etliche darauff bestunden / das sie es nicht mit den Heiden halten wolten / Die solt man flugs erstechen / Da sahe man einen grossen jamer.
+6:10 Zwo frawen wurden fur gefurt / das sie jre Söne beschnitten hatten / Den band man die Kindlin an die brust / vnd fürete sie herumb durch die gantze Stad / vnd wurffen sie zuletzt vber die maur hinab.
+6:11 Etliche hatten sich in der nehe verkrochen in die Löcher / das sie den Sabbath halten möchten / Die selbigen / als es Philippo angezeiget ward / verbrennet man / Denn sie wolten sich nicht wehren / das sie sich am Sabbath nicht vergrieffen.
+6:12 Jch mus aber hie den leser vermanen / das er sich nicht ergere vber diesem jamer / Sondern gedencke / das jnen die straffe nicht zum verderben / sondern zur warnung widerfaren sey.
+6:13 Denn das ist eine grosse gnade / Das Gott den Sündern stewret / das sie nicht fortfaren / vnd ist bald hinder jnen her mit der straffe.
+6:14 Denn vnser HERR Gott sihet vns nicht so lang zu / als den andern Heiden / die er lesst hingehen / bis sie jre mas der sunden erfüllet haben / das er sie darnach straffe / Sondern wehret vns / das wirs nicht zu viel machen / vnd er zu letzt sich nicht an vns rechen müsse.
+6:15 Derhalben hat er seine barmhertzigkeit noch nie von vns gar genomen. Vnd ob er vns mit einem Vnglück gezüchtiget hat / hat er dennoch sein Volck nicht gar verlassen.
+6:16 Dis habe ich zu einer ermanung hie sagen wollen /
+6:17 Nu wollen wir wider auff die Historien komen.
+6:18 Es war der furnemesten schrifftgelerten einer Eleasar / ein betagter vnd doch seer schöner Man / Dem selben sperreten sie mit gewalt den mund auff / das er solt schweinen Fleisch essen.
+6:19 Aber er wolt lieber ehrlich sterben / denn so schendlich leben / vnd leid es gedültig.
+6:20 Vnd da er zur Marter gieng / straffet er die / so verboten Fleisch assen / aus liebe des zeitlichen Lebens.
+6:21 Die nu verordnet waren / das sie die Leute zu schweinen Fleisch / wider das Gesetz dringen solten / Weil sie jn so ein lange zeit gekennet hatten / namen sie jn auff einen Ort / vnd sagten / Sie wolten jm fleisch bringen / das er wol essen dürffte / Er solt sich aber stellen / als were es geopffert schweinen Fleisch / vnd solts dem König zu lieb essen /
+6:22 Das er also beim Leben bliebe / vnd der alten kundschafft genösse.
+6:23 ABer er bedachte sich also / Wie es denn seinem grossen Alter vnd eis grawen Kopff / auch seinem guten wandel / den er von Jugent auff gefüret hatte / vnd dem heiligen göttlichen Gesetz / gemes war / vnd sagt dürre heraus / Schickt mich jmer vnter die erden hin ins Grabe.
+6:24 Denn es wil meinem Alter vbel anstehen / das ich auch so heuchle / Das die Jugent gedencken mus / Eleasar / der nu neuntzig jar alt ist / sey auch zum Heiden worden.
+6:25 Vnd sie also durch meine heucheley verfüret werden / das ich mich so fur den Leuten stelle vnd mein leben / so eine kleine zeit / die ich noch zu leben habe / also friste / das were mir eine ewige schande.
+6:26 Vnd zwar was habe ich dauon / wenn ich schon jtzt der Menschen straffe also entflühe / weil ich Gottes hende / ich sey lebendig oder tod / nicht entfliehen mag?
+6:27 Darumb wil ich jtzt frölich sterben / wie es mir altem Man wol anstehet /
+6:28 vnd der Jugent ein gut Exempel hinder mir lassen / Das sie willig vnd getrost / vmb das herrliche / heilige Gesetze willen sterben.
+6:29 DA er diese wort also geredt hatte / bracht man jn an die Marter. Die jn aber füreten vnd jm zuuor freundlich gewesen waren / ergrimmeten vber jn / vmb solcher wort willen / Denn sie meineten / Er hets aus eim trotz gesagt.
+6:30 Als sie jn aber geschlagen hatten / das er jtzt sterben solt / seufftzet er / vnd sprach / Der HERR / dem nichts verborgen ist / der weis es das ich die schlege vnd grossen schmertzen / den ich an meinem Leibe trage / wol hette mögen vmbgehen / wo ich gewolt hette / Aber der Seele nach / leide ichs gerne vmb Gottes willen.
+6:31 Vnd ist also verschieden / vnd hat mit seinem Tod ein tröstlich Exempel hinder sich gelassen / das nicht allein die Jugent / sondern jederman zur tugent ermanen sol.

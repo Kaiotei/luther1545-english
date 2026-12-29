@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 4
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 Hear, my children, the discipline of your father; pay attention, that you may learn and become prudent.
+4:2 For I give you good teaching; do not forsake my law.
+4:3 For I was my father's son, a tender and an only one before my mother.
+4:4 And he taught me and said: Let your heart take up my words; keep my commandment, so you will live.
+4:5 Take on wisdom, take on understanding; do not forget, and do not depart from the speech of my mouth.
+4:6 Do not forsake her, so she will keep you; love her, so she will guard you.
+4:7 For the beginning of wisdom is when one hears it gladly, and holds prudence dearer than all goods.
+4:8 Esteem her highly, so she will exalt you, and will bring you to honor, if you embrace her.
+4:9 She will adorn your head beautifully, and will deck you with a fine crown.
+4:10 So hear, my child, and accept my speech, so your years will become many.
+4:11 I will lead you in the way of wisdom; I will guide you on the right track,
+4:12 so that when you walk, your going does not become hard for you, and when you run, you do not stumble.
+4:13 Grasp discipline; do not let go of it; keep it, for it is your life.
+4:14 Do not come onto the path of the godless, and do not tread on the way of the evil.
+4:15 Let it go, and do not walk on it; depart from it, and pass by.
+4:16 For they do not sleep unless they have done evil, and they do not rest unless they have done harm.
+4:17 For they feed themselves on godless bread, and drink of the wine of outrage.
+4:18 But the path of the righteous shines like a light that goes forth and shines until the full day.
+4:19 But the way of the godless is like darkness, and they do not know where they will fall.
+4:20 My son, attend to my word, and incline your ear to my speech.
+4:21 Do not let them depart from your eyes; keep them in your heart.
+4:22 For they are life to those who find them, and health to their whole body.
+4:23 Guard your heart with all diligence, for out of it goes life.
+4:24 Put the perverse mouth away from you, and let the slanderous mouth be far from you.
+4:25 Let your eyes look straight ahead, and your eyelids look rightly before you.
+4:26 Let your foot go straight ahead; so you walk surely.
+4:27 Waver neither to the right nor to the left; turn your foot from evil.

@@ -1,0 +1,11 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 10
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 VND der könig Ahasueros leget zins auffs Land / vnd auff die Jnsulen im Meer.
+10:2 Aber alle werck seiner gewalt vnd macht / vnd die grosse herrligkeit Mardachai / die jm der König gab / sihe / das ist geschrieben in der Chronica der könige in Meden vnd Persen.
+10:3 Denn Mardachai der Jüde war der ander nach dem könige Ahasueros / vnd gros vnter den Jüden / vnd angeneme vnter der menge seiner Brüder / Der fur sein Volck guts suchte / vnd redet das beste fur allen seinen Samen. - Ende des Buchs Esther.

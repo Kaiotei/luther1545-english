@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 43
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+43:1 RJchte mich Gott / vnd füre mir meine sache wider das vnheilige Volck / Vnd errette mich von den falschen vnd bösen Leuten.
+43:2 DEnn du bist der Gott meiner stercke / warumb verstössestu mich? Warumb lessestu mich so trawrig gehen / wenn mich mein Feind drenget?
+43:3 SEnde dein Liecht vnd deine Warheit / das sie mich leiten / Vnd brengen zu deinem heiligen Berg / vnd zu deiner Wonunge.
+43:4 Das ich hin ein gehe zum Altar Gottes / Zu dem Gott / der meine freude vnd wonne ist / Vnd dir Gott auff der Harffen dancke / mein Gott.
+43:5 WAS betrübestu dich mein Seele / vnd bist so vnrügig in mir? harre auff Gott / Denn ich werde jm noch dancken / das er meines angesichts hülffe vnd mein Gott ist.

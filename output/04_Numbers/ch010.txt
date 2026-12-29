@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 10
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 And the LORD spoke with Mose and said:
+10:2 Make for yourself two trumpets of solid silver, that you use them to call the congregation, and when the army is to break up.
+10:3 When one blows plainly with both, the whole congregation shall gather to you before the door of the hut of the foundation.
+10:4 When one blows plainly with only one, then the princes and the chiefs over the thousands in Jsrael shall gather to you.
+10:5 But when you sound the trumpets, then the camps that lie toward the morning shall break up.
+10:6 And when you sound the trumpets the second time, then the camps that lie toward midday shall break up; for when they are to travel, you shall sound the trumpets.
+10:7 But when the congregation is to be gathered, you shall blow plainly and not sound the trumpets.
+10:8 But such blowing with the trumpets the sons of Aaron, the priests, shall do; and it shall be your right forever among your descendants.
+10:9 When you go into a battle in your land against your enemies who harm you, then you shall sound the trumpets with the trumpets, that you be remembered before the LORD your God and be redeemed from your enemies.
+10:10 In the same way, when you are joyful, at your feasts and in your new moons, you shall blow with the trumpets over your burnt offerings and thank offerings, that it be for a remembrance for you before your God. I am the LORD your God.
+10:11 On the twentieth day in the second month of the second year the cloud lifted itself from the dwelling of the Witness.
+10:12 And the children of Jsrael broke up and moved out of the wilderness of Sinai, and the cloud remained in the wilderness of Paran.
+10:13 But the first broke up according to the word of the LORD through Mosen,
+10:14 namely, the banner of the camp of the children of Juda moved first with their army, and over their army was Nahesson the son of Amminadab.
+10:15 And over the army of the tribe of the children of Jsaschar was Nethaneel the son of Zuar.
+10:16 And over the army of the tribe of the children of Sebulon was Eliab the son of Helon.
+10:17 Then one took down the dwelling, and the children of Gerson and Merari moved and carried the dwelling.
+10:18 After that the banner of the camp of Ruben moved with their army, and over their army was Elizur the son of Sedeur.
+10:19 And over the army of the tribe of the children of Simeon was Selumiel the son of ZuriSadai.
+10:20 And Eliasaph the son of Deguel over the army of the tribe of the children of Gad.
+10:21 Then the Kohathites also moved and carried the sanctuary; and those set up the dwelling until these came after.
+NOTE: While the Kohathites carried the sanctuary after, meanwhile the Gershonites and Merarites were ahead and set up the dwelling, so that the Kohathites with the ark found the dwelling ready.
+10:22 After that the banner of the camp of the children of Ephraim moved with their army, and over their army was Elisama the son of Ammihud.
+10:23 And Gamliel the son of PedaZur over the army of the tribe of the children of Manasse.
+10:24 And Abidan the son of Gideoni over the army of the tribe of the children of BenJamin.
+10:25 After that the banner of the camp of the children of Dan moved with their army, and so the camps were all up; and AhiEser the son of AmmiSadai was over their army.
+10:26 And Pagiel the son of Ochran over the army of the tribe of the children of Asser.
+10:27 And Ahira the son of Enan over the army of the tribe of the children of Naphthali.
+10:28 So the children of Jsrael moved with their army.
+10:29 And Mose said to his brother-in-law Hobab, the son of Reguel, from Midian: We are moving there to the place of which the LORD has said, I will give it to you. So now come with us; then we will do the best by you, for the LORD has promised good to Jsrael.
+10:30 But he answered: I will not go with you, but will go into my land to my kindred.
+10:31 He said: Dear one, do not leave us; for you know where we shall camp in the wilderness, and you shall be our eye.
+10:32 And when you go with us, what good the LORD does to us, that we will do to you.
+10:33 So they moved from the mountain of the LORD three days' journey, and the ark of the covenant of the LORD went before them the three days' journey, to show them where they should rest.
+10:34 And the cloud of the LORD was over them by day when they moved out of the camp.
+10:35 And when the ark moved, then Mose said: LORD, arise! Let your enemies be scattered, and those who hate you flee before you.
+10:36 And when it rested, then he said: Come back, LORD, to the multitude of the thousands of Jsrael.
+XREF: Psal. 68.; Psal. 132.

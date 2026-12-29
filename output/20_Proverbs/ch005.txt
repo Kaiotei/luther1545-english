@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 5
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 My child, attend to my wisdom; incline your ear to my teaching,
+5:2 that you may keep good counsel, and your mouth may know how to make distinction.
+5:3 For the lips of the harlot are sweet as honeycomb, and her throat is smoother than oil,
+5:4 but afterward bitter as wormwood, and sharp as a two-edged sword.
+5:5 Her feet run down to death; her steps reach hell.
+5:6 She does not go straight on the way of life; unsteady are her steps, so that she does not know where she goes.
+5:7 So obey me now, my children, and do not depart from the speech of my mouth.
+5:8 Let your ways be far from her, and do not come near the door of her house,
+5:9 that you do not give your honor to strangers, and your years to the cruel one.
+NOTE: For whoremongers consume their goods, and live with evil knaves, who afterward give them neither bran nor rinds, as happened to the son in the Gospel, when he had squandered his goods, Luc. 15.
+5:10 That strangers do not fill themselves with your wealth, and your labor be not in another's house,
+5:11 and you must sigh afterward, when you have consumed your body and goods,
+5:12 and say: Ah, how I hated discipline, and my heart despised rebuke!
+5:13 And I did not obey the voice of my teachers, and did not incline my ear to those who taught me.
+5:14 I have nearly come into every misfortune, before all the people and all the folk.
+5:15 Drink water from your own pit, and streams from your well.
+5:16 Let your springs flow out, and the water-brooks into the streets.
+5:17 But have them alone, and no stranger with you.
+5:18 Let your fountain be blessed, and rejoice in the wife of your youth.
+5:19 She is lovely as a hind, and gracious as a roe; let her love satisfy you always, and delight yourself always in her love.
+NOTE: That is spoken in the manner of a proverb, as much as to say: Stay with your wife, and keep your goods, that you do not waste them on harlots, but help others with them. For there is no lovelier thing on earth than where man and wife hold together in friendliness.
+5:20 My child, why will you delight yourself in the strange woman, and embrace another?
+5:21 For everyone's ways are straight before the LORD, and he measures all their steps evenly.
+5:22 The misdeed of the godless will catch him, and he will be held with the rope of his sin.
+5:23 He will die, because he will not let himself be disciplined, and for the sake of his great folly it will not go well with him.

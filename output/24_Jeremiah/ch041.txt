@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 41
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+41:1 But in the seventh month Jsamel the son of Nethanja, the son of Elisama, of royal stock, came together with the chief officers of the king, and ten men with him, to Gedalja the son of Ahikam at Mizpa, and they ate together there at Mizpa.
+41:2 And Jsmael the son of Nethanja rose up, together with the ten men who were with him, and struck Gedalja the son of Ahikam, the son of Saphan, to death with the sword, because the king of Babel had set him over the land.
+NOTE: Gedalja slain.
+41:3 Also all the Jews who were with Gedalja at Mizpa, and the Chaldeans whom they found there, and all the soldiers, Jsmael struck down.
+41:4 On the second day after Gedalja had been slain, while no one yet knew of it,
+41:5 eighty men came from Sichem, from Silo and from Samaria, and had shaved off their beards, and torn their clothes, and cut themselves, and carried grain offerings and incense with them, to bring them into the house of the LORD.
+41:6 And Jsmael the son of Nethanja went out from Mizpa to meet them, went along and wept. Now when he came to them, he said to them, You shall come to Gedalja the son of Ahikam.
+41:7 But when they came into the midst of the city, Jsmael the son of Nethanja and the men who were with him murdered them by the well.
+41:8 But there were ten men among them who said to Jsmael, Pray, do not kill us; we have treasures lying in the field, of wheat, barley, oil and honey. So he left off, and did not kill them with the others.
+41:9 But the well into which Jsmael threw the dead corpses of those whom he had slain, together with Gedalja, is the one that King Assa had made against Baesa the king of Jsrael; Jsmael the son of Nethanja filled it with the slain.
+41:10 And what remained of the people at Mizpa, also the king's daughters, Jsmael the son of Nethanja carried away captive, together with all the remaining people at Mizpa, over whom NebusarAdan the captain had set Gedalja the son of Ahikam; and he went off and wanted to cross over to the children of Ammon.
+XREF: 3. Reg. 15.
+41:11 But when Johanan the son of Kareah and all the captains of the army who were with him learned of all the evil that Jsmael the son of Nethanja had done,
+41:12 they took all the men with them and went to fight against Jsmael the son of Nethanja, and met him by the great water at Gibeon.
+41:13 Now when the people who were with Jsmael saw Johanan the son of Kareah and all the captains of the army who were with him, they were glad.
+41:14 And the whole people that Jsmael had carried away from Mizpa turned around and went back to Johanan the son of Kareah.
+41:15 But Jsmael the son of Nethanja escaped from Johanan with eight men, and went to the children of Ammon.
+41:16 And Johanan the son of Kareah, together with all the captains of the army who were with him, took to themselves all the remaining people (whom they had brought back from Jsmael the son of Nethanja) from Mizpa, since Gedalja the son of Ahikam had been slain, namely, the soldiers, women and children, and chamberlains, whom they had brought back from Gibeon.
+41:17 And they went off and put up at Kimham's lodging, who dwelt near Bethlehem, and wanted to go into Egypt before the Chaldeans;
+41:18 for they were afraid of them, because Jsmael the son of Nethanja had slain Gedalja the son of Ahikam, whom the king of Babel had set over the land.

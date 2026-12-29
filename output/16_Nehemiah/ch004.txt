@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 4
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 But when Saneballat and Tobia and the Arabs and Ammonites and Asdodites heard that the walls at Jerusalem were closed up, and that they had begun to mend the gaps, they became very angry.
+4:2 And they all together made a covenant in a band, that they would come and fight against Jerusalem and make a confusion in it.
+4:3 But we prayed to our God and set a watch over them day and night against them.
+4:4 And Juda said: The strength of the bearers is too weak, and there is too much dust; we could not build at the wall.
+4:5 But our adversaries thought: They shall neither know nor see it until we come into the midst of them and slay them and hinder the work.
+4:6 But when the Jews who dwelt beside them came and told it to us a good ten times, from all the places where they dwelt around us,
+4:7 then I set the people below at the places behind the wall, in the ditches, according to their families, with their swords, spears, and bows.
+4:8 And I looked it over and got up and said to the councillors and chiefs and to the rest of the people: Do not be afraid of them. Remember the great, terrible LORD, and fight for your brothers, sons, daughters, wives, and houses.
+4:9 But when our enemies heard that it had become known to us, God brought their counsel to nothing. And we all turned back to the wall, each one to his work.
+4:10 And it happened from then on that half of the young men did the work, the other half held spears, shields, bows, and armor. And the chiefs stood behind the whole house of Juda,
+4:11 who built at the wall and carried loads, from those who loaded on them. With one hand they did the work, and with the other they held the weapon.
+4:12 And each one who built had his sword girded on his loins, and so built; and the one who blew the trumpet was beside me.
+4:13 And I said to the councillors and chiefs and to the rest of the people: The work is great and wide, and we are scattered on the wall, far from one another.
+4:14 At whatever place you now hear the trumpet sound, gather there to us; our God will fight for us.
+4:15 So we will work at the work. And half of them held the spears, from the rising of the dawn until the stars came out.
+4:16 I also said at that time to the people: Let each one stay overnight with his servant at Jerusalem, that we may tend the watch by night and the work by day.
+4:17 But I and my brothers and my servants and the men on watch behind me, we did not take off our clothes; each one let bathing wait.

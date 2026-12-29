@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 47
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+47:1 DJs ist das wort des HERRN / das zum Propheten Jeremia geschach wider die Philister / ehe denn Pharao Gaza schlug.
+NOTE: Philister.
+47:2 So spricht der HERR / Sihe / Es komen Wasser herauff von Mitternacht / die eine Flut machen werden / vnd beide Land vnd was drinnen ist / beide Stedte / vnd die so drinnen wonen / wegreissen werden / Das die Leute werden schreien / vnd alle Einwoner im Lande heulen /
+47:3 fur dem getümel jrer starcken Rosse / so daher traben / vnd fur dem rasseln jrer Wagen / vnd Poltern jrer Reder / Das sich die Veter nicht werden vmbsehen / nach den Kindern / So verzagt werden sie sein /
+47:4 fur dem tage so da kompt zuuerstören / alle Philister / vnd auszureuten Tyrum vnd Zidon / sampt jren andern Gehülffen. Denn der HERR wird die Philister die das vbrige sind / aus der Jnsulen Caphthor / verstören /
+XREF: Jesa. 14; Ezech. 25.
+47:5 Gaza wird kalh werden vnd Ascalon / sampt den vbrigen in jren Gründen / verderbet. Wie lange ritzestu dich?
+NOTE: Fur leid / Als die thun / so vber einem Todten sich ritzen / Welches Mose verbeut.
+47:6 o du Schwert des HERRN? Wenn wiltu doch auffhören? Fare doch in deine scheide / vnd ruge vnd sey still.
+47:7 Aber wie kanstu auffhören / weil der HERR dir befelh gethan hat wider Ascalon / vnd dich wider die Anfurt am meer bestellet.
+XREF: Deut. 4.

@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 3
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 And queen Esther also turned to the LORD, in such a death-struggle,
+3:2 and laid off her precious clothes, and put on mourning-clothes, and instead of the noble water and balsam she strewed ashes and dust on her head, and humbled her body with fasting, and at all places where she had before been glad she pulled her hair out,
+3:3 and prayed to the God of Jsrael, and said,
+3:4 LORD, you who alone are our King, help me, miserable one. I have no other helper than you, and the need is before the eyes.
+3:5 I have heard from my father, LORD, that you have separated Jsrael out of all heathen, and taken our fathers on, from of old, for an eternal inheritance, and kept them what you have spoken.
+3:6 We have sinned before you. Therefore you have given us over into our enemies' hands. LORD, you are righteous; for we have honored their gods.
+3:7 But now they do not let themselves be satisfied with this, that they hold us in great compulsion, but they write their victory to the power of their idols, and will make your promise nothing, and root out your inheritance, and stop the mouth of those who praise you, and wipe out the honor of your temple and altar, and open the mouth of the heathen, to praise the power of the idols, and forever boast a mortal king.
+3:8 LORD, do not give your scepter to those who are nothing, so that they not mock our woe, but turn their purpose over them, and mark him who sets this up against us.
+3:9 Remember us, LORD, and show yourself in our need. And strengthen me, LORD, you King of all gods and lordships. Teach me how I shall speak before the lion, and turn his heart, so that he become hostile to our enemy, so that he himself, together with his following, perish.
+3:10 And rescue us through your hand, and help me, your maidservant, who has no other help than you, LORD, alone, you who know all things,
+3:11 and recognize that I have no joy in the honor that I have with the godless, also no pleasure in the heathen and foreign marriage. You know that I must do it, and do not regard the glorious adornment that I wear on my head when I must show off, but hold it like an unclean cloth, and do not wear it outside the pomp. Also I have never eaten with Haman, nor had joy at the royal table, nor drunk of the offering-wine. And your maidservant has never rejoiced, since I was brought here, until this time,
+3:12 except you alone, LORD, you God of Abraham. Hear the voice of the forsaken one, you strong God over all, and rescue us from the hand of the godless, and redeem me out of my needs.

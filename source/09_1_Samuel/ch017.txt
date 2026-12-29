@@ -1,0 +1,69 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 17
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 DJe Philister samleten jre Heer zum streit / vnd kamen zusamen zu Socho in Juda / vnd lagerten sich zwisschen Socho vnd Aseka / am ende Damim.
+17:2 Aber Saul vnd die menner Jsrael kamen zusamen / vnd lagerten sich im Eichgrunde / vnd rüsteten sich zum streit gegen die Philister.
+17:3 Vnd die Philister stunden auff einem Berge jenseids / vnd die Jsraeliter auff einem Berge disseids / das ein Tal zwischen jnen war.
+17:4 DA trat erfür aus den Lagern der Philister / ein Rise / mit namen Goliath von Gath / sechs ellen vnd einer handbreit hoch /
+17:5 Vnd hatte ein ehern Helm auff seinem heubt / vnd ein schüppicht Pantzer an / vnd das gewicht seines pantzers war fünff tausent Sekel ertzs /
+17:6 vnd hatte ehern Beinharnisch an seinen schenckeln / vnd ein ehern Schilt auff seinen schuldern /
+17:7 Vnd der schafft seines Spiesses war wie ein Weberbawm / vnd das eisen seines Spiesses hatte sechs hundert sekel eisens / Vnd sein Schilttreger gieng fur jm her.
+17:8 VND er stund vnd rieff zu dem zeug Jsrael / vnd sprach zu jnen / Was seid jr ausgezogen euch zurüsten in einen streit? Bin ich nicht ein Philister / vnd jr Sauls knechte? Erwelet einen vnter euch / der zu mir erab kome /
+17:9 Vermag er wider mich zustreitten / vnd schlegt mich / So wollen wir ewr Knechte sein / Vermag ich aber wider jn / vnd schlage jn / So solt jr vnser Knechte sein / das jr vns dienet.
+17:10 Vnd der Philister sprach / Jch habe heuts tags dem Zeuge Jsrael hohn gesprochen / Gebt mir einen / vnd lasst vns mit einander streitten.
+17:11 Da Saul vnd gantz Jsrael diese rede des Philisters höreten / entsatzten sie sich / vnd furchten sich seer.
+17:12 Dauid aber war eins ephratisschen mans son von Bethlehem Juda / der hies Jsai / der hatte acht Söne / vnd war ein alter Man zu Sauls zeiten / vnd war betaget vnter den Mennern.
+17:13 Vnd die drey grösten söne Jsai waren mit Saul in streit gezogen / vnd hiessen mit namen / Eliab der erstgeborne / Abinadab der ander / vnd Samma der dritte /
+17:14 Dauid aber war der jüngst. Da aber die drey Eltesten mit Saul in Krieg zogen /
+17:15 gieng Dauid widerumb von Saul / das er der schafe seines Vaters hütet zu Bethlehem.
+17:16 Aber der Philister trat er zu früe morgens vnd abends / vnd stellet sich dar vierzig tage.
+17:17 JSai aber sprach zu seinem son Dauid / Nim fur deine Brüder diese Epha sangen / vnd diese zehen Brot / vnd lauff ins Heer zu deinen brüdern /
+17:18 vnd diese zehen frissche Kese / vnd bringe sie dem Heubtman / vnd besuche deine Brüder / obs jnen wol gehe / vnd nim was sie dir befelhen.
+17:19 Saul aber vnd sie vnd alle menner Jsrael waren im Eichgrunde / vnd stritten wider die Philister.
+17:20 DA machte sich Dauid des morgens früe auff / vnd lies die schafe dem Hüter / vnd trug vnd gieng hin / wie jm Jsai geboten hatte / vnd kam zur Wagenburg. Vnd das Heer war ausgezogen / vnd hatte sich gerüstet / vnd schrien im streit /
+17:21 Denn Jsrael hatte sich gerüstet / So waren die Philister wider jren Zeug auch gerüstet.
+17:22 DA lies Dauid das gefess das er trug / vnter dem Hüter der gefess / vnd lieff zu dem Zeug / vnd gieng hinein / vnd grüsset seine Brüder.
+17:23 Vnd da er noch mit jnen redet / Sihe / Da trat er auff der Riese mit namen Goliath / der Philister von Gath / aus der Philister zeug / vnd redet wie vorhin / Vnd Dauid hörets.
+17:24 ABer jederman in Jsrael / wenn er den Man sahe / flohe er fur jm / vnd furchte sich seer.
+17:25 Vnd jederman in Jsrael sprach / Habt jr den Man gesehen erauff tretten? Denn er ist erauff getretten Jsrael hohn zu sprechen. Vnd wer jn schlegt / den wil der König seer reich machen / vnd jm seine Tochter geben / vnd wil seins Vaters haus frey machen in Jsrael.
+17:26 Da sprach Dauid zu den Mennern / die bey jm stunden / Was wird man dem thun / der diesen Philister schlegt vnd die schande von Jsrael wendet? Denn wer ist der Philister dieser vnbeschnittener der den Zeug des lebendigen Gottes hönet?
+17:27 Da sagt jm das volck wie vorhin / So wird man thun dem / der jn schlegt.
+17:28 VND Eliab sein gröster Bruder höret jn reden mit den Mennern / vnd ergrimmet mit zorn wider Dauid / vnd sprach / Warumb bistu erab komen? vnd warumb hastu die wenige Schafe dort in der wüsten verlassen? Jch kenne deine vermessenheit wol vnd deines hertzen bosheit / Denn du bist erab komen das du den streit sehest.
+17:29 Dauid antwortet / Was hab ich denn nu gethan? Jst mirs nicht befolhen?
+17:30 Vnd wand sich von jm / gegen einem andern / vnd sprach wie er vorhin gesagt hatte. Da antwortet jm das Volck / wie vorhin.
+17:31 VND da sie die wort höreten / die Dauid sagt / verkündigeten sie es fur Saul / Vnd er lies jn holen.
+17:32 Vnd Dauid sprach zu Saul / Es entfalle keinem Menschen das hertz vmb des willen / Dein Knecht sol hin gehen / vnd mit dem Philister streitten.
+17:33 Saul aber sprach zu Dauid / Du kanst nicht hin gehen wider diesen Philister mit jm zu streitten / Denn du bist ein Knabe / Dieser aber ist ein Kriegsman von seiner jugent auff.
+17:34 Dauid aber sprach zu Saul / Dein Knecht hütet der schafe seines Vaters / vnd es kam ein Lewe vnd ein Beer / vnd trug ein schaf weg von der Herde.
+17:35 Vnd ich lieff jm nach vnd schlug jn / vnd errettets aus seinem maul / Vnd da er sich vber mich machet / ergreiff ich jn bey seinem bart / vnd schlug jn / vnd tödtet jn.
+17:36 Also hat dein knecht geschlagen beide den Lewen vnd den Beren / So sol nu dieser Philister der vnbeschnittene sein / gleich wie der einer / Denn er hat geschendet den Zeuge des lebendigen Gottes.
+17:37 Vnd Dauid sprach / Der HERR / der mich von dem Lewen vnd Beren errettet hat / der wird mich auch erretten von diesem Philister.
+17:38 VND Saul sprach zu Dauid / Gehe hin / der HERR sey mit dir. Vnd Saul zoch Dauid seine Kleider an / vnd setzt jm ein ehern Helm auff sein Heubt / vnd legt jm ein Pantzer an.
+17:39 Vnd Dauid gürtet sein Schwert vber seine Kleider / vnd fieng an zugehen / denn er hats nie versucht. Da sprach Dauid zu Saul / Ich kan nicht also gehen / denn ich bins nicht gewonet / vnd legets von sich.
+17:40 Vnd nam seinen Stab in seine Hand / vnd erwelet funff glatte Stein aus dem bach / vnd thet sie in die Hirtentassche die er hatte / vnd in den Sack / vnd nam die Schleuder in seine Hand vnd macht sich zu dem Philister.
+17:41 VND der Philister gieng auch einher / vnd macht sich zu Dauid / vnd sein Schilttreger fur jm her.
+17:42 Da nu der Philister sahe vnd schawet Dauid an / veracht er jn / Denn er war ein Knabe / braunlicht vnd schön.
+17:43 Vnd der Philister sprach zu Dauid / Bin ich denn ein Hund / das du mit Stecken zu mir kompst? Vnd fluchet dem Dauid bey seinem Gott /
+17:44 vnd sprach zu Dauid / Kom her zu mir / ich wil dein Fleisch geben den Vogeln vnter dem Himel / vnd den Thieren auff dem felde.
+17:45 DAuid aber sprach zu dem Philister / Du kompst zu mir mit schwert / spies vnd schilt / Jch aber kome zu dir im Namen des HERRN Zebaoth des Gottes des zeugs Jsrael / die du gehönet hast.
+17:46 Heuts tags wird dich der HERR in meine hand vberantworten / Das ich dich schlahe / vnd neme dein Heubt von dir / vnd gebe den Leichnam des Heers der Philister heute den Vogeln vnter dem Himel / vnd dem Wild auff erden / Das alles Land innen werde / das Jsrael einen Gott hat /
+17:47 Vnd das alle diese Gemeine innen werde / das der HERR nicht durch Schwert noch Spies hilfft / Denn der streit ist des HERRN / vnd wird euch geben in vnsere hende.
+XREF: Psal. 20.
+17:48 DA sich nu der Philister auffmacht / gieng da her / vnd nahet sich gegen Dauid / eilet Dauid vnd lieff vom Zeug gegen dem Philister.
+17:49 Vnd Dauid thet seine hand in die Tasschen / vnd nam einen Stein daraus / vnd schleudert / vnd traff den Philister an seine stirn / das der Stein in seine stirn fuhr / vnd er zur erden fiel auff sein angesicht.
+17:50 Also vberwand Dauid den Philister mit der Schleuder vnd mit dem Stein / vnd schlug jn / vnd tödtet jn. Vnd da Dauid kein Schwert in seiner hand hatte /
+NOTE: Goliath von Dauid vberwunden vnd getödtet.
+17:51 lieff er / vnd trat zu dem Philister / vnd nam sein Schwert vnd zogs aus der scheiden / vnd töotet jn / vnd hieb jm den Kopff damit abe. DA aber die Philister sahen / das jr Sterckster tod war / flohen sie.
+XREF: Eccl. 47.
+17:52 Vnd die menner Jsrael vnd Juda machten sich auff / vnd rieffen vnd jagten den Philistern nach / bis man kompt ins Tal / vnd bis an die thor Ekron / Vnd die Philister fielen erschlagen auff dem wege / zu den thoren / bis gen Gath vnd gen Ekron.
+17:53 Vnd die kinder Jsrael kereten vmb von dem nachiagen der Philister / vnd beraubten jr Lager.
+17:54 Dauid aber nam des Philisters Heubt / vnd brachts gen Jerusalem / Sein Waffen aber legt er in seine Hütten.
+17:55 DA aber Saul Dauid sahe ausgehen wider den Philister / sprach er zu Abner seinem Feldheubtman / Wes son ist der Knabe? Abner aber sprach / So war deine seele lebt König / ich weis nicht. Der König sprach /
+17:56 So frage darnach / wes Son der Jüngling sey.
+17:57 Da nu Dauid widerkam von der Schlacht des Philisters / nam jn Abner / vnd bracht jn fur Saul / vnd er hatte des Philisters heubt in seiner hand.
+17:58 Vnd Saul sprach zu jm / Wes son bistu Knabe? Dauid sprach / Jch bin ein son deines knechts Jsai des Bethlehemiten.

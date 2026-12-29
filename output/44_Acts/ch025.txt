@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 25
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 When Festus had now come into the land, after three days he went up from Cesarea to Jerusalem.
+25:2 Then the high priests and the foremost of the Jews appeared before him against Paulus, and urged him,
+25:3 and asked for favor against him, that he have him fetched to Jerusalem. And they lay in wait for him, that they do away with him on the way.
+25:4 Then Festus answered, Paulus would indeed be kept at Cesarea, but he would in a short time go there again.
+25:5 Those among you who can, he said, let them go down with me, and accuse the man, if there is something against him.
+25:6 But when he had been with them more than ten days, he went down to Cesarea. And the next day he sat himself on the judgment-seat, and ordered Paulus fetched.
+25:7 But when that same one came there, the Jews who had come down from Jerusalem stood around, and brought up many and heavy complaints against Paulus, which they could not prove,
+25:8 while he answered for himself, I have sinned neither against the Jews' Law, nor against the temple, nor against the emperor.
+25:9 But Festus wanted to show the Jews a favor, and answered Paulus, and said, Will you go up to Jerusalem, and there let yourself be judged over this before me?
+25:10 But Paulus said, I stand before the emperor's judgment. There I shall let myself be judged. I have done the Jews no harm, as you also know for the best.
+25:11 But if I have done someone harm, and acted worthy of death, I do not refuse to die. But if there is none of that of which they accuse me, no one can give me over to them. I appeal to the emperor.
+25:12 Then Festus spoke with the council, and answered, You have appealed to the emperor. To the emperor you shall go.
+25:13 But after some days King Agrippa and Bernice came to Cesarea, to receive Festus.
+NOTE: Agrippas.
+25:14 And when they had been there many days, Festus laid the matter of Paulus before the king, and said, There is a man left behind in prison by Felix,
+25:15 for whose sake the high priests and elders of the Jews appeared before me when I was at Jerusalem, and asked that I have him judged.
+25:16 Whom I answered, It is not the manner of the Romans that a human be given over to be done away with, before the accused has his accusers present, and receives room to answer the accusation.
+25:17 But when they came together here, I made no delay, and held judgment the next day, and ordered the man brought forward.
+25:18 Of whom, when the accusers stepped up, they brought up no cause of which I had expected.
+25:19 But they had some questions against him, of their superstition, and of a deceased Jhesu, of whom Paulus said that he lived.
+25:20 But when I did not understand the question, I said whether he would travel to Jerusalem, and there let himself be judged over it.
+NOTE: How mockingly and scornfully the proud Gentile speaks of Christ and of our faith.
+25:21 But when Paulus appealed, that he be kept for the emperor's recognition, I ordered him kept until I send him to the emperor.
+25:22 But Agrippa said to Festus, I would also gladly hear the human. But he said, Tomorrow you shall hear him.
+25:23 And the next day, when Agrippa and Bernice came with great pomp, and went into the judgment-house with the head-men and the foremost men of the city, and when Festus ordered it, Paulus was brought.
+25:24 And Festus said, Dear King Agrippa, and all you men who are here with us, there you see him about whom the whole multitude of the Jews has approached me, both at Jerusalem and also here, and cry that he should live no longer.
+25:25 But I, when I learned that he had done nothing worthy of death, and he also himself appealed to the emperor, have decided to send him.
+25:26 Of whom I have nothing certain that I write to the lord. Therefore I have had him brought forward before you, but most of all before you, King Agrippa, so that after the search has happened I may have what I write.
+25:27 For it seems to me an unfit thing to send a prisoner, and show no cause against him.

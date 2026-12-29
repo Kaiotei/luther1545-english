@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 10
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 Dear brothers, my heart's wish is, and I also beseech God for Jsrael, that they be saved.
+10:2 For I give them this witness, that they are zealous for God, but with lack of understanding.
+10:3 For they do not know the righteousness that avails before God, and strive to set up their own righteousness, and so are not subject to the righteousness that avails before God.
+10:4 For Christus is the Law's end. Whoever believes in him is righteous.
+10:5 Moses indeed writes of the righteousness that comes from the Law: Whatever human does this will live in it.
+NOTE: That is, he avoids through outward works the outward punishment of the Law. But that is nothing before God.
+10:6 But the righteousness from faith speaks thus: Do not say in your heart, Who will go up to heaven? (That is nothing other than to fetch Christum down)
+NOTE: Whoever does not believe that Christus has died and is risen, to make us righteous from sins, he speaks, Who has gone up to heaven, and gone down into the deep? But those do that who want to become righteous with works and not with faith, although they also say so with the mouth, but not in the heart. The emphasis is on the word, in the heart.
+10:7 Or, who will go down into the deep? (That is nothing other than to fetch Christum from the dead)
+10:8 But what does it say? The word is near you, namely in your mouth, and in your heart. This is the word of faith that we preach.
+XREF: Leu. 18; Deut. 30.
+10:9 For if you confess with your mouth Jhesum, that he is the Lord, and believe in your heart that God has raised him from the dead, then you will be saved.
+10:10 For if one believes from the heart, then one becomes righteous. And if one confesses with the mouth, then one is saved.
+10:11 For the Scripture says, Whoever believes in him will not come to shame.
+10:12 There is here no difference between Jews and Greeks. There is one LORD of all together, rich over all who call upon him.
+10:13 For whoever will call upon the name of the LORD shall be saved.
+XREF: Jesa. 28; Joel. 2.
+10:14 But how shall they call upon him in whom they do not believe? But how shall they believe in him of whom they have heard nothing? But how shall they hear without preachers?
+10:15 But how shall they preach if they are not sent? As it is written, How lovely are the feet of those who proclaim the peace, who proclaim the good.
+10:16 But they are not all obedient to the Gospel. For Jsaias says, LORD, who believes our preaching?
+10:17 So faith comes from the preaching, but the preaching through the word of God.
+10:18 But I say, Have they not heard it? Indeed, their sound has gone out into all lands, and their words into all the world.
+XREF: Jesa. 52; Jesa. 53; Psal. 19.
+10:19 But I say, Has Jsrael not known it? The first, Moses, says, I will make you zealous over that which is not my people, and over an uncomprehending people I will anger you.
+10:20 But Jsaias dares to say it so: I am found by those who have not sought me, and have appeared to those who have not asked after me.
+10:21 But to Jsrael he says, The whole day I have stretched out my hands to the people that does not let itself be told, and speaks against.
+XREF: Deut. 32; Jesa. 65.

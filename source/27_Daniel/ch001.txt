@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Daniel (Daniel) 1
+# German short name: Dan
+# Folder: 27_Daniel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 JM dritten jar des Reichs Joiakim des königs Juda / kam NebucadNezar der könig zu Babel fur Jerusalem / vnd belagert sie.
+1:2 Vnd der HERR vbergab jm Joiakim den könig Juda / vnd etliche Gefesse aus dem hause Gottes / Die lies er füren ins land Sinear / in seines Gottes haus / Vnd thet die gefesse / in seines Gottes Schatzkasten.
+NOTE: Jst das land BAbel. Gen. 10
+XREF: 4. Reg. 24; 2. Par. 36.
+1:3 VND der König sprach zu Aspenas seinem öbersten Kemerer / Er solte aus den kindern Jsrael / von königlichem Stam vnd Herrnkindern welen /
+NOTE: Aspenas.
+1:4 Knaben die nicht gebrechlich weren / Sondern schöne / vernünfftige / weise / kluge / vnd verstendige / Die da geschickt weren zu dienen in des Königs hofe / vnd zu lernen Chaldeische schrifft vnd sprache.
+1:5 Solchen verschaffte der König was man jnen teglich geben solt von seiner Speise / vnd von dem Wein / den er selbs tranck / Das sie also drey jar aufferzogen / darnach fur dem Könige dienen solten.
+1:6 Vnter welchen waren Daniel / Hanania / Misael / vnd Asaria / von den kindern Juda.
+1:7 Vnd der öberste Kemerer gab jnen namen / vnd nennet Daniel / Beltsazer / vnd Hanania / Sadrach / vnd Misael / Misach / vnd Asaria / AbedNego.
+1:8 ABer Daniel setzt jm fur in seinem hertzen / das er sich mit des Königs speise / vnd mit dem Wein / den er selbs tranck / nicht verunreinigen wolt / Vnd bat den öbersten Kemerer / das er sich nicht müste verunreinigen.
+1:9 Vnd Gott gab Daniel / das jm der öberste Kemerer günstig vnd gnedig ward.
+1:10 Der selb sprach zu jm / Jch fürchte mich fur meinem Herrn dem Könige / der euch ewr Speise vnd Tranck verschafft hat / Wo er würde sehen das ewr Angesicht jemerlicher weren / denn der andern Knaben ewrs alters / So brechtet jr mich bey dem Könige vmb mein Leben.
+1:11 DA sprach Daniel zu Melzar / welchem der öberste Kemerer / Daniel / Hanania / Misael / Asaria / befolhen hatte /
+1:12 Versuchs doch mit deinen Knechten zehen tage / vnd las vns geben Zugemüsse zu essen / vnd Wasser zu trincken /
+1:13 vnd las denn fur dir vnser gestalt / vnd der Knaben / so von des Königs speise essen / besehen / Vnd darnach du sehen wirst / darnach schaffe mit deinen Knechten.
+1:14 Vnd er gehorcht jnen darin / vnd versuchts mit jnen zehen tage.
+1:15 Vnd nach den zehen tagen / waren sie schöner / vnd bas bey leibe / denn alle Knaben / so von des Königes speise assen.
+1:16 Da thet Melzar jre verordent speise vnd tranck weg / vnd gab jnen Zugemüse.
+1:17 Aber der Gott dieser viere / gab jnen kunst vnd verstand in allerley Schrifft vnd Weisheit / Daniel aber gab er verstand / in allen Gesichten vnd Treumen.
+NOTE: Das ist / Sie lerneten alle künsten so bey den Chaldeern waren geschrieben.
+1:18 VND da die zeit vmb ware / die der König bestimpt hatte / das sie solten hinein gebracht werden / bracht sie der öberste Kemerer hinein fur NebucadNezar.
+1:19 Vnd der König redet mit jnen / vnd ward vnter allen niemand erfunden / der Daniel / Hanania / Misael / vnd Asaria gleich were / Vnd sie wurden des Königs diener.
+1:20 Vnd der König fand sie in allen Sachen die er sie fraget / zehen mal klüger / vnd verstendiger / denn alle Sternseher / vnd Weisen in seinem gantzen Reich.
+1:21 Vnd Daniel lebet bis ins erste jar des Königes Cores.

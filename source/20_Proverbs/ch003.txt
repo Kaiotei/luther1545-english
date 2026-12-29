@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 3
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 MEin Kind / Vergiss meins Gesetzes nicht / vnd dein hertz behalte meine Gebot.
+3:2 Denn sie werden dir langes Leben / vnd gute jar vnd Friede bringen /
+3:3 gnade vnd trew werden dich nicht lassen. Henge sie an deinen hals / vnd schreibe sie in die Tafel deines hertzen /
+3:4 so wirstu gunst vnd klugheit finden / die Gott vnd Mensch gefellet.
+NOTE: Du wirst ein fein vernünfftig mensch werden / dem alles wol anstehet vnd abgehet / was du angreiffest.
+3:5 VErlas dich auff den HERRN von gantzem hertzen / Vnd verlas dich nicht auff deinen Verstand /
+3:6 Sondern gedencke an jn in allen deinen wegen / So wird er dich recht füren.
+3:7 Düncke dich nicht Weise sein / Sondern fürchte den HERRN / vnd weiche vom bösen.
+3:8 Das wird deinem Nabel gesund sein / vnd deine Gebeine erquicken.
+3:9 Ehre den HERRN von deinem Gut / vnd von den Erstlingen alle deines einkomens.
+3:10 So werden deine Scheunen vol werden / vnd deine Kelter mit most vbergehen.
+3:11 Mein kind / verwirff die Zucht des HERRN nicht / vnd sey nicht vngedültig vber seiner straffe.
+3:12 Denn welchen der HERR liebet / den strafft er / Vnd hat wolgefallen an jm / wie ein Vater am Son.
+XREF: Ebre. 12.; Apoc. 3.
+3:13 WOL dem Menschen / der Weisheit findet / vnd dem Menschen / der verstand bekompt.
+3:14 Denn es ist besser vmb sie hantieren / weder vmb silber / vnd jr Einkomen ist besser denn gold.
+3:15 Sie ist edler denn Perlen / vnd alles was du wündschen magst / ist jr nicht zu gleichen.
+3:16 Langes Leben ist zu jrer Rechten hand / zu jrer Lincken ist reichthum vnd ehre.
+3:17 Jre wege sind liebliche wege / vnd alle jre steige sind Friede.
+3:18 Sie ist ein bawm des Lebens allen die sie ergreiffen / vnd selig sind / die sie halten.
+3:19 Denn der HERR hat die Erden durch Weisheit gegründet / vnd durch seinen Rat die Himel bereitet.
+3:20 Durch seine Weisheit sind die Tieffen zurteilet / vnd die Wolcken mit taw trieffend gemacht.
+NOTE: Wort.
+3:21 MEin kind / Las sie nicht von deinen augen weichen / So wirstu glückselig vnd klug werden.
+3:22 Das wird deiner Seelen leben sein / vnd dein mund wird holdselig sein.
+3:23 Denn wirstu sicher wandeln auff deinem wege / das dein Fus sich nicht stossen wird.
+3:24 Legestu dich / so wirstu dich nicht fürchten / sondern süsse schlaffen /
+3:25 Das du dich nicht fürchten darffest fur plötzlichem schrecken / noch fur dem sturm der Gottlosen / wenn er kompt.
+3:26 Denn der HERR ist dein trotz / der behüt deinen Fus / das er nicht gefangen werde.
+XREF: Psal. 112.
+3:27 WEgere dich nicht / dem Dürfftigen guts zu thun / so deine hand von Gott hat solchs zu thun.
+3:28 Sprich nicht zu deinem Freunde / Gehe hin vnd kom wider / morgen wil ich dir geben / so du es doch wol hast.
+3:29 Trachte nicht böses wider deinen Freund / der auff traw bey dir wonet.
+3:30 Hadder nicht mit jemand on vrsache / so er dir kein leid gethan hat.
+3:31 Eiuer nicht einem Freueln nach / vnd erwele seiner wege keinen /
+3:32 Denn der HERR hat grewel an dem Abtrünnigen / vnd sein Geheimnis ist bey den Fromen.
+3:33 Jm hause des Gottlosen ist der Fluch des HERRN / Aber das haus der Gerechten wird gesegenet.
+3:34 Er wird die Spötter spotten / Aber den Elenden wird er gnade geben.
+3:35 Die Weisen werden Ehre erben / Aber wenn die Narren hoch komen / werden sie doch zu schanden.
+NOTE: Lose Leute / die Gott nichts achten noch sein Wort.

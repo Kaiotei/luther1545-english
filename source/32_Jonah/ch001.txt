@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Jonah (Jona) 1
+# German short name: Jon
+# Folder: 32_Jonah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 ES geschach das wort des HERRN zu Jona dem son Amithai / vnd sprach /
+1:2 Mache dich auff / vnd gehe in die grosse stad Nineue / / vnd predige drinnen / Denn jre bosheit ist er auff komen fur mich.
+1:3 Aber Jona machte sich auff vnd flohe fur dem HERRN / vnd wolt auffs Meer / vnd kam hin ab gen Japho / Vnd da er ein Schiff fand / das auffs Meer wolt faren / gab er Fehrgeld vnd trat drein / das er mit jnen auffs Meer füre / fur dem HERRN.
+1:4 DA lies der HERR einen grossen wind auffs Meer komen / vnd hub sich ein gros vngewitter auff dem Meer / Das man meinet / das Schiff würde zu brechen.
+1:5 Vnd die Schiffleute furchten sich / vnd schrien / ein jglicher zu seinem Gott / vnd worffen das Gerete / das im Schiff war / ins Meer / das es leichter würde. Aber Jona war hinunter in das Schiff gestiegen / lag vnd schlieff.
+1:6 Da trat zu jm der Schiffherr / vnd sprach zu jm / Was schleffestu? Stehe auff / ruffe deinen Gott an / Ob vieleicht Gott an vns gedencken wolte / das wir nicht verdürben.
+1:7 VND einer sprach zum andern / Kompt / wir wollen lossen / das wir erfaren / vmb welchs willen es vns so vbel gehe / Vnd da sie losseten / traffs Jonam.
+1:8 Da sprachen sie zu jm / Sage vns / warumb gehet es vns so vbel? Was ist dein gewerbe? vnd wo kompstu her? Aus welchem Lande bistu? vnd von welchem Volck bistu?
+1:9 Er sprach zu jnen / Jch bin ein Ebreer / vnd fürchte den HERRN Gott von Himel / welcher gemacht hat das Meer vnd das Trocken.
+1:10 Da furchten sich die Leute seer / vnd sprachen zu jm / Warumb hastu denn solches gethan? Denn sie wusten / das er fur dem HERRN flohe / Denn er hatte es jnen gesagt.
+1:11 DA sprachen sie zu jm / Was sollen wir denn mit dir thun / das vns das Meer stille werde? Denn das meer fuhr vngestüm.
+1:12 Er sprach zu jnen / Nemet mich vnd werfft mich ins Meer / so wird euch das Meer still werden / Denn ich weis / das solch gros Vngewitter vber euch kompt vmb meinen willen.
+1:13 Vnd die Leute trieben / das sie wider zu lande kemen / Aber sie kundten nicht / Denn das Meer fuhr vngestüm wider sie.
+1:14 Da rieffen sie zu dem HERRN / vnd sprachen / Ah HERR / las vns nicht verderben vmb dieses Mannes seele willen / vnd rechne vns nicht zu vnschüldig blut / Denn du HERR thust / wie dirs gefellet.
+1:15 VND sie namen Jona / vnd wurffen jn ins Meer / Da stund das Meer still von seinem wüten.
+1:16 Vnd die Leute furchten den HERRN seer / vnd theten dem HERRN opffer vnd gelübde.

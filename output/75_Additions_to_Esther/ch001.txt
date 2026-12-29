@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 1
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 But the letter reads thus: The great king Artaxerxes, from India as far as the land of the Moors, sends his greeting to the hundred and twenty-seven princes, together with the subjects.
+NOTE: This piece might be read after the 3rd chapter in the book of Esther.
+1:2 Though I am a mighty king, and the greatest lord on earth, I have yet not wanted to exalt myself in my power, but applied myself to rule graciously and gently, and to keep the dear peace, in which everyone rejoices, so that each one might live and trade restfully.
+1:3 Accordingly I held counsel with my princes, how such might happen. Then Haman, my cleverest, dearest, and most faithful counselor, who is the highest after the king, showed me how there is a people that is scattered in all lands, keeps special laws, against the manner of all lands and people, and always despises the kings' commandment, through which they hinder peace and unity in the kingdom.
+1:4 Now when we learned that one single people set itself against all the world, and kept its own manner, and was disobedient to our commandments, through which they did great harm, and destroyed peace and unity in our kingdom, we commanded that those whom Haman, the chief prince and the highest after the king, our father, will show, be killed with wife and child, by the sword of their enemies, without any mercy, and no one be spared, and that on the fourteenth day of Adar, of the twelfth month, in this year, so that all the disobedient be struck on one day, and a constant peace may remain in our kingdom.

@@ -1,0 +1,69 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 25
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 And the LORD spoke with Mose on the mount Sinai and said,
+25:2 Speak with the children of Jsrael and say to them: When you come into the land that I will give you, then the land shall rest its rest to the LORD,
+NOTE: Rest-year of the land.
+25:3 so that six years you sow your field, and six years you prune your vineyard, and gather in the fruits.
+25:4 But in the seventh year the land shall rest its great rest to the LORD, in which you shall not sow your field nor prune your vineyard.
+25:5 But what grows by itself after your harvest you shall not reap, and the grapes that grow without your work you shall not gather, since it is a rest-year of the land.
+25:6 But the rest of the land you shall keep for this reason, that you eat of it, your servant, your maid, your day-laborer, your house-companion, your stranger with you,
+25:7 your livestock and the animals in your land; all fruits shall be food.
+NOTE: That is, be common, and not gather in nor heap up, etc.
+25:8 And you shall count seven of such rest-years, so that seven years are counted seven times, and the time of the seven rest-years makes forty-nine years.
+25:9 Then you shall have the trumpets blown through all your land, on the tenth day of the seventh month, exactly on the day of reconciliation.
+25:10 And you shall sanctify the fiftieth year, and shall call it a release-year in the land, for all who dwell in it; for it is your sounding-year. Then each one among you shall come back to his property and to his family.
+NOTE: Release-year.
+25:11 For the fiftieth year is your sounding-year. You shall not sow, nor reap what grows by itself, nor gather what grows in the vineyard without work.
+25:12 For the sounding-year shall be holy among you. But you shall eat what the field bears.
+25:13 That is the sounding-year, when everyone shall come back to his own.
+XREF: Deut. 15.
+25:14 Now when you sell something to your neighbor, or buy something from him, no one shall overreach his brother.
+25:15 But according to the number from the sounding-year on, you shall buy it from him, and as high as what the years after it may bear, so high he shall sell it to you.
+25:16 According to the many years you shall raise the price, and according to the few years you shall lower the price; for he shall sell it to you according to what it may bear.
+25:17 So let no one now overreach his neighbor, but fear your God; for I am the LORD your God.
+25:18 Therefore do according to my statutes and keep my rights, that you do according to them, so that you may dwell safely in the land.
+25:19 For the land shall give you its fruits, so that you have enough to eat and dwell safely in it.
+25:20 And if you would say, What shall we eat in the seventh year? For we do not sow, so we also gather in no grain.
+25:21 Then I will command my blessing over you in the sixth year, that it shall make grain for three years,
+25:22 so that you sow in the eighth year and eat of the old grain until into the ninth year, that you eat of the old until new grain comes again.
+25:23 Therefore you shall not sell the land forever, for the land is mine, and you are strangers and guests before me.
+25:24 And in all your land you shall grant the land to be redeemed.
+25:25 When your brother becomes poor and sells you his property, and his nearest kinsman comes to him to redeem it, then he shall redeem what his brother has sold.
+25:26 But when anyone has no redeemer, and can bring about so much with his own hand that he redeem a part of it,
+25:27 then one shall reckon from the year when he sold it, and give back the remaining years to the seller, that he come back to his property.
+25:28 But if his hand cannot find so much that a part of it come back to him, then what he has sold shall be in the hand of the buyer until the sounding-year; in that it shall go out, and he come back to his property.
+25:29 Whoever sells a dwelling-house within the city wall has a whole year's term to redeem it again; that shall be the time in which he may redeem it.
+25:30 But if he does not redeem it before the whole year is over, then the buyer shall keep it forever, and his descendants, and it shall not go out free in the sounding-year.
+25:31 But if it is a house in the village around which there is no wall, that one shall reckon equal to the field of the land, and it shall become free and go out loose in the sounding-year.
+25:32 The cities of the Levites, and the houses in the cities in which their property is, may be redeemed at all times.
+25:33 Whoever redeems anything from the Levites shall leave it in the sounding-year, whether it be house or city that he has possessed; for the houses in the cities of the Levites are their property among the children of Jsrael.
+25:34 But the field before their cities one shall not sell, for that is their own possession forever.
+25:35 When your brother becomes poor and declines beside you, then you shall take him in as a stranger or guest, that he may live beside you.
+25:36 And you shall take no usury from him nor surcharge, but you shall fear your God, so that your brother can live beside you.
+NOTE: He calls it usury when it happens with money; surcharge, when the poor man must buy or accept the daily wares as dear as the miser wants, because he must have it out of need.
+25:37 For you shall not put out your money to him at usury, nor give out your food at surcharge.
+25:38 For I am the LORD your God, who has led you out of Egypt-land, to give you the land Canaan and to be your God. Exod. 22.
+25:39 When your brother becomes poor beside you and sells himself to you, then you shall not let him serve as a bondman,
+25:40 but as a day-laborer and guest he shall be with you, and serve with you until the sounding-year.
+25:41 Then he shall go out free from you, and his children with him, and shall come back to his family and to his fathers' property.
+25:42 For they are my servants, whom I have led out of Egypt-land; therefore one shall not sell them in the manner of bondmen.
+25:43 And you shall not rule over them with harshness, but fear your God.
+XREF: Exo. 21.; Deut. 15.
+25:44 But if you will have bondmen and bondmaids, then you shall buy them from the heathen who are round about you,
+25:45 from the guests who are strangers among you, and from their descendants whom they beget with you in your land. These same you shall have as your own,
+25:46 and you shall possess them, and your children after you, as a possession on and on; these you shall let be bondmen. But over your brothers, the children of Jsrael, no one shall rule over the other with harshness.
+25:47 When any stranger or guest with you increases, and your brother beside him becomes poor and sells himself to the stranger or guest with you, or to anyone of his tribe,
+25:48 then after his selling he shall have the right to become free again. And anyone among his brothers may redeem him,
+25:49 or his uncle or uncle's son, or otherwise his nearest blood-relative of his family; or if his own hand acquires so much, then he shall redeem himself.
+25:50 And he shall reckon with his buyer from the year when he had sold himself until the sounding-year, and the money shall be reckoned according to the number of the years of his selling, and he shall reckon in his day-wage for the whole time.
+25:51 If there are still many years until the sounding-year, then according to them he shall give so much more for redeeming, according to what he was bought for.
+25:52 But if there are few years remaining until the sounding-year, then he shall also give back according to them for his redemption,
+25:53 and shall reckon in his day-wage from year to year. And you shall not let one rule over him with harshness before your eyes.
+25:54 But if he will not redeem himself in this way, then he shall go out free in the sounding-year, and his children with him.
+25:55 For the children of Jsrael are my servants, whom I have led out of Egypt-land. I am the LORD your God.

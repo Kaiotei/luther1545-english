@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 3
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 VND wir wandten vns / vnd zogen hin auff den weg zu Basan / Vnd Og der könig zu Basan zoch aus vns entgegen mit alle seinem volck zu streiten / bey Edrei.
+3:2 Aber der HERR sprach zu mir / Fürchte dich nicht fur jm / Denn ich hab jn vnd alle sein Volck mit seinem Lande in deine hende gegeben / Vnd solt mit jm thun / wie du mit Sihon dem könige der Amoriter gethan hast / der zu Hesbon sas.
+3:3 Also gab der HERR vnser Gott auch den könig Og zu Basan in vnser hende mit alle seinem Volck / das wir jn schlugen bis das jm nichts vberbleib.
+XREF: Num. 21.; Deut. 29.; Deut. 20.
+3:4 DA gewonnen wir zu der zeit alle seine Stedte / vnd war keine stad die wir jm nicht namen / sechzig Stedte / die gantze gegend Argob im königreich Og zu Basan.
+3:5 Alle diese Stedte waren fest / mit hohen mauren / thoren vnd rigeln / On andere seer viel Flecken on mauren /
+3:6 Vnd verbanneten sie / gleich wie wir mit Sihon dem könige zu Hesbon thaten. Alle Stedte verbanneten wir / beide mit Mennern / Weibern vnd Kindern /
+3:7 Aber alles Vieh vnd Raub der stad / raubeten wir fur vns.
+XREF: Deut. 20.
+3:8 ALso namen wir zu der zeit das Land / aus der hand der zween Könige der Amoriter / jenseid dem Jordan / von dem bach bey Arnon an / bis an den berg Hermon /
+3:9 welchen die Zidoniter / Sirion heissen / aber die Amoriter heissen in Senir.
+3:10 Alles stedte auff der ebene / vnd das gantze Gilead / vnd das gantze Basan / bis gen Salcha vnd Edrei / die stedte des königreichs Og zu Basan.
+3:11 Denn allein der könig Og zu Basan / war noch vbrig von den Risen / Sihe / sein eisern bette ist alhie zu Rabbath der kinder Ammon / neun ellen lang vnd vier ellen breit / nach eins Mans ellenbogen.
+3:12 SOlch Land namen wir ein zu der selben zeit / von Aroer an / die am bach bey Arnon ligt / Vnd ich gab das halbe gebirge Gilead mit seinen Stedten / den Rubenitern vnd Gadditern.
+3:13 Aber das vbrige Gilead vnd das gantze Basan des königreichs Og / gab ich dem halben stam Manasse / die gantze gegend Argob zum gantzen Basan / das heisst der Risenland.
+3:14 Jair der son Manasse nam die gantze gegend Argob / bis an die grentze Gessuri vnd Maachathi / vnd hies das Basan nach seinem namen Hauoth Jair / bis auff den heutigen tag.
+NOTE: Hauoth Jair.
+3:15 Machir aber gab ich Gilead.
+3:16 Vnd den Rubenitern vnd Gadditern gab ich des Gileads ein teil / bis an den bach bey Arnon / mitten im bach der die grentze ist / vnd bis an den bach Jabok / der die grentze ist der kinder Ammon.
+3:17 Dazu das gefilde / vnd den Jordan (der die grentze ist) von Cinereth an bis an das Meer am gefilde / nemlich / das Saltzmeer / vnten am berge Pisga gegen dem Morgen.
+XREF: Josu. 12.; Num. 32.; Deut. 29.
+3:18 VND gebot euch zu der selbigen zeit / vnd sprach / Der HERR ewr Gott hat euch dis Land gegeben einzunemen / So ziehet nu gerüstet fur ewrn Brüdern den kindern Jsrael her / was streitbar ist.
+3:19 On ewr Weiber vnd Kinder vnd Vieh (denn ich weis das jr viel vieh habt) lasst in ewrn Stedten bleiben / die ich euch gegeben habe.
+3:20 Bis das der HERR ewr Brüder auch zu ruge bringe / wie euch / das sie auch das Land einnemen / das jnen der HERR ewr Gott geben wird / jenseid dem Jordan / So solt jr denn wider keren zu ewr Besitzung / die ich euch gegeben habe.
+XREF: Num. 32.
+3:21 VND Josua gebot ich zur selben zeit / vnd sprach / Deine augen haben gesehen / alles was der HERR ewr Gott diesen zween Königen gethan hat / Also wird der HERR auch allen Königreichen thun / da du hin zeuchst.
+3:22 Fürchtet euch nicht fur jnen / Denn der HERR ewr Gott streitet fur euch.
+XREF: Num. 27.
+3:23 VND ich bat den HERRN zu der selben zeit / vnd sprach /
+NOTE: Mose kompt nicht ins gelobt Land.
+3:24 HERR HERR / Du hast angehaben zu erzeigen deinem Knecht deine Herrligkeit vnd deine starcke Hand / Denn wo ist ein Gott in Himel vnd Erden / der es deinen wercken vnd deiner Macht künde nachthun?
+3:25 Las mich gehen vnd sehen das gute Land jenseid dem Jordan / dis gute gebirge vnd den Libanon.
+3:26 Aber der HERR war erzürnet auff mich vmb ewer willen / vnd erhöret mich nicht / Sondern sprach zu mir / Las gnung sein / sage mir dauon nicht mehr.
+3:27 Steige auff die höhe des bergs Pisga / vnd hebe deine augen auff gegen dem Abend / vnd gegen Mitternacht / vnd gegen Mittag / vnd gegen dem Morgen / vnd sihe es mit augen / Denn du wirst nicht vber diesen Jordan gehen.
+3:28 Vnd gebeut dem Josua / das er getrost vnd vnuerzagt sey / Denn er sol vber den Jordan ziehen fur dem Volck her / vnd sol jnen das Land austeilen / das du sehen wirst.
+3:29 Also blieben wir im tal gegen dem hause Peor.
+NOTE: Kirchen oder Tempel.
+XREF: Num. 27.; Deut. 34.; Deut. 1.; Deut. 4.; Deut. 31.

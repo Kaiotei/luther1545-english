@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Revelation (Offenbarung) 15
+# German short name: Offb
+# Folder: 66_Revelation
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 And I saw another sign in heaven, which was great and wondrous: seven angels who had the last seven plagues, for with these the wrath of God is completed.
+NOTE: Those are all preachers who help to drive the Gospel.
+15:2 And I saw as it were a glassy sea mingled with fire, and those who had kept the victory over the animal and its image and its brand-mark and the number of its name, that they stood at the glassy sea and had God's harps,
+15:3 and sang the song of Mosi, the servant of God, and the song of the lamb, and said, Great and wondrous are your works, LORD almighty God; righteous and truthful are your ways, you King of the saints.
+15:4 Who shall not fear you, LORD, and praise your name? For you alone are holy; for all Gentiles will come and worship before you, for your judgments have become manifest.
+15:5 After that I saw, and see, there the temple of the hut of the witness in heaven was opened,
+15:6 and the seven angels who had the seven plagues went out of the temple, clothed with pure bright linen, and girded about their breasts with golden girdles.
+15:7 And one of the four animals gave to the seven angels seven golden bowls full of the wrath of God, who lives from eternity to eternity.
+15:8 And the temple became full of smoke from the glory of God and from his power, and no one could go into the temple until the seven plagues of the seven angels were completed.

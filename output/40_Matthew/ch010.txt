@@ -1,0 +1,68 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 10
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 And he called his twelve disciples to himself, and gave them power over the unclean spirits, that they drive them out, and heal every kind of plague and every kind of sickness.
+XREF: Marc. 6; Luc. 9.
+10:2 But the names of the twelve apostles are these: the first, Simon, called Petrus, and Andreas his brother, Jacobus the son of Zebedeus, and Johannes his brother,
+10:3 Philippus and Bartholomeus, Thomas and Mattheus the toll-collector, Jacobus the son of Alpheus, Lebbeus with the added name Thaddeus.
+NOTE: He is the pious Judas.
+10:4 Simon of Cana, and Judas Jscharioth, who betrayed him.
+XREF: Marc. 3; Luc. 6; Act. 1.
+10:5 These twelve Jhesus sent. He commanded them, and said, Do not go on the streets of the heathen, and do not move into the cities of the Samaritans.
+10:6 Rather, go to the lost sheep out of the house of Jsrael.
+10:7 But go and preach, and say, The kingdom of heaven has come near.
+10:8 Make the sick healthy. Cleanse the set-out ones. Wake the dead. Drive out the devils. You have received it for nothing. Give it also for nothing.
+XREF: Mar. 6; Luc. 9.
+10:9 You shall not have gold, nor silver, nor ore in your belts.
+NOTE: Having means here as the greedy have Mammon, who hang on it with the heart, and worry, which hinders the preaching-office. But for need and use Christ himself had money, a purse, and bread-baskets.
+10:10 Also no bag for the journey, also not two coats, no shoe, also no staff. For a worker is worthy of his food.
+10:11 But wherever you go into a city or market-town, inquire there whether anyone in it is worthy. And stay with that same one until you move from there.
+10:12 But when you go into a house, greet that same one.
+10:13 And if that house is worthy, your peace will come upon it. But if it is not worthy, then your peace will turn back to you.
+XREF: Luc. 10.
+10:14 And wherever someone will not receive you, nor hear your speech, then go out from that house or city, and shake the dust from your feet.
+NOTE: Thus you shall take nothing at all from them, so that you even shake their dust from your shoes, that they recognize that you have not sought your own benefit, but their salvation.
+10:15 Truly I say to you, it will go more bearably for the land of the Sodomites and Gomorrans at the last judgment than for such a city.
+XREF: Act. 13.
+10:16 See, I send you like sheep in the midst of the wolves. Therefore be clever, like the serpents, and without falseness, like the doves.
+10:17 But guard yourselves from the humans. For they will hand you over before their council-houses, and will scourge you in their schools.
+10:18 And one will lead you before princes and kings, for my sake, for a witness over them and over the heathen.
+XREF: Luc. 10.
+10:19 When they now hand you over, do not worry how or what you shall speak. For it shall be given to you at that hour what you shall speak.
+10:20 For you are not the ones who speak, but it is your Father's spirit that speaks through you.
+10:21 But a brother will hand the other over to death, and the father the son, and the children will rise up against their parents, and help them to death.
+10:22 And you must be hated by everyone, for my name's sake. But whoever endures to the end will be saved.
+XREF: Joh. 15.
+10:23 But when they persecute you in one city, then flee into another. Truly I say to you, you will not finish the cities of Jsrael until the son of man comes.
+NOTE: As if he would say, I know well that they will persecute you. For this people will persecute the Gospel, and not be converted, until the end of the world.
+10:24 The disciple is not over his master, nor the servant over his lord.
+10:25 It is enough for the disciple that he be like his master, and the servant like his lord. If they have called the house-father Beelzebub, how much more will they call his house-companions thus?
+10:26 Therefore do not fear them. There is nothing hidden that will not become manifest, and nothing secret that one will not know.
+XREF: Luc. 6; Joh. 13; Joh. 15.
+10:27 What I say to you in the darkness, speak that in the light. And what you hear in the ear, preach that on the roofs.
+XREF: Marc. 4; Luc. 8; Luc. 12.
+10:28 And do not fear those who kill the body, and cannot kill the soul. But fear much more the one who can ruin body and soul in hell.
+10:29 Does one not buy two sparrows for a penny? Yet not one of them falls to the earth without your Father.
+10:30 But now even the hairs on your head are all counted.
+10:31 Therefore do not fear. You are better than many sparrows.
+XREF: Luc. 12.
+10:32 Therefore, whoever confesses me before humans, him I will confess before my heavenly Father.
+10:33 But whoever denies me before humans, him I will also deny before my heavenly Father.
+XREF: Marc. 8; Luc. 9; Luc. 12.
+10:34 You shall not suppose that I have come to send peace on earth. I have not come to send peace, but the sword.
+10:35 For I have come to stir the human against his father, and the daughter against her mother, and the daughter-in-law against her mother-in-law.
+10:36 And a human's enemies will be his own house-companions.
+XREF: Luc. 12; Mich. 7.
+10:37 Whoever loves father and mother more than me is not worthy of me. And whoever loves son and daughter more than me is not worthy of me.
+10:38 And whoever does not take his cross upon himself, and follow after me, is not worthy of me.
+10:39 Whoever finds his life will lose it. And whoever loses his life for my sake will find it.
+XREF: Luc. 14; Luc. 17; Joh. 12.
+10:40 Whoever receives you receives me. And whoever receives me receives the one who has sent me.
+10:41 Whoever receives a prophet in a prophet's name will receive a prophet's reward. Whoever receives a righteous one in a righteous one's name will receive a righteous one's reward.
+10:42 And whoever gives even one of these least ones a drink with a cup of cold water, in a disciple's name, truly I say to you, it will not remain unrewarded for him.
+XREF: Marc. 9; Luc. 10; Joh. 13.

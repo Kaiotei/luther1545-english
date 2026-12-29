@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 14
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 JM hundert vnd zwey vnd siebenzigsten jar / rüstet sich der könig Demetrius / vnd zog in Meden vmb hülffe wider den Tryphon.
+14:2 Da aber Arsaces der könig in Persen vnd Meden vernam / das jm Demetrius ins Königreich gezogen war / schicket er einen Heubtman aus wider jn / vnd befalh / das er jn fahen vnd lebendig zu jm bringen solt.
+NOTE: Von dieser zeit an sind nu in Orient die Parthen mechtig worden / Vnd die Greken haben diese Land verloren / Denn Arsaces war ein Parthus.
+14:3 Dieser Heubtman schlug des Demetrij volck vnd fieng jn / vnd bracht jn seinem König dem Arsaci. Da hielt jn Arsaces gefenglich / vnd lies jn bewaren.
+14:4 DA kam das land Juda zu ruge / vnd bleib guter Friede / so lange Simon lebet. Vnd Simon regiert seer wol / vnd that dem Lande viel guts / das sie jn gerne zum Herrn hatten sein leben lang.
+14:5 Auch eröbert er mit grossen ehren die stad Joppe / vnd die Anfurt dabey / von dannen er auffs Meer in die Jnsulen schiffen kundte.
+14:6 Vnd gewan seinem volck mehr Land / vnd machet die Grentze weiter / Vnd erlediget viel / die zuuor vnterdruckt vnd gefangen waren.
+14:7 Er hatte Gaza innen vnd Bethzura / vnd die Burg zu Jerusalem / vnd hat sie wider gereiniget / vnd dorfft sich niemand wider jn setzen.
+14:8 Jederman bawet sein Feld in gutem frieden / vnd das Land war fruchtbar / vnd die Bewme trugen wol.
+14:9 Die Eltesten sassen im Regiment vnuerhindert / vnd hielten gute Ordnung / vnd die Bürger besserten sich seer an jrer Narung / vnd schaffeten waffen vnd vorrat zum Krieg.
+14:10 SJmon schaffete auch in Stedten Vorrat von Korn / das sie zur Not gnugsam versorget weren / vnd war berümbt in aller Welt.
+14:11 Er hielt frieden im Lande / das eitel freude in Jsrael war /
+14:12 vnd ein jeder besas seinen Weinberg vnd seinen Garten mit frieden / vnd dorfft sich nichts besorgen / Denn niemand dorfft sie vberziehen.
+14:13 Vnd die Könige in Syria kundten jnen die zeit nicht mehr schaden thun.
+14:14 Vnd er hielt Recht im Lande / vnd schützet die Armen vnter seinem Volck wider gewalt / vnd straffet alles vnrecht / vnd vertilget die Gottlosen.
+14:15 Das Heiligthum richtet er auch widerumb herrlich an / vnd lies mehr heilig Gerete darein machen.
+14:16 Vnd da man zu rom vnd zu sparta höret / wie Jonathas vmbkomen war / war es jederman leid.
+14:17 Da aber die Römer höreten / das Simon sein bruder Hoherpriester war / vnd das Land innen hatte / vnd die Feinde veriaget hette /
+14:18 Verneweten sie den Bund / den sie zuuor mit Juda vnd Jonatha seinen Brüdern gemacht hatten / vnd schrieben jn auff messinge Tafel / vnd schicktens jm.
+14:19 Diese schrifft lase man zu Jerusalem / fur dem Volck.
+14:20 AVch schrieben die von Sparta an Simon / also. DEr rat vnd Bürger zu Sparta / Enbieten dem Hohenpriester Simon / vnd den Eltesten / vnd den Priestern / vnd dem Jüdischen volck / jren Brüdern / jren Grus.
+14:21 EWre Boten sind zu vns komen / vnd haben vns angesprochen / vnd erzelet / das jr ewre Feinde gedempfft habt / mit grossen ehren / vnd nu guten frieden habt / Das ist vns eine grosse freude.
+14:22 Wir haben auch in vnser öffentlich Stadbuch schreiben lassen / was sie geworben haben / also. Der Jüden boten / Numenius der son Antiochi / vnd Antipater der son Jasonis / sind zu vns komen / zu vernewen die Freundschafft zwischen den Jüden vnd vns.
+14:23 Vnd wir haben beschlossen / Das man diese Boten ehrlich empfahen solt / vnd jre rede in vnser Stadbuch schreiben lassen / zu ewiger Gedechtnis. Diese antwort schrieben sie dem Hohenpriester Simon.
+14:24 DArnach sendet Simon den Numenium widerumb gen Rom / einen grossen gülden Schild dahin zu bringen / tausent pfund schweer / vnd den Bund zu vernewen.
+NOTE: Tausent mine / machen zehen tausent Kronen.
+14:25 Da nu die Römer die Botschafft höreten / sprachen sie / Wir sollen billich dem Simon vnd seinen Kindern eine ehre thun /
+14:26 Denn er vnd seine Brüder haben sich ritterlich gehalten / vnd Jsrael geschützt / vnd die Feinde vertrieben. Darumb willigeten die Römer / das die Jüden solten frey sein / vnd dieses liessen sie auff messinge Tafel schreiben / das mans an die Pfeiler auff dem berge Sion anhefften solt.
+14:27 DJese folgende Schrifft hat man gestellet am achzehenden tag des monden Elul / Jm hundert vnd zwey vnd siebenzigsten jar / im dritten jar des Hohenpriesters Simon /
+NOTE: Jst der monat Augustus.
+14:28 zu Saramel in der grossen versamlunge der Eltesten / der Priester vnd des Volcks aus dem gantzen lande Juda. JEderman sey kund vnd offenbar / Das in den grossen schweren Kriegen die in vnserm Lande gewesen sind /
+14:29 Simon der son Matathie / aus dem geschlecht Jarib / vnd seine Brüder jr leben gewaget haben / vnd den Feinden jres volcks widerstand gethan / Das das Heiligthum vnd Gottes gesetz nicht vertilget würde / vnd jrem volck grosse Ehre erlanget haben.
+14:30 Denn Jonathas brachte das Volck wider zusamen / vnd fasset das Regiment / vnd ward Hoherpriester. Da er aber ernach starb /
+14:31 da kamen die Feinde wider / vnd wolten das Land verderben / vnd das Heiligthum verwüsten.
+14:32 Da machet sich Simon auff / vnd füret den Krieg wider vnser Feinde / vnd schaffet vnserm Heer waffen / vnd gab jnen Sold von seinem eigen geld vnd gut /
+14:33 vnd befestiget die Stedte im lande Juda / vnd Bethzura an der Grentze / darauff die Feinde zuvor jre waffen vnd Kriegsrüstung hatten / vnd leget Jüden darein / in die besetzung.
+14:34 Er befestiget auch Joppen gegen dem Meer / vnd Gaza gegen Asdod / Denn Gaza war zuuor der Feinde festung gewesen / Aber Simon eröberts / vnd setzet Jüden darein / vnd macht ein gut Regiment daselbs.
+14:35 DJeweil nu das Volck die grosse trewe Simonis erfaren hatte / vnd wuste die wolthat die er dem Volck that / welet jn das volck zu jrem Fürsten vnd Hohenpriester / von wegen seiner fromkeit / vnd trewe / die er dem gantzen volck erzeiget / vnd in alle weg vleis ankeret / seinem volck guts zuthun.
+14:36 Denn zu seiner zeit gab Gott glück / durch seine hende / Das die Heiden aus vnserm Lande vnd von Jerusalem / vnd aus der Burg / vertrieben worden / darauff sie sich enthielten / vnd fielen heraus / vnd verwüsten das Heiligthum / vnd verstöreten den reinen Gottesdienst.
+14:37 Aber Simon eröbert die Burg / vnd leget Jüden darein / die stad Jerusalem vnd das Land zu schützen / vnd bawet die mauren zu Jerusalem höher.
+14:38 VND der könig Demetrius bestetiget jn im Hohenpriesterampt /
+14:39 vnd hielt jn fur seinen Freund / vnd that jm grosse ehre.
+14:40 Denn er vernam / das die Römer der Jüden Botschafft ehrlich gehort hatten / vnd hatten einen Bund mit jnen gemacht / vnd sie in jren Schutz genomen.
+14:41 Vnd das das Jüdische volck vnd jre Priester gewilliget hatten / Das Simon jr Fürst vnd Hoherpriester sein solt / fur vnd fur / so lang / bis jnen Gott den rechten Propheten erwecket.
+14:42 Das er auch Heubtman sein solte / vnd solt das Heiligthum bewaren / vnd Amptleute setzen im Lande / vnd alle Kriegsrüstung / vnd Festungen in seiner gewalt haben.
+14:43 Vnd sol jm jederman gehorsam sein / vnd alle gebot sollen in seinem namen ausgehen / vnd sol tragen Purpur vnd gülden stück.
+14:44 Dieses alles sol trewlich vnd fest gehalten werden vom gantzen Volck vnd allen Priestern / vnd sol sich niemand da wider setzen Es sol auch niemand macht haben / das Volck zu samen zu foddern im Lande / oder Purpur vnd gülden Gürtel tragen / denn er allein.
+14:45 Wer aber da wider handeln oder sich vnterstehen würde / diese Ordnung zu zerrütten oder abe zuthun / der sol im Bann sein.
+14:46 ALso gelobet das gantze volck dem Simon gehorsam zu sein.
+14:47 Vnd Simon williget darein / vnd ward Hoherpriester vnd Fürst der Jüden.
+14:48 Vnd das Volck befalh / Das man diese Schrifft auff messinge Tafeln schreiben solt / vnd solt dieselbigen auff hengen auff dem Vmbgang am Tempel / an einen offentlichen Ort /
+14:49 vnd eine Abschrifft in den Schatzkasten legen / Das sie Simon vnd alle seine Nachkomen allzeit zu finden wüsten.

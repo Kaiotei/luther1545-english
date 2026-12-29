@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 28
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 And in the same year, in the beginning of the reign of Zedekia the king of Juda, in the fifth month of the fourth year, Hanania the son of Azur, a prophet from Gibeon, spoke to me in the house of the LORD in the presence of the priests and all the people, and said,
+28:2 thus says the LORD Zebaoth, the God of Jsrael, I have broken the yoke of the king of Babel.
+28:3 And before two years are over, I will bring back to this place all the vessels of the house of the LORD, which NebucadNezar the king of Babel took away from this place and carried to Babel.
+28:4 Also Jechania the son of Joiakim, the king of Juda, together with all the captives from Juda who have been carried to Babel, I will also bring back to this place, says the LORD; for I will break the yoke of the king of Babel.
+28:5 Then the prophet Jeremia spoke to the prophet Hanania in the presence of the priests and of the whole people who stood in the house of the LORD,
+NOTE: Jeremia
+28:6 and said, Amen, may the LORD do so; may the LORD confirm your word which you have prophesied, that he bring back the vessels of the house of the LORD from Babel to this place, together with all the captives.
+28:7 But nevertheless hear also this word, which I speak before your ears and before the ears of the whole people.
+28:8 The prophets who have been before me and before you from of old have prophesied against many lands and great kingdoms, of war, of calamity and of pestilence.
+28:9 But when a prophet prophesies of peace, one will know whether the LORD has truly sent him when his word is fulfilled.
+NOTE: They are surely false prophets who comfort in bodily things, while yet the people are evil.
+28:10 Then the prophet Hanania took the yoke from the neck of the prophet Jeremia and broke it.
+28:11 And Hanania spoke in the presence of the whole people, Thus says the LORD, Just so will I break the yoke of NebucadNezar the king of Babel from the neck of all peoples before two years come round. And the prophet Jeremia went his way.
+28:12 But the word of the LORD came to Jeremia, after the prophet Hanania had broken the yoke from the neck of the prophet Jeremia, and said,
+28:13 Go and tell Hanania, Thus says the LORD, You have broken the wooden yoke; so make now an iron yoke in its place.
+28:14 For thus says the LORD Zebaoth, the God of Jsrael, I have hung an iron yoke on the neck of all these peoples, that they shall serve NebucadNezar the king of Babel, and they must serve him; for I have also given him the wild beasts.
+28:15 And the prophet Jeremia said to the prophet Hanania, Hear now, Hanania, the LORD has not sent you, and you have made this people rely on lies.
+28:16 Therefore the LORD says thus, Behold, I will take you from the face of the earth; this year you shall die, for you have turned them away from the LORD with your speech.
+28:17 So the prophet Hanania died the same year in the seventh month.

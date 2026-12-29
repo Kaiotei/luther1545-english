@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 122
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+122:1 Ein Lied Dauids / Jm höhern Chor. Jch frewe mich des / das mir geredt ist / Das wir werden ins Haus des HERRN gehen.
+NOTE: Wo man Gottes wort leret vnd höret / da wonet Gott / vnd ist Gottes Haus / Des ist sich wol zu frewen.
+122:2 Vnd das vnser füsse werden stehen / Jn deinen thoren Jerusalem.
+122:3 JErusalem ist gebawet / das eine Stad sey / Da man zusamen komen sol.
+122:4 Da die Stemme hin auff gehen sollen nemlich / die stemme des HERRN / Zu predigen dem volck Jsrael / Zu dancken dem Namen des HERRN.
+122:5 Denn daselbst sitzen die Stüle zum gericht / Stüle des hauses Dauids.
+122:6 Wündschet Jerusalem glück / Es müsse wolgehen denen / die dich lieben.
+122:7 Es müsse Friede sein inwendig deinen Mauren / Vnd glück in deinen Pallasten.
+122:8 Vmb meiner Brüder vnd Freunde willen / Wil ich dir frieden wündschen.
+NOTE: Das ist / das dirs wolgehe.
+122:9 Vmb des Hauses willen des HERRN vnsers Gottes / Wil ich dein bestes suchen.

@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 35
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 And Elihu answered and said:
+35:2 Do you count it right that you say: I am more righteous than God?
+35:3 For you say: Who counts for anything with you? What does it help if I make myself without sin?
+35:4 I will answer you a word, and your friends with you.
+35:5 Look toward heaven and see, and look at the clouds, that they are too high for you.
+35:6 If you sin, what can you do to him? And if your misdeeds are many, what can you do to him?
+35:7 And if you are righteous, what can you give him? Or what will he take from your hands?
+35:8 To a human such as you are your wickedness may well do something, and to a child of man your righteousness.
+35:9 Those same ones may cry out when much violence happens to them, and call out over the arm of the great,
+35:10 who do not ask: Where is God my Creator, who makes the song in the night;
+NOTE: That is, the song of the birds. Or spiritually, that one praises him in sorrow and calamity, as the Psalm also says: And by night his song.
+35:11 who makes us more learned than the beasts on earth, and wiser than the birds under heaven?
+35:12 But they will cry out there too over the arrogance of the evil, and he will not hear them.
+35:13 For God will not hear the vain, and the Almighty will not regard it.
+35:14 Besides, you say you will not see him; but there is a judgment before him; only wait for him.
+35:15 Though his wrath does not visit so soon, and does not take it up that there are so many vices,
+35:16 therefore Hiob has opened his mouth wide in vain, and puts forth proud talk without understanding.

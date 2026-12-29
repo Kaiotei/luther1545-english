@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 35
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 A Psalm of Dauid. LORD, contend with those who contend with me; fight against those who fight me.
+35:2 Grasp the shield and weapons, and rise up to help me.
+35:3 Draw the spear, and protect me against my persecutors; say to my soul: I am your help.
+35:4 Those who stand after my soul must be ashamed and scorned; those who wish me evil must turn back and come to shame.
+35:5 They must become like chaff before the wind, and let the angel of the LORD thrust them away.
+35:6 Their way must become dark and slippery, and let the angel of the LORD pursue them.
+35:7 For without cause they have set their net for me to ruin me, and without cause have prepared pits for my soul.
+35:8 He must be overtaken unexpectedly, and his net that he has set must catch him, and he must be overtaken in it.
+35:9 But my soul must rejoice in the LORD and be joyful over his help.
+35:10 All my bones must say: LORD, who is like you? You who rescue the miserable from him who is too strong for him, and the miserable and poor from his robbers.
+35:11 Outrageous witnesses step up; they accuse me of what I am not guilty of.
+35:12 They do me harm for good, to bring me into heartache.
+NOTE: The barrenness of my soul. That is, as if my soul must be forsaken and despised, like a widow or a barren woman.
+35:13 But I, when they were sick, put on a sack, afflicted myself with fasting, and prayed from the heart constantly.
+35:14 I conducted myself as if it were my friend and brother; I went about sad, like one who mourns over his mother.
+35:15 But they rejoice over my harm and band together; the limping band together against me without my guilt; they tear and do not stop.
+NOTE: That is, those who carry the tree on both shoulders: they serve God and yet also serve the devil.
+XREF: 3. Reg. 18.
+35:16 With those who flatter and mock for the sake of the belly, they gnash their teeth together over me.
+35:17 LORD, how long will you look on? Rescue my soul out of their tumult, and my lonely one from the young lions.
+35:18 I will thank you in the great congregation, and among much people I will praise you.
+35:19 Let them not rejoice over me who are hostile to me unfairly, nor mock with their eyes who hate me without cause.
+35:20 For they seek to do harm, and seek false cases against the quiet in the land.
+NOTE: Who would gladly have peace.
+35:21 And they open their mouth wide against me and say: There, there, we like to see that.
+35:22 LORD, you see it; do not keep silent; LORD, do not be far from me.
+35:23 Rouse yourself and wake up to my right, and to my case, my God and LORD.
+35:24 LORD my God, judge me according to your righteousness, that they not rejoice over me.
+35:25 Let them not say in their heart: There, there, that is what we wanted. Let them not say: We have swallowed him up.
+35:26 They must be ashamed and come to shame, all who rejoice in my ill; they must be clothed with shame and disgrace, who boast against me.
+35:27 Those must boast and rejoice who grant me that I keep my right, and always say: May the LORD be highly praised, who wishes his servant well.
+35:28 And my tongue shall speak of your righteousness, and praise you daily.

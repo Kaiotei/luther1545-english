@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 139
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+139:1 Ein Psalm Dauids / vor zu singen. HERR / du erforschest mich / Vnd kennest mich.
+139:2 Jch sitze oder stehe auff so weissestu es / Du verstehest meine Gedancken von ferne.
+139:3 Jch gehe oder lige / so bistu vmb mich / Vnd sihest alle meine wege.
+139:4 Denn sihe / Es ist kein wort auff meiner Zungen / Das du HERR nicht alles wissest.
+139:5 Du schaffest es / was ich vor oder hernach thue / Vnd heltest deine Hand vber mir.
+139:6 Solchs erkentnis ist mir zu wünderlich vnd zu hoch / Jch kans nicht begreiffen.
+139:7 WO sol ich hin gehen fur deinem Geist? Vnd wo sol ich hin fliehen fur deinem Angesicht?
+139:8 Füre ich gen Himel / so bistu da / Bettet ich mir in die Helle / Sihe / so bistu auch da.
+XREF: Amos 9.
+139:9 Neme ich flügel der Morgenröte / Vnd bliebe am eussersten Meer.
+139:10 So würde mich doch deine Hand da selbs füren / Vnd deine Rechte mich halten.
+139:11 Spreche ich / finsternis mügen mich decken / So mus die nach auch Liecht vmb mich sein.
+139:12 Denn auch Finsternis nicht finster ist bey dir / Vnd die nacht leuchtet wie der tag / Finsternis ist wie das Liecht.
+XREF: Jacob. 1.
+139:13 Denn du hast meine Nieren in deiner gewalt / Du warest vber mir in mutter Leibe.
+139:14 JCH dancke dir darüber / das ich wünderbarlich gemacht bin / Wünderbarlich sind deine Wercke / Vnd das erkennet meine Seele wol.
+139:15 Es war dir mein Gebein nicht verholen / da ich im verborgen gemacht ward / Da ich gebildet ward vnten in der Erden.
+NOTE: Das ist / Tieff in Mutterleibe Das ist / wie lange ich leben solt / wustestu ehe ich leben anfieng.
+139:16 Deine Augen sahen mich / da ich noch vnbereitet war / Vnd waren alle tage auff dein Buch geschrieben / die noch werden solten / vnd der selben keiner da war.
+139:17 Aber wie köstlich sind fur mir Gott deine gedancken? Wie ist jr so ein grosse Summa.
+139:18 Solt ich sie zelen / so würde jr mehr sein denn des Sands / Wenn ich auffwache / bin ich noch bey dir.
+139:19 AH Gott / das du tödtest die Gottlosen / Vnd die Blutgirigen von mir weichen müsten.
+139:20 Denn sie reden von dir lesterlich / Vnd deine Feinde erheben sich on vrsach.
+139:21 Jch hasse ja HERR die dich hassen / Vnd verdreusst mich auff sie / das sie sich wider dich setzen.
+139:22 Jch hasse sie in rechtem ernst / Darumb sind sie mir feind.
+139:23 ERforsche mich Gott / vnd erfare mein Hertz / Prüfe mich vnd erfare / wie ichs meine.
+139:24 Vnd sihe / ob ich auff bösem wege bin / Vnd leite mich auff ewigem wege.

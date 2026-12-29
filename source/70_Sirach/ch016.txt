@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 16
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 FRew dich nicht / das du viel vngeratener Kinder hast / Vnd poche nicht darauff / das du viel Kinder hast / wenn sie Gott nicht fürchten /
+16:2 Verlas dich nicht auff sie / vnd trawe nicht auff jr vermögen.
+16:3 Denn es ist besser ein from Kind / denn tausent Gottlosen /
+16:4 Vnd ist besser on Kinder sterben / denn gottlose Kinder haben.
+16:5 EJn fromer Man kan einer Stad auffhelffen / Aber wenn der Gottlosen gleich viel ist / wird sie doch durch sie verwüstet /
+16:6 Des hab ich mein tag viel gesehen / vnd noch viel mehr gehört.
+16:7 DAs Fewr verbrand den gantzen hauffen der Gottlosen / vnd der zorn gieng an / vber die vngleubigen.
+16:8 Er verschonet der alten Risen nicht / die mit jrer stercke zu boden giengen.
+16:9 Er schonet auch nicht dere / bey welchen Lot ein Frembdling war / Sondern verdampt sie vmb jres Hohmuts willen /
+16:10 vnd verderbet das gantze Land on alle barmhertzigkeit / die es mit sünden vbermacht hatten.
+16:11 Also hat er wol sechs hundert Tausent weggerafft / darumb das sie vngehorsam waren. Wie solt denn ein einiger Vngehorsamer vngestrafft bleiben?
+16:12 Denn er ist wol barmhertzig / Aber ist auch zornig. Er lesset sich versünen / Vnd strafft auch grewlich / So gros seine Barmhertzigkeit ist / So gros ist auch seine Straffe / Vnd richtet einen jglichen / wie ers verdienet.
+XREF: Gen. 19; Num. 14; Num. 26.
+16:13 DEr Gottlose wird mit seinem vnrechte nicht entgehen / Vnd des Fromen hoffnung wird nicht aussen bleiben.
+16:14 ALle Wolthat wird jre stet finden / Vnd einem jglichen wird widerfaren / wie ers verdienet hat.
+16:15 SPrich nicht / Der HERR sihet nach mir nicht / Wer fragt im Himel nach mir?
+16:16 Vnter so grossem Hauffen / dencket er an mich nicht / Was bin ich gegen so grosser Welt?
+16:17 DEnn sihe / der gantze Himel allenthalben / das Meer vnd Erden beben /
+16:18 Berg vnd Tal zittern / wenn er heimsucht / Solt er denn in dein Hertz nicht sehen?
+16:19 Aber was er thun wil / das sihet niemand / vnd das Wetter / so furhanden ist / merckt kein Mensch /
+16:20 Vnd er kan viel thun / des sich niemand versihet / Vnd wer kans aussagen / vnd ertragen / so er richtet?
+16:21 Aber solch drewen ist zu weit aus den augen /
+16:22 vnd wens ein roher Mensch höret / bleibet er doch bey seiner torheit / vnd bey seinem jrthum.
+16:23 MEin Kind gehorche mir / vnd lerne Weisheit / vnd mercke auff mein wort mit ernst /
+16:24 Jch wil dir eine gewisse Lere geben / vnd dich klerlich vnterrichten.
+16:25 GOtt hat von anfang seine Werck wol geordnet /
+16:26 vnd einem jglichen sein eigen werck gegeben.
+16:27 Vnd erhelt sie für vnd für in solcher Ordnung / das sie jr Ampt jmerdar ausrichten /
+16:28 vnd keins das ander hindere / sondern sind jmerdar seinem befelh gehorsam.
+16:29 Weiter hat er auch auff die Erden gesehen / vnd sie mit seinen Gütern erfüllet /
+16:30 Vnd machet das Erdreich vol Thiere / welche wider vnter die erden komen.
+XREF: Gen. 1; Gen. 2.

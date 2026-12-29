@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 111
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+111:1 Halelu ia. Jch dancke dem HERRN von gantzem hertzen / Jm Rat der fromen / vnd in der Gemeine.
+111:2 Gros sind die Werck des HERRN / Wer jr achtet / der hat eitel lust dran.
+111:3 Was er ordnet / das ist löblich vnd herrlich / Vnd seine Gerechtigkeit bleibet ewiglich.
+111:4 ER hat ein Gedechtnis gestifftet seiner Wunder / Der gnedige vnd barmhertzige HERR.
+111:5 Er gibt Speise denen so jn fürchten / Er gedencket ewiglich an seinen Bund.
+111:6 Er lesst verkündigen seine gewaltige Thatten seinem Volck / Das er jnen gebe das Erbe der Heiden.
+111:7 Die Werck seiner Hende sind warheit vnd recht / Alle seine Gebot sind rechtschaffen.
+111:8 Sie werden erhalten jmer vnd ewiglich / Vnd geschehen trewlich vnd redlich.
+111:9 ER sendet eine Erlösung seinem Volck / Er verheisset / das sein Bund ewiglich bleiben sol.
+111:10 Heilig vnd hehr ist sein Name / Die furcht des HERRN ist der Weisheit anfang. Das ist ein feine klugheit / wer darnach thut / Des lob bleibet ewiglich.
+XREF: Prouer. 1.; Prouer. 9.; Eccle. 1.

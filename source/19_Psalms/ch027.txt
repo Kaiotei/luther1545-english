@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 27
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 Ein Psalm Dauids. DER HERR ist mein Liecht vnd mein Heil / Fur wem solt ich mich fürchten? Der HERR ist meines lebens Krafft / Fur wem solt mir grawen?
+27:2 Darumb so die Bösen / meine Widersacher vnd Feinde / an mich wöllen mein fleisch zu fressen / Müssen sie anlauffen vnd fallen.
+27:3 WEnn sich schon ein Heer wider mich legt / so fürchtet sich dennoch mein Hertz nicht / Wenn sich Krieg wider mich erhebt / so verlasse ich mich auff Jn.
+27:4 EJns bitte ich vom HERRN / das hette ich gerne / Das ich im Hause des HERRN / bleiben möge mein leben lang / Zu schawen die schöne Gottesdienst des HERRN / vnd seinen Tempel zubesuchen.
+27:5 DEnn er deckt mich in seiner Hütten zur bösen zeit / Er verbirget mich heimlich in seinem Gezelt / Vnd erhöhet mich auff eim felsen.
+27:6 Vnd wird nu erhöhen mein Heubt / vber meine Feinde die vmb mich sind / So wil ich in seiner Hütten Lob opffern / Jch wil singen vnd lobsagen dem HERRN.
+27:7 HERR höre meine stim wenn ich ruffe / Sey mir gnedig vnd erhöre mich.
+27:8 MEin hertz helt dir fur dein Wort / Jr solt mein Andlitz süchen / Darumb suche ich auch HERR dein Andlitz.
+27:9 Verbirge dein Andlitz nicht fur mir / vnd verstosse nicht im zorn deinen Knecht / Denn du bist meine Hülffe. Las mich nicht / vnd thu nicht von mir die Hand ab / Gott mein Heil.
+27:10 Denn mein Vater vnd meine Mutter verlassen mich / Aber der HERR nimpt mich auff.
+27:11 HERR weise mir deinen Weg / vnd leite mich auff richtiger Ban / Vmb meiner Feinde willen.
+27:12 Gib mich nicht in den willen meiner Feinde / Denn es stehen falsche Zeugen wider mich / vnd thun mir vnrecht on schew.
+27:13 JCh gleub aber doch / das ich sehen werde / Das Gut des HERRN im Lande der Lebendigen.
+NOTE: Das ist / Den es wol gehet.
+27:14 HArre des HERRN / sey getrost vnd vnuerzagt / Vnd harre des HERRN.

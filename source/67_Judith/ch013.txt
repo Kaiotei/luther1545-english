@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 13
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 DA es nu seer spat ward / giengen seine Diener hin weg in jre Gezelt / vnd sie waren alle sampt truncken.
+13:2 Vnd Bagoa machet des Holofernes kamer zu / vnd gieng dauon / Vnd Judith war allein bey jm in der Kamer.
+13:3 Da nu Holofernes im bette lag / truncken war vnd schlieff /
+13:4 sprach Judith zu jrer Magd / sie solt draussen warten fur der Kamer.
+13:5 VND Judith trat fur das Bette / vnd betet heimlich mit threnen /
+13:6 vnd sprach / HERR Gott Jsrael / stercke mich / vnd hilff mir gnediglich / das werck volbringen / das ich mit gantzem vertrawen auff dich hab furgenomen / Das du deine stad Jerusalem erhöhest / wie du zugesagt hast.
+13:7 NAch solchem Gebet / trat sie zu der seulen oben am Bette / vnd langet das Schwert / das daran hieng /
+13:8 vnd zog es aus / vnd ergreiff jn beim Schopff / vnd sprach abermal /
+13:9 HERR Gott stercke mich in dieser stunde / Vnd sie hieb zweymal in den Hals mit aller macht / Darnach schneit sie jm den Kopff abe / vnd weltzet den Leib aus dem Bette / vnd nam die Decke mit sich.
+13:10 DArnach gieng sie heraus / vnd gab das heubt Holofernis jrer magd / vnd hies es in einen Sack stossen.
+13:11 Vnd sie giengen mit einander hin aus / nach jrer gewonheit / als wolten sie beten gehen / durch das Lager / vnd giengen vmbher durch das Tal / das sie heimlich ans thor der Stad kamen.
+13:12 VND Judith ruffet den Wechtern / Thut die thor auff / Denn Gott ist mit vns / der hat Jsrael sieg geben.
+13:13 Da nu die Wechter jre stimme höreten / fodderten sie balde die Eltesten der Stad.
+13:14 Die kamen alle zu jr / Denn sie hatten schon verzagt / das sie nicht würde wider komen.
+13:15 Vnd sie zündeten Fackeln an / vnd giengen vmb sie her /
+13:16 bis sie auff den Platz kam / Vnd sie hies sie still sein / vnd zuhören vnd sprach also.
+13:17 DAncket dem HERRN vnserm Gotte / der nicht verlesst die jenigen so auff jn trawen / vnd hat vns barmhertzigkeit erzeigt / durch mich / seine Magd / wie er dem hause Jsrael verheissen hat / vnd hat diese nacht den Feind seines Volcks / durch meine Hand vmbbracht.
+13:18 Vnd sie zoch das heubt Holofernis her aus / vnd zeigets jnen vnd sprach /
+13:19 Sehet / dis ist das heubt Holofernis des Feldheubtmans der Assyrer. Vnd sehet das ist die Decken / darunter er lag / da er truncken war / Da hat jn der HERR vnser Gott / durch Weibshand vmbbracht.
+13:20 So war der HERR lebt / hat er mich durch seinen Engel behüt / das ich nicht bin verunreiniget worden / so lange ich bin aussen gewesen / vnd hat mich on sunde wider her bracht / mit grossen freuden vnd Sieg.
+13:21 Darumb dancket jm alle / Denn er ist gütig / vnd hilfft jmerdar.
+13:22 VND sie dancketen alle dem HERRN / vnd sprachen zu jr / Gelobt sey der HERR / der durch dich vnser Feinde heute hat zu schanden gemacht.
+13:23 Vnd Osias der Fürst des volcks Jsrael / sprach zu jr / Gesegnet bistu Tochter / vom HERRN dem höhesten Gott / fur allen Weibern auff Erden.
+13:24 Vnd gelobt sey der HERR / der Himel vnd Erden geschaffen hat / der dir hat glück geben / den Heubtman vnserer Feinde zu tödten / Vnd hat deinen namen so herrlich gemacht / Das dich allzeit preisen werden / alle / die des HERRN werck achten / Darumb das du deines Lebens nicht geschonet hast / in der trübsal vnd not deines Volcks / Sondern hast es errettet fur dem HERRN vnserm Gott.
+13:25 Vnd alles volck sprach / Amen / Amen.
+13:26 DARnach foddert man den Achior / Zu dem sprach Judith / Der Gott Jsrael den du gepreiset hast / das er sich an seinen Feinden rechen kan / hat diese nacht der gottlosen Heubt vmbbracht / durch meine Hand.
+13:27 Vnd das du es sehest / so ist hie der kopff Holofernis / der den Gott Jsrael trötziglich gelestert hat / vnd dir den tod gedrewet / da er sprach /
+13:28 Wenn das volck Jsrael gefangen würde / so wolt er dich mit jnen erstechen lassen.
+13:29 Vnd da Achior des Holofernis kopff sahe / entsatzt er sich das er erstarret.
+13:30 Darnach da er wider zu sich selbs kam / fiel er zu jren füssen / vnd sprach /
+13:31 Gesegnet bistu von deinem Gott / in allen hütten Jacob / Denn der Gott Jsrael / wird an dir gepreiset werden / bey allen Völckern die deinen namen hören werden.

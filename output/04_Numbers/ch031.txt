@@ -1,0 +1,68 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 31
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 And the LORD spoke with Mose and said:
+31:2 Avenge the children of Jsrael on the Midianites, that afterward you be gathered to your people.
+NOTE: Jsrael is victorious against the Midianites, etc.
+31:3 Then Mose spoke with the people and said: Arm people among you for the army against the Midianites, that they avenge the LORD on the Midianites,
+31:4 from each tribe a thousand, that you send into the army from all the tribes of Jsrael.
+31:5 And they took from the thousands of Jsrael, a thousand of each tribe, twelve thousand armed for the army.
+31:6 And Mose sent them with Pinehas, the son of Eleasar the priest, into the army, and the holy garments, and the sounding-trumpets in his hand.
+XREF: Num. 25.
+31:7 And they led the army against the Midianites, as the LORD had commanded Mose, and slain all that was male.
+31:8 In addition they slew the kings of the Midianites together with their slain, namely Eui, Rekem, Zur, Hur, and Reba, the five kings of the Midianites. Bileam the son of Beor they also slew with the sword.
+NOTE: Kings of the Midianites, etc.
+NOTE: Bileam slain.
+31:9 And the children of Jsrael took captive the women of the Midianites and their children; all their livestock, all their property, and all their goods they plundered.
+31:10 And they burned with fire all their cities of their dwelling and all the castles.
+31:11 And they took all the plunder and all that was to be taken, both humans and livestock,
+31:12 and brought it to Mose and to Eleasar the priest and to the congregation of the children of Jsrael, namely the captives and the taken livestock and the plundered goods, into the camp on the plain of the Moabites, which lies at the Jordan opposite Jeriho.
+31:13 And Mose and Eleasar the priest and all the princes of the congregation went out to meet them outside the camp.
+31:14 And Mose became angry at the captains of the army, the captains who were over thousands and hundreds, who came from the army and battle,
+31:15 and said to them: Why have you let all the women live?
+31:16 See, have not these same, through Bileam's counsel, turned away the children of Jsrael to sin against the LORD over the Peor, and a plague befell the congregation of the LORD?
+31:17 So now slay all that is male among the children, and all the women who have known men and lain with them.
+31:18 But all the children who are female persons and have not known men nor lain with them, let them live for yourselves.
+31:19 And camp outside the camp seven days, all who have slain anyone or touched the slain, that you un-sin yourselves on the third and seventh day, together with those whom you have taken captive.
+31:20 And all garments and all vessels of hides, and all fur-work, and all wooden vessels you shall un-sin.
+XREF: Num. 25.
+31:21 And Eleasar the priest said to the war-people who had gone into battle: This is the law which the LORD has commanded Mose:
+31:22 gold, silver, ore, iron, tin, and lead,
+31:23 and all that endures fire, you shall let go through the fire and cleanse, that it be un-sinned with the sprinkling-water. But all that does not endure fire you shall let go through the water;
+31:24 and you shall wash your garments on the seventh day; so you become clean. After that you shall come into the camp.
+31:25 And the LORD spoke with Mose and said:
+31:26 Take the sum of the plunder of the captives, both of humans and livestock, you and Eleasar the priest and the chief fathers of the congregation.
+31:27 And give the half to those who have gone out into the army and have done the battle, and the other half to the congregation.
+31:28 And you shall heave to the LORD from the war-people who have gone into the army, one soul of each five hundred, both of humans, cattle, donkeys, and sheep.
+31:29 From their half you shall take it and give it to Eleasar the priest as a heave to the LORD.
+31:30 But from the half of the children of Jsrael you shall take one piece of goods of each fifty, both of humans, cattle, donkeys, and sheep, and of all livestock, and shall give it to the Levites who keep the watch of the dwelling of the LORD.
+31:31 And Mose and Eleasar the priest did as the LORD had commanded Mose.
+31:32 And there was of the remaining booty that the war-people had plundered: six times a hundred and seventy-five thousand sheep,
+NOTE: Booty.
+31:33 seventy-two thousand cattle,
+31:34 sixty-one thousand donkeys,
+31:35 and of the female persons who had not known men nor lain with them, thirty-two thousand souls.
+31:36 And the half that belonged to those who had gone into the army was in number three hundred times and thirty-seven thousand and five hundred sheep;
+31:37 of these the LORD received six hundred seventy-five sheep.
+31:38 Likewise thirty-six thousand cattle; of these the LORD received seventy-two.
+31:39 Likewise thirty thousand and five hundred donkeys; of these the LORD received sixty-one.
+31:40 Likewise human souls, sixteen thousand souls; of these the LORD received thirty-two.
+31:41 And Mose gave such heave of the LORD to Eleasar the priest, as the LORD had commanded him.
+31:42 But the other half, which Mose allotted to the children of Jsrael from the war-people,
+31:43 namely the half belonging to the congregation, was also three hundred times and thirty-seven thousand, five hundred sheep,
+31:44 thirty-six thousand cattle,
+31:45 thirty thousand and five hundred donkeys,
+31:46 and sixteen thousand human souls.
+31:47 And Mose took from this half of the children of Jsrael one piece of each fifty, both of the livestock and of the humans, and gave it to the Levites who kept the watch at the dwelling of the LORD, as the LORD had commanded Mose.
+31:48 And the captains over the thousands of the war-people, namely those who were over thousands and over hundreds, stepped near to Mose,
+31:49 and said to him: Your servants have taken the sum of the war-people who have been under our hands, and not one is missing.
+31:50 Therefore we bring gifts to the LORD, what each one has found of golden vessels, chains, arm-jewelry, rings, earrings, and clasps, that our souls be reconciled before the LORD.
+31:51 And Mose, together with Eleasar the priest, took from them the gold of every kind of vessel.
+31:52 And all the heave of gold that they heaved to the LORD was sixteen thousand and seven hundred and fifty shekels, from the captains over thousands and hundreds.
+31:53 For the war-people had plundered, each one for himself.
+31:54 And Mose with Eleasar the priest took the gold from the captains over thousands and hundreds, and brought it into the hut of the foundation, as a remembrance for the children of Jsrael before the LORD.

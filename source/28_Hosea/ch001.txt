@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Hosea (Hosea) 1
+# German short name: Hos
+# Folder: 28_Hosea
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJS ist das wort des Herrn / das geschehen ist zu Hosea / dem son Beheri / Zur zeit Vsia Jotham / Ahas vnd Hiskia der könige Juda / Vnd zur zeit Jerobeam / des sons Joas des königes Jsrael.
+1:2 VND da der HERR anfieng zu reden / durch Hosea / sprach er zu jm / Gehe hin / vnd nim ein Hurenweib vnd Hurenkinder / Denn das Land leufft vom HERRN der Hurerey nach.
+1:3 Vnd er gieng hin / vnd nam Gomer die tochter Diblaim / welche ward schwanger / vnd gebar jm einen Son.
+1:4 Vnd der HERR sprach zu jm / Heisse jn Jesreel / Denn es ist noch vmb eine kleine zeit / So wil ich die Blutschulden in Jesreel heimsuchen / vber das haus Jehu / vnd wils mit dem Königreich des hauses Jsrael ein ende machen.
+1:5 Zur selbigen zeit / wil ich den bogen Jsrael zubrechen / im tal Jesreel.
+1:6 VND sie ward abermal schwanger / vnd gebar eine Tochter. Vnd er sprach zu jm / heisse sie LoRyhamo / Denn ich wil mich nicht mehr vber das haus Jsrael erbarmen / Sondern ich wil sie wegwerffen.
+NOTE: On gnade / Denn er wolt sie nicht erretten vom Könige Assur.
+1:7 Doch wil ich mich erbarmen vber das haus Juda / vnd wil jnen helffen / durch den HERRN jren Gott / Jch wil jnen aber nicht helffen / durch Bogen / Schwert / Streit / Ross / oder Reuter.
+1:8 VND da sie hatte LoRyhamo entwehnet / ward sie wider schwanger / vnd gebar einen Son.
+1:9 Vnd er sprach / Heisse jn LoAmmi / Denn jr seid nicht mein Volck / So wil ich auch nicht der ewr sein.
+NOTE: Nicht mein volck / Denn er wolt das Jüdische volck endlich verlassen / vnd jr Königreich vnd Priesterthum auffheben. Als denn durchs Euangelium geschehen ist / Wie bald hernach folget.

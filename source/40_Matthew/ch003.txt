@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 3
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 ZV der zeit kam Johannes der Teuffer / vnd prediget in der wüsten des Jüdischen lands / vnd sprach /
+3:2 Thut busse / das Himelreich ist nahe herbey komen.
+3:3 Vnd er ist der / von dem der Prophet Jsaias gesagt hat / vnd gesprochen / Es ist eine stimme eines Predigers in der wüsten / Bereitet dem HERRN den weg / vnd machet richtig seine steige.
+NOTE: Dis solt den Jüden ein gewis zeichen sein / das Messias keme / wenn sie einen predigen höreten / nicht zu Jerusalem im Tempel noch Schulen / sondern in der Wüsten / der also predigte / Der HERR kompt / Wie denn Johannes gethan hat.
+3:4 Er aber Johannes hatte ein Kleid von Kameelharen / vnd einen leddern Gürtel vmb seine lenden / Seine speise aber war Hewschrecken vnd wild Honig.
+XREF: Luc. 9; Joh. 16; Jesa. 40; Mar. 1.
+3:5 DA gieng zu jm hinaus die stad Jerusalem / vnd das gantze Jüdische land / vnd alle Lender an dem Jordan /
+3:6 vnd liessen sich teuffen von jm im Jordan / vnd bekanten jre sünde.
+3:7 Als er nu viel Phariseer vnd Saduceer sahe zu seiner Tauffe komen / sprach er zu jnen / Jr Otter gezichte / Wer hat denn euch geweiset / das jr dem künfftigen Zorn entrinnen werdet?
+3:8 Sehet zu / thut rechtschaffene frucht der busse.
+3:9 Dencket nur nicht / das jr bey euch wolt sagen / Wir haben Abraham zum vater. Jch sage euch / Gott vermag dem Abraham aus diesen steinen Kinder zu erwecken.
+3:10 Es ist schon die Axt den Bewmen an die wurtzel gelegt / Darumb welcher Bawm nicht gute Frucht bringet / wird abgehawen / vnd ins fewr geworffen.
+XREF: Jnfr. 7; Luc. 3.
+3:11 JCh teuffe euch mit Wasser zur busse / Der aber nach mir kompt / ist stercker denn ich / Dem ich auch nicht gnugsam bin / seine Schuch zutragen / Der wird euch mit dem heiligen Geist vnd mit Fewr teuffen.
+3:12 Vnd er hat seine Worffschauffeln in der hand / Er wird seine Tenne fegen / vnd den Weitzen in seine Schewnen samlen / Aber die Sprew wird er verbrennen mit ewigem Fewr.
+XREF: Marc. 1; Luc. 3; Joha. 13.
+3:13 ZV der zeit kam Jhesus aus Galilea an den Jordan zu Johanne / das er sich von jm teuffen liesse.
+3:14 Aber Johannes wehret jm / vnd sprach / Jch bedarff wol / das ich von dir getaufft werde / vnd du komest zu mir?
+3:15 Jhesus aber antwort / vnd sprach zu jm / Las jtzt also sein / also gebürt es vns / alle Gerechtigkeit zu erfüllen. Da lies ers jm zu.
+NOTE: Alle gerechtigkeit wird erfüllet / wenn wir vns aller vnser gerechtigkeit vnd ehre verzeihen / Das Gott allein fur den gehalten werde / der gerecht sey / vnd gerecht mache die Gleubigen. Dis thut Johannes / so er sich seiner gerechtigkeit eussert / vnd wil von Christo / als ein Sünder / getaufft vnd gerechtfertiget werden. Dis thut auch Christus / so er sich seiner gerechtigkeit vnd ehre nicht annimpt / sondern lesset sich teuffen vnd tödten / als ein ander Sünder.
+XREF: Marc. 1; Luc. 3.
+3:16 VND da Jhesus getaufft war / steig er bald her auff aus dem Wasser / Vnd sihe / da thet sich der Himel auff vber jm / Vnd Johannes sahe den Geist Gottes / gleich als eine Taube her ab faren / vnd vber jn komen.
+3:17 Vnd sihe / eine stimme vom Himel her ab sprach / Dis ist mein Lieber Son / An welchem ich wolgefallen habe.
+NOTE: Johan. 1; Matt. 17; Luc. 3; Luc. 9; Luc. 2 1. Pet. 1.

@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 8
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 VND der HERR redet mit Mose / vnd sprach /
+8:2 Nim Aaron vnd seine Söne mit jm / sampt jren Kleidern / vnd das Salböle / vnd einen farren zum Sündopffer / zween widder vnd einen korb mit vngesewrtem Brot /
+8:3 vnd versamle die gantze Gemeine fur die thür der Hütten des Stiffts.
+8:4 Mose thet wie jm der HERR gebot / vnd versamlet die Gemeine fur die thür der Hütten des Stiffts /
+8:5 vnd sprach zu jnen / Das ists das der HERR geboten hat zu thun.
+XREF: Exod. 28.
+8:6 VND nam Aaron vnd seine Söne / vnd wussch sie mit wasser.
+NOTE: Aaron vnd seiner söne weihe.
+8:7 Vnd legt jm den Leinenrock an / vnd gürtet jn mit dem Gürtel / vnd zoch jm den Seidenrock an / vnd thet jm den Leibrock an / vnd gürtet jn vber den Leibrock her.
+8:8 Vnd thet jm das Schiltlin an / vnd in das Schiltlin Liecht vnd Recht.
+8:9 Vnd setzt jm den Hut auff sein Heubt / vnd setzt an den Hut oben an seiner stirn das gülden Blat der heiligen Kron / Wie der HERR Mose geboten hatte.
+XREF: Exo. 28.; Exo. 29.
+8:10 VND Mose nam das Salböle / vnd salbet die wonung / vnd alles was drinnen war / vnd weihet es /
+8:11 Vnd sprenget da mit sieben mal auff den Altar / vnd salbet den altar / mit alle seinem gerete / das Handfas mit seinem fus / das es geweihet würde.
+8:12 Vnd gos des Salböles auff Aarons heubt / vnd salbt jn das er geweihet würde.
+8:13 Vnd bracht erzu Aarons söne / vnd zoch jnen leinen Röcke an / vnd gürtet sie mit dem Gürtel / vnd band jnen Hauben auff / wie jm der HERR geboten hatte.
+XREF: Exo. 30.
+8:14 VND lies erzu füren einen Farren zum Sündopffer / vnd Aaron mit seinen Sönen / legten jre hende auff sein heubt /
+8:15 da schlachtet man es. Vnd Mose nam des bluts / vnd thets auff die hörner des Altars vmb her / mit seinem finger / vnd entsündiget den Altar / vnd gos das blut an des Altars boden / vnd weihet jn / das er jn versünet.
+8:16 Vnd nam alles fett am eingeweide / das netz vber der lebber / vnd die zwo nieren mit dem fett daran / vnd zündets an auff dem Altar.
+8:17 Aber den Farren mit seinem fell / fleisch vnd mist / verbrand er mit fewr ausser dem Lager / wie jm der HERR geboten hatte.
+XREF: Exo. 29.
+8:18 VND bracht er zu einen Widder zum Brandopffer / vnd Aaron mit seinen Sönen legten jre hende auff sein heubt /
+8:19 da schlacht man jn. Vnd Mose sprenget des bluts auff den Altar vmb her /
+8:20 zehieb den Widder in stücke / vnd zündet an das heubt / die stücke vnd den strumpff /
+8:21 vnd wussch die eingeweide vnd schenckel mit wasser / vnd zündet also den gantzen Widder an auff dem Altar / Das war ein Brandopffer zum süssen geruch / ein Fewr dem HERRN / wie jm der HERR geboten hatte.
+8:22 ER bracht auch erzu den andern Widder des Fülleopffers / Vnd Aaron mit seinen Sönen legten jre hende auff sein heubt /
+8:23 da schlachtet man jn. Vnd Mose nam seines bluts / vnd thets Aaron auff den knörbel seines rechten ohrs / vnd auff den daumen seiner rechten hand / vnd auff den grossen zehe seines rechten fusses.
+8:24 Vnd bracht erzu Aarons söne / vnd thet des bluts auff den knörbel jres rechten ohr / vnd auff den daumen jrer rechten hand / vnd auff den grossen zehe jres rechten fusses. Vnd sprenget das blut auff den Altar vmb her. Exo. 29.
+8:25 VND nam das fett vnd den schwantz / vnd alles fett am eingeweide / vnd das netz vber der lebber / die zwo nieren mit dem fett daran / vnd die rechte schulder.
+8:26 Da zu nam er von dem korb des vngesewrten Brots fur dem HERRN / einen vngesewrten Kuchen / vnd ein Kuchen geöltes brots / vnd ein Fladen / vnd legts auff das fette / vnd auff die rechten schulder /
+8:27 Vnd gab das alle sampt auff die hende Aaron vnd seiner Söne / vnd webds zur Webe fur dem HERRN.
+8:28 Vnd nams alles wider von jren henden / vnd zundets an auff dem Altar / oben auff dem Brandopffer / Denn es ist ein Fülleopffer zum süssen geruch / ein Fewr dem HERRN.
+8:29 Vnd Mose nam die brust vnd webd ein Webe fur dem HERRN / von dem widder des Fülleopffers / die ward Mose zu seinem teil / wie jm der HERR geboten hatte.
+8:30 VND Mose nam des Salböles / vnd des bluts auff dem Altar / vnd sprenget auff Aaron vnd seine kleider / auff seine Söne / vnd auff jre kleider / vnd weihet also Aaron vnd seine kleider / seine söne vnd jre kleider mit jm.
+8:31 Vnd sprach zu Aaron vnd seinen Sönen / Kochet das fleisch fur der thür der Hütten des Stiffts / vnd esset es daselbs. Dazu auch das brot im korbe des Füllopffers / wie mir geboten ist / vnd gesagt / das Aaron vnd seine Söne sollens essen.
+8:32 Was aber vberbleibt vom fleisch vnd brot / das solt jr mit fewr verbrennen.
+8:33 VND solt in sieben tagen nicht ausgehen / von der thür der Hütten des Stiffts / bis an den tag / da die tage ewrs Fülleopffers aus sind / Denn sieben tage sind ewr hende gefüllet /
+8:34 wie es an diesem tage geschehen ist / Der HERR hats geboten zu thun / auff das jr versünet seiet.
+8:35 Vnd solt fur der Hütten des Stiffts tag vnd nacht bleiben sieben tage lang / Vnd solt auff die hut des HERRN warten / das jr nicht sterbet / Denn also ist mirs geboten.
+8:36 Vnd Aaron mit seinen Sönen theten alles das der HERR geboten hatte durch Mose.

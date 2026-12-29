@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 9
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 VND Jhesus gieng fur vber / vnd sahe einen der Blind geborn war /
+9:2 Vnd seine Jünger frageten jn / vnd sprachen / Meister / wer hat gesundiget? Dieser / oder seine Eltern / das er ist blind geborn?
+9:3 Jhesus antwortet / Es hat weder dieser gesündiget / noch seine Eltern / sondern das die werck Gottes offenbar würden an jm.
+9:4 Jch mus wircken die werck / des / der mich gesand hat / so lange es tag ist / Es kompt die nacht / da niemands wircken kan.
+9:5 Dieweil ich bin in der Welt / bin ich das Liecht der Welt.
+9:6 Da er solches gesaget / spützet er auff die Erden / vnd machet einen Kot aus dem Speichel / vnd schmiret den kot auff des blinden Augen /
+9:7 vnd sprach zu jm / Gehe hin zu dem teich Siloha (das ist verdolmetscht / gesand) vnd wassche dich. Da gieng er hin / vnd wusch sich / vnd kam sehend.
+9:8 DJe Nachbarn vnd die jn zuuor gesehen hatten das ein Bettler war / sprachen / Jst dieser nicht / der da sass vnd bettelt?
+NOTE: Etliche Text haben hie also / Das er blind war.
+9:9 Etliche sprachen / er ists / Etliche aber / er ist jm ehnlich. Er selbs aber sprach / Jch bins.
+9:10 Da sprachen sie zu jm / Wie sind deine augen auffgethan?
+9:11 Er antwortet / vnd sprach / Der Mensch / der Jhesus heisset / machet einen Kot / vnd schmieret meine Augen / vnd sprach / Gehe hin zu dem teich Siloha / vnd wassche dich. Jch gieng hin / vnd wusch mich / vnd ward sehend.
+9:12 Da sprachen sie zu jm / Wo ist derselbige? Er sprach / Jch weis nicht.
+9:13 DA füreten sie jn zu den Phariseern / der weiland blind war
+9:14 (Es war aber Sabbath / da Jhesus den Kot machet / vnd seine augen öffenet)
+9:15 Da fragten sie jn abermal / auch die Phariseer / wie er were sehend worden? Er aber sprach zu jnen / Kot leget er mir auff die Augen / vnd ich wusch mich / vnd bin nu sehend.
+9:16 Da sprachen etliche der Phariseer / Der Mensch ist nicht von Gott / die weil er den Sabbath nicht helt. Die andern aber sprachen / Wie kan ein sündiger Mensch solche zeichen thun? Vnd es ward eine zwitracht vnter jnen.
+9:17 Sie sprachen wider zu dem Blinden / Was sagestu von jm / das er hat deine augen auffgethan? Er aber sprach / Er ist ein Prophet.
+9:18 DJe Jüden gleubten nicht von jm / das er Blind gewesen / vnd sehend worden were / Bis das sie rieffen den Eltern des / der sehend war worden /
+9:19 fragten sie vnd sprachen / Jst das ewer Son / welchen jr saget / er sey blind geboren? Wie ist er denn nu sehend?
+9:20 Seine Eltern antworten jnen / vnd sprachen / Wir wissen / das dieser vnser Son ist / vnd das er blind geborn ist /
+9:21 Wie er aber nu sehend ist / wissen wir nicht / Oder wer jm hat seine Augen auffgethan wissen wir auch nicht / Er ist alt gnug / fraget jn / lasset jn selbs fur sich reden.
+9:22 Solchs sagten seine Eltern / denn sie furchten sich fur den Jüden / Denn die Jüden hatten sich schon vereiniget / So jemand jn fur Christum bekennete / das derselbige in Bann gethan würde.
+9:23 Darumb sprachen seine Eltern / Er ist alt gnug / fraget jn.
+9:24 DA rieffen sie zum andern mal dem Menschen / der blind gewesen war / vnd sprachen zu jm / gib Gott die ehre / Wir wissen das dieser Mensch ein Sünder ist.
+9:25 Er antwortet / vnd sprach / Jst er ein Sünder / das weis ich nicht / Eines weis ich wol / das ich blind war / vnd bin nu sehend.
+9:26 Da sprachen sie wider zu jm / Wa thet er dir? Wie thet er deine Augen auff?
+9:27 Er antwortet jnen / Jch habs euch jtzt gesagt / habt jrs nicht gehöret? was wolt jrs abermal hören? Wolt jr auch seine Jünger werden?
+9:28 Da fluchten sie jm / vnd sprachen / Du bist sein Jünger / Wir aber sind Moses Jünger.
+9:29 Wir wissen / das Gott mit Mose geredt hat / Diesen aber wissen wir nicht von wannen er ist.
+9:30 DEr Mensch antwortet / vnd sprach zu jnen / Das ist ein wunderlich ding das jr nicht wisset / von wannen er sey / vnd er hat meine Augen auffgethan.
+9:31 Wir wissen aber / das Gott die Sünder nicht höret / Sondern so jemand Gott fürchtig ist / vnd thut seinen willen / den höret er.
+9:32 Von der Welt an ists nicht erhöret / das jemand einem geboren Blinden die augen auffgethan habe.
+9:33 Were dieser nicht von Gott / er kündte nichts thun.
+9:34 Sie antworten / vnd sprachen zu jm / Du bist gantz in sünden geboren / vnd lerest vns / Vnd stiessen jn hin aus.
+9:35 ES kam fur Jhesum / das sie jn ausgestossen hatten / Vnd da er jn fand / sprach er zu jm / Gleubstu an den Son Gottes?
+9:36 Er antwortet / vnd sprach / HErr welcher ists? auff das ich an jn gleube.
+9:37 Jhesus sprach zu jm / Du hast jn gesehen / vnd der mit dir redet / der ists.
+9:38 Er aber sprach / HErr / Jch gleube / Vnd betet jn an.
+9:39 VND Jhesus sprach / Jch bin zum Gerichte auff diese Welt komen / Auff das die da nicht sehen / sehend werden / Vnd die da sehen / blind werden.
+9:40 Vnd solches höreten etliche der Phariseer / die bey jm waren / vnd sprachen zu jm / Sind wir denn auch blind?
+9:41 Jhesus sprach zu jnen / Weret jr blind / so hettet jr keine sünde / Nu jr aber sprecht / Wir sind sehend / bleibet ewre Sünde.

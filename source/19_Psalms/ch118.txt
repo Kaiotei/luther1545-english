@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 118
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+118:1 DAncket dem HERRN / Denn er ist freundlich / Vnd seine Güte weret ewiglich.
+118:2 Es sage nu Jsrael / Seine güte weret ewiglich.
+118:3 Es sage nu das haus Aaron / Seine güte wehret ewiglich.
+118:4 Es sage nu die den HERRN fürchten / Seine güte wehret ewiglich.
+118:5 JN der angst rieff ich den HERRN an / Vnd der HERR erhöret mich vnd tröstet mich.
+118:6 Der HERR ist mit mir / Darumb fürchte ich mich nicht / Was können mir Menschen thun?
+XREF: Psal. 56.; Ebre. 13.
+118:7 Der HERR ist mit mir / mir zu helffen / Vnd ich wil meine lust sehen an meinen Feinden.
+118:8 ES ist gut auff den HERRN vertrawen / Vnd nicht sich verlassen auff Menschen.
+118:9 Es ist gut auff den HERRN vertrawen / Vnd nicht sich verlassen auff Fürsten.
+118:10 Alle Heiden vmbgeben mich / Aber im Namen des HERRN wil ich sie zuhawen.
+118:11 Sie vmbgeben mich allenthalben / Aber im Namen des HERRN wil ich sie zuhawen.
+118:12 Sie vmbgeben mich / wie Bienen / Sie dempffen / wie ein fewr in dornen / Aber im Namen des HERRN wil ich sie zuhawen.
+NOTE: Sie lauffen alle zu vnd leschen / als wolt alle Welt verderben von meiner Lere wegen / niemand wil der letzte sein.
+118:13 Man stösset mich / das ich fallen sol / Aber der HERR hilfft mir.
+118:14 Der HERR ist meine Macht / vnd mein Psalm / Vnd ist mein Heil.
+XREF: Exo. 15.
+118:15 Man singt mit freuden vom Sieg in den hütten der Gerechten / Die Rechte des HERRN behelt den Sieg.
+118:16 Die Rechte des HERRN ist erhöhet / Die Rechte des HERRN behelt den Sieg.
+118:17 JCh werde nicht sterben / sondern leben / Vnd des HErrn Werck verkündigen.
+118:18 Der HERR züchtiget mich wol / Aber er gibt mich dem Tode nicht.
+118:19 THut mir auff die thore der Gerechtigkeit / Das ich da hin ein gehe / vnd dem HErrn dancke.
+118:20 Das ist das thor des HERRN / Die Gerechten werden da hin ein gehen.
+118:21 Jch dancke dir / das du mich demütigest / Vnd hilffest mir.
+118:22 Der stein den die Bawleute verwerffen / Jst zum Eckstein worden.
+NOTE: Jesa. 28.; Matth. 21.; Act. 4.; Rom. 9.; 1. Pet. 2.
+118:23 Das ist vom HERRN geschehen / Vnd ist ein Wunder fur vnsern augen.
+118:24 Djs ist der tag / den der HERR macht / Lasst vns frewen vnd frölich drinnen sein.
+118:25 O HERR Hilff / O HERR las wol gelingen.
+XREF: Matth. 21.; Marc. 11.
+118:26 Gelobet sey der da kömpt im Namen des HERRN / Wir segenen euch / die jr vom Hause des HERRN seid.
+118:27 Der HERR ist Gott / der vns erleuchtet / Schmücket das Fest mit Meigen / bis an die hörner des Altars.
+118:28 DV bist mein Gott / vnd ich dancke dir / Mein Gott / Jch wil dich preisen.
+118:29 DAncket dem HERRN / Denn er ist freundlich / Vnd seine Güte wehret ewiglich.

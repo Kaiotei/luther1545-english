@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 96
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+96:1 Sing to the LORD a new song; sing to the LORD, all the world.
+XREF: 1. Par. 16.
+96:2 Sing to the LORD and praise his name; preach his salvation from one day to the next.
+96:3 Tell his honor among the heathen, his wonders among all peoples.
+96:4 For the LORD is great and highly to be praised, wondrous above all gods.
+96:5 For all the gods of the peoples are idols, but the LORD made the heavens.
+96:6 It stands glorious and splendid before him, and it goes mightily and praiseworthily in his sanctuary.
+96:7 You peoples, bring to the LORD, bring to the LORD honor and might.
+96:8 Bring to the LORD the honor due his name; bring gifts and come into his forecourts.
+96:9 Worship the LORD in holy adornment; let all the world fear him.
+96:10 Say among the heathen that the LORD is King, and has prepared his kingdom as wide as the world is, so that it shall remain, and judges the peoples rightly.
+96:11 Let heaven rejoice and earth be joyful; let the sea roar and what is in it.
+96:12 Let the field be joyful and all that is on it, and let all the trees in the forest boast
+96:13 before the LORD, for he comes, for he comes to judge the earth.
+96:14 He will judge the earth with righteousness, and the peoples with his truth.

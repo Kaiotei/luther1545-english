@@ -1,0 +1,58 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 40
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+40:1 JM fünff vnd zwenzigsten jar vnsers Gefengnis / im anfang des jars / am zehenden tag des mondes / das ist das vierzehend jar / nach dem die Stad geschlagen war. Eben am selbigen tage kam des HERRN Hand vber mich / vnd füret mich daselbst hin
+40:2 durch göttliche Gesichte / nemlich / ins land Jsrael. Vnd stellet mich auff einen seer hohen Berg / darauff wars / wie eine gebawete Stad vom mittag her werts.
+40:3 VND da er mich daselbs hin bracht hatte / Sihe / da war ein Man / des gestalt war wie Ertz / der hatte eine leinen Schnur vnd ein Mesruten in seiner hand / vnd stund vnter dem Thor.
+40:4 Vnd er sprach zu mir / Du Menschenkind / sihe vnd höre vleissig zu / vnd mercke eben drauff / was ich dir zeigen wil / Denn darumb bistu hergebracht / das ich dir solchs zeige / Auff das du solchs alles / was du hie sihest / verkündigest dem hause Jsrael.
+40:5 VND sihe / Es gieng eine Maur auswendig am Hause rings vmbher / vnd der Man hatte die Mesruten in der hand / die war sechs Ellen lang / ein jgliche elle war eine handbreit lenger denn ein gemeine elle / Vnd er mas das Gebew in die breite eine Ruten / vnd in die höhe auch eine ruten.
+40:6 VND er kam zum thor / das gegen Morgen lag / vnd gieng hin auff auff seinen stuffen / vnd mas die schwellen am thor / eine jgliche schwelle einer Ruten breit.
+40:7 Vnd die Gemach / so beider seits neben dem thor waren / mas er auch / nach der lenge eine rute / vnd nach der breite eine rute / Vnd der raum zwisschen den Gemachen / war fünff ellen weit / Vnd er mas auch die schwellen am thor neben der Halle von inwendig / eine rute.
+40:8 VND er mas die Halle am thor von inwendig eine Rute /
+40:9 Vnd mas die Halle am thor acht ellen / vnd seine Ercker zwo ellen / Vnd die Halle von inwendig des thors.
+40:10 Vnd der Gemach waren auff jglicher seiten drey / am thor gegen Morgen / ja eins so weit als das ander / Vnd stunden auff beider seiten Ercker / die waren gleich gros.
+40:11 DARnach mas er die weite der Thür im thor / nemlich / zehen ellen / vnd die lenge des thors dreizehen ellen.
+40:12 Vnd forne an den Gemachen / waren raum auff beiden seiten / ja einer ellen / Aber die Gemach waren ja sechs ellen / auff beiden seiten.
+40:13 DA zu mas er das Thor vom dach des Gemachs / bis zu des thors dach fünff vnd zwenzig ellen breit / vnd eine thür stund gegen der andern.
+40:14 ER machte auch Ercker / sechzig ellen / vnd vor jglichem Ercker einen Vorhof am thor rings herumb.
+40:15 Vnd bis an die Halle am innern thor / da man hin ein gehet / waren funffzig ellen.
+40:16 VND es waren enge Fensterlin an den Gemachen vnd Erckern hin einwerds / am thor rings vmbher / Also waren auch Fenster inwendig an den Hallen herumb / Vnd an den Erckern vmbher war Palmlaubwerck.
+40:17 VND er füret mich weiter zum eussern Vorhof / vnd sihe / da waren Kamern / vnd ein pflaster gemacht im Vorhofe herumb / vnd dreissig Kamern auff dem pflaster.
+40:18 Vnd es war das höher Pflaster an den Thoren / so lang die thore waren / am nidrigen Pflaster.
+40:19 VND er mas die breite des vntern thors fur dem innern Hofe auswendig hundert ellen / beide gegen Morgen vnd Mitternacht.
+40:20 ALso mas er auch das Thor / so gegen Mitternacht lag / am eussern Vorhof / nach der lenge vnd breite /
+40:21 Das hatte auch auff jeder seiten drey Gemach. Vnd hatte auch seine Ercker vnd Hallen / gleich so gros / wie am vorigen Thor / Funffzig ellen die lenge / vnd fünff vnd zwenzig ellen die breite.
+40:22 Vnd hatte auch seine Fenster vnd seine Hallen / vnd seine Palmlaubwerck / gleich wie das thor gegen Morgen / Vnd hatte sieben stuffen / da man hin auff gieng / vnd hatte seine Halle da vor.
+40:23 VND es war das Thor am innern Vorhof / gegen das thor so gegen der mitternacht vnd morgen stund / Vnd mas hundert ellen von einem thor zum andern.
+40:24 DARnach füret er mich gegen Mittag / Vnd sihe / da war auch ein thor gegen Mittag / vnd er mas seine Ercker vnd Hallen / gleich als die andern /
+40:25 Die hatten auch Fenster vnd Hallen vmbher / gleich wie jene fenster / funffzig ellen lang / vnd fünff vnd zwenzig ellen breit.
+40:26 Vnd waren auch sieben stuffen hinauff / vnd eine Halle da vor / vnd Palmlaubwerck an seinen Erckern / auff jglicher seiten.
+40:27 VND er mas auch das thor am innern Vorhofe / gegen Mittag / nemlich / hundert ellen von dem einen mittags thor zum andern.
+40:28 VND er füret mich weiter durchs mittags thor / in den innern Vorhof / Vnd mas das selb thor gegen mittag / gleich so gros wie die andern /
+40:29 mit seinen Gemachen / Erckern vnd Hallen / vnd mit Fenstern vnd Hallen dran / eben so gros wie jene vmbher / funffzig ellen lang / vnd fünff vnd zwenzig ellen breit.
+40:30 VND es gienge eine Halle herumb / fünff vnd zwenzig ellen lang / vnd fünff ellen breit /
+40:31 Dieselbige stund forne gegen dem eussern Vorhof / vnd hatte auch Palmlaubwerck an den Erckern / Es waren aber acht stuffen hin auff zu gehen.
+40:32 DARnach füret er mich zum innern Thor / gegen morgen / vnd mas das selbige / gleich so gros / wie die andern /
+40:33 mit seinen Gemachen / Erckern vnd Hallen / vnd jren Fenstern vnd Hallen vmbher / gleich so gros wie die andern. Funffzig ellen lang / vnd fünff vnd zwenzig ellen breit.
+40:34 Vnd hatte auch eine Halle gegen dem eussern Vorhof / vnd Palmlaubwerck an den Erckern / zu beiden seiten / vnd acht stuffen hin auff.
+40:35 DARnach füret er mich zum Thor gegen Mitternacht / das mas er gleich so gros / wie die andern /
+40:36 mit seinen Gemachen / Erckern vnd Hallen / vnd jren Fenstern vnd Hallen vmbher. Funffzig ellen lang / vnd fünff vnd zwenzig ellen breit.
+40:37 Vnd hatte auch eine Halle gegen dem eussern Vorhofe / vnd Palmlaubwerck an den Erckern zu beiden seiten / vnd acht stuffen hin auff.
+40:38 VND vnten an den Erckern an jedem thor / war eine Kamer mit einer thür darein man das Brandopffer thet.
+NOTE: Sind Gemach gewesen / die in den Euangelien Gazophilaria / Gottes kasten heissen / der selbigen waren viel / etliche fur die Priester / Leuiten / Senger / darein sie legten jr Gerete vnd Kleider. Etliche reiche Leute / jr Gelt / Korn / vnd anders / so zum Opffer oder sonst zu Gottesdienst behalten ward / wie fast bey vns die Sacristeyen.
+40:39 Aber in der Halle fur dem thor / stunden auff jglicher seiten zween Tissche / darauff man die Brandopffer Sündopffer vnd Schuldopffer schlachten solt /
+40:40 Vnd heraus werds zur seiten da man hin auff gehet zum thor / gegen Mitternacht / stunden auch zween tissche / vnd an der andern seiten vnter der Halle des thors / auch zween tissche.
+40:41 Also stunden auff jeder seiten vor dem thor / vier tissche / Das sind acht tissche zu hauff / darauff man schlachtet.
+40:42 VND die vier Tissche zum Brandopffer gemacht / waren ausgehawen Steinen / ja anderhalbe ellen lang vnd breit / vnd einer ellen hoch / Darauff man legete allerley Gerete / da mit man Brandopffer vnd ander Opffer schlachtet.
+40:43 Vnd es giengen Leisten herumb / hinein werds gebogen / einer Quehrhand hoch / Vnd auff die Tische solt man das Opfferfleisch legen.
+40:44 VND aussen fur dem innern Thor waren Kamern fur die Senger / im innern Vorhofe / Eine an der seiten neben dem thor zur Mitternacht / die sahe gegen Mittag / Die ander / zur seiten gegen Morgen / die sahe gegen Mitternacht.
+40:45 VND er sprach zu mir / Die Kamer gegen Mittag / gehöret den Priestern / die im Hause dienen sollen.
+40:46 Aber die Kamer gegen Mitternacht / gehöret den Priestern / so auff dem Altar dienen. Dis sind die kinder Zadok / welche allein vnter den kindern Leui fur den HERRN tretten sollen jm zu dienen.
+40:47 VND er mas den platz im Hause / nemlich / hundert ellen lang / vnd hundert ellen breit / ins geuierde / Vnd der Altar stund eben forne vor dem Tempel.
+40:48 VND er füret mich hinein zur Halle des Tempels / vnd mas die Halle / fünff ellen auff jeder seiten / vnd das Thor drey ellen weit auff jeder seiten.
+40:49 Aber die Halle war zwenzig ellen lang / vnd eilff ellen weit / vnd hatte stuffen / da man hin auff gieng / Vnd Pfeiler stunden vnten an den Erckern / auff jeder seiten einer.

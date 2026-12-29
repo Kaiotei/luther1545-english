@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 18
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 But he who lives forever, everything that he makes, that is perfect.
+18:2 The LORD is alone righteous. No one can speak out his works. Who can grasp his great wonders?
+18:3 Who can measure his great might?
+18:4 Who can recount his great mercy?
+18:5 One can neither hinder them nor increase them, and cannot grasp his great wonders.
+18:6 But a human, even if he has done his best, it is still scarcely begun. And when he thinks he has finished it, it still fails far.
+18:7 For what is the human? What is he fit for? What can he profit or harm?
+18:8 If he lives long, he lives a hundred years. Just like a little drop of water against the sea, and like a little grain against the sand at the sea, so small are his years against eternity.
+18:9 Therefore God has patience with them, and pours out his mercy over them.
+18:10 He sees and knows well how they all must be of death.
+18:11 Therefore he has mercy the more richly on them.
+18:12 A human's mercy goes alone over his neighbor, but God's mercy goes over all the world.
+18:13 He punishes and chastens. He teaches and cares, like a shepherd his flock.
+18:14 He has mercy on all who let themselves be drawn, and diligently hear God's word.
+18:15 My child, when you do someone good, do not make yourself useless. And when you give something, do not trouble him with hard words.
+18:16 The dew cools the heat. So a good word is better than the gift.
+18:17 Yes, a word is often more acceptable than a great gift, and a kindly human gives them both.
+18:18 But a fool throws it up at one uncourteously, and an unfriendly gift is vexing.
+18:19 Learn yourself first, before you teach others.
+18:20 Help yourself first, before you doctor others.
+18:21 Punish yourself first, before you judge others. So you will find grace when others are punished.
+18:22 Do not spare your repentance until you become sick, but amend yourself while you can still sin. Do not delay to become pious, and do not wait with the amending of your life until death.
+18:23 And if you will serve God, let it be earnest to you, so that you not tempt God.
+18:24 Think of the wrath that will come at the end, and of the vengeance when you must go from it.
+18:25 For when one is full, one shall still think that one can hunger again. And when one is rich, one shall think that one can become poor again.
+18:26 For it can well become otherwise before evening than it was in the morning, and all such happens soon before God.
+18:27 A wise human is careful in all this, and guards himself from sins, while he can still sin.
+18:28 Whoever is understanding takes such wisdom on, and whoever gets her praises her.
+18:29 Whoever has learned such teaching can hold himself wisely, and speak well of it for amending.
+18:30 Do not follow your evil desires, but break your will.
+18:31 For where you follow your evil desires, you will make yourself a mockery to your enemies.
+18:32 Do not be a guzzler, and do not accustom yourself to feasting,
+18:33 so that you not become a beggar, and when you no more have money in the purse, have to take at usury.

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 1
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Nach dem tod Mose des Knechts des HERRN / sprach der HERR zu Josua / dem son Nun / Moses diener.
+1:2 Mein knecht Mose ist gestorben / So mach dich nu auff / vnd zeuch vber diesen Jordan / du vnd dis gantz Volck / in das Land / das ich jnen / den kindern Jsrael / gegeben habe.
+1:3 Alle stet darauff ewr fussolen tretten werden / hab ich euch gegeben / wie ich Mose geredt habe.
+1:4 Von der wüsten an vnd diesem Libano / bis an das grosse wasser Phrath / Das gantze Land der Hethiter / bis an das grosse Meer gegen dem abend / sollen ewer Grentze sein.
+XREF: Deut. 11.
+1:5 ES sol dir niemand widerstehen dein lebenlang / Wie ich mit Mose gewesen bin / Also wil ich auch mit dir sein / Jch wil dich nicht verlassen noch von dir weichen.
+1:6 Sey getrost vnd vnuerzagt / denn du solt diesem Volck das Land austeilen / das ich jren Vetern geschworen habe / das ichs jnen geben wolt.
+1:7 Sey nur getrost vnd seer freidig / das du haltest vnd thust aller ding nach dem Gesetz / das dir Mose mein knecht geboten hat. Weiche nicht dauon weder zur rechten noch zur lincken / Auff das du weislich handeln mügest / in allem das du thun solt.
+1:8 Vnd las das Buch dieses Gesetzs nicht von deinem munde komen / sondern betracht es tag vnd nacht / Auff das du haltest vnd thust aller ding nach dem / das drinnen geschrieben stehet. Als denn wird dir gelingen / in allem das du thuest / vnd wirst weislich handeln können.
+NOTE: Wer nach Gottes wort sich richtet / der handelt weislich vnd glücklich. Wer nach seinem Kopff feret / der handelt vnweislich vnd vergeblich.
+1:9 Sihe / Jch hab dir geboten das du getrost vnd freidig seiest / Las dir nicht grawen vnd entsetze dich nicht / Denn der HERR dein Gott ist mit dir / in allem das du thun wirst.
+XREF: Ebre. 13.
+1:10 DA gebot Josua den Heubtleuten des volcks / vnd sprach /
+1:11 Gehet durch das Lager / vnd gebietet dem volck / vnd sprecht / Schaffet euch vorrat / Denn vber drey tage werdet jr vber diesen Jordan gehen / Das jr hin einkomet / vnd das Land einnemet / das euch der HERR ewer Gott / geben wird.
+1:12 VND zu den Rubenitern / Gadditern / vnd dem halben stam Manasse / sprach Josua /
+1:13 Gedencket an das wort das euch Mose der knecht des HERRN sagt / vnd sprach / Der HERR ewr Gott hat euch zu ruge bracht / vnd dis Land gegeben.
+1:14 Ewre weiber vnd kinder vnd vieh lasst im Land bleiben / das euch Mose gegeben hat disseid des Jordans / Jr aber solt fur ewrn Brüdern her ziehen gerüstet / was streitbar Menner sind / vnd jnen helffen.
+1:15 Bis das der HERR ewr Brüder auch zu ruge bringt / wie euch / das sie auch einnemen das Land / das jnen der HERR ewr Gott geben wird / Als denn solt jr widerumb keren in ewr Land / das euch Mose der knecht des HERRN eingegeben hat zu besitzen / disseid des Jordans gegen der Sonnen auffgang.
+XREF: Num. 32.
+1:16 VND sie antworten Josua / vnd sprachen / Alles was du vns geboten hast / das wollen wir thun / vnd wo du vns hin sendest / da wollen wir hin gehen.
+1:17 Wie wir Mose gehorsam sind gewesen / So wollen wir dir auch gehorsam sein / Allein das der HERR dein Gott nur mit dir sey / wie er mit Mose war.
+1:18 Wer deinem mund vngehorsam ist / vnd nicht gehorcht deinen worten in allem das du vns gebeutest / Der sol sterben / Sey nur getrost vnd vnuerzagt.

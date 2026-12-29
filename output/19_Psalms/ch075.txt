@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 75
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+75:1 A Psalm and song of Assaph, that he not perish, to sing before.
+75:2 We thank you, God, we thank you, and proclaim your wonders, that your name is so near.
+NOTE: Who helps and upholds us soon and confidently.
+75:3 For in its time I will judge rightly.
+75:4 The land trembles and all who dwell in it, but I hold its pillars fast. Sela.
+NOTE: The pious are terrified before God, but he yet strengthens them. The godless remain proud and so go under.
+75:5 I said to the boasters: Do not boast so; and to the godless: Do not brag of power.
+75:6 Do not brag so highly of your power; do not speak stiff-necked.
+NOTE: Hebrew: On the horns, which signify power.
+75:7 There is no need, neither from the rising nor from the going down, nor from the mountains in the wilderness.
+75:8 For God is judge, who brings this one low and exalts that one.
+75:9 For the LORD has a cup in his hand, and has poured it full of strong wine, and pours out of the same; but the godless must all drink and swill up the dregs.
+NOTE: That is, he measures out to each one his measure, that he suffer. But the bottom-dregs remain for the godless.
+75:10 But I will proclaim forever, and sing praise to the God of Jacob.
+75:11 And I will break all the power of the godless, that the power of the righteous may be exalted.

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 17
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 And his son Josaphat became king in his place, and became mighty against Jsrael.
+NOTE: Josaphat.
+17:2 And he laid war-folk in all the fortified cities of Juda, and set officers in the land of Juda and in the cities of Ephraim that his father Assa had won.
+17:3 And the LORD was with Josaphat; for he walked in the former ways of his father Dauid, and did not seek Baalim,
+17:4 but the God of his father. And he walked in his commandments, and not after the works of Jsrael.
+17:5 Therefore the LORD confirmed the kingdom to him. And all Juda gave Josaphat gifts, and he had riches and honor in multitude.
+17:6 And when his heart became bold in the ways of the LORD, he further put away the high places and groves out of Juda.
+XREF: 3. Reg. 22.
+17:7 In the third year of his kingdom he sent his princes, Benhail, Obadja, Sacharia, Nethaneel, and Michaja, that they should teach in the cities of Juda,
+17:8 and with them the Levites Semaja, Nethanja, Sebadja, Asael, Semiramoth, Jonathan, Adonia, Tobia, and TobAdonia, and with them the priests Elisama and Joram.
+17:9 And they taught in Juda, and had the law-book of the LORD with them, and went around in all the cities of Juda and taught the people.
+17:10 And the fear of the LORD came over all the kingdoms in the lands that lay around Juda, so that they did not fight against Josaphat.
+17:11 And the Philistines brought Josaphat gifts, a load of silver; and the Arabs brought him seven thousand seven hundred rams and seven thousand seven hundred he-goats.
+17:12 So Josaphat increased and became ever greater. And he built castles and grain cities in Juda,
+17:13 and had much store in the cities of Juda, and warlike men and mighty people at Jerusalem.
+NOTE: Not alone of grain, but also of gear, weapons, or armor.
+17:14 And this was the order among their fathers' house of those who were chiefs over the thousands in Juda: Adna a chief, and with him were three hundred thousand mighty people.
+17:15 Beside him was Johanan the chief, and with him were two hundred and eighty thousand.
+17:16 Beside him was Amasja the son of Sichri, the willing one of the LORD, and with him were two hundred thousand mighty people.
+17:17 Of the children of BenJamin was Eliada, a mighty man, and with him were two hundred thousand who were armed with bow and shield.
+17:18 Beside him was Josabad, and with him were a hundred and eighty thousand equipped for the army.
+17:19 These all waited on the king, apart from those whom the king had also laid in the fortified cities in all Juda.

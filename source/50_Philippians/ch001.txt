@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Philippians (Philipper) 1
+# German short name: Phil
+# Folder: 50_Philippians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 PAulus vnd Timotheus: Knechte Jhesu Christi. Allen Heiligen in Christo Jhesu zu Philippen / sampt den Bischouen vnd Dienern.
+NOTE: Timotheus.
+1:2 GNade sey mit euch vnd Friede / von Gott vnserm Vater / vnd dem HErrn Jhesu Christo.
+1:3 JCH dancke meinem Gott / so offt ich ewer gedencke
+1:4 (welchs ich alle zeit thue / in alle meinem Gebet fur euch alle / vnd thu das gebet mit freuden)
+1:5 vber ewer gemeinschafft am Euangelio / vom ersten tage an bisher /
+1:6 Vnd bin desselbigen in guter zuuersicht / das / der in euch angefangen hat das gute werck / der wirds auch volfüren bis an den tag Jhesu Christi /
+1:7 Wie es denn mir billich ist / das ich der massen von euch allen halte / darumb das ich euch in meinem hertzen habe / in diesem meinem Gefengnis / darin ich das Euangelium verantworte vnd bekrefftige / als die jr alle mit mir der gnade teilhafftig seid.
+1:8 DEnn Gott ist mein Zeuge / wie mich nach euch allen verlangt von hertzen grund in Jhesu Christo /
+1:9 Vnd daselbs vmb bete ich / das ewre Liebe je mehr vnd mehr reich werde / in allerley Erkenntnis vnd Erfarung /
+1:10 das jr prüfen müget / was das Beste sey / Auff das jr seid lauter vnd vnanstössig bis auff den tag Christi /
+1:11 erfüllet mit Früchten der gerechtigkeit / die durch Jhesum Christum geschehen (in euch) zu ehre vnd lobe Gottes.
+1:12 JCH lasse euch aber wissen / lieben Brüder / das wie es vmb mich stehet / das ist nur mehr zur forderung des Euangelij geraten /
+1:13 Also / das meine Band offenbar worden sind in Christo / in dem gantzen Richthause / vnd bey den andern allen /
+1:14 Vnd viel Brüder in dem HErrn / aus meinen Banden zuuersicht gewonnen / deste dürstiger worden sind / das wort zu reden on schew.
+1:15 Etliche zwar predigen Christum / auch vmb hass vnd hadders willen / Etliche aber aus guter meinung.
+1:16 Jene verkündigen Christum aus zanck vnd nicht lauter / Denn sie meinen / sie wollen ein trübsal zuwenden meinen banden /
+1:17 Diese aber aus liebe / Denn sie wissen / das ich zur verantwortung des Euangelij hie liege.
+1:18 WAs ist jm aber denn? das nur Christus verkündiget werde allerley weise / es geschehe zufalles / oder rechter weise / So frewe ich mich doch darinne / vnd wil mich auch frewen.
+1:19 Denn ich weis / das mir dasselbige gelinget zur seligkeit / durch ewer gebet / vnd durch handreichung des geistes Jhesu Christi /
+1:20 Wie ich endlich warte vnd hoffe / das ich in keinerley stück zu schanden werde / sondern das mit aller freidigkeit / gleich wie sonst alle zeit / also auch jtzt / Christus hoch gepreiset werde an meinem Leibe / es sey durch leben oder durch tod /
+1:21 Denn Christus ist mein Leben / vnd sterben ist mein Gewin.
+1:22 SJntemal aber im Fleisch leben / dienet mehr Frucht zuschaffen / So weis ich nicht / welchs ich erwelen sol.
+1:23 Denn es ligt mir beides hart an / Jch habe lust abzuscheiden / vnd bey Christo zu sein / welchs auch viel besser were /
+1:24 Aber es ist nötlicher im Fleisch bleiben / vmb ewren willen.
+1:25 Vnd in guter zuuersicht weis ich / das ich bleiben vnd bey euch allen sein werde / euch zur forderung vnd zur freude des glaubens /
+1:26 Auff das jr euch seer rhümen müget / in Christo Jhesu / an mir / durch meine zukunfft wider zu euch.
+1:27 WAndelt nur wirdiglich dem Euangelio Christi / auff das / ob ich kome vnd sehe euch / oder abwesend von euch höre / das jr stehet in einem Geist vnd einer Seele / vnd sampt vns kempffet fur den glauben des Euangelij.
+1:28 Vnd euch in keinem weg erschrecken lasset von den Widersachern / welchs ist ein anzeigen jnen der Verdamnis / Euch aber der seligkeit / vnd dasselbige von Gott.
+1:29 Denn euch ist gegeben / vmb Christus willen / zu thun / das jr nicht allein an jn gleubet / sondern auch vmb seinen willen leidet /
+1:30 Vnd habet den selbigen Kampff / welchen jr an mir gesehen habt / vnd nu von mir höret.

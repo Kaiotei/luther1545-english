@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 88
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+88:1 A Psalm-song of the children of Korah, to sing before, of the weakness of the miserable. An instruction of Heman the Esrahite.
+88:2 LORD God, my Savior, I cry day and night before you.
+88:3 Let my prayer come before you; incline your ears to my crying.
+88:4 For my soul is full of misery, and my life is near to hell.
+88:5 I am counted like those who go down to hell; I am a man who has no help.
+88:6 I lie forsaken among the dead, like the slain who lie in the grave, whom you remember no more, and they are cut off from your hand.
+88:7 You have laid me down in the pit, in the darkness and in the depth.
+88:8 Your fury presses me, and you press me with all your floods. Sela.
+88:9 You have put my friends far from me; you have made me an abomination to them; I lie captive and cannot get out.
+88:10 My form is pitiful for misery; LORD, I call on you daily; I spread out my hands to you.
+XREF: Psal. 6.
+88:11 Will you then do wonders among the dead? Or will the departed rise and thank you? Sela.
+88:12 Will one tell of your goodness in graves, and your faithfulness in destruction?
+88:13 May your wonders then be known in the darkness, or your righteousness in the land where one remembers nothing?
+88:14 But I cry to you, LORD, and my prayer comes early before you.
+88:15 Why, LORD, do you cast off my soul, and hide your face from me?
+88:16 I am miserable and faint, that I am so cast off; I suffer your terrors, so that I almost despair.
+88:17 Your fury goes over me; your terror presses me.
+88:18 They surround me daily like water, and encircle me together.
+88:19 You make my friends and neighbors and my kinsmen put themselves far from me, because of such misery.

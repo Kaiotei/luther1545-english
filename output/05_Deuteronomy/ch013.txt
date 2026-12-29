@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 13
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 When a prophet or dreamer will rise up among you and gives you a sign or wonder,
+13:2 and the sign or wonder comes of which he has told you, and he says, Let us follow other gods, whom you do not know, and serve them,
+NOTE: This prophet teaches against the old and confirmed teaching, and (as he says, other gods) will not let the first remain. Him one shall not believe even if he did signs. But in chapter 18 the prophet is condemned who puts forth not against the first, but new teaching; he shall do signs, or not be heard.
+13:3 then you shall not obey the words of such a prophet or dreamer; for the LORD your God is tempting you, that he learn whether you love him with your whole heart and with your whole soul.
+13:4 For you shall follow the LORD your God and fear him, and keep his commandments and obey his voice, and serve him and cling to him.
+13:5 But the prophet or the dreamer shall die, because he has taught you to fall away from the LORD your God (who has led you out of Egypt-land and redeemed you from the house of service), and has led you astray from the way in which the LORD your God has commanded you to walk, so that you put the evil one away from you.
+13:6 If your brother, your mother's son, or your son or your daughter, or the wife in your arms, or your friend who is to you as your heart, would persuade you secretly and say, Let us go and serve other gods, whom you do not know, nor your fathers,
+13:7 who are among the peoples round about you, whether they be near you or far, from one end of the earth to the other,
+13:8 then do not consent and do not obey him. Also your eye shall not spare him, and you shall not have pity on him nor hide him,
+NOTE: That means to love God above all.
+13:9 but you shall slay him. Your hand shall be the first over him, that he be killed, and after that the hand of the whole people.
+13:10 One shall stone him to death; for he has wanted to lead you astray from the LORD your God, who has led you out of Egypt-land, from the house of service,
+13:11 so that all Jsrael hear and be afraid, and no more undertake such evil among you.
+13:12 When you hear of any city that the LORD your God has given you to dwell in, that one says:
+13:13 Some children of Belial have gone out among you and have led astray the citizens of their city and said, Let us go and serve other gods, whom you do not know,
+13:14 then you shall diligently seek, search, and ask. And if the truth is found, that it is certainly so, that the abomination has happened among you,
+13:15 then you shall strike the citizens of that same city with the edge of the sword, and ban it with all that is in it, and its livestock, with the edge of the sword.
+13:16 And all its plunder you shall gather into the middle of the street, and burn with fire both the city and all its plunder together, to the LORD your God, that it lie in a heap forever and never be built again.
+13:17 And let nothing of the ban hang on your hand, so that the LORD be turned from the fury of his wrath, and give you mercy, and have pity on you, and multiply you, as he has sworn to your fathers,
+13:18 because you have obeyed the voice of the LORD your God, to keep all his commandments that I command you today, that you do what is right before the eyes of the LORD your God.

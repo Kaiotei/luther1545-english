@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 11
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VND der HERR sprach zu Mose / Jch wil noch eine Plage vber Pharao vnd Egypten komen lassen / Darnach wird er euch lassen von hinnen / vnd wird nicht allein alles lassen euch auch von hinnen treiben.
+11:2 So sage nu fur dem Volck / Das ein jglicher von seinem Nehesten / vnd eine jgliche von jrer Nehestin silbern vnd gülden Gefess fordere /
+11:3 Denn der HERR wird dem Volck gnade geben fur den Egyptern. Vnd Mose war seer ein grosser Mann in Egyptenland / fur den knechten Pharao / vnd fur dem volck.
+NOTE: Das sagt er darumb / das es wunder ist / wie er nicht getödtet ist von den Egyptern. Sie haben sich müssen eines ergern vnd Auffruhrs fürchten.
+XREF: Exo. 3.; Exo. 12.
+11:4 VND Mose sprach / So sagt der HERR / Jch wil zu Mitternacht ausgehen in Egyptenland /
+11:5 vnd alle Erstegeburt in Egyptenland sol sterben / von dem ersten son Pharao an / der auff seinem Stuel sitzt / bis an den ersten Son der magd / die hinder der Müle ist / vnd alle Erstegeburt vnter dem Vieh.
+11:6 Vnd wird em gros geschrey sein in gantz Egyptenland / des gleichen nie gewesen ist / noch werden wird.
+11:7 Aber bey allen kindern Jsrael sol nicht ein Hund mucken / beide vnter Menschen vnd Vieh / Auff das jr erfaret / wie der HERR Egypten vnd Jsrael scheide.
+11:8 Denn werden zu mir erab komen alle diese deine Knechte / vnd mir zu fussen fallen / vnd sagen / Zeuch aus du vnd alles Volck das vnter dir ist / Darnach wil ich ausziehen. Vnd er gieng von Pharao mit grimmigem zorn.
+11:9 DER HERR aber sprach zu Mose / Pharao höret euch nicht / auff das viel Wunder geschehen in Egyptenland.
+11:10 Vnd Mose vnd Aaron haben diese Wunder alle gethan fur Pharao / Aber der HERR verstockt jm sein hertz / das er die kinder Jsrael nicht lassen wolt aus seinem Lande.

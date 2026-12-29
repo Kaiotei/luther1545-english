@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 32
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+32:1 An instruction of Dauid. Well for him whose transgressions are forgiven, whose sin is covered.
+XREF: Rom. 4.
+32:2 Well for the human to whom the LORD does not reckon misdeed, in whose spirit there is no falsehood.
+32:3 For when I would keep it silent, my bones languished through my daily howling.
+NOTE: That is, when I would not confess that there was nothing but sin with me, my conscience had no rest until I had to confess it and trust alone in God's goodness.
+32:4 For your hand was heavy on me day and night, so that my sap dried up as it becomes dry in summer. Sela.
+32:5 Therefore I confess my sin to you, and do not conceal my misdeed. I said: I will confess my transgression to the LORD. Then you forgave me the misdeed of my sin. Sela.
+32:6 For this all the saints will ask you at the right time; therefore, when great water-floods come, they will not reach them.
+32:7 You are my shelter; you would guard me from anguish, so that, rescued, I could boast entirely joyfully. Sela.
+32:8 I will instruct you and show you the way that you shall walk; I will lead you with my eyes.
+32:9 Do not be like horse and mule, which have no understanding, into whose mouth one must put bridle and bit when they will not come to you.
+32:10 The godless has much plague; but whoever hopes in the LORD, goodness will surround him.
+32:11 Rejoice in the LORD and be joyful, you righteous, and boast, all you pious.

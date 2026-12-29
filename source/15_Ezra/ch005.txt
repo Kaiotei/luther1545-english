@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 5
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 ES weissagten aber die Propheten Haggai vnd Sacharja der son Jddo / zu den Jüden die in Juda vnd Jerusalem waren / im namen des Gottes Jsrael.
+NOTE: Haggai vnd Sacharja ermanen den Tempel zu bawen etc.
+5:2 Da machten sich auff Serubabel der son Sealthiel / vnd Jesua der son Jozadak / vnd fiengen an zu bawen das haus Gottes zu Jerusalem / vnd mit jnen die Propheten Gottes die sie sterckten.
+5:3 ZV der zeit kam zu jnen Thathnai der Landpfleger disseid des wassers / vnd StharBosnai / vnd jr Rat / vnd sprachen also zu jnen / Wer hat euch befolhen dis Haus zu bawen / vnd seine mauren zu machen?
+5:4 Da sagten wir jnen wie die Menner hiessen / die diesen Baw theten.
+5:5 Aber das auge jres Gottes kam auff die eltesten der Jüden / das jnen nicht gewehret ward / bis das man die sach an Darium gelangen liesse / vnd darüber eine Schrifft widerkeme.
+NOTE: Darius.
+5:6 DJs ist aber der inhalt des Brieues Thathnai des Landpflegers disseid des wassers / vnd StharBosnai / vnd jr Rat von Apharsach / die disseid des wassers waren / an den könig Darium /
+NOTE: Brieue Thathnai etc / an Darium etc.
+5:7 vnd die wort die sie zu jm sandten / lauten also. Dem könige Dario / allen frieden.
+5:8 Es sey kund dem Könige / das wir ins Jüdischeland komen sind / zu dem Hause des grossen Gottes / welchs man bawet mit allerley Steinen / vnd Balcken legt man in die wende / vnd das Werck gehet frissch von statten vnter jrer hand.
+5:9 Wir aber haben die Eltesten gefragt vnd zu jnen gesagt also / Wer hat euch befolhen dis Haus zu bawen / vnd seine mauren zu machen?
+5:10 Auch fragten wir / wie sie hiessen / auff das wir sie dir kund theten. Vnd haben die namen beschrieben der Menner die jre Obersten waren.
+5:11 SJE aber gaben vns solche wort zu antwort / vnd sprachen / Wir sind knechte des Gottes Himels vnd der Erden / vnd bawen das Haus / das vor hin vor vielen jaren gebawet war / das ein grosser könig Jsrael gebawet hat vnd auffgericht.
+5:12 Aber da vnsere Veter den Gott von Himel erzürneten / gab er sie in die hand NebucadNezar / des königes zu Babel des Chaldeers / der zubrach dis Haus / vnd füret das Volck weg gen Babel.
+5:13 ABer im ersten jar Cores des königes zu Babel / befalh der selbe könig Cores / dis haus Gottes zu bawen.
+5:14 Denn auch die gülden vnd silbern Gefesse im hause Gottes / die NebucadNezar aus dem Tempel zu Jerusalem nam / vnd bracht sie in den Tempel zu Babel / nam der könig Cores aus dem Tempel zu Babel / vnd gab sie Sesbazar mit namen / den er zum Landpfleger setzt /
+5:15 vnd sprach zu jm / Diese gefesse nim / zeuch hin vnd bringe sie in den Tempel zu Jerusalem / vnd las das haus Gottes bawen an seiner stet.
+5:16 Da kam derselbe Sesbazar / vnd leget den grund am hause Gottes zu Jerusalem / Sint der zeit bawet man / vnd ist noch nicht volendet.
+XREF: Sup. 1.
+5:17 GEfellet es nu dem Könige / so lasse er suchen in dem Schatzhause des Königes / das zu Babel ist / Obs von dem könige Cores befolhen sey / das haus Gottes zu Jerusalem zu bawen / Vnd sende zu vns des Königes meinung vber diesem.

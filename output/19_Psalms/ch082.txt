@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 82
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+82:1 A Psalm of Assaph. God stands in the congregation of God, and is judge among the gods.
+82:2 How long will you judge unjustly, and prefer the person of the godless? Sela.
+82:3 Get justice for the poor and the orphan, and help the miserable and needy to their right.
+82:4 Rescue the lowly and poor, and redeem him from the power of the godless.
+82:5 But they do not let themselves be told and do not regard it; they go on always in the dark; therefore all the foundations of the land must fall.
+82:6 I have indeed said: You are gods, and all together children of the Most High.
+XREF: Joh. 10.
+82:7 But you will die like humans, and go to ruin like a tyrant.
+82:8 God, rise up and judge the land, for you are the hereditary Lord over all heathen.

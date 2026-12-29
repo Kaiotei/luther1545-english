@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 11
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 ES lag aber einer kranck / mit namen Lazarus / von Bethania / in dem flecken Maria vnd jrer schwestern Martha.
+11:2 Maria aber war / die den HErrn gesalbet hatte mit salben / vnd seine Füsse getrücket mit jrem har / Derselbigen bruder Lazarus war kranck.
+11:3 Da sandten seine Schwestern zu jm / vnd liessen jm sagen / HErr / sihe / den du lieb hast / der ligt kranck.
+11:4 DA Jhesus das höret / sprach er / Die kranckheit ist nicht zum tode / sondern zur ehre Gottes / das der Son Gottes da durch geehret werde.
+11:5 Jhesus aber hatte Martham lieb / vnd jre Schwester vnd Lazarum.
+11:6 Als er nu höret / das er kranck war / bleib er zween tage an dem Ort / da er war.
+11:7 Darnach spricht er zu seinen Jüngern / Lasst vns wider in Judeam ziehen.
+11:8 Seine Jünger sprachen zu jm / Meister / Jenes mal wolten die Jüden dich steinigen / vnd du wilt wider da hin ziehen?
+11:9 Jhesus antwortet / Sind nicht des tages zwelff stunde? Wer des tages wandelt / der stössest sich nicht / denn er sihet das Liecht dieser welt.
+11:10 Wer aber des nachts wandelt / Der stösset sich / denn es ist kein Liecht in jm.
+11:11 SOlchs saget er / vnd darnach spricht er zu jnen / Lazarus vnser Freund schlefft / Aber ich gehe hin / das ich jn auffwecke.
+11:12 Da sprachen seine Jünger / HErr / schlefft er / so wirds besser mit jm.
+11:13 Jhesus aber saget von seinem tode / Sie meineten aber / er redet vom leiblichen schlaff.
+11:14 Da sagts jnen Jhesus frey heraus / Lazarus ist gestorben /
+11:15 vnd ich bin fro vmb ewren willen / das ich nicht da gewesen bin / auff das jr gleubet / Aber lasset vns zu jm ziehen.
+11:16 Da sprach Thomas / der genennet ist Zwilling / zu den Jüngern / Lasst vns mit ziehen / das wir mit jm sterben.
+11:17 DA kam Jhesus / vnd fand jn / das er schon vier tage im Grabe gelegen war.
+11:18 Bethania aber war nahe bey Jerusalem / bey funffzehen Feldweges.
+11:19 Vnd viel Jüden waren zu Martha vnd Maria komen / sie zutrösten vber jren Bruder.
+11:20 ALs Martha nu höret / das Jhesus kompt / gehet sie jm entgegen / Maria aber bleib da heime sitzen.
+11:21 Da sprach Martha zu Jhesu / HErr / werestu hie gewesen / mein Bruder were nicht gestorben.
+11:22 Aber ich weis auch noch / das was du bittest von Gott / das wird dir Gott geben.
+11:23 Jhesus spricht zu jr / Dein Bruder sol aufferstehen.
+11:24 Martha spricht zu jm / Jch weis wol / das er aufferstehen wird in der Aufferstehung am Jüngsten tage.
+11:25 Jhesus spricht zu jr / Jch bin die Aufferstehung vnd das Leben / wer an Mich gleubet / der wird leben / ob er gleich stürbe /
+11:26 Vnd wer da lebet vnd gleubet an mich / der wird nimer mehr sterben. Gleubestu das?
+11:27 Sie spricht zu jm / HErr / ja / Jch gleube / das du bist Christus der Son Gottes / der in die Welt komen ist.
+11:28 VND da sie das gesagt hatte / gieng sie hin / vnd rieff jrer schwester Maria heimlich / vnd sprach / Der Meister ist da / vnd ruffet dir.
+11:29 Die selbige / als sie das höret / stund sie eilend auff / vnd kam zu jm /
+11:30 Denn Jhesus war noch nicht in den Flecken komen / sondern war noch an dem ort / da jm Martha war entgegen komen.
+11:31 Die Jüden / die bey jr im Hause waren vnd trösteten sie / da sie sahen Mariam / das sie eilend auffstund vnd hin aus gieng / folgeten sie jr nach / vnd sprachen / Sie gehet hin zum Grabe / das sie daselbs weine.
+11:32 ALs nu Maria kam da Jhesus war / vnd sahe jn / fiel sie zu seinen füssen / vnd sprach zu jm / HErr / werestu hie gewesen / mein Bruder were nicht gestorben.
+11:33 Als Jhesus sie sahe weinen / vnd die Jüden auch weinen / die mit jr kamen / ergrimmet er im Geist / vnd betrübt sich selbs /
+11:34 vnd sprach / Wo habt jr jn hin gelegt? Sie sprachen zu jm / HErr / kom vnd sihe es.
+11:35 Vnd Jhesu giengen die augen vber.
+11:36 Da sprachen die Jüden / Sihe / wie hat er jn so lieb gehabt.
+11:37 Etliche aber vnter jnen sprachen / Kundte / der dem Blinden die augen auffgethan hat / nicht verschaffen / das auch dieser nicht stürbe?
+11:38 Jhesus aber ergrimmet abermal in jm selbs / vnd kam zum Grabe / Es war aber eine Klufft / vnd ein stein darauff gelegt.
+11:39 JHesus sprach / Hebt den stein abe. Spricht zu jm Martha / die schwester des Verstorben / HErr / er stinckt schon / denn er ist vier tage gelegen.
+11:40 Jhesus spricht zu jr / Hab ich dir nicht gesagt / So du gleuben würdest / du soltest die herrligkeit Gottes sehen.
+11:41 Da huben sie den stein ab / da der Verstorbene lag. Jhesus aber hub seine Augen empor / vnd sprach / Vater / ich dancke dir / das du mich erhöret hast.
+11:42 Doch ich weis / das du mich allezeit hörest / Sondern vmb des Volcks willen / das vmb her stehet / sage ichs / das sie gleuben / du habest mich gesand.
+11:43 DA er das gesagt hatte / rieff er mit lauter stimme / Lazare kom her aus.
+11:44 Vnd der Verstorbene kam her aus / gebunden mit Grabtücher an füssen vnd henden / vnd sein angesicht verhüllet mit einem Schweistuch. Jhesus spricht zu jnen / Löset jn auff / vnd lasset jn gehen.
+11:45 Viel nu der Jüden / die zu Maria komen waren / vnd sahen was Jhesus thet / gleubten an jn.
+11:46 Etliche aber von jnen giengen hin zu den Phariseern / vnd sagten jnen / was Jhesus gethan hatte.
+11:47 DA versamleten die Hohenpriester vnd die Phariseer einen Rat / vnd sprachen / Was thun wir? Dieser Mensch thut viel Zeichen.
+11:48 Lassen wir jn also / so werden sie alle an jn gleuben / So komen denn die Römer / vnd nemen vns Land vnd Leute.
+11:49 Einer aber vnter jnen / Caiphas / der desselben jars Hoherpriester war / sprach zu jnen / Jr wisset nichts /
+11:50 bedencket auch nichts. Es ist vns besser / ein Mensch sterbe fur das Volck / denn das das gantze Volck verderbe.
+11:51 Solchs aber redet er nicht von sich selbs / sondern dieweil er desselbigen jars Hoherpriester war / weissaget er / Denn Jhesus solte sterben fur das Volck /
+11:52 vnd nicht fur das volck alleine / Sondern / das er die kinder Gottes / die zustrewet waren / zusamen brechte.
+11:53 Von dem tage an ratschlugen sie / wie sie jn tödten.
+11:54 JHEsus aber wandelte nicht mehr frey vnter den Jüden / sondern gieng von dannen / in eine Gegend / nahe bey der wüsten / in eine Stad / genant Ephrem vnd hatte sein wesen daselbs mit seinen Jüngern.
+11:55 Es war aber nahe die Ostern der Jüden / Vnd es giengen viel hinauff gen Jerusalem / aus der Gegend / vor den Ostern / das sie sich reinigeten.
+11:56 Da stunden sie vnd fragten nach Jhesu / vnd redten mit einander im Tempel / Was düncket euch / das er nicht kompt auff das Fest?
+11:57 Es hatten aber die Hohenpriester vnd Phariseer lassen ein Gebot ausgehen / So jemand wüste / wo er were / das ers anzeiget / das sie jn griffen.

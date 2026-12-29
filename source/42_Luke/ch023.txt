@@ -1,0 +1,71 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 23
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 VND der gantze Hauffe stund auff / vnd füreten jn fur Pilatum.
+23:2 Vnd fiengen an jn zu verklagen / vnd sprachen / Diesen finden wir / das er das Volck abwendet / vnd verbeut den Schos dem Keiser zu geben / Vnd spricht / Er sey Christus ein König.
+23:3 Pilatus aber fraget jn / vnd sprach / Bistu der Jüden König? Er antwortet jm vnd sprach / Du sagests.
+23:4 Pilatus sprach zu den Hohenpriestern vnd zum Volck / Jch finde kein Vrsach an diesem Menschen.
+23:5 Sie aber hielten an / vnd sprachen / Er hat das Volck erreget / damit / das er geleret hat hin vnd her im gantzen Jüdischenlande / vnd hat in Galilea angefangen / bis hie her.
+XREF: Mat. 27; Mar. 15; Joh. 19.
+23:6 DA aber Pilatus Galilean höret / fraget er / Ob er aus Galilea were?
+23:7 Vnd als er vernam / das er vnter Herodes öberkeit gehöret / vbersandte er jn zu Herodes / welcher in denselbigen tagen auch zu Jerusalem war.
+23:8 Da aber Herodes Jhesum sahe / ward er seer fro / Denn er hette jn langest gerne gesehen / Denn er hatte viel von jm gehöret / vnd hoffet er würde ein Zeichen von jm sehen.
+23:9 Vnd er fraget jn mancherley. Er antwortet jm aber nichts.
+23:10 Die Hohenpriester aber vnd Schrifftgelerten stunden vnd verklageten jn hart.
+23:11 Aber Herodes mit seinem Hofegesinde verachtet vnd verspottet jn / leget jm ein weis Kleid an / vnd sandte jn wider zu Pilato.
+23:12 Auff den tag wurden Pilatus vnd Herodes freunde mit einander / Denn zuuor waren sie einander feind.
+23:13 PJlatus aber rieff die Hohenpriester / vnd die Obersten vnd das Volck zusamen /
+23:14 vnd sprach zu jnen / Jr habt diesen Menschen zu mir bracht / als der das Volck abwende / Vnd sihe / Jch hab jn fur euch verhöret / vnd finde an dem Menschen der Sache keine / der jr jn beschüldiget /
+23:15 Herodes auch nicht / Denn ich habe euch zu jm gesand / vnd sihe / man hat nichts auff jn bracht / das des todes werd sey.
+23:16 Darumb wil ich jn züchtigen vnd los lassen /
+23:17 Denn er musste jnen einen nach gewonheit des Festes los geben.
+23:18 Da schrey der gantze Hauffe / vnd sprach / Hinweg mit diesem / vnd gib vns Barrabam los /
+23:19 welcher war vmb einer Auffrhur / die in der Stad geschach / vnd vmb eines Mords willen ins Gefengnis geworffen.
+23:20 DA rieff Pilatus abermal zu jnen / vnd wolte Jhesum los lassen.
+23:21 Sie rieffen aber vnd sprachen / Creutzige / creutzige jn.
+23:22 Er aber sprach zum dritten mal zu jnen / was hat denn dieser vbels gethan? Jch finde keine vrsach des todes an jm / Darumb wil ich jn züchtigen vnd los lassen.
+23:23 Aber sie lagen jm an mit grossem geschrey / vnd fodderten / das er gecreutziget würde / Vnd jr vnd der Hohepriester geschrey nam vberhand.
+23:24 Pilatus aber vrteilet / das jr Bitte geschehe /
+23:25 Vnd lies den los / der vmbs Auffrhurs vnd Mords willen war ins gefengnis geworffen / vmb welchen sie baten / Aber Jhesum vbergab er jrem willen.
+XREF: Mat. 27; Mar. 15; Joh. 19.
+23:26 VND als sie jn hin fureten / ergrieffen sie einen / Simon von Kyrenen / der kam vom felde / vnd legten das Creutz auff jn / das ers Jhesu nachtrüge.
+23:27 ES folget jm aber nach ein grosser hauffe Volcks vnd Weiber / die klageten vnd beweineten jn.
+23:28 Jhesus aber wandte sich vmb zu jnen / vnd sprach / Jr töchter von Jerusalem / weinet nicht vber mich / Sondern weinet vber euch selbs / vnd vber ewre Kinder.
+23:29 Denn sihe / Es wird die zeit komen / in welcher man sagen wird / Selig sind die Vnfruchtbarn / vnd die Leibe die nicht geborn haben / vnd die Brüste die nicht geseuget haben.
+23:30 Denn werden sie anfahen zu sagen zu den Bergen / Fallet vber vns / vnd zu den Hügeln / decket vns.
+23:31 Denn so man das thut am grünen Holtz / was wil am Dürren werden?
+XREF: Osee. 10.
+23:32 ES worden aber auch hin gefurt zween ander Vbeltheter / das sie mit jm abgethan würden.
+23:33 Vnd als sie kamen an die stete / die da heisst Scheddelstet / creutzigeten sie jn daselbs / Vnd die Vbeltheter mit jm / einen zur Rechten / vnd einen zur Lincken.
+NOTE: V. Leiden Christi am Creutz.
+23:34 Jhesus aber sprach / Vater vergib jnen / Denn sie wissen nicht was sie thun. Vnd sie teileten seine Kleider / vnd wurffen das Los drumb.
+23:35 Vnd das Volck stund / vnd sahe zu / Vnd die Obersten sampt jnen / spotteten sein vnd sprachen / Er hat andern geholffen / er helffe jm selber / ist er Christ / der ausserwelete Gottes.
+23:36 Es verspotteten jn auch die Kriegsknechte / tratten zu jm / vnd brachten jm Essig /
+23:37 vnd sprachen / Bistu der Jüden könig / so hilff dir selber.
+23:38 Es war auch oben vber jm geschrieben die Vberschrifft / mit Griechischen / vnd Latinischen / vnd Ebreischen buchstaben / Dis ist der Jüden König.
+XREF: Mat. 27; Mar. 15; Joh. 18.
+23:39 ABer der Vbeltheter einer / die da gehenckt waren / lesterte jn vnd sprach / Bistu Christus / so hilff dir selbs / vnd vns.
+23:40 Da antwortet der ander / straffet jn vnd sprach / Vnd du fürchtest dich auch nicht fur Gott? der du doch in gleicher verdamnis bist.
+23:41 Vnd zwar wir sind billich drinnen / denn wir empfahen was vnser Thaten werd sind / Dieser aber hat nichts vngeschicktes gehandelt.
+23:42 Vnd sprach zu Jhesu / HErr gedencke an mich / wenn du in dein Reich komest.
+23:43 Vnd Jhesus sprach zu jm / Warlich ich sage dir / Heute wirstu mit mir im Paradis sein.
+23:44 VND es war vmb die sechste stunde / Vnd es ward ein Finsternis vber das gantze Land / bis an die neunde stund.
+23:45 Vnd die Sonne verlor jren schein / Vnd der Vorhang des Tempels zureis mitten entzwey.
+23:46 Vnd Jhesus rieff laut / vnd sprach / Vater / Jch befelh meinen Geist in deine Hende. Vnd als er das gesaget / verschied er.
+XREF: Mat. 27; Mar. 15; Psal. 31.
+23:47 DA aber der Heubtman sahe / was da geschach / Preisete er Gott vnd sprach / Fur war / Dieser ist ein fromer Mensch gewesen.
+23:48 Vnd alles Volck das da bey war / vnd zusahe / da sie sahen / was da geschach / schlugen sich an jre Brust / vnd wandten widerumb.
+23:49 Es stunden aber alle seine Verwandten von fernen vnd die Weiber / die jm aus Galilea waren nachgefolget / vnd sahen das alles.
+23:50 Vnd sihe / ein man mit namen joseph / ein ratherr / der war ein guter fromer Man /
+23:51 der hatte nicht bewilliget in jren Rat vnd Handel / der war von Arimathia der stad der Jüden / der auch auff das reich Gottes wartet.
+23:52 Der gieng zu Pilato vnd bat vmb den leib Jhesu /
+23:53 Vnd nam jn ab / wickelt jn in Linwad / vnd leget jn in ein gehawen Grab / darinnen niemand je gelegen war.
+23:54 Vnd es war der Rüstag / vnd der Sabbath brach an.
+23:55 Es folgeten aber die Weiber nach / die mit jm komen waren aus Galilea / vnd beschaweten das Grab / vnd wie sein Leib gelegt ward.
+23:56 Sie kereten aber vmb / vnd bereiteten Specerey vnd Salben / vnd den Sabbath vber waren sie stille nach dem Gesetz.
+XREF: Mat. 27; Mar. 15; Joh. 19.

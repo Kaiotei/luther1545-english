@@ -1,0 +1,11 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 131
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+131:1 A song of Dauid in the higher choir. LORD, my heart is not haughty, and my eyes are not proud, and I do not walk in great things that are too high for me.
+131:2 If I did not settle and still my soul, then my soul was weaned, as one is weaned from his mother.
+131:3 Let Jsrael hope in the LORD from now on to eternity.

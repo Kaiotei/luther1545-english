@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 64
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+64:1 Ein Psalm Dauids / vor zu singen.
+64:2 HOre Gott meine stim in meiner klage / Behüte mein Leben fur dem grausamen Feinde.
+64:3 Verbirge mich fur der samlung der Bösen / Fur dem hauffen der Vbeltheter.
+64:4 Welche jre Zungen scherffen wie ein schwert / Die mit jren gifftigen worten zielen / wie mit Pfeilen.
+64:5 Das sie heimlich schiessen den Fromen / Plötzlich schiessen sie auff jn on alle schew.
+64:6 Sie sind küne mit jren bösen anschlegen / vnd sagen / wie sie stricke legen wöllen / Vnd sprechen / Wer kan sie sehen?
+NOTE: Gott sihet sie selbs nicht.
+64:7 Sie ertichten Schalckheit vnd haltens heimlich / Sind verschlagen vnd haben geschwinde Rencke.
+64:8 ABer Gott wird sie plötzlich schiessen / Das jnen wehe thun wird.
+NOTE: Das sie es fülen werden.
+64:9 Jr eigen Zungen wird sie fellen / Das jr spotten wird wer sie sihet.
+64:10 Vnd alle Menschen die es sehen / werden sagen / Das hat Gott gethan / vnd mercken / das sein werck sey.
+64:11 DJE Gerechten werden sich des HERRN frewen / vnd auff jn trawen / Vnd alle fromen Hertzen werden sich des rhümen.

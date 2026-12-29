@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 94
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+94:1 HERR Gott des die Rache ist / Gott / des die Rache ist / erscheine.
+NOTE: Brich erfür / Las dich sehen.
+94:2 Erhebe dich du Richter der Welt / Vergilt den Hoffertigen was sie verdienen.
+94:3 HERR / wie lange sollen die Gottlosen / Wie lange sollen die Gottlosen pralen?
+NOTE: Einher fahren mit worten / als ein Herr oder Tyran / den man früchten müsse / was er sagt oder wil.
+94:4 Vnd so trötzlich reden / Vnd alle Vbeltheter sich so rhümen?
+94:5 HERR / Sie zuschlagen dein Volck / Vnd plagen dein Erbe.
+94:6 Widwen vnd Frembdlinge erwürgen sie / Vnd tödten die Waisen.
+94:7 Vnd sagen / Der HERR sihets nicht / Vnd der Gott Jacob achtets nicht.
+94:8 MErckt doch jr Narren vnter dem Volck? Vnd jr Thoren / wenn wolt jr klug werden?
+94:9 Der das Ohre gepflantzt hat / solt der nicht hören? Der das Auge gemacht hat / solt der nicht sehen?
+94:10 Der die Heiden züchtiget / solt der nicht straffen? Der die Menschen leret was sie wissen?
+94:11 ABer der HERR weis die gedancken der Menschen / Das sie eitel sind.
+94:12 WOl dem den du HErr züchtigest / Vnd lerest jn durch dein Gesetze.
+XREF: 1. Cor. 3.
+94:13 Das er Gedult habe / wens vbel gehet / Bis dem Gottlosen die Grube bereitet werde.
+94:14 DEnn der HERR wird sein Volck nicht verstossen / Noch sein Erbe verlassen.
+94:15 DEnn Recht mus doch recht bleiben / Vnd dem werden alle frome Hertzen zufallen.
+94:16 Wer stehet bey mir / wider die Boshafftigen? Wer tritt zu mir / wider die Vbelthetter?
+94:17 WO der HERR mir nicht hülffe / So lege meine Seele schier in der Stille.
+NOTE: Das ist / in der Helle da es stille ist vnd alles aus.
+94:18 Jch sprach / Mein fus hat gestrauchelt / Aber deine Gnade HERR hielt mich.
+94:19 Jch hatte viel Bekümmernisse in meinem hertzen / Aber deine Tröstung ergetzeten meine Seele.
+94:20 DV wirst ja nimer eins mit dem schedlichen Stuel / Der das Gesetz vbel deutet.
+NOTE: Das ist / Da man schedliche dinge vnd verderben der Seelen leret.
+94:21 Sie rüsten sich wider die Seele des Gerechten / Vnd verdamnen vnschuldig Blut.
+94:22 ABer der HERR ist mein Schutz / Mein Gott ist der Hort meiner zuuersicht.
+94:23 Vnd er wird jnen jr vnrecht vergelten / Vnd wird sie vmb jre Bosheit vertilgen / Der HERR vnser Gott wird sie vertilgen.

@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 15
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 But all kinds of toll-collectors and sinners drew near to him, that they might hear him.
+15:2 And the Pharisees and Scripture-learned murmured, and said, This one receives the sinners, and eats with them.
+15:3 But he told them this parable, and said,
+15:4 Which human is among you who has a hundred sheep, and if he loses one of them, who does not leave the ninety-nine in the wilderness, and go after the lost one, until he finds it?
+15:5 And when he has found it, he lays it on his shoulders with joy.
+15:6 And when he comes home, he calls his friends and neighbors, and says to them, Rejoice with me, for I have found my sheep that was lost.
+15:7 I say to you, so there will also be joy in heaven over one sinner who does repentance, before ninety-nine righteous who do not need the repentance.
+15:8 Or which woman is it, who has ten groschen, if she loses one of them, who does not light a light, and sweep the house, and seek with diligence, until she finds it?
+15:9 And when she has found it, she calls her women-friends and women-neighbors, and says, Rejoice with me, for I have found my groschen that I had lost.
+15:10 So also, I say to you, there will be joy before the angels of God over one sinner who does repentance.
+15:11 And he said, A human had two sons.
+15:12 And the youngest among them said to the father, Father, give me the part of the goods that belongs to me. And he divided the good to them.
+15:13 And not long after, the youngest son gathered everything together, and traveled far over the land, and there he brought his goods to ruin with reveling.
+15:14 When he had now consumed all that was his, a great dearth came through that whole land, and he began to be in want.
+15:15 And he went, and hung himself onto a citizen of that same land, who sent him onto his field to keep the sows.
+15:16 And he desired to fill his belly with the draff that the sows ate, and no one gave it to him.
+15:17 Then he struck into himself, and said, How many day-laborers my father has, who have bread in fullness, and I perish in hunger.
+15:18 I will get myself up and go to my father, and say to him, Father, I have sinned into heaven and before you,
+15:19 and am henceforth no longer worthy that I be called your son. Make me as one of your day-laborers.
+15:20 And he got himself up, and came to his father. But when he was still far from there, his father saw him, and pitied him, ran and fell about his neck, and kissed him.
+15:21 But the son said to him, Father, I have sinned into heaven and before you. I am henceforth no longer worthy that I be called your son.
+15:22 But the father said to his servants, Bring the best garment forth, and put it on him, and give him a finger-ring on his hand, and shoes on his feet,
+15:23 and bring a fattened calf here, and slaughter it. Let us eat and be joyful,
+15:24 for this my son was dead, and has become alive again. He was lost, and has been found. And they began to be joyful.
+15:25 But the eldest son was on the field. And when he came near to the house, he heard the singing and the round-dance,
+15:26 and called one of the servants to himself, and asked what that was.
+15:27 But he told him, Your brother has come, and your father has slaughtered a fattened calf, that he has him healthy again.
+15:28 Then he became angry, and would not go in. Then his father went out, and asked him.
+15:29 But he answered and said to the father, See, so many years I serve you, and have never yet transgressed your command, and you have never given me a he-goat, that I might be joyful with my friends.
+15:30 But now this your son has come, who has swallowed his goods with whores, and you have slaughtered a fattened calf for him.
+15:31 But he said to him, My son, you are always with me, and all that is mine, that is yours.
+15:32 But you should be joyful and of good courage. For this your brother was dead, and has become alive again. He was lost, and is found again.

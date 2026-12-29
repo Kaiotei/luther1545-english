@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 7
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 Must not the human always be in strife on earth, and are not his days like those of a day-laborer?
+7:2 As a servant longs for the shade, and a day-laborer that his work may be over,
+7:3 so I have indeed labored whole months in vain, and many miserable nights have become mine.
+NOTE: That is, I have sought rest and an end of labor, but that is in vain; there still remains always unrest.
+7:4 When I lay down, I said: When will I get up? And after that I reckoned when it would become evening; for I was entirely a horror to everyone until it became dark.
+7:5 My flesh is all about wormy and filthy; my skin is shriveled and come to nothing.
+7:6 My days have flown away more lightly than a weaver's shuttle, and have passed away so that there was no holding them back.
+7:7 Remember that my life is a wind, and my eyes do not come back to see the good.
+7:8 And no living eye will see me any more. Your eyes look at me; over that I pass away.
+7:9 A cloud passes away and goes off; so whoever goes down into hell does not come back up again,
+7:10 and does not come back into his house, and his place knows him no more.
+7:11 Therefore I also will not restrain my mouth; I will speak of the anguish of my heart, and will speak out of the grief of my soul.
+7:12 Am I then a sea or a whale, that you guard me so?
+7:13 When I thought: My bed shall comfort me, my couch shall ease it for me; when I speak with myself,
+7:14 then you terrify me with dreams and make me shudder,
+7:15 so that my soul wishes to be hanged, and my bones wish for death.
+7:16 I no longer desire to live. Leave off from me, for my days have been in vain.
+7:17 What is a human, that you count him great and trouble yourself with him?
+7:18 You visit him daily, and test him every hour.
+7:19 Why do you not turn from me, and do not let off until I swallow my spittle?
+7:20 If I have sinned, what shall I do to you, O you keeper of humans? Why do you make me so that I strike against you and am a burden to myself?
+7:21 And why do you not forgive me my misdeed and take away my sin? For now I will lay myself in the earth, and when one seeks me tomorrow, I will not be there.

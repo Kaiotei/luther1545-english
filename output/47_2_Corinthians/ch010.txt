@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 10
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 But I, Paulus, admonish you through the gentleness and mildness of Christi, I who when present among you am lowly, but in absence am bold toward you.
+10:2 But I beg that it not be needful for me, when present, to act boldly and to use the daring that is ascribed to me against some who reckon us as if we walked in fleshly manner.
+10:3 For although we walk in the flesh, yet we do not fight in fleshly manner.
+10:4 For the weapons of our knighthood are not fleshly, but mighty before God, to destroy the fortifications,
+10:5 with which we destroy the schemes, and every height that lifts itself against the knowledge of God, and take captive all reason under the obedience of Christi,
+10:6 And are ready to avenge all disobedience, when your obedience is fulfilled.
+10:7 Do you judge according to the appearance? If anyone relies on this, that he belongs to Christum, let him also think this again within himself, that, just as he belongs to Christum, so we also belong to Christum.
+10:8 And even if I boasted somewhat further of our power, which the Lord has given us to better you and not to ruin you, I would not come to shame.
+10:9 (But this I say) that you do not let yourselves think as if I had wanted to frighten you with letters.
+10:10 For the letters (they say) are heavy and strong, but the presence of the body is weak, and the speech contemptible.
+10:11 Whoever is such a one, let him think this: as we are with words in the letters in absence, so we dare well to be also with the deed when present.
+XREF: Jnf. 13.
+10:12 For we do not dare to reckon or count ourselves among those who praise themselves. But since they measure themselves by themselves, and hold alone of themselves, they understand nothing.
+10:13 But we do not boast beyond the mark, but only according to the mark of the rule with which God has measured out to us the mark, to reach even as far as you.
+10:14 For we do not go too far, as if we had not reached as far as you. For we have indeed come even to you with the Gospel of Christi,
+NOTE: We would not boast too far if we had not come as far as you, as those do, and boast of another's labor, which is ours.
+10:15 and do not boast beyond the mark in another's labor. And we have hope, when now your faith has grown in you, that we, according to our rule, will come further,
+10:16 and also preach the Gospel to those who dwell beyond you, and not boast in that which is prepared with another's rule.
+10:17 But whoever boasts, let him boast of the LORD.
+10:18 For one is not fit because he praises himself, but because the LORD praises him.

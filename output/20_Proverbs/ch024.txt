@@ -1,0 +1,54 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 24
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 Do not follow evil people, and do not wish to be with them.
+NOTE: That is, do not let your poor, hard life vex you, so that you would follow the evil in their good life.
+24:2 For their heart strives after harm, and their lips counsel misfortune.
+24:3 Through wisdom a house is built, and through understanding it is maintained.
+24:4 Through orderly housekeeping the chambers become full of all costly, lovely riches.
+NOTE: When things are kept in order in the house, that achieves more than great labor; as when one gives where, when, and to whom one should, etc. Thus force is not strong, but counsel is mighty.
+24:5 A wise man is strong, and a reasonable man is mighty in strength.
+24:6 For one must wage war with counsel, and where there are many counselors, there is victory.
+24:7 Wisdom is too high for the fool; he dare not open his mouth in the gate.
+24:8 Whoever does harm to himself is rightly called an arch-villain.
+NOTE: Some are so malicious that they gladly do harm to themselves, so that their neighbor must suffer still greater harm; like the one who let one of his own eyes be put out, so that two eyes would be put out of the other.
+24:9 The fool's trickery is sin, and the mocker is an abomination before the people.
+24:10 He is not strong who is not firm in distress.
+NOTE: Many are bold when things stand well, and he does not fear ten when he is alone.
+24:11 Rescue those whom one wants to kill, and do not withdraw yourself from those whom one wants to slaughter.
+NOTE: As the Christians were slain in former times and still always are, and people laugh about it besides; or say: We do not understand it; I must let my lord's command go forward and be obedient.
+24:12 If you say: See, we do not understand it; do you not think that he who directs the hearts notices it? And he who pays heed to the souls knows it? And he repays a man according to his work.
+24:13 Eat honey, my son, for it is good, and honeycomb is sweet in your throat.
+NOTE: That is, use the goods that God gives you, and do not spare them to your own disadvantage.
+24:14 So learn wisdom for your soul. When you find it, it will go well afterward, and your hope will not be in vain.
+24:15 Do not lie in wait like a godless man against the house of the righteous; do not destroy his rest.
+NOTE: Like those who snatch the houses and goods of the poor to themselves, or otherwise bite them out with tricks.
+24:16 For a righteous man falls seven times and stands up again, but the godless sink into misfortune.
+NOTE: God always helps the righteous up again, however often he is ruined and driven out.
+24:17 Do not rejoice at the fall of your enemy, and let your heart not be glad over his misfortune;
+24:18 the LORD might see it and be displeased with it, and turn his wrath away from him.
+24:19 Do not be angered over the evil, and do not be zealous over the godless.
+24:20 For the evil man has nothing to hope for, and the lamp of the godless will go out.
+24:21 My child, fear the LORD and the king, and do not mix yourself among the seditious.
+24:22 For their misfortune will arise suddenly, and who knows when the misfortune of both comes?
+24:23 This also comes from the wise: To regard persons in judgment is not good.
+24:24 Whoever says to the godless, You are pious, the people curse him, and the folk hate him.
+24:25 But those who rebuke are well pleasing, and a rich blessing comes upon them.
+24:26 A right answer is like a lovely kiss.
+24:27 Carry out your business outside, and work your field; afterward build your house.
+24:28 Do not be a witness against your neighbor without cause, and do not deceive with your mouth.
+XREF: Sup. 14.
+24:29 Do not say: As one does to me, so I will do again, and repay each one his work.
+XREF: Sup. 20.
+24:30 I went by the field of the sluggard, and by the vineyard of the fool.
+24:31 And see, there were nothing but nettles on it, and it stood full of thistles, and the wall had fallen in.
+24:32 When I saw that, I took it to heart, and looked, and learned from it.
+24:33 You want to sleep a little and slumber a little, and fold the hands together a little, that you may rest.
+NOTE: So the sluggards put off their affairs: Tomorrow, tomorrow, etc. Oh, it will still come out well, etc. Likewise: It is quickly done, etc.
+XREF: Sup. 6.
+24:34 But your poverty will come to you like a wanderer, and your want like an armed man.

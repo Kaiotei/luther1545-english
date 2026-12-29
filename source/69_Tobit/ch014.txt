@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 14
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 NAch diesem Geschicht / als Tobias war wider sehend worden / lebet er noch zwey vnd vierzig jar / vnd sahe seine Kindskind.
+14:2 Vnd als er nu hundert vnd zwey jar alt war / ward er ehrlich begraben zu Nineue.
+14:3 Denn da er sechs vnd funffzig jar alt war / ward er blind / vnd im sechzigsten jar ward er wider sehend.
+14:4 Vnd hat die vbrige zeit seines Lebens / frölich zugebracht / vnd nam zu in Gottes furcht / vnd starb in gutem frieden.
+14:5 VOr seinem Tod aber / foddert er Tobiam seinen son zu sich / vnd sieben junge Knaben / seines Sons kinder / vnd sprach zu jnen /
+14:6 Nineue wird bald zu bodem gehen / Denn das wort des HERRN wird nicht feilen / Aber in Meden wirds als denn noch ein zeitlang Friede sein.
+14:7 Vnd vnsere Brüder / welche aus dem lande Jsrael zerstrewet sind / werden wider komen. Vnd vnser Land / das jtzt wüste ist / wird wider allenthalben bewonet werden. Vnd das Gottes haus / das da verbrennet ist / sol wider gebawet werden / vnd werden wider hin komen / alle die Gott fürchten.
+14:8 Vnd auch die Heiden werden jre Götzen verlassen / vnd werden gen Jerusalem komen / vnd da wonen /
+14:9 Vnd alle Heiden vnd Könige werden sich in jr frewen / vnd anbeten den Gott Jsrael.
+14:10 SO höret nu meine Söne ewern Vater / Dienet dem HERRN in der warheit / vnd halt euch zu jm rechtschafften.
+14:11 Thut was er geboten hat / vnd leret solchs ewre Kinder / Das sie auch Almosen geben / das sie Gott allzeit fürchten / vnd trawen von gantzem hertzen.
+14:12 Vnd liebe Kinder höret mich / vnd bleibet nicht hie zu Nineue / Sondern wenn jr ewer Mutter auch begraben habt / neben mich in meinem Grabe / Als denn macht euch auff / das jr von hinnen ziehet /
+14:13 Denn ich sehe / das die Sünde Nineue wirds mit jr ein ende machen.
+14:14 VND als bald nach seiner Mutter tod / zoch Tobias von Nineue / mit seinem Weib / Kindern vnd Kindskindern / vnd zoch in Meden zu seinem Schweher / vnd seines Weibes Freunden /
+14:15 vnd fand sie frisch vnd gesund in einem guten rüglichen Alter / Vnd er pflegt jr. Vnd als sie sturben / drücket er jnen auch jr Augen zu / Vnd kriegt also das gantze Erbe vnd güter Raguelis. Vnd lebet bis in das fünffte Geschlecht / vnd sahe seine Kinder vnd Kindskinder.
+14:16 Vnd als er neun vnd neunzig jar alt war / welche er in Gottes furcht frölich zugebracht hatte / begruben jn seine Freunde.
+14:17 Vnd alle sein Geschlecht / bleib in heiligem wandel vnd leben / Also / das sie angenem waren / fur Gott vnd den Leuten / vnd allen die im Lande woneten. - Ende des Buchs Tobie.

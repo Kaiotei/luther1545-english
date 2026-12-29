@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 114
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+114:1 DA Jsrael aus Egypten zoch / Das haus Jacob aus dem frembden Volck.
+XREF: Exo. 13.
+114:2 Da ward Juda sein Heiligthum / Jsrael seine Herrschafft.
+114:3 Das Meer sahe vnd flohe / Der Jordan wand sich zu rück.
+114:4 Die Berge hüpffeten wie die Lemmer / Die Hügel wie die jungen Schafe.
+114:5 Was war dir du Meer / das du flohest? Vnd du Jordan / das du zu rück wandtest?
+114:6 Jr Berge / das jr hüpffetet wie die lemmer / Jr Hügel / wie die jungen schafe.
+114:7 Fur dem HERRN bebete die Erde / Fur dem Gott Jacob.
+114:8 Der den Fels wandelt in Wassersee / Vnd die Steine in wasserbrunnen.

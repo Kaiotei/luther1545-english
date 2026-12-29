@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — 2 Thessalonians (2 Thessalonicher) 3
+# German short name: 2Thes
+# Folder: 53_2_Thessalonians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 WEJter / lieben Brüder / betet fur vns / das das wort des HErrn lauffe / vnd gepreiset werde / wie bey euch /
+3:2 Vnd das wir erlöset werden von den vnartigen vnd argen Menschen. Denn der glaube ist nicht jedermans ding /
+NOTE: Das sind die wilden / störrigen / wünderlichen / Ketzerischen köpffe.
+3:3 Aber der HErr ist trew / der wird euch stercken vnd bewaren fur dem argen.
+3:4 Wir versehen vns aber zu euch in dem HErrn / das jr thut vnd thun werdet / was wir euch gebieten.
+3:5 Der HErr aber richte ewre hertzen zu der liebe Gottes / vnd zu der gedult Christi.
+3:6 WJr gebieten euch aber / lieben brüder / in dem Namen vnsers HErrn Jhesu Christi / das jr euch entziehet von allem Bruder / der da vnördig wandelt / vnd nicht nach der satzung / die er von vns empfangen hat.
+3:7 Denn jr wisset / wie jr vns solt nachfolgen / Denn wir sind nicht vnordig vnter euch gewesen /
+3:8 haben auch nicht vmb sonst das Brot genomen von jemand / Sondern mit erbeit vnd mühe tag vnd nacht haben wir gewircket / das wir nicht jemand vnter euch beschwerlich weren.
+3:9 Nicht darumb / das wir des nicht macht haben / Sondern das wir vns selbs zum Furbilde euch geben / vns nachzufolgen.
+3:10 Vnd da wir bey euch waren / geboten wir euch solchs / Das / so jemand nicht wil erbeiten / der sol auch nicht essen.
+XREF: 1. Thes. 3 Act. 20.
+3:11 DEnn wir hören / das etliche vnter euch wandeln vnördig / vnd erbeiten nichts / sondern treiben Furwitz.
+3:12 Solchen aber gebieten wir vnd ermanen sie / durch vnsern HErrn Jhesum Christ / das sie mit stillem wesen erbeiten / vnd jr eigen Brot essen.
+3:13 Jr aber / lieben Brüder / werdet nicht verdrossen guts zu thun.
+3:14 SO aber jemand nicht gehorsam ist vnserm wort / den zeichent an durch einen Brieff / vnd habt nichts mit jm zuschaffen / Auff das er schamrot werde /
+3:15 Doch haltet jn nicht als einen Feind / sondern vermanet jn als einen Bruder.
+3:16 ER aber / der HErr des Friedes / gebe euch friede allenthalben vnd auff allerley weise. Der HErr sey mit euch allen.
+3:17 Der grus mit meiner hand Pauli / Das ist das zeichen in allen Brieuen / Also schreibe ich.
+3:18 Die Gnade vnsers HErrn Jhesu Christi sey mit euch allen / Amen. - Geschrieben von Athene.

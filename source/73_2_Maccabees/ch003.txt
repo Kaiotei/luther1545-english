@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — 2 Maccabees (2 Makkabäer) 3
+# German short name: 2Makk
+# Folder: 73_2_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 ALS man nu wider in gutem Frieden zu Jerusalem wonete / vnd das Gesetze fein im schwang gieng / weil der Hohepriester Onias so from war / vnd so vleissig darüber hielt /
+3:2 Wurden auch die Könige beweget / die Stad zu ehren / vnd schickten herrliche Geschencke in den Tempel /
+3:3 Also das Seleucus der könig in Asia / aus seinen Emptern verordnen lies / allen Kosten / so man zum Opffer bedurfft.
+3:4 NV war dazumal ein Vogt des Tempels / der hies Simon / ein Benjamiter / der war dem Hohenpriester feind / das er jm seins mutwillens in der Stad nicht gestatten wolt.
+3:5 Weil jm aber Onias zu mechtig war / zog er zu Appollonio / des Thrasei son / dem Heubtman in Nidersyria vnd Phenice /
+3:6 vnd sagt jm / Wie der Gotteskasten zu Jerusalem / vber die massen reich von Gelt were / vnd seer viel vberig / das man nicht bedürfft zum Opffer / vnd der König möcht es wol zu sich nemen.
+3:7 Da nu Appollonius zum Könige kam / sagt er jm an / was jm Simon vom gelde angezeigt hatte. Da verordnet der König Heliodorum seinen Kemerer / vnd gab jm befelh / er solt dasselb Geld bringen.
+3:8 Der macht sich bald auff / vnd wendet fur er müste Rente einnemen in Nidersyria vnd Phenice / Seine meinung aber war / das er des Königs befelh wolt ausrichten.
+XREF: Jnf. 4.
+3:9 ALs Heliodorus nu gen Jerusalem kam / vnd der Hohepriester jn freundlich empfangen hatte / Erzelet er jm / was jn sein Herr bericht / vnd warumb er da were / Vnd fraget / ob es also were / oder nicht?
+3:10 Da antwortet jm der Hohepriester / Es ist ein teil hinder vns gelegt zu trewer hand / das Widwen vnd Waisen gehört /
+3:11 Das ander ist des Tobias Hircani / welchs ein trefflicher Man war. Vnd hellt sich gar nicht also / wie der Verrheter Simon gesagt hat / Denn es sind nicht mehr denn vier hundert Centner silbers / vnd zwey hundert Centner golds.
+3:12 So were es ein grosser freuel / das man es so hin wegneme / vnd die so das jre vertrawet haben dem heiligen Tempel / der in aller welt so hoch geehret vnd gefreiet ist / solt vmb das jre betriegen.
+3:13 ABer Heliodorus bestund auff dem befelh des Königs / Er müste es zu sich nemen /
+3:14 vnd kam auff einen bestimpten tag in den Tempel / vnd wolts besehen. Da erhub sich ein grosser jamer durch die gantze Stad /
+3:15 Die Priester lagen in jrem heiligen Schmuck fur dem Altar / vnd rieffen Gott im Himel an / derselbs geboten hat / Das man die Beylage nicht sol veruntrewen / Das er den Leuten das jre / so sie an den Ort zu trewen henden beygelegt hatten / wolt erhalten.
+3:16 Der Hohepriester aber stellet sich so jemerlich / das jn niemand / on grosses mitleiden / ansehen kunde / Denn man sahe es jm an / weil er sich so im angesicht entferbet hatte / das er in grossen engsten war /
+3:17 Denn er war so gar erschrocken / das er aller zitterte / Daraus man leichtlich spüren kundte wie vbel jm zu sinn war.
+3:18 Die Leute aber hin vnd wider in Heusern lieffen zusamen / vnd beteten mit einander / weil sie sahen / das der Tempel in verachtung solt komen.
+3:19 Vnd die Weiber legten Secke an / lieffen auff den gassen vmb / Vnd die Jungfrawen / so sonst nicht vnter die Leute giengen / lieffen vnter die thor vnd auff die mauren / Etliche lagen in den fenstern /
+3:20 vnd huben alle jre hende auff gen Himel / vnd beteten.
+3:21 Es war beides erberlich / das das Volck vnter einander so gar erschrocken / vnd der Hohepriester so engstig war.
+3:22 WEil sie also den allmechtigen Gott anrieffen / Das er das Gut deren / so es dahin beygelegt hatten / erhalten wolte /
+3:23 Gedachte Heliodorus sein furnemen auszurichten. Vnd da er bey dem Gotteskasten stehet / mit Kriegsknechten /
+3:24 That der allmechtige Gott ein gros Zeichen / Das er vnd so vmb jn waren / sich fur der macht Gottes entsatzten / vnd in ein grosse furcht vnd schrecken fielen.
+3:25 Denn sie sahen ein Pferd / das wol geschmückt war / darauff sas ein schrecklicher Reuter / das rennet mit aller macht auff den Heliodorum zu / vnd sties jn mit den fördern zweien füssen / Vnd der Reuter auff dem Pferd / hatte einen gantzen gülden Harnisch an.
+3:26 Sie sahen auch zween junge Gesellen / die starck vnd schön waren / vnd seer wol gekleidet / Die stunden dem Heliodoro zu beiden seiten / vnd schlugen getrost auff jn /
+3:27 das er fur onmacht zur erden sanck / vnd jm das gesicht vergieng.
+3:28 Da namen sie jn / der newlich mit grosser pracht / vnd alle seinen Kriegsknechten in die Schatzkamer gegangen war / vnd trugen jn auff einem Stuel dauon / Vnd seine gewalt halff jn gar nichts
+3:29 (Das man offentlich die Krafft des HERRN mercken muste) Vnd er lag also fur tod / vnd redet kein wort.
+3:30 Die Jüden aber lobten Gott / das er seinen Tempel so geehret hatte. Vnd der Tempel / der zuuor vol furcht vnd schrecken gewest war / ward vol freuden vnd wonne / nach diesem Zeichen des allmechtigen Gottes.
+3:31 ABer etliche des Heliodori Freunde / kamen vnd baten Oniam / das er doch den HERRN bitten wolt / das er dem Heliodoro / der jtzt in letzten zügen lag / das leben wolt schencken.
+3:32 Weil sich aber der Hohepriester besorget / Der König würde einen argwan auff die Jüden haben / als hetten sie dem Heliodoro etwas gethan / opffert er fur jn / das er gesund würde.
+3:33 Vnd weil er betet / erschienen die zween jungen Gesellen wider / in jrer vorigen kleidung / vnd sagten zum Heliodoro / Dancke dem Hohenpriester Onia vleissig / Denn vmb seinen willen / hat dir der HERR das leben geschencket /
+3:34 Vnd verkündige allenthalben die grosse Krafft des HERRN / weil du von Himel herab gesteupt bist. Vnd da sie dis geredt hatten / verschwunden sie.
+3:35 HEliodorus aber opfferte dem HERRN / vnd gelobete jm viel / das er jm das Leben widergegeben hatte / vnd danckete dem Onia. Vnd reisete darnach wider zum Könige /
+3:36 vnd sagte jderman / wie er mit seinen augen die werck des höhesten Gottes gesehen hette.
+3:37 Als jn aber der König fragte / Wen er meinet / den er gen Jerusalem schicken kündte / der etwas ausrichtet. Antwortet jm Heliodorus /
+3:38 Wenn du einen Feind hast / oder einen / der dich aus dem Reich gedencket zu stossen / den schicke hin / Wenn derselb also gesteupt wird / wie ich / vnd mit dem Leben dauon kompt / so magstu jn wol wider annemen /
+3:39 Denn es ist Gott krefftiglich an dem Ort / vnd der seine Wonung im Himel hat / sihet darauff / vnd rettet jn / Vnd die jn beschedigen wollen / straffet er / vnd schlegt sie zu tod.
+3:40 Dis sey gnug von der Schatzkamer vnd Heliodoro.

@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 35
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 And the LORD spoke with Mose on the plain of the Moabites, at the Jordan opposite Jeriho, and said:
+35:2 Command the children of Jsrael that they give cities to the Levites from their inherited properties, that they may dwell in them.
+35:3 In addition you shall also give the Levites the suburbs round about the cities, that they dwell in the cities and have their livestock and goods and every kind of animal in the suburbs.
+XREF: Josu. 21.
+35:4 But the width of the suburbs that they give the Levites shall be a thousand ells outside the city wall round about.
+35:5 So now you shall measure outside the city, from the corner toward the morning two thousand ells, and from the corner toward midday two thousand ells, and from the corner toward the evening two thousand ells, and from the corner toward midnight two thousand ells, so that the city be in the middle. That shall be their suburbs.
+NOTE: That is spoken by geometric proportion, namely: the suburb shall be a thousand ells wide round about the city, and each side of the city two thousand ells long. That means in German: the suburb shall be half as wide as one side of the city is long. Be it four-cornered, round, three-cornered, or however it can be, so one shall measure it and divide it into four sides; and according as it is large or small, the suburb also becomes large or small, so thus.
+35:6 And among the cities that you will give the Levites you shall give six free-cities, that whoever has done a manslaughter may flee into them. Beyond these you shall give forty-two more cities,
+NOTE: Free cities.
+35:7 so that all the cities that you give the Levites be forty-eight with their suburbs.
+35:8 And of these you shall give so much the more from those who possess much among the children of Jsrael, and so much the less from those who possess little. Each one according to his inheritance that is allotted to him shall give cities to the Levites.
+XREF: Deut. 4.; Josu. 21.
+35:9 And the LORD spoke with Mose and said:
+35:10 Speak with the children of Jsrael and say to them: When you come over the Jordan into the land of Canaan,
+35:11 you shall choose out cities, that they be free-cities, to which he may flee who does a manslaughter unexpectedly.
+35:12 And such free-cities shall be among you before the blood-avenger, so that he who has done a manslaughter need not die until he has stood before the congregation in judgment.
+35:13 And of the cities that you will give, six shall be free-cities.
+35:14 Three you shall give on this side of the Jordan, and three in the land of Canaan.
+35:15 These are the six free-cities, both for the children of Jsrael and for the strangers and the house-companions among you, that whoever has done a manslaughter unexpectedly may flee there.
+XREF: Deut. 19.; Josu. 20.
+35:16 Whoever strikes anyone with an iron so that he dies, he is a manslayer and shall die the death.
+NOTE: Manslayer.
+35:17 If he throws at him with a stone (with which one may be killed), so that he dies of it, then he is a manslayer and shall die the death.
+35:18 But if he strikes him with a wood (with which one may be struck dead), so that he dies, then he is a manslayer and shall die the death.
+35:19 The avenger of the blood shall bring the manslayer to death. As he has struck, so one shall kill him in return.
+35:20 If he pushes him out of hatred, or throws something at him out of cunning, so that he dies,
+35:21 or strikes him out of enmity with his hand, so that he dies, then he who has struck him shall die the death, for he is a manslayer. The avenger of the blood shall bring him to death.
+XREF: Exod. 21.
+35:22 But if he pushes him by chance, without enmity, or throws anything at him unexpectedly,
+35:23 or throws any stone at him (from which one may die, and he has not seen it), so that he dies, and he is not his enemy, and has also wished him no evil,
+35:24 then the congregation shall judge between him who has struck and the avenger of the blood in this judgment.
+35:25 And the congregation shall rescue the manslayer from the hand of the blood-avenger, and shall let him come back to the free-city to which he had fled; and he shall remain there until the high priest dies, whom one has anointed with the holy oil.
+XREF: Deut. 19.
+35:26 But if the manslayer will go out from the border of his free-city to which he has fled,
+35:27 and the blood-avenger finds him outside the borders of his free-city and strikes him dead, he shall not be guilty of the blood.
+35:28 For he should have remained in his free-city until the death of the high priest, and after the high priest's death come back to the land of his inherited property.
+35:29 That shall be a right for you among your descendants wherever you dwell.
+35:30 The manslayer one shall kill according to the mouth of two witnesses. One witness shall not answer over a soul unto death.
+35:31 And you shall take no reconciliation over the soul of the manslayer, for he is guilty of death, and he shall die the death.
+35:32 And you shall take no reconciliation over him who has fled to the free-city, so that he come back to dwell in the land, until the priest dies.
+XREF: Deut. 17.; Deut. 19.
+35:33 And do not defile the land in which you dwell. For whoever is guilty of blood defiles the land, and the land cannot be reconciled from the blood that is shed in it, except through the blood of him who has shed it.
+35:34 Do not make unclean the land in which you dwell, in which I also dwell; for I am the LORD, who dwells among the children of Jsrael.

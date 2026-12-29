@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 25
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 DRey schöne ding sind / die beide Gott vnd den Menschen wolgefallen.
+25:2 Wenn Brüder eins sind / vnd die Nachbar sich liebhaben / vnd Man vnd Weib sich miteinander wol begehen.
+25:3 DRey stück sind / den ich von hertzen feind bin / vnd jr wesen verdreusst mich vbel.
+25:4 Wenn ein Armer hoffertig ist / vnd ein Reicher gern leuget / vnd ein alter Narr ein Ehebrecher ist.
+25:5 WEnn du in der Jugent nicht samlest / Was wiltu im Alter finden?
+25:6 O Wie fein stehets / wenn die grawen Heubte / weise / vnd die Alten / klug /
+25:7 Vnd die Herrn vernünfftig vnd fursichtig sind.
+25:8 DAs ist der alten Krone / wenn sie viel erfaren haben / Vnd jr Ehre ist / wenn sie Gott fürchten.
+25:9 NEun stück sind / die ich in meinem hertzen hoch zu loben halte / vnd das zehend wil ich mit meinem munde preisen.
+25:10 Ein Man der freude an seinen Kindern hat. Wer erlebet / das er seine Feinde vntergehen sihet.
+25:11 Wol dem / der ein vernünfftig Weib hat. Wer mit seinem reden keinen schaden thut. Wer nicht dienen mus / denen so es nicht werd sind.
+25:12 Wol dem / der einen trewen Freund hat. Wol dem / der klug ist. Vnd der da leret / da mans gern höret.
+25:13 O wie gros ist der / so weise ist.
+25:14 Aber wer Gott fürchtet / vber den ist niemand /
+25:15 Denn die furcht Gottes gehet vber alles /
+25:16 wer die selbigen fest helt / wem kan man den vergleichen?
+25:17 ES ist kein wehe so gros / als hertzenleid.
+25:18 Es ist keine list vber Frawen list.
+25:19 Es ist kein lauren / vber des Neidharts lauren.
+25:20 Es ist kein Rachgir / vber der Feinde rachgir.
+25:21 Es ist kein kopff so listig / als der Schlangen kopff. Vnd ist kein zorn so bitter / als der Frawen zorn.
+25:22 Jch wolt lieber bey Lewen vnd Trachen wonen / denn bey einem bösen weibe.
+25:23 Wenn sie böse wird / so verstellet sie jr geberde / vnd wird so scheuslich / wie ein sack.
+25:24 Jr Man mus sich jr schemen / Vnd wenn mans jm furwirfft / so thuts jm im hertzen weh.
+25:25 Alle bosheit ist geringe / gegen der Weiber bosheit / Es geschehe jr / was den Gottlosen geschicht.
+25:26 EJn wesschafftig Weib ist einem stillen Man / wie ein sandiger weg hinauff / einem alten Man /
+25:27 Las dich nicht betriegen / das sie schöne ist / vnd beger jr nicht darumb.
+25:28 WEnn das Weib den Man reich macht /
+25:29 So ist da eitel hadder / verachtung vnd grosse schmach.
+25:30 Ein böse weib / macht ein betrübt hertz / traurig angesicht / vnd das hertzeleid.
+25:31 EJn weib da der Man keine freud an hat / Die macht jn verdrossen zu allen dingen.
+25:32 DJe Sünde kompt her von einem Weibe / vnd vmb jrer willen müssen wir alle sterben.
+25:33 Wie man dem wasser nicht raum lassen sol / Also sol man dem weibe seinen willen nicht lassen /
+25:34 Wil sie dir nicht zur hand gehen / so scheide dich von jr.
+NOTE: Das ist nach dem Gesetz Mosi gesagt.
+XREF: Gen. 3.

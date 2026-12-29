@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 8
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 Now when the seventh month came, and the children of Jsrael were in their cities, the whole people gathered as one man on the broad street before the Water Gate, and they spoke to Esra the Scripture-learned, that he should fetch the book of the law of Mose, which the LORD had commanded Jsrael.
+8:2 And Esra the priest brought the Law before the congregation, both men and women, and all who could understand it, on the first day of the seventh month,
+8:3 and read in it on the broad street that is before the Water Gate, from bright morning until midday, before man and woman and whoever could understand it. And the ears of the whole people were turned to the book of the law.
+8:4 And Esra the Scripture-learned stood on a high wooden seat that they had made for preaching, and beside him stood Mathithja, Sema, Anaia, Vria, Hilkia, and Maeseia at his right; but at his left, Padaia, Misael, Malchia, Hasum, Hasbadana, Sacharja, and Mesullam.
+8:5 And Esra opened the book before the whole people, for he towered above all the people. And when he opened it, all the people stood.
+8:6 And Esra praised the LORD, the great God, and all the people answered: Amen, with their hands raised up, and bowed and worshipped the LORD with their faces to the earth.
+8:7 And Jesua, Bani, Serebja, Jamin, Akub, Sabthai, Hodaja, Maeseja, Klita, Asarja, Josabad, Hanan, Plaja, and the Levites made the people give heed to the Law; and the people stood in its place,
+8:8 and they read in the book of the law of God clearly and understandably, so that one understood it when one read it.
+8:9 And Nehemja, who is Hathirsatha, and Esra the priest, the Scripture-learned, and the Levites who made the people give heed, said to all the people: This day is holy to the LORD your God; therefore do not be sad and do not weep. For all the people wept when they heard the words of the Law.
+8:10 Therefore he said to them: Go and eat the fat and drink the sweet, and send portions also to those who have nothing prepared for themselves; for this day is holy to our LORD. Therefore do not be troubled; for the joy in the LORD is your strength.
+8:11 And the Levites quieted all the people and said: Be still, for the day is holy; do not be troubled.
+8:12 And all the people went away to eat, drink, and send portions, and to make a great joy; for they had understood the words that had been made known to them.
+8:13 And on the second day the chief fathers among the whole people, and the priests and Levites, gathered to Esra the Scripture-learned, that he might instruct them in the words of the Law.
+8:14 And they found written in the Law, which the LORD had commanded through Mose, that the children of Jsrael should dwell in leaf-huts at the feast in the seventh month.
+8:15 And they had it made known and proclaimed in all their cities and at Jerusalem, saying: Go out to the mountains and fetch olive branches, pine branches, myrtle branches, palm branches, and branches of thick trees, that one may make leaf-huts, as it stands written.
+XREF: Leui. 23.
+8:16 And the people went out and fetched them and made themselves leaf-huts, each one on his roof, and in their courts, and in the courts at the house of God, and on the broad street at the Water Gate, and on the broad street at the gate of Ephraim.
+8:17 And the whole congregation of those who had come back from the captivity made leaf-huts and dwelt in them; for the children of Jsrael had not done so since the time of Josua the son of Nun until this day. And there was a very great joy.
+8:18 And it was read in the book of the law of God every day, from the first day to the last. And they kept the feast seven days, and on the eighth day the assembly, as is fitting.

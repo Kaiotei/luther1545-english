@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 35
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 GOttes gebot halten / das ist ein reich opffer /
+35:2 Gottes gebot gros achten das Opffer hilfft wol.
+35:3 WEr Gott danckt / Das ist das recht Semelopffer.
+35:4 WEr barmhertzigkeit vbet / Das ist das rechte Danckopffer.
+35:5 VOn sünden lassen / das ist ein Gottesdienst / der dem HERRN gefelt / Vnd auffhören vnrecht zuthun / das ist ein recht Süneopffer.
+35:6 DV solt aber darumb nicht leer fur dem HERRN erscheinen /
+NOTE: Wie sie sagen / Helffen Gute werck nichts / So wöllen wir nichts thun / Was sollen vns die Pfaffen.
+35:7 Denn solchs mus man auch thun / vmb Gottes gebot willen.
+XREF: Exo. 23; Exo. 34.
+35:8 DEs Gerechten opffer machet den Altar reich / vnd sein geruch ist süsse fur dem Höhesten.
+35:9 Des Gerechten opffer ist angeneme / vnd desselben wird nimer mehr vergessen.
+35:10 GJb Gott seine Ehre mit frölichen augen / Vnd deine Erstlinge on allen Feil.
+35:11 WAs du gibst / das gib gern / Vnd heilige deine Zehenden frölich.
+35:12 GJb dem Höhesten / nach dem er dir bescheret hat / vnd was deine hand vermag / das gib mit frölichen augen /
+NOTE: Den Priestern vnd Leuiten.
+35:13 Denn der HERR der ein Vergelter ist / wird dirs siebenfeltig vergelten.
+35:14 VErstumpel deine Gabe nicht / Denn es ist nicht angeneme.
+35:15 Suche nicht vorteil / wenn du opffern solt / Denn der HERR ist ein Recher / vnd fur jm gilt kein ansehen der Person.
+35:16 Er hilfft dem Armen / vnd sihet keine Person an / vnd erhöret das Gebet des Beleidigten /
+35:17 Er veracht des Waisen gebet nicht / noch die Widwe / wenn sie klagt.
+35:18 DJe threnen der Widwen / fliessen wol die Backen herab /
+35:19 Sie schreien aber vber sich wider den / der sie heraus dringet.
+35:20 WEr Gott dienet mit lust / der ist angeneme / Vnd sein Gebet reicht bis in die wolcken.
+35:21 DAs gebet der Elenden / dringet durch die wolcken / vnd lesset nicht ab / bis hinzu kome / vnd höret nicht auff / bis der Höhest drein sehe.
+35:22 Vnd der HERR wird recht richten vnd straffen / vnd nicht verziehen / noch die lenge leiden / Bis er den vnbarmhertzigen die Lenden zuschmettere /
+35:23 vnd sich an solchen Leuten reche / vnd vertilge alle / die jene beleidigen / vnd die gewalt der Vngerechten stürtze /
+35:24 vnd gebe einem jglichen nach seinen wercken / vnd lohne jnen / wie sie es verdienet haben /
+35:25 Vnd reche sein Volck / vnd erfrewe sie mit seiner barmhertzigkeit.
+35:26 GLeich wie der Regen wol kompt / wenn es dürre ist / Also kompt die barmhertzigkeit auch in der not zu rechter zeit.

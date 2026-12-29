@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 137
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+137:1 AN den wassern zu Babel sassen wir / vnd weineten / Wenn wir an Zion gedachten.
+137:2 Vnsere Harffen hiengen wir an die Weiden / Die drinnen sind.
+137:3 Denn daselbs hiessen vns singen / die vns gefangen hielten / vnd in vnserm heulen frölich sein / Lieber / Singet vns ein Lied von Zion.
+137:4 Wie solten wir des HERRN Lied singen / Jn frembden Landen?
+137:5 VErgesse ich dein Jerusalem / So werde meiner Rechten vergessen.
+137:6 Meine Zunge müsse an meinem gaumen kleben / wo ich dein nicht gedencke / Wo ich nicht lasse Jerusalem meine höchste freude sein.
+137:7 HERR gedencke der kinder Edom am tage Jerusalem / Die da sagen / Rein abe / rein abe / bis auff jren boden.
+137:8 Du verstörete tochter Babel / Wol dem der dir vergelte / wie du vns gethan hast.
+137:9 Wol dem der deine junge Kinder nimpt / Vnd zerschmettert sie an den stein.
+XREF: Jesa. 13.

@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 108
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+108:1 A Psalm-song of Dauid.
+108:2 God, it is my true earnest; I will sing and compose, my honor too.
+NOTE: That is my stringed instrument, with which I honor you.
+108:3 Up, psaltery and harp; I will be up early.
+108:4 I will thank you, LORD, among the peoples; I will sing praise to you among the nations.
+108:5 For your grace reaches as far as the heavens are, and your truth as far as the clouds go.
+108:6 Exalt yourself, God, above the heavens, and your honor over all lands.
+108:7 So that your dear friends may be set free, help with your right hand, and hear me.
+108:8 God speaks in his sanctuary, of which I am glad; and I will divide Sichem and measure out the valley of Suchoth.
+XREF: Psal. 60.
+108:9 Gilead is mine, Manasse is mine too, and Ephraim is the might of my head; Juda is my prince.
+108:10 Moab is my washpot; I will stretch my shoe over Edom; over the Philistines I will shout for joy.
+108:11 Who will lead me into a fortified city? Who will guide me into Edom?
+108:12 Will you not do it, God, you who cast us off, and do not go out, God, with our army?
+108:13 Get us support in distress, for the help of humans is of no use.
+108:14 With God we will do deeds; he will tread under our enemies.

@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 15
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 And the LORD spoke with Mose and said:
+15:2 Speak with the children of Jsrael and say to them: When you come into the land of your dwelling that I will give you,
+NOTE: Church rights.
+15:3 and will make offerings to the LORD, whether it be a burnt offering or an offering for a special vow, or a free-will offering, or your feast-offering, that you make a sweet smell to the LORD, from cattle or from sheep,
+15:4 whoever now will offer his gift to the LORD shall make the food offering, a tenth of fine flour mixed with oil, of a fourth part of a Hin,
+15:5 and wine for the drink offering, also of a fourth part of a Hin, for the burnt offering or otherwise for the offering where a lamb is offered.
+15:6 But where a ram is offered, you shall make the food offering two tenths of fine flour mixed with oil, of a third part of a Hin,
+15:7 and wine for the drink offering, also of the third part of a Hin; that you shall offer to the LORD for a sweet smell.
+XREF: Leui. 2.; Leui. 6.
+15:8 But if you will make a bullock as a burnt offering, or as a special vow-offering, or as a thank offering to the LORD,
+15:9 then with the bullock you shall make a food offering, three tenths of fine flour mixed with oil, of half a Hin,
+15:10 and wine for the drink offering, also half a Hin. That is an offering to the LORD for a sweet smell.
+15:11 So you shall do with an ox, with a ram, with a sheep of the lambs and goats.
+15:12 According as the number of these offerings is, so also shall be the number of the food offerings and drink offerings.
+15:13 Whoever is a native shall do such, that he offer to the LORD an offering for a sweet smell.
+15:14 And if a stranger dwells with you, or is among you with your kinsfolk, and will make an offering to the LORD for a sweet smell, he shall do as they do.
+15:15 For the whole congregation let there be one statute, both for you and for the strangers. An eternal statute that shall be for your descendants, that before the LORD the stranger be as you.
+15:16 One law, one right shall be for you and for the stranger who dwells with you.
+15:17 And the LORD spoke with Mose and said:
+15:18 Speak with the children of Jsrael and say to them: When you come into the land into which I will bring you,
+15:19 that you eat of the bread in the land, you shall give a heave to the LORD,
+15:20 namely, of the firstling of your dough you shall give a cake as a heave; as the heave from the barn,
+15:21 so you shall also give the firstling of your dough to the LORD as a heave among your descendants.
+XREF: Deut. 8.; Exod. 23.
+15:22 And when through ignorance you do not do any one of these commandments that the LORD has spoken to Mose,
+15:23 and all that the LORD has commanded you through Mose, from the day on when he began to command, for your descendants,
+15:24 now if the congregation did something unknowingly, then the whole congregation shall make a young bull from the cattle as a burnt offering, for a sweet smell to the LORD, together with its food offering and drink offering, as is right, and a he-goat as a sin offering.
+15:25 And the priest shall so reconcile the whole congregation of the children of Jsrael, and it will be forgiven them; for it is an ignorance. And they shall bring such gifts of theirs as an offering to the LORD, and their sin offerings before the LORD over their ignorance,
+15:26 so it will be forgiven the whole congregation of the children of Jsrael, and also the stranger who dwells among you, since the whole people is in such ignorance.
+XREF: Leui. 4.
+15:27 But when a soul sins through ignorance, it shall bring a yearling she-goat as a sin offering.
+15:28 And the priest shall reconcile such an unknowing soul with the sin offering, for the ignorance before the LORD, that he reconcile it; so it will be forgiven it.
+15:29 And it shall be one law that you shall do for the ignorance, both for the native among the children of Jsrael and for the stranger who dwells among you.
+15:30 But when a soul does something out of wantonness, whether it be a native or stranger, he has reviled the LORD. Such a soul shall be rooted out from its people,
+NOTE: That is the sin that will not be sin but will have right; like the sin of the heretics and factions, which changes God's word and law and interprets it according to their will.
+15:31 for it has despised the LORD's word and let his commandment go. It shall simply be rooted out; the guilt be on it.
+15:32 Now when the children of Jsrael were in the wilderness, they found a man gathering wood on the Sabbath day.
+NOTE: A man who gathered wood on the Sabbath, stoned.
+15:33 And those who had found him at it, as he gathered wood, brought him to Mose and Aaron and before the whole congregation.
+15:34 And they put him in custody, for it was not clearly expressed what one should do with him.
+15:35 But the LORD said to Mose: The man shall die the death; the whole congregation shall stone him outside the camp.
+15:36 Then the whole congregation led him out outside the camp and stoned him, so that he died, as the LORD had commanded Mose.
+15:37 And the LORD said to Mose:
+15:38 Speak with the children of Jsrael and say to them that they make for themselves little flaps on the corners of their garments among all your descendants, and put yellow little cords on the little flaps at the corners.
+15:39 And the little flaps shall serve you for this, that you look at them and remember all the commandments of the LORD and do them, so that you do not follow the opinion of your heart, nor whore after your eyes.
+15:40 Therefore you shall remember and do all my commandments, and be holy to your God,
+15:41 I the LORD your God, who has led you out of Egypt-land, that I be your God, I the LORD your God.
+XREF: Deut. 22.; Mat. 23.

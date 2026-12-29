@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 15
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 DJs ist die Last vber Moab. Des nachts kompt verstörung vber Ar in Moab / Sie ist dahin. Des nachts kompt verstörung vber Kir in Moab / Sie ist dahin.
+15:2 Sie gehen hin auff gen Baith vnd Dibon zun Altaren / das sie weinen / vnd heulen vber Nebo vnd Medba in Moab / Aller Heubt ist beschoren / aller Bart ist abgeschnitten.
+15:3 Auff jren gassen gehen sie mit Secken vmbgürtet / Auff jren Dechern vnd Strassen heulen sie alle / vnd gehen weinend erab.
+15:4 Hesbon vnd Eleale schreien das mans zu Jahza höret. Darumb wehklagen die gerüsteten in Moab / denn es gehet jrer Seelen vbel.
+XREF: Jere. 48; Ezech. 25; Zeph. 2.
+15:5 MEin hertz schreiet zu Moab / Jre Flüchtigen fliehen von der dreyjerigen Kue / bis gen Zoar / denn sie gehen gen Luhith hinan / vnd weinen. Vnd auff dem weg zu Horonaim zu / erhebt sich ein jamer geschrey.
+NOTE: Moab heisset er eine dreyjerige Kue / darumb / das ein fein Land reich Volck war. Wie eine junge Kue fruchtbar ist vnd viel milch gibt.
+15:6 Denn die wasser zu Nimrim versiegen / das das Hew verdorret / vnd das Gras verwelcket / vnd wechset kein grün Kraut.
+15:7 Denn das Gut das sie gesamlet / vnd Volck das sie gerüstet haben / füret man vber den Weidenbach.
+15:8 Geschrey gehet vmb in den grentzen Moab / sie heulen bis gen Eglaim / vnd heulen bey dem born Elim /
+15:9 Denn die wasser zu Dimon sind vol bluts. Dazu wil ich vber Dimon noch mehr komen lassen / beide vber die erhalten sind in Moab des Lewen / vnd vber die vbrigen im Lande.
+NOTE: Die Lewen Moab heisset er die grossen Hansen. Wil sagen / Das beide Herrn vnd Vnterthan so vberbleiben / sollen noch mehr vnglück haben.

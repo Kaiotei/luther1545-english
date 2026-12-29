@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 6
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 In the second year of the great king Artaxerxes, on the first day of the month Nisan, Mardocheus had a dream, who was a Jew, a son of Jairi, the son of Semei, the son of Kis, of the tribe of Benjamin, and dwelt in the city of Susa, an honorable man, and well held at the royal court.
+NOTE: These pieces one may read first or last; for the dream has been before the history, and the interpretation of the history.
+6:2 But he was one of the captives whom NebucadNezar the king at Babel had led away from Jerusalem, with king Jechania the king of Juda. And this was his dream.
+6:3 A cry and tumult rose up, thunder and earthquake, and a terror on earth. And behold, there were two great dragons, who went against one another to fight.
+6:4 And the cry was so great that all lands made themselves up, to fight against a holy people.
+6:5 And it was a day of great darkness, trouble, and fear, and there was a great woe and terror on earth.
+6:6 And the holy people was highly troubled, and feared their misfortune, and had despaired of their life.
+6:7 And they cried to God. And after such a cry a great water-stream poured out of a little spring,
+6:8 and the sun rose, and it became bright, and the wretched won, and killed the proud.
+6:9 Now when Mardocheus woke, after the dream, he thought what God meant with it, and kept the dream in his heart, and thought after it until into the night, and would gladly have known what it meant.

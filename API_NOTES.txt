@@ -1,0 +1,239 @@
+API NOTES
+xAI / Grok API path for the Luther 1545 kit
+
+Moved here from README.txt on 2026-11-24, unchanged. Use this only if
+you translate through translate.py and the paid xAI API. USER_LAW.txt
+still governs every chapter, and every chapter must pass check.py.
+Prices and model names below are as of the date shown; check them
+before a long run.
+
+
+1. INSTALL PYTHON ON WINDOWS
+----------------------------
+If you are not sure whether Python is already installed, open PowerShell
+and run:
+
+```
+py --version
+```
+
+You want Python 3.9 or newer. If that command is not recognized, install
+Python from https://www.python.org/downloads/ and, during setup, check
+"Add python.exe to PATH."
+
+This kit uses only the Python standard library. You do not need to
+install extra packages. If you want a reminder of that, there is an
+optional requirements.txt in this folder.
+
+Open PowerShell, go to the kit folder, and check that the scripts load:
+
+```
+cd path\to\luther1545
+py translate.py --list-books
+```
+
+Replace path\to\luther1545 with the real folder path, for example
+C:\Users\Kyle\Documents\luther1545 if that is where you unzipped it.
+
+
+2. SET YOUR XAI API KEY (ONLY IF YOU USE THE API SCRIPT)
+--------------------------------------------------------
+The API is paid separately from SuperGrok / X Premium. Chat in Grok or
+Kilo Code uses your subscription instead; see MANUAL_WORKFLOW.txt if you
+would rather go that way.
+
+Create or copy an API key at https://console.x.ai/
+
+In PowerShell, for the current window only:
+
+```
+$env:XAI_API_KEY = "paste-your-key-here"
+```
+
+To keep the key across new PowerShell windows (current user, not a
+global machine setting):
+
+```
+setx XAI_API_KEY "paste-your-key-here"
+```
+
+After setx, close PowerShell and open a new window so the variable is
+picked up. Do not commit the key to a file in this folder, and do not
+paste it into a transcript or a chat if you can help it.
+
+To confirm the variable is set (this prints only yes or no, not the key):
+
+```
+if ($env:XAI_API_KEY) { "API key is set" } else { "API key is not set" }
+```
+
+
+3. DO A DRY RUN BEFORE YOU SPEND ANYTHING
+-----------------------------------------
+From the kit folder:
+
+```
+py translate.py --book Genesis --range 1 --dry-run
+```
+
+That prints a token and cost estimate and does not call the API. Try a
+whole book, or the whole Bible, the same way:
+
+```
+py translate.py --book Romans --dry-run
+py translate.py --all --dry-run
+py translate.py --all --canon-only --dry-run
+```
+
+A built-in self-test (dry run plus a fake chapter, no API key needed):
+
+```
+py tests\test_kit.py
+```
+
+
+4. TRANSLATE WITH THE API
+-------------------------
+One chapter (a good first real run):
+
+```
+py translate.py --book Genesis --range 1
+```
+
+A few chapters:
+
+```
+py translate.py --book Genesis --range 1-3
+```
+
+A whole book:
+
+```
+py translate.py --book John
+```
+
+Everything still unfinished, including the Apocrypha:
+
+```
+py translate.py --all
+```
+
+The 66 canonical books only:
+
+```
+py translate.py --all --canon-only
+```
+
+The script skips chapters that already have a file in output\. You can
+stop at any time and start the same command later. To redo a chapter:
+
+```
+py translate.py --book Genesis --range 1 --force
+```
+
+See progress:
+
+```
+py translate.py --status
+```
+
+The default model is grok-4.3, with reasoning turned off, because it is
+the less expensive current model that still follows instructions well.
+To use the flagship model instead (better, more expensive):
+
+```
+py translate.py --book Genesis --range 1 --model grok-4.7 --reasoning-effort none
+```
+
+To use archaic English (thee, thou, hath) for a chapter or a book, after
+you have decided to flip the whole project to that register:
+
+```
+py translate.py --book Genesis --range 1 --register archaic
+```
+
+Keep the register the same for the whole Bible. The default is modern
+English under USER_LAW.txt, also set in config.json and in
+MASTER_INSTRUCTION.txt. Do not switch to an archaic English register.
+
+Token use for each API call is appended to logs\usage.jsonl.
+
+
+COST ESTIMATE (HONEST, AND ONLY AN ESTIMATE)
+--------------------------------------------
+Prices below were taken from the xAI documentation on 24 November 2026:
+
+- https://docs.x.ai/developers/pricing
+- https://docs.x.ai/developers/models
+- https://docs.x.ai/developers/models/grok-4.3
+
+Short-context rates (a single chapter is far below the 200k-token
+long-context threshold):
+
+- grok-4.3: $1.25 per 1 million input tokens, $0.20 cached input, $2.50 output
+- grok-4.7: $2.00 per 1 million input tokens, $0.50 cached input, $6.00 output
+
+The US regional endpoint (https://us.api.x.ai/v1) bills a 10 percent
+premium and, as of that date, only listed grok-4.7 and grok-4.6. This
+kit defaults to the global endpoint https://api.x.ai/v1.
+
+For this kit the system prompt (the master instruction plus the glossary)
+is about 2,400 English words, or very roughly 3,500 to 4,500 tokens, and
+it is sent with every chapter. There are 1,338 chapters (1,189 without
+the Apocrypha). The German to translate is about 904,000 verse words, or
+about 954,000 words if you include Luther's study notes.
+
+A rough whole-Bible estimate from this kit's own dry-run counter, with
+reasoning turned off, notes included, and no retries, is:
+
+- grok-4.3, 76 books, if the system prompt is not cached: about $25
+- grok-4.3, 76 books, if the system prompt is cached after the first chapter: about $7
+- grok-4.3, 66 canonical books only: about $22 uncached, or about $6.50 with a cached system prompt
+- grok-4.7, 76 books: about $47 uncached, or about $16 with a cached system prompt
+
+The dry-run counted about 3,810 tokens of system prompt on every chapter,
+about 1.62 million tokens of German chapter input, and about 1.70 million
+tokens of expected English output for all 76 books. Re-run the estimate
+on your copy of the kit, which uses the current config.json price table:
+
+```
+py translate.py --all --dry-run
+py translate.py --all --canon-only --dry-run
+py translate.py --all --dry-run --model grok-4.7
+```
+
+Please treat every figure as an estimate. Actual tokenization of 1545
+German spelling, the exact length of the English, retries, and any
+reasoning tokens (if you turn reasoning on) will change the bill. If you
+set --reasoning-effort to low, medium, or high, the cost can rise
+sharply because reasoning tokens are billed as output. Leave it at none
+unless you have a reason to change it.
+
+The xAI Batch API, as of the same documentation date, advertised a 20
+percent discount with results typically within 24 hours. This kit does
+not use Batch, in order to stay simple and resumable chapter by chapter.
+SuperGrok, X Premium, or Kilo Code usage is billed through those
+subscriptions, not through these API rates.
+
+Check the pricing pages before a long run. Models and prices change.
+
+
+CHOOSING A MODEL
+----------------
+The default in config.json is grok-4.3 with reasoning_effort "none".
+That is a current public model id (aliases include grok-4.3-latest) with
+a 1 million token context window. grok-4.7 is the flagship and is more
+expensive. You can change the default by editing config.json, or override
+it for one run with --model and --reasoning-effort.
+
+Older slugs such as grok-4-fast and grok-4-1-fast were retired in May
+2026 and now redirect to grok-4.3. Prefer the explicit current names.
+
+
+A NOTE ON REGISTER
+------------------
+The English is modern only so that his 1545 German is not buried under
+a second antique English dialect: "you," "your," "has," "does," not
+"thee" and "thou." That is not permission to write in the voice of a
+later English Bible. USER_LAW.txt forbids using any English Bible as a
+model. The archaic register in config.json is not authorized.

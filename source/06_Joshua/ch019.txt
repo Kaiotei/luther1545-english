@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 19
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 DArnach fiel das ander Los des stams der kinder Simeon / nach jren Geschlechten / vnd jr Erbteil war vnter dem erbteil der kinder Juda.
+NOTE: Erbteil der kinder Simeon.
+19:2 Vnd es ward jnen zum Erbteil / BeerSeba / Seba / Molada /
+19:3 HazarSual / Bala / Azem /
+19:4 ElTholad / Bethul / Harma /
+19:5 Ziklag / BethMarcaboth / HazarSussa /
+19:6 BethLebaoth / Saruhen / Das sind dreyzehen Stedte vnd jre dörffer.
+19:7 Ain / Rimon / Ether / Asan / Das sind vier Stedte vnd jre dörffer.
+19:8 Dazu alle dörffer / die vmb diese Stedte ligen / bis gen BaalathBeerRamath gegen mittag. Das ist das erbteil des stams der kinder Simeon in jren Geschlechten /
+19:9 Denn der kinder Simeon erbteil ist vnter der schnur / der kinder Juda / Weil das erbteil der kinder Juda jnen zu gros war / darumb erbeten die kinder Simeon vnter jrem Erbteil.
+19:10 DAS dritte Los fiel auff die kinder Sebulon nach jren Geschlechten / Vnd die grentze jres erbteils war bis gen Sarid /
+NOTE: Erbteil der kinder Sebulon.
+19:11 Vnd gehet hinauff zum Abend werts / gen Mareala / vnd stösset an Dabaseth / vnd stösset an den bach der fur Jakneam fleusst.
+19:12 Vnd wendet sich von Sarid gegen der Sonnen auffgang / bis an die grentze CislothThabor / vnd kompt hinaus gen Dabrath / vnd langet hinauff gen Japhia.
+19:13 Vnd von dannen gehet sie gegen dem auffgang durch Githa / Hepher / Jtha / Kazin / vnd kompt hinaus gen Rimon Mithoar vnd Nea.
+19:14 Vnd lencket sich rumb von mitternacht gen Nathon / vnd endet sich im tal JaphthahEl /
+19:15 Katath / Nahalal / Simron / Jedeala vnd BethLehem / Das sind zwelff Stedte vnd jre dörffer.
+19:16 Das ist das Erbteil der kinder Sebulon in jren Geschlechten / das sind jre Stedte vnd dörffer.
+19:17 DAS vierde Los fiel auff die kinder Jsaschar / nach jren Geschlechten /
+NOTE: Erbteil der kinder Jsaschar.
+19:18 Vnd jre grentze war / Jesreel / Chesulloth / Sunem /
+19:19 Hapharaim / Sion / Anaharath /
+19:20 Rabith / Kiseon / Abez /
+19:21 Remeth / EnGannem / Enhada / BethPazez.
+19:22 Vnd stösset an Thabor / Sahazima / BethSemes / vnd jr ende ist am Jordan / Sechzehen Stedte vnd jre dörffer.
+19:23 Das ist das Erbteil des stams der kinder Jsaschar in jren Geschlechten / Stedten vnd dörffern.
+19:24 DAS fünffte Los fiel auff den stam der kinder Asser / nach jren Geschlechten /
+NOTE: Erbteil der kinder Asser.
+19:25 Vnd jre grentze war Helkath / Hali / Beten / Achsaph /
+19:26 AlaMelech / Amead / Miseal. Vnd stösset an den Carmel am Meer / vnd an SihorLibnath /
+19:27 vnd wendet sich gegen der Sonnen auffgang / gen BethDagon / vnd stösset an Sebulon / vnd an das tal JephthahEl an die mitternacht / BethEmek / Negiel / vnd kompt hinaus zu Cabul zur lincken /
+19:28 Ebron / Rebob / Hamon / Kana / bis an gros Zidon.
+19:29 Vnd wendet sich gen Rama / bis zu der festen Stad Zor / Vnd wendet sich gen Hossa / vnd endet sich am Meer / der schnur nach gen Achsib /
+19:30 Vma / Aphek / Rehob / Zwo vnd zwenzig Stedte vnd jre dörffer.
+19:31 Das ist das erbteil des stams der kinder Asser in jren Geschlechten / Stedten vnd dörffern.
+19:32 DAS sechste Los fiel auff die kinder Naphthali / in jren Geschlechten /
+NOTE: Erbteil der kinder Naphthali.
+19:33 Vnd jre grentze waren von Heleph / Elon / durch Zaenannim / Adami-Nekeb / JabneEl / bis gen Lakum / vnd endet sich am Jordan.
+19:34 Vnd wendet sich zum abend gen AsnothThabor / vnd kompt von dannen hinaus gen Hukok / Vnd stösset an Sebulon gegen Mittag / vnd an Asser gegen Abend / vnd an Juda am Jordan gegen der Sonnen auffgang /
+19:35 Vnd hat feste stedte / Zidim / Zer / Hamath / Rakath / Chinnareth /
+19:36 Adama / Rama / Hazor /
+19:37 Kedes / Edrei / EnHazor /
+19:38 Jereon / MigdalEl / Harem / BethAnath / BethSames / Neunzehen Stedte vnd jre dörffer.
+19:39 Das ist das Erbteil des Stams der kinder Naphthali / in jren Geschlechten / Stedten vnd dörffern.
+19:40 DAS siebende Los fiel auff den stam der kinder Dan / nach jren Geschlechten /
+19:41 Vnd die grentze jrs erbteils waren / Zarea / Esthaol / Jrsames /
+19:42 Saelabin / Aialon / Jethla /
+19:43 Elon / Thimnatha / Ekron /
+19:44 Eltheke / Gibethon / Baalath /
+19:45 Jehud / BneBarak / GathRimon /
+19:46 MeJarkon / Rakon / mit den grentzen neben Japho /
+19:47 Vnd an denselben endet sich die grentze der kinder Dan. Vnd die kinder Dan zogen hinauff vnd stritten wider Lesem / vnd gewonnen vnd schlugen sie mit der scherffe des Schwerts / vnd namen sie ein / vnd woneten drinnen / vnd nenneten sie Dan / nach jres Vaters namen.
+19:48 Das ist das Erbteil des stams der kinder Dan / in jren Geschlechten / Stedten vnd dörffern.
+19:49 VND da sie das Land gar ausgeteilet hatten mit seinen Grentzen / gaben die kinder Jsrael Josua dem son Nun ein Erbteil vnter jnen /
+NOTE: Josua Erbteil.
+19:50 vnd gaben jm nach dem befelh des HERRN die Stad / die er foddert / nemlich ThimnathSerah / auff dem gebirge Ephraim. Da bawete er die Stad / vnd wonet drinnen.
+19:51 DAS sind die Erbteil / die Eleasar der Priester / vnd Josua der son Nun / vnd die Obersten der veter vnter den Geschlechten / durchs Los den kindern Jsrael austeileten zu Silo fur dem HERRN / fur der thür der Hütten des Stiffts / vnd volendeten also das austeilen des Lands.

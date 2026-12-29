@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 39
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+39:1 ZV der zeit / sandte Merodach BalAdan / der son BalAdan könig zu Babel / Brieue vnd Geschencke zu Hiskia / Denn er hatte gehöret / das er kranck vnd wider starck worden were /
+39:2 Des frewet sich Hiskia / vnd zeiget jnen das Schatzhaus / silber vnd gold / vnd specerey / köstliche salben / vnd alle seine Zeugheuser / vnd allen schatz den er hatte / Nichts war / das jnen Hiskia nicht zeiget in seinem Hause / vnd in seiner Herrschafft.
+XREF: 4. Reg. 20.
+39:3 DA kam der Prophet Jesaia zum könige Hiskia / vnd sprach zu jm / Was sagen diese Menner? vnd von wannen komen sie zu dir? Hiskia sprach / Sie komen von ferne zu mir / nemlich von Babel.
+39:4 Er aber sprach / Was haben sie in deinem hause gesehen? Hiskia sprach / Alles was in meinem hause ist / haben sie gesehen / vnd ist nichts / das ich jnen nicht hette gezeiget in meinen Schetzen.
+39:5 VND Jesaia sprach zu Hiskia / höre das wort des HERRN Zebaoth /
+39:6 Sihe / Es kompt die zeit / das alles was in deinem Hause ist / vnd was deine Veter gesamlet haben / bis auff diesen tag / wird gen Babel bracht werden / das nichts bleiben wird / spricht der HERR.
+39:7 Dazu werden sie deine Kinder / so von dir komen werden / vnd zu zeugen wirst nemen / vnd müssen Kemerer sein im Hofe des Königes zu Babel.
+39:8 Vnd Hiskia sprach zu Jesaia / das wort des HERRN ist gut / das du sagest / vnd sprach / Es sey nur Friede vnd Trew weil ich lebe.

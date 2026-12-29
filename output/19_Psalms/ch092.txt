@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 92
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+92:1 A Psalm-song for the Sabbath day.
+92:2 It is a costly thing to thank the LORD, and to sing praise to your name, you Most High;
+92:3 to proclaim your grace in the morning, and your truth by night,
+92:4 on the ten strings and psaltery, with playing on the harp.
+92:5 For, LORD, you let me sing joyfully of your works, and I boast of the doings of your hands.
+92:6 LORD, how great are your works! Your thoughts are so very deep.
+NOTE: Wondrous, how he so helps us that no human could grasp or devise it.
+92:7 A foolish man does not believe this, and a fool does not regard such things.
+92:8 The godless grow green like the grass, and the evildoers all bloom, until they are exterminated forever and ever.
+92:9 But you, LORD, are the Most High, and remain forever.
+92:10 For see, your enemies, LORD, see, your enemies will perish, and all evildoers must be scattered.
+92:11 But my horn will be exalted like that of a unicorn, and I will be anointed with fresh oil.
+NOTE: That I will be gladdened.
+92:12 And my eye will see its delight on my enemies, and my ear will hear its delight on the wicked who set themselves against me.
+92:13 The righteous will grow green like a palm tree; he will grow like a cedar on Libanon.
+92:14 Those who are planted in the house of the LORD will grow green in the forecourts of our God.
+92:15 And even when they become old, they will yet bloom, be fruitful and fresh,
+92:16 that they may proclaim that the LORD is so pious, my refuge, and there is no wrong in him.
+NOTE: He does not regard the person, and does not help the cause of the godless, as they yet think.

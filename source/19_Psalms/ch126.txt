@@ -1,0 +1,15 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 126
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+126:1 Ein Lied im höhern Chor. Wenn der HERR die Gefangen Zion erlösen wird / So werden wir sein wie die Trewmende.
+NOTE: Das ist / Die Freude wird so gros sein / das wir sie kaum gleuben werden / vnd wird vns gleich sein / als trewmet es vns / vnd were nicht war.
+126:2 Denn wird vnser mund vol lachens vnd vnser zunge vol rhümens sein / Da wird man sagen vnter den Heiden / Der HERR hat grosses an jnen gethan.
+126:3 Der HERR hat Grosses an vns gethan / Des sind wir frölich.
+126:4 HERR wende vnser Gefengnis / Wie du die Wasser gegen mittage trockenest.
+126:5 Die mit Threnen seen / Werden mit freuden erndten.
+126:6 Sie gehen hin vnd weinen / vnd tragen edlen Samen / Vnd komen mit Freuden / vnd bringen jre Garben.

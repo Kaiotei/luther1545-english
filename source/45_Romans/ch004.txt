@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 4
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 WAS sagen wir denn von vnserm vater Abraham / das er funden habe nach dem fleisch?
+4:2 Das sagen wir / Jst Abraham durch die Werck gerecht / so hat er wol rhum / Aber nicht fur Gott.
+4:3 Was saget aber die schrifft? Abraham hat Gott gegleubet / vnd das ist jm zur Gerechtigkeit gerechnet.
+4:4 DEm aber / der mit wercken vmbgehet / wird der Lohn nicht aus gnade zugerechnet / sondern aus pflicht.
+4:5 Dem aber / der nicht mit wercken vmbgehet / Gleubet aber an den / der die Gottlosen gerecht macht / dem wird sein glaube gerechnet zur gerechtigkeit.
+4:6 NAch welcher weise auch Dauid sagt / Das die seligkeit sey allein des Menschen / welchem Gott zurechenet die gerechtigkeit / on zuthun der werck / da er spricht /
+4:7 Selig sind die / welchen jre vngerechtigkeit vergeben sind / Vnd Welchen jre sünde bedecket sind
+4:8 Selig ist der Man / welchem Gott keine sünde zurechnet.
+NOTE: Hie erweiset er mit zweien Exempeln / das verdienst nichts sey / sondern allein Gottes gnade.
+XREF: Psal. 32.
+4:9 NV diese seligkeit / gehet sie vber die beschneitung / oder vber die Vorhaut? Wir müssen je sagen / das Abraham sey sein glaube zur gerechtigkeit gerechnet.
+4:10 Wie ist er jm denn zugerechnet? Jn der Beschneitung / oder in der Vorhaut? On zweiuel nicht in der Beschneitung / sondern in der Vorhaut.
+NOTE: Denn Abraham gleubet vnd ward gelobet für gerecht / ehe denn er beschnitten ward / Gen xv Das je die Gnade vor dem werck sein müsse.
+4:11 Das zeichen aber in der Beschneitung empfieng er zum Siegel der gerechtigkeit des glaubens / welchen er noch in der Vorhaut hatte / Auff das er würde ein Vater aller / die da gleuben in der Vorhaut / das den selbigen solches auch gerechnet werde zur gerechtigkeit /
+4:12 Vnd würde auch ein Vater der beschneitung / Nicht alleine dere / die von der Beschneitung sind / Sondern auch dere / die wandeln in den fusstapffen des glaubens / welcher war in der Vorhaut vnsers vaters Abrahams.
+4:13 DEnn die verheissung / Das er solte sein der welt Erbe / ist nicht geschehen Abraham oder seinem Samen durchs Gesetz / sondern durch die gerechtigkeit des glaubens.
+4:14 Denn wo die vom Gesetz Erben sind / So ist der Glaube nichts / vnd die Verheissung ist abe.
+4:15 Sintemal das Gesetz richtet nur zorn an. Denn wo das Gesetz nicht ist / da ist auch keine vbertrettung.
+4:16 Derhalben mus die Gerechtigkeit durch den glauben komen / Auff das sie sey aus gnaden / vnd die Verheissung fest bleibe / allem Samen / Nicht dem alleine / der vnter dem Gesetz ist / sondern auch dem / der des glaubens Abraham ist / welcher ist vnser aller Vater.
+NOTE: Beide der Jüden vnd Heiden / Denn die gleubigen Heiden sind so wol Abrahams samen / als die Jüden.
+4:17 Wie geschrieben stehet / Jch habe dich gesetzt zum Vater vieler Heiden / fur Gott / dem du gleubet hast / Der da lebendig machet die Todten / vnd ruffet dem das nicht ist / das es sey.
+XREF: Gen. 17.
+4:18 VND der hat gegleubet auff Hoffnung / da nichts zu hoffen war / Auff das er würde ein Vater vieler Heiden. Wie denn zu jm gesagt ist / Also sol dein Same sein.
+NOTE: Wer Gott gleubet der gibt jm seine Ehre / als das er warhafftig / allmechtig / weise / gut sey. Also erfüllet der glaube die ersten drey Gebot / vnd macht den Menschen gerecht fur Gott / Das ist denn der rechte Gottesdienst.
+4:19 Vnd er ward nicht schwach im glauben / sahe auch nicht an seinen eigen Leib / welcher schon erstorben war / weil er fast hundert jerig war / Auch nicht den erstorben Leib der Sara.
+4:20 Denn er zweiuelt nicht an der verheissung Gottes durch vnglauben / Sondern ward starck im glauben / vnd gab Gott die Ehre /
+4:21 vnd wuste auffs allergewissest / das / was Gott verheisset das kan er auch thun.
+4:22 Darumb ists jm auch zur Gerechtigkeit gerechnet.
+XREF: Gen. 15.
+4:23 DAS ist aber nicht geschrieben allein vmb seinen willen / das jm zugerechnet ist /
+4:24 Sondern auch vmb vnsern willen / welchen es sol zugerechnet werden / So wir gleuben an den / der vnsern HErrn Jhesum aufferwecket hat / von den Todten /
+4:25 Welcher ist vmb vnser Sünde willen da hin gegeben / Vnd vmb vnser Gerechtigkeit willen aufferwecket.

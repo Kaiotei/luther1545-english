@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Lamentations (Klagelieder) 1
+# German short name: Kla
+# Folder: 25_Lamentations
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 How desolate lies the city that was full of people? She is like a widow; she who was a princess among the heathen, and a queen in the lands, must now serve.
+1:2 She weeps in the night, so that the tears run down her cheeks. There is no one among all her friends who comforts her; all her neighbours despise her, and have become her enemies.
+1:3 Juda is captive in misery and hard service; she dwells among the heathen, and finds no rest; all her persecutors treat her badly.
+1:4 The streets to Zion lie waste, because no one comes to any feast; all her gates stand desolate; her priests sigh; her virgins look miserable, and she is grieved.
+1:5 Her adversaries soar aloft; it goes well with her enemies; for the LORD has made her full of misery because of her great sin; and her children are carried away captive before the enemy.
+1:6 All adornment is gone from the daughter of Zion; her princes are like the rams that find no pasture, and go weary before the driver.
+1:7 Jerusalem thinks in this time how miserable and forsaken she is, and how much good she has had from of old, since all her people lie low under the enemy, and no one helps her. Her enemies look on her with delight, and mock her sabbaths.
+1:8 Jerusalem has sinned; therefore she must be like an unclean woman. All who honoured her despise her now, because they see her shame; but she sighs, and has turned back.
+1:9 Her filth clings to her hem; she had not thought that it would go so with her at last. She is indeed cast down too horribly, and besides has no one who comforts her. Ah LORD, look on my misery, for the enemy boasts greatly.
+1:10 The enemy has laid his hand on all her treasures; for she had to look on as the heathen went into her sanctuary, of whom you commanded that they should not come into your congregation.
+1:11 All her people sigh and go after bread; they give their treasures for food, to refresh the soul. Ah LORD, do look and see how vile I have become.
+1:12 I say to you, all who pass by: Do look and see whether there is any pain like my pain, which has struck me; for the LORD has made me full of misery on the day of his fierce wrath.
+1:13 He has sent a fire from on high into my bones, and let it rage; he has set a net for my feet, and thrown me back; he has made me a wilderness, so that I must mourn daily.
+1:14 My heavy sins have been awakened by his punishment, and have come upon my neck in heaps, so that all my strength fails me. The Lord has so dealt with me that I cannot get up.
+1:15 The Lord has trampled all my strong men that I had; he has had a feast proclaimed over me, to destroy my young men. The Lord has let the virgin daughter Juda tread a winepress.
+1:16 Therefore I weep so, and both my eyes flow with water, because the comforter who should refresh my soul is far from me. My children are gone, for the enemy has got the upper hand.
+1:17 Zion stretches out her hands, and yet there is no one who comforts her; for the LORD has commanded his enemies round about Jacob, so that Jerusalem must be among them like an unclean woman.
+1:18 The LORD is righteous, for I have been disobedient to his mouth. Hear, all peoples, and look on my pain; my virgins and young men have gone into captivity.
+1:19 I called on my friends, but they have deceived me; my priests and elders in the city have wasted away, for they go after bread to refresh their souls.
+1:20 Ah LORD, do look how anxious I am, so that it hurts me in the body; my heart churns within my body, for I am deeply grieved. Outside the sword has made me a widow, and in the house death.
+1:21 One hears well that I sigh, and yet I have no comforter. All my enemies hear of my misfortune, and rejoice that you do it. So let the day come that you proclaim, that it shall go with them as with me.
+1:22 Let all their wickedness come before you, and deal with them as you have dealt with me because of all my iniquity; for my sighing is much, and my heart is grieved.

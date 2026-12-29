@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 27
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 And the daughters of Zelaphehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasse, among the families of Manasse, the son of Joseph, by name Mahela, Noa, Hagla, Milca, and Thirza, came near,
+NOTE: Daughters of Zelaphehad.
+27:2 and stepped before Mose and before Eleasar the priest, and before the princes and the whole congregation, before the door of the hut of the foundation, and said:
+27:3 Our father has died in the wilderness, and was not among the congregation that rebelled against the LORD in the faction of Korah, but has died in his own sin, and had no sons.
+27:4 Why then shall our father's name go under among his family, though he has no son? Give us also a property among our father's brothers.
+XREF: Num. 16.
+27:5 Mose brought their case before the LORD.
+27:6 And the LORD said to him:
+27:7 The daughters of Zelaphehad have spoken rightly. You shall give them an inherited property among their father's brothers, and you shall turn their father's inheritance to them.
+27:8 And say to the children of Jsrael: When anyone dies and has no sons, then you shall turn his inheritance to his daughter.
+27:9 If he has no daughter, you shall give it to his brothers.
+27:10 If he has no brothers, you shall give it to his uncles.
+27:11 If he has no uncles, you shall give it to his nearest kinsfolk who belong to him in his family, that they take it. That shall be a law and right for the children of Jsrael, as the LORD has commanded Mose.
+27:12 And the LORD said to Mose: Climb up onto these mountains Abarim and look at the land that I will give to the children of Jsrael.
+27:13 And when you have seen it, you shall be gathered to your people, as your brother Aaron is gathered,
+27:14 because you were disobedient to my word in the wilderness of Zin, over the quarrel of the congregation, when you should have sanctified me through the water before them. That is the quarrel-water at Kades in the wilderness of Zin.
+27:15 And Mose spoke with the LORD and said:
+27:16 May the LORD, the God over all living flesh, set a man over the congregation,
+27:17 who goes out and in before them and leads them out and in, so that the congregation of the LORD be not like the sheep without a shepherd.
+XREF: Num. 20.; Deut. 32.
+27:18 And the LORD said to Mose: Take to yourself Josua the son of Nun, who is a man in whom the spirit is, and lay your hands on him,
+27:19 and set him before Eleasar the priest and before the whole congregation, and command him before their eyes,
+27:20 and lay your glory on him, that the whole congregation of the children of Jsrael obey him.
+NOTE: That will perhaps have been a special manner, that Mose laid the staff or the hand on Josua's head; just as one is accustomed to anoint kings, or to receive fiefs, all of which must have a manner and ceremony.
+27:21 And he shall step before Eleasar the priest; he shall ask counsel for him through the manner of the Light before the LORD. According to his mouth they shall go out and in, both he and all the children of Jsrael with him, and the whole congregation.
+NOTE: That is the Light on the breast of the high priest, Exo. 28. From this some say that when God had answered the priest's question, and it was to be yes, the Light gave off a gleam. But afterward the kings used it so when they asked God for counsel, as 1 Re. 28 and 30.
+XREF: Deut. 3.; Exod. 28.
+27:22 Mose did as the LORD had commanded him, and took Josua and set him before Eleasar the priest and before the whole congregation,
+27:23 and laid his hand on him and commanded him, as the LORD had spoken with Mose.

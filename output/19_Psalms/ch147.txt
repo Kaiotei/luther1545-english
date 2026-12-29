@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 147
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+147:1 Praise the LORD, for to praise our God, that is a costly thing; such praise is lovely and beautiful.
+147:2 The LORD builds Jerusalem, and brings together the scattered of Jsrael.
+147:3 He heals those who are broken in heart, and binds up their pains.
+147:4 He counts the stars, and calls them all by name.
+147:5 Our Lord is great and of great strength, and it is beyond grasping how he rules.
+147:6 The LORD raises up the miserable, and pushes the godless to the ground.
+147:7 Sing to the LORD in turn with thanks, and praise our God with harps,
+147:8 who covers the heaven with clouds, and gives rain on earth, who lets grass grow on mountains,
+147:9 who gives the cattle their fodder, the young ravens that call on him.
+147:10 He has no delight in the strength of the horse, nor pleasure in anyone's legs.
+147:11 The LORD has pleasure in those who fear him, who hope in his goodness.
+147:12 Praise the LORD, Jerusalem; praise your God, Zion.
+147:13 For he makes fast the bars of your gates, and blesses your children within you.
+147:14 He makes peace for your borders, and satisfies you with the best wheat.
+147:15 He sends his speech on earth; his Word runs swiftly.
+147:16 He gives snow like wool; he scatters hoarfrost like ashes.
+147:17 He throws his hailstones like morsels; who can remain before his frost?
+NOTE: He makes such winter and frost that one must have fire; otherwise no one could remain before it.
+147:18 He speaks, and it melts; he lets his wind blow, and it thaws.
+147:19 He shows Jacob his Word, Jsrael his customs and statutes.
+147:20 He does so to no heathen, nor lets them know his statutes. Halelu ia.

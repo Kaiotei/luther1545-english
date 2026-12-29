@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 12
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 If you will do good, see to it when you do it, so you earn thanks with it.
+12:2 Do good to the pious, so it will be richly repaid to you. If not by him, it surely happens from the LORD.
+12:3 But it will not go well with the evil knaves, who do not thank for the good deed.
+12:4 Give to the God-fearing, and do not have mercy on the godless.
+12:5 Do good to the wretched, and do not give to the godless. Keep your bread from him, and give him nothing, so that he not be strengthened thereby, and tread you under.
+12:6 You will yet receive twice as much wickedness through him as you have done him good. For the All-highest is an enemy to the godless, and will punish the godless.
+12:7 When it goes well with one, one cannot rightly recognize a friend. But when it goes ill, the enemy also cannot hide himself.
+12:8 For when it goes well with one, that vexes his enemy. But when it goes ill, the friends also yield from him.
+12:9 Nevermore trust your enemy.
+12:10 For just as the iron always rusts again, so he also does not leave his tricks.
+12:11 And even if he already bows and bends, yet hold to yourself, and guard yourself from him. And even if you polish at him as at a mirror, yet he remains rusty.
+12:12 Do not draw him to you, so that he not thrust you away, and step into your place. Do not set him beside you, so that he not strive after your seat, and at last you have to think of my words, and then it will repent you.
+12:13 Just as when a snake-charmer is bitten, no one pities that, as little as that when one goes about with wild beasts and is torn by them. So it also goes with him who hangs himself on the godless, and mixes himself into their sin.
+12:14 He does remain a while with you, but when you stumble, he does not endure.
+12:15 The enemy does give good words, and laments you greatly, and sets himself friendly.
+12:16 He can also weep at it. But in the heart he thinks how he may fell you into the pit. And if he gets room, he cannot be sated with your blood.
+12:17 If anyone will do you harm, he is the first,
+12:18 and sets himself as if he would help you, and falls on you treacherously.
+12:19 He will shake his head, and laugh into his fist, mock you, and throw up his mouth.

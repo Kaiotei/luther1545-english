@@ -1,0 +1,78 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 15
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 The lot of the tribe of the children of Juda among their families was the border of Edom at the wilderness of Zin, which borders toward midday on the corner of the midday lands,
+NOTE: Inheritance of the tribe of Juda.
+15:2 so that their midday border was from the corner at the Salt Sea, that is, from the tongue that goes toward midday,
+15:3 and comes out from there up to Akrabbim, and goes through Zin, and goes up again from the midday side toward KadesBarnea, and goes through Hezron, and goes up to Adar, and bends around Karkaa,
+15:4 and goes through Azmon, and comes out at the brook of Egypti, so that the end of the border becomes the sea. That be your border toward midday.
+XREF: Num. 34.
+15:5 But the morning border is from the Salt Sea on to the end of the Jordan. The border toward midnight is from the tongue of the sea that is at the place of the Jordan,
+15:6 and goes up to BethHagla, and draws itself from the midnight side to BethAraba, and comes up to the stone Bohen of the son of Ruben,
+15:7 and goes up to Debir from the valley Achor, and from the midnight place that looks toward Gilgal, which lies opposite the ascent to Adumim, which lies on the midday side at the water. After that it goes to the water EnSemes, and comes out at the well Rogel.
+15:8 After that it goes up to the valley of the son of Hinnam, along the side of the Jebusite, who dwells on the midday side, that is Jerusalem, and comes up onto the peak of the mountain that lies before the valley Hinnam on the evening side, which borders on the corner of the valley Raphaim toward midnight.
+15:9 After that it comes from that same mountain's peak to the water-well Nephthoah, and comes out to the cities of the mountain Ephron, and inclines toward Baala, that is KiriathJearim,
+15:10 and bends around from Baala toward the evening to the mountain Seir, and goes along the side of the mountain Jearim on the midnight side, that is Chessalon, and comes down to BethSemes, and goes through Thimna,
+15:11 and breaks out along the side of Ekron toward the midnight side, and draws itself toward Sichron, and goes over the mountain Baala, and comes out at Jabneel, so that its last is the sea.
+15:12 But the border toward the evening is the great sea. That is the border of the children of Juda round about in their families.
+15:13 But to Caleb the son of Jephunne his part was given among the children of Juda, according as the LORD commanded Josua, namely the KiriathArba of the father of Enak, that is Hebron.
+NOTE: Caleb's inheritance.
+15:14 And Caleb drove out from there the three sons of Enak, Sesai, Ahiman, and Thalmai, born of Enak,
+15:15 and went up from there to the inhabitants of Debir; but Debir was called KiriathSepher in former times.
+15:16 And Caleb said: Whoever strikes and wins KiriathSepher, to him I will give my daughter Achsa as wife.
+15:17 Then Athniel, the son of Kenas, the brother of Caleb, won it; and he gave him his daughter Achsa as wife. Jud. 1.
+15:18 And it came to pass, when she moved in, she was advised to ask her father for a field; and she got down from the donkey. Then Caleb said to her: What is the matter with you?
+15:19 She said: Give me a blessing; for you have given me a midday land; give me also springs of water. Then he gave her springs above and below.
+15:20 This is the inheritance of the tribe of the children of Juda among their families.
+15:21 And the cities of the tribe of the children of Juda, from one corner to the other, at the border of the Edomites toward midday, were these: Kapzeel, Eder, Jagur,
+NOTE: Cities of the tribe of Juda.
+15:22 Kina, Dimona, AdAda,
+15:23 Kedes, Hazor, Jthnan,
+15:24 Siph, Telem, Bealoth,
+15:25 HazorHadata, Kirioth Hezron, that is Hazor,
+15:26 Amam, Sema, Molada,
+15:27 HazarGadda, Hesinon, BethPalet,
+15:28 HazarSual, BeerSeba, Bis iothJa,
+15:29 Baela, Jijm, Azem,
+15:30 Eldolad, Chesil, Harma,
+15:31 Ziklag, Madmanna, SanSanna,
+15:32 Lebaoth, Silhim, Ain, Rimon. These are twenty-nine cities and their villages.
+15:33 But in the valleys were Esthaol, Zarea, Asna,
+15:34 Sanoah, EnGanim Thapuah, Enam,
+15:35 Jarmuth, Adullam, Socho, Aseka,
+15:36 Saeraim, Adithaim Gedera, Giderothaim. These are fourteen cities and their villages.
+15:37 Zenan, Hadasa, MigdalGad,
+15:38 Dilean, Mizpe, Jakthiel,
+15:39 Lachis, Bazekath, Eglon,
+15:40 Chabon, Lahmam, Cithlis,
+15:41 Gederoth, Beth-Dagon, Naema, Makeda. These are sixteen cities and their villages.
+15:42 Libna, Ether, Asan,
+15:43 Jephthah, Asna, Nezib,
+15:44 Regila, Achsib, Maresa. These are nine cities and their villages.
+15:45 Ekron with its daughters and villages.
+15:46 From Ekron and to the sea, all that reaches to Asdod, and their villages.
+15:47 Asdod with its daughters and villages. Gasa with its daughters and villages, as far as the water of Egypti; and the great sea is its border.
+15:48 But on the mountains were Samir, Jathir, Socho,
+15:49 Danna, KiriathSanna, that is Debir,
+15:50 Anab, Esthemo, Anim,
+15:51 Gosen, Holon, Gilo. These are eleven cities and their villages.
+15:52 Arab, Duma, Esean,
+15:53 Janum, BethThapuah, Apheka,
+15:54 Humta, KiriathArba, that is Hebron, Zior. These are nine cities and their villages.
+15:55 Maon, Carmel, Siph, Juta,
+15:56 Jesreel, Jakdeam, Sanoah,
+15:57 Kain, Gibea, Thimna. These are ten cities and their villages.
+15:58 Halhul, Bethzur, Gedor,
+15:59 Maarath, BethAnoth, Elthekon. These are six cities and their villages.
+15:60 KiriathBaal, that is KiriathJearim, Harabba: two cities and their villages.
+15:61 But in the wilderness were BethAraba, Middin, Sechacha,
+15:62 Nibsan, and the Salt-city, and Engeddi. These are six cities and their villages.
+15:63 But the Jebusites dwelt at Jerusalem, and the children of Juda could not drive them out. So the Jebusites remained with the children of Juda at Jerusalem until this day.
+NOTE: Jebusites.
+NOTE: Dauid drove them out afterward. 2 Sam. 5.
+XREF: 2. Reg. 5.

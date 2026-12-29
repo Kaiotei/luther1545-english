@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 24
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 Behold, the LORD showed me two baskets of figs, set before the temple of the LORD (after the king of Babel NebucadNezar had carried away Jechania the son of Joiakim, the king of Juda, together with the princes of Juda, carpenters and smiths from Jerusalem, and brought them to Babel).
+24:2 In the one basket were very good figs, like the first ripe figs; in the other basket were very bad figs, so that one could not eat them, so bad were they.
+24:3 And the LORD said to me, Jeremia, what do you see? I said, Figs. The good figs are very good, and the bad are very bad, so that one cannot eat them, so bad are they.
+24:4 Then the word of the LORD came to me, and said,
+24:5 thus says the LORD, the God of Jsrael, Just as these figs are good, so will I graciously take up the captives of Juda, whom I have let go from this place into the land of the Chaldeans.
+24:6 And I will look on them graciously, and will bring them back into this land, and will build them up and not break them down; I will plant them and not uproot them.
+24:7 And I will give them a heart, that they shall know me, that I am the LORD; and they shall be my people, and I will be their God; for they will turn to me with their whole heart.
+24:8 But as the bad figs are so bad that one cannot eat them, says the LORD, so will I give up Zedekia the king of Juda, together with his princes, and what remains at Jerusalem, and remains in this land, and those who dwell in the land of Egypt.
+24:9 I will bring calamity upon them, and let them remain in no kingdom on earth, so that they shall be put to shame, a proverb, a fable and a curse, in all places to which I will drive them.
+24:10 And I will send sword, hunger and pestilence among them, until they perish from the land that I gave to them and their fathers.
+XREF: Jere. 29.

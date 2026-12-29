@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 7
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 It came to pass in the time of Ahas the son of Jotham, the son of Vsia, the king of Juda, that ReZin the king of Syria and Pekah the son of Remalia, the king of Jsrael, went up to Jerusalem to fight against it; but they could not win.
+NOTE: Rezin. Pekah.
+7:2 Then it was told to the house of Dauid: The Syrians rely on Ephraim. Then his heart shook, and the heart of his people, as the trees in the forest shake from the wind.
+XREF: 4. Reg. 16.
+7:3 But the LORD said to Jesaia: Go out to meet Ahas, you and your son Sear Jasub, at the end of the water conduit at the upper pool, on the way by the dyer's field,
+7:4 and say to him: Take heed and be still; do not fear, and let your heart be undismayed before these two smoking firebrand stumps, namely before the wrath of ReZin with the Syrians, and of the son of Remalia,
+7:5 because the Syrians have made an evil counsel against you, together with Ephraim and the son of Remalia, and say:
+7:6 We will go up to Juda and stir it up, and divide it among us, and make the son of Tabeal king in it.
+7:7 For thus says the Lord LORD: It shall not stand nor go so;
+7:8 but as Damascus is the head in Syria, so shall ReZin be the head at Damasco. And within five and sixty years it shall be over with Ephraim, so that they are no longer a people.
+7:9 And as Samaria is the head in Ephraim, so shall the son of Remalia be the head at Samaria. If you do not believe, you will not remain.
+7:10 And the LORD spoke again to Ahas and said:
+7:11 Ask for yourself a sign from the LORD your God, be it down below in hell or up above in the height.
+7:12 But Ahas said: I will not ask, that I may not tempt the LORD.
+7:13 Then he said: Well then, hear, you of the house of Dauid: Is it too little for you that you weary the people, must you also weary my God?
+7:14 Therefore the Lord himself will give you a sign: Behold, a virgin is with child, and will bear a son, whom she will call Jmmanuel.
+7:15 Butter and honey he will eat, that he may know to reject evil and choose good.
+7:16 For before the boy learns to reject evil and choose good, the land that you dread will be forsaken by its two kings. Math. 1; Luc. 1.
+7:17 But the Lord will let days come upon you, upon your people and upon your father's house, which have not come since the time Ephraim was separated from Juda, through the king of Assyria.
+7:18 For at that time the LORD will hiss for the fly at the end of the waters in Egypt, and for the bee in the land of Assur,
+NOTE: Assur.
+7:19 that they come and all settle in the dry brooks and in the clefts of the stones, and in all hedges and in all bushes.
+7:20 At that same time the Lord will shave off the head and the hair on the feet, and take away the beard, by a hired razor, namely by those who are beyond the water, as by the king of Assyria.
+NOTE: The king of Assyria is called a hired or contracted razor, for God uses him for a time to punish his people.
+7:21 At that same time a man will raise a herd of cows and two flocks,
+7:22 and will have so much to milk that he will eat butter; for butter and honey will be eaten by whoever remains in the land.
+7:23 For it will happen at that time that where now a thousand vines stand, worth a thousand silverlings, there will be thorns and hedges,
+7:24 so that one must go there with arrows and bow. For in the whole land there will be thorns and hedges,
+NOTE: That is, the land will lie desolate, without people who work it.
+7:25 so that one also cannot come to all the mountains which one is accustomed to hoe with mattocks, for dread of the thorns and hedges; but one will let oxen go there and sheep tread on them.

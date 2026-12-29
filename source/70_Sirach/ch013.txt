@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 13
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 WEr Pech angreifft / der besudelt sich damit / Vnd wer sich gesellet zum Hoffertigen / der lernet hoffart.
+13:2 GEselle dich nicht zum Gewaltigen vnd Reichen / Du ledest sonst eine schwere Last auff dich.
+13:3 Was sol dir der jrdene Topff / bey dem ehrne Topff? Denn wo sie an einander stossen / So zubricht er.
+13:4 DEr reiche thut vnrecht / Vnd trotzt noch dazu / Aber der Arme mus leiden / vnd da zu dancken.
+13:5 So lange du jm nütz bist / brauchet er dein / Aber wenn du nicht mehr kanst / so lesst er dich faren.
+13:6 Weil du hast / so zeret er mit dir / vnd bekümmert jn nichts / das du verdirbest.
+13:7 Wenn er dein bedarff / Kan er dich fein effen / vnd lechelt dich an / verheisst dir viel / vnd gibt dir die besten wort / vnd spricht / bedarffstu etwas?
+13:8 Vnd ledet dich ein mal oder drey zu gast betrieglich / Bis er dich vmb das deine bringe / vnd spotte dein zu letzt.
+13:9 Vnd wenn er gleich deine Not sihet / lesst er dich doch faren / vnd schüttelt den Kopff vber dich.
+13:10 Darumb sihe zu / das dich deine einfeltigkeit nicht betriege /
+13:11 vnd in vnglück bringe.
+13:12 WEnn dich ein Gewaltiger wil zu sich ziehen / so wegere dich / so wird er dich deste mehr zu jm ziehen.
+13:13 Dringe dich nicht selbs zu jm / Das du nicht verstossen werdest / Fleuchs auch nicht zu seer / das man dich zur not brauchen künde.
+13:14 Were dich nicht / so er dir etwas befilhet / Aber verlas dich nicht drauff das er dir seer gemein ist. Denn er versucht dich damit / vnd mit seinen freundlichen geberden holet er dich aus.
+13:15 Wenn er vngnedig wird / so bleibets nicht bey solchen freundlichen worten /
+13:16 vnd schertzet nicht mit straffen vnd gefengnis.
+13:17 Darumb hüte dich / vnd sihe dich wol fur /
+13:18 du lebest in grosser fahr.
+13:19 EJn jglich Thier helt sich zu seines gleichen /
+13:20 So sol ein jglich Mensch sich gesellen zu seines gleichen.
+13:21 Es ist eben als wenn sich der Wolff zum Schaf gesellet / wenn ein Gottloser sich zum Fromen gesellet.
+13:22 Wie Hyena mit dem Hunde sich gesellet / Also auch der Reiche mit dem Armen.
+NOTE: Hyena ist ein Thier in Egypten das lernt einen Hund ruffen bey seinem namen / wie ein Mensch / vnd frisset jn.
+13:23 Wie der Lew das wild frisst in der heide / So fressen die Reichen die Armen.
+13:24 Wie dem Hoffertigen vnwerd ist / was gering ist / Also ist der Arme dem Reichen auch vnwerd.
+13:25 Wenn der Reiche fallen wil / so helffen jm seine Freunde auff / Wenn der Arme fellet / stossen jn auch seine Freunde zu boden.
+13:26 Wenn ein Reicher nicht recht gethan hat / so sind viel die jm vberhelffen / Wenn er sich mit worten vergriffen hat / so mus mans lassen recht sein.
+13:27 Wenn aber ein Armer nicht recht gethan hat / so kan mans auffmutzen / Vnd wenn er gleich weislich redet / So findets doch keine stat.
+13:28 Wenn der Reiche redet / so schweiget jederman / vnd sein wort hebt man in den Himel /
+13:29 Wenn aber der Arme redet / so spricht man / Wer ist der? Vnd so er feilet / so mus er her halten.
+13:30 REichthum ist wol gut / wenn man es on sünde brauchet / Aber armut des Gottlosen leret jn viel böses reden.
+13:31 WAs einer im sinn hat / das sihet man jm an den augen an / es sey guts oder böses /
+13:32 Hat er guts im sinn / so sihet er frölich auff. Wer aber mit heimlichen tücken vmbgehet / Kan nicht ruge dafur haben.

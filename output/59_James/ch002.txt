@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — James (Jakobus) 2
+# German short name: Jak
+# Folder: 59_James
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 Dear brothers, do not hold that the faith in Jhesum Christ, our Lord of glory, allows respect of the person.
+2:2 For if there came into your assembly a man with a golden ring and with a splendid garment, but there came also a poor man in an unclean garment,
+2:3 and you look at him who wears the splendid garment, and say to him, Sit here in the best place, and say to the poor man, Stand there, or sit here at my feet,
+2:4 And do not consider it rightly, but you become judges, and make evil distinction.
+2:5 Listen, my dear brothers: has not God elected the poor in this world, who are rich in faith and heirs of the kingdom which he has promised to those who hold him dear?
+2:6 But you have done dishonor to the poor man. Are not the rich those who practice violence against you and drag you before courts?
+2:7 Do they not slander the good name by which you are named?
+2:8 If you fulfill the royal law according to the Scripture, Love your neighbor as yourself, then you do well.
+2:9 But if you respect the person, you commit sin, and are punished by the Law as the transgressors.
+2:10 For if anyone keeps the whole Law, and sins in one point, he is wholly guilty of it.
+2:11 For he who has said, You shall not commit adultery, has also said, You shall not kill. Now if you do not commit adultery, but kill, you are a transgressor of the Law.
+2:12 So speak and so do, as those who shall be judged through the law of freedom.
+2:13 But an unmerciful judgment will go over him who has not done mercy. And mercy boasts against judgment.
+XREF: Leui. 19.
+2:14 What does it help, dear brothers, if anyone says he has faith, and yet does not have the works? Can the faith save him too?
+2:15 But if a brother or sister were naked and had lack of daily food,
+2:16 and someone among you were to say to them, God provide for you, warm yourselves and fill yourselves, but gave them nothing of what is the body's need, what would that help them?
+2:17 So also faith, if it does not have works, is dead in itself.
+2:18 But someone might say, You have the faith, and I have the works. Show me your faith with your works, then I will also show you my faith with my works.
+2:19 You believe that there is one single God? You do well in that. The devils believe it too, and tremble.
+2:20 But do you want to know, you vain human, that faith without works is dead?
+2:21 Has not Abraham our father become righteous through the works, when he offered his son Jsaac on the altar?
+2:22 There you see that faith has worked along in his works, and through the works faith has become perfect.
+2:23 And the Scripture is fulfilled that says, Abraham believed God, and it is reckoned to him for righteousness, and he is called a friend of God.
+2:24 So you see now that human becomes righteous through the works, not through faith alone.
+2:25 In the same way the harlot Rahab, has she not become righteous through the works, when she took up the messengers and let them out another way?
+2:26 For just as the body without spirit is dead, so also faith without works is dead.
+XREF: Gen. 22; Gen. 13; Josu. 2; Ebre. 11.

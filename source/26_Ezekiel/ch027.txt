@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 27
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 VND des HERRN wort geschach zu mir / vnd sprach /
+27:2 Du menschenkind / Mache eine Wehklage vber Tyrum /
+27:3 vnd sprich zu Tyro / die da ligt fornen am Meer / vnd mit vielen Jnseln der völcker handelt / so spricht der HErr HERR / O Tyrus / du sprichst / Jch bin die Allerschönste.
+27:4 Deine grentze sind mitten im Meer / vnd deine Bawleut haben dich auffs allerschönste zugericht /
+NOTE: Wie ander Fürsten / Stedte vnd Dörffer / ecker / etc. auff dem land haben / Also war Tyrus gewaltig auff dem Meer.
+27:5 Sie haben alle deine Taffelwerck aus fladernholtz vom Sanir gemacht / vnd die Cedern von dem Libano füren lassen / vnd deine Mastbewme dar aus gemacht /
+27:6 vnd deine Ruder von eichen aus Basan / vnd deine bencke von Elffenbein / vnd die köstlichen gestüle aus den Jnseln Chithim.
+27:7 Dein Segel war von gestickter seiden aus Egypten / das es dein Panir were / vnd deine Decken von geler seiden vnd purpur / aus den Jnseln Elisa.
+27:8 DJE von Zidon vnd Aruad waren deine Ruderknecht / vnd hattest geschickte Leute zu Tyro zuschiffen.
+27:9 Die Eltesten vnd klugen von Gebal musten deine Schiff zimmern / Alle schiff im Meer vnd Schiffleut fand man bey dir / die hatten jre Hendel in dir.
+27:10 Die aus Persia / Lydia vnd Lybia / waren dein Kriegsvolck / die jre Schild vnd Helm in dir auff hiengen / vnd haben dich so schöne gemacht.
+27:11 Die von Aruad waren vnter deinem Heer / rings vmb deine mauren / vnd Wechter auff deinen Thürnen / die haben jre Schild allenthalben von deinen mauren herab gehangen / vnd dich so schöne gemacht.
+27:12 DV hast deinen Handel auff dem Meer gehabt / vnd allerley wahr / silber / eisen / zihn vnd bley / auff deine Merckt bracht.
+27:13 Jauan / Thubal vnd Mesech / haben mit dir gehandelt / vnd haben dir leibeigen Leute vnd ertz auff deine Merckt bracht.
+27:14 Die von Thogarma haben dir Pferd vnd Wagen / vnd Maulesel auff deine Merckt bracht.
+27:15 Die von Dedan sind deine Kauffleut gewest / vnd hast allenthalben in den Jnseln gehandelt / die haben dir Elffenbein vnd Hebenholtz verkaufft.
+27:16 DJe Syrer haben bey dir geholet deine Erbeit / was du gemacht hast / vnd Rubin / purpur / tappet / seiden vnd sammet / vnd Chrystallen / auff deine Merckt bracht.
+27:17 Juda vnd das land Jsrael haben auch mit dir gehandelt / vnd haben dir weitzen von Minnith / vnd balsam / vnd honig vnd öle / vnd mastich auff deine Merckte bracht.
+27:18 Da zu hat auch Damascus bey dir geholet / deine erbeit vnd allerley wahr / vmb starcken wein vnd köstliche wolle.
+27:19 DAN vnd Jauan vnd Mehusal / haben auch auff deine Merckte bracht / eisenwerck / Casia vnd Calmus / das du da mit handletest.
+27:20 Dedan hat mit dir gehandelt / mit Decken / darauff man sitzet.
+27:21 Arabia vnd alle Fürsten von Kedar haben mit dir gehandelt / mit schafen / widdern vnd böcken.
+27:22 Die kauffleut aus Saba vnd Raema / haben mit dir gehandelt / vnd allerley köstliche specerey / vnd Edelstein vnd gold / auff deine Merckt bracht.
+27:23 Haran vnd Canne vnd Eden sampt den Kauffleuten aus Seba / Assur vnd Kilmad sind auch deine Kauffleute gewest.
+27:24 DJE haben alle mit dir gehandelt / mit köstlichem Gewand / mit seidenen vnd gestickten Tüchern / welche sie in köstliche Kasten / von Cedern gemacht vnd wol verwaret / auff deine Merckt gefürt haben.
+27:25 Aber die Meerschiff sind die furnemesten auff deinen Merckten gewest / Also bistu seer reich vnd prechtig worden mitten im Meer /
+27:26 vnd deine Schiffleute haben dir auff grossen wassern zugefüret. Aber ein Ostwind wird dich mitten auff dem Meer zubrechen /
+27:27 Also / das deine Wahr / Keuffleute / Hendeler / Fergen / Schiffherrn / vnd die so die Schiff machen / vnd deine Hantierer / vnd alle deine Kriegsleute / vnd alles Volck in dir / mitten auff dem Meer vmbkomen werden / zur zeit / wenn du vntergehest.
+27:28 Das auch die Anfurt erbeben werden / fur dem geschrey deiner Schiffherrn /
+27:29 Vnd alle die an den Rudern ziehen / sampt den Schiffknechten vnd Meistern / werden aus den Schiffen ans Land tretten /
+27:30 vnd laut vber dich schreien / bitterlich klagen / vnd werden staub auff jre Heubter werffen / vnd sich in der Asschen weltzen.
+27:31 Sie werden sich kalh bescheren vber dir / vnd Secke vmb sich gürten / vnd von hertzen bitterlich vmb dich weinen vnd trauren.
+27:32 ES werden auch jre Kinder dich klagen / Ah wer ist jemals auff dem Meer so stille worden / wie du Tyrus?
+27:33 Da du deinen Handel auff dem Meer triebest / da machtestu viel Lender reich / ja mit der menge deiner wahr / vnd deiner kauffmanschafft / machtestu reich die Könige auff Erden.
+27:34 Nu aber bistu vom Meer in die rechte tieffe Wasser gestürtzt / das dein Handel vnd alle dein Volck in dir vmbkomen ist.
+27:35 Alle die in Jnsulen wonen / erschrecken vber dir / vnd jre Könige entsetzen sich / vnd sehen jemerlich.
+27:36 Die Kauffleut in Lendern pfeiffen dich an / das du so plötzlich vntergangen bist / vnd nicht mehr auff komen kanst.

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 20
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 DA aber PasHur ein son Jmmer des Priesters / so zum öbersten im hause des HERRN gesetzt war / Jeremiam hörete solche wort weissagen /
+20:2 schlug er den Propheten Jeremiam / vnd warff jn ins Gewelbe vnter dem öberthor BenJamin / welchs am hause des HERRN ist.
+20:3 VND da es morgen ward / zoch Pashur Jeremiam aus dem Gewelb / Da sprach Jeremia zu jm / der HERR heisset dich nicht Pashur / sondern Magur vmb vnd vmb.
+NOTE: PASHUR / Kompt her von Pas / das heisst / breit / vnd Hur / weis.
+NOTE: MAGUR / Heist furcht. So verkeret nu Jeremias dem seinen namen. Als solt er sagen / Du solt nicht so gros / breit vnd weis her gehen / wie dein name laut / Sondern furcht vnd schrecken sol vmb vnd vmb dich her sein / das es enge vnd schwartz gnug vmb dich sey.
+20:4 Denn so spricht der HERR / Sihe / Jch wil dich sampt allen deinen Freunden / in die furcht geben / vnd sollen fallen durchs schwert jrer Feinde / das soltu mit deinen augen sehen / Vnd wil das gantze Juda in die hand des Königes zu Babel vbergeben / der sol sie wegfüren gen Babel / vnd mit dem schwert tödten.
+20:5 Auch wil ich alle güter dieser Stad sampt allem das sie geerbeitet / vnd alle Kleinot / vnd alle Schetze der könige Juda / in jrer Feinde hand geben / das sie die selbigen rauben / nemen vnd gen Babel bringen.
+20:6 Vnd du Pashur solt mit allen deinen Hausgenossen / gefangen gehen vnd gen Babel komen / Da selbs soltu sterben vnd begraben werden / sampt allen deinen Freunden / welchen du Lügen predigest.
+20:7 HERR / Du hast mich vberredt / vnd ich hab mich vberreden lassen / Du bist mir zu starck gewest / vnd hast gewonnen / Aber ich bin drüber zum Spot worden teglich / vnd jederman verlachet mich.
+NOTE: Das ich solch predigamt habe an genomen / vnd ich nicht gewust / das die Leute so böse weren / vnd das predigen so viel vnd grosse fahr hette.
+20:8 Denn sint ich geredt / geruffen vnd gepredigt habe / von der plage vnd verstörung / ist mir des HERRN wort / zum hohn vnd spot worden teglich.
+20:9 Da dacht ich / Wolan / ich wil sein nicht mehr gedencken / vnd nicht mehr in seinem Namen predigen / Aber es ward in meinem Hertzen / wie ein brennend Fewr in meinen Gebeinen verschlossen / das ichs nicht leiden kundte / vnd were schier vergangen.
+20:10 DEnn ich höre / wie mich viel schelten / vnd allenthalben schrecken / Hui verklagt jn / Wir wollen jn verklagen (sprechen alle meine Freunde vnd Gesellen) ob wir jn vberforteilen / vnd jm beykomen mügen / vnd vns an jm rechen.
+20:11 Aber der HERR ist bey mir / wie ein starcker Held / Darumb werden meine Verfolger fallen / vnd nicht obliegen / Sondern sollen seer zu schanden werden / Darumb / das sie so törlich handeln / Ewig wird die schande sein / der man nicht vergessen wird.
+20:12 Vnd nu HERR Zebaoth / der du die Gerechten prüfest / nieren vnd hertz sihest / Las mich deine rache an jnen sehen / Denn ich habe dir meine sache befolhen.
+20:13 Singet dem HERRN / rhümet den HERRN / der des Armen leben aus des Boshafftigen hende erretttet.
+20:14 VErflucht sey der tag / darinn ich geboren bin / Der tag müsse vngesegenet sein / darinn mich meine Mutter geboren hat.
+20:15 Verflucht sey der / so meinem Vater gute Botschafft bracht / vnd sprach / Du hast einen jungen Son / das er jn frölich machen wolt.
+20:16 Derselbige Man müsse sein / wie die Stedte / so der HERR vmbgekeret / vnd jn nicht gerewen hat / vnd müsse des morgens hören ein geschrey / vnd des mittages ein heulen.
+20:17 Das du mich doch nicht getödtet hast in Mutterleibe / das mein Mutter mein Grab gewesen / vnd jr Leib ewig schwanger blieben were.
+20:18 Warumb bin ich doch aus Mutterleibe erfur komen / Das ich solch jamer vnd hertzenleid sehen mus / vnd meine tage mit schanden zubringen.
+XREF: Hiob. 3; Gen. 19.

@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 28
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 Ein Psalm Dauids. WEnn ich ruff zu dir HERR mein Hort / so schweige mir nicht / Auff das nicht / wo du schweigest / ich gleich werde denen / die in die Helle faren.
+28:2 Höre die stim meines flehens / wenn ich zu dir schreie / Wenn ich meine hende auffhebe / zu deinem heiligen Chor.
+28:3 Zeuch mich nicht hin / vnter den Gottlosen / vnd vnter den Vbelthetern / Die freundlich reden mit jrem Nehesten / Vnd haben böses im hertzen.
+28:4 Gib jnen nach jrer that / vnd nach jrem bösen wesen / Gib jnen nach den wercken jrer hende / Vergilt jnen was sie verdienet haben.
+28:5 Denn sie wöllen nicht achten auff das Thun des HERRN / noch auff die werck seiner Hende / Darumb wird er sie zebrechen vnd nicht bawen.
+28:6 Gelobet sey der HERR / Denn er hat erhöret die stim meines flehens.
+28:7 DEr HERR ist meine Stercke vnd mein Schild / Auff jn hoffet mein hertz / vnd mir ist geholffen / Vnd mein hertz ist frölich / vnd ich wil jm dancken mit meinem Lied.
+28:8 Der HERR ist jre stercke / Er ist die stercke die seinem Gesalbeten hilfft.
+28:9 HJlff deinem Volck / vnd segene dein Erbe / Vnd weide sie / vnd erhöhe sie ewiglich.

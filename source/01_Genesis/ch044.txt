@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 44
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+44:1 VND Joseph befalh seinem Haushalter / vnd sprach / Fülle den Mennern jre secke mit speise / so viel sie füren mügen / vnd lege jglichem sein Geld oben in seinen sack.
+44:2 Vnd meinen silbern Becher lege oben in des Jüngsten sack / mit dem gelde fur das getreide / Der thet / wie jm Joseph hatte gesagt.
+44:3 DES morgens / da es liecht ward / liessen sie die Menner ziehen mit jren eseln.
+44:4 Da sie aber zur Stad hin aus waren / vnd nicht ferne komen / sprach Joseph zu seinem Haushalter / Auff / vnd jage den Mennern nach / Vnd wenn du sie ergreiffest / so sprich zu jnen / Warumb habt jr gutes mit bösem vergolten?
+44:5 Jsts nicht das / da mein Herr aus trincket / vnd da mit er weissaget? Jr habt vbel gethan.
+44:6 Vnd als er sie ergreiff / redet er mit jnen solche wort.
+44:7 SJE antworten jm / Warumb redet mein Herr solche wort? Es sey ferne von deinen Knechten ein solchs zu thun.
+44:8 Sihe / Das geld / das wir funden oben in vnsern secken / haben wir widerbracht zu dir aus dem lande Canaan / Vnd wie solten wir denn aus deines Herrn hause gestolen haben silber oder gold?
+44:9 Bey welchem er funden wird vnter deinen Knechten / der sey des tods / Dazu wöllen auch wir meines Herrn Knechte sein.
+44:10 Er sprach / Ja / es sey / wie jr geredt habt / Bey welchem er funden wird / der sey mein Knecht / Jr aber solt ledig sein.
+44:11 VND sie eileten / vnd legt ein jglicher seinen Sack abe / auff die erden / vnd ein jglicher thet seinen sack auff.
+44:12 Vnd er suchte / vnd hub am Grössesten an bis auff den Jüngsten / da fand sich der Becher in BenJamins sack.
+44:13 Da zu rissen sie jre Kleider / vnd lud ein jglicher auff seinen Esel / vnd zogen wider in die Stad.
+44:14 VND Juda gieng mit seinen Brüdern in Josephs haus / denn er war noch daselbs / Vnd sie fielen fur jm nider auff die erden.
+44:15 Joseph aber sprach zu jnen / Wie habt jr das thun dürffen? Wisset jr nicht das ein solcher Man / wie ich bin / erraten künde?
+44:16 Juda sprach / Was sollen wir sagen meinem Herrn / oder wie sollen wir reden? Vnd was können wir vns rechtfertigen? Gott hat die missethat deiner Knechte funden. Sihe da / Wir vnd der / bey dem der Becher funden ist / sind meines Herrn knechte.
+44:17 Er aber sprach / Das sey ferne von mir solchs zu thun / Der Man bey dem der Becher funden ist / sol mein Knecht sein / Jr aber ziehet hinauff mit frieden zu ewrem Vater.
+44:18 DA trat Juda zu jm / vnd sprach / Mein Herr / las deinen Knecht ein wort reden fur deinen ohren / mein Herr / vnd dein zorn ergrimme nicht vber deinen knecht / denn du bist wie Pharao.
+44:19 Mein Herr fraget seine Knechte / vnd sprach / Habt jr auch einen Vater oder Bruder?
+44:20 Da antworten wir / Wir haben einen Vater der ist alt / vnd einen jungen Knaben in seinem alter geborn / vnd sein Bruder ist tod / vnd er ist allein vberblieben von seiner Mutter / vnd sein Vater hat jn lieb.
+44:21 Da sprachstu zu deinen Knechten / Bringet jn herab zu mir / ich wil jm gnade erzeigen.
+44:22 Wir aber antworten meinem Herrn / Der Knab kan nicht von seinem Vater komen / Wo er von jm keme / würde er sterben.
+44:23 Da sprachstu zu deinen Knechten / Wo ewr jüngster Bruder nicht mit euchher kompt / solt jr mein angesicht nicht mehr sehen.
+44:24 Da zogen wir hinauff zu deinem Knecht / meinem Vater / vnd sagten jm an meins Herrn rede.
+44:25 Da sprach vnser Vater / Ziehet wider hin / vnd keufft vns ein wenig speise.
+44:26 Wir aber sprachen / Wir können nicht hinab ziehen / Es sey denn vnser jüngster Bruder mit vns / so wöllen wir hinab ziehen / Denn wir können des Mans angesicht nicht sehen / wo vnser jüngster Bruder nicht mit vns ist.
+44:27 Da sprach dein Knecht / mein Vater / zu vns / Jr wisset / das mir mein Weib zween geboren hat /
+44:28 Einer gieng hin aus von mir / vnd man saget / Er ist zurissen / vnd hab jn nicht gesehen bis her.
+44:29 Werdet jr diesen auch von mir nemen / vnd jm ein Vnfal widerferet / So werdet jr meine grawe Har / mit jamer hinunter in die Gruben bringen.
+XREF: Gen. 37.
+44:30 NV so ich heim keme zu deinem Knecht / meinem Vater / vnd der Knabe were nicht mit vns / weil seine Seele an dieses seele hanget /
+44:31 So wirds geschehen / wenn er sihet / das er Knabe nicht da ist / das er stirbt / So würden wir deine Knechte / die grawen har deines Knechts / vnsers Vaters / mit hertzenleide in die Gruben bringen.
+44:32 Denn ich / dein Knecht / bin Bürge worden fur den Knaben gegen meinem Vater / vnd sprach / Bringe ich jn dir nicht wider / So wil ich mein lebenlang die schuld tragen.
+44:33 Darumb las deinen Knecht hie bleiben / an des Knaben stat / zum Knecht meines Herrn / vnd den Knaben mit seinen Brüdern hin auff ziehen.
+44:34 Denn wie sol ich hin auff ziehen zu meinem Vater / wenn der Knabe nicht mit mir ist? Jch würde den jamer sehen müssen / der meinem Vater begegnen würde.
+XREF: Gene. 43.

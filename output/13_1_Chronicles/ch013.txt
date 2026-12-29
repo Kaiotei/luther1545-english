@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 13
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 And Dauid held a council with the captains over thousands and over hundreds, and with all the princes,
+13:2 and said to the whole congregation of Jsrael: If it pleases you, and if it is from the LORD our God, then let us send out everywhere to our other brothers in all the lands of Jsrael, and with them the priests and Levites in the cities where they have suburbs, that they be gathered to us;
+13:3 and let us fetch back the ark of our God to us; for in the times of Saul we did not ask after it.
+13:4 Then the whole congregation said one should do so; for such a thing pleased all the people well.
+XREF: 2. Reg. 6.
+13:5 So Dauid gathered all Jsrael, from Sihor of Egypt until one comes to Hemath, to fetch the ark of God from KiriathJearim.
+13:6 And Dauid went up with all Jsrael to KiriathJearim, which lies in Juda, to bring up from there the ark of God the LORD, who sits upon the Cherubim, where the name is called on.
+13:7 And they had the ark of God driven on a new wagon out of the house of Abinadab; but Vsa and his brother drove the wagon.
+13:8 But Dauid and all Jsrael played before God with all their might, with songs, with harps, with psalter, with drums, with cymbals, and with trumpets.
+13:9 But when they came to the threshing place Chidon, Vsa stretched out his hand to hold the ark, for the cattle stepped aside.
+13:10 Then the fury of the LORD was angered over Vsa, and he struck him because he had stretched out his hand to the ark, so that he died there before God.
+13:11 Then Dauid became sad that the LORD made such a breach on Vsa, and called the place PerezVsa until this day.
+NOTE: Perez Vsa.
+13:12 And Dauid was afraid of God that day and said: How shall I bring the ark of God to me?
+13:13 Therefore he did not have the ark of God brought to him into the city of Dauid, but turned it aside into the house of ObedEdom the Githiter.
+13:14 So the ark of God stayed with ObedEdom in his house three months. And the LORD blessed the house of ObedEdom and all that he had.
+XREF: Jnf. 15.; 2. Reg. 6.

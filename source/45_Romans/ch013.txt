@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 13
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 JEderman sey vnterthan der Oberkeit / die gewalt vber jn hat. Denn es ist keine Oberkeit / on von Gott / Wo aber Oberkeit ist / die ist von Gott verordnet.
+13:2 Wer sich nu wider die Oberkeit setzet / Der widerstrebet Gottes ordnung / Die aber widerstreben / werden vber sich ein Vrteil empfahen.
+13:3 Denn die Gewaltigen sind nicht den guten wercken / Sondern den bösen zu fürchten. Wiltu dich aber nicht fürchten fur der Oberkeit / so thue gutes / so wirstu lob von derselbigen haben /
+13:4 Denn sie ist Gottes Dienerin / dir zu gut. Thustu aber böses / so fürchte dich / Denn sie tregt das Schwert nicht vmb sonst / Sie ist Gottes Dienerin / eine Racherin zur straffe vber den / der böses thut.
+13:5 So seid nu aus not vnterthan / nicht alleine vmb der straffe willen / Sondern auch vmb des Gewissens willen.
+NOTE: Weltliche gewalt ist vmb zeitliches Friedes willen / darumb ist das Gewissen aus pflichtiger liebe schüldig / derselbigen vnterthan zu sein.
+13:6 Derhalben müsset jr auch Schos geben / Denn sie sind Gottes diener / die solchen schutz sollen hand haben.
+NOTE: Sehet wie gut es ist / schos geben / vnd gehorchen / das jr damit helffet die Frumen schützen / vnd die Bösen straffen / Darumb lassets euch nicht verdriessen.
+13:7 SO gebet nu jederman / was jr schüldig seid / Schos / dem der schos gebürt / Zol / dem der zol gebürt / Furcht / dem die furcht gebürt / Ehre / dem die ehre gebürt.
+13:8 Seid niemand nichts schüldig / denn das jr euch vnternander liebet / Denn wer den andern liebet / der hat das Gesetz erfüllet.
+13:9 Denn das da gesagt ist / Du solt nicht ehebrechen / Du solt nicht tödten / Du solt nicht stelen / Du solt nicht falsch gezeugnis geben / Dich sol nichts gelüsten. Vnd so ein anders Gebot mehr ist / das wird in diesem wort verfasset / Du solt deinen Nehesten lieben / als dich selbs.
+13:10 Die Liebe thut dem Nehesten nichts böses. So ist nu die Liebe des Gesetzes erfüllung.
+XREF: Exod. 20; Leu. 19.
+13:11 VND weil wir solches wissen / nemlich die zeit / das die stunde da ist / auff zu stehen vom Schlaff (Sintemal vnser Heil jtzt neher ist / denn da wirs gleubten)
+13:12 Die nacht ist vergangen / der Tag aber her bey komen. So lasset vns ablegen die werck der Finsternis / vnd anlegen die waffen des Liechtes.
+13:13 Lasset vns ehrbarlich wandeln / als am tage / Nicht in fressen vnd sauffen / nicht in kamern vnd vnzucht / nicht in hadder vnd neid /
+13:14 Sondern ziehet an den HErrn Jhesu Christ. Vnd wartet des Leibes / Doch also / das er nicht geil werde.
+NOTE: Das ist / martert den Leib nicht vber macht mit vntreglicher Heiligkeit / wachens / fastens / frirens / wie die Heuchler thun.

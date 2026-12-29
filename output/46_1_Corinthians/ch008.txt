@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — 1 Corinthians (1 Korinther) 8
+# German short name: 1Kor
+# Folder: 46_1_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 But of the idol-offering we know, for we all have the knowing. The knowing puffs up, but love betters.
+NOTE: He mocks them.
+NOTE: Here he begins to praise love toward the weak in faith.
+8:2 But if anyone lets himself think he knows something, he still knows nothing as he ought to know.
+8:3 But if anyone loves God, that same one is known by him.
+8:4 So now we know of the food of the idol-offering that an idol is nothing in the world, and that there is no other God except the one.
+8:5 And although there are those who are named gods, whether in heaven or on earth (since there are many gods and many lords),
+8:6 Yet we have only one God, the Father, from whom are all things, and we in him, and one Lord Jhesu Christ, through whom are all things, and we through him.
+8:7 But not everyone has the knowing. For some still make themselves a conscience over the idol, and eat it as idol-offering. By that their conscience, since it is so weak, is defiled.
+8:8 But food does not further us before God. If we eat, we will not be better for it; if we do not eat, we will be nothing less for it.
+8:9 But see to it that this freedom of yours does not turn into a stumbling of the weak.
+8:10 For if someone were to see you (you who have the knowledge) sitting at table in the idol-house, will not his conscience, since he is weak, be moved to eat the idol-offering?
+8:11 And so over your knowledge the weak brother will perish, for whose sake Christus has yet died.
+8:12 But when you sin thus against the brothers, and strike their weak conscience, you sin against Christo.
+8:13 Therefore, if food offends my brother, I would never more eat meat, so that I would not offend my brother.

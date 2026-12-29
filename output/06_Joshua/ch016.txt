@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 16
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 And the lot fell to the children of Joseph from the Jordan opposite Jeriho, as far as the water by Jeriho on the sunrise side, and the wilderness that goes up from Jeriho through the mountains of BethEl,
+16:2 and comes out from BethEl to Lus, and goes through the border of ArchiAtharoth,
+16:3 and draws itself down toward the evening side to the border of Japhleti, as far as the border of lower BethHoron, and as far as Gaser; and the end is at the sea.
+16:4 That the children of Joseph, Manasse and Ephraim, have taken as inheritance.
+16:5 The border of the children of Ephraim among their families, of their inheritance, on the sunrise side, was AtarothAdar as far as upper BethHoron,
+16:6 and goes out toward evening by Michmethath, which lies toward midnight; there it bends around toward the sunrise of the city ThaenathSilo, and goes through it from the sunrise side to Janoha,
+16:7 and comes down from Janoha to Ataroth and Naaratha, and touches Jeriho, and goes out at the Jordan.
+16:8 From Thapuah it goes toward the evening side to NahalKana, and its end is at the sea. That is the inheritance of the tribe of the children of Ephraim among their families.
+16:9 And all the border-cities, together with their villages, of the children of Ephraim were mixed among the inheritance of the children of Manasse.
+16:10 And they did not drive out the Canaanites who dwelt at Gaser. So the Canaanites remained among Ephraim until this day, and became tributary.
+NOTE: Canaanites.

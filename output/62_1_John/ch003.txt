@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — 1 John (1 Johannes) 3
+# German short name: 1Jo
+# Folder: 62_1_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 See what a love the Father has shown us, that we shall be called God's children. Therefore the world does not know you, for they do not know him.
+3:2 My dear ones, we are now God's children, and it has not yet appeared what we will be. But we know that when it appears, we will be like him, for we will see him as he is.
+3:3 And everyone who has such hope toward him cleanses himself, just as he also is clean.
+3:4 Whoever does sin also does wrong, and sin is the wrong.
+3:5 And you know that he has appeared so that he might take away our sins, and there is no sin in him.
+3:6 Whoever remains in him does not sin; whoever sins has neither seen him nor known him.
+3:7 Little children, let no one lead you astray. Whoever does right is righteous, just as he is righteous.
+3:8 Whoever does sin is of the devil, for the devil sins from the beginning. For this the Son of God has appeared, that he might destroy the works of the devil.
+3:9 Whoever is born of God does not do sin, for his seed remains in him, and he cannot sin, for he is born of God.
+3:10 By this it becomes manifest who are the children of God and the children of the devil. Whoever does not do right is not of God, and whoever does not hold his brother dear.
+XREF: Joh. 8.
+3:11 For this is the message that you have heard from the beginning, that we should love one another.
+3:12 Not as Cain, who was of the wicked one and slain his brother. And why did he slay him? Because his works were evil, and his brother's righteous.
+3:13 Do not wonder, my brothers, if the world hates you.
+3:14 We know that we have come out of death into life, for we love the brothers. Whoever does not love the brother remains in death.
+3:15 Whoever hates his brother is a manslayer, and you know that a manslayer does not have eternal life remaining in him.
+XREF: Gen. 4; Joh. 15; Matt. 5.
+3:16 By this we have known love, that he has laid down his life for us; and we also ought to lay down the life for the brothers.
+3:17 But if anyone has this world's goods, and sees his brother in want, and shuts his heart against him, how does the love of God remain in him?
+3:18 My little children, let us not love with words nor with the tongue, but with the deed and with the truth.
+3:19 By this we know that we are of the truth, and can still our heart before him,
+3:20 that, if our heart condemns us, God is greater than our heart, and knows all things.
+3:21 You dear ones, if our heart does not condemn us, then we have a boldness toward God,
+3:22 and whatever we ask we will take from him, for we keep his commandments and do what is pleasing before him.
+3:23 And this is his commandment, that we believe in the name of his Son Jhesu Christi, and love one another, as he has given us a commandment.
+3:24 And whoever keeps his commandments remains in him, and he in him. And by this we know that he remains in us, by the Spirit whom he has given us.

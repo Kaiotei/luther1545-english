@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 18
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 DA Jhesus solches geredt hatte / gieng er hinaus mit seinen Jüngern vber den bach Kidron / da war ein Garte / dar ein gieng Jhesus vnd seine Jünger.
+18:2 Judas aber der jn verrhiet / wuste den ort auch / Denn Jhesus versamlet sich offte daselbs mit seinen Jüngern.
+18:3 Da nu Judas zu sich hatte genomen die Schar / vnd der Hohenpriester vnd Phariseer diener / kompt er da hin / mit fackeln / lampen / vnd mit waffen.
+XREF: Mat. 26; Mar. 14; Luc. 22.
+18:4 ALS nu Jhesus wuste / alles was jm begegnen solte / gieng er hin aus / vnd sprach zu jnen / Wen suchet jr?
+18:5 Sie antworten jm / Jhesum von Nazareth. Jhesus spricht zu jnen / Jch bins. Judas aber der jn verrhiet / stund auch bey jnen.
+18:6 Als nu Jhesus zu jnen sprach / Jch bins / wichen sie zu rücke / vnd fielen zu boden.
+18:7 Da fraget er sie abermal / Wen suchet jr? Sie aber sprachen / Jhesum von Nazareth.
+18:8 Jhesus antwortet / Jch habs euch gesagt / das ichs sey / Süchet jr denn mich / so lasset diese gehen.
+18:9 Auff das das wort erfüllet würde / welchs er saget / Jch habe der keinen verloren / die du mir gegeben hast.
+XREF: Joh. 17.
+18:10 DA hatte Simon Petrus ein Schwert / vnd zoch es aus / vnd schlug nach des Hohenpriesters Knechte / vnd hieb jm sein rechte Ohr ab. Vnd der Knecht hies Malchus.
+18:11 Da sprach Jhesus zu Petro / stecke dein Schwert in die scheide. Sol ich den Kelch nicht trincken / den mir mein Vater gegeben hat?
+18:12 Dje schar aber vnd der oberheubtman / vnd die Diener der Jüden namen Jhesum / vnd bunden jn /
+18:13 vnd füreten jn auffs erste zu Hannas / der war Caiphas Schweher / welcher des jars Hoherpriester war.
+NOTE: II. Jhesus gefurt zu Hannas etc.
+18:14 Es war aber Caiphas / der den Jüden riet / Es were gut / das ein Mensch würde vmbbracht fur das Volck
+NOTE: Hie solt stehen der Vers. Vnd Hannas sandte jn gebunden zu dem Hohenpriester Caiphas. Jnfra. A. Jst von dem Schreiber versetzt im vmbwerffen des blats / wie offt geschicht.
+XREF: Sup. 11; Mat. 26; Mar. 14; Luc. 22.
+18:15 SJmon Petrus aber folgete Jhesu nach / vnd ein ander Jünger. Derselbige Jünger war dem Hohenpriester bekand / vnd gieng mit Jhesu hin ein in des Hohenpriesters Pallast.
+18:16 Petrus aber stund draussen fur der thür. Da gieng der ander Jünger / der dem Hohenpriester bekand war / hin aus / vnd redet mit der Thurhüterin / vnd füret Petrum hin ein.
+18:17 Da sprach die Magd die Thurhüterin zu Petro / Bistu nicht auch dieses menschen Jünger einer? Er sprach / Jch bins nicht.
+18:18 Es stunden aber die Knechte vnd Diener / vnd hatten ein Kolfewer gemacht / denn es war kalt / vnd wermeten sich. Petrus aber stund bey jnen / vnd wermet sich.
+18:19 ABer der Hohepriester fraget Jhesum vmb seine Jünger vnd vmb seine Lere.
+18:20 Jhesus antwortet jm / Jch habe frey öffentlich geredt fur der welt / Jch habe allezeit geleret in der Schule vnd in dem Tempel / da alle Jüden zusamen komen / vnd habe nichts im verborgen geredt.
+18:21 Was fragestu mich darumb? Frage die darumb / die gehöret haben / was ich zu jnen geredt habe / Sihe / dieselbigen wissen was ich gesagt habe.
+18:22 Als er aber solchs redet / gab der Diener einer / die da bey stunden / Jhesu einen Backen streich / vnd sprach / Soltu dem Hohenpriester also antworten?
+18:23 Jhesus antwortet / Hab ich vbel geredt / so beweise es / das böse sey / Habe ich aber recht geredt / was schlechstu mich?
+18:24 Vnd Hannas sandte jn gebunden zu dem Hohenpriester Caiphas.
+18:25 SJmon Petrus aber stund vnd wermet sich. Da sprachen sie zu jm / Bistu nicht seiner Jünger einer? Er verleugnet aber / vnd sprach / ich bins nicht.
+18:26 Spricht des Hohenpriesters Knecht einer / ein gefreundter des / dem Petrus das Ohr abgehawen hatte / Sahe ich dich nicht im Garten bey jm?
+18:27 Da verleugnet Petrus abermal / Vnd also balde krehet der Han.
+18:28 Da füreten sie jhesum von caipha fur das Richthaus. Vnd es war früe / Vnd sie giengen nicht in das Richthaus / auff das sie nicht vnrein würden / sondern Ostern essen möchten.
+NOTE: III. Jhesus fur das Richthaus gefürt etc.
+18:29 Da gieng Pilatus zu jnen heraus / vnd sprach / Was bringet jr fur Klage wider diesen Menschen?
+NOTE: Es ist wunder was jr wider solchen fromen / berümbten Man / klagen könnet.
+18:30 Sie antworten / vnd sprachen zu jm / Were dieser nicht ein Vbeltheter / wir hetten dir jn nicht vberantwortet.
+18:31 Da sprach Pilatus zu jnen / So nemet jr jn hin / vnd richtet jn nach ewrem Gesetz. Da sprachen die Jüden zu jm / Wir thüren niemand tödten /
+18:32 Auff das erfüllet würde das wort Jhesu / welchs er saget / da er deutet / welchs Tods er sterben würde.
+18:33 DA gieng Pilatus wider hin ein ins Richthaus / vnd rieff Jhesu / vnd sprach zu jm / Bistu der Jüden König?
+18:34 Jhesus antwortet / Redestu das von dir selbs / Oder habens dir andere von mir gesagt?
+18:35 Pilatus antwortet / Bin ich ein Jüde? Dein Volck vnd die Hohenpriester / haben dich mir vberantwortet / Was hastu gethan?
+18:36 Jhesus antwortet / Mein Reich ist nicht von dieser welt / Were mein Reich von dieser welt / meine Diener würden drob kempffen / das ich den Jüden nicht vberantwortet würde. Aber nu ist mein Reich nicht von dannen.
+18:37 Da sprach Pilatus zu jm / So bistu dennoch ein König? Jhesus antwortet / Du sagsts / Jch bin ein König. Jch bin dazu geboren / vnd in die welt komen / das ich die Warheit zeugen sol. Wer aus der warheit ist / der höret meine stimme.
+18:38 Spricht Pilatus zu jm / Was ist warheit / VND da er das gesaget / gieng er wider hin aus zu den Jüden / vnd spricht zu jnen / Jch finde keine Schuld an jm.
+NOTE: Jronia est. Wiltu von warheit reden / so bistu verloren.
+18:39 Jr habt aber eine gewonheit / das ich euch einen auff Ostern los gebe / Wolt jr nu / das ich euch der Jüden König los gebe?
+18:40 Da schrien sie wider alle sampt / vnd sprachen / Nicht diesen / sondern Barrabam / Barrabas aber war ein Mörder.

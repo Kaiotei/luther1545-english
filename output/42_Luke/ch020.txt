@@ -1,0 +1,63 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 20
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 And it happened on one of the days, when he taught the people in the temple and preached the Gospel, the high priests and Scripture-learned stepped to him with the elders,
+20:2 and said to him, and said, Tell us, by what power do you do this? Or who has given you the power?
+20:3 But he answered and said to them, I will also ask you one word. Tell it to me.
+20:4 The baptism of Johannes, was it from heaven, or from humans?
+20:5 But they thought by themselves, and said, If we say, from heaven, he will say, Why then have you not believed him?
+20:6 But if we say, from humans, then all the people will stone us. For they stand on it, that Johannes is a prophet.
+20:7 And they answered, They did not know where it was from.
+20:8 And Jhesus said to them, Then I also do not tell you by what power I do this.
+XREF: Matt. 21; Mar. 11.
+20:9 But he began to tell the people this parable. A human planted a vineyard, and let it out to the vineyard-keepers, and traveled over the land a good time.
+20:10 And at his time he sent a servant to the vineyard-keepers, that they give him of the fruit of the vineyard. But the vineyard-keepers beat him, and let him go empty from them.
+20:11 And over that, he sent yet another servant. But they also beat that same one, and mocked him, and let him go empty from them.
+20:12 And over that he sent the third. But they also wounded him, and pushed him out.
+XREF: Mat. 21; Mar. 12.
+20:13 Then the lord of the vineyard said, What shall I do? I will send my dear son. Perhaps, when they see him, they will be ashamed.
+20:14 But when the vineyard-keepers saw the son, they thought by themselves, and said, This is the heir. Come, let us kill him, so that the inheritance be ours.
+20:15 And they pushed him out before the vineyard, and killed him. What then will the lord of the vineyard do to those?
+20:16 He will come, and bring these vineyard-keepers to ruin, and let his vineyard out to others. When they heard that, they said, Let that be far.
+20:17 But he looked at them, and said, What then is this that stands written, The stone that the builders have rejected has become a corner-stone?
+20:18 Whoever falls on this stone will be shattered. But on whomever it falls, it will grind him.
+20:19 And the high priests and Scripture-learned sought after it, how they might lay hands on him at that same hour, and feared before the people. For they understood that he had told this parable against them.
+XREF: Matt. 21; Mar. 12; Psal. 118.
+20:20 And they watched him, and sent out lurkers, who should set themselves as if they were pious, so that they might catch him in the speech, that they might hand him over to the authority and power of the land-keeper.
+20:21 And they asked him and said, Master, we know that you speak uprightly and teach, and regard no human's appearance, but you teach the way of God rightly.
+20:22 Is it right that we give the tax to the emperor, or not?
+20:23 But he noticed their cunning, and said to them, Why do you try me?
+20:24 Show me the groschen. Whose image and inscription does it have? They answered and said, The emperor's.
+20:25 But he said to them, Then give to the emperor what is the emperor's, and to God what is God's.
+20:26 And they could not fault his word before the people. And they wondered at his answer, and kept silent.
+XREF: Mat. 22; Mar. 12.
+20:27 Then some Sadducees stepped to him (who hold that there is no resurrection), and asked him,
+20:28 and said, Master, Moses has written to us, If someone's brother dies who has a wife, and he dies without heir, then his brother shall take the wife, and raise up a seed for his brother.
+20:29 Now there were seven brothers. The first took a wife, and died without heir.
+20:30 And the other took the wife, and also died without heir.
+20:31 And the third took her. Likewise all seven, and they left no children, and died.
+20:32 At last, after all, the wife also died.
+20:33 Now, in the resurrection, whose wife will she be among them? For all seven have had her as wife.
+XREF: Mat. 22; Mar. 12; Deut. 25.
+20:34 And Jhesus answered and said to them, The children of this world court, and let themselves be courted.
+20:35 But those who will be worthy to reach that world, and the resurrection from the dead, they will neither court nor let themselves be courted.
+20:36 For they cannot die henceforth. For they are equal to the angels, and God's children, since they are children of the resurrection.
+20:37 But that the dead rise, Moses also indicated at the bush, when he calls the LORD the God of Abraham, and the God of Jsaac, and the God of Jacob.
+20:38 But God is not the God of the dead, but the God of the living, for they all live to him.
+20:39 Then some of the Scripture-learned answered and said, Master, you have said right.
+20:40 And they dared ask him nothing more further.
+XREF: Exo. 3.
+20:41 But he said to them, How do they say that Christus is Dauid's son?
+20:42 And he himself, Dauid, says in the psalm-book, The LORD has said to my lord, Set yourself at my right hand,
+20:43 until I lay your enemies as a stool for your feet.
+20:44 Dauid calls him a Lord. How then is he his son?
+XREF: Mat. 22; Mar. 12; Psal. 110.
+20:45 But when all the people listened, he said to his disciples,
+20:46 Guard yourselves from the Scripture-learned, who want to walk about in long clothes, and like to be greeted at the market, and like to sit at the top in the schools, and over the table.
+20:47 They devour the widows' houses, and put forward long prayers. They will receive the heavier damnation.
+XREF: Mat. 23; Mar. 12.

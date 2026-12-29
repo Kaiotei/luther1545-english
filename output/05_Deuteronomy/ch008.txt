@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 8
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 All the commandments that I command you today you shall keep, that you do according to them, so that you live and are multiplied, and come in and take the land that the LORD has sworn to your fathers.
+8:2 And remember all the way by which the LORD your God has led you these forty years in the wilderness, that he might humble you and tempt you, that it might become known what was in your heart, whether you would keep his commandments or not.
+8:3 He humbled you and let you hunger, and fed you with Man, which you and your fathers had never known, so that he might make known to you that the human does not live by bread alone, but by all that goes out of the mouth of the LORD.
+8:4 Your garments have not grown old on you, and your feet have not swollen these forty years.
+8:5 So you know indeed in your heart that the LORD your God has brought you up as a man brings up his son.
+XREF: Exo. 16.; Num. 11.; Matt. 4.; Deut. 29.
+8:6 So now keep the commandments of the LORD your God, that you walk in his ways and fear him.
+8:7 For the LORD your God is leading you into a good land, a land in which there are brooks and springs and lakes that flow on the mountains and in the meadows;
+8:8 a land in which there are wheat, barley, vines, fig trees, and pomegranates; a land in which olive trees and honey grow;
+8:9 a land where you have bread enough to eat, where also nothing is lacking; a land whose stones are iron, where you hew ore out of the mountains;
+8:10 and when you have eaten and are full, that you praise the LORD your God for the good land that he has given you.
+8:11 So now guard yourself, that you do not forget the LORD your God, in that you do not keep his commandments and his laws and rights that I command you today;
+8:12 that when you have now eaten and are full, and build beautiful houses and dwell in them,
+8:13 and your cattle and sheep, and silver and gold, and all that you have, multiply,
+8:14 that then your heart not lift itself up and you forget the LORD your God, who has led you out of Egypt-land, out of the house of service,
+8:15 and has led you through the great and dreadful wilderness, where there were fiery serpents and scorpions and mere drought and no water, and let water come out for you from the hard rock,
+8:16 and fed you with Man in the wilderness, of which your fathers knew nothing, that he might humble you and tempt you, that he might do you good afterward.
+8:17 You might otherwise say in your heart: My powers and the strength of my hands have achieved this wealth for me.
+8:18 But that you remember the LORD your God; for it is he who gives you powers to do such mighty deeds, so that he might keep his covenant that he has sworn to your fathers, as it goes today.
+XREF: Num. 21.; Exod. 17.
+8:19 But if you will forget the LORD your God and follow other gods and serve them and worship them, then I testify over you today that you will perish.
+8:20 Just like the heathen whom the LORD destroys before your face, so you will also perish, because you are not obedient to the voice of the LORD your God.

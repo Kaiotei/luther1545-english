@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 9
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 Hear, Jsrael: today you will go over the Jordan, that you come in to take the peoples that are greater and stronger than you, great cities walled up to heaven,
+9:2 a great, tall people, the children of the Enakim, whom you have known and of whom you have also heard: Who can stand against the children of Enak?
+9:3 So you shall know today that the LORD your God goes before you, a consuming fire. He will destroy them and will subdue them before you, and will drive them out and destroy them quickly, as the LORD has spoken to you.
+XREF: Deut. 4.
+9:4 Now when the LORD your God has thrust them out before you, then do not say in your heart: The LORD has led me in here to take the land because of my righteousness; when yet the LORD drives out these heathen before you because of their godless being.
+9:5 For you do not come in to take their land because of your righteousness and your upright heart, but the LORD your God drives out these heathen because of their godless being, that he keep the word that the LORD has sworn to your fathers Abraham, Jsaac, and Jacob.
+9:6 So know now that the LORD your God does not give you this good land to take because of your righteousness, since you are a stiff-necked people.
+NOTE: Mose reminds Jsrael of its disobedience, etc.
+9:7 Remember and do not forget how you angered the LORD your God in the wilderness. From the day on when you moved out of Egypt-land until you came to this place, you have been disobedient to the LORD.
+9:8 For at Horeb you angered the LORD, so that he would destroy you out of wrath,
+9:9 when I had gone up onto the mountain to receive the stone tablets, the tablets of the covenant that the LORD made with you, and I remained on the mountain forty days and forty nights, and ate no bread and drank no water,
+9:10 and the LORD gave me the two stone tablets, written with the finger of God, and on them all the words, as the LORD had spoken with you out of the fire on the mountain on the day of the assembly.
+XREF: Exo. 32.; Exo. 24.; Exo. 19.
+9:11 And after the forty days and forty nights the LORD gave me the two stone tablets of the covenant,
+9:12 and said to me: Get up, go down quickly from here; for your people that you have led out of Egypten have done corruptly. They have quickly stepped from the way that I commanded them; they have made themselves a cast image.
+9:13 And the LORD said to me: I see that this people is a stiff-necked people.
+9:14 Let me alone, that I destroy them and wipe out their name under heaven. I will make of you a stronger and greater people than this is.
+XREF: Deut. 4.; Exo. 32.
+9:15 And when I turned and went from the mountain, which burned with fire, and had the two tablets of the covenant on both my hands,
+9:16 then I looked, and see, there you had sinned against the LORD your God, in that you had made yourselves a cast calf and had quickly stepped from the way that the LORD had commanded you.
+9:17 Then I seized both tablets and threw them out of both hands and broke them before your eyes.
+9:18 And I fell down before the LORD, as at first, forty days and forty nights, and ate no bread and drank no water, because of all your sins that you had done, when you did such evil before the LORD to anger him.
+9:19 For I was afraid of the wrath and fury with which the LORD was angered over you, that he would destroy you. But the LORD heard me that time also.
+9:20 The LORD was also very angry at Aaron, so that he would destroy him; but I also prayed for Aaron at that same time.
+9:21 But your sin, the calf that you had made, I took and burned it with fire, and smashed it and ground it until it became dust, and threw the dust into the brook that flows from the mountain.
+XREF: Exod. 32.
+9:22 Also you angered the LORD at Thabeera and at Massa and at the Lust-graves.
+9:23 And when he sent you from Kades Barnea and said, Go up and take the land that I have given you, you became disobedient to the mouth of the LORD your God, and did not believe in him, and did not obey his voice.
+9:24 For you have been disobedient to the LORD as long as I have known you.
+XREF: Nu. 11.; Nu. 13.; Exod. 17.
+9:25 Then I fell down before the LORD forty days and forty nights, which I lay there; for the LORD said he would destroy you.
+NOTE: Mose's prayer.
+9:26 But I prayed to the LORD and said: Lord LORD, do not ruin your people and your inheritance, which you have redeemed through your great power and led out of Egypten with a mighty hand.
+9:27 Remember your servants Abraham, Jsaac, and Jacob. Do not look at the hardness and the godless being and sin of this people,
+9:28 so that the land out of which you have led us does not say: The LORD could not bring them into the land of which he had spoken to them, and he has led them out because he was hostile to them, to kill them in the wilderness.
+9:29 For they are your people and your inheritance, which you have led out with your great powers and with your outstretched arm.
+XREF: Exo. 32.; Exo. 34.; Num. 14.

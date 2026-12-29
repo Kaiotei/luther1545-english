@@ -1,0 +1,15 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 23
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 Ein Psalm Dauids. DER HERR ist mein Hirte / Mir wird nichts mangeln.
+NOTE: Jesai. 40.; Jere. 23.; Ezech. 34.; Johan. 10.; 1. Pet. 2.
+23:2 Er weidet mich auff einer grünen Awen / Vnd füret mich zum frisschen Wasser.
+23:3 Er erquicket meine Seele / er füret mich auff rechter Strasse / Vmb seines Namens willen.
+23:4 VNd ob ich schon wandert im finstern Tal / fürchte ich kein Vnglück / Denn du bist bey mir / Dein Stecken vnd Stab trösten mich.
+23:5 DV bereitest fur mir einen Tisch gegen meine Feinde / Du salbest mein Heubt mit öle / Vnd schenckest mir vol ein.
+23:6 Gutes vnd Barmhertzigkeit werden mir folgen mein leben lang / Vnd werde bleiben im Hause des HERRN jmerdar.

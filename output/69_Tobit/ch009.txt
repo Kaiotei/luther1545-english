@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 9
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 Then Tobias called the angel to him, for he thought he was a human, and said to him, Asaria my brother, I ask you, hear my word.
+9:2 Even if I gave myself to you as an own servant, it would still be nothing against your good deed.
+9:3 Yet I ask you, take these servants and camels, and go to Gabel at Rages in Meden, and give him this handwriting, and take the money from him, and ask him that he will come to my wedding.
+9:4 For you know my father counts hour and day, and if I stayed out one day too long, his soul would be troubled.
+9:5 And you know how greatly Raguel has asked me, so that I cannot refuse it to him.
+XREF: Sup. 4.
+9:6 Then the angel Raphael took four of the servants of Raguelis, and two camels, and went to Rages, and found Gabel, and gave him the handwriting, and received the money from him.
+9:7 And he showed him everything that had happened of the son Tobias, and asked him to the wedding.
+9:8 And when they came together into the house of Raguelis, they found Tobias at table. And behold, he stood up toward them, and they kissed one another. And Gabel wept, and praised God, and said,
+9:9 The God of Jsrael bless you; for you are the son of a pious, righteous, and God-fearing man, who has done the poor much good.
+9:10 Blessed be your wife and your parents,
+9:11 and God grant that you see your children, and your children's children, into the third and fourth generation. And blessed be your seed by the God of Jsrael, who rules and reigns forever.
+9:12 And when they had all said Amen, they sat down at table. But they held the meal and the joy in the fear of God.

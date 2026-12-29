@@ -1,0 +1,54 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 3
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 And there was a long battle between the house of Saul and the house of Dauid. But Dauid went on and increased, and the house of Saul went on and decreased.
+XREF: 1. Par. 3.
+3:2 And children were born to Dauid at Hebron: his firstborn son Amnon, of AhiNoam the Jesreelitin.
+NOTE: Dauid's children.
+3:3 The second, Chileab, of Abigail, the wife of Nabal the Carmelite. The third, Absalom, the son of Maacha the daughter of Thalmai the king of Gesur.
+3:4 The fourth, Adonia, the son of Hagith. The fifth, SaphatJa, the son of Abital.
+3:5 The sixth, Jethream, of Egla the wife of Dauid. These were born to Dauid at Hebron.
+3:6 Now while there was battle between the house of Saul and the house of Dauid, Abner strengthened the house of Saul.
+3:7 And Saul had a concubine, who was called Rizpa, a daughter of Aia. And Jsboseth said to Abner: Why do you sleep with my father's concubine?
+NOTE: Rizpa, Saul's concubine.
+3:8 Then Abner became very angry over these words of Jsboseth and said: Am I then a dog's head, I who against Juda do mercy to the house of Saul your father and to his brothers and friends, and have not given you into Dauid's hands, and you today charge me with a misdeed over a woman?
+3:9 God do to Abner this and that, if I do not do as the LORD has sworn to Dauid,
+3:10 that the kingdom be taken from the house of Saul, and the throne of Dauid be set up over Jsrael and Juda, from Dan to BerSeba.
+3:11 Then he could no longer answer him a word, so afraid was he of him.
+3:12 And Abner sent messengers to Dauid on his own behalf and had him told: Whose is the land? And he said: Make your covenant with me; see, my hand shall be with you, so that I turn the whole of Jsrael to you.
+3:13 He said: Good, I will make a covenant with you; but one thing I ask of you, that you do not see my face unless you first bring to me Michal, Saul's daughter, when you come to see my face.
+3:14 Dauid also sent messengers to Jsboseth the son of Saul and had him told: Give me my wife Michal, whom I betrothed to myself with a hundred foreskins of the Philistines.
+3:15 Jsboseth sent and had her taken from the man Paltiel the son of Lais.
+3:16 And her husband went with her and wept behind her as far as Bahurim. Then Abner said to him: Turn back and go. And he turned back.
+XREF: 1. Reg. 18.
+3:17 And Abner had a talk with the elders in Jsrael and said: You have long before sought after Dauid, that he should be king over you.
+3:18 So do it now; for the LORD has said of Dauid: I will rescue my people Jsrael through the hand of Dauid my servant from the hand of the Philistines and from the hand of all their enemies.
+3:19 Abner also spoke before the ears of BenJamin. And he went also to speak before the ears of Dauid at Hebron all that pleased Jsrael and the whole house of BenJamin well.
+3:20 Now when Abner came to Hebron to Dauid, and twenty men with him, Dauid made them a meal.
+3:21 And Abner said to Dauid: I will get up and go, that I may gather the whole of Jsrael to my lord the king, and that they make a covenant with you, so that you are king as your soul desires. So Dauid let Abner go from him, that he might go in peace.
+3:22 And see, the servants of Dauid and Joab came from the war-people and brought a great plunder with them. But Abner was no longer with Dauid at Hebron, but he had let him go from him, so that he had gone away in peace.
+3:23 But when Joab and the whole army with him had come, it was told him that Abner the son of Ner had come to the king, and he had let him go from him, so that he had gone away in peace.
+3:24 Then Joab went in to the king and said: What have you done? See, Abner has come to you; why have you let him go from you, so that he has gone away?
+3:25 Do you not know Abner the son of Ner? For he has come to talk you over, that he might learn your going out and coming in, and find out all that you do.
+3:26 And when Joab went out from Dauid, he sent messengers after Abner, that they should fetch him back from Borhasira; and Dauid knew nothing of it.
+3:27 Now when Abner came back to Hebron, Joab led him into the middle of the gate, that he might speak with him secretly, and stabbed him there in the belly so that he died, for the sake of the blood of his brother Asahel.
+NOTE: Abner slain by Joab, etc.
+3:28 When Dauid learned of it afterward, he said: I and my kingdom are innocent before the LORD forever of the blood of Abner the son of Ner.
+3:29 But let it fall on the head of Joab and on all his father's house, and let there never cease in the house of Joab one who has a running sore and leprosy, and walks with a staff, and falls by the sword, and lacks bread.
+3:30 So Joab and his brother Abisai slew Abner, because he had killed their brother Asahel in the battle at Gibeon.
+XREF: 3. Reg. 20.; Sup. 2.
+3:31 But Dauid said to Joab and to all the people who were with him: Tear your clothes and gird sacks around you, and mourn for Abner. And the king went after the coffin.
+NOTE: Dauid's lament over Abner.
+3:32 And when they buried Abner at Hebron, the king lifted up his voice and wept at the grave of Abner, and all the people wept also.
+3:33 And the king lamented Abner and said: Abner has not died as a fool dies.
+3:34 Your hands are not bound, your feet are not set in fetters; you have fallen as one falls before wicked knaves. Then all the people wept over him still more.
+3:35 Now when all the people came in to eat with Dauid while it was still high day, Dauid swore and said: God do to me this and that, if I taste bread or anything before the sun goes down.
+3:36 And all the people recognized it, and it pleased them well too, all the good that the king did, before the eyes of the whole people.
+3:37 And all the people and all Jsrael noticed that day that it was not from the king that Abner the son of Ner was killed.
+3:38 And the king said to his servants: Do you not know that on this day a prince and a great one has fallen in Jsrael?
+3:39 But I am still tender and an anointed king. But the men, the children of ZeruJa, are vexing to me. The LORD repay him who does evil according to his wickedness.

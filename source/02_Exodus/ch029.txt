@@ -1,0 +1,61 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 29
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 DAS ists auch / das du jnen thun solt / das sie mir zu Priester geweihet werden. Nim einen jungen Farren / vnd zween Wider on wandel /
+29:2 vngesewrt Brot vnd vngesewrte Kuchen mit öle gemenget / vnd vngesewrte Fladen mit öle gesalbet / Von weitzen melh soltu solchs alles machen /
+29:3 Vnd solts in einen Korb legen / vnd in dem korbe erzu bringen / sampt dem Farren vnd den zween Widern.
+29:4 VND solt Aaron vnd seine Söne fur die thür der Hütten des Stiffts füren / vnd mit wasser wasschen /
+29:5 Vnd die Kleider nemen / vnd Aaron anziehen den Engenrock / vnd den Seidenrock / vnd den Leibrock / vnd das Schiltlin zu dem Leibrock. Vnd solt jn gürten aussen auff den Leibrock /
+29:6 vnd den Hut auff sein Heubt setzen / vnd die heilige Kron an den Hut.
+29:7 Vnd solt nemen das Salböle / vnd auff sein heubt schütten / vnd jn salben.
+29:8 Vnd seine Söne soltu auch erzu füren / vnd den Engenrock jnen anziehen /
+29:9 vnd beide Aaron vnd auch sie mit Gürteln gürten / vnd jnen die Hauben auffbinden / das sie das Priesterthum haben zu ewiger weise. VND solt Aaron vnd seinen Sönen die hende füllen /
+29:10 vnd den Farren erzu füren / für die Hütte des Stiffts / Vnd Aaron sampt seinen Sönen sollen jr hende auff des Farren heubt legen.
+29:11 Vnd solt den Farren schlachten fur dem HERRN / fur der thür der Hütten des Stiffts /
+29:12 Vnd solt seines Bluts nemen / vnd auff des Altars hörner thun / mit deinem finger / vnd alles ander blut an des Altars boden schütten.
+29:13 Vnd solt alles fett nemen am eingeweide / vnd das netze vber der lebber / vnd die zwo nieren / mit dem fett das drüber ligt / vnd solts auff dem Altar anzünden.
+29:14 Aber des Farren fleisch / fell vnd mist soltu aussen fur dem Lager mit Fewr verbrennen / denn es jst ein Sündopfer.
+XREF: Leui. 1.; Leui. 3.
+29:15 ABer den einen Wider soltu nemen / vnd Aaron sampt seinen Sönen sollen jre hende auff sein heubt legen.
+29:16 Denn soltu jn schlachten / vnd seines Bluts nemen / vnd auff den Altar sprengen rings rumb.
+29:17 Aber den Wider soltu zulegen in stück / vnd sein eingeweide wasschen vnd schenckel / vnd solts auff seine stück vnd heubt legen /
+29:18 vnd den gantzen Wider anzünden auff dem Altar / Denn es ist dem HERRN ein Brandopffer / ein süsser geruch / ein fewr des HERRN.
+NOTE: Das wort (Ein fewr des HERRN) braucht Mose seer viel / Vnd wir sollens gewonen / das es so viel heisse / als ein Opffer des HERRN. Als wenn du von fernen ein fewr sehest vnd fragtest / Was ist das? So spreche man / Es ist Gottes fewr / das ist / man opffert daselbs Gott. Per Synecdochen / vel aliam figuram.
+XREF: Leui. 8.
+29:19 DEn andern Wider aber soltu nemen / vnd Aaron sampt seinen Sönen / sollen jre hende auff sein Heubt legen /
+29:20 vnd solt jn schlachten / vnd sein Bluts nemen / vnd Aaron vnd seinen Sönen auff den rechten Ohrknorbel thun / vnd auff den Daumen jrer rechten hand / vnd auff den grossen Zehe jres rechten fusses / Vnd solt das blut auff den Altar sprengen rings rumb.
+29:21 Vnd solt das blut auff dem Altar nemen vnd Salböle / vnd Aaron vnd seine kleider / seine Söne vnd jre kleider besprengen / So wird er vnd seine kleider / seine Söne vnd jre kleider geweihet.
+29:22 DArnach soltu nemen das fett von dem Wider / den schwantz / vnd das fett am eingeweide / das netz vber der lebber / vnd die zwo nieren mit dem fett drüber / vnd die rechte schulder (denn es ist ein Wider der fülle)
+29:23 vnd ein brot / vnd ein ölekuchen / vnd einen fladen aus dem korbe des vngesewrten brots / der fur dem HERRN stehet /
+29:24 Vnd legs alles auff die hende Aaron vnd seiner Söne / vnd webe es dem HERRN.
+29:25 Darnach nims von jren Henden / vnd zünde es an auff dem Altar zum Brandopffer / zum süssen geruch fur dem HERRN / Denn das ist ein fewr des HERRN.
+29:26 VNd solt die brust nemen vom Wider der fülle Aarons / vnd solts fur dem HERRN weben / das sol dein Teil sein.
+29:27 Vnd solt also heiligen die Webebrust / vnd die Hebeschulder / die gewebet vnd gehebet sind von dem Wider der fülle Aarons vnd seiner Söne /
+29:28 Vnd sol Aarons vnd seiner Söne sein / ewiger weise / von den kindern Jsrael / Denn es ist ein Hebopffer / vnd die Hebopffer sollen des HERRN sein / von den kindern Jsrael an jren Danckopffern vnd Hebopffern.
+29:29 ABer die heiligen kleider Aaron sollen seine Söne haben nach jm / das sie darinnen gesalbet / vnd jre hende gefüllet werden.
+29:30 Welcher vnter seinen Sönen / an seine stat Priester wird / der sol sie sieben tage anziehen / das er gehe in die Hütten des Stiffts / zu dienen im Heiligen.
+29:31 DV solt aber nemen den Wider der Füllung / vnd sein fleisch an eim heiligen ort kochen.
+29:32 Vnd Aaron mit seinen Sönen / sol des selben Widers fleisch essen / sampt dem Brot im korbe / fur der thür der Hütten des Stiffts /
+29:33 Denn es ist versünung da mit geschehen / zu füllen jre hende / das sie geweihet werden / Kein ander sol es essen / Denn es ist heilig.
+29:34 Wo aber etwas vberbleibt von dem Fleisch der füllung / vnd von dem Brot / bis an den morgen / das soltu mit fewr verbrennen / vnd nicht essen lassen / Denn es ist heilig.
+XREF: Leui. 8.
+29:35 VND solt also mit Aaron vnd seinen Sönen thun alles was ich dir geboten habe / Sieben tage soltu jre hende füllen /
+29:36 vnd teglich einen Farren zum Sündopffer schlachten zur versünunge. Vnd solt den Altar entsündigen / wenn du jn versünest / vnd solt jn salben das er geweihet werde.
+NOTE: Das ist / Absoluiren vnd los sprechen / wie Psalm. 51. Asperges me Jsopo / das ist / Entsündige vnd absoluire mich mit Jsopen.
+29:37 Sieben tage soltu den Altar versünen / vnd jn weihen / das er sey ein Altar das Allerheiligste / Wer den Altar anrüren wil / der sol geweihet sein.
+29:38 VND das soltu mit dem Altar thun / zweyierige Lemmer soltu alle wege des tages drauff opffern /
+NOTE: Teglich Brandopffer.
+29:39 Ein lamb des morgens / das ander zwisschen abends.
+29:40 Vnd zu einem Lamb ein zehenden semelmels gemenget mit eim vierteil von eim Hin gestossen öles / vnd ein vierteil vom Hin weins / zum Tranckopffer.
+29:41 Mit dem andern Lamb zwisschen abends soltu thun / wie mit dem Speisopffer vnd Tranckopffer des morgens / zu süssem geruch / ein fewr dem HERRN.
+29:42 Das ist das tegliche Brandopffer bey ewren Nachkomen fur der thür der Hütten des Stiffts fur dem HERRN / Da ich euch zeugen / vnd mit dir reden wil /
+29:43 Daselbs wil ich den kindern Jsrael erkandt vnd geheiliget werden in meiner Herrligkeit /
+29:44 Vnd wil die Hütten des Stiffts mit dem Altar heiligen / vnd Aaron vnd seine Söne mir zu Priester weihen.
+29:45 Vnd wil vnter den kindern Jsrael wonen / vnd jr Gott sein /
+29:46 Das sie wissen sollen / Jch sey der HERR jr Gott / der sie aus Egyptenland füret / das ich vnter jnen wone / Jch der HERR jr Gott.
+XREF: Num. 28.; Leui. 26.; 2. Cor. 6.

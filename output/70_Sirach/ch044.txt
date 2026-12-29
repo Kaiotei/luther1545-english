@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 44
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+44:1 Let us praise the famous people, and our fathers, one after another.
+44:2 The LORD has done much glorious thing with them, from the beginning, through his great might.
+44:3 They have ruled their kingdoms well, and done praiseworthy deeds. They have counseled wisely and prophesied.
+44:4 They have ruled land and people with counsel and understanding of the Scripture.
+44:5 They have learned music, and composed spiritual songs.
+44:6 They have also been rich, and have had great goods, and ruled in peace, while they have been here.
+44:7 So they have all been praiseworthy in their times, and praised in their life,
+44:8 and they have left an honorable name behind them.
+44:9 But the others have no fame, and have perished, as if they had never been. And while they still lived, they were just as if they did not live, and their children after them also so.
+44:10 But to those holy people, whose righteousness is not forgotten, a good inheritance has remained, together with their children.
+44:11 Their descendants have remained in the covenant, and for their sake their children's children have always remained on and on,
+44:12 and their praise will not go under.
+44:13 They are buried in peace, but their name lives forever.
+44:14 The people speak of their wisdom,
+44:15 and the congregation proclaims their praise.
+44:16 Enoch pleased the LORD well, and is taken away, so that he might be an admonition to the world to repentance.
+XREF: Gen. 5.
+44:17 Noe was found blameless, and at the time of the wrath he found grace,
+44:18 and is kept remaining on earth when the flood came.
+44:19 He received the covenant for the world, that no more all flesh should be wiped out through the flood.
+XREF: Gen. 7.
+44:20 Abraham, the highly famous father of many peoples, has not his like in the honor.
+44:21 He kept the law of the Highest, and God made a covenant with him, and established that same covenant in his flesh. And he was found faithful when he was tried.
+44:22 Therefore God promised him with an oath, that through his seed the heathen should be blessed, and he should be multiplied like the dust of the earth,
+44:23 and his seed exalted like the stars, and become heirs, from one sea to the other, and from the water on, to the end of the world.
+XREF: Gen. 17; Gen. 22; Psal. 72.
+44:24 And he has confirmed that same blessing over all humans, and the covenant, also so with Jsaac, for the sake of his father Abraham.
+44:25 And he has let it come and remain on Jacob.
+44:26 He has blessed him graciously, and given the inheritance, and separated his portion, and divided it into the twelve tribes.

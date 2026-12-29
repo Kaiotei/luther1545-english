@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 11
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VND es begab sich / da Jhesus solch Gebot zu seinen zwelff Jüngern vollendet hatte / gieng er von dannen furbas / zu leren vnd zu predigen in jren Stedten.
+11:2 DA aber Johannes im Gefengnis die werck Christi hörete / Sandte er seiner Jünger zween /
+11:3 vnd lies jm sagen / Bistu der da komen sol / Oder sollen wir eines andern warten?
+11:4 Jhesus antwortet / vnd sprach zu jnen / Gehet hin / vnd saget Johanni wider / was jr sehet vnd höret /
+11:5 Die Blinden sehen / vnd die Lamen gehen / die Aussetzigen werden rein / vnd die Tauben hören / die Todten stehen auff / Vnd den Armen wird das Euangelium geprediget.
+11:6 Vnd selig ist / der sich nicht an Mir ergert.
+XREF: Luc. 7; Jesa. 35.
+11:7 DA die hin giengen / Fieng Jhesus an zu reden / zu dem Volck von Johanne / Was seid jr hin aus gegangen in die Wüsten zu sehen? Woltet jr ein Rhor sehen / das der wind hin vnd her webd?
+11:8 Oder was seid jr hin aus gegangen zusehen? Woltet jr einen Menschen in weichen Kleidern sehen? Sihe / die da weiche Kleider tragen / sind in der Könige heuser.
+11:9 Oder was seid jr hin aus gegangen zusehen? Woltet jr einen Propheten sehen? Ja ich sage euch / der auch mehr ist / denn ein Prophet.
+11:10 Denn dieser ists / von dem geschrieben stehet / Sihe / Jch sende meinen Engel fur Dir her / der deinen weg fur dir bereiten sol.
+XREF: Mal. 3.
+11:11 WArlich / Jch sage euch / vnter allen die von Weibern geborn sind / ist nicht auffkomen / der Grösser sey / denn Johannes der Teuffer. Der aber der Kleinest ist im Himelreich / ist Grösser denn er.
+NOTE: Christus.
+11:12 Aber von den tagen Johannis des Teuffers / bis hie her / leidet das Himelreich gewalt / vnd die gewalt thun / die reissen es zu sich.
+NOTE: Die Gewissen / wenn sie das Euangelium vernemen / dringen sie hinzu / das jnen niemand weren kan.
+11:13 Denn alle Propheten vnd das Gesetz haben geweissaget / bis auff Johannes.
+11:14 Vnd so jrs wolt annemen / Er ist Elias / der da sol zukünfftig sein.
+11:15 Wer ohren hat zu hören / der höre.
+XREF: Luc. 16; Matt. 17; Marc. 9; Mal. 4.
+11:16 WEm sol ich aber dis Geschlecht vergleichen? Es ist den Kindlin gleich / die an dem Marckt sitzen / vnd ruffen gegen jre Gesellen /
+11:17 vnd sprechen / Wir haben euch gepfiffen / Vnd jr woltet nicht tantzen / Wir haben euch geklaget / Vnd jr woltet nicht weinen.
+11:18 Johannes ist komen / ass nicht / vnd tranck nicht / So sagen sie / Er hat den Teufel.
+11:19 Des menschen Son ist komen / isset vnd trincket / So sagen sie / Sihe / wie ist der Mensch ein Fresser / vnd ein Weinseuffer / der Zölner vnd der Sünder geselle? Vnd die Weisheit mus sich rechtfertigen lassen / von jren Kindern.
+XREF: Luc. 7.
+11:20 DA fieng er an die Stedte zu schelten / in welchen am meisten seiner Thaten geschehen waren / vnd hatten sich doch nicht gebessert.
+11:21 Wehe dir Chorazin / Weh dir Bethsaida / Weren solche Thaten zu Tyro vnd Sidon geschehen / als bey euch geschehen sind / Sie hetten vorzeiten im Sack vnd in der Asschen busse gethan.
+11:22 Doch ich sage euch / Es wird Tyro vnd Sidon treglicher ergehen am jüngsten Gerichte / denn Euch.
+11:23 Vnd du Capernaum / die du bist erhaben / bis an den Himel / Du wirst bis in die Helle hin vnter gestossen werden. Denn so zu Sodoma die Thaten geschehen weren / die bey dir geschehen sind / Sie stünde noch heutiges tages.
+11:24 Doch / Jch sage euch / Es wird der Sodomer lande treglicher ergehen am jüngsten Gerichte / denn dir.
+XREF: Luc. 10.
+11:25 ZV der selbigen zeit antwortet Jhesus / vnd sprach / Jch preise dich Vater vnd HERR Himels vnd der Erden / Das du solchs den Weisen vnd Klugen verborgen hast / Vnd hast es den Vnmündigen offenbaret.
+NOTE: das Euangelium vnd Glauben.
+11:26 Ja Vater / Denn es ist also wolgefellig gewesen fur dir.
+11:27 Alle ding sind mir vbergeben von meinem Vater. Vnd niemand kennet den Son / denn nur der Vater / Vnd niemand kennet den Vater / denn nur der Son / vnd wem es der Son wil offenbaren.
+XREF: Luc. 10; Joh. 1.
+11:28 Kompt her zu mir / alle die jr müheselig vnd beladen seid / Jch wil euch erquicken.
+11:29 Nemet auff euch mein Joch / vnd lernet von mir / Denn / ich bin Senfftmütig / vnd von hertzen Demütig / So werdet jr Ruge finden fur ewre Seele.
+NOTE: Das Creutz ist gar ein leichte Last / denen / die das Euangelium schmecken vnd fülen.
+11:30 Denn mein Joch ist sanfft / vnd meine Last ist leicht.

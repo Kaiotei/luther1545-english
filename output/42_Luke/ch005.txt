@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 5
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 But it happened, when the people pressed to him, to hear the word of God, and he stood at the lake Genezareth,
+5:2 and saw two ships standing at the lake, but the fishers had stepped out, and were washing their nets,
+5:3 he stepped into one of the ships, which was Simon's, and asked him that he lead it a little from the land. And he sat himself, and taught the people out of the ship.
+XREF: Matt. 4; Mar. 1.
+5:4 And when he had ceased speaking, he said to Simon, Put out to the deep, and throw out your nets, that you make a catch.
+5:5 And Simon answered and said to him, Master, we have worked the whole night, and caught nothing. But at your word I will throw out the nets.
+5:6 And when they did that, they enclosed a great multitude of fish, and their net tore.
+5:7 And they beckoned to their fellows, who were in the other ship, that they come and help them draw. And they came, and filled both ships full, so that they sank.
+5:8 When Simon Petrus saw that, he fell at Jhesu's knees, and said, Lord, go out from me. I am a sinful human.
+5:9 For a terror had come upon him, and all who were with him, over this catch of fish that they had made together.
+5:10 Likewise also Jacobus and Johannes, the sons of Zebedeus, Simon's fellows. And Jhesus said to Simon, Do not fear, for from now on you will catch humans.
+5:11 And they led the ships to land, and left everything, and followed after him.
+5:12 And it happened, when he was in a city, see, there was a man full of the setting-out. When he saw Jhesum, he fell on his face, and asked him, and said, Lord, if you will, you can cleanse me.
+5:13 And he stretched out his hand, and touched him, and said, I will do it. Be cleansed. And at once the setting-out went from him.
+5:14 And he commanded him that he tell no one, but go, and show yourself to the priest, and offer for your cleansing, as Moses has commanded, for a witness to them.
+5:15 But the report of him went ever further out. And much people gathered, that they heard, and through him became healthy from their sicknesses.
+5:16 But he withdrew into the wilderness, and prayed.
+XREF: Matt. 8; Mar. 1; Leui. 14.
+5:17 And it happened on one day that he taught. And the Pharisees and Scripture-learned sat there, who had come out of all the market-towns in Galilee and Judea, and from Jerusalem. And the power of the Lord went from him, and helped everyone.
+5:18 And see, some men brought a human on a bed, who was gout-broken, and they sought how they might bring him in, and lay him before him.
+5:19 And when they found no place before the people where they might bring him in, they climbed onto the roof, and let him down through the tiles with the little bed, into the midst of them, before Jhesum.
+5:20 And when he saw their faith, he said to him, Human, your sins are forgiven you.
+XREF: Matt. 9; Mar. 2.
+5:21 And the Scripture-learned and Pharisees began to think, and said, Who is this, that he speaks blasphemy of God? Who can forgive sins except God alone?
+5:22 But when Jhesus marked their thoughts, he answered and said to them, What do you think in your hearts?
+5:23 Which is easier to say, Your sins are forgiven you, or to say, Stand up and walk?
+5:24 But that you may know that the son of man has power on earth to forgive sins, he said to the gout-broken man, I say to you, stand up, and take up your little bed, and go home.
+5:25 And at once he stood up before their eyes, and took up the little bed on which he had lain, and went home, and praised God.
+5:26 And they were all dismayed, and praised God, and became full of fear, and said, We have seen strange things today.
+5:27 And after that he went out, and saw a toll-collector, named Levi, sitting at the toll, and said to him, Follow after me.
+5:28 And he left everything, stood up, and followed after him.
+5:29 And Levi prepared a great meal for him in his house. And many toll-collectors and others sat at table with him.
+5:30 And the Scripture-learned and Pharisees murmured against his disciples, and said, Why do you eat and drink with the toll-collectors and sinners?
+5:31 And Jhesus answered and said to them, The healthy do not need the physician, but the sick.
+5:32 I have come to call the sinners to repentance, and not the righteous.
+XREF: Matt. 9; Mar. 2.
+5:33 But they said to him, Why do Johannes's disciples fast so often, and pray so much, and likewise the Pharisees' disciples, but your disciples eat and drink?
+5:34 But he said to them, You cannot drive the wedding-people to fast, as long as the bridegroom is with them.
+5:35 But the time will come that the bridegroom is taken from them. Then they will fast.
+XREF: Matt. 9; Mar. 2.
+5:36 And he told them a parable. No one patches a patch from a new garment onto an old garment. Otherwise the new tears, and the patch from the new does not fit onto the old.
+5:37 And no one puts must into old skins. Otherwise the must tears the skins, and is spilled, and the skins are lost.
+5:38 But one shall put the must into new skins, then both will be kept.
+5:39 And there is no one who drinks of the old, and soon wants the new. For he says, The old is milder.
+XREF: Mat. 9; Mar. 2.

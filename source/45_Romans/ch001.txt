@@ -1,0 +1,55 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 1
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 PAulus ein Knecht Jhesu Christi / beruffen zum Apostel / ausgesondert zu predigen das Euangelium Gottes /
+NOTE: Vnterschrifft.
+1:2 Welchs er zuuor verheissen hat / durch seine Propheten / in der heiligen Schrifft /
+1:3 von seinem Son / der geboren ist von dem samen Dauid nach dem Fleisch /
+1:4 vnd krefftiglich erweiset ein Son Gottes / nach dem Geist / der da heiliget / Sint der zeit er aufferstanden ist von den Todten / nemlich / Jhesus Christ vnser HErr /
+NOTE: Der geist Gottes ist gegeben nach Christus auf fahrt / von da an heiliget er die Christen vnd verkleret Christum in aller welt das er Gottes son sey mit aller macht / in worten / wundern / vnd zeichen.
+1:5 Durch welchen wir haben empfangen Gnade vnd Apostelampt vnter alle Heiden / den gehorsam des Glaubens auff zurichten / vnter seinem Namen /
+1:6 Welcher jr zum teil auch seid / die da beruffen sind von Jhesu Christo.
+1:7 ALlen die zu Rom sind / den liebesten Gottes / vnd beruffenen Heiligen. GNAde sey mit euch vnd Friede / von Gott vnserm Vater / vnd dem HErrn Jhesu Christo.
+NOTE: Vberschrifft. Grus.
+1:8 AVffs erst / Dancke ich meinem Gott / durch Jhesum Christ / ewer aller halben / Das man von ewrem glauben in aller Welt saget.
+NOTE: Ehrbietung.
+1:9 Denn Gott ist mein Zeuge (welchem ich diene in meinem Geist / am Euangelio von seinem Son) Das ich on vnterlas ewer gedencke /
+1:10 vnd alle zeit in meinem gebet flehe / Ob sichs ein mal zutragen wolt / das ich zu euch keme / durch Gottes willen.
+1:11 Denn mich verlanget euch zu sehen / Auff das ich euch mitteile etwas geistlicher Gabe / euch zu stercken
+1:12 (Das ist) Das ich sampt euch getröstet würde / durch ewren vnd meinen glauben / den wir vnternander haben.
+1:13 JCH wil euch aber nicht verhalten / lieben Brüder / das ich mir offt habe furgesetzt / zu euch zu komen / Bin aber verhindert bis her / Das ich auch vnter euch Frucht schaffete / gleich wie vnter andern Heiden.
+1:14 Jch bin ein Schüldener / beide der Griechen vnd der Vngriechen / beide der Weisen vnd der Vnweisen /
+1:15 Darumb / so viel an mir ist / bin ich geneiget / auch euch zu Rom das Euangelium zu predigen.
+1:16 Denn ich scheme mich des Euangelij von Christo nicht / Denn es ist eine Krafft Gottes / die da selig machet / alle / die daran gleuben / die Jüden furnemlich vnd auch die Griechen.
+1:17 Sintemal darinnen offenbaret wird die Gerechtigkeit / die fur Gott gilt / welche kompt aus glauben in glauben / Wie denn geschrieben stehet / Der Gerechte wird seines Glaubens leben.
+NOTE: Aus dem angefangen schwachen glauben / fort in den starcken. Denn der Glaube feiret nicht.
+XREF: Aba. 2.
+1:18 Denn gottes zorn vom himel wird offenbart vber alles gottloses wesen vnd vngerechtigkeit der Menschen / die die Warheit in vngerechtigkeit auffhalten.
+NOTE: Es wird vom Himel offenbart / (sonst wüste alle Welt dauon nichts) das kein Mensch from sey fur Gott / sondern alle sampt / Gottlos / sünder / vngerecht / das ist / Kinder des zorns / Vt Jnfra Cap. 3 Non est iustus etc. Vnd wenn sie schon von Gott etwas wissen oder hören sind sie doch so böse / das sie jm weder dancken noch dienen. Da her sie auch müssen zur straffe in allerley Laster fallen etc.
+1:19 Denn das man weis / das Gott sey / ist jnen offenbar / Denn Gott hat es jnen offenbart /
+1:20 damit / das Gottes vnsichtbares wesen / das ist / seine ewige Krafft vnd Gottheit / wird ersehen / so man des warnimpt / an den Wercken / nemlich / an der schepffung der welt. Also / das sie keine entschüldigung haben /
+1:21 Die weil sie wusten / das ein Gott ist / vnd haben jn nicht gepreiset als einen Gott / noch gedancket / Sondern sind in jrem Tichten eitel worden / vnd jr vnuerstendiges Hertz ist verfinstert.
+NOTE: Wo nicht glaube ist / da fellet die Vernunfft von einem auffs ander / bis sie gar verblendet wird in jrem tichten / Wie denn allen weisen vnd spitzigen Köpffen geschicht.
+1:22 Da sie sich fur Weise hielten / Sind sie zu Narren worden /
+1:23 Vnd haben verwandelt die Herrligkeit des vnuergenglichen Gottes / in ein Bilde gleich dem vergenglichen Menschen / vnd der Vogel / vnd der vierfüssigen vnd der kriechenden Thiere.
+1:24 DArumb hat sie auch Gott dahin gegeben in jrer Hertzen gelüste / in vnreinigkeit / zu schenden jre eigene Leibe an jnen selbs.
+1:25 Die Gottes warheit haben verwandelt in die Lügen / vnd haben geehret vnd gedienet dem Geschepffe mehr denn dem Schepffer / der da gelobet ist in ewigkeit / Amen.
+NOTE: Das ist / aus dem rechten Gott haben sie Götzen gemacht.
+1:26 Darumb hat sie Gott auch dahin gegeben in schendliche lüste / Denn jre Weiber haben verwandelt den natürlichen brauch in den vnnatürlichen.
+1:27 Desselbigen gleichen auch die Man haben verlassen den naturlichen brauch des Weibes / vnd sind an einander erhitzet in jren Lüsten / vnd haben Man mit Man schande gewircket / vnd den Lohn jres jrthumbs (wie es denn sein solte) an jnen selbs empfangen.
+1:28 Vnd gleich wie sie nicht geacht haben / das sie Gott erkenneten / hat sie Gott auch da hin gegeben in verkereten sinn / zu thun / das nicht taug /
+1:29 Vol alles Vngerechten / Hurerey / Schalckheit / Geitzes / Bosheit / vol Hasses / Mordes / Hadders / Lists / Gifftig / Ohrenbleser /
+1:30 Verleumbder / Gottes verechter / Freueler / Hoffertig / Rhumretig / Schedliche / den Eltern vngehorsam /
+NOTE: Sind die rechten Epicurer / die da leben / als sey kein Gott.
+NOTE: Die viel rhümen / vnd gerhümet wollen sein / als weren sie etwas sonderlichs / vnd sinds doch nicht.
+NOTE: Die tag vnd nacht trachten andern Leuten schaden vnd leid zuthun / sind auch geschickt vnd geschwind / solche practiken zu finden.
+1:31 Vnuernünfftige / Trewlose / Störrig / Vnuersünlich / Vnbarmhertzig.
+NOTE: Das man heisst / Ein groben man / Hans vnuernunfft mit dem Kopff hin durch etc.
+NOTE: Vnbrüderlich / Wülfisch / Hündisch / die weder lust noch lieb zu weiber / Kinder / Brüder / schwester ja Eltern haben.
+NOTE: Die nicht vergeben künnen / nicht zuuersünen sind.
+1:32 Die Gottes gerechtigkeit wissen (das die solchs thun / des Todes wirdig sind) Thun sie es nicht allein / sondern haben auch gefallen an denen / die es thun.

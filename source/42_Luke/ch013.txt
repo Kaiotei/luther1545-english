@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 13
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 ES waren aber zu der selbigen zeit etliche dabey / die verkündigeten jm von den Galileern / welcher blut Pilatus sampt jrem Opffer vermischet hatte.
+13:2 Vnd Jhesus antwortet / vnd sprach zu jnen / Meinet jr / das diese Galileer fur allen Galileern sünder gewesen sind / die weil sie das erlidden haben?
+13:3 Jch sage / nein / Sondern so jr euch nicht bessert / werdet jr alle auch also vmbkomen.
+NOTE: Die Jüden hieltens dafür / wem es zeitlich wolgienge / der were fur Gott angeneme. Vnd widerumb wo es jm vbel gienge / so were er ein Sünder.
+13:4 Oder meinet jr / das die achzehen / auff welche der Thurn in Siloha fiel / vnd erschlug sie / seien schüldig gewesen / fur allen Menschen / die zu Jerusalem wonen?
+13:5 Jch sage / nein / Sondern so jr euch nicht bessert / werdet jr alle auch also vmbkomen.
+13:6 ER saget jnen aber diese Gleichnis / Es hatte einer ein Feigenbawm / der war gepflantzt in seinem Weinberge / vnd kam vnd suchte Frucht darauff / vnd fand sie nicht.
+13:7 Da sprach er zu dem Weingartner / Sihe / Jch bin nu drey jar lang / alle jar komen / vnd habe Frucht gesucht auff diesem Feigenbawm / vnd finde sie nicht / Hawe jn ab / was hindert er das Land?
+13:8 Er aber antwortet / vnd sprach zu jm / Herr / Las jn noch dis jar / bis das ich vmb in grabe / vnd betünge jn /
+13:9 ob er wolte Frucht bringen / Wo nicht / So hawe jn darnach abe.
+13:10 VND er leret in einer Schule am Sabbath.
+13:11 Vnd sihe / ein Weib war da / das hatte einen Geist der kranckheit achzehen jar / vnd sie war krum / vnd kunde nicht wol auffsehen.
+13:12 Da sie aber Jhesus sahe / ruffet er sie zu sich / vnd sprach zu jr / Weib / sey los von deiner kranckheit.
+13:13 Vnd leget die Hende auff sie / Vnd also balde richtet sie sich auff / vnd preisete Gott.
+13:14 DA antwortet der Oberste der Schule / vnd war vnwillig / das Jhesus auff den Sabbath heilete / vnd sprach zu dem Volck / Es sind sechs tage / darinnen man erbeiten sol / Jn den selbigen kompt vnd lasst euch heilen / vnd nicht am Sabbath tage.
+13:15 Da antwortet jm der HErr / vnd sprach / Du Heuchler / Löset nicht ein jglicher vnter euch seinen Ochsen oder Esel von der krippen am Sabbath / vnd füret jn zur trencke?
+13:16 Solt aber nicht gelöset werden am Sabbath diese / die doch Abrahams tochter ist / von diesem Bande / welche Satanas gebunden hatte / nu wol achzehen jar?
+13:17 Vnd als er solchs saget / musten sich schemen alle die jm wider gewesen waren / Vnd alles Volck frewet sich vber allen herrlichen Thaten / die von jm geschahen.
+13:18 ER sprach aber / Wem ist das reich Gottes gleich / vnd wem sol ichs vergleichen?
+13:19 Es ist einem Senffkorn gleich / welchs ein Mensch nam / vnd warffs in seinen Garten / Vnd es wuchs / vnd ward ein grosser Bawm / vnd die Vogel des Himels woneten vnter seinen zweigen.
+XREF: Mat. 13; Mar. 4.
+13:20 VND abermal sprach er / Wem sol ich das reich Gottes vergleichen?
+13:21 Es ist einem Sawerteige gleich / welchen ein Weib nam / vnd verbarg jn vnter drey scheffel Melhs / bis das es gar sawr ward.
+13:22 Vnd er gieng durch Stedte vnd Merckte / vnd lerete / vnd nam seinen weg gen Jerusalem.
+XREF: Gen. 18.
+13:23 ES sprach aber einer zu jm / HErr / Meinstu / das wenig selig werden? Er aber sprach zu jnen /
+13:24 Ringet darnach / das jr durch die enge Pforten eingehet / Denn viel werden (das sage ich euch) darnach trachten / wie sie hin ein komen / vnd werdens nicht thun können.
+NOTE: Das sind die on glauben mit wercken sich mühen gen Himel zu komen.
+13:25 Von dem an / wenn der Hauswirt auffgestanden ist / vnd die Thür verschlossen hat / Da werdet jr denn anfahen draussen zu stehen / vnd an die Thür klappen / vnd sagen / Herr / Herr / thu vns auff / Vnd er wird antworten / vnd zu euch sagen / Jch kenne ewer nicht / wo jr her seid.
+XREF: Mat. 7.
+13:26 SO werdet jr denn anfahen zu sagen / Wir haben fur dir gessen vnd getruncken / vnd auff den Gassen hastu vns geleret.
+13:27 Vnd er wird sagen / Jch sage euch. Jch kenne ewer nicht / wo jr her seid / Weichet alle von mir jr Vbeltheter.
+13:28 Da wird sein heulen vnd Zeenklappen / wenn jr sehen werdet / Abraham vnd Jsaac vnd Jacob / vnd alle Propheten im reich Gottes / Euch aber hin aus gestossen.
+13:29 Vnd es werden komen vom Morgen vnd vom Abend / von Mitternacht / vnd vom Mittage / die zu tische sitzen werden im reich Gottes /
+13:30 Vnd sihe / Es sind letzten / die werden die ersten sein / Vnd sind ersten / die werden die letzten sein.
+XREF: Matt. 7; Psal. 6; Mat. 8.
+13:31 AN dem selbigen tage kamen etliche Phariseer / vnd sprachen zu jm / Heb dich hin aus / vnd gehe von hinnen / Denn Herodes wil dich tödten.
+13:32 Vnd er sprach zu jnen / Gehet hin vnd saget demselben Fuchs / Sihe / Jch treibe Teufel aus / vnd mache gesund heut vnd morgen / Vnd am dritten tage werde ich ein ende nemen.
+13:33 Doch mus ich heute vnd morgen / vnd am tage darnach wandeln / Denn es thuts nicht / das ein Prophet vmbkome ausser Jerusalem.
+NOTE: Nicht fliehe ich vmb Herodes willen / Sondern ich mus sonst wandeln / mein Ampt auszurichten.
+13:34 JErusalem / Jerusalem / die du tödtest Propheten / vnd steinigest die zu dir gesand werden / Wie offt habe ich wollen deine Kinder versamlen / wie eine Henne jr nest vnter jre flügel / Vnd jr habt nicht gewolt?
+13:35 Sehet ewer Haus sol euch wüste gelassen werden / Denn ich sage euch / Jr werdet mich nicht sehen / bis das es kome / das jr sagen werdet / Gelobet ist / der da kompt in dem Namen des HERRN.
+XREF: Mat. 23.

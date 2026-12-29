@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 6
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 And the word of the LORD came to me, and said,
+6:2 You son of man, turn your face against the mountains of Jsrael, and prophesy against them,
+6:3 and say, You mountains of Jsrael, hear the word of the Lord LORD. Thus says the Lord LORD both to the mountains and hills, both to the brooks and valleys, Behold, I will bring the sword over you, and destroy your high places,
+6:4 so that your altars shall be laid waste and your idols broken. And I will have your slain struck dead before the images;
+6:5 yes, I will fell the corpses of the children of Jsrael before your images, and will scatter your bones round about your altars.
+6:6 Where you dwell, the cities shall be waste and the high places become a desolation; for your altars will be made waste and desolate, and your idols broken and brought to nothing, and your images smashed, and your foundations destroyed.
+6:7 And the slain shall lie there among you, so that you learn that I am the LORD.
+6:8 But I will let some of you remain who escape the sword among the heathen, when I have scattered you into the lands.
+6:9 Those of your remnant will then remember me among the heathen where they must be captive, when I have broken their whorish heart that departed from me, and their whorish eyes that looked after their idols; and they will repent of the wickedness that they have committed through all kinds of their abominations,
+6:10 and shall learn that I am the LORD, and have not spoken in vain of doing this calamity to them.
+6:11 Thus says the Lord LORD, Strike your hands together and stamp with your feet, and say, Woe over all the abominations of wickedness in the house of Jsrael, for which they must fall by sword, hunger and pestilence.
+6:12 Whoever is far off will die of the pestilence, and whoever is near will fall by the sword; but whoever remains and is preserved from it will die of hunger. So will I complete my fury among them.
+6:13 So that you shall learn that I am the LORD, when their slain will lie among their idols round about their altars, on top of all the hills, and on top of all the mountains, and under all green trees, and under all thick oaks, the places where they offered sweet incense to all kinds of idols.
+6:14 I will stretch out my hand against them, and make the land waste and desolate, from the wilderness on as far as Diblah, wherever they dwell; and they shall learn that I am the LORD.

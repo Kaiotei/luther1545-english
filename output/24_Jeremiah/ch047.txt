@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 47
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+47:1 This is the word of the LORD that came to the prophet Jeremia against the Philistines, before Pharao struck Gaza.
+NOTE: Philistines.
+47:2 Thus says the LORD, Behold, waters come up from the north, which will make a flood, and will sweep away both the land and what is in it, both the cities and those who dwell in them, so that the people will cry, and all the inhabitants of the land howl,
+47:3 at the tumult of their strong horses that come trotting on, and at the rattling of their chariots and the rumbling of their wheels, so that the fathers will not look around for the children, so disheartened will they be,
+47:4 before the day that comes to destroy all the Philistines, and to root out Tyre and Zidon together with their other helpers. For the LORD will destroy the Philistines, who are the remnant from the island of Caphthor.
+XREF: Jesa. 14; Ezech. 25.
+47:5 Gaza will become bald, and Ascalon, together with the remnant in their valleys, ruined. How long will you cut yourself,
+NOTE: For grief, as those do who cut themselves over a dead man, which Mose forbids.
+47:6 O you sword of the LORD? When will you ever stop? Go into your sheath, and rest and be still.
+47:7 But how can you stop, since the LORD has given you a command against Ascalon, and appointed you against the harbour by the sea?
+XREF: Deut. 4.

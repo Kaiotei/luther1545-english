@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 60
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+60:1 MAche dich auff / werde liechte / Denn dein Liecht kompt / vnd die Herrligkeit des HERRN gehet auff vber dir.
+60:2 Denn sihe / finsternis bedeckt das Erdreich / vnd tunckel die Völcker / Aber vber dir gehet auff der HERR vnd seine Herrligkeit erscheinet vber dir.
+60:3 VND die Heiden werden in deinem Liecht wandeln / vnd die Könige im Glantz der vber dir auffgehet.
+60:4 Hebe deine augen auff vnd sihe vmbher / Diese alle versamlet / komen zu dir / Deine Söne werden von ferne komen / vnd deine Töchter zur seiten erzogen werden.
+60:5 Denn wirstu deine lust sehen vnd ausbrechen / vnd dein Hertz wird sich wundern vnd ausbreiten / wenn sich die menge am Meer zu dir bekeret / vnd die macht der Heiden zu dir kompt.
+NOTE: Wie die Wasser flüsse lauffen vnd sich ausbreiten.
+60:6 Denn die menge der Kamelen wird dich bedecken / die Leuffer aus Midian vnd Epha / Sie werden aus Saba alle komen / gold vnd weyrauch bringen / vnd des HERRN lob verkündigen.
+60:7 Alle herde in Kedar sollen zu dir versamlet werden / vnd die böcke Nebaioth sollen dir dienen / Sie sollen auff meinem angenemen Altar geopffert werden / Denn ich wil das Haus meiner Herrligkeit zieren.
+XREF: Jesa. 49.
+60:8 WER sind die / welche fliegen wie die Wolcken / vnd wie die Tauben zu jren Fenstern?
+60:9 Die Jnsulen harren auff mich / vnd die Schiffe am Meer / vor langes her / Das sie deine Kinder von ferne herzu bringen sampt jrem Silber vnd Golde / dem Namen des HERRN deines Gottes vnd dem Heiligen in Jsrael / der dich herrlich gemacht hat.
+60:10 Frembde werden deine Mauren bawen / vnd jre Könige werden dir dienen. Denn in meinem Zorn hab ich dich geschlagen / Vnd in meiner Gnade erbarme ich mich vber dich.
+60:11 Vnd deine Thore sollen stets offen stehen / weder tag noch nacht zugeschlossen werden / Das der Heiden macht zu dir gebracht / vnd jre Könige herzu gefüret werden.
+60:12 Denn welche Heiden oder Königreiche dir nicht dienen wollen / Die sollen vmbkomen / vnd die Heiden verwüstet werden.
+60:13 Die herrligkeit Libani sol an dich komen / Tennen / Buchen vnd Buchsbawm mit einander / zu schmücken den Ort meines Heiligthums / Denn ich wil die Stet meiner Füsse herrlich machen.
+XREF: Apo. 21; Jesa. 35.
+60:14 ES werden auch gebückt zu dir komen / die dich vnterdruckt haben / vnd alle die dich gelestert haben / werden niderfallen zu deinen Füssen / vnd werden dich nennen / Eine stad des HERRN / ein Zion des Heiligen in Jsrael.
+60:15 Denn darumb / das du bist die Verlassene vnd Gehassete gewest / da niemand gieng / Wil ich dich zur Pracht ewiglich machen / vnd zur Freude fur vnd fur.
+60:16 Das du solt Milch von den Heiden saugen / vnd der Könige brüste sollen dich seugen / Auff das du erfarest / das ich der HERR bin / dein Heiland / vnd ich der Mechtige in Jacob / bin dein Erlöser.
+60:17 JCH wil Gold an stat des Ertzes / vnd Silber an stat des Eisens bringen / vnd Ertz an stat des Holtzes / vnd Eisen an stat der Steine. Vnd wil machen / das deine Fürsteher friede leren sollen / vnd deine Pfleger gerechtigkeit predigen.
+60:18 Man sol keinen Freuel mehr hören in deinem Lande / noch schaden oder verterben in deinen Grentzen / Sondern deine mauren sollen Heil / vnd deine thore Lob heissen.
+60:19 DJe Sonne sol nicht mehr des tages dir scheinen / vnd der glantz des Monden sol dir nicht leuchten / Sondern der HERR wird dein ewiges Liecht / vnd dein Gott wird dein Preis sein.
+60:20 Deine Sonne wird nicht mehr vntergehen / noch dein Mond den schein verlieren / Denn der HERR wird dein ewiges Liecht sein / vnd die tage deines Leides sollen ein ende haben.
+60:21 Vnd dein Volck sollen eitel Gerechte sein / vnd werden das Erdreich ewiglich besitzen / Als die der zweig meiner pflantzung / vnd ein werck meiner Hende sind / zum preise.
+60:22 Aus dem Kleinesten sollen Tausent werden / vnd aus dem Geringsten ein mechtig Volck / Jch der HERR wil solchs zu seiner zeit eilend ausrichten.
+XREF: Apo. 22.

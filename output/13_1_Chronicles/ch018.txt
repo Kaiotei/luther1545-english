@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 18
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 After this Dauid struck the Philistines and humbled them, and took Gath and its daughters out of the hand of the Philistines.
+NOTE: Philistines, Moabites, Hadad Eser and Syrians struck by Dauid.
+XREF: 2. Reg. 8.
+18:2 He also struck the Moabites, so that the Moabites became subject to Dauid and brought gifts.
+18:3 He also struck HadadEser, the king at Zoba in Hemath, when he went to set up his sign at the water Phrath.
+18:4 And Dauid won from him a thousand chariots, seven thousand horsemen, and twenty thousand men on foot. And Dauid lamed all the chariots, and kept back a hundred chariots.
+18:5 And the Syrians of Damasco came to help HadadEser the king at Zoba; but Dauid struck of those Syrians twenty-two thousand men.
+18:6 And he put people at Damascon in Syria, so that the Syrians became subject to Dauid and brought him gifts. For the LORD helped Dauid wherever he went.
+18:7 And Dauid took the golden shields that HadadEser's servants had, and brought them to Jerusalem.
+18:8 Dauid also took from the cities of HadadEser, Tibehath and Chun, very much ore, from which Salomo made the brass sea and pillars and brass vessels.
+18:9 And when Thogu the king at Hemath heard that Dauid had struck all the might of HadadEser the king at Zoba,
+18:10 he sent his son Hadoram to King Dauid, and had him greet and bless him, that he had fought with HadadEser and struck him; for Thogu had a strife with HadadEser.
+NOTE: Wish him good fortune.
+18:11 Also all the golden, silver, and brass vessels King Dauid sanctified to the LORD, with the silver and gold that he had taken from the heathen, namely from the Edomites, Moabites, Ammonites, Philistines, and Amalekites.
+18:12 And Abisai the son of Zeruja struck of the Edomites in the Salt Valley eighteen thousand.
+NOTE: Edomites struck.
+18:13 And he put people in Edomea, so that all the Edomites were subject to Dauid. For the LORD helped Dauid wherever he went.
+18:14 So Dauid reigned over all Jsrael, and administered judgment and righteousness to all his people.
+18:15 Joab the son of Zeruja was over the army. Josaphat the son of Ahilud was chancellor.
+18:16 Zadok the son of Ahitob and AbiMelech the son of Abjathar were priests. Sawsa was scribe.
+18:17 Benaja the son of Joiada was over the Chrethi and Plethi. And the first sons of Dauid were at the king's hand.
+XREF: 2. Reg. 8.

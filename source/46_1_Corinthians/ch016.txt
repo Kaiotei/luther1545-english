@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — 1 Corinthians (1 Korinther) 16
+# German short name: 1Kor
+# Folder: 46_1_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 VOn der Stewre aber / die den Heiligen geschicht / Wie ich den Gemeinen in Galatia befolhen habe / Also thut auch jr.
+16:2 Auff ja der Sabbather einen / lege bey sich selbs ein jglicher vnter euch / vnd samle was jn gut dünckt / Auff das nicht / wenn ich kome / denn allererst die Stewre zusamlen sey.
+16:3 Wenn ich aber darkomen bin / welche jr durch Brieue da fur ansehet / die wil ich senden / das sie hin bringen ewre Wolthat gen Jerusalem.
+16:4 So es aber werd ist / das ich auch hin reise / sollen sie mit mir reisen.
+16:5 JCh wil aber zu euch komen / wenn ich durch Macedonian ziehe / Denn durch Macedonian werde ich ziehen /
+16:6 Bey euch aber werde ich vieleicht bleiben oder auch wintern / Auff das jr mich geleitet / wo ich hin ziehen werde.
+16:7 Jch wil euch jtzt nicht sehen im fur vberziehen / Denn ich hoffe ich wölle etliche zeit bey euch bleiben / so es der HErr zulesset.
+16:8 Jch werde aber zu Epheso bleiben / bis auff Pfingsten /
+16:9 Denn mir ist eine grosse Thür auffgethan / vnd sie sind vleissig / vnd sind viel Widerwertiger da.
+NOTE: Grosse thür auffgethan / meinet er das viel Zuhörer da sind / als gehe das Euangelium mit gewalt zum Thor ein / vnd sie vleissig am Euangelio hangen / so es zu Jerusalem kaum ein Fenster oder Riss fand.
+16:10 SO Timotheus kompt / So sehet zu / das er on furcht bey euch sey / denn er treibet auch das werck des HErrn / wie ich.
+NOTE: Timotheus.
+16:11 Das jn nu nicht jemand verachte / Geleitet jn aber im friede / das er zu mir kome / Denn ich warte sein mit den Brüdern.
+16:12 VOn Apollo dem Bruder aber (wisset) das ich jn seer viel ermanet habe / das er zu euch keme mit den Brüdern / Vnd es war aller dinge sein wille nicht / das er jtzt keme / Er wird aber komen / wenn es jm gelegen sein wird.
+NOTE: Apollo.
+16:13 WAchet / stehet im glauben / seid menlich / vnd seid starck /
+16:14 Alle ewer ding lasset in der Liebe geschehen.
+16:15 Jch ermane euch aber / lieben Brüder / Jr kennet das haus Stephana / das sie sind die Erstlinge in Achaia / vnd haben sich selbs verordnet / zum dienst den Heiligen /
+16:16 Auff das auch jr solchen vnterthan seiet / vnd allen die mitwircken vnd erbeiten.
+16:17 Jch frewe mich vber der zukunfft Stephana vnd Fortunati / vnd Achaici / Denn wo ich ewer mangel hatte / das haben sie erstattet /
+NOTE: Stephana. Fortunatus. Achaicus.
+16:18 Sie haben erquickt meinen vnd ewern geist / Erkennet / die solche sind.
+16:19 ES grüssen euch die Gemeinen in Asia. Es grüsset euch seer in dem HErrn Aquilas vnd Priscilla / sampt der gemeine in jrem Hause.
+NOTE: Aquilas Priscilla.
+16:20 Es grüssen euch alle Brüder. Grüsset euch vnternander mit dem heiligen Kus.
+16:21 Jch Paulus grüsse euch mit meiner Hand.
+16:22 So jemand den HErrn Jhesu Christ nicht lieb hat / der sey Anathema Maharam Motha.
+NOTE: Bann auff deudsch / Anathema / auff Griechisch / Maharam / auff Ebreisch / ist ein ding. Moth aber heisset tod. Wil nu S. Paulus sagen / Wer Christum nicht liebet / der ist verbannet zum tode. Vide Leu. 6
+16:23 Die gnade des HErrn Jhesu Christi sey mit euch.
+16:24 Meine liebe sey mit euch allen in Christo Jhesu / AMEN. - Die erste Epistel an die Corinther. Gesand von Philippen / durch Stephanum vnd Fortunatum / vnd Achaicum vnd Timotheum.

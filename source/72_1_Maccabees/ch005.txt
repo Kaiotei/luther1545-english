@@ -1,0 +1,76 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 5
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 DA aber die Heiden vmbher höreten / das der Altar wider auffgericht / vnd das Heiligthum gereiniget war / Ergrimmeten sie seer /
+5:2 vnd namen für das gantze geschlecht Jacob auszurotten / Vnd fiengen an alle Jüden an jren grentzen zu tödten.
+5:3 Aber Judas zog in Jdumea wider die kinder Esau / vnd vberfiel sie zu Arabath / da sie die kinder Jsrael belagert hatten / vnd schluge viel Jdumeer tod / vnd plündert sie.
+5:4 Die weil auch die kinder Bean auff der strassen vntrew vnd mord getrieben hatten / wider Jsrael /
+5:5 hats jnen Judas auch gedacht / vnd belegert vnd verbrand sie / vnd verbrand jre Burg / mit allen / so darin waren.
+5:6 Darnach zoch er wider Ammon / Die waren wol gerüst / vnd hatten viel Kriegsuolck / vnd einen Heubtman Timotheum /
+5:7 Darumb that Judas viel Schlachten mit jnen / vnd hatte Sieg /
+5:8 vnd gewan die stad Jazer / mit andern vmbligenden flecken / Darnach zog er wider heim in Judeam.
+5:9 ES waren aber die Heiden auch auff in Galaad / wider Jsrael an jrer grentze / sie zuuertilgen. Aber das Volck flohe auff die burg Datheman /
+5:10 vnd schrieben an Judam vnd seine Brüder / also /
+5:11 Die Heiden vmb her haben sich alle versamlet wider vns / das sie vns alle vmbbringen / Jr Heubtman ist Timotheus / vnd wollen vnser Burg / dar ein wir geflohen sind / stürmen.
+5:12 Darumb bitten wir / Du wollest vns zu hülffe komen / vnd vns retten / denn vnser ist wenig / Denn die Feinde haben viel vmbbracht /
+5:13 vnd zu Tubin bey tausent Man getödtet / vnd jr Weib / Kind vnd Güter weggefüret.
+5:14 Da man diesen Brieff lase / kamen mehr Boten aus Galilea / die zerrissen jre Kleider
+5:15 vnd sagten kleglich / Das die Heiden aus allen Stedten vmb her mit macht Galileam vberzogen hatten / aus Ptolemais / Tyro vnd Sidon / vnd das gantz Galilea vol Feinde were / Jsrael auszurotten.
+5:16 ALs Judas vnd das Volck solchs höreten / hielt man Rat / wie sie jren Brüdern in dieser Not helffen kündten.
+5:17 Vnd Judas befalh seinem bruder Simon / das er jm einen besondern Hauffen welen solt / vnd in Galileam ziehen / die Brüder da zuretten / So wolten er vnd sein bruder Jonathas / in Galaad ziehen.
+5:18 Vnd machet Joseph den son Zacharia vnd Azaria zu Heubtleute vber das vbrige Volck da heim / Judeam zu bewaren.
+5:19 Vnd befalh jnen / Sie solten das Volck regieren / vnd nicht ausziehen die Feinde an zugreiffen / bis er wider keme.
+5:20 VND Simon zoch in Galileam mit drey tausent Man / Judas in Galaad mit acht tausent.
+5:21 Da nu Simon in Galileam kam / that er viel Schlachten mit den Heiden / vnd sieget / Vnd jaget sie bis gen Ptolemais an das thor /
+5:22 das bey drey tausent Heiden vmbkamen / vnd Simon plündert sie.
+5:23 Darnach kam er wider zu seinen Brüdern in Galilea / vnd zu Arabath / vnd hies sie mit Weib vnd Kind mit jm in Judea ziehen / vnd füret sie da hin mit grossen freuden.
+5:24 ABer Judas Maccabeus vnd Jonathas sein Bruder / zogen vber den Jordan in die wüsten / drey Tagreise.
+5:25 Da kamen zu jnen die Nabatheer / vnd empfiengen sie freundlich / vnd zeigeten jnen an / Wie es jren Brüdern in Galaad gienge /
+5:26 vnd das viel gefenglich weggefurt waren gen Barasa / Bosor / Alima / Casbon / Mageth vnd Carnaim / welches eitel grosse vnd feste Stedte waren /
+5:27 Das auch viel in andern stedten in Galaad gefangen lagen / Darumb beschlossen sie / Das sie morgens / als bald dieselbige festen Stedte vberziehen vnd stürmen wolten.
+5:28 Vnd Judas keret vmb zu rücke eine Tagreise / vnd stürmet die stad Bosor / ehe sie sichs versahen / vnd eröbert sie / vnd lies alle Mansbilde drinnen erstechen / vnd plündert vnd verbrand die Stad.
+5:29 DARnach reiset er fort bey nacht zu der Burg / da seine Brüder belagert waren.
+5:30 Vnd da er des morgens da hin kam / sahe er eine grosse mechtige / menge Volcks on zal da / welche Leitern vnd Wagen trugen / vnd den Sturm anfiengen /
+5:31 Vnd war in der Stad ein kleglich geschrey / das in Himel schallet.
+5:32 Da vermanet Judas sein Volck / das sie fur jre Brüder streiten wolten / sie zu retten.
+5:33 Vnd macht drey Spitzen / vnd greiff sie zurück an im Sturm / vnd lies drometen / Vnd das Volck schrey laut vnd betet zu Gott.
+5:34 Als aber das Heer Timothei sahe / das Judas hinter jnen war / flohen sie / vnd wurden hart geschlagen / das aus jnen diesen tag bey acht Tausent tod blieben.
+5:35 Darnach zog Judas gen Maspha / stürmet vnd eröbert sie / vnd lies alle Mansbilde drinnen tödten / vnd plündert vnd verbrennet die Stad.
+5:36 Darnach gewan er Casbon / Mageth / Bosor / vnd die andern stedte in Galaad.
+5:37 ABer Timotheus brachte widerumd ein gros Heer zusamen / vnd lagert sich gegen Raphon jenseid der Bach.
+5:38 Da schickt Judas Kundschaffer hin vnd lies besehen / wie starck die Feinde weren / vnd wie sie legen. Diese sagten jm wider / das seer eine grosse Menge were / aus allen Heiden vmb her /
+5:39 Das sie auch Kriegsknechte aus Arabia bey sich hetten / den sie Solt müsten geben / Vnd das sich das Heer jenseid der Bach gelagert hette / vnd weren gerüst zur Schlacht. Darumb zog Judas aus wider sie.
+5:40 Vnd Timotheus sprach zu seinen Heubtleuten / Wenn Judas an die Bach kompt / vnd so mutig ist / das er erüber ziehen thar / So können wir jm nicht widerstehen / sondern er wird vns schlahen.
+5:41 HERR Gott / Da dich die Boten des königes Sennaherib lesterten / schicktest du einen Engel / der schlug tod / hundert vnd fünff vnd achzig tausent man.
+5:42 Wenn er sich aber fürchtet / vnd thar nicht vber die Bach herüber / So wollen wir vber das Wasser / vnd jn angreiffen vnd schlahen.
+5:43 DA nu Judas an die Bach kam / stellet er die Priester an das Wasser / vnd gebot jnen / Sie solten alles Volck hinüber treiben / das sie die Feinde hülffen schlahen / vnd niemand solt da hinden bleiben.
+5:44 Da nu also Judas vnd sein Heer erstlich vber das Wasser kamen / flohen die Feinde / vnd liessen jre Were fallen / vnd kamen in einen Tempel in der stad Carnaim.
+5:45 Aber Judas eröberte die Stad / vnd verbrennet den Tempel vnd alle die darin waren / Vnd Carnaim ward zerstöret / vnd kunde sich nicht schützen fur Juda.
+5:46 DArnach lies Judas alles volck Jsrael / das in Galaad war / klein vnd gros / Weib vnd Kind / zusamen komen / das es mit in Judea zöge.
+5:47 Vnd auff dem wege kamen sie zu einer grossen festen stad Ephron / die an der Strassen lag / da man durch must vnd nicht neben hin ziehen kund.
+5:48 Nu wolten die Leute zu Ephron Judam nicht durch lassen /
+5:49 Aber Judas sendet zu jnen / sagte jnen frieden zu / vnd bat freundlich /
+5:50 das man sie durch lies / Denn jnen solt kein schade von den seinen geschehen / Er begert nichts / denn allein durch zu ziehen / Aber die von Ephron wolten sie nicht einlassen.
+5:51 DA lies Judas ausruffen im gantzen Heer / das das Kriegsuolck eine Ordnung machen solt / vnd den Sturm anlauffen / ein jeder Hauff an seinem ort / Also stürmeten sie die Stad den gantzen tag vnd die gantze nacht / vnd eröberten sie.
+5:52 Vnd Judas lies erstechen alle Mansbilde drinnen / plündert vnd zerstöret sie / Vnd zoch durch / vber die todten Cörper hin. Vnd kamen vber den Jordan auff das Blachfeld.
+5:53 Vnd Judas treib das Volck fort / das sich da hinden seumet / vnd tröstet sie die gantze Reise aus / bis er sie ins land Judea bracht.
+5:54 Da zogen sie auff den Berg Sion mit grossen freuden / vnd opfferten Brandopffer / Das jnen Gott Sieg gegeben / vnd sie mit freuden wider heim bracht hatte.
+5:55 DJeweil aber Judas vnd Jonathas in Galaad war / vnd Simon jr bruder in Galilea fur Ptolemais /
+5:56 Vnd Joseph der son Zacharie vnd Azaria / die Heubtleute / höreten von jrem Sieg vnd grossen Thaten / sprachen sie /
+5:57 Wir wollen auch Ehre einlegen / vnd die Heiden vmb vns her angreiffen.
+5:58 Vnd geboten jrem Kriegsuolck / das sie solten auff sein / vnd zogen gegen Jamnia.
+5:59 Da zog wider sie eraus Gorgias mit seinem Heer /
+5:60 vnd schlug den Joseph vnd Azariam in die flucht / vnd jaget sie bis ins land Juda / Vnd Jsrael verlor den tag viel Volcks / nemlich / bey zwey tausent Man.
+5:61 Darumb / das sie Jude vnd seines Bruders befelh nicht gehorcht hatten / vnd sich aus eigener vermessenheit vnterstanden / einen Rhum zu eriagen /
+5:62 6So sie doch nicht die Leute waren / denen Gott verliehen hatte / das Jsrael durch sie geholffen würde.
+5:63 Aber Judas vnd seine Brüder worden gros geacht bey gantzem Jsrael / vnd bey allen Heiden /
+5:64 Vnd wo man sie nennet / worden sie gepreiset.
+5:65 VND Judas zoge aus mit seinen Brüdern wider die kinder Esau / gegen mittag / vnd eröbert Hebron / vnd die flecken vmbher / vnd verbrand jre Mauren vnd Thürne.
+5:66 Vnd keret vmb in der Heiden land / gen Samaria /
+5:67 Da sind viel Priester vmbkomen / welche auch zu kün waren / vnd die Feinde on rat vnd befelh angrieffen.
+5:68 Darnach zog Judas gegen Asdod in der Heiden land / vnd reis die Götzenaltar ein / vnd verbrennet die Götzen / vnd plünderte die Stedte / Vnd kam wider heim ins land Juda.

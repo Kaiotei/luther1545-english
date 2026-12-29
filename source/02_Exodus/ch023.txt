@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 23
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 DV solt falscher anklage nicht gleuben / Das du einem Gottlosen bey stand thust / vnd ein falscher Zeuge seiest.
+23:2 DV solt nicht folgen der Menge zum bösen / vnd nicht antworten fur Gericht / das du der Menge nach / vom Rechten weichest.
+23:3 DV solt den geringen nicht schmücken in seiner Sache.
+XREF: Leui. 19.
+23:4 WEnn du deines feindes ochsen oder esel begegnest / das er jrret / So soltu jm denselben wider zuführen.
+23:5 Wenn du des / der dich hasset / esel sihest vnter seiner last ligen / Hüt dich vnd las jn nicht / sondern verseume gern das deine vmb seinen willen.
+XREF: Deut. 22.
+23:6 DV solt das Recht deines Armen nicht beugen in seiner Sache.
+23:7 Sey ferne von falschen Sachen. Den Vnschüldigen vnd Gerechten soltu nicht erwürgen / Denn ich las den Gottlosen nicht recht haben.
+23:8 DV solt nicht geschencke nemen / Denn geschencke machen die sehenden blind / vnd verkeren die sachen der Gerechten.
+XREF: Deut. 16.
+23:9 DJE Frembdlingen solt jr nicht vnterdrücken / Denn jr wisset vmb der Frembdlingen hertz / die weil jr auch seid Frembdlinge in Egyptenland gewesen.
+XREF: Exod. 22.; Leui. 20.
+23:10 SEchs jar soltu dein Land beseen / vnd seine Früchte einsamlen /
+23:11 Jm siebenden jar soltu es rugen vnd ligen lassen / das die Armen vnter deinem Volck dauon essen / Vnd was vberbleibt / las das Wild auff dem felde essen. Also soltu auch thun mit deinem Weinberge vnd Oleberge.
+NOTE: Kirchen Rechte.
+XREF: Leui. 25.
+23:12 SEchs tage soltu deine erbeit thun / Aber des siebenden tags soltu feiren / Auff das dein ochs vnd esel rugen / vnd deiner Magd son vnd Frembdling sich erquicken.
+23:13 Alles was ich euch gesagt habe / das haltet. Vnd anderer Götter namen solt jr nicht gedencken / Vnd aus ewrem munde sollen sie nicht gehöret werden.
+NOTE: Jr solt von keinen Heiligen predigen als von Göttern die euch helffen / noch da fur dancken / sondern Gott allein. Denn gedencken heisst hie so viel als predigen / rhümen dancken / Gottesdienst pflegen / vt / Hoc facite in mei commemorationem.
+XREF: Exod. 20.; Exod. 34.; Exod. 35.; Deut. 5.
+23:14 DRey mal solt jr mir Fest halten im jar / nemlich /
+NOTE: Das ist / das Osterfest im April. Pfingsten im Brachmond / vnd das Lauberhütten fest im Weinmond / Dauon lise am 23. Ca. des 3. Buchs.
+23:15 das Fest der vngesewrten Brot soltu halten / Das du sieben tage vngesewrt brot essest (wie ich dir geboten habe) vmb die zeit des monden Abib / Denn in demselbigen bistu aus Egypten gezogen / Erscheinet aber nicht leer fur mir.
+23:16 Vnd das Fest der ersten Erndten / der Frücht die du auff dem felde geseet hast / Vnd das Fest der einsamlung im ausgang des jars / wenn du deine erbeit einsamlet hast vom felde.
+NOTE: Des jars ausgang heisst er den Weinmond / Das als denn aus ist mit frucht wachsen vnd samlen.
+XREF: Leui. 23.; Deu. 16.; Ex. 12.; Ex. 13.
+23:17 DRey mal im jar sollen erscheinen fur dem HERRN dem Herrscher / alle deine Mansbilde.
+23:18 Du solt das blut meines Opffers nicht neben dem Sawerteig opffern / Vnd das fette von meinem Fest / sol nicht bleiben bis auff morgen.
+NOTE: Das ist / du solt das Osterlamb nicht opffern / ehe denn alles gesewrt brot aus deinem hause kompt.
+XREF: Exo. 34.; Deut. 16.
+23:19 DAs erstling / von der ersten Frucht auff deinem felde / soltu bringen in das Haus des HERRN deines Gottes / Vnd solt das Böcklin nicht kochen / dieweil es an seiner mutter milch ist.
+XREF: Exo. 34.; Deut. 26.
+23:20 SJhe / Jch sende einen Engel fur dir her / der dich behüte auff dem wege / vnd bringe dich an den Ort den ich bereit habe.
+23:21 Darumb hüte dich fur seinem Angesicht / vnd gehorche seiner stimme / vnd erbittere jn nicht / Denn er wird ewer vbertreten nicht vergeben / vnd mein Name ist in jm.
+23:22 Wirstu aber seine stimme hören / vnd thun alles was ich dir sagen werde / So wil ich deiner feinde Feind / vnd deiner widerwertigen Widerwertiger sein.
+XREF: Exod. 13.; Exod. 32.; Exod. 33.
+23:23 WEnn nu mein Engel fur dir hergehet / vnd dich bringet an die Amoriter / Hethiter / Pheresiter / Cananiter / Heuiter vnd Jebusiter / vnd ich sie vertilge /
+23:24 So soltu jre Götter nicht anbeten / noch jnen dienen / vnd nicht thun / wie sie thun / Sondern du solt jre Götzen vmbreissen vnd zubrechen.
+23:25 Aber dem HERRN ewrm Gott solt jr dienen / So wird er dein Brot vnd dein Wasser segenen / Vnd ich wil alle Kranckheit von dir wenden.
+23:26 Vnd sol nichts vntrechtig noch vnfruchtbars sein in deinem Lande / vnd wil dich lassen alt werden.
+XREF: Deu. 7.; Deu. 31.
+23:27 JCh wil mein schrecken fur dir her senden / vnd alles Volck verzagt machen / dahin du kompst / vnd wil dir geben alle deine Feinde in die flucht.
+23:28 Jch wil Hornissen fur dir her senden / die fur dir eraus jagen die Heniter / Cananiter / vnd Hethiter.
+23:29 Jch wil se nicht auff ein jar ausstossen fur dir / auff das nicht das Land wüst werde / vnd sich wilde Thier wider dich mehren /
+23:30 Einzelen nach ein ander / wil ich sie fur dir er aus stossen / bis das du wechsest / vnd das Land besitzest.
+XREF: Deut. 7.
+23:31 VND wil deine Grentze setzen / das Schilffmeer / vnd das Philister meer / vnd die wüsten bis an das Wasser / Denn ich wil dir in deine hand geben die Einwoner des Lands / das du sie solt ausstossen fur dir her.
+NOTE: Grentze des gelobten Landes.
+23:32 Du solt mit jnen oder mit jren Göttern keinen Bund machen /
+23:33 Sondern las sie nicht wonen in deinem Lande / das sie dich nicht verfüren wider mich / Denn wo du jren Göttern die nest / wird dirs zum ergernis geraten.
+XREF: Exo. 34.; Deut. 7.

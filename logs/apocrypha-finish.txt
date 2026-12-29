@@ -1,0 +1,13 @@
+2 MACCABEES 7-15, ADDITIONS TO DANIEL 1-4, ADDITIONS TO ESTHER 1-7, PRAYER OF MANASSEH 1
+2026-12-02. Checker passed on all four ranges. No warn lines. The Apocrypha, and the 1545 Bible, are finished.
+
+RENDERINGS
+allein = alone: 2 Macc. 7:37, 8:18, 8:20; Esther 3:4, 3:10, 3:12, 5:2, 5:3, 5:5; Daniel 1:14, 1:21, 1:36.
+Gnade = grace: Daniel 3:14, 3:18; Esther 5:2, 5:8; Manasseh 1:11.
+Heiland = Savior: Esther 4:2.
+Kirche = church: 2 Macc. 9:2, 10:2, 11:3, 14:33.
+Busse = repentance: Manasseh 1:7, 1:8.
+HERR = the LORD. Herr of humans = lord.
+auserwelet = elect: Esther 5:14.
+Dauid not used where the print has another form. Habacuc, Mardocheus, NebucadNezar, Jechania kept.
+End markers translated.

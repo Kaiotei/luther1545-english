@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 30
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+30:1 Now when Dauid came to Ziklag with his men on the third day, the Amalekites had fallen in toward the south and on Ziklag, and had struck Ziklag and burned it with fire,
+NOTE: Ziklag burned, etc.
+30:2 and had led away the women out of it, both small and great. But they had killed no one, but driven them away, and had gone their way.
+30:3 Now when Dauid with his men came to the city and saw that it was burned with fire, and their wives, sons, and daughters were taken captive,
+30:4 Dauid and the people who were with him lifted up their voice and wept until they could weep no more.
+30:5 For Dauid's two wives were also taken captive, Ahinoam the Jesreelitin, and Abigail, the wife of Nabal the Carmelite.
+30:6 And Dauid was in great anguish, for the people wanted to stone him; for the soul of the whole people was bitter, each one over his sons and daughters. But Dauid strengthened himself in the LORD his God,
+30:7 and said to AbJathar the priest, Ahimelech's son: Bring me the body-robe here. And when AbJathar had brought the body-robe to Dauid,
+30:8 Dauid asked the LORD and said: Shall I chase after the war-people, and will I overtake them? He said: Chase after them; you will overtake them and make a rescue.
+30:9 Then Dauid went, and the six hundred men who were with him. And when they came to the brook Besor, some stayed standing.
+30:10 But Dauid and the four hundred men chased after them; but the two hundred men who stayed standing were too tired to go over the brook Besor.
+30:11 And they found an Egyptian man in the field; him they led to Dauid, and gave him bread, which he ate, and gave him water to drink,
+30:12 and gave him a piece of figs and two pieces of raisins. And when he had eaten, his spirit came back to him; for he had eaten nothing and drunk no water in three days and three nights.
+30:13 Dauid said to him: Whose are you? And where are you from? He said: I am an Egyptian boy, servant of an Amalekite, and my master has left me, for I became sick three days ago.
+30:14 We fell in toward the south of Crethi, and on Juda, and toward the south of Caleb, and have burned Ziklag with fire.
+30:15 Dauid said to him: Will you lead me down to these war-people? He said: Swear to me by God that you will not kill me nor hand me over into my master's hand; then I will lead you down to these war-people.
+30:16 And he led them down. And see, they had scattered themselves over the whole earth, ate and drank and feasted over all the great plunder which they had taken out of the land of the Philistines and of Juda.
+30:17 And Dauid struck them from the morning on until the evening, toward the next day, so that none of them escaped, except four hundred young men who fell onto the camels and fled.
+30:18 So Dauid rescued all that the Amalekites had taken, and his two wives,
+30:19 and nothing was missing, neither small nor great, nor sons nor daughters, nor plunder, nor anything that they had taken; Dauid brought it all back.
+30:20 And Dauid took the sheep and cattle and drove the livestock before him, and they said: This is Dauid's plunder.
+30:21 And when Dauid came to the two hundred men who had been too tired to follow Dauid and had stayed at the brook Besor, they went out to meet Dauid and the people who were with him. And Dauid stepped to the people and greeted them kindly.
+30:22 Then those who were evil and loose people among those who had gone with Dauid answered and said: Because they did not go with us, one shall give them nothing of the plunder that we have rescued, but let each one lead off his wife and his children and go.
+30:23 Then Dauid said: You shall not do so, my brothers, with that which the LORD has given us, and he has guarded us and given these war-people who had come against us into our hands.
+30:24 Who should obey you in this? As the share of those who have gone down into battle, so shall also be the share of those who have stayed with the baggage, and it shall be divided equally.
+30:25 That has become a custom and law in Jsrael from that time on and onward, to this day.
+XREF: Num. 31.
+30:26 And when Dauid came to Ziklag, he sent of the plunder to the elders in Juda, his friends, and said: See, there you have the blessing from the plunder of the enemies of the LORD:
+30:27 namely, to those at BethEl, to those at Ramoth in the south, to those at Jathir,
+30:28 to those at Aroer, to those at Siphamoth, to those at Esthemoa,
+30:29 to those at Rachal, to those in the cities of the Jerahmeelites, to those in the cities of the Kenites,
+30:30 to those at Harma, to those at BorAsan, to those at Atach,
+30:31 to those at Hebron, and all the places where Dauid had wandered with his men.

@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 41
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+41:1 O death, how bitter you are, when a human thinks of you who has good days and enough, and lives without care,
+41:2 and with whom it goes well in all things, and who can still eat well.
+41:3 O death, how well you do to the needy,
+41:4 who is weak and old, who sticks in all cares, and has nothing better to hope, nor to wait for.
+41:5 Do not fear death. Remember that it is so ordered by the LORD over all flesh, both those who have been before you, and who will come after you.
+41:6 And why do you refuse yourself against God's will, whether you live ten, a hundred, or a thousand years?
+41:7 For in death one does not ask how long one has lived.
+41:8 The children of the godless, and those who companion themselves to the godless, become sheer abominations.
+41:9 The inheritance of the godless children perishes, and their descendants must be despised.
+41:10 The children must complain over the godless father; for for his sake they are despised.
+41:11 Woe to you godless, who leave the law of the Highest.
+41:12 Whether you live or die, you are cursed.
+41:13 Just as everything that comes out of the earth becomes earth again, so the godless come out of the curse to damnation.
+41:14 A human's suffering may last here so long as he lives, but the name of the godless must be wiped out; for it is no use.
+41:15 See to it that you keep a good name. That remains surer than a thousand great treasures of gold.
+41:16 A life, however good it may be, lasts a small time, but a good name remains forever.
+41:17 My children, when it goes well with you, see to it, and remain in the fear of God.
+41:18 Why are you ashamed of my words?
+41:19 One is often ashamed where one should not be ashamed, and often counts as right what one should not count as right.
+41:20 Father and mother shall be ashamed of fornication. A prince and lord, of lying.
+41:21 A judge and council, of the wrong. The congregation and people, of disobedience.
+41:22 A neighbor and friend, of doing harm. A neighbor, of stealing.
+41:23 Be ashamed that you lie with your arm on the bread over the table.
+41:24 Be ashamed that you stand ill in the reckoning, and do not thank when one greets you.
+41:25 Be ashamed to look after the harlots, and to turn your face from your blood-friends.
+41:26 Be ashamed to take away the inheritance and the morning-gift, and to desire another's wife.
+41:27 Be ashamed to desire another's maidservant, and to stand about her bed.
+41:28 Be ashamed to throw it up at your friend, and when you give him something, do not reproach him with it.
+41:29 Be ashamed to tell afterward everything that you have heard, and to reveal secret trusted speech. So you are ashamed rightly, and will be dear and worthy to all people.

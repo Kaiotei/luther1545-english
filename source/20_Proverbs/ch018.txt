@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 18
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 WEr sich absondert / Der suchet was jm gelüstet / Vnd setzet sich wider alles was gut ist.
+NOTE: Non ueritatem sed sua querit.
+18:2 Ein Narr hat nicht lust am verstand / Sondern was in seim hertzen steckt.
+18:3 Wo der Gottlose hin kompt / Da kompt verachtunge / vnd schmach mit hone.
+18:4 Die wort in eines munde sind wie tieffe Wasser / Vnd die quelle der Weisheit ist ein voller strom.
+18:5 Es ist nicht gut die person des Gottlosen achten / Zu beugen den Gerechten im gericht.
+XREF: Jnfr. 24.
+18:6 Die lippen des Narren bringen zanck / Vnd sein mund ringet nach schlegen.
+18:7 Der mund des Narren schadet jm selbs / Vnd seine Lippen fahen seine eigen Seele.
+18:8 Die wort des Verleumbders sind schlege / Vnd gehen einem durchs hertz.
+18:9 WEr lass ist in seiner erbeit / Der ist ein Bruder des / der das seine vmbbringet.
+18:10 Der name des HERRN ist ein festes schlos / Der Gerechte leufft da hin / vnd wird beschirmet.
+18:11 Das gut des Reichen ist jm eine feste Stad / Vnd wie eine hohe maure vmb jn her.
+18:12 Wenn einer zu grund gehen sol / wird sein Hertz zuuor stoltz / Vnd ehe man zu Ehren kompt / mus man zuuor leiden.
+XREF: 1. Pet. 1.
+18:13 Wer antwortet ehe er höret / Dem ists narrheit vnd schande.
+18:14 Wer ein frölich Hertz hat / der weis sich in seinem Leiden zu halten / Wenn aber der Mut ligt / wer kans tragen?
+18:15 Ein verstendig Hertz weis sich vernünfftiglich zu halten / Vnd die Weisen hören gern / das man vernünfftiglich handelt.
+18:16 Das geschenck des Menschen macht jm raum / Vnd bringt fur die grossen Herrn.
+NOTE: Gelt bringt fur die Herrn.
+18:17 Der Gerecht ist seiner Sache zuuor gewis / Kompt sein Nehester / so findet er jn also.
+18:18 Das Los stillet den hadder / Vnd scheidet zwisschen den Mechtigen.
+18:19 Ein verletzt Bruder helt herter denn eine feste Stad / Vnd Zanck helt herter / denn rigel am Pallast.
+NOTE: Wenn ein Bruder vom andern mit vnrecht / erzürnet / ist leichter eine feste Ptad zu gewinnen / denn jn zuuersünen. Je neher vnd lieber Freund / je bitter vnd hefftiger zorn / Wie zwischen Man vnd Weib / zwischen Schwester vnd Brüder etc.
+18:20 Eim Man wird vergolten / darnach sein mund geredt hat / Vnd wird gesettiget von der frucht seiner lippen.
+18:21 Tod vnd Leben stehet in der zungen gewalt / Wer sie liebet / der wird von jrer Frucht essen.
+18:22 Wer ein Ehefraw findet / der findet was guts / Vnd kan guter ding sein im HERRN.
+NOTE: Wens gleich zu weilen gar vngleich zugehet / so weis er doch / das sein Ehestand Gott gefellig ist / als sein geschepff vnd ordnung / vnd was er drinnen thut oder leidet / heisst / fur Gott wol gethan vnd gelidden.
+18:23 Ein Armer redet mit flehen / Ein Reicher antwortet stoltz.
+18:24 Ein trewer Freund liebet mehr / Vnd stehet fester bey / denn ein Bruder.
+NOTE: Frembde thun mehr guts denn eigen Freunde.

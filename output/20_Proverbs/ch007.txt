@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 7
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 My child, keep my speech, and hide my commandment with you.
+7:2 Keep my commandment, so you will live, and my law like the apple of your eye.
+7:3 Bind them on your fingers; write them on the tablet of your heart.
+7:4 Say to wisdom: You are my sister; and call prudence your friend,
+7:5 that you may be guarded from the strange woman, from another who gives smooth words.
+7:6 For at the window of my house I peered through the lattice,
+7:7 and looked among the simple, and became aware, among the children, of a foolish young man,
+7:8 who went along the street at a corner, and stepped along on the way by her house,
+7:9 in the twilight, in the evening of the day, when it became night and was dark.
+7:10 And see, a woman met him in harlot's finery, cunning,
+7:11 wild and unruly, so that her feet cannot remain in her house;
+7:12 now she is outside, now in the street, and lies in wait at every corner.
+7:13 And she caught him, and kissed him shamelessly, and said to him:
+7:14 I have paid thank-offerings for myself today for my vows;
+7:15 therefore I have come out to meet you, to seek your face early, and have found you.
+7:16 I have decked my bed beautifully with colored coverlets from Egypt.
+7:17 I have sprinkled my couch with myrrh, aloes, and cinnamon.
+7:18 Come, let us make love our fill until the morning, and let us enjoy love.
+7:19 For the husband is not at home; he has gone a long way.
+7:20 He has taken the money-bag with him; he will not come home again until the feast.
+7:21 She persuaded him with many words, and won him over with her smooth mouth.
+7:22 He follows her at once, as an ox is led to the slaughter-bench, and as to the fetter where one disciplines fools,
+7:23 until she splits his liver with the arrow; as a bird hurries to the snare, and does not know that it costs him his life.
+7:24 So obey me now, my children, and attend to the speech of my mouth.
+7:25 Do not let your heart turn aside to her way, and do not let yourself be led astray on her path.
+7:26 For she has wounded and felled many, and all kinds of mighty men have been slain by her.
+7:27 Her house is ways to hell, where one goes down into the chamber of death.

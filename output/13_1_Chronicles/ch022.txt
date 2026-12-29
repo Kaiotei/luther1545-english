@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 22
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 And Dauid said: Here shall be the house of God the LORD, and this the altar for the burnt offering of Jsrael.
+22:2 And Dauid bade gather the strangers who were in the land of Jsrael, and appointed stonecutters to hew stones to build the house of God.
+NOTE: Dauid provides supplies for the temple, etc.
+22:3 And Dauid prepared much iron for nails for the doors in the gates, and for what was to be nailed, and so much ore that it could not be weighed;
+22:4 also cedar wood without number; for those of Zidon and Tyro brought much cedar wood to Dauid.
+22:5 For Dauid thought: My son Salomo is a boy and tender; but the house that shall be built to the LORD shall be great, that its name and glory may be exalted in all lands. Therefore I will procure a store for him. So Dauid procured much store before his death.
+XREF: Jnf. 29.
+22:6 And he called his son Salomo and commanded him to build the house of the LORD the God of Jsrael,
+NOTE: Dauid charges Salomo to build the temple.
+22:7 and said to him: My son, I had it in mind to build a house to the name of the LORD my God.
+22:8 But the word of the LORD came to me and said: You have shed much blood and waged great wars; therefore you shall not build a house to my name, because you have shed so much blood on the earth before me.
+22:9 See, the son who shall be born to you will be a restful man; for I will let him rest from all his enemies round about. For he shall be called Salomo; for I will give peace and rest over Jsrael all his life long.
+NOTE: (SALOMO) means peaceable, or peace-rich.
+22:10 He shall build a house to my name. He shall be my son, and I will be his Father; and I will confirm his royal throne over Jsrael forever.
+XREF: 2. Reg. 7.
+22:11 So now, my son, the LORD will be with you, and you will prosper, that you build a house to the LORD your God, as he has spoken of you.
+22:12 The LORD will also give you prudence and understanding, and will commit Jsrael to you, that you keep the Law of the LORD your God.
+22:13 For then you will prosper, if you keep yourself to doing according to the commandments and rights that the LORD commanded Mose for Jsrael. Be of good courage and undaunted; do not fear and do not quail.
+22:14 See, I have procured in my poverty for the house of the LORD a hundred thousand hundredweight of gold and a thousand times a thousand hundredweight of silver, besides ore and iron without number, for there is too much of it. Also wood and stones I have provided; you may make more of these.
+NOTE: A hundredweight is about 1000 florins, though in one place less or more, etc. In Graecia it is 600 crowns.
+22:15 So you have many workers, stonecutters and carpenters, at stone and wood, and all kinds of wise men at every kind of work,
+22:16 at gold, silver, ore, and iron without number. So get up and carry it out; the LORD will be with you.
+22:17 And Dauid commanded all the chiefs of Jsrael that they should help his son Salomo:
+22:18 Is not the LORD your God with you, and has he not given you rest round about? For he has given the inhabitants of the land into your hands, and the land is subdued before the LORD and before his people.
+22:19 So now give your heart and your soul to seek the LORD your God; and get up and build a sanctuary to God the LORD, that one may bring the ark of the covenant of the LORD and the holy vessels of God into the house that shall be built to the name of the LORD.

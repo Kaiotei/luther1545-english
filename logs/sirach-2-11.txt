@@ -1,0 +1,15 @@
+SIRACH 2-11
+2026-12-02. Checker passed: py check.py --book Sirach --range 2-11. The ratio warn on 3:32 was filled out and rechecked clean.
+
+RENDERINGS
+Anfechtung = spiritual trial: 2:1 and note, 5:10.
+Gnade = grace: 2:8, 2:9, 4:25, 11:13.
+HERR = the LORD. Herrn in 3:8 = lords. Herr in 9:2 and 10:28 = lord. Herrn in 10:27 = lords.
+Gottesdienst = service of God. Almosen = alms. No Kirche, so no church.
+allein only in 8:19 = alone.
+Latin note in 7:16 put into English. Naeman and Syria kept in 10:5 note.
+quintlein kept in 6:5 note.
+
+FOR REVIEW
+Sirach 2:22 "weder" read as "than," not as "neither."
+Sirach 6:5 note kept as the proverb, including quintlein.

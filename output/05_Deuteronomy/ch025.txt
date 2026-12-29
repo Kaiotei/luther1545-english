@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 25
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 When there is a quarrel between men, then one shall bring them to judgment and judge them, and pronounce the righteous in the right and condemn the godless.
+25:2 And if the godless has deserved blows, the judge shall bid him fall down, and they shall strike him before him, according to the measure and number of his misdeed.
+25:3 When one has given him forty blows, one shall strike no more, so that, if one gives more blows, he not be struck too much and your brother be hideous before your eyes.
+XREF: 2. Cor. 11.
+25:4 You shall not bind the mouth of the ox that threshes.
+XREF: 1. Cor. 9.; 1. Tim. 5.
+25:5 When brothers dwell together and one dies without children, then the wife of the deceased shall not take a strange man outside, but her brother-in-law shall lie with her and take her as wife and marry her.
+25:6 And the first son whom she bears he shall establish after the name of his deceased brother, so that his name not be wiped out from Jsrael.
+XREF: Mat. 22.; Ruth. 4.
+25:7 But if it does not please the man to take his sister-in-law, then she, his sister-in-law, shall go up under the gate before the elders and say: My brother-in-law refuses to raise up a name for his brother in Jsrael, and will not marry me.
+25:8 Then the elders of the city shall summon him and speak with him. If he then stands and says, It does not please me to take her,
+25:9 then his sister-in-law shall step to him before the elders, and pull a shoe off his feet, and spit on him, and shall answer and say: So one shall do to every man who will not build up his brother's house.
+25:10 And his name shall be called in Jsrael: the barefoot one's house.
+25:11 When two men quarrel with each other, and the wife of the one runs near to rescue her husband from the hand of him who strikes him, and stretches out her hand and seizes him by his shame,
+25:12 then you shall hew off her hand, and your eye shall not spare her.
+25:13 You shall not have two kinds of weight in your bag, large and small.
+25:14 And in your house there shall not be two kinds of bushel, large and small.
+25:15 You shall have a full and right weight and a full and right bushel, so that your life may last long in the land that the LORD your God will give you.
+25:16 For whoever does such is an abomination to the LORD your God, like all who do evil.
+XREF: Leu. 19.
+25:17 Remember what the Amalekites did to you on the way when you moved out of Egypten,
+25:18 how they attacked you on the way and struck your hindmost, all the weak who went behind you, when you were tired and weary, and they did not fear God.
+25:19 Now when the LORD your God brings you to rest from all your enemies round about, in the land that the LORD your God gives you as an inheritance to take, then you shall wipe out the remembrance of the Amalekites under heaven. Do not forget that.
+XREF: Exo. 17.; 1. Reg. 15.

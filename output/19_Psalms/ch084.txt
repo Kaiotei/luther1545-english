@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 84
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+84:1 A Psalm of the children of Korah, on the Githith, to sing before.
+84:2 How lovely are your dwellings, LORD Zebaoth.
+84:3 My soul longs and yearns for the forecourts of the LORD; my body and soul rejoice in the living God.
+84:4 For the bird has found a house, and the swallow her nest, where they hatch young, namely your altars, LORD Zebaoth, my King and my God.
+84:5 Well for those who dwell in your house; they praise you always. Sela.
+84:6 Well for the humans who hold you for their strength, and walk after you from the heart,
+84:7 who go through the valley of misery and make springs there; and the teachers are adorned with much blessing.
+NOTE: They go here and there and teach the people.
+84:8 They gain one victory after another, so that one must see that the right God is at Zion.
+84:9 LORD God Zebaoth, hear my prayer; perceive it, God of Jacob. Sela.
+84:10 God our shield, behold; look on the kingdom of your Anointed.
+84:11 For one day in your forecourts is better than a thousand elsewhere; I would rather keep the door in my God's house than dwell long in the huts of the godless.
+84:12 For God the LORD is sun and shield; the LORD gives grace and honor; he will let the pious lack nothing good.
+NOTE: He teaches and protects, comforts and helps.
+NOTE: Against the hatred and reproach of the world.
+84:13 LORD Zebaoth, well for the man who relies on you.

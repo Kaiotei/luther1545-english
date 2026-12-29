@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 4
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 ALS sie aber zum Volck redeten / Tratten zu jnen die Priester / vnd der Heubtman des Tempels / vnd die Saduceer
+4:2 (die verdros / das sie das Volck lereten / vnd verkündigeten an Jhesu die Aufferstehung von den todten)
+4:3 vnd legeten die Hende an sie / vnd setzten sie ein bis auff morgen / denn es war jtzt abend.
+4:4 Aber viel vnter denen / die dem wort zuhöreten / wurden gleubig / vnd ward die zal der Menner bey fünff tausent.
+4:5 ALs nu kam auff den morgen / versamleten sich jre Obersten vnd Eltesten vnd Schrifftgelerten gen Jerusalem /
+4:6 Hannas der Hohepriester vnd Caiphas vnd Johannes vnd Alexander / vnd wie viel jr waren vom Hohenpriester geschlechte /
+4:7 vnd stelleten sie fur sich / vnd fragten sie / Aus welcher gewalt oder in welchem namen habt jr das gethan?
+XREF: Jnf. 5.
+4:8 PEtrus vol des heiligen Geists / sprach zu jnen / Jr Obersten des volcks / vnd jr Eltesten von Jsrael /
+NOTE: Verantwortung vnd bekentnis S. Peters etc.
+4:9 So wir heute werden gerichtet vber dieser wolthat / an dem krancken Menschen / durch welche er ist gesund worden /
+4:10 So sey euch vnd allem Volck von Jsrael kund gethan / Das in dem namen Jhesu Christi von Nazareth / welchen jr gecreutziget habt / Den Gott von den Todten aufferwecket hat / stehet dieser alhie fur euch gesund.
+4:11 Das ist der Stein / von euch Bawleuten verworffen / der zum Eckstein worden ist.
+4:12 Vnd ist in keinem andern Heil / ist auch kein ander Name den Menschen gegeben / darinnen wir sollen selig werden.
+NOTE: Das heisset der werck gerechtigkeit rein vnd fein auffgehaben.
+XREF: Psal. 118.
+4:13 SJe sahen aber an die freidigkeit Petri vnd Johannis / vnd verwunderten sich / Denn sie waren gewis / das es vngelerte Leute vnd Leien waren / vnd kandten sie auch wol / das sie mit Jhesu gewesen waren.
+4:14 Sie sahen aber den Menschen / der gesund war worden / bey jnen stehen / vnd hatten nichts da wider zu reden.
+4:15 Da hiessen sie sie hin aus gehen aus dem Rat / vnd handelten mit einander / vnd sprachen /
+4:16 Was wollen wir diesen Menschen thun? Denn das Zeichen durch sie geschehen / ist kund / offenbar allen / die zu Jerusalem wonen / vnd wir könnens nicht leugnen.
+4:17 Aber / auff das es nicht weiter einreisse vnter das Volck / Lasset vns ernstlich sie bedrawen / Das sie hinfurt keinem Menschen von diesem Namen sagen.
+4:18 Vnd rieffen jnen / vnd geboten jnen / Das sie sich aller dinge nicht hören liessen / noch lereten in dem Namen Jhesu.
+4:19 PEtrus aber vnd Johannes antworten / vnd sprachen zu jnen / Richtet jr selbs / obs fur Gott recht sey / das wir euch mehr gehorchen denn Gott.
+4:20 Wir könnens ja nicht lassen / das wir nicht reden solten / was wir gesehen vnd gehöret haben.
+4:21 Aber sie draweten jnen / vnd liessen sie gehen / vnd funden nicht / wie sie sie peinigeten / vmb des Volcks willen / Denn sie lobeten alle Gott / vber dem / das geschehen war.
+4:22 Denn der Mensch war vber vierzig jar alt / an welchem dis Zeichen der gesundheit geschehen war.
+4:23 Vnd als man sie hatte lassen gehen / kamen sie zu den jren / vnd verkündigeten jnen / was die Hohenpriester vnd Eltesten zu jnen gesagt hatten.
+4:24 Da sie das höreten / huben sie jre stimme auff einmütiglich zu Gott / vnd sprachen / HERR / der du bist der Gott / der Himel vnd Erden / vnd das Meer / vnd alles was drinnen ist / gemacht hat /
+NOTE: Gebet der Aposteln.
+4:25 Der du durch den mund Dauids / deines Knechts gesagt hast / Warumb empören sich die Heiden / vnd die Völcker nemen fur / das vmb sonst ist?
+4:26 Die Könige der Erden tretten zusamen / Vnd die Fürsten versamlen sich zu hauffe / Wider den HERRN vnd wider seinen Christ.
+XREF: Psal. 2.
+4:27 WArlich ja / sie haben sich versamlet vber dein heiliges Kind Jhesu / welchen du gesalbet hast / Herodes vnd Pontius Pilatus / mit den Heiden vnd dem volck Jsrael /
+4:28 zu thun / was deine Hand vnd dein Rat zuuor bedacht hat / das geschehen solt.
+4:29 Vnd nu HERR sihe an jr drewen / vnd gib deinen Knechten mit allerley freidigkeit zu reden dein Wort /
+4:30 vnd strecke deine Hand aus / das Gesundheit vnd Zeichen vnd Wunder geschehen / durch den Namen deines heiligen Kindes Jhesu.
+4:31 Vnd da sie gebetet hatten / beweget sich die Stete / da sie versamlet waren / vnd wurden alle des heiligen Geistes vol / vnd redeten das wort Gottes mit freidigkeit.
+4:32 DEr menge aber der Gleubigen war ein Hertz vnd eine Seele. Auch keiner sagete von seinen Gütern / das sie sein weren / sondern es war jnen alles gemein.
+4:33 Vnd mit grosser krafft gaben die Apostel zeugnis von der aufferstehung des HErrn Jhesu / vnd war grosse gnade bey jnen allen.
+NOTE: Mit grossem mut / seer kecklich vnd freidig.
+4:34 Es war auch keiner vnter jnen / der mangel hatte / Denn wie viel jr waren / die da Ecker oder Heuser hatten / verkaufften sie das selb / vnd brachten das Geld des verkaufften Guts /
+4:35 vnd legetens zu der Apostel füsse / Vnd man gab einem jglichen / was jm not war.
+4:36 JOses aber mit dem zunamen von den Aposteln genant Barnabas (das heisset ein Son des trosts) vom geschlecht ein Leuit aus Cypern /
+NOTE: Barnabas.
+4:37 der hatte einen Acker / vnd verkauffte jn / vnd brachte das Gelt / vnd legets zu der Apostel fusse.

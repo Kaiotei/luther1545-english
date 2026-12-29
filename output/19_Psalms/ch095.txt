@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 95
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+95:1 Come here, let us exult to the LORD, and shout for joy to the refuge of our salvation.
+95:2 Let us come before his face with thanks, and shout for joy to him with psalms.
+95:3 For the LORD is a great God, and a great King over all gods.
+95:4 For in his hand is what the earth brings forth, and the heights of the mountains are his too.
+95:5 For the sea is his, and he made it, and his hands have prepared the dry land.
+NOTE: That is the earth.
+95:6 Come, let us worship and kneel, and fall down before the LORD who made us.
+95:7 For he is our God, and we the people of his pasture and sheep of his hand.
+95:8 Today, if you hear his voice, then do not harden your heart, as happened at Meriba, as at Massa in the wilderness,
+XREF: Ebre. 3.
+95:9 where your fathers tested me, felt and saw my works,
+XREF: Exo. 17.
+95:10 so that for forty years I had toil with this people, and said: They are people whose heart always wants the wrong way, and who will not learn my ways;
+95:11 so that I swore in my wrath: They shall not come to my rest.

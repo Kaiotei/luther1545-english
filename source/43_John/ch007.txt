@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 7
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 DArnach zoch Jhesus vmbher in Galilea / Denn er wolte nicht in Judea vmbher ziehen / Darumb / das jm die Jüden nach dem Leben stelleten.
+7:2 Es war aber nahe der Jüden Fest der Laubrust.
+7:3 Da sprachen seine Brüder zu jm / Mache dich auff von dannen / vnd gehe in Judean / auff das auch deine Jünger sehen / die werck die du thust.
+7:4 Niemand thut etwas im verborgen / vnd wil doch frey offenbar sein / Thustu solchs / so offenbare dich fur der Welt.
+7:5 Denn auch seine Brüder gleubten nicht an jn.
+XREF: Leui. 23.
+7:6 DA spricht Jhesus zu jnen / Meine zeit ist noch nicht hie / Ewer zeit aber ist allewege.
+7:7 Die Welt kan euch nicht hassen / Mich aber hasset sie / Denn ich zeuge von jr / Das jre werck böse sind.
+7:8 Gehet jr hin auff / auff dieses Fest / Jch wil noch nicht hinauff gehen auff dieses Fest / denn meine zeit ist noch nicht erfüllet.
+7:9 Da er aber das zu jnen gesaget / bleib er in Galilea.
+7:10 Als aber seine Brüder waren hin auff gegangen / Da gieng er auch hin auff zu dem Fest / nicht offenbarlich / sondern gleich heimlich.
+7:11 Da suchten jn die Jüden am Fest / vnd sprachen / Wo ist der?
+7:12 Vnd es war ein gros gemürmel von jm vnter dem volck. Etliche sprachen / Er ist frum / Die andern aber sprachen / Nein / sondern er verfüret das Volck.
+7:13 Niemand aber redet frey von jm / vmb der furcht willen fur den Jüden.
+7:14 ABer mitten im Fest / gieng Jhesus hin auff in den Tempel vnd leret.
+7:15 Vnd die Jüden verwunderten sich / vnd sprachen / Wie kan dieser die Schrifft / so er sie doch nicht gelernet hat?
+7:16 Jhesus antwortet jnen / vnd sprach / Meine Lere ist nicht mein / sondern des der mich gesand hat.
+7:17 So jemand wil des willen thun / der wird innen werden / ob diese Lere von Gott sey / oder ob ich von mir selbs rede.
+7:18 Wer von jm selbs redet / Der suchet seine eigen ehre / Wer aber suchet die Ehre des / der jn gesand hat / der ist warhafftig / vnd ist keine vngerechtigkeit an jm.
+7:19 HAt euch nicht Moses das Gesetze gegeben / vnd niemand vnter euch thut das Gesetze? Warumb suchet jr mich zu tödten?
+NOTE: Volbringet / helt / Rom. 2 Das dem Gesetz vmmüglich war etc.
+7:20 Das Volck antwortet / vnd sprach / Du hast den Teufel / wer suchet dich zu tödten?
+7:21 Jhesus antwortet / vnd sprach / Ein einiges werck hab ich gethan / vnd es wundert euch alle.
+7:22 Moses hat euch darumb gegeben die Beschneitung / nicht das sie von Mose kompt / sondern von den Vetern / Noch beschneitet jr den Menschen am Sabbath
+NOTE: Sabbath halten / ist Moses gesetz. Beschneiten / ist der Veter gesetz / Die sind ja wider einander / wenn jemand auff den Sabbath sich beschneiten lesset / vnd eines mus dem andern weichen. Darumb stehet des Gesetzes erfüllung ja nicht auff dem Buchstaben / sondern im Geist.
+7:23 So ein Mensch die Beschneitung annimpt am Sabbath / auff das nicht das gesetze Mose gebrochen werde / Zürnet jr denn vber mich / das ich den gantzen Menschen habe am Sabbath gesund gemacht?
+7:24 Richtet nicht nach dem ansehen / sondern richtet ein recht Gerichte.
+7:25 DA sprachen etliche von Jerusalem / Jst das nicht der / den sie suchten zu tödten?
+7:26 Vnd sihe zu / er redet frey / vnd sie sagen jm nichts. Erkennen vnser Obersten nu gewis / das er gewis Christus sey?
+7:27 Doch wir wissen von wannen dieser ist / Wenn aber Christus komen wird / so wird niemand wissen von wannen er ist.
+7:28 DA rieff Jhesus im Tempel / leret vnd sprach / Ja jr kennet mich / vnd wisset von wannen ich bin / Vnd von mir selbs bin ich nicht komen / sondern es ist ein Warhafftiger / der mich gesand hat / welchen jr nicht kennet.
+7:29 Jch kenne jn aber / denn ich bin von jm / vnd er hat mich gesand.
+7:30 Da suchten sie jn zu greiffen / Aber niemand leget die hand an jn / Denn seine stunde war noch nicht komen.
+7:31 Aber viel vom Volck gleubten an jn / vnd sprachen / Wenn Christus komen wird / wird er auch mehr Zeichen thun / denn dieser thut?
+7:32 VND es kam fur die Phariseer / das das Volck solchs von jm mummelte. Da sandten die Phariseer vnd Hohenpriester Knechte aus / das sie jn grieffen.
+7:33 Da sprach Jhesus zu jnen / Jch bin noch eine kleine zeit bey euch / vnd denn gehe ich hin zu dem / der mich gesand hat.
+7:34 Jr werdet mich suchen / vnd nicht finden / vnd da ich bin / könnet jr nich hin komen.
+7:35 Da sprachen die Jüden vnternander / Wo wil dieser hin gehen / das wir jn nicht finden sollen? Wil er vnter die Griechen gehen die hin vnd her zerstrewet ligen / vnd die Griechen leren?
+7:36 Was ist das fur eine Rede / das er saget / Jr werdet mich suchen / vnd nicht finden / vnd / Wo ich bin / da könnet jr nicht hin komen?
+7:37 ABer am letzten tage des Festes / der am herrlichsten war / trat Jhesus auff / rieff vnd sprach / Wen da dürstet / der kome zu mir / vnd trincke.
+7:38 Wer an mich gleubet / wie die Schrifft saget / von des Leibe werden ströme des lebendigen Wassers fliessen.
+7:39 Das saget er aber von dem Geist / welchen empfahen solten / die an jn gleubten / Denn der heilige Geist war noch nicht da / denn Jhesus war noch nicht verkleret.
+7:40 Viel nu vom Volck / die diese rede höreten / sprachen / Dieser ist ein rechter Prophet.
+7:41 Die andern sprachen / Er ist Christus. Etliche aber sprachen / Sol Christus aus Galilea komen?
+7:42 Spricht nicht die Schrifft / von dem samen Dauid / vnd aus dem flecken Bethlehem / da Dauid war / solle Christus komen?
+7:43 Also ward eine zwitracht vnter dem volck vber jm.
+7:44 Es wolten aber etliche jn greiffen / Aber niemand leget die hand an jn.
+XREF: Jesa. 44; Mich. 5.
+7:45 DJe Knechte kamen zu den Hohenpriestern vnd Phariseern / vnd sie sprachen zu jnen / Warumb habt jr jn nicht gebracht?
+7:46 Die Knechte antworten / Es hat nie kein Mensch also geredt / wie dieser Mensch.
+7:47 Da antworten jnen die Phariseer / Seid jr auch verfüret?
+7:48 Gleubet auch jrgend ein Oberster oder Phariseer an jn?
+7:49 Sondern das Volck / das nichts vom Gesetz weis / ist verflucht.
+7:50 Spricht zu jnen Nicodemus / der bey der nacht zu jm kam / welcher einer vnter jnen war /
+7:51 Richtet vnser Gesetz auch einen Menschen / ehe man jn verhöret / vnd erkenne / was er thut?
+7:52 Sie antworten vnd sprachen zu jm / Bistu auch ein Galileer? Forsche vnd sihe / Aus Galilea stehet kein Prophet auff.
+7:53 Vnd ein jglicher gieng also heim.

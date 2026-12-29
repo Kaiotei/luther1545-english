@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 19
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 Ein Psalm Dauids / vor zu singen.
+19:2 DJe Himel erzelen die Ehre Gottes / Vnd die Feste verkündiget seiner Hende werck.
+19:3 Ein Tag sagts dem andern / Vnd ein Nacht thuts kund der andern.
+19:4 Es ist kein Sprache noch Rede / Da man nicht jre stimme höre.
+19:5 Jre Schnur gehet aus in alle Lande / Vnd jr Rede an der welt ende / Er hat der Sonnen eine Hütten in den selben gemacht.
+XREF: Rom. 10.
+19:6 Vnd dieselbe gehet her aus / wie ein Breutigam aus seiner Kamer / Vnd frewet sich / wie ein Helt zu lauffen den weg.
+19:7 Sie gehet auff an einem ende des Himels / vnd leufft vmb bis wider an das selbe ende / Vnd bleibt nichts fur jrer hitze verborgen.
+19:8 Das Gesetz des HERRN ist on wandel / Vnd erquickt die Seele. Das Zeugnis des HERRN ist gewis / Vnd macht die Albern weise.
+19:9 Die befelh des HERRN sind richtig. Vnd erfrewen das hertz. Die Gebot des HERRN sind lauter. Vnd erleuchten die augen.
+19:10 Die Furcht des HERRN ist rein vnd bleibt ewiglich / Die Rechte des HERRN sind warhafftig / allesampt gerecht.
+19:11 Sie sind köstlicher denn Gold / vnd viel feines goldes / Sie sind süsser denn Honig vnd honigseim.
+19:12 Auch wird dein Knecht durch sie erinnert / Vnd wer sie helt / der hat gros Lohn.
+19:13 WEr kan mercken / wie offt er feilet? Verzeihe mir die verborgen feile.
+19:14 BEware auch deinen Knecht fur den Stoltzen / das sie nicht vber mich herrschen / So werde ich on wandel sein / vnd vnschüldig bleiben grosser missethat.
+19:15 Las dir wolgefallen die rede meines mundes / Vnd das gesprech meines hertzen fur dir. HERR mein Hort / Vnd mein Erlöser.

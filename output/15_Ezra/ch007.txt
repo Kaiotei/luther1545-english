@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 7
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 After these events, in the kingdom of Arthahsastha the king in Persia, Esra went up from Babel, the son of Seraja, the son of Asarja, the son of Hilkia,
+NOTE: Esra goes up from Babel into Judea.
+7:2 the son of Sallum, the son of Zadok, the son of Ahitob,
+7:3 the son of Amarja, the son of Asarja, the son of Meraioth,
+7:4 the son of Serah, the son of Vsi, the son of Buki,
+7:5 the son of Abisua, the son of Pinehas, the son of Eleasar, the son of Aaron the chief priest,
+7:6 who was a skilled Scripture-learned man in the law of Mose, which the LORD the God of Jsrael had given. And the king gave him all that he asked, according to the hand of the LORD his God over him.
+7:7 And some of the children of Jsrael, and of the priests and of the Levites, of the singers, of the gatekeepers, and of the Nethinim, went up to Jerusalem in the seventh year of King Arthahsastha.
+7:8 And they came to Jerusalem in the fifth month, that is the seventh year of the king
+7:9 (for on the first day of the first month he resolved to go up from Babel), and on the first day of the fifth month he came to Jerusalem, according to the good hand of God over him.
+7:10 For Esra directed his heart to seek the Law of the LORD and to do it, and to teach commandments and rights in Jsrael.
+7:11 And this is the content of the letter that King Arthahsastha gave to Esra the priest, the Scripture-learned, who was a teacher in the words of the LORD and his commandments over Jsrael:
+NOTE: Contents of the letter that Arthahsastha gave Esra, etc.
+7:12 Arthahsastha, king of all kings, to Esra the priest and Scripture-learned in the law of the God of heaven: peace and greeting.
+7:13 It is commanded by me that all in my kingdom of the people Jsrael, and of the priests and Levites, who are willing to go to Jerusalem, shall go with you,
+7:14 sent by the king and the seven councillors to visit Juda and Jerusalem according to the law of God that is under your hand,
+7:15 and that you take with you silver and gold, which the king and his councillors give willingly to the God of Jsrael, whose dwelling is at Jerusalem,
+7:16 and every kind of silver and gold that you can find in the whole province of Babel, with what the people and the priests give willingly for the house of God at Jerusalem.
+7:17 All of that take, and buy diligently with that same money calves, lambs, goats, and food offerings and drink offerings, that one may offer on the altar by the house of your God at Jerusalem.
+7:18 Besides, what pleases you and your brothers to do with the remaining money, that do according to the will of your God.
+7:19 And the vessels that are given to you for the office in the house of your God, deliver before God at Jerusalem.
+7:20 Also whatever more will be needful for the house of your God, which falls to you to give out, have that given out of the chamber of the king.
+7:21 I, King Arthahsastha, have commanded this to the treasurers beyond the water, that whatever Esra, the priest and Scripture-learned in the law of God of heaven, will ask of you, you do it diligently,
+7:22 up to a hundred hundredweight of silver, and up to a hundred cor of wheat, and up to a hundred bath of wine, and up to a hundred bath of oil, and salt without measure.
+7:23 All that belongs to the law of God of heaven, let one do that diligently for the house of God of heaven, that a wrath may not come over the king's kingdom and his children.
+7:24 And let it be known to you that you have no power to lay rent, toll, and yearly rent on any priest, Levite, singer, gatekeeper, Nethinim, and servant in the house of this God.
+7:25 But you, Esra, according to the wisdom of your God that is under your hand, set judges and stewards who may judge all the people that is beyond the water, all who know the Law of your God; and those who do not know it, teach them it.
+7:26 And all who will not diligently do the law of your God and the law of the king, let him have his verdict for the sake of the deed, whether it be to death, or into the ban, or to a fine on goods, or into prison.
+7:27 Praised be the LORD the God of our fathers, who has put such a thing into the king, that he adorns the house of God at Jerusalem,
+7:28 and has inclined mercy to me before the king and his councillors and all the mighty ones of the king. And I took courage according to the hand of the LORD my God over me, and gathered the heads out of Jsrael, that they might go up with me.

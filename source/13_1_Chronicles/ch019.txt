@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 19
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 VND nach diesem starb Nahas der könig der kinder Ammon / vnd sein Son ward König an seine stat.
+19:2 Da gedacht Dauid / Jch wil barmhertzigkeit thun an Hanon dem son Nahas / Denn sein Vater hat an mir barmhertzigkeit gethan. Vnd sandte Boten hin / jn zu trösten vber seinen vater. Vnd da die knecht Dauid ins Land der kinder Ammon kamen zu Hanon jn zu trösten /
+XREF: 2. Reg. 10.
+19:3 sprachen die Fürsten der kinder Ammon zu Hanon / Meinstu das Dauid deinen Vater ehre fur deinen augen / das er Tröster zu dir gesand hat? Ja seine Knechte sind komen zu dir / zu forschen vnd vmb zu keren vnd zuuerkundschaffen das Land.
+NOTE: Wie man ein ding keret / hinden vnd forn besihet / das man wil eigentlich erkunden.
+19:4 Da nam Hanon die knechte Dauid vnd beschore sie / vnd schneit jre Kleider halb ab bis an die Lenden / vnd lies sie gehen.
+19:5 Vnd sie giengen weg vnd liessens Dauid ansagen durch Menner / Er aber sandte jnen entgegen (Denn die Menner waren seer geschendet) vnd der König sprach Bleibt zu Jeriho / bis ewr Bart wachse / So kompt denn wider.
+19:6 DA aber die kinder Ammon sahen / das sie stuncken fur Dauid / sandten sie hin beide Hanon / vnd die kinder Ammon tausent Centner silbers / Wagen vnd Reuter zu dingen aus Mesopotamia / aus Maecha vnd aus Zoba /
+19:7 vnd dingeten zwey vnd dreissig tausent Wagen / vnd den könig Maecha mit seinem volck. Da kamen vnd lagerten sich fur Medba / Vnd die kinder Ammon samleten sich auch aus jren Stedten vnd kamen zum streit.
+19:8 Da das Dauid höret / sandte er hin Joab mit dem gantzen Heer der Helden.
+19:9 Die kinder Ammon aber waren ausgezogen / vnd rüsteten sich zum streit fur der Stadthor / Die Könige aber die komen waren / hielten im felde besonders.
+19:10 DA nu Joab sahe / das fornen vnd hinder jm streit wider jn war / erwelet er aus aller jungen Manschafft in Jsrael / vnd rüstetet sich gegen die Syrer.
+19:11 Das vbrige volck aber thet er vnter die hand Abisai seines bruders / das sie sich rüsteten wider die kinder Ammon /
+19:12 vnd sprach. Wenn mir die Syrer zu starck werden / so kom mir zu hülff. Wo aber die kinder Ammon dir zu starck werden / wil ich dir helffen.
+19:13 Sey getrost / vnd lass vns getrost handeln / fur vnser Volck vnd fur die Stedte vnsers Gottes / Der HERR thu / was jm gefelt.
+19:14 Vnd Joab macht sich erzu mit dem volck das bey jm war / gegen die Syrer zu streitten / Vnd sie flohen fur jm.
+19:15 Da aber die kinder Ammon sahen / das die Syrer flohen / flohen sie auch fur Abisai seinem bruder / vnd zogen in die stad. Joab aber kam gen Jerusalem.
+19:16 DA aber die Syrer sahen / das sie fur Jsrael geschlagen waren / sandten sie Boten hin / vnd brachten eraus die Syrer jenseid dem Wasser / Vnd Sophach der Feldheubtman HadadEser zoch fur jnen her.
+19:17 Da das Dauid angesagt ward / samlet er zu hauff das gantz Jsrael / vnd zoch vber den Jordan / vnd da er an sie kam / rüstetet er sich an sie / Vnd Dauid rüstetet sich gegen die Syrer zum streit / vnd sie stritten mit jm.
+19:18 Aber die Syrer flohen fur Jsrael / vnd Dauid erwürget der Syrer sieben tausent Wagen / vnd vierzig tausent Man zu fuss / Dazu tödtet er Sophach den Feldheubtman.
+19:19 Vnd da die knecht HadadEser sahen / das sie fur Jsrael geschlagen waren / machten sie friede mit Dauid vnd seinen knechten / Vnd die Syrer wolten den kindern Ammon nicht mehr helffen.

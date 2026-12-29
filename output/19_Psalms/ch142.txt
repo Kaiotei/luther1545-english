@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 142
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+142:1 An instruction of Dauid, to pray, when he was in the cave.
+142:2 I cried to the LORD with my voice; I plead to the LORD with my voice.
+142:3 I pour out my speech before him, and show my distress before him.
+142:4 When my spirit is in anguish, you take up my cause. They lay snares for me on the way where I go.
+142:5 Look to the right and see: there no one will know me; I cannot escape; no one takes up the cause of my soul.
+142:6 LORD, to you I cry and say: You are my confidence, my portion in the land of the living.
+142:7 Attend to my lament, for I am greatly plagued; rescue me from my persecutors, for they are too mighty for me.
+142:8 Lead my soul out of the prison, that I may thank your name; the righteous will gather to me when you do me good.
+NOTE: That is, out of the distress and anguish in which I am captive.

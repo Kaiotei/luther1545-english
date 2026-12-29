@@ -1,0 +1,54 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 27
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 DA es aber beschlossen war / das wir in Welschland schiffen solten / vbergaben sie Paulum vnd etliche ander Gefangene / dem Vnterheubtman / mit namen Julio / von der Keiserschen schar.
+27:2 Da wir aber in ein Adramitisch schiff tratten / das wir an Asian hin schiffen solten / fuhren wir von lande / Vnd war mit vns Aristarchus aus Macedonia von Thessalonich /
+NOTE: Aristarchus.
+27:3 vnd kamen des andern tages an zu Sidon. Vnd Julius hielt sich freundlich gegen Paulum / erleubet jm zu seinen guten Freunden zu gehen / vnd seiner pflegen.
+27:4 VND von dannen stiessen wir ab / vnd schifften vnter Cypern hin / darumb das vns die winde entgegen waren /
+27:5 vnd schifften auff dem meer fur Cilicia vnd Pamphylia vber / vnd kamen gen Myra in Lycia /
+27:6 Vnd da selbs fand der Vnterheubtman ein schiff von Alexandria / das schiffet in Welschland / vnd lud vns drauff.
+27:7 Da wir aber langsam schifften / vnd in viel tagen kaum gegen Gnidum kamen (Den der wind wehrete vns) schifften wir vnter Creta hin / nach der stad Salmone /
+27:8 vnd zogen kaum fur vber / da kamen wir an eine Stete / die heisset Gutfurt / da bey war nahe die stad Lasea.
+27:9 DA nu viel zeit vergangen war / vnd nu mehr fehrlich war zu schiffen / darumb / das auch die Fasten schon fur vber war / Vermanet sie Paulus /
+27:10 vnd sprach zu jnen / Lieben Menner / Jch sehe / das die Schiffart wil mit beleidigung vnd grossen schaden ergehen / nicht allein der last vnd des schiffes / sondern auch vnsers Lebens.
+27:11 Aber der Vnterheubtman gleubet dem Schiffherrn vnd dem Schiffman mehr / denn dem das Paulus saget.
+27:12 Vnd da die Anfurt vngelegen war zu wintern / bestunden jr das mehrer teil auff dem Rat / von dannen zu faren / ob sie kündten komen gen Phenica zu wintern / welches ist eine Anfurt an Creta / gegen dem wind Sudwest vnd Nordwest.
+27:13 Da aber der Sudwind webd / vnd sie meineten / sie hetten nu jr furnemen / erhuben sie sich gen Asson / vnd fuhren an Creta hin.
+27:14 NJcht lange aber darnach / erhub sich wider jr furnemen eine Windsbraut die man nennet Nordost.
+27:15 Vnd da das Schiff ergriffen ward / vnd kund sich nicht wider den Wind richten / gaben wirs dahin / vnd schwebeten also.
+27:16 Wir kamen aber an eine Jnsulen / die heisset Clauda / Da kundten wir kaumet einen Kahn ergreiffen /
+27:17 Den huben wir auff / vnd brauchten der hülffe / vnd bunden jn vnten an das schiff / Denn wir furchten / es möchte in die Syrten fallen / vnd liessen das Gefesse hin vnter / vnd fuhren also.
+NOTE: Syrtes sind wirbel an sandigen örtern / forne an Africa.
+27:18 Vnd da wir gros Vngewitter erlitten hatten / da theten sie des nehesten tages einen auswurff.
+27:19 Vnd am dritten tage / wurffen wir mit vnsern henden aus die Bereitschafft im Schiffe.
+27:20 Da aber in vielen tagen weder Sonne noch Gestirn erschein / vnd nicht ein klein Vngewitter vns wider war / war alle hoffnung vnsers Lebens dahin.
+27:21 VND da man lange nicht gessen hatte / trat Paulus ins mittel vnter sie / vnd sprach / Lieben Menner / man solt mir gehorchet / vnd nicht von Creta auffgebrochen haben / vnd vns dieses leides vnd schadens vberhebt haben.
+27:22 Vnd nu ermane ich euch / das jr vnuerzagt seid / Denn keines Leben aus vns wird vmbkomen / on das schiff
+27:23 Denn diese nacht ist bey mir gestanden der Engel Gottes / des ich bin / vnd dem ich diene /
+27:24 vnd sprach / Fürchte dich nicht Paule / Du must fur den Keiser gestellet werden / Vnd sihe / Gott hat dir geschenckt alle die mit dir schiffen.
+27:25 Darumb / lieben Menner / seid vnuerzagt / Denn ich gleube Gott / es wird also geschehen / wie mir gesagt ist.
+27:26 Wir müssen aber anfaren an eine Jnsulen.
+27:27 DA aber die vierzehende nacht kam / vnd wir in Adria furen vmb die mitternacht / wehneten die Schiffleute / sie kemen etwa an ein Land.
+27:28 Vnd sie senckten den Bleywurff ein / vnd funden zwenzig Klaffter tieff / Vnd vber ein wenig von dannen / senckten sie aber mal / vnd funden funffzehen Klaffter.
+27:29 Da furchten sie sich / sie würden an harte Orte anstossen / vnd worffen hinden vom schiffe vier Ancker / vnd wündscheten das tag würde.
+27:30 Da aber die Schiffleute die Flucht suchten aus dem schiffe / vnd den Kahn niderliessen in das meer / vnd gaben fur / sie wolten die Ancker forne aus dem schiffe lassen /
+27:31 Sprach Paulus zu dem Vnterheubtman vnd zu den Kriegsknechten / Wenn diese nicht im schiffe bleiben / so künd jr nicht beim leben bleiben.
+27:32 Da hieben die Kriegsknechte die stricke ab von dem Kahn / vnd liessen jn fallen.
+27:33 VND da es anfieng liecht zu werden / ermanet sie Paulus alle / das sie Speise nemen / vnd sprach / Es ist heute der vierzehende tag / das jr wartet vnd vngeessen blieben seid / vnd habt nichts zu euch genomen.
+27:34 Darumb ermane ich euch speise zu nemen / euch zu laben / Denn es wird ewer keinem ein har von dem Heubt entfallen.
+27:35 Vnd da er das gesaget / nam er das Brot / dancket Gott fur jnen allen / vnd brachs / vnd fieng an zu essen.
+27:36 Da wurden sie alle guts muts / vnd namen auch speise.
+27:37 Vnser waren aber alle zusamen im schiff / zwey hundert vnd sechs vnd siebenzig Seelen.
+27:38 Vnd da sie sat wurden / erleichterten sie das Schiff / vnd worffen das Getreide in das Meer.
+27:39 DA es aber tag ward / kandten sie das Land nicht. Eines Anfurts aber wurden sie gewar / der hatte ein vfer / da hin an wolten sie das Schiff treiben / wo es müglich were.
+27:40 Vnd da sie die Ancker auffgehuben liessen sie sich dem Meer / vnd löseten die Ruderband auff / / vnd richteten den Segelbawm nach dem winde / vnd trachten nach dem vfer.
+27:41 Vnd da wir furen an einen Ort / der auff beiden seiten Meer hatte / sties sich das schiff an / vnd das forder teil bleib feste stehen vnbeweglich / Aber das hinder teil zubrach / von der gewalt der wellen.
+27:42 DJe Kriegsknechte aber hatten einen rat / die Gefangenen zu tödten / das nicht jemand / so er ausschwümme entflöhe.
+27:43 Aber der Vnterheubtman wolte Paulum erhalten / vnd weret jrem furnemen / Vnd hies die da schwimmen kündten / sich zu erst in das Meer lassen vnd entgehen an das Land /
+27:44 Die andern aber etliche auff den bretern / etliche auff dem / das vom schiffe war. Vnd also geschach es / das sie alle erhalten / zu lande kamen.

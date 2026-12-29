@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 12
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 DA lies er sie hin ein füren in die Schatzkamer / da sie bleiben solt / vnd befalh / Das man sie von seinem Tisch speisen solt.
+12:2 Aber Judith antwortet / vnd sprach / Jch thar noch nicht essen von deiner Speise / das ich mich nicht versündige / Sondern ich hab ein wenig mit mir genomen / dauon wil ich essen.
+12:3 Da sprach Holofernes selb / Wenn das auff ist / das du mit dir bracht hast / wo her sollen wir dir anders schaffen?
+12:4 Judith antwortet / Mein Herr / so gewis du lebst / ehe deine Magd alles verzeren wird / so wird Gott durch mich ausrichten / was er furhat.
+12:5 VND da sie die Knechte in das Gemach füren wolten / wie er befolhen hatte /
+12:6 bat sie / Das man jr erleubete / abends vnd morgens heraus zugehen / vnd jr Gebet zu thun zum HERRN.
+12:7 Da befalh Holofernes seinen Kamerdienern / das man sie drey tage / solt frey aus vnd ein lassen gehen / jr Gebet zu thun zu Gott.
+12:8 Vnd des abends gieng sie heraus / in das tal fur Bethulia / vnd wussch sich im wasser.
+12:9 Darnach betet sie zum HERRN / dem Gott Jsrael / das er jr glück gebe / sein Volck zuerlösen /
+12:10 Vnd gieng wider in das Gezelt / vnd hielt sich rein / vnd ass nicht vor abends.
+12:11 AM vierden tage / machet Holofernes ein Abendmal / seinen nehesten Dienern allein / vnd sprach zu Bagoa seinem Kemerer / Gehe hin / vnd berede das Ebreische weib / das sie sich nicht wegere zu mir zu komen.
+12:12 Denn es ist ein schande bey den Assyrern / das ein solch Weib solt vnbeschlaffen von vns komen / vnd einen Man genarret haben.
+12:13 Da kam Bagoa zu Judith / Schöne fraw / jr wollet euch nicht wegern zu meinem Herrn zun ehren komen / vnd mit jm essen vnd trincken / vnd frölich sein.
+12:14 Da sprach Judith / Wie thar ichs meinem Herrn versagen?
+12:15 Alles was jm lieb ist / das wil ich von hertzen gerne thun / all mein lebenlang.
+12:16 VND sie stund auff vnd schmücket sich / vnd gieng hin ein fur jn / vnd stund fur jm.
+12:17 Da wallet dem Holofernes sein hertz / Denn er war entzündet mit brunst gegen jr.
+12:18 Vnd sprach zu jr / Sitz nider / trinck vnd sey frölich / Denn du hast gnade funden bey mir.
+12:19 Vnd Judith antwortet / Ja Herr / ich wil frölich sein / denn ich bin mein leben lang / so hoch nicht geehret worden.
+12:20 Vnd sie ass vnd tranck fur jm / was jre Magd bereit hatte.
+12:21 Vnd Holofernes war frölich mit jr / vnd tranck so viel / als er sonst nicht pflegt zu trincken.

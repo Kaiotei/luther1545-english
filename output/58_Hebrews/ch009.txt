@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 9
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 Indeed the first also had its ordinances and service of God and outward holiness.
+9:2 For there was set up the front part of the hut, in which was the lampstand, and the table, and the show-bread; and this is called the Holy.
+9:3 But behind the second curtain was the hut that is called the Most Holy,
+9:4 Which had the golden censer and the ark of the testament, overlaid everywhere with gold, in which was the golden pail that had the heaven-bread, and the rod of Aaron that had budded, and the tablets of the testament.
+9:5 But above it were the cherubim of glory, which overshadowed the mercy seat, of which there is now nothing to say in particular.
+XREF: Exo. 40.
+9:6 Now when such was so prepared, the priests went at all times into the front hut, and carried out the service of God.
+9:7 But into the second went only once in the year the high priest alone, not without blood, which he offered for his own and the people's ignorance.
+9:8 By which the Holy Spirit signifies that the way to holiness was not yet revealed, as long as the first hut stood,
+9:9 which had to be a pattern at that same time, in which gifts and offerings were offered, and could not make perfect, according to the conscience, him who does service of God,
+9:10 alone with food and drink and various baptisms and outward holiness, which are imposed until the time of betterment.
+XREF: Leui. 16.
+9:11 But Christus has come, that he may be a high priest of the coming goods, through a greater and more perfect hut, which is not made with the hand, that is, which is not so built.
+9:12 Nor through the blood of goats or calves, but through his own blood he has gone once into the Holy, and has found an eternal redemption.
+9:13 For if the blood of oxen and of goats, and the ash of the cow sprinkled, sanctifies the unclean to bodily purity,
+9:14 How much more will the blood of Christi, who through the Holy Spirit has offered himself to God without any blemish, cleanse our conscience from the dead works, to serve the living God?
+9:15 And therefore he is also a mediator of the new testament, so that through the death that has happened for redemption from the transgressions (which were under the first testament), those who are called may receive the promised eternal inheritance.
+XREF: Num. 19.
+9:16 For where there is a testament, there the death of him who makes the testament must happen.
+9:17 For a testament becomes firm through death; otherwise it does not yet have force while he who made it still lives.
+9:18 Hence also the first was not established without blood.
+9:19 For when Moses had finished speaking all the commandments according to the Law to all the people, he took calves' and goats' blood with water and purple wool and hyssop, and sprinkled the book and all the people,
+9:20 and said, This is the blood of the testament that God has commanded you.
+9:21 And the hut and all the vessels of the service of God he sprinkled in the same way with blood.
+9:22 And almost everything is cleansed with blood according to the Law, and without blood-shedding no forgiveness happens.
+XREF: Exod. 24.
+9:23 So now the patterns of heavenly things had to be cleansed with such, but the heavenly things themselves must have better offerings than those were.
+9:24 For Christus has not gone into the Holy that is made with hands (which is a counter-image of the upright one), but into heaven itself, now to appear before the face of God for us.
+9:25 Nor that he should offer himself often, just as the high priest goes every year into the Holy with another's blood.
+9:26 Otherwise he would have had to suffer often from the beginning of the world. But now at the end of the world he has appeared once, through his own offering, to abolish sin.
+9:27 And as it is set for humans once to die, but after that the judgment,
+9:28 So Christus is offered once, to take away the sins of many; but the second time he will appear without sin to those who wait for him, to salvation.

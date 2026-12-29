@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 31
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 And the LORD spoke with Mose and said,
+31:2 See, I have called by name Bezaleel, the son of Vri, the son of Hur, of the tribe of Juda,
+NOTE: Bezaleel.
+31:3 and have filled him with the Spirit of God, with wisdom and understanding and knowledge, and with every kind of work,
+31:4 to work artfully in gold, silver, brass,
+31:5 to cut stone artfully and set it, and to carve artfully in wood, to make every kind of work.
+31:6 And see, I have given him as companion Ahaliab, the son of Ahisamach, of the tribe of Dan; and I have given wisdom into the heart of all kinds of wise ones, that they shall make all that I have commanded you:
+31:7 the hut of the foundation, the ark of the Witness, the mercy seat on it, and all the vessels of the hut,
+31:8 the table and its vessels, the fine lampstand and all its vessels, the incense altar,
+31:9 the burnt-offering altar with all its vessels, the hand-basin with its foot,
+31:10 the office-garments and the holy garments of Aaron the priest, and the garments of his sons for the priesthood,
+31:11 the anointing oil, and the incense of spices for the holy thing. All that I have commanded you they will make.
+XREF: Exo. 35.; Exo. 39.
+31:12 And the LORD spoke with Mose and said,
+31:13 Say to the children of Jsrael and speak: Keep my Sabbath, for that same is a sign between me and you for your descendants, that you may know that I am the LORD who sanctifies you.
+31:14 Therefore keep my Sabbath, for it shall be holy to you. Whoever profanes it shall die the death; for whoever does a labor on it, his soul shall be rooted out from his people.
+31:15 Six days one shall labor, but on the seventh day is Sabbath, the holy rest of the LORD; whoever does a labor on the Sabbath day shall die the death.
+31:16 Therefore the children of Jsrael shall keep the Sabbath, that they keep it also among their descendants as an eternal covenant.
+31:17 It is an eternal sign between me and the children of Jsrael. For in six days the LORD made heaven and earth, but on the seventh day he rested and refreshed himself.
+XREF: Exod. 20.; Exo. 20.; Gen. 2.
+31:18 And when the LORD had finished speaking with Mose on the mountain Sinai, he gave him two tablets of the Witness, which were of stone, and written with the finger of God.
+XREF: Deut. 9.

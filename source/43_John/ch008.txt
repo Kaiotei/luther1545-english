@@ -1,0 +1,72 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 8
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 JHEsus aber gieng an den Oleberg /
+8:2 Vnd früe morgens kam er wider in den Tempel / vnd alles Volck kam zu jm / Vnd er satzte sich / vnd leret sie.
+8:3 ABer die Schrifftgelerten vnd Phariseer brachten ein Weib zu jm / im Ehebruch begriffen / vnd stelleten sie ins mittel dar /
+8:4 vnd sprachen zu jm / Meister / Dis Weib ist begriffen auff frischer that im Ehebruch.
+8:5 Moses aber hat vns im Gesetz geboten / solche zu steinigen. Was sagestu?
+8:6 Da sprachen sie aber / jn zuuersuchen / auff das sie eine sache zu jm hetten. Aber Jhesus bücket sich nider / vnd schreib mit dem Finger auff die erden.
+XREF: Leu. 20.
+8:7 Als sie nu anhielten jn zu fragen / richtet er sich auff / vnd sprach zu jnen / Wer vnter euch on sunde ist / der werffe den ersten stein auff sie.
+8:8 Vnd bücket sich wider nider / vnd schreib auff die erden.
+8:9 Da sie aber das höreten / giengen sie hinaus / einer nach dem andern / von den Eltesten an / vnd Jhesus ward gelassen alleine / vnd das Weib im mittel stehend.
+8:10 Jhesus aber richtet sich auff / vnd da er niemand sahe / denn das weib / sprach er zu jr / Weib / wo sind sie / deine Verkleger? Hat dich niemand verdampt?
+8:11 Sie aber sprach / HErr / niemand. Jhesus aber sprach / So verdamne ich dich auch nicht. Gehe hin / vnd sündige fort nicht mehr.
+8:12 DA redet Jhesus abermal zu jnen / vnd sprach / Jch bin das Liecht der Welt / wer mir nachfolget / der wird nicht wandeln im Finsternis / sondern wird das Liecht des Lebens haben.
+8:13 Da sprachen die Phariseer zu jm / Du zeugest von dir selbs / dein zeugnis ist nicht war.
+8:14 Jhesus antwortet / vnd sprach zu jnen / So ich von mir selbs zeugen würde / so ist mein zeugnis war / Denn ich weis von wannen ich komen bin / vnd wo ich hin gehe / Jr aber wisset nicht / von wannen ich kome / vnd wo ich hin gehe.
+8:15 Jr richtet nach dem fleisch / Jch richte niemands.
+8:16 So ich aber richte / so ist mein Gerichte recht / Denn ich bin nicht alleine / sondern Jch vnd der Vater der mich gesand hat.
+8:17 Auch stehet in ewrem Gesetze geschrieben / Das zweier Menschen zeugnis war sey.
+8:18 Jch bins der ich von mir selbs zeuge / vnd der Vater der mich gesand hat / zeuget auch von mir.
+8:19 Da sprachen sie zu jm / Wo ist dein Vater? Jhesus antwortet / Jr kennet weder mich noch meinen Vater. Wenn jr mich kennetet / so kennetet jr auch meinen Vater.
+8:20 Diese wort redet Jhesus an dem Gotteskasten / da er leret im Tempel. Vnd niemand greiff jn / Denn seine stunde war noch nicht komen.
+XREF: Deut. 19.
+8:21 DA sprach Jhesus abermal zu jnen / Jch gehe hin weg / vnd jr werdet mich suchen / Vnd in ewer sunde sterben. Wo ich hin gehe / da könnet jr nicht hin komen.
+8:22 Da sprachen die Jüden / Wil er sich denn selbs tödten / das er spricht / Wo hin ich gehe / da künd jr nicht hin komen?
+8:23 Vnd er sprach zu jnen / Jr seid von vnten her / Jch bin von oben herab. Jr seid von dieser welt / Jch bin nicht von dieser welt.
+8:24 So hab ich euch gesagt / Das jr sterben werdet in ewren sünden / Denn so jr nicht gleubet / das Jchs sey / So werdet jr sterben in ewren sünden.
+8:25 DA sprachen sie zu jm / Wer bistu denn? Vnd Jhesus sprach zu jnen / Erstlich der / der ich mit euch rede.
+NOTE: Das ist / Jch bin ewer Prediger. Wenn jr das zu erst gleubet / so werdet jr wol erfaren / wer ich sey / vnd sonst nicht.
+8:26 Jch habe viel von euch zu reden vnd zu richten / Aber der mich gesand hat / ist warhafftig / vnd was ich von jm gehört habe / das rede ich fur der welt.
+8:27 Sie vernamen aber nicht / das er jnen von dem Vater sagete.
+8:28 Da sprach Jhesus zu jnen / Wenn jr des menschen Son erhöhen werdet / denn werdet jr erkennen das ichs sey / vnd nichts von mir selber thu / Sondern / wie mich mein Vater geleret hat / so rede ich.
+8:29 Vnd der mich gesand hat / ist mit mir. Der Vater lesset mich nicht alleine / Denn ich thue allezeit was jm gefellet.
+8:30 Da er solchs redet / gleubten viel an jn.
+8:31 DA sprach nu Jhesus zu den Jüden / die an jn gleubten / So jr bleiben werdet an meiner Rede / so seid jr meine rechte Jünger /
+8:32 vnd werdet die warheit erkennen / vnd die Warheit wird euch frey machen.
+8:33 Da antworten sie jm / Wir sind Abrahams samen / sind nie kein mal jemands Knecht gewesen / Wie sprichstu denn / Jr solt frey werden?
+8:34 Jhesus antwortet jnen / vnd sprach / Warlich / warlich / Jch sage euch / Wer Sünde thut / der ist der sünden Knecht /
+8:35 Der Knecht aber bleibet nicht ewiglich im Hause / Der Son bleibet ewiglich.
+8:36 So euch nu der Son frey machet / so seid jr recht frey.
+8:37 Jch weis wol / das jr Abrahams samen seid / Aber jr suchet mich zu tödten / Denn meine Rede fehet nicht vnter euch.
+8:38 Jch rede was ich von meinem Vater gesehen habe / So thut jr / was jr von ewrem Vater gesehen habt.
+8:39 SJe antworten / vnd sprachen zu jm / Abraham ist vnser Vater. Spricht Jhesus zu jnen / Wenn jr Abrahams kinder weret / so thetet jr Abrahams werck.
+8:40 Nu aber suchet jr mich zu tödten / einen solchen Menschen / der ich euch die Warheit gesagt habe / die ich von Gott gehöret habe / Das hat Abraham nicht gethan.
+8:41 Jr thut ewers Vaters werck. Da sprachen sie / Wir sind nicht vnehelich geborn / Wir haben einen Vater / Gott.
+8:42 Jhesus sprach zu jnen / Were Gott ewer Vater / so liebetet jr mich. Denn ich bin ausgegangen vnd kome von Gott / Denn ich bin nicht von mir selber komen / sondern er hat mich gesand.
+8:43 Warumb kennet jr denn meine Sprache nicht? Denn jr künd ja meine wort nicht hören.
+8:44 JR seid von dem Vater dem Teufel / vnd nach ewers Vaters lust wolt jr thun. Derselbige ist ein Mörder von anfang / vnd ist nicht bestanden in der Warheit / Denn die warheit ist nicht in jm. Wenn er die Lügen redet / so redet er von seinem eigen / Denn er ist ein Lügener vnd ein Vater derselbigen.
+8:45 Jch aber / weil ich die warheit sage / so gleubet jr mir nicht.
+8:46 WElcher vnter euch kan mich einer sünde zeihen? So ich euch aber die warheit sage / Warumb gleubet jr mir nicht?
+8:47 Wer von Gott ist / der höret Gottes wort. Darumb höret jr nicht / denn jr seid nicht von Gott.
+8:48 Da antworten die Jüden / vnd sprachen zu jm / Sagen wir nicht recht / das du ein Samariter bist / vnd hast den Teufel?
+8:49 Jhesus antwortet / Jch habe keinen Teufel / Sondern ich ehre meinen Vater / vnd jr vnehret mich.
+8:50 Jch suche nicht meine Ehre / Es ist aber einer / der sie suchet / vnd richtet.
+8:51 Warlich / warlich / Jch sage euch / So jemand mein Wort wird halten / der wird den Tod nicht sehen ewiglich.
+8:52 Da sprachen die Jüden zu jm / Nu erkennen wir das du den Teufel hast. Abraham ist gestorben / vnd die Propheten / vnd du sprichst / So jemand mein Wort helt / der wird den Tod nicht schmecken ewiglich.
+NOTE: Das ist vom wort des glaubens oder Euangelium gesagt.
+8:53 Bistu mehr denn vnser vater Abraham? welcher gestorben ist / vnd die Propheten sind gestorben. Was machstu aus dir selbs?
+8:54 JHesus antwortet / So ich mich selber ehre / so ist meine Ehre nichts. Es ist aber mein Vater / der mich ehret / welchen jr sprecht / Er sey ewer Gott /
+8:55 Vnd kennet jn nicht / Jch aber kenne jn. Vnd so ich würde sagen / Jch kenne sein nicht / so würde ich ein Lügener / gleich wie jr seid. Aber ich kenne jn / vnd halte sein wort.
+8:56 Abraham ewer Vater ward fro / das er meinen tag sehen solt / vnd er sahe jn / vnd frewet sich.
+NOTE: Alle Heiligen von der Welt anfang haben denselbigen glauben an Christum gehabt / den wir haben / vnd sind rechte Christen.
+8:57 Da sprachen die Jüden zu jm / Du bist noch nicht funffzig jar alt / vnd hast Abraham gesehen?
+8:58 Jhesus sprach zu jnen / Warlich / warlich ich sage euch / Ehe denn Abraham ward / bin ich.
+8:59 Da huben sie steine auff / das sie auff jn würffen. Aber Jhesus verbarg sich / vnd gieng zum Tempel hinaus.

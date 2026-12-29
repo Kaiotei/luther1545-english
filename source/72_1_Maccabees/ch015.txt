@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 15
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 ES schreib auch der könig Antiochus Demetrij son aus den Jnseln an Simon vnd das Jüdische volck / also.
+NOTE: Dieser Antiochus heisset mit dem zunamen Gryphus / vnd hat hernach auch mit den Jüden gekriegt Aber wenig ausgericht.
+15:2 DEr könig Antiochus / Entbeut dem Hohenpriester Simon vnd dem Jüdischen volck seinen Grus.
+15:3 NAch dem mir etliche Auffrürer mein Erbkönigreich genomen haben /
+15:4 gedenck ich es wider ein zunemen / vnd wider auff die rechten Erbe zu bringen. Vnd habe darumb frembd Kriegsuolck angenomen / vnd Schiffe machen lassen / vnd wil in das Königreich zihen / das ich die Auffrürer straffe / die grossen schaden in meinem Königreich thun / vnd viel Stedte wüst gemacht haben.
+15:5 Darumb erlas ich dir alles / so dir die Könige zuuor erlassen haben.
+15:6 Vnd gebe dir gewalt eigene Müntze in deinem Lande zu schlahen /
+15:7 vnd Jerusalem vnd das Heiligthum sollen frey sein. Du solt auch behalten alle Festunge / die du gebawet / vnd bisher innen gehabt hast / vnd alle Kriegsrüstung die du gemacht hast.
+15:8 Vnd erlasse dir alles / so man dem Könige schüldig ist / oder sonst dem Könige gebürt / von dieser zeit an / fur vnd fur.
+15:9 Vnd so wir vnser Königreich wider eröbern / wollen wir dir vnd deinem Volck / vnd den Tempel / noch grösser Ehre thun / das jr im gantzen Königreich solt gerhümet werden.
+15:10 JM hundert vnd vier vnd siebenzigsten jar kam Antiochus wider in sein Erbland / Vnd alles Kriegsuolck fiel abe von Tryphon zu jm / vnd bleib seer wenig bey Tryphon.
+15:11 Da jm nu der könig Antiochus nachzog / flohe er gen Dora ans Meer /
+15:12 Denn er sahe / das es mit jm aus war / vnd das das Kriegsuolck vom jm abfiel.
+15:13 Aber Antiochus zog jm nach gen Dora / mit hundert vnd zwenzig tausent Man zu fuss / vnd acht tausent zuross /
+15:14 vnd belagert die Stad zu land vnd zu wasser / das niemand aus oder ein kund.
+15:15 VMb diese zeit kamen von Rom Numenius vnd die andern so mit jm gesand waren / vnd brachten Brieue an die Könige vnd Herrschafften / welche also lauten.
+15:16 LVcius Consul zu Rom / Entbeut dem könig Ptolemeo seinen Grus.
+15:17 SJmon der Hohepriester vnd das Jüdische volck / haben Boten zu vns gesand / die Freundschafft vnd Bündnis zwisschen vns zu vernewen /
+15:18 Vnd haben vns dabey einen gülden Schild von tausent pfunden geschickt.
+15:19 Darumb schreiben wir an die Könige vnd andere Herrschafften / Das sie nichts wider die Jüden thun sollen / vnd sie vnd jre Stedte vnd Land nicht vberziehen. Das sie auch niemand wider sie helffen sollen /
+15:20 Denn wir haben den Schild von jnen angenomen.
+15:21 Wo auch etlich vngehorsam aus jrem Lande zu euch geflohen weren / So wollet die selbigen dem Hohenpriester Simon zustellen / das er sie nach seinem Gesetze straffe.
+15:22 ALso haben wir auch geschrieben an den könig Demetrium / an Attalum / an Aretan / an Arsacen /
+15:23 vnd in alle Lande / auch Sampsaci / vnd den zu Sparta / gen Delo / Mindo / Sicyon / Caria / Samos / Pamphylia / Lycia / Halicarnasso / Rhodis / Faselis / Co / Side / Gortyna / Gnido / Cypro / vnd Cyrene.
+15:24 Vnd dieser Brieue abschrifft haben wir gesand dem Hohenpriester Simon / vnd dem Jüdischen volck.
+15:25 MJtler zeit bracht Antiochus noch ein ander Heer fur Dora / die stad herter zu belegern / vnd machet Kriegsrüstung dafur / vnd stürmet die stad hefftig / das Tryphon darin verschlossen war / vnd kund weder ein noch aus komen.
+15:26 Vnd Simon schickt dem Antiocho zu hülffe zwey tausent Man / gut ausserlesen Volck / vnd viel gold vnd silber / vnd Woffen.
+15:27 Aber Antiochus nam solches nicht an / vnd hielt nicht was er zuuor gesagt hatte / vnd wendet sich gantz von Simon.
+15:28 VND sendet seiner Freunde einen genant Athenobium / zu jm / das er mit jm handeln solte / vnd also sagen / Jr habt eingenomen Joppe / vnd Gaza / vnd die Burg zu Jerusalem / welchs alles zu meinem Königreich gehöret /
+15:29 vnd das Land vmbher verheeret / vnd grossen schaden in meinem Königreich gethan / vnd mir mein Erbland genomen.
+15:30 Darumb foddere ich diese Stedte wider von euch / die jr mir genomen habt / vnd allen Schos der Stedte / welche jr innen habt / ausser dem lande Juda.
+15:31 Wo jr mir aber solches nicht wider zustellen wolt / So gebet mir fur die Stedte / fünff hundert Centner silbers / vnd fur den schaden vnd Schos auch fünff hundert Centner. Wo jr aber dieses auch nicht gedencket zuthun / so wollen wir euch vberziehen.
+NOTE: Alles zuhauff gerechnet / macht sechs Thonnen golds.
+15:32 DA nu Athenobius des Königes freund gen Jerusalem kam / vnd sahe das herrliche wesen Simonis / vnd den Pracht mit gold vnd silber wie er sonst gerüst war / wunderts jn seer / vnd hielt jm fur / was jm der König befolhen hatte.
+15:33 Darauff gab jm Simon diese antwort / Das Land das wir wider eröbert haben / ist vnser veterlich Erbe / vnd gehört sonst niemand. Vnser Feinde habens aber ein zeitlang mit gewalt vnd vnrecht inne gehabt /
+15:34 Darumb haben wir jtzt das vnser wider zu vns bracht / vnd niemand das seine genomen.
+15:35 Das du aber klagest darüber / das wir Joppe vnd Gaza eingenomen haben / ist diese vrsache / Man thut daraus vnserm Lande vnd vnserm Volck grossen schaden. Doch wollen wir dafur bezalen / hundert Centner. Darauff gab Athenobius keine Antwort /
+NOTE: Hundert talenta / machen sechzig tausend Kronen.
+15:36 sondern zürnet vnd zog wider dauon zum Könige / vnd saget jm Simonis antwort / vnd von seiner herrligkeit / vnd was er gesehen hatte / Da ergrimmet der König seer.
+15:37 TRyphon aber macht sich dauon auff dem Wasser / vnd flohe gen Orthosia.
+15:38 Da macht der König Cendebeum zum Heubtman / vber das Land am meer / vnd lies jm ein Kriegsuolck zu ross vnd zu fuss.
+15:39 Vnd befalh jm / Das er sich lagern solte an der grentze Judea / vnd solt da befestigen die stad Cedron / vnd eine Festung bawen am Gebirge / vnd solt den Jüden ins Land fallen. Aber der König jaget dem Tryphon nach jn zu fahen.
+15:40 Da nu Cendebeus gen Jamnia kam / greiff er die Jüden an / verheeret jr Land / vnd lies viel volcks vmbbringen / vnd fieng viel Leute / vnd füret sie weg. Vnd bawet die stad Cedron /
+15:41 vnd leget ein Kriegsuolck darein / das sie da an der Grentze solten eraus fallen / vnd die Strassen wüst machen / wie der König befolhen hatte.

@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Hosea (Hosea) 14
+# German short name: Hos
+# Folder: 28_Hosea
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 SAmaria wird wüst werden / Denn sie sind jrem Gott vngehorsam. Sie sollen durchs Schwert fallen / vnd jre junge Kinder zurschmettert / vnd jre schwanger Weiber zurissen werden.
+14:2 BEkere dich Jsrael zu dem Herrn deinem Gotte / Denn du bist gefallen vmb deiner missethat willen.
+14:3 Nemet diese wort mit euch / vnd bekeret euch zum HERRN / vnd sprecht zu jm / Vergib vns alle sunde / vnd thu vns wol / So wollen wir opffern die Farren vnser Lippen.
+14:4 Assur sol vns nicht helffen / Vnd wollen nicht mehr auff Rossen reiten / Auch nicht mehr sagen zu den wercken vnser hende / Jr seid vnser Gott / Sondern las die Waisen bey dir gnade finden.
+XREF: Ebre. 13.
+14:5 SO wil ich jr abtretten wider heilen / Gerne wil ich sie lieben / Denn sol mein Zorn sich von jnen wenden.
+14:6 Jch wil Jsrael wie ein Thaw sein / das er sol blühen / wie eine Rose / vnd seine wurtzeln sollen ausschlahen / wie Libanon.
+14:7 Vnd seine Zweige sich ausbreiten / das er sey so schöne / als ein Olbaum / vnd sol so guten Ruch geben / wie Libanon.
+14:8 Vnd sollen wider vnter seinem Schatten sitzen / von Korn sollen sie sich neeren / vnd blühen / wie ein Weinstock / Sein gedechtnis sol sein / wie der Wein am Libanon.
+14:9 EPhraim / Was sollen mir weiter die Götzen? Jch / wil jn erhören / vnd füren / Jch wil sein / wie ein grünende Tanne / An mir sol man deine Frucht finden.
+14:10 Wer ist weise / der dis verstehe / vnd klug / der dis mercke? Denn die wege des HERRN sind richtig / vnd die Gerechten wandeln drinnen / Aber die Vbertretter fallen drinnen. - Ende des Propheten Hosea - .

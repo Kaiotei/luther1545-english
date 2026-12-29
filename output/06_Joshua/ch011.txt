@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 11
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 But when Jabin the king of Hazor heard such, he sent to Jobab the king of Madon, and to the king of Simron, and to the king of Achsaph,
+11:2 and to the kings who dwelt toward midnight on the mountains, and on the plain toward midday of Cinneroth, and in the valleys, and in NaphothDor by the sea,
+11:3 the Canaanites toward the morning and evening, the Amorites, Hittites, Perizzites, and Jebusites on the mountains, and also the Hivites below the mountain Hermon in the land of Mizpa.
+11:4 These went out with all their army, a great people, as many as the sand by the sea, and very many horses and chariots.
+11:5 All these kings gathered and came and camped together at the water Merom, to fight with Jsrael.
+11:6 And the LORD said to Josua: Do not fear them; for tomorrow about this time I will give them all slain before the children of Jsrael. Their horses you shall lame, and burn their chariots with fire.
+11:7 And Josua came upon them suddenly, and all the war-people with him, at the water Merom, and fell upon them.
+11:8 And the LORD gave them into the hands of Jsrael, and they struck them and chased them as far as great Zidon, and as far as the Warm-waters, and as far as the breadth at Mizpe toward the morning, and struck them until no one among them remained.
+11:9 Then Josua did to them as the LORD had told him, and lamed their horses and burned their chariots.
+11:10 And he turned back at that same time and won Hazor, and struck its king with the sword (for Hazor was formerly the chief city of all these kingdoms),
+11:11 and they struck all the souls that were in it with the edge of the sword, and banned them, and he let nothing remain that had breath, and burned Hazor with fire.
+11:12 In addition Josua won all the cities of these kings with their kings, and struck them with the edge of the sword, and banned them, as Mose the servant of the LORD had commanded.
+11:13 Yet the children of Jsrael burned no cities that stood on hills, but Hazor alone Josua burned.
+11:14 And all the plunder of these cities and the livestock the children of Jsrael divided among themselves; but all humans they struck with the edge of the sword until they destroyed them, and let nothing remain that had breath.
+11:15 As the LORD had commanded Mose his servant, and Mose had commanded Josua, so Josua did, so that nothing was lacking of all that the LORD had commanded Mose.
+XREF: Deut. 7.
+11:16 So Josua took all this land: on the mountains, and all that lies toward midday, and all the land Gosen, and the valleys and fields, and the mountains of Jsrael with its valleys,
+11:17 from the mountain that divides the land up toward Seir as far as BaalGad, in the breadth of the mountain Libanon below the mountain Hermon. All their kings he won, and struck them and killed them.
+11:18 But he fought a long time with these kings.
+11:19 But there was no city that surrendered to the children of Jsrael in peace (except the Hivites who dwelt at Gibeon), but they won them all by battle.
+11:20 And that happened so from the LORD, that their heart was hardened to meet the children of Jsrael with battle, so that they would be banned and no grace befall them, but they be destroyed, as the LORD had commanded Mose.
+XREF: Josua. 9.
+11:21 At that time Josua came and rooted out the Enakim from the mountains, from Hebron, from Debir, from Anab, from all the mountains of Juda, and from all the mountains of Jsrael, and banned them with their cities.
+11:22 And he let no Enakim remain in the land of the children of Jsrael, except at Gasa, at Gath, at Asdod; there some of them remained.
+11:23 So Josua took all the land, in all things as the LORD had spoken to Mose, and gave it to Jsrael as an inheritance, to each tribe its part. And the land ceased from war.

@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 28
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 VND der HERR redet mit Mose / vnd sprach /
+28:2 Gebeut den kindern Jsrael / vnd sprich zu jnen / Die Opffer meines Brots / welches mein Opffer des süssen geruchs ist / solt jr halten zu seinen zeiten / das jr mirs opffert.
+28:3 Vnd sprich zu jnen / Das sind die Opffer / die jr dem HERRN opffern solt / Jerige Lemmer / die on wandel sind / teglich zwey zum teglichen Brandopffer /
+NOTE: Teglich Opffer.
+28:4 ein Lamb des morgens / das ander zwisschen abends /
+28:5 Dazu ein zehenden Epha semelmelhs zum Speisopffer / mit öle gemenget das gestossen ist / eins vierden teils vom Hin.
+28:6 Das ist ein teglich Brandopffer / das jr am berge Sinai opffertet / zum süssen geruch ein Fewr dem HERRN.
+28:7 Da zu sein Tranckopffer / ja zu einem Lamb ein vierteil vom Hin / Jm Heiligthum sol man den Wein des Tranckopffers opffern dem HERRN.
+NOTE: Jst hie Sicera / hoc est / inebriatiuum / id est / purum non dilutum / sed merum et efficax. Quia verbum purum / inebriat vere animas etc.
+28:8 Das ander Lamb soltu zwisschen abends machen / wie das Speisopffer des morgens vnd sein Tranckopffer zum Opffer des süssen geruchs dem HERRN.
+28:9 AM Sabbath tag aber zwey jerige Lemmer on wandel / vnd zwo zehenden semelmelhs zum Speisopffer / mit öle gemenget / vnd sein Tranckopffer.
+28:10 Das ist das Brandopffer eins jglichen Sabbaths / vber das tegliche Brandopffer sampt seinem Tranckopffer.
+28:11 ABer des ersten tags ewr monden solt jr dem HERRN ein Brandopffer opffern / zween junge farren einen widder / sieben jerige lemmer on wandel.
+28:12 Vnd ja drey zehenden semelmelhs zum Speisopffer mit öle gemenget zu einem farren / vnd zwo zehenden semelmelhs zum Speisopffer mit öle gemenget zu einem widder.
+28:13 Vnd ja ein zehenden semelmelhs zum Speisopffer mit öle gemenget / zu einem lamb / Das ist das Brandopffer des süssen geruchs ein opffer dem HERRN.
+28:14 Vnd jr Tranckopffer sol sein / ein halb Hin weins zum farren ein dritteil Hin zum widder / ein vierteil Hin zum lamb. Das ist das brandopffer eines jglichen monden im jar.
+28:15 Da zu sol man einen zigenbock zum Sündopffer dem HERRN machen / vber das tegliche Brandopffer / vnd sein Tranckopffer.
+28:16 ABer am vierzehenden tag des ersten monden / ist das Passah dem HERRN /
+28:17 Vnd am funffzehenden tag desselben monden / ist Fest / Sieben tage sol man vngesewrt brot essen.
+28:18 Der erste tag sol heilig heissen / das jr zusamen kompt / Kein diensterbeit solt jr drinnen thun.
+28:19 Vnd solt dem HERRN Brandopffer thun / zween junge farren / einen widder / sieben jerige lemmer on wandel.
+28:20 Sampt jren Speisopffern / drey zehenden semelmelhs mit öle gemenget zu einem farren / vnd zwo zehenden zu dem widder /
+28:21 vnd ja ein zehenden auff ein Lamb vnter den sieben lemmern.
+28:22 Dazu einen bock zum Sündopffer / das jr versünet werdet /
+28:23 Vnd solt solchs thun am morgen / vber das Brandopffer / welchs ein teglich Brandopffer ist.
+28:24 Nach dieser weise solt jr alle tage die sieben tage lang / das Brot opffern zum opffer des süssen geruchs dem HERRN / vber das tegliche Brandopffer / da zu sein Tranckopffer.
+28:25 Vnd der siebende tag sol bey euch heilig heissen / das jr zusamen kompt / kein Diensterbeit solt jr drinnen thun.
+XREF: Exod. 12.; Leui. 23.; Deut. 16.; Leui. 23.
+28:26 VND der tag der Erstlingen / wenn jr opffert das newe Speisopffer dem HERRN / wenn ewer Wochen vmb sind / sol heilig heissen / das jr zusamen kompt / kein diensterbeit solt jr drinnen thun.
+28:27 Vnd solt dem HERRN Brandopffer thun zum süssen geruch zween junge farren / einen widder / sieben jerige lemmer /
+28:28 Sampt jrem Speisopffer / drey zehenden semelmelhs mit öle gemenget zu einem farren / zwo zehenden zu dem widder /
+28:29 Vnd ja ein zehenden zu eim lamb der sieben lemmer /
+28:30 Vnd einen zigenbock euch zu versünen.
+28:31 Dis solt jr thun / vber das tegliche Brandopffer mit seinem Speisopffer / on wandel sols sein / dazu jre Tranckopffer.

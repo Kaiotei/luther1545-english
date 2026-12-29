@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 24
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 ABer dis war die Ordenung der kinder Aaron. Die kinder Aaron waren Nadab / Abihu / Eleasar vnd Jthamar.
+NOTE: Ordenung der Priester.
+24:2 Aber Nadab vnd Abihu storben fur jren Vetern / vnd hatten keine Kinder / vnd Eleasar vnd Jthamar wurden Priester.
+24:3 Vnd Dauid ordenet sie also / Zadok aus den kindern Eleasar / vnd Ahimelech aus den kindern Jthamar / nach jrer zal vnd ampt.
+24:4 Vnd wurden der kinder Eleasar mehr funden zu furnemesten starcken Mennern / denn der kinder Jthamar. Vnd er ordenet sie also / nemlich / sechzehen aus den kindern Eleasar / zu Obersten vnter jrer Veter haus / vnd achte aus den kindern Jthamar vnter jrer Veter haus.
+24:5 Er ordenet sie aber durchs Los / darumb / das beide aus Eleasar vnd Jthamar kinder / Obersten waren im Heiligthum / vnd öbersten fur Gott.
+24:6 Vnd der schreiber Semaia der son Nethaneel aus den Leuiten / beschreib sie fur dem Könige vnd fur den Obersten / vnd fur Zadok dem Priester / vnd fur Ahimelech dem son AbJathar / vnd fur den öbersten Vetern vnter den Priestern vnd Leuiten / nemlich / ein vaters hause fur Eleasar / vnd das ander fur Jthamar.
+XREF: Luc. 1.
+24:7 VND das erst Los fiel auff Joiarib / das ander auff Jedaia.
+24:8 Das dritte auff Harim / das vierde auff Seorim.
+24:9 Das fünfft auff Malchia / das sechst auff Meiamin.
+24:10 Das siebend auff Hakoz / das acht auff Abia.
+24:11 Das neunde auff Jesua / das zehend auff Sechania.
+24:12 Das eilfft auff Eliassib / das zwelfft auff Jakim.
+24:13 Das dreizehend auff Hupa / das vierzehend auff Jesebeab.
+24:14 Das funffzehend auff Bilga / das sechzehend auff Jmmer.
+24:15 Das siebenzehend auff Hesir / das achzehend auff Hapizez.
+24:16 Das neunzehend auff Pethahja / das zwenzigst auff Jeheskel.
+24:17 Das ein vnd zwenzigst auff Jachin / das zwey vnd zwenzigst auff Gamul.
+24:18 Das drey vnd zwenzigst auff Delaja / das vier vnd zwenzigst auff Maasia.
+24:19 Das ist jre Ordenung nach jrem Ampt zu gehen in das Haus des HERRN nach jrer weise vnter jrem vater Aaron / wie jnen der HERR der Gott Jsrael geboten hat.
+XREF: Luc. 1.
+24:20 ABer vnter den andern kindern Leui / war vnter den kindern Amram / Subael. Vnter den kindern Subael war Jehdea.
+24:21 Vnter den kindern Rehabja war der erst Jesia.
+24:22 Aber vnter den Jezeharitern war Slomoth. Vnter den kindern Slomoth war Jahath.
+24:23 Die kinder Hebron waren / Jeria der erste / Amarja der ander / Jahesiel der dritte / Jakmeam der vierde.
+24:24 Die kinder Vsiel waren Micha. Vnter den kindern Micha war Samir.
+24:25 Der bruder Micha war Jesia. Vnter den kindern Jesia war Sacharja.
+24:26 Die kinder Merari waren / Maheli vnd Musi / des son war Jaesia.
+24:27 Die kinder Merari von Jaesia seim son waren / Soham / Sacur vnd Jbri.
+24:28 MAheli aber hatte Eleasar / denn er hatte keine söne.
+24:29 Von Kis / Die kinder Kis waren Jerahmeel.
+24:30 Die kinder Musi waren Maheli / Eder vnd Jeremoth. Das sind die kinder der Leuiten vnter jrer veter haus.
+24:31 Vnd man warff fur sie auch das Los neben jren brüdern den kindern Aaron / fur dem könige Dauid vnd Zadok vnd Ahimelech / vnd fur den öbersten Vetern vnter den Priestern vnd Leuiten / dem kleinsten bruder eben so wol / als dem öbersten vnter den Vetern.

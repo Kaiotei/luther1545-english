@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 1
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJe Erste Rede hab ich zwar gethan / lieber Theophile / von alle dem / das Jhesus anfieng / beide zu thun vnd zuleren /
+NOTE: Befolhen hatte / was er befelhen wolte / nemlich / Das sie solten seine Apostel sein / vnd aller Welt predigen.
+1:2 Bis an den tag / da er auffgenomen ward / Nach dem er den Aposteln (welche er hatte erwelet) durch den heiligen Geist / befelh gethan hatte /
+1:3 Welchen er sich nach seinem Leiden lebendig erzeiget hatte / durch mancherley erweisung / vnd lies sich sehen vnter jnen vierzig tage lang / vnd redet mit jnen vom reich Gottes.
+1:4 Vnd als er sie versamlet hatte / befalh er jnen / Das sie nicht von Jerusalem wichen / sondern warteten auff die Verheisung des Vaters / welche jr habt gehöret (sprach er) von mir /
+1:5 Denn Johannes hat mit wasser getaufft / Jr aber solt mit dem heiligem Geiste getaufft werden / nicht lange nach diesen tagen.
+1:6 DJE aber so zusamen komen waren / fragten jn / vnd sprachen / HErr / wirstu auff diese zeit wider auffrichten das reich Jsrael?
+1:7 Er sprach aber zu jnen / Es gebürt euch nicht zu wissen zeit oder stunde / welche der Vater seiner macht furbehalten hat /
+1:8 Sondern jr werdet die krafft des heiligen Geistes empfahen / welcher auff euch komen wird / Vnd werdet meine Zeugen sein zu Jerusalem / vnd in gantz Judea vnd Samaria / vnd bis an das ende der Erden.
+NOTE: Nicht Moses zeugen / sondern allein der gnaden in Christo.
+1:9 VNd da er solchs gesagt / ward er auffgehaben zusehens / vnd eine Wolcke nam jn auff fur jren augen weg.
+1:10 Vnd als sie jm nach sahen gen Himel farend / sihe / da stunden bey jnen zween Menner in weissen Kleidern /
+1:11 welche auch sagten / Jr menner von Galilea / was stehet jr / vnd sehet gen Himel? Dieser Jhesus / welcher von euch ist auffgenomen gen Himel / wird komen / wie jr in gesehen habt / gen Himel faren.
+1:12 DA wandten sie vmb gen Jerusalem / von dem Berge / der da heisset der Oleberg / welcher ist nahe bey Jerusalem / vnd ligt ein Sabbather weg dauon.
+1:13 Vnd als sie hin ein kamen / stiegen sie auff den Söller / da denn sich enthielten Petrus vnd Jacobus / Johannes vnd Andreas / Philippus vnd Thomas / Bartholomeus / vnd Mattheus / Jacobus Alphei son / vnd Simon Zelotes / vnd Judas Jacobi.
+1:14 Diese alle waren stets bey einander einmütig mit beten vnd flehen / sampt den Weibern / vnd Maria der mutter Jhesu / vnd seinen Brüdern.
+1:15 Vnd in den tagen / trat auff petrus vnter die Jünger / vnd sprach (Es war aber die Schare der namen zu hauffe bey hundert vnd zwenzig)
+1:16 Jr Menner vnd Brüder / Es muste die Schrifft erfüllet werden / welche zuuor gesagt hat der heilige Geist / durch den mund Dauid / von Juda / der ein Furgenger war / dere / die Jhesum fiengen /
+1:17 denn er war mit vns gezelet / vnd hatte dis Ampt mit vns vberkomen.
+1:18 Dieser hat erworben den Acker vmb den vngerechten Lohn / vnd sich erhenckt / vnd ist mitten entzwey geborsten / vnd alle sein Eingeweide ausgeschüt.
+NOTE: Judas erhengt etc.
+1:19 Vnd es ist kund worden allen / die zu Jerusalem wonen / also / das derselbige acker genennet wird auff jre Sprache / Hakeldama / das ist / ein Blutacker.
+1:20 Denn es stehet geschrieben im Psalmbuch / Jre Behausung müsse wüste werden / vnd sey niemand der drinnen wone. Vnd / Sein Bistum empfahe ein ander.
+XREF: Mat. 27; Psal. 69; Psal. 109.
+1:21 SO mus nu einer vnter diesen Mennern / die bey vns gewesen sind / die gantze zeit vber / welche der HErr Jhesus vnter vns ist aus vnd eingegangen /
+1:22 von der tauffe Johannis an / bis auff den tag / da er von vns genomen ist / ein Zeuge seiner aufferstehung mit vns werden.
+1:23 Vnd sie stelleten Zween / Joseph genant Barsabas / mit dem zunamen Just / vnd Mathian /
+1:24 Betteten vnd sprachen / HERR / aller hertzen Kündiger / zeige an / welchen du erwelet hast vnter diesen Zween /
+NOTE: Matthias zum Apostel erwelet.
+1:25 Das einer empfahe diesen Dienst vnd Apostelampt / dauon Judas abgewichen ist / das er hin gienge an seinen ort.
+1:26 Vnd sie worffen das Los vber sie / vnd das Los fiel auff Matthian / Vnd er ward zugeordenet zu den eilff Aposteln.

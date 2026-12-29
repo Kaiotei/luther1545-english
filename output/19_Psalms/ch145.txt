@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 145
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+145:1 A praise of Dauid. I will exalt you, my God, you King, and praise your name forever and ever.
+145:2 I will praise you daily, and boast of your name forever and ever.
+145:3 The LORD is great and greatly praiseworthy, and his greatness is unspeakable.
+145:4 Children's children will praise your works, and tell of your power.
+145:5 I will speak of your glorious, beautiful splendor, and of your wonders,
+145:6 that people shall speak of your glorious deeds, and that people tell of your glory;
+145:7 that people praise your great goodness, and boast of your righteousness.
+145:8 Gracious and merciful is the LORD, patient and of great goodness.
+XREF: Exo. 34.
+145:9 The LORD is good to all, and has mercy on all his works.
+145:10 All your works shall thank you, LORD, and your saints praise you,
+145:11 and boast of the honor of your kingdom, and speak of your power,
+145:12 that your power may become known to the children of men, and the honorable splendor of your kingdom.
+145:13 Your kingdom is an everlasting kingdom, and your dominion lasts on and on.
+145:14 The LORD upholds all who fall, and raises up all who are struck down.
+145:15 The eyes of all wait on you, and you give them their food in its time.
+145:16 You open your hand, and fill all that lives with good pleasure.
+NOTE: That is, enough and to the full, so that they may have pleasure in it, although a greedy man seeks otherwise, etc.
+145:17 The LORD is righteous in all his ways, and holy in all his works.
+145:18 The LORD is near to all who call on him, to all who call on him in earnest.
+145:19 He does what the God-fearing desire, and hears their crying, and helps them.
+145:20 The LORD guards all who love him, and will exterminate all the godless.
+145:21 My mouth shall tell the praise of the LORD, and let all flesh praise his holy name forever and ever.

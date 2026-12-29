@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 8
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 DAS ist nu die summa / dauon wir reden / Wir haben einen solchen Hohenpriester / der da sitzet zu der Rechten auff dem stuel der Maiestet im Himel /
+8:2 vnd ist ein Pfleger der heiligen Güter / vnd der warhafftigen Hütten / welche Gott auffgerichtet hat / vnd kein Mensch.
+8:3 Denn ein jglicher Hoherpriester wird eingesetzt zu opffern gaben vnd opffer / Darumb mus auch dieser etwas haben / das er opffere.
+8:4 Wenn er nu auff Erden were / so were er nicht Priester / Dieweil da Priester sind / die nach dem Gesetz die gaben opffern /
+8:5 Welche dienen dem Furbilde / vnd dem Schatten der himlischen Güter / Wie das göttliche antwort zu Mose sprach / da er solte die Hütten volenden / Schawe zu / sprach er / Das du machest alles nach dem Bilde / das dir auff dem Berge gezeiget ist.
+XREF: Exo. 25.
+8:6 NV aber hat er ein besser Ampt erlanget / als der eines bessern Testaments Mitler ist / welches auch auff bessern Verheissungen stehet.
+8:7 Denn so jenes das Erste / vntaddelich gewesen were / würde nicht raum zu einem andern gesucht.
+8:8 Denn er taddelt sie vnd saget / Sihe / Es komen die tage / spricht der HERR / Das ich vber das haus Jsrael / vnd vber das haus Juda / ein new Testament machen wil /
+8:9 Nicht nach dem Testament / das ich gemacht hab mit jren Vetern an dem tage / da ich jre hand ergreiff / sie aus zufüren aus Egyptenlande / Denn sie sind nicht blieben in meinem Testament / So hab ich jr auch nicht wollen achten / spricht der HERR.
+XREF: Jere. 31.
+8:10 DEnn das ist das Testament / das ich machen wil dem hause Jsrael nach diesen tagen / spricht der HERR / Jch wil geben mein Gesetz in jren Sinn / vnd in jr Hertz wil ich es schreiben / Vnd wil jr Gott sein / vnd sie sollen mein Volck sein /
+8:11 Vnd sol nicht leren jemand seinen Nehesten / noch jemand seinen Bruder / vnd sagen / Erkenne den HERRN / Denn sie sollen mich alle kennen / von dem kleinesten an bis zu dem grössesten /
+8:12 Denn ich wil gnedig sein jrer vntugent vnd jren sünden / vnd jrer vngerechtigkeit wil ich nicht mehr gedencken.
+8:13 Jn dem er saget / Ein newes / machet er das erste alt / Was aber alt vnd vberiaret ist / das ist nahe bey seinem ende.

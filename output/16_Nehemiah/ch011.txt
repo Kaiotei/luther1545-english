@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 11
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And the chiefs of the people dwelt at Jerusalem. But the rest of the people cast the lot for it, that one part in ten should move to Jerusalem, into the holy city, to dwell, and nine parts in the cities.
+11:2 And the people blessed all the men who were willing to dwell at Jerusalem.
+11:3 These are the heads in the province who dwelt at Jerusalem. But in the cities of Juda each one dwelt on his property that was in their cities, namely Jsrael, priests, Levites, Nethinim, and the children of the servants of Salomo.
+11:4 And at Jerusalem dwelt some of the children of Juda and BenJamin. Of the children of Juda: Athaja the son of Vsia, the son of Sacharja, the son of Amarja, the son of Sephatja, the son of Mahelaleel, of the children of Parez;
+11:5 and Maeseja the son of Baruch, the son of ChalHose, the son of Hasaja, the son of Adaja, the son of Joiarib, the son of Sacharja, the son of Siloni.
+11:6 All the children of Parez who dwelt at Jerusalem were four hundred and sixty-eight able people.
+11:7 These are the children of BenJamin: Sallu, the son of Mesullam, the son of Joed, the son of Pedaja, the son of Kolaja, the son of Maeseja, the son of Jthiel, the son of Jesaja;
+11:8 and after him Gabai, Sallai, nine hundred and twenty-eight.
+11:9 And Joel the son of Sichri was their overseer, and Juda the son of Hasnua over the second part of the city.
+11:10 Of the priests dwelt: Jedaja the son of Joiarib, Jachin;
+11:11 Saraja the son of Hilkia, the son of Mesullam, the son of Zadok, the son of Meraioth, the son of Ahitob, was prince in the house of God;
+11:12 and his brothers who worked in the house, of whom there were eight hundred and twenty-two; and Adaja the son of Jeroham, the son of Plalia, the son of Amzi, the son of Sacharja, the son of Pashur, the son of Malchia;
+11:13 and his brothers, chiefs among the fathers, were two hundred and forty-two; and Amassai the son of Asareel, the son of Ahusai, the son of Mesillemoth, the son of Jmmer,
+11:14 and his brothers, mighty people, were a hundred and twenty-eight. And their overseer was Sabdiel the son of Gedolim.
+11:15 Of the Levites: Sesmaja the son of Hasub, the son of Asrikam, the son of Hasabja, the son of Bunni;
+11:16 and Sabthai and Josabad, of the chiefs of the Levites, over the outward business in the house of God;
+11:17 and Mathanja the son of Micha, the son of Sabdi, the son of Assaph, who was the head to begin the thanks for prayer; and Babukja, the second among his brothers; and Abda the son of Sammua, the son of Galal, the son of Jedithun.
+11:18 All the Levites in the holy city were two hundred and eighty-four.
+11:19 And the gatekeepers, Akub and Talmon, and their brothers who kept watch in the gates, were a hundred and seventy-two.
+11:20 But the rest of Jsrael, priests and Levites, were in all the cities of Juda, each one in his inheritance.
+11:21 And the Nethinim dwelt at Ophel; and Ziha and Gispa belonged to the Nethinim.
+11:22 But the overseer over the Levites at Jerusalem was Vsi the son of Bani, the son of Hasabja, the son of Mathanja, the son of Micha. Of the children of Assaph were singers for the business in the house of God;
+11:23 for it was the king's command concerning them, that the singers should deal faithfully, each day its due.
+11:24 And Pethaja the son of Mesesabeel, of the children of Serah the son of Juda, was the king's commissioner in all business toward the people.
+11:25 And of the children of Juda who were outside in the villages on their land, some dwelt at KiriathArba and in its daughters, and at Dibon and in its daughters, and at Kapzeel and in its villages,
+11:26 and at Jesua, Molada, Bethpalet,
+11:27 Hazarsual, Berseba, and its daughters,
+11:28 and at Ziklag and Mochona and its daughters,
+11:29 and at Enrimmon, Zarega, Jeremuth,
+11:30 Sanoah, Adullam, and their villages, at Lachis and on its field, at Aseka and in its daughters. And they encamped from Berseba up to the valley of Hinnom.
+11:31 But the children of BenJamin from Gaba dwelt at Michmas, Aia, BethEl, and its daughters,
+11:32 and at Anathoth, Nob, Ananja,
+11:33 Hazor, Rama, Githaim,
+11:34 Hadid, Ziboim, Neballat,
+11:35 Lod, Ono, and in the Carpenter-valley.
+11:36 And some Levites who had portions in Juda dwelt among BenJamin.

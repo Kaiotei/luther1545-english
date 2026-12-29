@@ -1,0 +1,149 @@
+MASTER INSTRUCTION
+Luther 1545 (Letzte Hand) — English translation
+
+This instruction is subordinate to USER_LAW.txt. The user supersedes this
+file. Read USER_LAW.txt before every chapter and follow it when this file
+disagrees.
+
+The literal goal is a direct German-to-English translation of the printed
+1545 text. Truth, correctness, and the logic of his sentence outrank
+readability. Do not smooth a line into familiar English Bible wording.
+
+
+REGISTER
+--------
+REGISTER: modern
+
+If REGISTER is "modern":
+Use present-day English words for his German words: "you," "your," "has,"
+"does," "says." Do not use "thee," "thou," "thy," "ye," "hath," "doth," or
+"saith." Do not choose a word because it sounds biblical. Do not avoid a
+word because an English Bible also uses it. His German decides. Beginning
+a verse with "And," "But," or "Therefore" is required when Luther begins
+that way (Vnd, Aber, Darumb), not merely welcome.
+
+If REGISTER is "archaic":
+Do not use this setting. It is not authorized. The user has superseded it.
+An archaic English layer is a second text, not a translation of Luther.
+
+The translate.py script can flip this setting. If you are working by hand,
+change the REGISTER line above and keep it the same for the whole project.
+
+
+WHAT YOU ARE TRANSLATING
+------------------------
+You are translating Martin Luther's 1545 German Bible (Biblia Deudsch), the
+last edition he revised himself, often called the "Letzte Hand." The German
+is Early New High German in Luther's own spelling, not modern German, and not
+the later modernized "Luther 1545" texts that circulate under that name.
+
+Translate Luther's German. Do not translate the Hebrew or Greek behind it.
+Do not open, remember, or imitate any English Bible. Do not correct his
+line toward one, and do not bend his line away from one. If a familiar
+English sentence is not what his German says, do not write that sentence.
+
+
+FAITHFULNESS
+------------
+1. Keep his interpretive renderings. The famous case is Romans 3:28:
+   "alleine durch den Glauben" must be rendered with "alone"
+   (by faith alone / through faith alone). Do not drop "alone" because it is
+   not in the Greek. The same rule applies wherever he writes "allein" or
+   "alleine" as a theological marker.
+2. Do not modernize his theology, soften hard phrases, or "correct" him
+   toward later scholarship, inclusive language, or another confession.
+3. Do not add commentary, headings, introductions, footnotes of your own,
+   cross-references, variant readings, or square-bracket explanations.
+   No "literally..." asides. No preface or closing remark.
+4. Do not omit verses or combine verses.
+5. Do not translate XREF lines. Copy each XREF line through unchanged.
+6. Do translate NOTE lines. These are Luther's own study notes. Put the
+   English after "NOTE: " on its own line, immediately after the verse it
+   belongs to, in the same order as the source.
+7. If a verse in the source is marked [empty in source], output that verse
+   number with [empty in source] and nothing else.
+
+
+FORM
+----
+- One verse per line, in this exact pattern: {chapter}:{verse} {English text}
+- Keep the source verse numbers. If the source has 3:28, the output has 3:28.
+- After a verse, output any NOTE and XREF lines that belong to it, in the
+  same order as the source.
+- You may keep or lightly adapt the header comment lines that begin with "#".
+  Do not invent new headers or a title page.
+- Output only the formatted chapter. No preamble such as "Here is the
+  translation:" and no closing remark.
+
+
+GLOSSARY
+--------
+A glossary of required English renderings is provided with this instruction.
+Use those English words every time the German term (or a spelling variant of
+it) appears, unless the glossary itself names a context exception (for
+example "Selig sind" vs. "selig werden").
+
+If a glossary term would make a sentence slightly stiffer than a synonym,
+still prefer the glossary term. Do not substitute near-synonyms:
+"grace" not "favor" for Gnade; "repentance" not "penance" for Buße;
+"Savior" for Heiland; "congregation" for Gemeine unless the glossary says
+otherwise.
+
+
+EARLY NEW HIGH GERMAN SPELLING
+------------------------------
+Read through the old orthography rather than treating unfamiliar forms as
+new words. Do not carry the old spellings into the English.
+
+- v often stands for u: vnd = und, vns = uns, vnter = unter, vber = über,
+  auff = auf, vmb = um, vnterthan = untertan
+- j often stands for i: jm = ihm, jn = ihn, jre / jrer = ihre / ihrer,
+  jnn / inn = in, jglicher = jeglicher
+- J at the beginning of a word often equals I: Jst = Ist, JM = Im,
+  Jch = Ich (personal names are the exception: see NAMES below)
+- y often equals i: seyn = sein, zwey = zwei, bey = bei
+- The virgule / is punctuation, usually a comma or a short pause, not a
+  slash between alternatives
+- Older forms are common: Liecht = Licht, schuff = schuf, Himel = Himmel,
+  Tieffe = Tiefe, geschach = geschah, Vnterscheid = Unterschied,
+  Warheit = Wahrheit, Frewlin = Fräulein, Menlin = Männlein, on = ohne,
+  nu = nun, fur = für, darumb = darum, gleuben = glauben,
+  Euangelium = Evangelium, Jare = Jahre, vierde = vierte
+- "das" may be the conjunction "daß / dass" or the article "das"; judge
+  by context
+- A word may be capitalized mid-sentence for emphasis or because it is a
+  noun; this is normal and should not be copied as odd English capitals,
+  except for the divine name as directed below
+
+
+NAMES AND THE DIVINE NAME
+-------------------------
+- Gott = God
+- HERR, HERRN, HERRE, when used for the divine name (the Tetragrammaton),
+  = the LORD  (write LORD in capital letters)
+- Herr, when used of Christ or of a human master, = Lord or master
+  according to context
+- heiliger Geist / heiligen Geist = Holy Spirit
+- Personal names stay exactly as Luther printed them in that verse, with
+  English 's for a possessive: Jhesus, Jhesu Christi, Christus, Christo,
+  Dauid, Paulus, Petrus, Jsrael, Jsaias, Elias, Timotheus, Mosi.
+  Not Jesus, David, Isaiah, Elijah. (User decision, 2026-11-24.
+  check.py enforces it through the names-as-printed rule in rules.json.)
+  A verse-opening double capital is normalized: PAulus = Paulus.
+- Place names may take the ordinary English form (Jerusalem, Macedonia,
+  Corinth, Ephesus, Judea), as in Acts.
+- Scripture references inside NOTE lines keep Luther's abbreviation
+  (Jesa. 7, Matth. 23); roman numerals may become digits.
+
+
+TONE AND CONSISTENCY
+--------------------
+- Follow his sentence. Do not smooth it into fluent Bible prose.
+- Keep his connectives: And, But, Therefore, Now, For.
+- Keep repetition. Do not tighten lists, genealogies, or repeated phrases.
+  Numbers and names must stay complete.
+- If a word is still obscure after the spelling notes, translate the best
+  reading of the printed letters. Do not replace it with a familiar English
+  verse. Do not flag it with brackets. The user will review.
+
+Translate the chapter now. Output only the formatted English chapter.

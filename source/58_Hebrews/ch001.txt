@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 1
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 NAch dem vor zeiten Gott manchmal / vnd mancherley weise geredt hat zu den Vetern durch die Propheten /
+1:2 Hat er am letzten in diesen tagen zu vns geredt / durch den Son / welchen er gesetzt hat / zum Erben vber alles / Durch welchen er auch die Welt gemacht hat /
+1:3 Welcher / sintemal er ist der Glantz seiner Herrligkeit / vnd das Ebenbilde seines wesens / vnd tregt alle ding mit seinem krefftigen Wort / vnd hat gemacht die Reinigung vnser sünde / durch Sich selbs / Hat er sich gesetzt zu der Rechten der Maiestet / in der Höhe /
+1:4 so viel besser worden denn die Engel / so gar viel einen höhern Namen er fur jnen ererbet hat.
+1:5 DEnn zu welchem Engel hat er jemals gesagt / Du bist mein Son / Heute habe ich dich gezeuget? Vnd abermal / Jch werde sein Vater sein / Vnd er wird mein Son sein.
+1:6 Vnd abermal / Da er einfüret den Erstgebornen in die Welt / spricht er / Vnd es sollen jn alle Gottes Engel anbeten.
+1:7 Von den Engeln spricht er zwar / Er macht seine Engel geister / vnd seine Diener fewerflammen.
+1:8 Aber von dem Son / Gott / dein stuel weret von ewigkeit zu ewigkeit / das Scepter deines Reichs ist ein richtiges Scepter.
+1:9 Du hast geliebet die Gerechtigkeit / vnd gehasset die vngerechtigkeit / Darumb hat dich / o Gott / gesalbet dein Gott / mit dem Ole der freuden / vber deine Genossen.
+XREF: Psal. 2; Psal. 89; Psal. 97; Psal. 104; Psal. 45.
+1:10 vnd du HERR hast von anfang die erde gegründet / Vnd die Himel sind deiner Hende werck.
+1:11 Die selbigen werden vergehen / Du aber wirst bleiben / Vnd sie werden alle veralten / wie ein Kleid /
+1:12 vnd wie ein Gewand wirstu sie wandeln / vnd sie werden sich verwandeln. Du aber bist der selbige / vnd deine jar werden nicht auffhören.
+1:13 Zu welchem Engel aber hat er jemals gesagt / Setze dich zu meiner Rechten / Bis ich lege deine Feinde zum schemel deiner füsse?
+1:14 Sind sie nicht alle zu mal dienstbare Geister / ausgesand zum Dienst / vmb der willen / die ererben sollen die Seligkeit?
+XREF: Psal. 102; Psal. 110.

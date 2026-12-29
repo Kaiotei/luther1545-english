@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 3
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 DERhalben / jr heiligen Brüder / die jr mit beruffen seid / durch den himlischen Beruff / nemet war des Apostels vnd Hohenpriesters den wir bekennen / Christi Jhesu /
+3:2 der da trew ist / dem / der jn gemacht hat (wie auch Moses) in seinem gantzen Hause.
+3:3 Dieser aber ist grösser ehren werd / denn Moses / Nach dem / der eine grösser ehre am Hause hat / der es bereitet / denn das haus.
+3:4 Denn ein jglich Haus wird von jemand bereitet / Der aber alles bereitet / das ist Gott.
+3:5 Vnd Moses zwar war trew in seinem gantzen Hause / als ein Knecht / zum zeugnis des / das gesagt solt werden /
+3:6 Christus aber als ein Son vber sein Haus / welches haus sind wir / so wir anders das vertrawen vnd den rhum der hoffnung / bis ans ende feste behalten.
+3:7 DArumb wie der heilige Geist spricht / Heute / so jr hören werdet seine stimme /
+3:8 so verstockt ewre hertzen nicht / Als geschach / in der verbitterung / am tage der versuchung / in der Wüsten /
+3:9 da mich ewer Veter versuchten / Sie prüfeten mich vnd sahen meine werck / vierzig jar lang.
+3:10 Darumb ich entrüstet ward / vber dis Geschlechte / vnd sprach / Jmerdar jrren sie mit dem hertzen / Aber sie wusten meine wege nicht.
+3:11 Das ich auch schwur in meinem zorn / Sie solten zu meiner Ruge nicht komen.
+3:12 Sehet zu / lieben Brüder / Das nicht jemand vnter euch ein arges vngleubiges Hertz habe / das da abtrette von dem lebendigen Gotte /
+3:13 Sondern ermanet euch selbs / alle tage / so lange es Heute heisset / das nicht jemand vnter euch verstocket werde / durch betrug der sünde.
+XREF: Psal. 95.
+3:14 DEnn wir sind Christus teilhafftig worden / So wir anders das angefangen wesen / bis ans ende feste behalten.
+3:15 So lange gesagt wird / Heute / so jr seine stimme hören werdet / so verstocket ewre Hertzen nicht / Wie in der verbitterung geschach.
+3:16 Denn etliche da sie höreten / richteten eine verbitterung an / Aber nicht alle / die von Egypten ausgiengen durch Mosen.
+3:17 Vber welche aber ward er entrüstet vierzig jar lang? Jsts nicht also / das vber die / so da sündigeten dere Leibe in der wüsten verfielen?
+3:18 Welchen schwur er aber / Das sie nicht zu seiner Ruge komen solten / denn den Vngleubigen?
+3:19 Vnd wir sehen / das sie nicht haben kund hin ein komen / vmb des vnglaubens willen.

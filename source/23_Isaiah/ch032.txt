@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 32
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+32:1 SJhe / Es wird ein König regieren / Gerechtigkeit anzurichten / vnd Fürsten werden herrschen / das Recht zu handhaben.
+32:2 Das jeder man sein wird / als einer / der fur dem Winde bewaret ist / vnd wie einer der fur dem Platzregen verborgen ist / wie die Wasserbeche am dürren ort / wie der Schatten eines grossen felsen im trocken Lande.
+32:3 Vnd der sehenden Augen werden sich nicht blenden lassen / vnd die Ohren der zuhörer werden auffmercken /
+32:4 vnd die Vnfursichtigen werden klugheit lernen / vnd der Stammelden zunge wird fertig vnd reinlich reden.
+32:5 ES wird nicht mehr ein Narr / Fürst heissen / noch ein Geitziger / Herr genand werden.
+32:6 Denn ein Narr redet von narrheit / vnd sein hertz gehet mit vnglück vmb / das er Heucheley anrichte / vnd predige vom HERRN yrsal / damit er die hungerigen Seelen aushungere / vnd den Dürstigen das trincken were.
+32:7 Denn des Geitzigen regieren ist eitel schaden / Denn er erfindet tücke zu verderben die Elenden mit falschen worten wenn er des Armen recht reden sol.
+32:8 Aber die Fürsten werden Fürstliche gedancken haben / vnd drüber halten.
+32:9 Stehet auff jr stoltzen frawen / höret meine stim / die jr so sicher seid nemet zu ohren meine Rede.
+32:10 Es ist vmb jar vnd tag zuthun / so werdet jr sicheren zittern / Denn es wird kein Weinerndte / so wird auch kein Lesen werden.
+32:11 Erschrecket jr stoltzen Frawen / zittert jr sichere /
+32:12 Es ist furhanden / auszihen / blössen vnd gürten vmb die Lenden.
+32:13 Man wird klagen vmb die Ecker / ja vmb die lieblichen ecker / vmb die fruchtbarn Weinstöcke. Denn es werden auff dem acker meines Volcks dornen vnd hecken wachsen / Dazu vber allen Freuden heusern in der frölichen Stad.
+32:14 Denn die Pallast werden verlassen sein / vnd die menge in der Stad einsam sein / das die Thürne vnd Festunge / ewige Hülen werden / vnd dem Wild zur freude / den Herden zur weide.
+32:15 BJS so lange / das vber vns ausgegossen werde der geist aus der Höhe. So wird denn die Wüsten zum Acker werden / vnd der Acker fur einen Wald gerechnet werden.
+NOTE: Jerusalem heisset er wald / Das sie aus dem walde Libanon gebawet ist.
+32:16 Vnd das Recht wird in der Wüsten wonen / vnd Gerechtigkeit auff dem Acker hausen.
+32:17 Vnd der gerechtigkeit frucht wird Friede sein / vnd der gerechtigkeit nutz wird ewige stille vnd sicherheit sein /
+32:18 Das mein Volck in heusern des Friedens wonen wird / in sichern Wonungen vnd in stoltzer Ruge.
+32:19 Aber Hagel wird sein den Wald hin ab / vnd die Stad da niden wird nidrig sein.
+32:20 Wol euch / die jr seet allenthalben an den wassern / Denn da müget jr die füsse der Ochsen / vnd Esel drauff gehen lassen.
+XREF: Joel. 3.

@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 11
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 SO soltu nu den HERRN deinen Gott lieben / vnd sein Gesetz / seine Weise / seine Rechte vnd seine Gebot halten dein lebenlang.
+11:2 Vnd erkennet heute / das ewr Kinder nicht wissen noch gesehen haben / nemlich / die Züchtigung des HERRN ewrs Gottes / seine Herrligkeit / dazu seine mechtige Hand vnd ausgereckten Arm /
+NOTE: Wolthat / so Jsrael von Gott in Egypten vnd in der Wüsten empfangen hat.
+11:3 vnd seine Zeichen vnd Werck / die er gethan hat vnter den Egyptern / an Pharao dem könig in Egypten / vnd an alle seinem Lande.
+11:4 Vnd was er an der macht der Egypter gethan hat / an jren Rossen vnd Wagen / Da er das wasser des Schilffmeers vber sie füret / da sie euch nachiagten / vnd sie der HERR vmbbracht / bis auff diesen tag.
+11:5 Vnd was er euch gethan hat in der Wüsten / bis jr an diesen ort komen seid.
+11:6 Was er Dathan vnd Abiram gethan hat den kindern Eliab / des sons Ruben / Wie die Erde jren mund auffthet / vnd verschlang sie / mit jrem Gesinde / vnd Hütten vnd alle jrem Gut / das sie erworben hatten / mitten vnter dem gantzen Jsrael.
+NOTE: Jn pedibus eorum / Jch hab gelauffen vnd gerant / das ichs zusamen bracht / Non sterti nec otiosus fui. Jst mir saur worden / eriagt / erarnt / erlauffen.
+11:7 DEnn ewre augen haben die grossen Werck des HERRN gesehen / die er gethan hat /
+11:8 Darumb solt jr alle die Gebot halten / die ich dir heute gebiete / Auff das jr gesterckt werdet ein zu komen / vnd das Land einzunemen / dahin jr ziehet das jrs einnemet.
+11:9 Vnd das du lange lebest auff dem Lande / das der HERR ewern Vetern geschworen hat jnen zu geben / vnd jrem Samen / ein Land da milch vnd honig innen fleusst.
+XREF: Num. 16.; Num. 26.
+11:10 DEnn das Land da du hinkomest / das einzunemen / ist nicht wie Egyptenland / dauon jr ausgezogen seid / Da du deinen Samen seen / vnd selbs trencken mustest / wie ein Kolgarten.
+11:11 Sondern es hat Berge vnd Awen / die der Regen von Himmel trencken mus /
+11:12 Auff welch Land der HERR dein Gott acht hat / vnd die Augen des HERRN deines Gottes jmerdar drauff sehen / von anfang des jars bis ans ende.
+XREF: Deut. 8.
+11:13 WErdet jr nu meine Gebot hören / die ich euch heute gebiete / das jr den HERRN ewrn Gott liebet vnd jm dienet / von gantzem Hertzen / vnd von gantzer Seelen /
+11:14 So wil ich ewrm Lande regen geben zu seiner zeit / Früeregen vnd Spatregen / das du einsamlest dein getreide / deinen most / vnd dein öle.
+11:15 Vnd wil deinem Vieh gras geben auff deinem felde / das jr esset vnd sat werdet.
+XREF: Deut. 28.
+11:16 HVtet euch aber das sich ewr Hertz nicht vberreden lasse / das jr abtrettet vnd dienet andern Göttern / vnd betet sie an.
+11:17 Vnd das denn der zorn des HERRN ergrimme vber euch / vnd schliesse den Himel zu / das kein regen kome / vnd die Erde jr gewechse nicht gebe / vnd bald vmbkomet von dem gutem Lande / das euch der HERR gegeben hat.
+11:18 SO fasset nu diese Wort zu hertzen vnd in ewre seele / vnd bindet sie zum Zeichen auff ewre Hand / das sie ein Denckmal fur ewren Augen seien.
+11:19 Vnd leret sie ewre Kinder / das du dauon redest / wenn du in deinem Hause sitzest / oder auff dem Wege gehest / wenn du dich niderlegest / vnd wenn du auffstehest /
+11:20 Vnd schreibe sie an die pfosten deines Hauses / vnd an deine thor.
+11:21 Das du vnd deine Kinder lange lebest / auff dem Lande / das der HERR deinen Vetern geschworen hat jnen zu geben / So lange die tage von Himel auff erden weren.
+XREF: Deut. 6.
+11:22 DEnn wo jr diese Gebot alle werdet halten / die ich euch gebiete / das jr darnach thut / das jr den HERRN ewrn Gott liebet / vnd wandelt in allen seinen Wegen / vnd jm anhanget /
+11:23 So wird der HERR alle diese Völcker fur euch her vertreiben / das jr grösser vnd stercker Völcker einnemet denn jr seid.
+11:24 Alle örter / darauff ewr fussolen trit / sol ewr sein / von der Wüsten an / vnd von dem berge Libanon / vnd von dem wasser Phrath / bis ans eusserste Meer sol ewr grentze sein.
+11:25 Niemand wird euch widerstehen mügen / Ewr furcht vnd schrecken wird der HERR vber alle Land komen lassen / darin jr reiset / wie er euch geredt hat.
+XREF: Josu. 1.; Num. 34.
+11:26 SJhe / Jch lege euch heute fur den Segen vnd den Fluch.
+NOTE: Segen. Fluch.
+11:27 Den Segen / so jr gehorchet den Geboten des HERRN ewrs Gottes / die ich euch heute gebiete.
+11:28 Den Fluch aber / so jr nicht gehorchen werdet den Geboten des HERRN ewrs Gottes / vnd abtrettet von dem wege / den ich euch heute gebiete / das jr andern Göttern nachwandelt / die jr nicht kennet.
+XREF: Deut. 28.
+11:29 WEnn dich der HERR dein Gott in das Land bringet / da du einkomest / das du es einnemest / So soltu den Segen sprechen lassen auff dem berge Grisim / Vnd den Fluch auff dem berge Ebal /
+NOTE: Grisim. Ebal.
+11:30 welche sind jenseid dem Jordan / der strassen nach gegen der Sonnen nidergang / im Lande der Cananiter / die auff dem Blachfelde wonen gegen Gilgal vber / bey dem Hain More.
+11:31 Denn du wirst vber den Jordan gehen / das du einkomest das Land einzunemen / das euch der HERR ewr Gott gegeben hat / das jrs einnemet / vnd drinnen wonet.
+11:32 So haltet nu / das jr thut nach allen Geboten vnd Rechten / die ich euch heute furlege.
+XREF: Deut. 27.

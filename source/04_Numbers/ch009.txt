@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 9
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 VND der HERR redet mit Mose in der wüsten Sinai / im andern jar / nach dem sie aus Egyptenland gezogen waren / im ersten monden / vnd sprach.
+9:2 Las die kinder Jsrael Passah halten zu seiner zeit /
+9:3 am vierzehenden tage dieses monden zwisschen abends / Zu seiner zeit sollen sie es halten / nach aller seiner Satzung vnd Recht.
+9:4 Vnd Mose redet mit den kindern Jsrael / das sie das Passah hielten.
+9:5 Vnd sie hielten Passah am vierzehenden tage des ersten monden zwisschen abends / in der wüsten Sinai / Alles wie der HERR Mose geboten hatte / so theten die kinder Jsrael.
+XREF: Num. 28.; Exod. 12.; Leui. 23.; Deut. 16.
+9:6 DA waren etliche Menner vnrein vber einem todten Menschen / das sie nicht kundten Passah halten des tages / die traten fur Mose vnd Aaron desselbigen tages /
+9:7 vnd sprachen zu jm / Wir sind vnrein vber einem todten Menschen / Warumb sollen wir geringer sein / das wir vnsere Gabe dem HERRN nicht bringen müssen zu seiner zeit vnter den kindern Jsrael?
+9:8 Mose sprach zu jnen / Harret / ich wil hören / was euch der HERR gebeut.
+9:9 Vnd der HERR redet mit Mose / vnd sprach /
+9:10 Sage den kindern Jsrael / vnd sprich / Wenn jemand vnrein vber einem Todten / oder ferne von euch vber feld ist / oder vnter ewrn Freunden / der sol dennoch dem HERRN Passah halten.
+9:11 Aber doch im andern monden am vierzehenden tage zwisschen abends / vnd sols neben vngesewrtem Brot vnd Salsen essen /
+9:12 Vnd sollen nichts dran vberlassen bis morgen / Auch kein Bein dran zubrechen / vnd sollens nach aller weise des Passah halten.
+XREF: Exod. 12.
+9:13 WER aber rein vnd nicht vber feld ist / vnd lesst anstehen das Passah zu halten / Des Seele sol ausgerottet werden von seinem Volck / darumb das er seine Gabe dem HERRN nicht gebracht hat zu seiner zeit / Er sol seine sünde tragen.
+9:14 Vnd wenn ein Frembdlinger bey euch wonet / der sol auch dem HERRN Passah halten / vnd sols halten nach der Satzung vnd Recht des Passah. Diese Satzung sol euch gleich sein / dem Frembden / wie des lands Einheimischen.
+XREF: Joha. 19.
+9:15 VND des tages / da die Wonung auffgerichtet ward / bedeckt sie seine Wolcken auff der Hütten des Zeugnis / vnd des abends bis an den morgen / war vber der Wonung eine gestalt des Fewrs.
+9:16 Also geschachs jmerdar / das die Wolcke sie bedeckte / vnd des nachts die gestalt des Fewrs.
+9:17 Vnd nach dem sich die Wolcke auffhub von der Hütten / so zogen die kinder Jsrael / Vnd an welchem ort die Wolcke bleib / da lagerten sich die kinder Jsrael.
+9:18 Nach dem wort des HERRN zogen die kinder Jsrael / vnd nach seinem wort lagerten sie sich. So lange die Wolcke auff der Wonung bleib / so lange lagen sie stille /
+9:19 Vnd wenn die Wolcke viel tage verzoch auff der Wonung / so warten die kinder Jsrael auff die Hut des HERRN vnd zogen nicht.
+XREF: Exo. 40.
+9:20 VND wens war / das die wolcke auff der Wonunge war / etliche anzal der tage / So lagerten sie sich nach dem wort des HERRN / vnd zogen nach dem wort des HERRN.
+9:21 Wenn die wolcke da war / von abend bis an den morgen / vnd sich denn erhub / so zogen sie / Oder wenn sie sich des tags oder des nachts erhub / so zogen sie auch.
+9:22 Wenn sie aber zween tage / oder einen monden / oder etwa lange auff der Wonung bleib / so lagen die kinder Jsrael vnd zogen nicht / Vnd wenn sie sich denn erhub / so zogen sie.
+9:23 Denn nach des HERRN Mund lagen sie / vnd nach des HERRN Mund zogen sie / Das sie auff des HERRN Hut warten / nach des HERRN wort durch Mose.

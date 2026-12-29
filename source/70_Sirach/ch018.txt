@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 18
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 DEr da aber ewig lebet / alles was der macht / das ist volkomen.
+18:2 Der HERR ist allein Gerecht / Niemand kan seine Werck aussprechen / Wer kan sein grosse Wunder begreiffen?
+18:3 Wer kan seine grosse macht messen?
+18:4 Wer kan seine grosse barmhertzigkeit erzelen?
+18:5 Man kan sie weder wehren noch mehren / vnd kan seine grosse Wunder nicht begreiffen.
+18:6 ABer ein Mensch / wenn er gleich sein bestes gethan hat / so ists noch kaum angefangen / Vnd wenn er meinet / er habs volendet / So feilet es noch weit.
+18:7 Denn was ist der Mensch? Wo zu taug er? Was kan er fromen oder schaden thun?
+18:8 Wenn er lange lebet / so lebet er hundert jar. Gleich wie ein Tröpfflin wassers gegen das Meer / vnd wie ein Körnlin / gegen dem sand am Meer / So geringe sind seine jare gegen die Ewigkeit.
+18:9 DArumb hat Gott gedult mit jnen / vnd schüt seine Barmhertzigkeit aus vber sie.
+18:10 Er sihet vnd weis wol / wie sie alle des Todes sein müssen /
+18:11 Darumb erbarmet er sich deste reichlicher vber sie.
+18:12 Eins Menschen barmhertzigkeit / gehet allein vber seinen Nehesten / Aber Gottes barmhertzigkeit / gehet vber alle Welt.
+18:13 Er straffet vnd züchtiget / Er leret vnd pfleget / wie ein Hirte seiner herde.
+18:14 Er erbarmet sich aller / die sich ziehen lassen / vnd vleissig Gottes wort hören.
+18:15 MEin Kind / Wenn du jemand guts thust / So mache dich nicht vnnütz / Vnd wenn du etwas gibst / So betrübe jn nicht mit harten worten.
+18:16 Der Thaw kület die Hitze / Also ist ein gut wort besser denn die Gabe /
+18:17 Ja ein wort ist offt angenemer / denn ein grosse gabe / Vnd ein holdseliger Mensch gibt sie alle beide.
+18:18 Ein Narr aber rückts einem vnhöflich auff / Vnd ein vnfreundliche Gabe ist verdrieslich.
+18:19 LErne vor selbs / ehe du ander lerest.
+18:20 Hilff dir vor selber / ehe du andere artzneiest.
+18:21 Straffe dich vor selbs / ehe du andere vrteilst / So wirstu gnad finden / wenn andere gestrafft werden.
+18:22 SPare deine Busse nicht / bis du kranck werdest / Sondern bessere dich / weil du noch sündigen kanst. Verzeuch nicht from zu werden / vnd harre nicht mit besserung deines Lebens / bis in den Tod.
+18:23 VNd wiltu Gott dienen / so las dirs ernst sein / auff das du Gott nicht versuchest /
+18:24 Gedenck an den zorn / der am ende komen wird / vnd an die rache / wenn du dauon must.
+18:25 Denn wenn man sat ist / Sol man gleich wol dencken / das man wider hungern kan / Vnd wenn man reich ist / Sol man dencken / das man wider arm werden kan.
+18:26 Denn es kan vor abends wol anders werden / weder es am morgen war / Vnd solchs alles geschicht bald fur Gott.
+18:27 EJn weiser Mensch / ist in diesem allem sorgfeltig / vnd hütet sich fur sünden / weil er noch sündigen kan.
+18:28 Wer verstendig ist / der nimpt solche Weisheit an / Vnd wer sie kriegt / der lobet sie.
+18:29 Wer solche Lere gelernet hat / der kan sich weislich halten / vnd wol dauon reden zur besserung.
+18:30 FOlge nicht deinen bösen Lüsten / sondern brich deinen willen /
+18:31 Denn wo du deinen bösen lüsten folgest / So wirstu dich deinen Feinden selbs zum spot machen.
+18:32 SEy nicht ein Brasser / vnd gewehne dich nicht zum schlemmen /
+18:33 Auff das du nicht zum Bettler werdest / Vnd wenn du nimer Geld im Sekel hast / auff Wucher nemen müssest.

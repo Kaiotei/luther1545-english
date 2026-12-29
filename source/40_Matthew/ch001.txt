@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 1
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJs ist das Buch von der geburt Jhesu Christi / Der da ist ein son Dauids / des sons Abraham.
+NOTE: Abraham vnd Dauid werden fürnemlich angezogen / Darumb / Das den selbigen Christus sonderlich verheissen ist.
+XREF: Luc. 3.
+1:2 ABraham zeugete Jsaac. Isaac zeugete Jacob. Jacob zeugete Juda vnd seine Brüder.
+1:3 Juda zeugete Pharez vnd Saram / von der Thamar. Pharez zeugete Hezron. Hezron zeugete Ram.
+1:4 Ram zeugete Aminadab. Aminadab zeugete Nahasson. Nahasson zeugete Salma.
+1:5 Salma zeugete Boas / von der Rahab. Boas zeugete Obed / von der Ruth. Obed zeugete Jesse.
+1:6 Jesse zeugete den könig Dauid. Der könig Dauid zeugete Salomon / von dem weib des Vrie.
+XREF: Ruth. 4.
+1:7 Salomo zeugete Roboam. Roboam zeugete Abia. Abia zeugete Assa.
+NOTE: S. Mattheus lesst etliche Gelied aussen / vnd füret Christus geschlecht von Salomon nach dem Gesetz. Aber S. Lucas füret es nach der natur von Nathan Salomons bruder. Denn das Gesetz nennet auch die Kinder so von Brüdern aus nachgelassenem Weib geborn sind.
+1:8 Assa zeugete Josaphat. Josaphat zeugete Joram. Joram zeuget Osia.
+1:9 Osia zeugete Jotham. Jotham zeugete Achas. Achas zeugete Ezechia.
+1:10 Ezechia zeugete Manasse. Manasse zeugete Amon. Amon zeugete Josia.
+1:11 Josia zeugete Jechonia vnd seine Brüder / vmb die zeit des Babylonischen gefengnis.
+XREF: 2. Reg. 12; Deut. 25; 4. Reg. 25; 2. Par. 36.
+1:12 NAch der Babylonischen gefengnis / zeugete Jechonia Sealthiel. Sealthiel zeugete Zorobabel.
+1:13 Zorobabel zeugete Abiud. Abiud zeugete Eliachim. Eliachim zeugete Asor.
+1:14 Asor zeugete Zadoch. Zadoch zeugete Achin. Achin zeugete Eliud.
+1:15 Eliud zeugete Eleasar. Eleasar zeugete Mathan. Mathan zeugete Jacob.
+1:16 Jacob zeugete Joseph / den man Marie / Von welcher ist geborn Jhesus / der da heisst Christus.
+XREF: Esra. 2.
+1:17 ALle Gelied von Abraham bis auff Dauid sind vierzehen gelied. Von Dauid bis auff die Babylonischen gefengnis / sind vierzehen gelied. Von der Babylonischen gefengnis bis auff Christum sind vierzehen gelied.
+1:18 DJE geburt christi war aber also gethan. Als Maria seine Mutter dem Joseph vertrawet war / ehe er sie heim holet / erfand sichs / das sie schwanger war von dem heiligen Geist.
+1:19 Joseph aber jr Man war from / vnd wolt sie nicht rügen / Gedacht aber sie heimlich zu verlassen.
+NOTE: Das ist / Er wolt sie nicht zu schanden machen fur den Leuten / als er wol macht hatte nach dem Gesetze. Vnd rhümet also S. Mattheus Josephs frömkeit / Das er sich auch seines Rechten / vmb liebe willen / verzihen hat.
+1:20 Jn dem er aber also gedachte / sihe / da erschein jm ein Engel des HERRN im trawm / vnd sprach / Joseph du son Dauid / fürchte dich nicht / Mariam dein gemalh zu dir zu nemen / Denn das in jr geborn ist / das ist von dem heiligen Geist.
+1:21 Vnd sie wird einen Son geberen / Des namen soltu Jhesus heissen / Denn er wird sein Volck selig machen von jren Sünden.
+XREF: Luc. 2; Luc. 1.
+1:22 DAS ist aber alles geschehen / Auff das erfüllet würde / das der HERR durch den Propheten gesagt hat / der da spricht /
+1:23 Sihe / Eine Jungfraw wird schwanger sein / vnd einen Son gebern / vnd sie werden seinen Namen EmanuEl heissen / Das ist verdolmetschet / Gott mit vns.
+XREF: Jesa. 7.
+1:24 DA nu Joseph vom schlaff erwachte / thet er / wie jm des HERRN Engel befolhen hatte / vnd nam sein Gemalh zu sich /
+1:25 Vnd erkennet sie nicht / bis sie jren ersten Son gebar / Vnd hies seinen Namen Jhesus.
+NOTE: Sol nicht verstanden werden / Das Joseph Mariam hernach erkennet hab / Sondern es ist eine weise zureden in der Schrifft. Als Gen. 8 Der Rab sey nicht wider komen / bis die Erde trocknet / Wil die Schrifft nicht das der Rab ernach komen sey. Also auch hie / folget nicht / das Joseph Mariam her nach erkennet habe.
+XREF: Jesa. 7.

@@ -1,0 +1,97 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 10
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 JM hundert vnd sechzigsten jar / kam Alexander Antiochi des edlen son / vnd nam die Stad Ptolemais ein / vnd regiert da.
+10:2 Da aber Demetrius solchs vernam / bracht er ein gros Heer zusamen vnd zog wider Alexandrum / jn zu veriagen.
+10:3 Darumb schreib Demetrius an den Jonathan / vnd sagt jm zu / Er wolt Frieden mit jm halten / vnd wolt jm alles Gutes thun.
+10:4 Denn er dachte / Es ist besser / das ich jn zuuor an mich bringe / ehe denn er sich zu Alexandro schlahe / wider mich /
+10:5 darumb / Das ich seinen Bruder vmbbracht habe / da zu jm vnd seinem Volck viel leids gethan habe.
+10:6 VND Demetrius schreib an Jonathan vnd erleubet jm / Kriegsuolck an zunemen vnd zuhalten / vnd Kriegsrüstung zu machen / vnd das er sein Bundgenos sein solt / Vnd befalh / das man die Geisel auff der burg / dem Jonathe wider ledig geben solt.
+10:7 Darumb kam Jonathas gen Jerusalem / vnd lies diese Brieue fur allem volck vnd fur denen in der Burg lesen.
+10:8 DA sie nu höreten / das jm der König erleubte / Kriegsuolck anzunemen vnd Kriegsrüstung zu machen / vnd das jn der König fur ein Bundgenossen hielt / furchten sie sich seer fur jm /
+10:9 Vnd gaben jm die Geisel ledig / Vnd Jonathas gab sie jren Eltern wider.
+10:10 Also fieng Jonathas an zu Jerusalem zuwonen / vnd die Stad wider zubawen vnd zubessern /
+10:11 vnd lies die Mauren wider auffrichten / vnd den berg Sion wider befestigen / mit guten starcken mauren von eitel Werckstücken /
+10:12 Also ward Jerusalem widerumb fest gebawet.
+10:13 Vnd die Heiden in den flecken / die Bacchides hatte lassen fest machen / flohen dauon weg in jr Land /
+10:14 Allein Bethzura behielten sie innen / vnd dahin lieffen die Abtrünnigen / Denn daselbs hatten sie jren auffenthalt.
+10:15 DA nu Alexander vernam / das Demetrius bey Jonatha freundschafft suchte / vnd höret die löblichen Thaten / die Jonathas vnd sein Bruder gethan hatten / sprach er /
+10:16 Des redlichen Mans gleichen findet man nicht / darumb wollen wir jm schreiben / das er vnser Freund vnd Bundgenos werde /
+10:17 Vnd schreib jm also.
+10:18 DEr König Alexander / entbeut seinem Bruder Jonathe seinen Grus.
+10:19 Wir hören dich preisen fur einen trefflichen Man / vnd werd / das du vnser Freund seiest.
+10:20 Darumb setzen wir dich zum Hohenpriester vber dein Volck / vnd solt des Königs Freund heissen / Vnd schicken dir hiemit ein Purpur vnd gülden Krone. Darumb woltest dich trewlich zu vns halten vnd vnser Freund bleiben.
+10:21 ALso zog Jonathas an / das priesterliche Kleid / im hundert vnd sechzigsten jar jm siebenden monden / am Lauberfest / Vnd bracht ein Heer zusamen / vnd lies viel Kriegsrüstung machen.
+10:22 DA aber Demetrius solchs vernam / ward er seer betrübet /
+10:23 das Alexander die Jüden von jm abwendet zu sich / vnd dadurch stercker ward / vnd bedacht /
+10:24 Er wolt jnen auch freundlich schreiben / vnd ehre vnd gut verheissen / das sie jm hülffe zusagten /
+10:25 vnd schreib jnen also. DEr könig Demetrius / entbeut den Jüden seinen grus.
+10:26 Wir haben gern gehört / vnd ist vns eine grosse freude / das jr nicht von vns abfallet zu vnsern Feinden / sondern haltet mit allen trewen an vns.
+10:27 Darumb bitten wir / Jr wolt also forthin trewlich an mir halten / vnd euch nicht von mir wenden lassen.
+10:28 Diese ewer trewe wollen wir vergelten / vnd euch viel Bürden erlassen / vnd mehr Freiheit geben vnd gnaden thun.
+10:29 Vnd erlas jtzt allen Jüden den Schos / den Zins vom saltz / die Cronsteur / den dritten Scheffel vom getreid / die helfft die mir vom Obs gebürt.
+10:30 Von diesen Bürden sol nu forthin das land Juda / vnd die drey Vogteien / so dazu gehören / in landen Samaria vnd Galilea / gefreiet sein allezeit /
+10:31 Vnd Jerusalem sol heilig vnd frey sein von allen Bürden / Schos vnd Zehend.
+10:32 JCH wil auch die Burg zu Jerusalem widerumb reumen lassen / vnd dem Hohenpriester vbergeben / das er sie einneme / vnd Leute darauff lege / wen er wil / sie zu bewaren.
+10:33 Vnd alle gefangene Jüden in meinem Königreich / sollen ledig gelassen werden / vnd frey sein / vnd sollen sie vnd jr Vieh vom Schos gefreiet sein.
+10:34 AVch sollen sie Freiheit haben in alle meinem Königreich / jr Sabbath / Newmond vnd ander bestimpte Fest zuhalten /
+10:35 Vnd drey tag vor vnd nach dem Fest / von jederman vnuerhindert sein an jrem Gottesdienst.
+10:36 VND man sol dreissig tausent Man in Judea welen / den wil ich Sold geben / wie meinem andern Kriegsuolck / vnd sie sollen in die feste Stedte des königs verordnet werden.
+10:37 Vnd aus jnen sollen gewelet werden etliche / die der König in seinen höhesten Hendeln / als vertrawete Rete gebrauchen wird. Die Jüden sollen auch nicht frembde / sondern eigene Heubtleute haben / aus jnen gewelet / das sie jre Gesetz halten mögen / wie im lande Juda.
+10:38 VND die drey Vogteien im lande Samaria vnd Galilea / so zu Judea gehörn / sollen niemand vnterthen sein / denn allein dem Hohenpriester / Das man wisse / das er allein Herr darüber sey.
+10:39 Die stad Ptolemais vnd die Landschafft so dazu gehört / gebe ich dem Tempel zu Jerusalem / zum kosten der auff das Opffer gehet.
+10:40 JCH wil auch jerlich funffzehen tausent sekel Silbers von meinem eigen Einkomen verschaffen / zum gebew des Tempels /
+10:41 Vnd was ich von alters her / aus meinen Emptern schüldig gewest / zum Tempel zu geben / das sol jnen forthin gereicht werden.
+10:42 Vnd die fünff tausent sekel Silbers / welche meine Amptleute von des Tempels einkomen entwendet haben / sollen den Priestern widerumb jerlich folgen.
+10:43 ES sol der Tempel auch diese Freiheit haben / Wer in meinem gantzen Königreich eine straffe verwirckt hat / vnd fliehet in den Tempel / der sol da sicher sein / mit Leib vnd mit Gut.
+10:44 ZVm gebew vnd besserung des Tempels vnd der mauren vnd thürn zu Jerusalem /
+10:45 vnd sonst im Lande / wil der König den Kosten auch legen von seinem eigen Einkomen.
+10:46 DA man aber diesen Brieff Jonathe vnd dem Volck las / wolten sie jm nicht trawen / vnd namens nicht an / Denn sie wusten wol / welch vntrew vnd grausame Tyranney er zuuor gegen Jsrael geübt hatte.
+10:47 Vnd beschlossen / dem Alexandro hülffe zu thun / der zuuor freundschafft bey jnen gesucht hatte / vnd frieden zugesaget / Diesem theten sie hülffe sein lebenlang.
+10:48 DA nu Alexander vnd Demetrius wider einander zogen /
+10:49 vnd angrieffen / da flohe Demetrius Heer / Vnd Alexander eilet jm nach /
+10:50 vnd thaten eine grausame Schlacht vom morgen an bis an abend / Vnd Demetrius ward denselben tag erschlagen.
+10:51 DArnach sendet Alexander Boten zu Ptolemeo dem könige in Egypto / mit dieser werbung.
+10:52 Nach dem ich wider in mein Reich komen bin / vnd sitze auff dem königlichen Thron / vnd hab das Regiment wider an mich bracht / vnd hab Demetrium veriagt / vnd mein Erbland wider eröbert /
+10:53 Begere ich Freundschafft mit dir zu machen / vnd bitte dich / du wollest mir deine Tochter zur Ehe geben /
+10:54 So wil ich mich gegen dir als dein Eiden halten / vnd danckbar sein / vnd jr ein Königliche Leibzucht verordnen.
+10:55 Darauff antwortet Ptolemeus / vnd wündschet Alexandro glück / Das er wider in sein Vaterland komen war / vnd sein Königreich eröbert /
+10:56 vnd sagt jm zu / das zuthun / wie er begert hatte. Vnd begerte / er wolt zu jm gen Ptolemais komen / da wolten sie einander selbs ansprechen / vnd den Heyrat volziehen.
+10:57 JM hundert vnd zwey vnd sechzigsten jar / zog Ptolemeus mit seiner tochter Cleopatra aus Egypto / vnd kamen gen Ptolemais /
+10:58 Dahin kam auch der könig Alexander. Vnd Cleopatra ward dem Alexandro vermehlet / vnd die Hochzeit ward mit grossem königlichem Pracht gehalten.
+10:59 VNd der könig Alexander schreib Jonathe / vnd foddert jn zu sich.
+10:60 Da kam Jonathas mit grosser Herrligkeit gen Ptolemais zu beiden Königen / vnd schencket jnen vnd jren Freunden köstliche Gaben von gold vnd silber / vnd fand gnad bey jnen.
+10:61 VND etliche Abtrünnige aus Jsrael kamen dahin / den Jonathan zu verklagen / Aber der König wolt sie nicht hören.
+10:62 Sondern befalh / das Jonathas seine Kleider ablegen / vnd ein Purpur anziehen solt / Welches also geschach.
+10:63 6a setzet jn der König neben sich / vnd befalh seinen Fürsten / das sie mit jm in der Stad vmbher ziehen solten vnd ausruffen lassen / das jn niemand verklagen solt / oder sonst beleidigen.
+10:64 Da aber seine Verkleger sahen / das jn der König so hoch ehret / das er jn hatte ein Purpur heissen anziehen / vnd solchs von jm ausruffen lies / flohen sie alle dauon.
+10:65 Vnd der König that jm grosse Ehre / vnd lies jn schreiben vnter seine furnemeste Freunde / vnd machet jn zum Heubtman vnd zum nehesten Rat.
+10:66 Darnach zog Jonathas widerumb gen Jerusalem mit freuden / vnd in gutem frieden.
+10:67 JM hundert vnd fünff vnd sechzigsten jar / kam der könig Demetrius / des vorigen Demetrij son aus Creta / in sein Erbkönigreich.
+10:68 Da erschrack Alexander seer / vnd leget sich gen Antiochien.
+10:69 Aber Demetrius henget den Apollonium an sich / den Heubtman in Nidersyria / Der bracht jm ein Kriegsuolck zusamen / vnd lagert sich zu Jamnia. Vnd sendet zu Jonatha dem Hohenpriester / vnd lies jm sagen /
+10:70 Niemand thut vns widerstand denn du allein / vnd machest / das man mich verachtet. Du trotzest wol im Gebirg /
+10:71 Aber wiltu eine redliche That thun / so ziehe herunter in das Blachfeld / vnd las vns mit einander versuchen.
+10:72 Wenn du fragen wirst / wie starck wir sind / ich vnd die andern so mir zuziehen vnd helffen / So wird man dir sagen / Jr werdet nicht bleiben können fur diesen Leuten / von welchen ewre Veter zwey mal in ewrem eigen Lande geschlagen sind.
+10:73 Viel weniger kanstu im Blachfeld fur solchem grossen Volck zu Ross vnd zu Fuss bestehen / da keine Berge vnd Felsen sind / dahin man fliehen kündte.
+10:74 DA Jonathas solch rhümen höret / erzürnet er / vnd welet zehen tausent Man / vnd zog aus von Jerusalem / vnd sein bruder Simon kam zu jm / jm zu helffen / vnd lagerten sich fur Joppe.
+10:75 Aber die in der stad Joppe liessen jn nicht ein / Denn Apollonius hatte Volck darein gelegt / in die besetzung / Darumb stürmet sie Jonathas.
+10:76 Da erschracken die in der stad / vnd thaten die thor auff / Also eröbert Jonathas die stad Joppe.
+10:77 DA Apollonius dis vernam / leget er sich fur Joppe mit drey tausent Reisigen / vnd mit einem grossen Fussuolc / vnd stellet sich / als wolt er weg gen Asdod ziehen / Das er Jonathan eraus locket auff das Blachfeld / denn er hatte einen grossen reisigen Zeuge / des tröstet er sich.
+10:78 Jonathas eilet jm nach gen Asdod / vnd zog daher fursichtiglich in seiner Ordnung gerüst zur schlacht.
+10:79 Aber Apollonius hatte hindersich im Lager heimlich tausent Reisigen gelassen.
+10:80 Nu mercket Jonathas / das Leute hinder jm heimlich versteckt waren / Darumb / da sie an sein Volck kamen / hielt Jonathas in seiner Ordnung.
+10:81 Da schossen die Reisigen den gantzen tag / von morgen an bis auff den abend / auff das Volck bis jre pferde müde worden.
+10:82 DARnach nam Simon sein Heer vnd greiff die Feinde an. Da flohen die Reisigen / denn sie waren müde /
+10:83 vnd wurden zerstrewet hin vnd her im felde / vnd flohen gen Asdod / vnd eileten in den Tempel des Götzen Dagon / jr leben da zuretten.
+10:84 Aber Jonathas plündert die stad Asdod vnd die Flecken vmbher / vnd zündet sie an. Er verbrennet auch den Götzentempel mit allen so darein geflohen waren /
+10:85 Vnd die Summa der erschlagenen vnd verbrenneten zusamen war bey acht tausent Man.
+10:86 Darnach zog Jonathas mit dem Heer fur Ascalon / Da giengen jm die Bürger aus der Stad eraus entgegen / vnd ergaben sich vnd empfiengen jn mit grosser pracht.
+10:87 Also zog Jonathas wider gen Jerusalem mit seinem Heer vnd Raube.
+10:88 VND da Alexander solches höret / ehret er Jonathan noch höher /
+10:89 vnd sendet jm einen gülden Gürtel / wie man allein eins Königs gebornen Freunden gibt. Dazu schencket er jm Accaron das dazu gehört zum Eigenthum.

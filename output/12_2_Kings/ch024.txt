@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 24
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 In his time NebucadNezar, the king at Babel, moved up, and Joiakim became subject to him three years. And he turned and became rebellious against him.
+NOTE: Nebucad Nezar.
+24:2 And the LORD let war-servants come upon him out of Chaldea, out of Syria, out of Moab, and out of the children of Ammon, and let them come into Juda to destroy it, according to the word of the LORD that he had spoken through his servants the prophets.
+24:3 But it happened so to Juda according to the word of the LORD, that he put them away from his face for the sake of the sin of Manasse that he had done.
+24:4 Also, for the sake of the innocent blood that he shed, and filled Jerusalem with innocent blood, the LORD would not forgive.
+XREF: Sup. 21.
+24:5 What more is to be said of Joiakim, and all that he has done, see, that is written in the Chronicle of the kings of Juda.
+24:6 And Joiakim fell asleep with his fathers, and his son Joiachin became king in his place.
+24:7 And the king in Egypt moved no more out of his land; for the king at Babel had taken from him all that was the king in Egypt's, from the brook of Egypt to the water Phrath.
+24:8 Joiachin was eighteen years old when he became king, and reigned three months at Jerusalem. His mother was called Nehustha, a daughter of Elnathan of Jerusalem.
+NOTE: Joiachin king in Juda 3 months.
+24:9 And he did what displeased the LORD, as his father had done.
+24:10 At that time the servants of NebucadNezar the king at Babel moved up to Jerusalem and came to the city with bulwarks.
+24:11 And when NebucadNezar came to the city, and his servants, he besieged it.
+NOTE: Jerusalem besieged.
+24:12 But Joiachin the king of Juda went out to the king of Babel with his mother, with his servants, with his chiefs and chamberlains. And the king of Babel took him up in the eighth year of his reign,
+24:13 and took out from there all the treasures in the house of the LORD and in the house of the king, and smashed all the golden vessels that Salomo the king of Jsrael had made in the temple of the LORD, as the LORD had spoken.
+24:14 And he led away all Jerusalem, all the chiefs, all the mighty, ten thousand captives, and all the carpenters and all the smiths, and left nothing remaining but the lowly people of the land.
+24:15 And he led away Joiachin to Babel, the mother of the king, the wives of the king, and his chamberlains; besides, the mighty in the land he also led captive from Jerusalem to Babel.
+NOTE: Joiachin led captive to Babel, etc.
+24:16 And what were the best people, seven thousand, and the carpenters and smiths, a thousand, all strong war-men,
+24:17 and the king of Babel brought them to Babel. And the king of Babel made Mathanja his cousin king in his place, and changed his name to Zidekia.
+XREF: Jere. 32.
+24:18 Zidekia was twenty-one years old when he became king, and reigned eleven years at Jerusalem. His mother was called Hamital, a daughter of Jeremja of Libna.
+NOTE: Zidekia king in Juda 11 years.
+24:19 And he did what displeased the LORD, as Joiakim had done.
+24:20 For it happened so with Jerusalem and Juda out of the wrath of the LORD, until he cast them from his face. And Zidekia became rebellious against the king at Babel.
+XREF: Jere. 52.

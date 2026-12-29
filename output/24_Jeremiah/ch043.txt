@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 43
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+43:1 When Jeremia had finished speaking to all the people all the words of the LORD their God, as the LORD their God had commanded him all these words for them,
+43:2 Asarja the son of Hosaja, and Johanan the son of Kareah, and all the insolent men said to Jeremia, You lie; the LORD our God has not sent you to us, nor said, You shall not go into Egypt to dwell there.
+NOTE: Asaria. Johanan.
+43:3 But Baruch the son of Neria persuades you to this against us, so that we may be handed over to the Chaldeans, that they kill us and carry us away to Babel.
+43:4 So Johanan the son of Kareah and all the captains of the army, together with the whole people, did not obey the voice of the LORD, to remain in the land of Juda.
+43:5 But Johanan the son of Kareah and all the captains of the army took to themselves all the remnant of Juda, who had come back from all the peoples to which they had fled, to dwell in the land of Juda,
+43:6 namely, men, women and children, also the king's daughters, and all the souls that NebusarAdan the captain had left with Gedalja the son of Ahikam, the son of Saphan, also the prophet Jeremia and Baruch the son of Neria,
+43:7 and went into the land of Egypt, for they would not obey the voice of the LORD, and came to Thachpanhes.
+43:8 And the word of the LORD came to Jeremia at Thachpanhes, and said,
+43:9 Take great stones, and bury them in the brick kiln that is before the door of Pharao's house at Thachpanhes, so that the men of Juda look on,
+43:10 and say to them, Thus says the LORD Zebaoth, the God of Jsrael, Behold, I will send and have my servant NebucadNezar the king of Babel fetched, and will set his throne on top of these stones which I have buried, and he shall pitch his tent over them.
+43:11 And he shall come and strike the land of Egypt, and kill whom it strikes, carry away captive whom it strikes, strike with the sword whom it strikes.
+43:12 And I will set fire to the houses of the gods in Egypt, that he may burn them and carry them away; and he shall put on the land of Egypt as a shepherd puts on his garment, and go away from there in peace.
+43:13 He shall break the pillar images at BethSemes in the land of Egypt, and burn the idol churches in Egypt with fire.

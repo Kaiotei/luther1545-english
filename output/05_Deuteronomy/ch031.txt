@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 31
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 And Mose went and spoke these words with all Jsrael,
+31:2 and said to them: I am a hundred and twenty years old today; I can no longer go out and in. Besides, the LORD has said to me: You shall not go over this Jordan.
+31:3 The LORD your God will himself go before you; he will himself destroy these peoples before you, that you take them. Josua, he shall go over before you, as the LORD has spoken.
+31:4 And the LORD will do to them as he has done to Sihon and Og, the kings of the Amorites, and to their land, whom he has destroyed.
+31:5 Now when the LORD gives them before you, then you shall do to them according to all the commandment that I have commanded you.
+XREF: De. 32.; De. 34.; Num. 20.; Deut. 3.; Num. 21.
+31:6 Be of good courage and undaunted; do not fear, and do not let yourselves dread them; for the LORD your God will himself walk with you, and will not withdraw his hand nor forsake you.
+XREF: Deut. 7.
+31:7 And Mose called Josua and said to him before the eyes of all Jsrael: Be of good courage and undaunted; for you will bring this people into the land that the LORD has sworn to their fathers to give them, and you will divide it among them.
+31:8 But the LORD, who himself goes before you, will be with you, and will not withdraw his hand nor forsake you. Do not fear and do not be terrified.
+XREF: Deut. 3.; Num. 27.
+31:9 And Mose wrote this law and gave it to the priests, the children of Leui, who carried the ark of the covenant of the LORD, and to all the elders of Jsrael.
+31:10 And he commanded them and said: Every seven years, at the time of the release-year, at the feast of leaf-huts,
+31:11 when all Jsrael comes to appear before the LORD your God at the place that he will choose, you shall have this law proclaimed before all Jsrael, before their ears,
+31:12 namely before the assembly of the people, both men and women, children, and your stranger who is within your gate, so that they hear and learn, that they fear the LORD their God and keep it, that they do all the words of this law,
+31:13 and that their children who do not know it also hear and learn, that they fear the LORD your God all your life-days that you live in the land into which you go over the Jordan to take it.
+31:14 And the LORD said to Mose: See, your time has come near that you die. Call Josua, and step into the hut of the foundation, that I give him command. Mose went with Josua, and they stepped into the hut of the foundation.
+31:15 But the LORD appeared in the hut in a pillar of cloud, and that same pillar of cloud stood in the hut's door.
+31:16 And the LORD said to Mose: See, you will sleep with your fathers. And this people will rise up and whore after strange gods of the land into which they come, and will forsake me, and let go the covenant that I have made with it.
+31:17 Then my wrath will grow fierce over them at that same time, and I will forsake them and hide my face from them, so that they are consumed. And when much misfortune and anguish meets them, they will say: Has not all this evil befallen me because my God is not with me?
+31:18 But I will hide my face at that time because of all the evil that they have done, in that they have turned to other gods.
+31:19 So now write this song for yourselves, and teach it to the children of Jsrael, and lay it in their mouth, that the song be a witness for me among the children of Jsrael.
+31:20 For I will bring them into the land that I have sworn to their fathers, in which milk and honey flow. And when they eat and become full and fat, then they will turn to other gods and serve them, and blaspheme me, and let my covenant go.
+31:21 And when much misfortune and anguish befalls them, then this song shall answer them as a testimony; for it shall not be forgotten from the mouth of their seed. For I know their thoughts with which they are already going about now, before I bring them into the land that I have sworn.
+31:22 So Mose wrote this song at that same time and taught it to the children of Jsrael.
+31:23 And he commanded Josua the son of Nun and said: Be of good courage and undaunted; for you shall lead the children of Jsrael into the land that I have sworn to them, and I will be with you.
+31:24 Now when Mose had fully written out the words of this law in a book,
+31:25 he commanded the Levites who carried the ark of the Witness of the LORD, and said:
+31:26 Take the book of this law and lay it at the side of the ark of the covenant of the LORD your God, that it be a witness there against you.
+31:27 For I know your disobedience and stiff-neckedness. See, while I still live with you today, you have been disobedient against the LORD; how much more after my death!
+31:28 So now gather before me all the elders of your tribes and your officers, that I speak these words before their ears and take heaven and earth as witnesses against them.
+31:29 For I know that after my death you will act corruptly and step out of the way that I have commanded you; then misfortune will meet you afterward, because you have done evil before the eyes of the LORD, that you anger him through the work of your hands.
+31:30 So Mose spoke the words of this song fully out before the ears of the whole congregation of Jsrael.

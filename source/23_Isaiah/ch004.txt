@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 4
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 Das sieben Weiber werden zu der zeit einen Man ergreiffen / vnd sprechen / Wir wollen vns selbs neeren vnd kleiden / Las vns nur nach deinem namen heissen / Das vnser schmache von vns genomen werde.
+4:2 JN der zeit wird des HERRN Zweig lieb vnd werd sein / vnd die Frucht der Erden herrlich vnd schon / Bey denen die behalten werden in Jsrael.
+NOTE: Oder Gewechs.
+4:3 Vnd wer da wird vbrig sein zu Zion / vnd vberbleiben zu Jerusalem / der wird Heilig heissen / ein jglicher der geschrieben ist vnter die Lebendigen zu Jerusalem.
+4:4 Denn wird der HErr den vnflat der tochter Zion wasschen / vnd die Blutschulden Jerusalem vertreiben von jr / durch den Geist / der richten vnd ein Fewr anzünden wird.
+4:5 VND der HERR wird schaffen vber alle Wonunge des berges Zion / vnd wo sie versamlet ist / Wolcken vnd rauch des tages / vnd Fewerglantz der da brenne des nachts. Denn es wird ein Schirm sein vber alles was herrlich ist /
+NOTE: Das fur Gott herrlich ist / als die Gleubigen.
+4:6 Vnd wird eine Hütten sein zum schatten des tages fur die Hitze / vnd eine zuflucht vnd verbergung fur dem wetter vnd regen.

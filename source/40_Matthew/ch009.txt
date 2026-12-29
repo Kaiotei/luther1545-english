@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 9
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 DA trat er in das Schiff / vnd fuhr wider herüber / vnd kam in seine Stad.
+NOTE: Capernaum.
+9:2 Vnd sihe / da brachten sie zu jm einen Gichtbrüchigen / der lag auff einem Bette. Da nu Jhesus jren Glauben sahe / sprach er zu dem Gichtbrüchigen / Sey getrost / mein Son / Deine sünde sind dir vergeben.
+NOTE: Der kleine oder halbe Schlag / die Gicht.
+XREF: Marc. 2; Luc. 5.
+9:3 VNd sihe / etliche vnter den Schrifftgelerten sprachen bey sich selbs / Dieser lestert Gott.
+9:4 Da aber Jhesus jre gedancken sahe / sprach er / Warumb denckt jr so arges in ewren hertzen?
+9:5 Welchs ist leichter zu sagen? Dir sind deine sünde vergeben? Oder zu sagen / stehe auff / vnd wandele?
+9:6 Auff das jr aber wisset / Das des menschen Son macht habe auff Erden / die sünde zu vergeben / sprach er zu dem Gichtbrüchigen / Stehe auff / heb dein Bette auff / vnd gehe heim.
+9:7 Vnd er stund auff / vnd gieng heim.
+9:8 Da das Volck das sahe / verwundert es sich / vnd preisete Gott / der solche macht den Menschen gegeben hat.
+9:9 VND da Jhesus von dannen gieng / sahe er einen Menschen am Zol sitzen / der hies Mattheus / vnd sprach zu jm / Folge mir. Vnd er stund auff vnd folgete jm.
+9:10 Vnd es begab sich / da er zu tisch sass im Hause / Sihe / da kamen viel Zölner vnd Sünder / vnd sassen zu tische mit Jhesu vnd seinen Jüngern.
+9:11 Da das die Phariseer sahen / sprachen sie zu seinen Jüngern / Warumb isset ewer Meister mit den Zölner vnd Sündern?
+9:12 Da das Jhesus höret sprach er zu jnen / Die Starcken dürffen des Artztes nicht / Sondern die krancken.
+9:13 Gehet aber hin / vnd lernet / was das sey (Jch habe wolgefallen an Barmhertzigkeit / vnd nicht am Opffer) Jch bin komen die Sünder zur busse zu ruffen / vnd nicht die Fromen.
+NOTE: Das ist / Alle Menschen / Denn niemand ist From / Rom. 3 Phariseer halten sich fur from / sinds aber nicht. Vnd j. Tim. j. spricht Paulus / Christus sey in die welt komen die Sünder selig zu machen.
+XREF: Osee. 6.
+9:14 JN des kamen die Jünger Johannis zu jm / vnd sprachen / Warumb fasten wir vnd die Phariseer so viel / vnd deine Jünger fasten nicht?
+9:15 Jhesus sprach zu jnen / Wie können die Hochzeitleute leide tragen / so lange der Breutgam bey jnen ist? Es wird aber die zeit komen / das der Breutgam von jnen genomen wird / als denn werden sie fasten.
+NOTE: Es ist zweierley leiden / Eins aus eigener wal angenomen / Als der Münche regeln etc. Wie Baals Priester sich selbs stachen. 3. Reg. 18 Solchs leiden helt alle welt / vnd hielten die Phariseer / auch Johannis Jünger / fur gros / Aber Gott veracht es. Das ander leiden / von Gott on vnser wahl zugeschickt. Dis williglich leiden / ist recht vnd Gott gefellig. Darumb spricht Christus / seine Jüngere fasten nicht / dieweil der Breutigam noch bey jnen ist / Die weil jnen Gott noch nicht hat leiden zugeschickt / vnd Christus noch bey jnen war / vnd sie schützet / errichten sie jnen kein leiden / denn es ist nichts vor Gott. Sie musten aber fasten vnd leiden da Christus tod war. Damit verwirfft Christus der Heuchler leiden vnd fasten / aus eigener wal angenommen. Jtem wo sich Christus freundlich erzeigt als ein breutgam / da mus freude sein / wo er sich aber anders erzeiget / da mus trawren sein.
+9:16 Niemand flickt ein alt Kleid mit einem Lappen von newem Tuch / Denn der Lappe reisset doch wider vom Kleid / Vnd der riss wird erger.
+NOTE: Das ist / Man könne diese newe Lere nicht mit alten fleischlichen Hertzen begreiffen / Vnd wo man sie fleischlichen Leuten predige werde es nur erger. Wie man jtzt siehet / das so man geistliche Freiheit leret / masset sich das fleisch der Freiheit an / zu seinem mutwillen.
+9:17 Man fasset auch nicht Most in alte Schleuche / Anders die schleuche zureissen / vnd der most wird verschütt / vnd die schleuche komen vmb. Sondern man fasset Most in newe schleuche / so werden sie beide mit einander behalten.
+XREF: Marc. 2; Luc. 5.
+9:18 DA er solchs mit jnen redet / Sihe / da kam der Obersten einer / vnd fiel fur jn nider / vnd sprach / HErr / Meine Tochter ist jtzt gestorben / Aber kom vnd lege deine hand auff sie / so wird sie lebendig.
+9:19 Jhesus stund auff / vnd folget jm nach / vnd seine Jüger.
+XREF: Mar. 5; Luc. 8.
+9:20 VND sihe / ein Weib / das zwelff jar den Blutgang gehabt / trat von hinden zu jm / vnd rüret seines Kleides sawm an /
+9:21 Denn sie sprach bey jr selbs / Möcht ich nur sein Kleid anrüren / so würde ich gesund.
+9:22 Da wendet sich Jhesus vmb / vnd sahe sie / vnd sprach / Sey getrost meine Tochter / Dein glaube hat dir geholffen. Vnd das Weib ward gesund zu der selbigen stunde.
+9:23 VND als er in des Obersten haus kam / vnd sahe die Pfeiffer / vnd das getümele des Volcks /
+NOTE: Die man zu der Leichen brauchete / Wie man bey vns beleutet vnd besinget die Todten / Bedeut / das der Tod durch das Gesetze bezeuget vnd gefület wird.
+9:24 sprach er zu jnen / Weichet / Denn das Meidlin ist nicht tod / sondern es schlefft. Vnd sie verlachten jn.
+9:25 Als aber das Volck ausgetrieben war / gieng er hinein / vnd ergreiff sie bey der hand. Da stund das Meidlin auff.
+9:26 Vnd dis gerücht erschal in das selbige gantze Land.
+9:27 VND da Jhesus von dannen furbas gieng / folgeten jm zween Blinden nach die schrien vnd sprachen / Ah du son Dauid / erbarm dich vnser.
+9:28 Vnd da er heim kam / tratten die Blinden zu jm. Vnd Jhesus sprach zu jnen / Gleubt jr / das ich euch solchs thun kan? Da sprachen sie zu jm / HErr ja.
+9:29 Da rürete er jre augen an / vnd sprach / Euch geschehe nach ewerem Glauben.
+9:30 Vnd jre augen wurden geöffnet. Vnd Jhesus bedrawet sie / vnd sprach / Sehet zu / das es niemand erfare /
+9:31 Aber sie giengen aus / vnd machten jn rüchtbar im selbigen gantzen Lande.
+9:32 DA nu diese waren hinaus komen / Sihe / da brachten sie zu jm einen Menschen der war Stum vnd Besessen /
+9:33 Vnd da der Teufel war ausgetrieben / redet der stumme. Vnd das Volck verwundert sich / vnd sprach / Solches ist noch nie in Jsrael ersehen worden.
+9:34 Aber die Phariseer sprachen / Er treibt die Teufel aus durch der Teufel öbersten.
+9:35 VND Jhesus gieng vmbher in alle Stedte vnd Merckte / leret in jren Schulen / vnd prediget das Euangelium von dem Reich / Vnd heilete allerley Seuche vnd allerley Kranckheit im volcke.
+9:36 Vnd da er das Volck sahe / jamert jn desselbigen / Denn sie waren verschmacht vnd zurstrewet wie die Schafe / die keinen Hirten haben.
+9:37 Da sprach er zu seinen Jüngern / Die Erndte ist gros / Aber wenig sind der Erbeiter.
+9:38 Darumb bittet den HERRN der Erndte / Das er Erbeiter in seine erndte sende.
+XREF: Mar. 6; Luc. 13; Luc. 10.

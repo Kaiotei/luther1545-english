@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 2
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 And he said to me, You son of man, stand on your feet, and I will speak with you.
+2:2 And as he spoke so with me, I was revived again, and stood on my feet, and listened to him who spoke with me.
+2:3 And he said to me, You son of man, I send you to the children of Jsrael, to the apostate people who have become apostate from me; they together with their fathers have acted against me up to this very day.
+2:4 But the children to whom I send you have hard heads and hardened hearts. To them you shall say, Thus says the Lord LORD,
+2:5 whether they obey or let it be; it is indeed a disobedient house; nevertheless they shall know that a prophet is among them.
+2:6 And you, son of man, shall not be afraid of them, nor be afraid of their words. There are indeed obstinate and prickly thorns with you, and you dwell among the scorpions; but you shall not be afraid of their words, nor be dismayed at their face, though they are a disobedient house.
+2:7 But you shall speak my word to them, whether they obey or let it be; for it is a disobedient people.
+2:8 But you, son of man, hear what I say to you, and do not be disobedient as the disobedient house is. Open your mouth, and eat what I will give you.
+2:9 And I looked, and behold, there was a hand stretched out toward me, which held a folded letter.
+2:10 It spread it out before me, and it was written on the outside and the inside, and there stood written in it, Lament, ah, and woe.

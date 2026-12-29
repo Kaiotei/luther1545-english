@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 17
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 Better is a dry morsel with which one is content than a house full of slaughtered meat with quarreling.
+XREF: Sup. 15.; Sup. 16.
+17:2 A prudent servant will rule over undiligent heirs, and will divide the inheritance among the brothers.
+17:3 As the fire tests silver and the furnace gold, so the LORD tests the hearts.
+17:4 An evil man heeds evil mouths, and a false man gladly obeys harmful tongues.
+17:5 Whoever mocks the needy insults his Creator, and whoever rejoices at his misfortune will not remain unpunished.
+17:6 The crown of the old is children's children, and the honor of the children is their fathers.
+17:7 It does not suit a fool to speak of high things, much less a prince, that he lies readily.
+17:8 Whoever has gifts to give, it is to him like a precious stone; wherever he turns, he is held prudent.
+17:9 Whoever covers sin makes friendship, but whoever brings the matter up again makes princes disunited.
+NOTE: Repeat it, draw it up again, stir it up again, etc.
+XREF: Sup. 10.
+17:10 Scolding frightens an understanding man more than a hundred blows a fool.
+17:11 A bitter human strives to do harm, but a cruel angel will come over him.
+17:12 It is better to meet a bear robbed of her young than a fool in his folly.
+17:13 Whoever repays good with evil, evil will not depart from his house.
+17:14 Whoever begins a quarrel is like one who tears open the dam for the water; leave off quarreling before you are mixed up in it.
+17:15 Whoever declares the godless in the right and condemns the righteous, they are both an abomination to the LORD.
+XREF: Jesa. 5.
+17:16 What use is money in the hand of the fool to buy wisdom, since he is a fool anyway?
+17:17 A friend loves at all times, and a brother is found in distress.
+17:18 He is a fool who pledges with the hand and becomes surety for his neighbor.
+XREF: Sup. 6.; Sup. 11.
+17:19 Whoever loves strife loves sin, and whoever makes his door high strives after misfortune.
+17:20 A perverse heart finds nothing good, and whoever is of a perverse tongue will fall into misfortune.
+17:21 Whoever begets a fool has grief, and a fool's father has no joy.
+XREF: Sup. 15.
+17:22 A joyful heart makes life cheerful, but a troubled spirit dries up the bones.
+XREF: Sup. 15.; Jnfr. 22.
+17:23 The godless gladly takes gifts in secret, to bend the way of right.
+XREF: Exo. 23.
+17:24 An understanding man bears himself wisely; a fool throws his eyes here and there.
+17:25 A foolish son is his father's sorrow, and the grief of his mother who bore him.
+XREF: Sup. 15.; Jnfr. 19.
+17:26 It is not good that one oppresses the righteous, to strike the prince who governs rightly.
+17:27 A reasonable man measures his speech, and an understanding man is a precious soul.
+NOTE: Worthy, noble.
+XREF: Jacob. 1.
+17:28 A fool, if he kept silent, would also be reckoned wise, and understanding if he held his mouth.

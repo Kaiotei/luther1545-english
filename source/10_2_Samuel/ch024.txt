@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 24
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 VND der zorn des HERRN ergrimmet aber mal wider Jsrael / vnd reitzt Dauid vnter jnen / das er sprach / Gehe hin / zele Jsrael vnd Juda.
+NOTE: Dauid lesst das Volck zelen etc.
+24:2 Vnd der König sprach zu Joab seinem Feldheubtman / Gehe vmb her in allen stemmen Jsrael / von Dan an bis gen BerSeba / vnd zele das volck / Das ich wisse wie viel sein ist.
+24:3 Joab sprach zu dem König / Der HERR dein Gott thu zu diesem Volck / wie es jtzt ist / noch hundert mal so viel / das mein Herr der König seiner augen lust dran sehe / Aber was hat mein Herr könig zu dieser sachen lust?
+24:4 Aber des Königes wort gieng vor / wider Joab vnd die Heubtleute des Heeres. Also zoch Joab aus vnd die Heubtleute des Heers von dem Könige / das sie das volck Jsrael zeleten.
+24:5 Vnd giengen vber den Jordan / vnd lagerten sich zu Aroer zur rechten der Stad die im bach Gad ligt / vnd zu Jaeser.
+24:6 Vnd kamen gen Gilead / vnd ins Niderland Hadsi / vnd kamen gen DanJaan / vnd vmb Zidon her.
+24:7 Vnd kamen zu der festen stad Tyro / vnd allen Stedten der Heuiter vnd Cananiter / vnd kamen hin aus an den mittag Juda gen Berseba /
+24:8 Vnd zogen das gantze Land vmb / vnd kamen nach neun monden vnd zwenzig tagen gen Jerusalem.
+24:9 Vnd Joab gab dem Könige die Summa des volcks / das gezelet war / Vnd es war in Jsrael acht hundert mal tausent starcker Man / die das Schwert auszogen / Vnd in Juda fünff hundert mal tausent Man.
+NOTE: Summa des volcks Jsrael vnd Juda.
+24:10 VND das hertz schlug Dauid / nach dem das volck gezelet war / Vnd Dauid sprach zum HERRN / Jch habe schwerlich gesündigt / das ich das gethan habe / Vnd nu HERR / nim weg die missethat deines Knechts / Denn ich hab seer thörlich gethan.
+24:11 VND da Dauid des morgens auffstund / kam des HERRN wort zu Gad dem Propheten Dauids Seher / vnd sprach /
+24:12 Gehe hin vnd rede mit Dauid / So spricht der HERR / Dreierley bringe ich zu dir / Erwele dir der eins / das ich dir thue.
+24:13 GAD kam zu Dauid vnd sagts jm an / vnd sprach zu jm / Wiltu das sieben jar Thewrung in dein Land kome? Oder das du drey monden fur deinen Widersachern fliehen müssest / vnd sie dich verfolgen? Oder das drey tage Pestilentz in deinem Lande sey? So mercke nu vnd sihe / was ich wider sagen sol / dem / der mich gesand hat.
+24:14 Dauid sprach zu Gad / Es ist mir fast angst / Aber las vns in die Hand des HERRN fallen (denn seine Barmhertzigkeit ist gros) Jch wil nicht in der Menschenhand fallen.
+24:15 Also lies der HERR Pestilentz in Jsrael komen / von morgen an bis zur bestimpten zeit / das des Volcks starb / von Dan bis gen BerSeba / siebenzig tausent Man.
+NOTE: LXX tausent Man an der pestilentz gestorben etc.
+XREF: Eccl. 27.
+24:16 VND da der Engel seine hand ausstreckt vber Jerusalem / das er sie verderbet / Rewete es den HERRN vber dem vbel / vnd sprach zum Engel zu dem Verderber im volck / Es ist gnug / las nu deine hand ab / Der Engel aber des HERRN war bey der tennen Arafna des Jebusiters.
+24:17 Dauid aber da er den Engel sahe / der das Volck schlug / sprach er zum HERRN / Sihe / Jch hab gesündiget / ich hab die missethat gethan / Was haben diese Schaf gethan? Las deine Hand wider mich vnd meines Vaters hause sein.
+24:18 VND Gad kam zu Dauid zurselben zeit / vnd sprach zu jm / Gehe hin auff / vnd richte dem HERRN einen Altar auff in der tennen Arafna des Jebusiters.
+NOTE: Arafna.
+24:19 Also gieng Dauid hin auff / wie Gad gesagt vnd der HERR geboten hatte.
+24:20 Vnd da Arafna sich wandte / sahe er den König mit seinen Knechten zu jm gehen / vnd bettet an auff sein angesicht zur erden /
+24:21 vnd sprach / Warumb kompt mein Herr der König zu seinem knecht? Dauid sprach / Zu keuffen von dir die Tennen / vnd zu bawen dem HERRN einen Altar / das die Plage vom Volck auffhöre.
+24:22 ABer Arafna sprach zu Dauid / Mein Herr der König neme vnd opffere wie es jm gefelt / Sihe / da ist ein Rind zum Brandopffer vnd schleuffen vnd geschirr vom ochsen zu holtz /
+24:23 Alles gab Arafna der König / dem Könige / Vnd Arafna sprach zum König / Der HERR dein Gott las dich jm angenem sein.
+NOTE: Dieser Arafna wird der Jebusiter König gewest sein zu Jerusalem / vnd hernach zu Gott bekeret / from vnd selig worden / sich des Königreichs verziehen vmb Gottes willen.
+24:24 Aber der König sprach zu Arafna / Nicht also / sondern ich wil dirs abkeuffen vmb sein geld / Denn ich wil dem HERRN meinem Gott nicht Brandopffer thun das ich vmb sonst habe. Also kaufft Dauid die Tenne vnd das Rind vmb funffzig sekel Silbers /
+24:25 Vnd bawete daselbest dem HERRN einen Altar / vnd opfferte Brandopffer vnd Danckopffer. Vnd der HERR ward dem Land versünet / vnd die Plage höret auff von dem volck Jsrael. - Ende des Andern Buchs Samuel.

@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 138
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+138:1 Dauids. Jch dancke dir von gantzem hertzen / Fur den Göttern wil ich dir Lobe singen.
+NOTE: Fur den Engeln vnd Gottes kindern.
+138:2 Jch wil anbeten zu deinem heiligen Tempel / vnd deinem Namen dancken / vmb deine güte vnd trewe / Denn du hast deinen Namen vber alles herrlich gemacht durch dein Wort.
+138:3 Wenn ich dich anruffe / so erhöre mich / Vnd gib meiner Seele grosse krafft.
+138:4 ES dancken dir HERR alle Könige auff erden / Das sie hören das Wort deines mundes.
+138:5 Vnd singen auff den wegen des HERRN / Das die Ehre des HERRN gros sey.
+138:6 DEnn der HERR ist hoch / vnd sihet auff das Nidrige / Vnd kennet den Stoltzen von ferne.
+138:7 Wenn ich mitten in der angst wandele / so erquickestu mich / Vnd streckest deine Hand vber den zorn meiner Feinde / Vnd hilffest mir mit deiner Rechten.
+138:8 Der HERR wirds ein ende machen vmb meinen willen / HERR deine güte ist ewig / Das werck deiner Hende woltestu nicht lassen.

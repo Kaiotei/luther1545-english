@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 116
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+116:1 DAs ist mir lieb / Das der HERR meine stimme vnd mein flehen höret.
+116:2 Das er sein Ohre zu mir neiget / Darumb wil ich mein lebenlang jn anruffen.
+116:3 STricke des Todes hatten mich vmbfangen / Vnd angst der Hellen hatten mich troffen / Jch kam in jamer vnd not.
+116:4 Aber ich rieff an den Namen des HERRN / O HERR errette meine Seele.
+116:5 Der HERR ist gnedig vnd gerecht / Vnd vnser Gott ist barmhertzig.
+116:6 Der HERR behütet die Einfeltigen / Wenn ich vnterlige / so hilfft er mir.
+116:7 Sey nu wider zu frieden meine Seele / Denn der HERR thut dir guts.
+116:8 Denn du hast meine Seele aus dem Tode gerissen / Mein auge von den threnen / Meinen fus vom gleitten.
+116:9 Jch wil wandeln fur dem HERRN / Jm Lande der Lebendigen.
+116:10 JCh gleube / Darumb rede ich / Jch werde aber seer geplagt.
+XREF: 2. Cor. 4.
+116:11 Jch sprach in meinem zagen / Alle Menschen sind Lügener.
+NOTE: Das ist / Es ist auff keinen Menschen zu bawen / Er kan doch zu letzt nicht helffen / vnd mus feilen.
+XREF: Rom. 3.
+116:12 WJe sol ich dem HERRN vergelten / Alle seine Wolthat / die er mir thut?
+116:13 Jch wil den heilsamen Kelch nemen / Vnd des HERRN Namen predigen.
+116:14 Jch wil meine Gelübde dem HERRN bezalen / Fur all seinem Volck.
+116:15 DER Tod seiner Heiligen ist werd gehalten / fur dem HERRN.
+116:16 O HERR ich bin dein Knecht / Jch bin dein knecht / deiner magd Son / Du hast meine Bande zurissen.
+116:17 Dir wil ich Danck opffern / Vnd des HERRN Namen predigen.
+116:18 Jch wil meine Gelübde dem HERRN bezalen / Fur all seinem Volck.
+116:19 Jn den Höfen am Hause des HERRN / Jn dir Jerusalem / Halelu ia.

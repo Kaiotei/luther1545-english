@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 15
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 In the eighteenth year of King Jerobeam, the son of Nebat, Abiam became king in Juda,
+NOTE: Abiam king in Juda 3 years.
+15:2 and reigned three years at Jerusalem. His mother was called Maecha, a daughter of Abisalom.
+15:3 And he walked in all the sins of his father that he had done before him, and his heart was not upright with the LORD his God, like the heart of his father Dauid.
+15:4 For for Dauid's sake the LORD his God gave him a light at Jerusalem, that he raised up his son after him and upheld him at Jerusalem,
+15:5 because Dauid had done what pleased the LORD and had not departed from all that he commanded him all his life long, except in the affair with Vria the Hittite.
+15:6 But there was a war between Rehabeam and Jerobeam all his life long.
+15:7 But what more is to be said of Abiam, and all that he has done, see, that is written in the Chronicle of the kings of Juda. But there was war between Abiam and Jerobeam.
+15:8 And Abiam fell asleep with his fathers, and they buried him in the city of Dauid. And Assa his son became king in his place.
+15:9 In the twentieth year of King Jerobeam over Jsrael, Assa became king in Juda,
+NOTE: Assa king in Juda 41 years.
+15:10 and reigned forty-one years at Jerusalem. His mother was called Maecha, a daughter of Abisalom.
+15:11 And Assa did what pleased the LORD, like his father Dauid,
+15:12 and put the whoremongers out of the land, and put away all the idols that his fathers had made.
+15:13 Besides, he also deposed his mother Maecha from the office that she had made for Miplezeth in the grove; and Assa rooted out her Miplezeth and burned it at the brook Kidron.
+NOTE: Who Miplezeth was is uncertain. Some say it was the idol Priapus.
+15:14 But the high places they did not put away. Yet the heart of Assa was upright with the LORD all his life long.
+15:15 And the silver and gold and vessels that his father had sanctified, and what was sanctified for the house of the LORD, he brought in.
+15:16 And there was strife between Assa and Baesa the king of Jsrael their life long.
+XREF: 2. Par. 14.
+15:17 But Baesa the king of Jsrael moved up against Juda and built Rama, so that no one should move out and in on the side of Assa the king of Juda.
+15:18 Then Assa took all the silver and gold that was left in the treasury of the house of the LORD and in the treasury of the king's house, and gave it into the hands of his servants, and sent them to Benhadad the son of Tabrimon, the son of Hesion, the king in Syria, who dwelt at Damasco, and had him told:
+NOTE: Benhadad.
+15:19 There is a covenant between me and you, and between my father and your father. Therefore I send you a gift, silver and gold, that you let go the covenant that you have with Baesa the king of Jsrael, that he may move away from me.
+XREF: 2. Par. 16.
+15:20 Benhadad obeyed King Assa, and sent his captains against the cities of Jsrael, and struck Jion and Dan and Abel BethMaecha, the whole of Cineroth, in the whole land of Naphthali.
+15:21 When Baesa heard that, he left off building Rama and moved back to Thirza.
+15:22 But King Assa had it proclaimed in all Juda: Here no one shall remain unpunished. And they took away the stones and wood from Rama with which Baesa had built. And King Assa built with them Geba BenJamin and Mizpa.
+15:23 But what more is to be said of Assa, and all his might, and all that he has done, and the cities that he has built, see, that is written in the Chronicle of the kings of Juda; except that in his old age he was sick in his feet.
+15:24 And Assa fell asleep with his fathers, and was buried with his fathers in the city of Dauid his father. And Josaphat his son became king in his place.
+15:25 But Nadab the son of Jerobeam became king over Jsrael in the second year of Assa the king of Juda, and reigned over Jsrael two years.
+NOTE: Nadab king in Jsrael 2 years.
+15:26 And he did what displeased the LORD, and walked in the way of his father and in his sin, with which he had made Jsrael sin.
+15:27 But Baesa the son of Ahia, of the house of Jsaschar, made a covenant against him and struck him at Gibethon, which belonged to the Philistines. For Nadab and all Jsrael were besieging Gibethon.
+15:28 So Baesa killed him in the third year of Jerobeam and of Assa the king of Juda, and became king in his place.
+15:29 Now when he was king, he struck the whole house of Jerobeam, and left nothing over of Jerobeam that had breath, until he had wiped him out, according to the word of the LORD that he had spoken through his servant Ahia of Silo,
+NOTE: Jerobeam's house rooted out by Baesa.
+15:30 for the sake of the sin of Jerobeam that he did and with which he made Jsrael sin, with the provoking with which he angered the LORD the God of Jsrael.
+XREF: Sup. 14.
+15:31 But what more is to be said of Nadab, and all that he has done, see, that is written in the Chronicle of the kings of Jsrael.
+15:32 And there was war between Assa and Baesa the king of Jsrael their life long.
+15:33 In the third year of Assa the king of Juda, Baesa the son of Ahia became king over all Jsrael at Thirza, twenty-four years,
+NOTE: Baesa king in Jsrael 24 years.
+15:34 and did what displeased the LORD, and walked in the way of Jerobeam and in his sin, with which he had made Jsrael sin.

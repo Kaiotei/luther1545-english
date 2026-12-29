@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Revelation (Offenbarung) 8
+# German short name: Offb
+# Folder: 66_Revelation
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 VND da es das siebend Siegel auffthet / ward eine stille in dem Himel / bey einer halben stund.
+NOTE: Da komen die sieben Ketzer nach einander / Vnd gehet aber furher / trost des Gebets etc.
+8:2 Vnd ich sahe sieben Engel / die da tratten fur Gott / vnd jnen wurden sieben Posaunen gegeben.
+8:3 Vnd ein ander Engel kam vnd trat bey den Altar / vnd hatte ein gülden Reuchfas / vnd jm ward viel Reuchwergs gegeben / das er gebe zum gebet aller Heiligen / auff den gülden Altar fur dem stuel.
+8:4 Vnd der rauch des Reuchwergs vom gebet der Heiligen gieng auff von der hand des Engels fur Gott.
+8:5 Vnd der Engel nam das Reuchfas / vnd füllet es mit fewer vom Altar / vnd schüttets auff die erden. Vnd da geschahen stimmen / vnd donner vnd blitzen vnd erdbebung.
+8:6 Vnd die sieben engel mit den sieben posaunen hattet sich gerüstet zu posaunen.
+8:7 Vnd der erste Engel posaunete / vnd es ward ein Hagel vnd fewer mit blut gemenget / vnd fiel auff die Erden / vnd das dritte teil der Bewme verbrandte / vnd alles grüne Gras verbrandte.
+NOTE: H. Tatianus.
+NOTE: Das ist Tatianus vnd die Encrarite / welche die Ehe verboten vnd werckheiligen waren / wie hernach mals die Pelagianer.
+8:8 Vnd der ander engel posaunete / vnd es fuhr wie ein grosser Berg mit fewer brennend ins Meer.
+NOTE: das ist Martion / Manicheus mit seinen Cataphrygen.
+8:9 Vnd das dritte teil des Meers ward Blut / vnd das dritte teil der lebendigen Creaturen im meer storben / vnd das dritte teil der Schiff wurden verderbet.
+8:10 Vnd der dritte engel posaunete / vnd es fiel ein grosser Stern vom Himel der brandte wie eine Fackel / vnd fiel auff das dritte teil der Wasser ströme / vnd vber die Wasserbrünne /
+NOTE: K. Origenes.
+NOTE: das ist Origenes.
+8:11 vnd der name des Sterns heisst Wermut. Vnd das dritte teil ward wermut / vnd viel Menschen storben von den Wassern / das sie waren so bitter worden.
+8:12 Vnd der vierde engel posaunete / vnd es ward geschlagen das dritte teil der Sonnen / vnd das dritte teil des Monden / vnd das dritte teil der Sternen / das jr dritte teil verfinstert ward / vnd der tag das dritte teil nicht schein / vnd die nacht desselbigen gleichen.
+NOTE: nouatus. Das ist Nouatus vnd die Cathari / Die die Busse leugnen / vnd sonderliche Heiligen sind fur andern.
+8:13 Vnd ich sahe / vnd höret einen Engel fliegen mitten durch den Himel / vnd sagen mit grosser stimme / Weh / weh / weh / denen die auff Erden wonen / fur den andern stimmen der Posaunen der dreier Engel / die noch posaunen sollen.

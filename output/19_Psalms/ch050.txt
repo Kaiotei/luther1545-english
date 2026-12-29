@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 50
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+50:1 A Psalm of Assaph. God the LORD, the mighty one, speaks and calls the world, from the rising of the sun to its going down.
+50:2 Out of Zion breaks forth the beautiful radiance of God.
+50:3 Our God comes and does not keep silent; devouring fire goes before him, and around him a great storm.
+50:4 He calls heaven and earth, that he may judge his people.
+NOTE: Rule, help, rescue from the devil, humans, death, sins, etc.
+50:5 Gather to me my saints, who regard the covenant more than offering.
+50:6 And the heavens will proclaim his righteousness, for God is judge. Sela.
+50:7 Hear, my people, let me speak; Jsrael, let me testify among you: I, God, am your God.
+50:8 I do not rebuke you because of your offering; your burnt offerings are anyway always before me.
+50:9 I will not take bulls from your house, nor goats from your stalls.
+50:10 For all the animals in the forest are mine, and the cattle on the mountains where they go by the thousand.
+50:11 I know all the birds on the mountains, and every kind of animal in the field is before me.
+50:12 If I were hungry, I would not tell you of it; for the earth is mine and all that is in it.
+50:13 Do you think that I would eat oxen's flesh or drink goats' blood?
+50:14 Offer thanks to God, and pay your vows to the Most High.
+NOTE: That you vowed to him that he should be your God, in the first commandment.
+50:15 And call on me in distress; then I will rescue you, and you shall praise me.
+50:16 But to the godless God says: Why do you proclaim my statutes and take my covenant in your mouth,
+50:17 when you hate discipline and throw my words behind you?
+50:18 When you see a thief, you run with him, and have fellowship with the adulterers.
+50:19 You let your mouth speak evil, and your tongue practices falsehood.
+50:20 You sit and speak against your brother; your mother's son you slander.
+50:21 You do this, and I keep silent; then you think I will be just like you. But I will rebuke you and set it before your eyes.
+50:22 Mark this, you who forget God, lest I once tear away and there be no rescuer anymore.
+50:23 Whoever offers thanks praises me; and there is the way, that I show him the salvation of God.

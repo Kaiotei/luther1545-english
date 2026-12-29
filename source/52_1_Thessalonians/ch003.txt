@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 1 Thessalonians (1 Thessalonicher) 3
+# German short name: 1Thes
+# Folder: 52_1_Thessalonians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 DArumb haben wirs nicht weiter wollen / vertragen / vnd haben vns lassen wolgefallen / das wir zu Athene alleine gelassen würden /
+3:2 Vnd haben Timotheum gesand / vnsern bruder vnd diener Gottes / vnd vnsern gehülffen im Euangelio Christi / euch zu stercken vnd zu ermanen in ewrem glauben /
+NOTE: Timotheus.
+3:3 Das nicht jemand weich würde in diesen trübsaln. Denn jr wisset / das wir da zu gesetzt sind /
+NOTE: Das ist / Es wil nicht anders sein.
+3:4 Vnd da wir bey euch waren / sagten wirs euch zuuor / Wir würden trübsaln haben müssen / wie denn auch geschehen ist / vnd jr wisset.
+3:5 Darumb ichs auch nicht lenger vertragen / hab ich ausgesand / das ich erfüre ewren glauben / Auff das nicht euch vieleicht versucht hette der Versucher / vnd vnser erbeit vergeblich würde.
+XREF: Act. 17.
+3:6 NV aber / so Timotheus zu vns von euch komen ist / vnd vns verkündiget hat ewren glauben vnd liebe / vnd das jr vnser gedencket allezeit zum besten / vnd verlanget nach vns zu sehen / wie denn auch vns nach euch.
+3:7 Da sind wir / lieben Brüder / getröstet worden an euch / in allem vnsern trübsal vnd not / durch ewren glauben.
+3:8 Denn nu sind wir lebendig / dieweil jr stehet in dem HErrn.
+3:9 Denn was fur einen Danck können wir Gott vergelten vmb euch / fur alle diese freude / die wir haben von euch fur vnserm Gott?
+3:10 Wir bitten tag vnd nacht fast seer / das wir sehen mügen ewer angesichte / vnd erstatten / so etwas mangelt an ewrem glauben.
+3:11 ER aber / Gott vnser Vater / vnd vnser HErr Jhesus Christus / schicke vnsern weg zu euch.
+3:12 Euch aber vermehre der HErr vnd lasse die liebe völlig werden vnternander / vnd gegen jederman (wie denn auch wir sind gegen euch)
+3:13 das ewre hertzen gesterckt vnd vnstrefflich seien / in der heiligkeit fur Gott vnd vnsern Vater / auff die zukunfft vnsers HErrn Jhesu Christi sampt allen seinen Heiligen.

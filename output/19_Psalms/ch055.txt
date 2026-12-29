@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 55
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+55:1 An instruction of Dauid, to sing before on stringed instruments.
+55:2 God, hear my prayer, and do not hide yourself from my pleading;
+55:3 attend to me and hear me, how I so pitifully despair and howl,
+55:4 that the enemy so cries and the godless presses; for they want to play a trick on me, and are fiercely hostile to me.
+55:5 My heart is in anguish in my body, and the fear of death has fallen upon me.
+55:6 Fear and trembling have come upon me, and horror has overwhelmed me.
+55:7 I said: O that I had wings like doves, that I might fly and remain somewhere.
+55:8 See, then I would take myself far away and remain in the wilderness. Sela.
+55:9 I would hurry to escape from the storm-wind and weather.
+55:10 Make their tongues at odds, LORD, and let them go under; for I see outrage and strife in the city.
+55:11 Such things go around and around in her walls day and night; there is toil and labor within.
+NOTE: That is, nothing but wickedness, with which they burden themselves and others.
+55:12 Doing harm reigns within; lying and deceiving do not leave her streets.
+55:13 If my enemy reviled me, I would bear it; and if my hater defied me, I would hide myself from him.
+55:14 But you are my companion, my caretaker, and my kinsman,
+55:15 we who were friendly with one another among ourselves; we walked together in the house of God.
+55:16 Let death overtake them, and let them go down alive into hell; for there is nothing but wickedness among their crowd.
+55:17 But I will call to God, and the LORD will help me.
+55:18 Evening, morning, and midday I will lament and howl; then he will hear my voice.
+55:19 He redeems my soul from those who would get at me, and gives it rest; for there are many of them against me.
+55:20 God will hear and humble them, he who remains always. Sela. For they do not change, and do not fear God.
+55:21 For they lay their hands on his peaceable ones, and profane his covenant.
+55:22 Their mouth is smoother than butter, and yet they have war in mind; their words are gentler than oil, and yet are bare swords.
+55:23 Cast your burden on the LORD; he will provide for you, and will not leave the righteous in unrest forever.
+NOTE: See Matth. 6.; Luce. 12.; 1. Pet. 5.
+55:24 But God, you will push them down into the deep pit; the bloodthirsty and false will not bring their life to half; but I hope in you.
+NOTE: What they have in mind still to do in their life.

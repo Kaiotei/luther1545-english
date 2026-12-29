@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 2
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 I said in my heart: Well then, I will live well and have good days. But see, that too was vain.
+2:2 I said to laughter: You are mad; and to joy: What are you doing?
+2:3 Then I thought in my heart to draw my body away from wine, and to draw my heart to wisdom, that I might lay hold of what is folly, until I learned what would be good for humans, which they should do as long as they live under heaven.
+2:4 I did great things: I built houses, planted vineyards.
+2:5 I made myself gardens and pleasure-gardens, and planted all kinds of fruitful trees in them.
+2:6 I made myself ponds, to water from them the forest of green trees.
+2:7 I had servants and maids and household. I had greater possessions of cattle and sheep than all who had been before me at Jerusalem.
+2:8 I also gathered silver and gold for myself, and a treasure from kings and lands. I got myself humans singers and women singers, and the pleasure of humans, all kinds of stringed music.
+NOTE: With singing and leaping, dancing and hopping.
+2:9 And I increased above all who had been before me at Jerusalem; my wisdom also remained with me.
+2:10 And all that my eyes wished for, I let them have, and kept no joy from my heart, so that it was joyful from all my labor; and that I held to be my portion from all my labor.
+2:11 But when I looked at all my works that my hand had done, and the trouble I had had, see, it was all vain and misery, and nothing more under the sun.
+2:12 Then I turned to look at wisdom, and prudence and folly. For who knows what kind of human he will become, after the king whom they have already made ready?
+NOTE: They loathe the present one and seek the future one, and yet do not know how he will turn out.
+2:13 Then I saw that wisdom surpassed folly, as the light surpasses darkness;
+2:14 that the wise man has his eyes in his head, but the fools walk in darkness; and yet I noticed that it goes with the one as with the other.
+2:15 Then I thought in my heart: Since it goes with the fool as with me, why then have I strived after wisdom? Then I thought in my heart that this too is vain.
+2:16 For the wise man is not remembered forever, any more than the fool, and the days to come forget everything; and as the wise man dies, so does the fool.
+2:17 Therefore I was weary of living; for what happens under the sun displeased me, that it is so altogether vain and trouble.
+2:18 And I was weary of all my labor that I had under the sun, that I must leave it to a human who was to be after me.
+2:19 For who knows whether he will be wise or mad? And yet he shall rule over all my labor that I have done wisely under the sun. That too is vain.
+2:20 Therefore I turned, so that my heart left off from all the labor that I did under the sun.
+2:21 For a human who has done his labor with wisdom, reason, and skill must leave it as an inheritance to another who has not labored at it. That too is vain and a great misfortune.
+2:22 For what does a human get from all his labor and the trouble of his heart that he has under the sun,
+2:23 since all his days are pains with grief and sorrow, so that even at night his heart does not rest? That too is vain.
+2:24 Is it not better now for a man to eat and drink, and for his soul to be of good cheer in his labor? But I also saw that this comes from God's hand.
+2:25 For who has eaten more joyfully and delighted himself more than I?
+2:26 For to the man who pleases him he gives wisdom, reason, and joy; but to the sinner he gives misfortune, that he gathers and heaps up, and yet it is given to him who pleases God. Therefore that too is vain misery.

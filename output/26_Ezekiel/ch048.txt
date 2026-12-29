@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 48
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+48:1 These are the names of the tribes: from the north, from Hethlon toward Hemath, and HazarEnon, and from Damascus toward Hemath, that shall Dan have for his portion, from the east to the west.
+48:2 Beside Dan, Asser shall have his portion, from the east to the west.
+48:3 Beside Asser, Naphthali shall have his portion, from the east to the west.
+48:4 Beside Naphthali, Manasse shall have his portion, from the east to the west.
+48:5 Beside Manasse, Ephraim shall have his portion, from the east to the west.
+48:6 Beside Ephraim, Ruben shall have his portion, from the east to the west.
+48:7 Beside Ruben, Juda shall have his portion, from the east to the west.
+48:8 But beside Juda you shall set apart a portion, from the east to the west, which is five and twenty thousand rods wide and long, a piece of the portions that reach from the east to the west; in it the sanctuary shall stand.
+48:9 And of this you shall set apart a portion to the LORD, five and twenty thousand rods long and ten thousand rods wide.
+48:10 And that same holy portion shall be the priests', namely five and twenty thousand rods long toward the north and toward the south, and ten thousand wide toward the east and toward the west. And the sanctuary of the LORD shall stand in the midst of it.
+48:11 That shall be hallowed to the priests, the children of Zadok, who have kept my customs, and have not fallen away with the children of Jsrael, as the Leuites have fallen away.
+48:12 And so this set-apart portion of the land shall be their own, in which the Most Holy is, beside the border of the Leuites.
+48:13 But the Leuites shall also have beside the border of the priests five and twenty thousand rods in length and ten thousand in breadth; for all the length shall have five and twenty thousand, and the breadth ten thousand rods.
+48:14 And they shall sell nothing of it nor exchange it, so that the firstfruits of the land do not go away; for it is hallowed to the LORD.
+48:15 But the remaining five thousand rods in breadth, along the five and twenty thousand rods in length, that shall be unholy, for the city, for dwelling in and for suburbs; and the city shall stand in the midst of it.
+48:16 And this shall be its measure: four thousand and five hundred rods toward the north and toward the south; likewise toward the east and toward the west also four thousand and five hundred.
+48:17 But the suburb shall have two hundred and fifty rods toward the north and toward the south; likewise also toward the east and toward the west two hundred and fifty rods.
+48:18 But the rest of its length, beside the set-apart and hallowed portion, namely ten thousand rods toward the east and toward the west, that belongs to the maintenance of those who work in the city.
+48:19 And the workers shall work for the city from all the tribes of Jsrael.
+48:20 So that the whole setting apart of the five and twenty thousand rods in a square shall be a hallowed setting apart, as the city's own.
+48:21 But what still remains on both sides, beside the set-apart holy portion and beside the city's portion, namely five and twenty thousand rods toward the east and toward the west, that shall all be the prince's. But the set-apart portion and the house of the sanctuary shall be in the midst.
+48:22 But what lies between, between the portion of the Leuites and the portion of the city, and between the border of Juda and the border of BenJamin, that shall be the prince's.
+48:23 After that the other tribes shall be: BenJamin shall have his portion, from the east to the west.
+48:24 But beside the border of BenJamin, Simeon shall have his portion, from the east to the west.
+48:25 Beside the border of Simeon, Jsaschar shall have his portion, from the east to the west.
+48:26 Beside the border of Jsaschar, Sebulon shall have his portion, from the east to the west.
+48:27 Beside the border of Sebulon, Gad shall have his portion, from the east to the west.
+48:28 But beside Gad is the border toward the south, from Thamar as far as the water of strife at Cades, and toward the water at the great sea.
+48:29 So shall the land be divided as an inheritance among the tribes of Jsrael; and that shall be their inheritance, says the Lord LORD.
+48:30 And so wide shall the city be, four thousand and five hundred rods toward the north.
+48:31 And the gates of the city shall be named after the names of the tribes of Jsrael: three gates toward the north, the first gate Ruben's, the second Juda, the third Leui.
+48:32 So also toward the east, four thousand and five hundred rods, and also three gates, namely the first gate Joseph, the second BenJamin, the third Dan.
+48:33 Toward the south also so, four thousand and five hundred rods, and also three gates: the first gate Simeon, the second Jsaschar, the third Sebulon.
+48:34 So also toward the west, four thousand and five hundred rods, and three gates: one gate Gad, the second Asser, the third Naphthali.
+48:35 So it shall have round about eighteen thousand rods. And then the city shall be named, Here is the LORD. - End of the prophet Hesekiel.

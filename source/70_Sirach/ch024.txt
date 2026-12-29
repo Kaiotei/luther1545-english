@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 24
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 DJe Weisheit preiset sich / vnd vnter dem Volck rhümet sie sich.
+24:2 Sie prediget in der gemeine Gottes /
+24:3 vnd lobet sich in seinem Reich /
+24:4 vnd spricht also / Jch bin Gottes wort /
+24:5 vnd schwebe vber der gantzen Erden / wie die wolcken.
+24:6 Mein Gezelt ist in der höhe / vnd mein Stuel in den wolcken.
+24:7 Jch allein bin allenthalben / so weit der Himel ist /
+24:8 vnd so tieff der Abgrund ist.
+24:9 Allenthalben im Meer / allenthalben auff Erden /
+24:10 vnter allen Leuten / vnter allen Heiden /
+24:11 Bey diesen allen / habe ich Wonung gesucht / das ich etwo stat fünde.
+24:12 Da gebot mir der Schepffer aller dinge / vnd der mich geschaffen hat / bestellet mir eine Wonunge /
+24:13 vnd sprach / Jn Jacob soltu wonen / vnd Jsrael sol dein Erbe sein.
+24:14 VOr der Welt von anfang bin ich geschaffen / vnd werde ewiglich bleiben /
+24:15 Vnd hab fur jm in der Hütten gedienet / vnd darnach zu Zion eine gewisse stet krieget / Vnd er hat mich in die heilige Stad gesetzt / das ich zu Jerusalem regieren solte.
+24:16 Jch hab eingewurtzelt / bey einem geehreten Volck / das Gottes erbteil ist /
+24:17 Jch bin hoch gewachsen / wie ein Cedern auff dem Libano / vnd wie ein Cypressen auff dem gebirge Hermon.
+24:18 Jch bin auffgewachsen / wie ein Palmbaum am wasser / vnd wie die Rosenstöcke / so man zu Hiericho erzeucht /
+24:19 wie ein schöner Olebaum auft freiem felde. Jch bin auffgewachsen / wie Ahörnen /
+24:20 Jch gab einen lieblichen Geruch von mir / wie Cynnamet vnd köstliche Würtze / vnd wie die besten Myrrhen /
+NOTE: Die besten Myrrhen ist der erste safft / der von jm selber aus dem Myrrhenbaum fleusst / vnd heisst / Stacte / tropffen. Die ander heisst schlecht Myrrhen / die aus dem schnit vom baum fleusst.
+24:21 wie Galban vnd Onych vnd Myrrhen vnd wie der Weyrauch in dem Tempel.
+24:22 JCh breitet meine zweige aus / wie eine Eiche / vnd meine Zweige waren schöne vnd lustig.
+24:23 Jch gab einen lieblichen Geruch von mir / wie der Weinstock /
+24:24 vnd meine Blühet bracht ehrlich vnd reiche Frucht.
+24:25 Komet her zu mir / alle die mein begert /
+24:26 vnd settiget euch von meinen Früchten.
+24:27 Meine predigt ist süsser denn Honig / vnd meine gabe süsser denn Honigseim.
+24:28 Wer von mir isset / den hungert jmer nach mir /
+24:29 Vnd wer von mir trincket / den dürstet jmer nach mir.
+24:30 Wer mir gehorchet / der wird nicht zuschanden /
+24:31 vnd wer mir folget / der wird vnschüldig bleiben.
+24:32 DJs alles ist eben das Buch des bunds / mit dem höhesten Gotte gemacht /
+24:33 nemlich das Gesetze / welchs Moses dem hause Jacob zum Schatz befolhen hat.
+24:34 Daraus die Weisheit geflossen ist / wie das wasser Phison / wenn es gros ist /
+24:35 vnd wie das wasser Tygris / wenn es vbergehet im Lentzen.
+24:36 Daraus der verstand geflossen ist / wie der Euphrates / wenn er gros ist / vnd wie der Jordan in der Erndte.
+24:37 Aus dem selben ist erfür brochen die Zucht / wie das Liecht / vnd wie das wasser Nilus im Herbst.
+24:38 Er ist nie gewest / der es ausgelernet hette / vnd wird nimermehr werden / der es ausgründen möchte /
+24:39 Denn sein sinn ist reicher weder kein Meer / vnd sein wort tieffer denn kein Abgrund.
+24:40 ES fliessen von mir viel Bechlin in die Garten / wie man das wasser hinein leitet /
+24:41 Da wessere ich meine Garten /
+24:42 vnd trencke meine wise /
+24:43 Da werden meine Bechlin zu grossen strömen /
+24:44 vnd meine ströme werden grosse See.
+24:45 Denn meine Lere leuchtet so weit / als der liechte Morgen / vnd scheinet ferne /
+24:46 Auch schüttet meine Lere weissagung aus / die ewig bleiben mus.
+24:47 Da sehet jr / das ich nicht allein fur mich arbeite / sondern fur alle / die der Weisheit begeren.

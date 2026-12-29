@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 31
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 VND Mose gieng hin / vnd redet diese wort mit dem gantzen Jsrael /
+31:2 vnd sprach zu jnen / Jch bin heute hundert vnd zwenzig jar alt / Jch kan nicht mehr aus vnd eingehen / Dazu hat der HERR zu mir gesagt / Du solt nicht vber diesen Jordan gehen.
+31:3 Der HERR dein Gott wird selber fur dir her gehen / Er wird selber diese Völcker fur dir her vertilgen / das du sie einnemest / Josua der sol fur dir hin vber gehen / wie der HERR geredt hat.
+31:4 Vnd der HERR wird jnen thun / wie er gethan hat Sihon / vnd Og den königen der Amoriter vnd jrem Lande / welche er vertolget hat /
+31:5 Wenn sie nu der HERR fur euch geben wird / So solt jr jnen thun nach allem Gebot / das ich euch geboten habe.
+XREF: De. 32.; De. 34.; Num. 20.; Deut. 3.; Num. 21.
+31:6 SEid getrost vnd vnuerzagt / fürchtet euch nicht / vnd last euch nicht fur jnen grawen / Denn der HERR dein Gott wird selber mit dir wandeln / vnd wird die Hand nicht abthun noch dich verlassen.
+XREF: Deut. 7.
+31:7 VND Mose rieff Josua / vnd sprach zu jm / fur den augen des gantzen Jsrael / Sey getrost vnd vnuerzagt / Denn du wirst dis Volck ins Land bringen / das der HERR jren Vetern geschworen hat jnen zu geben / vnd du wirst es vnter sie austeilen.
+31:8 Der HERR aber / der selber fur euch her gehet / der wird mit dir sein / vnd wird die hand nicht abthun noch dich verlassen / Fürchte dich nicht vnd erschrick nicht.
+XREF: Deut. 3.; Num. 27.
+31:9 VND Mose schreib dis Gesetz / vnd gabs den Priestern / den kindern Leui / die die Lade des Bunds des HERRN trugen / vnd allen eltesten Jsrael.
+31:10 Vnd gebot jnen / vnd sprach / Ja vber sieben jar / zur zeit des Erlasjars / am Fest der Laubhütten /
+31:11 wenn das gantze Jsrael kompt zu erscheinen fur dem HERRN deinem Gott / an dem Ort / den er erwelen wird / soltu dis Gesetz fur dem gantzen Jsrael ausruffen lassen / fur jren ohren /
+31:12 nemlich / fur der versamlung des Volcks / beide der Menner vnd Weiber / Kinder vnd deines Frembdlings der in deinem Thor ist / Auff das sie hören vnd lernen / da mit sie den HERRN jren Gott fürchten / vnd halten / das sie thun alle wort dieses Gesetzs /
+31:13 Vnd das jre kinder / die es nicht wissen / auch hören vnd lernen / da mit sie den HERRN ewrn Gott fürchten / alle ewr lebtage / die jr auff dem Lande lebet / darein jr gehet vber den Jordan einzunemen.
+31:14 VND der HERR sprach zu Mose / Sihe / Deine zeit ist erbey komen / das du sterbest / Ruffe Josua / vnd trettet in die Hütten des Stiffts / das ich jm befelh thue. Mose gieng hin mit Josua / vnd tratten in die Hütten des Stiffts /
+31:15 Der HERR aber erschein in der Hütten / in einer Wolckenseule / vnd dieselb Wolckenseule stund in der Hütten thür.
+31:16 VND der HERR sprach zu Mose / Sihe / du wirst schlaffen mit deinen Vetern / Vnd dis Volck wird auffkomen / vnd wird frembden Göttern nachhuren des Lands / darein sie komen / vnd wird mich verlassen / vnd den Bund faren lassen / den ich mit jm gemacht habe.
+31:17 So wird mein zorn ergrimmen vber sie zur selben zeit / vnd werde sie verlassen / vnd mein Andlitz fur jnen verbergen / das sie verzeret werden. Vnd wenn sie denn viel vnglück vnd angst treffen wird / werden sie sagen / Hat mich nicht dis vbel alles betretten / weil mein Gott nicht mit mir ist?
+31:18 Jch aber werde mein Andlitz verbergen zu der zeit / vmb alles bösen willen / das sie gethan haben / das sie sich zu andern Göttern gewand haben.
+31:19 SO schreibet euch nu dis Lied / vnd leret es die kinder Jsrael / vnd legets in jren mund / das mir das Lied ein Zeuge sey vnter den kindern Jsrael /
+31:20 Denn ich wil sie ins Land bringen / das ich jren Vetern geschworen habe / da milch vnd hönig innen fleusst. Vnd wenn sie essen vnd sat vnd fett werden / So werden sie sich wenden zu andern Göttern vnd jnen dienen / vnd mich lestern / vnd meinen Bund fahren lassen.
+31:21 Vnd wenn sie denn viel vnglück vnd angst betretten wird / So sol dis Lied jnen antworten zum zeugnis / Denn es sol nicht vergessen werden aus dem mund jres Samens. Denn ich weis jr gedancken / damit sie schon jtzt vmbgehen / ehe ich sie ins land bringe / das ich geschworen habe.
+31:22 ALso schreib Mose dis Lied zur selbigen zeit / vnd leret es die kinder Jsrael.
+31:23 Vnd befalh Josua dem son Nun / vnd sprach / Sey getrost vnd vnuerzagt / Denn du solt die kinder Jsrael ins Land füren / das ich jnen geschworen habe / Vnd ich wil mit dir sein.
+31:24 DA nu Mose die wort dieses Gesetzs gantz ausgeschrieben hatte in ein Buch /
+31:25 gebot er den Leuiten / die die Laden des Zeugnis des HERRN trugen / vnd sprach /
+31:26 Nempt das Buch dieses Gesetzs / vnd legt es in die seite der Laden des Bunds des HERRN ewrs Gottes / das es daselbs ein Zeuge sey wider dich /
+31:27 Denn ich kenne deinen vngehorsam vnd halsstarrigkeit. Sihe / weil ich noch heute mit euch lebe / seid jr vngehorsam gewest wider den HERRN / Wie viel mehr nach meinem tode.
+31:28 SO versamlet nu fur mich alle Eltesten ewr stemme vnd ewr Amptleute / das ich diese wort fur jren ohren rede / vnd Himel vnd Erden wider sie zu Zeugen neme.
+31:29 Denn ich weis / das jrs nach meinem tode verderben werdet / vnd aus dem wege tretten / den ich euch geboten habe / So wird euch denn vnglück begegen hernach / darumb / das jr vbel gethan habt fur den augen des HERRN / das jr jn erzürnet durch ewr hende werck.
+31:30 Also redet Mose die wort dieses Lieds gantz aus fur den ohren der gantzen gemeine Jsrael.

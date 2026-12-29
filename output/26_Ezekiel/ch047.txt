@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 47
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+47:1 And he led me back to the door of the temple; and behold, a water flowed out from under the threshold of the temple toward the east; for the door of the temple was also toward the east. And the water ran down at the right side of the temple, beside the altar, toward the south.
+47:2 And he led me outside to the gate toward the north, from the outer gate toward the east; and behold, the water sprang out from the right side.
+47:3 And the man went out toward the east, and had the measuring line in his hand, and he measured a thousand cubits, and led me through the water until it reached my ankles.
+47:4 And he measured again a thousand cubits, and led me through the water until it reached my knees. And he measured yet a thousand cubits, and let me go through it until it reached my loins.
+47:5 Then he measured yet a thousand cubits, and it became so deep that I could no longer touch bottom; for the water was too high, so that one had to swim over it, and could not touch bottom.
+47:6 And he said to me, You son of man, this you have indeed seen. And he led me back again along the bank of the brook.
+47:7 And behold, there stood very many trees on the bank on both sides.
+47:8 And he said to me, This water that flows out toward the east will flow through the plain into the sea, and from one sea into the other. And when it comes there into the sea, those same waters shall become healthy.
+47:9 Yes, everything that lives and moves in it, wherever these streams come, shall live; and it shall have very many fish; and everything shall become healthy and live wherever this stream comes.
+47:10 And the fishermen will stand by it; from EnGeddi to EnEglaim the fishing nets will be spread out. For there will be very many fish there, just as in the great sea.
+47:11 But the ponds and pools beside it will not become healthy, but remain salted.
+47:12 And by that same stream on the bank, on both sides, all kinds of fruitful trees will grow, and their leaves will not wither, nor their fruits rot, and they will bring new fruits every month. For their water flows out of the sanctuary; their fruit will serve for food, and their leaves for medicine.
+47:13 Thus says the Lord LORD, These are the borders according to which you shall divide the land to the twelve tribes of Jsrael; for two portions belong to the tribe of Joseph.
+47:14 And you shall divide it equally, to one as to the other; for I have lifted up my hand to give the land to your fathers and to you as an inheritance.
+47:15 This now is the border of the land toward the north: from the great sea on, from Hethlon as far as Zedad,
+47:16 namely Hemath, Berotha, Sibraim, which border on Damascus and Hemath, and HazarTichon, which borders on Haueran.
+47:17 That shall be the border from the sea as far as HazarEnon; and Damascus and Hemath shall be the end toward the north.
+47:18 But the border toward the east you shall measure between Haueran and Damascus, and between Gilead and the land of Jsrael, down along the Jordan as far as the sea toward the east. That shall be the border toward the east.
+47:19 But the border toward the south is from Thamar as far as the water of strife at Cades, and toward the water at the great sea. That shall be the border toward the south.
+47:20 And the border toward the west is from the great sea on, straight as far as Hemath. Let that be the border toward the west.
+47:21 So you shall divide the land among the tribes of Jsrael.
+47:22 And when you cast the lot to divide the land among you, you shall hold the strangers who dwell with you and beget children among you just like the natives among the children of Jsrael,
+47:23 and they shall also have their portion in the land, each one in the tribe with which he dwells, says the Lord LORD.

@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 97
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+97:1 DEr HERR ist König / des frewe sich das Erdreich / Vnd seien frölich die Jnsulen / so viel jr ist.
+97:2 Wolcken vnd Tunckel ist vmb jn her / Gerechtigkeit vnd Gericht ist seines Stuels festung.
+97:3 Fewr gehet fur jm her / Vnd zündet an vmb her seine Feinde.
+97:4 Seine Blitzen leuchten auff den Erdboden / Das Erdreich sihet vnd erschrickt.
+97:5 Berge zuschmeltzen wie wachs fur dem HERRN / Fur dem Herrscher des gantzen Erdboden.
+97:6 Die Himel verkündigen seine Gerechtigkeit / Vnd alle Völcker sehen seine Ehre.
+97:7 SChemen müssen sich alle die den Bilden dienen / vnd sich der Götzen rhümen / Betet jn an alle Götter.
+XREF: Exo. 20.; Ebre. 1.
+97:8 ZJon hörets vnd ist fro / Vnd die Töchter Juda sind frölich / HERR vber deinem Regiment.
+97:9 Denn du HERR bist der Höhest in allen Landen / Du bist seer erhöhet vber alle Götter.
+97:10 DJe jr den HERRN liebet / hasset das arge / Der HERR bewaret die seelen seiner Heiligen / Von der Gottlosen hand wird er sie erretten.
+97:11 DEm Gerechten mus das Liecht jmer wider auffgehen / Vnd freude den Fromen hertzen.
+NOTE: Das ist / Glück vnd heil.
+97:12 JR Gerechten frewet euch des HERRN / Vnd dancket jm vnd preiset seine Heiligkeit.

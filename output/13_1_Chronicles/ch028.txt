@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 28
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 And Dauid gathered to Jerusalem all the chiefs of Jsrael, namely the princes of the tribes, the princes of the orders who waited on the king, the princes over thousands and over hundreds, the princes over the goods and cattle of the king and of his sons, with the chamberlains, the war-men, and all valiant men.
+28:2 And Dauid the king stood on his feet and said: Listen to me, my brothers and my people. I had resolved to build a house where the ark of the covenant of the LORD should rest, and a footstool for the feet of our God, and had made ready to build.
+28:3 But God had me told: You shall not build a house to my name; for you are a man of war and have shed blood.
+28:4 Now the LORD the God of Jsrael has chosen me out of my father's whole house, that I should be king over Jsrael forever. For he has chosen Juda for the princedom, and in the house of Juda my father's house, and among my father's children he has had pleasure in me, that he made me king over all Jsrael.
+XREF: 2. Reg. 7.; Sup. 23.
+28:5 And among all my sons (for the LORD has given me many sons) he has chosen my son Salomo, that he shall sit on the throne of the kingdom of the LORD over Jsrael,
+28:6 and has spoken to me: Your son Salomo shall build my house and court; for I have chosen him to be my son, and I will be his Father.
+28:7 And I will confirm his kingdom forever, if he will hold on, that he do according to my commandments and rights, as it stands today.
+28:8 Now before all Jsrael, the congregation of the LORD, and before the ears of our God: keep and seek all the commandments of the LORD your God, so that you may possess the good land and pass it on as an inheritance to your children after you forever.
+28:9 And you, my son Salomo, know the God of your father, and serve him with a whole heart and with a willing soul. For the LORD searches all hearts and understands the composing of all thoughts. If you will seek him, you will find him; but if you will forsake him, he will reject you forever.
+28:10 So see to it now, for the LORD has chosen you to build a house for the sanctuary. Be of good courage and do it.
+XREF: Psal. 7.
+28:11 And Dauid gave his son Salomo a pattern of the porch and of its house, and of the rooms and hall and chambers inside, and of the house of the mercy seat;
+NOTE: Salomo builds at God's command according to the word of God promised to his father Dauid, Sup. 17; Dauid also gives him the pattern for it. For he does not want self-chosen worship and works.
+28:12 besides patterns of all that was with him in his mind, namely of the court at the house of the LORD, and of all the rooms round about, of the treasure in the house of God, and of the treasure of the sanctified things;
+28:13 the order of the priests and Levites, and of all the business of the offices in the house of the LORD;
+28:14 gold by the gold weight, for every kind of vessel of each office, and every kind of silver implement by the weight, for every kind of vessel of each office;
+28:15 and gold for golden lampstands and golden lamps, for each lampstand and its lamps its weight. So also for silver lampstands he gave the silver for the lampstand and its lamps, according to the office of each lampstand.
+28:16 He also gave gold for the tables of the showbread, for each table its weight; so also silver for silver tables;
+28:17 and pure gold for forks, basins, and cans; and for golden cups, for each cup its weight; and for silver cups, for each cup its weight;
+28:18 and for the incense altar the purest gold, its weight; also a pattern of the chariot of the golden Cherubim, that they should spread out and cover the ark of the covenant of the LORD from above.
+28:19 All of it is given to me written from the hand of the LORD, that it instructed me in all the works of the pattern.
+28:20 And Dauid said to his son Salomo: Be of good courage and undaunted, and do it. Do not fear and do not quail. God the LORD, my God, will be with you, and will not withdraw his hand nor forsake you, until you finish all the works for the office in the house of the LORD.
+28:21 See there the orders of the priests and Levites for all the offices in the house of God; they are with you for all the business, and are willing and wise for all the offices; besides, the princes and all the people for all your dealings.

@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Philemon (Philemon) 1
+# German short name: Phim
+# Folder: 57_Philemon
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 PAulus der gebundenen Christi Jhesus / vnd Timotheus der Bruder. Philemoni dem Lieben vnd vnserm Gehülffen /
+NOTE: Timotheus.
+1:2 vnd Appia der lieben / vnd Archippo vnserm streitgenossen / vnd der gemeine in deinem Hause.
+NOTE: Archippus.
+1:3 GNade sey mit euch vnd Friede / von Gott vnserm Vater / vnd dem HErrn Jhesu Christo.
+1:4 JCH dancke meinem Gott / vnd gedencke dein allezeit in meinem Gebet /
+1:5 Nach dem ich höre von der Liebe vnd dem Glauben / welche du hast an den HErrn Jhesum / vnd gegen alle Heiligen /
+1:6 Das dein glaube den wir mit einander haben / in dir krefftig werde / Durch erkentnis alle des Guten / das jr habt / in Christo Jhesu.
+1:7 WJr haben aber grosse freude vnd trost an deiner liebe / Denn die hertzen der Heiligen sind erquicket durch dich / lieber Bruder.
+1:8 Darumb / wiewol ich habe grosse freidigkeit / in Christo / dir zu gebieten / was dir zimet /
+1:9 So wil ich doch vmb der Liebe willen nur vermanen / der ich ein solcher bin / nemlich / ein alter Paulus / Nu aber auch ein Gebundener Jhesu Christi.
+1:10 SO ermane ich dich vmb meines Sons willen Onesimi / den ich gezeuget habe in meinen Banden /
+NOTE: Onesimus.
+NOTE: Onesimos Griechisch / heisset nütze auff Deudsch. Dahin laut S. Pauli / da er spricht / Er ist mir vnd dir nütz / das ist / ein Onesimus.
+1:11 welcher weiland dir vnnütze / Nu aber mir vnd dir wol nütze ist / den habe ich widergesand.
+1:12 Du aber wollest jn / das ist / mein eigen Hertz annemen /
+1:13 Denn ich wolte jn bey mir behalten / das er mir an deiner stat dienet / in den Banden des Euangelij /
+1:14 Aber on deinen willen wolte ich nichts thun / Auff das dein guts nicht were genötiget / sondern freiwillig.
+1:15 VJeleicht aber ist er darumb eine zeitlang von dir komen / das du jn ewig wider hettest /
+1:16 Nu nicht mehr als einen Knecht / sondern mehr denn einen Knecht / einen lieben Bruder / sonderlich mir / wie viel mehr aber dir / beide nach dem Fleisch vnd in dem HErrn?
+1:17 So du nu mich heltest fur deinen Gesellen / so woltestu jn / als mich selbs / annemen.
+1:18 So er aber dir etwas schaden gethan hat / oder schuldig ist / das rechne mir zu.
+1:19 Jch Paulus hab es geschrieben mit meiner Hand / ich wils bezalen / Jch schweig / das du dich selbs mir schüldig bist.
+1:20 Ja lieber Bruder / gönne mir / das ich mich an dir ergetze / in dem HErrn / Erquicke mein hertz in dem HErrn.
+1:21 JCh hab aus zuuersicht deines gehorsams dir geschrieben / Denn ich weis du wirst mehr thun / denn ich sage.
+1:22 Daneben / bereite mir die Herberge / Denn ich hoffe / das ich durch ewer Gebet euch geschencket werde.
+1:23 Es grüsset dich Epaphras mein Mitgefangener in Christo Jhesu /
+NOTE: Epaphras. Marc. Aristarchus. Demas Lucas.
+1:24 Marcus / Aristarchus / Demas / Lucas / meine gehülffen.
+1:25 Die Gnade vnsers HErrn Jhesu Christi sey mit ewerem Geist / Amen. - Geschrieben von Rom / Durch Onesimum.

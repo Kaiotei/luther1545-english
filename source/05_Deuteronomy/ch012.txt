@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 12
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 DAS sind die Gebot vnd Rechte / die jr halten solt / das jr darnach thut im Lande / das der HERR deiner veter Gott dir gegeben hat einzunemen / so lange jr auff Erden lebt.
+12:2 VErstöret alle Ort / da die Heiden (die jr einnemen werdet) jren Göttern gedienet haben / Es sey auff hohen Bergen / auff Hügeln oder vnter grünen Bewmen.
+12:3 Vnd reisst vmb jre Altar / vnd zubrecht jre Seulen / vnd verbrennet mit fewr jre Hayne / vnd die Götzen jrer Götter thut ab / vnd vertilget jren namen aus dem selben Ort.
+XREF: Deut. 7.
+12:4 JR solt dem HERRN ewrm Gott nicht also thun /
+12:5 Sondern an dem Ort / den der HERR ewr Gott erwelen wird aus allen ewrn Stemmen / das er seinen Namen daselbs lesset wonen / solt jr forschen vnd dahin komen.
+12:6 Vnd ewre Brand opffer / vnd ewr ander Opffer / vnd ewr Zehenden / vnd ewr hende Hebe / vnd ewr Gelübde / vnd ewr freywillige Opffer / vnd die Erstengeburt ewr rinder vnd schafe / dahin bringen.
+12:7 Vnd solt daselbs fur dem HERRN ewrem Gott essen vnd frölich sein / vber allem das jr vnd ewr Haus bringet / darinnen dich der HERR dein Gott gesegnet hat.
+XREF: 3. Reg. 8.; 2. Par. 7.
+12:8 JR solt der keins thun / das wir heute alhie thun / Ein jglicher was jn recht düncket.
+12:9 Denn jr seid bisher noch nicht zu Ruge komen noch zu dem Erbteil / das dir der HERR dein Gott geben wird.
+12:10 Jr werdet aber vber den Jordan gehen / vnd im Lande wonen / das euch der HERR ewr Gott wird zum Erbe austeilen / vnd wird euch ruge geben von allen ewern Feinden vmb euch her / vnd werdet sicher wonen.
+12:11 WEnn nu der HERR dein Gott einen Ort erwelet / das sein Name daselbs wone / Solt jr daselbs hin bringen / alles was ich euch gebiete / ewr Brandopffer / ewr ander Opffer / ewr Zehenden / ewr hende Hebe / vnd alle ewre freie Gelübde / die jr dem HERRN geloben werdet.
+12:12 Vnd solt frölich sein fur dem HERRN ewrem Gott / jr vnd ewr Söne / vnd ewr Töchter / vnd ewr Knechte / vnd ewr Megde / Vnd die Leuiten / die in ewren Thoren sind / Denn sie haben kein teil noch erbe mit euch.
+XREF: Deut. 10.
+12:13 HVt dich / das du nicht deine Brandopffer opfferst an allen Orten die du sihest /
+12:14 Sondern an dem Ort / den der HERR erwelet in jrgend einem deiner Stemme / da soltu dein Brandopffer opffern / vnd thun alles was ich dir gebiete.
+12:15 Doch magstu schlachten vnd Fleisch essen in allen deinen Thoren / nach aller lust deiner Seelen / nach dem segen des HERRN deines Gottes / den er dir gegeben hat / Beide der Reine vnd der Vnreine mügens essen / wie ein Rehe oder Hirss.
+12:16 On das Blut soltu nicht essen / sondern auff die erde giessen wie wasser.
+XREF: Leuit. 3.; Leuit. 7.; Leuit. 19.
+12:17 DV magst aber nicht essen in deinen Thoren vom Zehenden deines getreids / deins mosts / deins öles / noch von der Erstengeburt deiner rinder / deiner schaf / oder von jrgend einem deiner Gelübden / die du gelobet hast / oder von deinem freywilligen Opffer / oder von deiner hand Hebe.
+12:18 Sondern fur dem HERRN deinem Gott soltu solchs essen / an dem Ort / den der HERR dein Gott erwelet / Du vnd deine Söne / deine Töchter / deine Knechte / deine Megde / vnd der Leuit / der in deinem Thor ist / Vnd solt frölich sein fur dem HERRN deinem Gott vber allem das du bringest.
+12:19 Vnd hüt dich / das du den Leuiten nicht verlassest / so lang du auff Erden lebest.
+XREF: Deut. 16.; Deut. 14.
+12:20 WEnn aber der HERR dein Gott deine grentze weitern wird / wie er dir geredt hat / vnd sprichst / Jch wil Fleisch essen / weil deine Seele fleisch zu essen gelüstet / So iss fleisch nach aller lust deiner Seele.
+12:21 Jst aber die Stet fern von dir / die der HERR dein Gott erwelet hat / das er seinen Namen daselbs wonen lasse / So schlachte von deinen rindern oder schafen / die der HERR gegeben hat / wie ich dir geboten hab / vnd iss es in deinen Thoren nach aller lust deiner Seelen /
+12:22 Wie man Rehe oder Hirss isset / magstu es essen / beide der Reine vnd der Vnrein mügens zu gleich essen.
+12:23 Allein mercke / das du das Blut nicht essest / Denn das blut ist die Seele / Darumb soltu die seele nicht mit dem fleisch essen /
+12:24 sondern solts auff die erden giessen wie wasser.
+12:25 Vnd solts darumb nicht essen / das dirs wolgehe / vnd deinen Kindern nach dir / das du gethan hast / was recht ist fur dem HERRN.
+12:26 ABer wenn du etwas heiligen wilt von dem deinen / oder geloben / So soltu es auffladen vnd bringen an den Ort / den der HERR erwelet hat.
+12:27 Vnd dein Brandopffer mit fleisch vnd blut thun auff dem Altar des HERRN deines Gottes. Das blut deines Opffers soltu giessen auff den Altar des HERRN deines Gottes / vnd das fleisch essen.
+12:28 Sihe zu vnd höre alle diese wort die ich dir gebiete / Auff das dirs wolgehe / vnd deinen Kindern nach dir ewiglich / Das du gethan hast / was recht vnd gefellig ist fur dem HERRN deinem Gott.
+12:29 WEnn der HERR dein Gott fur dir her die Heiden ausrottet / das du hin komest sie einzunemen / vnd sie eingenomen hast / vnd in jrem Lande wonest /
+12:30 So hüt dich / das du nicht in den Strick fallest jnen nach / nach dem sie vertilget sind fur dir / vnd nicht fragest nach jren Göttern / vnd sprechest / Wie diese Völcker haben jren Göttern gedienet / Also wil ich auch thun.
+12:31 Du solt nicht also an dem HERRN deinem Gott thun. Denn sie haben jren Göttern gethan alles was dem HERRN ein grewel ist / vnd das er hasset / Denn sie haben auch jre Söne vnd Töchter mit fewr verbrant jren Göttern.
+XREF: Deut. 18.; Josu. 23.
+12:32 ALles was ich euch gebiete / das solt jr halten / das jr darnach thut / Jr solt nicht dazu thun / noch dauon thun.

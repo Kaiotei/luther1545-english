@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 29
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 DJe Philister aber versamleten alle jre Heer zu Aphek / Vnd Jsrael lagerte sich zu Ain in Jesreel.
+29:2 Vnd die Fürsten der Philister giengen daher mit hunderten vnd mit tauseten / Dauid aber vnd seine Menner giengen hinden nach bey Achis.
+29:3 DA sprachen die Fürsten der Philister / Was sollen diese Ebreer? Achis sprach zu jnen / Jst nicht das Dauid der knecht Saul des königs Jsrael? der nu bey mir gewesen ist jar vnd tag / vnd habe nichts an jm gefunden / sint der zeit er abgefallen ist bis her?
+29:4 Aber die Fürsten der Philister wurden zornig auff jn / vnd sprachen zu jm / Las den Man vmbkeren / vnd an seinem ort bleiben / da du jn hin bestellet hast / das er nicht mit vns hin ab ziehe / zum streit / vnd vnser Widersacher werde im streit / Denn woran kund er seinem Herrn bas gefallen thun / denn an den köpffen dieser Menner?
+29:5 Jst er nicht der Dauid / von dem sie sungen am Reigen / Saul hat tausent geschlagen / Dauid aber zehen tausent?
+29:6 DA rieff Achis Dauid / vnd sprach zu jm / So war der HERR lebt / ich halt dich fur redlich / vnd dein ausgang vnd eingang mit mir im Heer gefelt mir wol / vnd hab nichts arges an dir gespürt / sint der zeit du zu mir komen bist bis her / Aber du gefellest den Fürsten nicht.
+29:7 So kere nu vmb vnd gehe hin mit frieden / auff das du nicht vbel thust fur den augen der Fürsten der Philister.
+29:8 Dauid aber sprach zu Achis / Was hab ich gethan / vnd was hastu gespüret an deinem Knecht / sint derzeit ich fur dir gewesen bin bis her / das ich nicht solt komen vnd streitten wider die Feinde meines Herrn des Königs?
+29:9 AChis antwortet / vnd sprach zu Dauid / Jch weis wol / Denn du gefellest meinen augen / als ein Engel Gottes / Aber der Philister Fürsten haben gesagt / Las jn nicht mit vns hin auff in streit ziehen.
+29:10 So mach dich nu morgen früe auff / vnd die Knechte deines Herrn die mit dir komen sind / vnd wenn jr euch morgen früe auffgemacht habt / das liecht ist / so gehet hin.
+29:11 Also machten sich Dauid vnd seine Menner früe auff / das sie des morgens hin giengen / vnd wider in der Philister land kemen / Die Philister aber zogen hin auff gen Jesrael.

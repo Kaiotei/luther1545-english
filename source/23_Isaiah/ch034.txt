@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 34
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+34:1 KOmpt herzu jr heiden vnd höret / Jr Völcker merckt auff / die Erde höre zu / vnd was drinnen ist / der Weltkreis / sampt seinem gewechse.
+34:2 Denn der HERR ist zornig vber alle Heiden / vnd grimmig vber alle jre Heer / Er wird sie verbannen vnd zum schlachten vberantworten.
+34:3 Vnd jre Erschlagene werden hingeworffen werden / Das der stanck von jren Leichnamen auffgehen wird / vnd die Berge mit jrem Blut fliessen.
+34:4 Vnd wird alles Heere des Himels verfaulen / vnd der Himel wird eingewickelt werden / wie ein Brieff / vnd alle sein Heer wird verwelcken / wie ein Blat verwelcket am Weinstock / vnd wie ein dürr blat am Feigenbaum.
+NOTE: Heere des Himels heisset er hie das Jüdisch volck mit jrem Gottesdienst da mit sie gegen ander Heiden / als ein himlisch Volck sich hielten.
+34:5 Denn mein Schwert ist truncken im Himel / vnd sihe / es wird hernider faren auff Edom / vnd vber das verbannet Volck / zur straffe.
+34:6 DEs HERRN schwert ist vol bluts / vnd dick von fettem / vom blut der Lemmer vnd Böcke / von der nieren fette aus den Widern / Denn der HERR helt ein schlachten zu Bozra / vnd ein grosses würgen im lande Edom.
+34:7 Da werden die Einhörner sampt jnen erunter müssen / vnd die Farren sampt den gemesteten Ochsen / Denn jr Land wird truncken werden von blut vnd jr Erden dick werden von fettem.
+34:8 Denn es ist der tag der rache des HERRN / vnd das jar der vergeltung / zu rechen Zion.
+34:9 Da werden jre Beche zu pech werden / vnd jre Erde zu schwebel / Ja jr Land wird zu brennendem Pech werden /
+34:10 das weder tag noch nacht verlesschen wird / Sondern ewiglich wird Rauch von jr auffgehen. Vnd wird fur vnd fur wüste sein / das niemand dadurch gehen wird / in ewigkeit /
+34:11 Sondern Rhordomeln vnd Jgel werdens inne haben / Nachteulen vnd Raben werden daselbs wonen. Denn er wird eine Messchnur drüber zihen / das sie wüste werde / vnd ein Richtbley / das sie öde sey /
+34:12 Das jre Herrn heissen müssen / Herrn on Land vnd alle jre Fürsten ein ende haben.
+34:13 Vnd werden dornen wachsen in jren Pallasten / nesseln vnd disteln in jren Schlössern / vnd wird eine Behausunge sein der Drachen / vnd weide fur die Straussen.
+34:14 Da werden vnternander lauffen Marder vnd Geyre / vnd ein Feldteuffel wird dem andern begegnen / Der Kobold wird auch daselbs herbergen / vnd seine ruge daselbs finden.
+34:15 Der Jgel wird auch daselbs nisten vnd legen / brüten vnd ausheggen vnter jrem schatten / Auch werden die Weihen daselbs zusamen komen.
+XREF: Sup. 13.
+34:16 SVchet nu in dem Buch des HERRN vnd leset / Es wird nicht an einem der selbigen feilen / man vermisset auch nicht dieses noch des / Denn er ists der durch meinen Mund gebeut / vnd sein Geist ists / der es zusamen bringet.
+34:17 Er gibt das Los vber sie / vnd seine Hand teilet das Mas aus vnter sie / Das sie darinnen erben ewiglich / vnd drinnen bleiben fur vnd fur.
+XREF: Deut. 28.

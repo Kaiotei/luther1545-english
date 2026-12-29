@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 42
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+42:1 And he led me out to the outer court toward the north, among the chambers that lay opposite the building attached to the temple, and opposite the temple to the north,
+42:2 which space was a hundred cubits long, from the gate on toward the north, and fifty cubits wide.
+42:3 Twenty cubits were toward the inner court, and toward the pavement in the outer court, and thirty cubits from one corner to the other.
+42:4 And inside before the chambers was a space ten cubits wide, before the doors of the chambers. That all lay toward the north.
+42:5 And above these chambers were other, narrower chambers; for the space on the lower and middle chambers was not great.
+42:6 For it was three stories high, and yet they had no pillars, as the courts had pillars; but they were simply set on one another.
+42:7 And the outer court was enclosed with a wall, on which the chambers stood; it was fifty cubits long,
+42:8 and the chambers stood one after another, also fifty cubits long, at the outer court; but the space before the temple was a hundred cubits long.
+42:9 And below before the chambers was a space toward the east, where one went out of the outer court.
+42:10 And on the wall from the east on there were also chambers,
+42:11 and there was also a space before them, as before those chambers toward the north, and all was alike, in length, breadth, and all that was on it, as above with those.
+42:12 And toward the south there were also just such chambers with their doors; and before the space was the door toward the south, to which one comes from the wall that lies toward the east.
+42:13 And he said to me, The chambers toward the north and the chambers toward the south, opposite the temple, belong to the sanctuary, in which the priests eat when they offer to the LORD the most holy offering. And they shall lay the most holy offerings there, namely meal offerings, sin offerings and guilt offerings; for it is a holy place.
+42:14 And when the priests go in, they shall not go out again from the sanctuary into the outer court, but shall first lay aside their garments in which they have served in those same chambers, for they are holy; and they shall put on other garments, and then go out among the people.
+42:15 And when he had measured the house inside entirely, he led me out to the gate toward the east, and measured from it everywhere round about.
+42:16 Toward the east he measured five hundred rods long.
+42:17 And toward the north he also measured five hundred rods long.
+42:18 Likewise toward the south also five hundred rods.
+42:19 And when he came toward the west, he also measured five hundred rods long.
+42:20 So the wall that he measured had, in a square on each side round about, five hundred rods, so that the holy was separated from the unholy.

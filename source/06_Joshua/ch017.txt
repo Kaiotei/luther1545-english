@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 17
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 VND das Los fiel dem stam Manasse / Denn er ist Josephs erster Son / vnd fiel auff Machir den ersten son Manasse den vater Gilead / Denn er war ein streitbar Man / darumb ward jm Gilead vnd Basan.
+17:2 Den andern kindern aber Manasse vnter jren Geschlechten fiel es auch / nemlich den kindern Abieser / den kindern Helek / den kindern Asriel / den kindern Sechem / den kindern Hepher / vnd den kindern Semida / Das sind die kinder Manasse des sons Joseph / Mansbilder vnter jren Geschlechten.
+XREF: Num. 26.
+17:3 ABer Zelaphehad der son Hepher / des sons Gilead / des sons Machir / des sons Manasse / hatte keine Söne / sondern Töchter / vnd jr namen sind diese / Mahala / Noa / Hagla / Milca / Tirza.
+NOTE: Zelaphehad.
+17:4 Vnd tratten fur den Priester Eleasar vnd fur Josua den son Nun / vnd fur die Obersten / vnd sprachen / Der HERR hat Mose geboten / das er vns sol Erbteil geben vnter vnsern Brüdern. Vnd man gab jnen Erbteil vnter den brüdern jres Vaters / nach dem befelh des HERRN.
+XREF: Num. 27.; Num. 36.
+17:5 ES fielen aber auff Manasse zehen schnüre ausser dem lande Gilead vnd Basan / das jenseid dem Jordan ligt.
+17:6 Denn die Töchter Manasse namen Erbteil vnter seinen Sönen / vnd das land Gilead ward den andern kindern Manasse.
+17:7 VND die grentze Manasse war von Asser an gen Michmethath / die fur Sechem ligt / vnd langet zur rechten an die von EnThapuah /
+17:8 Denn das land Thapuah ward Manasse / vnd ist die grentze Manasse an die kinder Ephraim.
+17:9 Darnach kompt sie erab gen NahalKana / gegen Mittag werts / zun Bachstedten / die Ephraims sind vnter den stedten Manasse. Aber von Mitternacht ist die grentze Manasse am bach / vnd endet sich am Meer /
+17:10 Dem Ephraim gegen mittag / vnd dem Manasse gegen mitternacht / vnd das Meer ist seine grentze / Vnd sol stossen an Asser von mitternacht / vnd an Jsaschar von morgen.
+17:11 SO hatte nu Manasse vnter Jsaschar vnd Asser / BethSean vnd jre töchter / Jeblaam vnd jre töchter / vnd die zu Dor vnd jre töchter / vnd die zu EnDor vnd jre töchter / vnd die zu Taanach vnd jre töchter / vnd die zu Megiddo vnd jre töchter / vnd das dritte teil Napheth.
+17:12 Vnd die kinder Manasse kundten diese Stedte nicht einnemen / sondern die Cananiter fiengen an zu wonen in dem selbigen Lande.
+NOTE: Cananiter.
+17:13 Da aber die kinder Jsrael mechtig worden / machten sie die Cananiter zinsbar / vnd vertrieben sie nicht.
+17:14 DA redeten die kinder Joseph mit Josua / vnd sprachen / Warumb hastu mir nur ein Los vnd eine schnur des Erbteils gegeben? vnd ich bin doch ein gros Volck / wie mich der HERR so gesegenet hat?
+17:15 Da sprach Josua zu jnen / Weil du ein gros Volck bist / so gehe hinauff in den wald / vnd hawe vmb daselbs im Lande der Pheresiter vnd Risen / weil dir das gebirge Ephraim zu enge ist.
+17:16 DA sprachen die kinder Joseph / Das Gebirge werden wir nicht erlangen / Denn es sind eisern Wagen bey allen Cananitern / die im tal des Landes wonen / bey welchen ligt BethSean vnd jre töchter / vnd Jesreel im tal.
+17:17 Josua sprach zum hause Joseph / zu Ephraim vnd Manasse / Du bist ein gros Volck / vnd weil du so gros bist / mustu nicht ein Los haben /
+17:18 sondern das Gebirge sol dein sein / da der wald ist / den hawe vmb / So wird er deines Los ende sein / wenn du die Cananiter vertreibst / die eisern Wagen haben / vnd mechtig sind.

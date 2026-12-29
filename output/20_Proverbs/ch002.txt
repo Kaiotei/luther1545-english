@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 2
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 My child, if you will accept my speech, and keep my commandment with you,
+2:2 then let your ear heed wisdom, and incline your heart to it with diligence.
+NOTE: You must give heed to it, and be diligent from the heart.
+2:3 For if you call after it with diligence, and pray for it,
+2:4 if you seek it like silver, and search for it as for treasures,
+2:5 then you will perceive the fear of the LORD, and find the knowledge of God.
+2:6 For the LORD gives wisdom, and out of his mouth comes knowledge and understanding.
+2:7 He lets the upright succeed, and shields the pious,
+2:8 and guards those who do right, and keeps the way of his saints.
+2:9 Then you will understand righteousness and right, and piety and every good way.
+2:10 When wisdom goes to your heart, so that you learn gladly,
+2:11 then good counsel will keep you, and understanding will guard you,
+2:12 so that you do not fall onto the way of the evil, nor among the perverse babblers,
+2:13 who leave the right track, and walk dark ways,
+2:14 who rejoice to do evil, and are glad in their evil, perverse conduct,
+2:15 who pervert their way, and follow their byway;
+2:16 that you do not fall to another man's wife, one who is not yours, who gives smooth words,
+2:17 and forsakes the lord of her youth, and forgets the covenant of her God.
+NOTE: Her husband, whom she took when young.
+2:18 For her house inclines to death, and her paths to the lost.
+2:19 All who go in to her do not come back, and do not lay hold of the way of life;
+2:20 so that you walk on the good way, and remain on the right track.
+2:21 For the righteous will dwell in the land, and the pious will remain in it.
+2:22 But the godless will be rooted out of the land, and the despisers will be exterminated from it.
+XREF: Psal. 37.; Matt. 5.

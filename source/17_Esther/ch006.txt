@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 6
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 JN der selben nacht kund der König nicht schlaffen / vnd hies die Chronica vnd die Historien bringen. Da die wurden fur dem Könige gelesen /
+6:2 traff sichs / da geschrieben war / wie Mardachai hatte angesagt / das die zween Kemerer des Königs / Bigthana vnd Theres die an der schwelle hüteten / getrachtet hetten / die hand an den könig Ahasueros zu legen.
+NOTE: Bigthana. Theres.
+6:3 Vnd der König sprach / Was haben wir Mardachai ehre vnd guts da für gethan? Da sprachen die knaben des Königs / die jm dieneten / Es ist jm nichts geschehen.
+6:4 Vnd der König sprach / Wer ist im hofe? (Denn Haman war in den Hof gegangen draussen fur des Königes hause / das er dem Könige saget / Mardachai zu hengen an den bawm den er jm zubereitet hatte)
+6:5 Vnd des Königs knaben sprachen zu jm / Sihe / Haman stehet im hofe. Der König sprach / Lasst jn er ein gehen.
+6:6 VND da Haman hin ein kam / sprach der König zu jm / Was sol man dem Man thun / den der König gerne wolt ehren? Haman aber gedacht in seinem hertzen / Wem solt der König anders gern wöllen ehre thun / denn mir?
+6:7 Vnd Haman sprach zum Könige / Den Man den der König gerne wolt ehren
+6:8 sol man her bringen / das man jm königliche Kleider anziehe / die der König pfleget zu tragen / vnd das Ros da der König auff reitet / vnd das man die königliche Krone auff sein heubt setze.
+6:9 Vnd man sol solch Kleid vnd Ros geben in die hand eines Fürsten des Königes / das derselb den Man anziehe / den der König gern ehren wolt / vnd füre jn auff dem Ross in der Stad gassen / vnd lasse ruffen fur jm her / So wird man thun dem Man / den der König gerne ehren wolt.
+6:10 DER König sprach zu Haman / Eile vnd nim das Kleid vnd Ross / wie du gesagt hast / vnd thu also mit Mardachai dem Jüden / der fur dem thor des Königes sitzt / vnd las nichts feilen an allem / das du geredt hast.
+6:11 Da nam Haman das Kleid vnd Ross / vnd zog Mardachai an / vnd füret jn auff der Stad gassen / vnd rieff fur jm her / So wird man thun dem Man / den der König gerne ehren wolt.
+6:12 Vnd Mardachai kam wider an das thor des Königes. Haman aber eilet zu hause / trug leide mit verhülletem Kopffe /
+6:13 vnd erzelete seinem weibe Seres / vnd seinen Freunden allen / alles was jm begenet war. Da sprachen zu jm seine Weisen vnd sein weib Seres / Jst Mardachai vom samen der Jüden / fur dem du zufallen angehaben hast / so vermagestu nichts an jm / Sondern du wirst fur jm fallen.
+6:14 Da sie aber noch mit jm redeten / kamen er bey des Königes kemerer / vnd trieben Haman zum Mal zu komen / das Esther zugericht hatte.
+NOTE: Mardachai.

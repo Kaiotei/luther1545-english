@@ -1,0 +1,54 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 15
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 Then the Scripture-learned and Pharisees from Jerusalem came to him, and said,
+15:2 Why do your disciples transgress the ordinances of the elders? They do not wash their hands when they eat bread.
+15:3 He answered and said to them, Why then do you transgress God's commandment for the sake of your ordinances?
+15:4 God has commanded, You shall honor father and mother. But whoever curses father and mother shall die the death.
+15:5 But you teach, Whoever says to father or mother, If I offer it, it is much more useful to you, does well.
+NOTE: Others thus: Shall it benefit you, that I must offer? Useful, that is, God will allot you something much otherwise for it.
+15:6 Thus it happens that no one from now on honors his father or his mother. And you have thus lifted up God's commandment for the sake of your ordinances.
+15:7 You hypocrites, Jsaias has well prophesied of you, and spoken,
+15:8 This people draws near to me with its mouth, and honors me with its lips, but their heart is far from me.
+15:9 But in vain they serve me, since they teach such teaching, which is nothing but human commandments.
+XREF: Mar. 7; Exo. 20; Leui. 19; Deut. 5; Jesa. 29.
+15:10 And he called the people to himself, and said to them, Hear, and perceive it.
+15:11 What goes in at the mouth does not make the human unclean. But what goes out at the mouth, that makes the human unclean.
+15:12 Then his disciples stepped to him, and said, Do you also know that the Pharisees were offended when they heard that word?
+15:13 But he answered and said, Every plant that my heavenly Father has not planted will be rooted out.
+NOTE: All teaching and works that God does not work in the human are sin. And here one sees how nothing at all the free will can do.
+15:14 Let them go. They are blind, and blind-leaders. But when one blind man leads the other, they both fall into the pit.
+XREF: Luc. 6.
+15:15 Then Petrus answered and said to him, Interpret this parable to us.
+15:16 And Jhesus said to them, Are you then also still without understanding?
+15:17 Do you not yet mark, that everything that goes in at the mouth goes into the belly, and is thrown out through the natural passage?
+15:18 But what goes out at the mouth comes out of the heart, and that makes the human unclean.
+15:19 For out of the heart come bad thoughts, murder, marriage-breaking, whoring, theft, false witness, blasphemy.
+15:20 Those are the pieces that make the human unclean. But eating with unwashed hands does not make the human unclean.
+XREF: Mar. 7.
+15:21 And Jhesus went out from there, and withdrew into the region of Tyre and Sidon.
+15:22 And see, a Canaanite woman went out of that border, and cried after him, and said, Ah, Lord, you son of Dauid, have mercy on me. My daughter is badly plagued by the devil.
+15:23 And he answered her not a word. Then his disciples stepped to him, asked him, and said, Do let her go from you, for she cries after us.
+15:24 But he answered and said, I am not sent except only to the lost sheep of the house of Jsrael.
+15:25 But she came, and fell down before him, and said, Lord, help me.
+15:26 But he answered and said, It is not fine that one take the children's bread, and throw it before the dogs.
+15:27 She said, Yes, Lord. But yet the little dogs eat of the crumbs that fall from their lords' table.
+15:28 Then Jhesus answered and said to her, O woman, your faith is great. Let it happen to you as you will. And her daughter became healthy at that same hour.
+XREF: Mar. 7; Mat. 8.
+15:29 And Jhesus went on from there, and came to the Galilean sea, and went up onto a mountain, and sat himself there.
+15:30 And much people came to him. They had with them lame, blind, mute, cripples, and many others, and threw them before Jhesu's feet, and he healed them,
+15:31 so that the people wondered, when they saw that the mute spoke, the cripples were healthy, the lame walked, the blind saw, and they praised the God of Jsrael.
+15:32 And Jhesus called his disciples to himself, and said, I pity the people, for they have now persisted with me a good three days, and have nothing to eat. And I will not let them go from me unfed, so that they not languish on the way.
+15:33 Then his disciples said to him, From where may we take so much bread in the wilderness, that we satisfy so much people?
+15:34 And Jhesus said to them, How much bread do you have? They said, Seven, and a few little fish.
+15:35 And he told the people to lie down on the earth.
+15:36 And he took the seven breads and the fish, thanked, broke them, and gave them to his disciples. And the disciples gave them to the people.
+15:37 And they all ate, and were satisfied. And they took up what remained over of pieces, seven baskets full.
+15:38 And those who had eaten were four thousand men, except women and children.
+15:39 And when he had let the people go from him, he stepped into a ship, and came into the border of Magdala.
+XREF: Mar. 8.

@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 16
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 And the LORD said to Samuel: How long do you mourn for Saul, whom I have rejected, that he not be king over Jsrael? Fill your horn with oil and go; I will send you to the Bethlehemite Jsai, for among his sons I have looked out a king for myself.
+NOTE: God sends Samuel to anoint Dauid as king, etc.
+16:2 But Samuel said: How shall I go? Saul will learn of it and slay me. The LORD said: Take a calf from the cattle with you, and say: I have come to offer to the LORD.
+16:3 And you shall invite Jsai to the offering; there I will show you what you shall do, that you anoint for me him whom I will tell you. Act. 13.
+16:4 Samuel did as the LORD had told him, and came to Bethlehem. Then the elders of the city were alarmed, and went toward him and said: Is it peace that you come?
+16:5 He said: Yes, I have come to offer to the LORD; hallow yourselves and come with me to the offering. And he hallowed Jsai and his sons and invited them to the offering.
+16:6 Now when they came in, he looked at Eliab and thought: Is his anointed before the LORD?
+16:7 But the LORD said to Samuel: Do not look at his form nor at his great person; I have rejected him. For it does not go as a human sees; a human sees what is before the eyes, but the LORD looks at the heart.
+16:8 Then Jsai called Abinadab and had him pass before Samuel. And he said: This one the LORD has not chosen either.
+16:9 Then Jsai had Samma pass by. But he said: This one the LORD has not chosen either.
+16:10 Then Jsai had his seven sons pass before Samuel. But Samuel said to Jsai: The LORD has chosen none of these.
+16:11 And Samuel said to Jsai: Are these all the boys? But he said: There is still the smallest left over, and see, he is keeping the sheep. Then Samuel said to Jsai: Send and have him fetched; for we will not sit down until he comes here.
+16:12 Then he sent and had him fetched. And he was brownish, with beautiful eyes and of good form. And the LORD said: Up, and anoint him, for he is the one.
+16:13 Then Samuel took his oil-horn and anointed him in the midst of his brothers. And the Spirit of the LORD came over Dauid from that day on and further. But Samuel got up and went to Rama.
+16:14 But the Spirit of the LORD departed from Saul, and an evil spirit from the LORD made him very restless.
+16:15 Then Saul's servants said to him: See, an evil spirit from God makes you very restless.
+16:16 Let our lord tell his servants who stand before him, that they seek a man who can play well on the harp, so that when the evil spirit of God comes over you, he may play with his hand, that it may become better with you.
+16:17 Then Saul said to his servants: Look for a man who can play well on strings, and bring him to me.
+16:18 Then one of the boys answered and said: See, I have seen a son of Jsai the Bethlehemite who can play well on strings, a vigorous man and warlike, and understanding in matters, and fair, and the LORD is with him.
+16:19 Then Saul sent messengers to Jsai and had him told: Send me your son Dauid, who is with the sheep.
+16:20 Then Jsai took a donkey with bread and a keg of wine and a little goat-buck, and sent it to Saul by his son Dauid.
+16:21 So Dauid came to Saul and served before him. And he came to love him greatly, and he became his weapon-bearer.
+16:22 And Saul sent to Jsai and had him told: Let Dauid stay before me, for he has found grace before my eyes.
+16:23 Now when the spirit of God came over Saul, then Dauid took the harp and played with his hand; then Saul was refreshed, and it became better with him, and the evil spirit departed from him.

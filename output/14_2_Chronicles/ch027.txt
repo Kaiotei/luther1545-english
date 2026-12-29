@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 27
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 Jotham was twenty-five years old when he became king, and reigned sixteen years at Jerusalem. His mother was called Jerusa, a daughter of Zadok.
+NOTE: Jotham king in Juda 16 years.
+27:2 And he did what pleased the LORD, as his father Vsia had done, except that he did not go into the temple of the LORD; and the people still corrupted themselves.
+27:3 He built the high gate at the house of the LORD, and on the wall of Ophel he built much.
+27:4 And he built the cities on the mountains of Juda, and in the forests he built castles and towers.
+XREF: 4. Reg. 15.
+27:5 And he fought with the king of the children of Ammon, and became master of them, so that the children of Ammon gave him that same year a hundred hundredweight of silver, ten thousand cor of wheat, and ten thousand of barley. So much the children of Ammon also gave him in the second and in the third year.
+27:6 So Jotham became mighty; for he directed his ways before the LORD his God.
+27:7 But what more is to be said of Jotham, and all his battles and his ways, see, that is written in the book of the kings of Jsrael and Juda.
+27:8 He was twenty-five years old when he became king, and reigned sixteen years at Jerusalem.
+27:9 And Jotham fell asleep with his fathers, and they buried him in the city of Dauid. And his son Ahas became king in his place.

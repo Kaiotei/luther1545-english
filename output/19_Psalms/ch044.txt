@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 44
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+44:1 An instruction of the children of Korah, to sing before.
+44:2 God, we have heard with our ears, our fathers have told it to us, what you have done in their times of old.
+44:3 You drove out the heathen with your hand, but them you planted; you destroyed the peoples, but them you spread out.
+44:4 For they did not take the land by their sword, and their arm did not help them, but your right hand, your arm, and the light of your face; for you had pleasure in them.
+44:5 God, you are the same, my King, who promises help to Jacob.
+44:6 Through you we will push down our enemies; in your name we will tread under those who set themselves against us.
+44:7 For I do not trust in my bow, and my sword cannot help me;
+44:8 but you help us from our enemies, and put to shame those who hate us.
+44:9 We will boast daily of God, and thank your name forever. Sela.
+44:10 Why then do you now cast us off, and let us come to shame, and do not go out among our army?
+44:11 You let us flee before our enemy, so that those who hate us rob us.
+44:12 You let us be devoured like sheep, and scatter us among the heathen.
+44:13 You sell your people for nothing, and take nothing for it.
+44:14 You make us a reproach to our neighbors, a mockery and scorn to those who are around us.
+44:15 You make us a byword among the heathen, and that the peoples shake their heads over us.
+44:16 Daily my reproach is before me, and my face is full of shame,
+44:17 that I must hear the shamers and blasphemers, and see the enemies and the vengeful.
+44:18 All this has come upon us, and yet we have not forgotten you, nor dealt unfaithfully in your covenant.
+44:19 Our heart has not fallen away, nor our going turned from your way,
+44:20 that you should so smash us among the dragons, and cover us with darkness.
+NOTE: That is, the venomous tyrants. And darkness means misfortune.
+44:21 If we had forgotten the name of our God, and lifted up our hands to a strange god,
+44:22 God would surely find that out; now indeed he knows the ground of our heart,
+44:23 for indeed we are slain daily for your sake, and are counted as slaughter-sheep.
+NOTE: Not for our sake, but it is your Word they persecute in us.
+XREF: Rom. 8.
+44:24 Arouse yourself, LORD, why do you sleep? Wake up, and do not cast us off so entirely.
+44:25 Why do you hide your face, forget our misery and distress?
+44:26 For our soul is bowed down to the earth; our belly cleaves to the ground.
+44:27 Rise up, help us, and redeem us for the sake of your goodness.

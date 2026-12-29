@@ -1,0 +1,70 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 13
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 And the LORD spoke with Mose and Aaron and said,
+13:2 When something rises up on the skin of a human's flesh, or it becomes scabby or pus-white, as if a leprosy would come of it on the skin of his flesh, one shall lead him to Aaron the priest, or to one of his sons among the priests.
+NOTE: Leprosy of humans.
+13:3 And when the priest sees the mark on the skin of the flesh, that the hairs are changed into white, and the look at the place is deeper than the other skin of his flesh, then it is certainly leprosy. Therefore the priest shall look at him and judge him unclean.
+13:4 But if something is pus-white on the skin of his flesh, and yet the look is not deeper than the other skin of the flesh, and the hairs are not changed into white, then the priest shall shut that same one up seven days,
+NOTE: Here it is evident that Moses calls leprosy every kind of scurf and blisters or marks from which leprosy can come, or which is like leprosy.
+13:5 and look at him on the seventh day. If the mark remains as he saw it before, and has not eaten further on the skin,
+13:6 then the priest shall shut him up again seven days. And when he looks at him the second time on the seventh day, and finds that the mark has vanished and has not eaten further on the skin, then he shall judge him clean, for it is scurf. And he shall wash his garments; so he is clean.
+13:7 But if the scurf eats further in the skin after he has been looked at by the priest and pronounced clean, and he is now looked at by the priest the second time,
+13:8 if then the priest sees there that the scurf has eaten further in the skin, he shall judge him unclean, for it is certainly leprosy.
+13:9 When a mark of leprosy will be on a human, one shall bring him to the priest.
+13:10 When that same one sees and finds that white has risen up on the skin, and the hairs changed to white, and raw flesh is in the swelling,
+13:11 then it is certainly an old leprosy in the skin of his flesh. Therefore the priest shall judge him unclean and not shut him up, for he is already unclean.
+13:12 But when the leprosy blossoms in the skin and covers the whole skin, from the head on down to the feet, all that may be before the eyes of the priest,
+NOTE: This leprosy is called clean. For it is a healthy body that so cleanses itself, as happens with pox, measles, and scabies, where the evil strikes out through the whole body; as we Germans say, It is healthy, etc.
+13:13 if then the priest looks and finds that the leprosy has covered the whole flesh, then he shall judge that same one clean, since it is all changed into white on him; for he is clean.
+13:14 But if there is raw flesh on the day when he is looked at, then he is unclean.
+13:15 And when the priest looks at the raw flesh, he shall judge him unclean, for he is unclean, and it is certainly leprosy.
+13:16 But if the raw flesh turns back again and changes itself into white, then he shall come to the priest.
+13:17 And when the priest looks and finds that the mark is changed into white, he shall judge him clean, for he is clean.
+13:18 When a boil comes in anyone's flesh on the skin, and heals again,
+13:19 afterward something white rises up at that same place, or it becomes reddish pus-white, he shall be looked at by the priest.
+13:20 If then the priest sees that the look is deeper than the other skin, and the hair changed into white, then he shall judge him unclean; for it is certainly a mark of leprosy that has come out of the boil.
+13:21 But if the priest looks and finds that the hairs are not white, and it is not deeper than the other skin, and it has vanished, then he shall shut him up seven days.
+13:22 If it eats further in the skin, then he shall judge him unclean, for it is certainly a mark of leprosy.
+13:23 But if the pus-white stays standing so and eats no further, then it is the scar of the boil. And the priest shall judge him clean.
+13:24 When anyone burns himself on the skin at the fire, and the burn-mark is reddish or white,
+13:25 and the priest looks at him and finds the hair changed into white at the burn-mark, and the look deeper than the other skin, then it is certainly leprosy that has come out of the burn-mark. Therefore the priest shall judge him unclean, for it is a mark of leprosy.
+13:26 But if the priest looks and finds that the hairs at the burn-mark are not changed into white, and it is not deeper than the other skin, and has vanished besides, he shall shut him up seven days,
+13:27 and on the seventh day he shall look at him. If it has eaten further on the skin, then he shall judge him unclean, for it is leprosy.
+13:28 But if it has stood still at the burn-mark and not eaten further on the skin, and has vanished besides, then it is a swelling of the burn-mark. And the priest shall judge him clean, for it is a scar of the burn-mark.
+13:29 When a man or woman becomes scabby on the head or on the beard,
+13:30 and the priest looks at the mark and finds that the look is deeper than the other skin, and the hair there golden and thin, then he shall judge him unclean, for it is leprous scurf of the head or of the beard.
+13:31 But if the priest sees that the scurf is not deeper to look at than the skin, and the hair is not fallow, he shall shut that same one up seven days.
+13:32 And when he looks on the seventh day and finds that the scurf has not eaten further, and there is no golden hair there, and the look of the scurf is not deeper than the other skin,
+13:33 he shall shave himself, yet so that he does not shave the scurf. And the priest shall shut him up again seven days.
+13:34 And when he looks at him on the seventh day and finds that the scurf has not eaten further in the skin, and the look is not deeper than the other skin, then the priest shall pronounce him clean, and he shall wash his garments, for he is clean.
+13:35 But if the scurf eats further on the skin after he has been pronounced clean,
+13:36 and the priest looks and finds that the scurf has so eaten further on the skin, then he shall no longer ask after it whether the hairs are golden, for he is unclean.
+13:37 But if before the eyes the scurf has stood still, and fallow hair has come up there, then the scurf is healed and he is clean. Therefore the priest shall pronounce him clean.
+13:38 When a man or woman has something pus-white on the skin of their flesh,
+13:39 and the priest sees there that the pus-white is fading, that is a white scurf come up in the skin, and he is clean.
+13:40 When the hairs of a man's head fall out, so that he becomes bald, he is clean.
+13:41 If they fall out in front on his head, and it becomes a bald forehead, then he is clean.
+13:42 But if on the bald forehead, or where he is bald, there comes a white or reddish mark, then leprosy has come up on him on the bald forehead or on the bald head.
+13:43 Therefore the priest shall look at him. And when he finds that a white or reddish mark has swelled up on his bald forehead or bald head, so that it looks as leprosy otherwise does on the skin,
+13:44 then he is leprous and unclean. And the priest shall pronounce him unclean because of such a mark on his head.
+13:45 Now whoever is leprous, his garments shall be torn, and the head bare, and the lips covered, and he shall be called unclean in all things.
+13:46 And as long as the mark is on him, he shall be unclean, dwell alone, and his dwelling shall be outside the camp.
+13:47 When a mark of leprosy will be on a garment, whether it be woolen or linen,
+13:48 on the warp or on the weft, whether it be linen or woolen, or on a hide, or on anything that is made of hides,
+13:49 and when the mark is pale or reddish, on the garment or on the hide, or on the warp, or on the weft, or on any kind of thing that is made of hides, that is certainly a mark of leprosy. Therefore the priest shall look at it,
+13:50 and when he sees the mark, he shall shut it up seven days.
+13:51 And when he sees on the seventh day that the mark has eaten further, on the garment, on the warp, or on the weft, on the hide, or on anything that one makes of hides, then it is an eating mark of leprosy, and it is unclean.
+13:52 And he shall burn the garment, or the warp or the weft, whether it be woolen or linen, or any kind of leather-work in which such a mark is; for it is a mark of leprosy, and he shall burn it with fire.
+13:53 But if the priest will see that the mark has not eaten further on the garment, or on the warp, or on the weft, or on any kind of leather-work,
+13:54 then he shall command that one wash what the mark is in, and he shall shut it up another seven days.
+13:55 And when the priest will see, after the mark is washed, that the mark is not changed before his eyes, and also has not eaten further, then it is unclean, and you shall burn it with fire; for it is eaten deep in, and has made it threadbare.
+13:56 But if the priest sees that the mark has vanished after its washing, then he shall tear it off from the garment, from the hide, from the warp, or from the weft.
+13:57 But if it is still seen on the garment, on the warp, on the weft, or any kind of leather-work, then it is a spot, and you shall burn with fire what such a mark is in.
+13:58 But the garment, or warp, or weft, or any kind of leather-work that is washed, and the mark has left it, one shall wash a second time; so it is clean.
+13:59 That is the law concerning the marks of leprosy on garments, whether they be woolen or linen, on the warp and on the weft and any kind of leather-work, to pronounce them clean or unclean.

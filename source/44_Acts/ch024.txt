@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 24
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 VBer fünff tage zoch hin ab der Hohepriester Ananias mit den Eltesten / vnd mit dem Redener Tertullo / die erschienen fur dem Landpfleger wider Paulum.
+24:2 Da er aber beruffen ward / fieng an Tertullus zu verklagen / vnd sprach /
+NOTE: Tertullus verklagt Paulum etc.
+24:3 Das wir in grossem Friede leben vnter dir vnd viel redlicher Thatten diesem Volck widerfaren / durch deine fursichtigkeit / aller thewerster Felix / das nemen wir an / alle wege vnd allenthalben / mit aller danckbarkeit.
+24:4 Auff das ich aber dich nicht zu lange auffhalte / bitte ich dich / du woltest vns kürtzlich hören / nach deiner Gelindigkeit.
+24:5 WJr haben diesen Man funden / schedlich / vnd der Auffrhur erreget allen Jüden auff dem gantzen Erdboden / vnd einen furnemesten der Secten der Nazarener /
+24:6 der auch versucht hat den Tempel zu entweihen / Welchen wir auch griffen / vnd wolten jn gerichtet haben nach vnserm Gesetz.
+24:7 Aber Lysias der Heubtman vnterkam das / vnd füret jn mit grosser gewalt aus vnsern henden /
+24:8 vnd hies seine Verkleger zu dir komen. Von welchem du kanst / so du es erforschen wilt / dich des alles erkündigen / vmb was wir jn verklagen.
+24:9 Die Jüden aber redeten auch dazu / vnd sprachen / Es hielte sich also.
+24:10 PAulus aber / da jm der Landpfleger wincket zu reden / antwortet. Die weil ich weis / das du in diesem Volck / nu viel jar ein Richter bist / wil ich vnerschrocken mich verantworten /
+NOTE: Paulus verantwortet sich.
+24:11 Denn du kanst erkennen / das nicht mehr denn zwelff tage sind / das ich bin hin auff gen Jerusalem komen an zubeten /
+24:12 Auch haben sie mich nicht funden im Tempel mit jemand reden / oder eine Auffrhur machen im Volck / noch in den Schulen / noch in den Stedten /
+24:13 Sie können mir auch nicht beybringen / des sie mich verklagen.
+24:14 DAs bekenne ich aber dir / Das ich nach diesem wege / den sie eine Secten heissen / diene ich also dem Gott meiner Veter / das ich gleube allem / was geschrieben stehet im Gesetze vnd in den Propheten /
+24:15 Vnd habe die hoffnung zu Gott / auff welche auch sie selbs warten / nemlich / Das zukünfftig sey die Aufferstehung der Todten / beide der Gerechten vnd Vngerechten.
+24:16 Jn dem selbigen aber vbe ich mich zu haben vnuerletzt Gewissen allenthalben / beide gegen Gott vnd den Menschen.
+24:17 ABer nach vielen jaren bin ich komen / vnd hab eine Almosen bracht meinem Volck vnd Opffer /
+24:18 Darüber funden sie mich / das ich mich reinigen lies im Tempel / on alle rumor vnd getümel.
+24:19 Das waren aber etliche Jüden aus Asia / welche solten hie sein fur dir / vnd mich verklagen / so sie etwas zu mir hetten /
+24:20 Oder las diese selbs sagen / ob sie etwas vnrechts an mir funden haben / die weil ich stehe fur dem Rat /
+24:21 On vmb das einigen worts willen / da ich vnter jnen stund vnd rieff / Vber der aufferstehung der Todten werde ich von euch heute angeklaget.
+XREF: Sup. 21.
+24:22 DA aber Felix solchs höret / zoch er sie auff / Denn er wuste fast wol vmb diesen weg / vnd sprach / Wenn Lysias der Heubtman her ab kompt / so wil ich mich ewres dinges erkündigen.
+24:23 Er befalh aber dem Vnterheubtman Paulum zu behalten / vnd lassen ruge haben / vnd niemand von den seinen weren / jm zu dienen oder zu jm zu komen.
+24:24 NAch etlichen tagen aber / kam Felix mit seinem Weibe Drusilla / die eine Jüdin war / vnd foddert Paulum / vnd höret jn von dem glauben an Christo.
+NOTE: Felix. Drusilla.
+24:25 Da aber Paulus redet von der Gerechtigkeit / vnd von der Keuscheit / vnd von dem zukünfftigen Gerichte / erschrack Felix / vnd antwortet / Gehe hin auff dis mal / wenn ich gelegene zeit hab / wil ich dir her lassen ruffen.
+24:26 Er hoffet aber da neben / das jm von Paulo solte Geld gegeben werden / das er jn los gebe / Darumb er jn auch offt foddern lies / vnd besprach sich mit jm.
+24:27 Da aber zwey jar vmbwaren / kam Portius Festus an Felix stat. Felix aber wolte den Jüden eine wolthat erzeigen / vnd lies Paulum hinder sich gefangen.

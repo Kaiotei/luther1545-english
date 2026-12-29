@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 27
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 DAuid aber gedacht in seinem hertzen / Jch werde der tag einen Saul in die hende fallen / Es ist mir nichts besser / denn das ich entrinne in der Philisterlande / das Saul von mir ablasse mich fürder zu suchen in allen grentzen Jsrael / so werde ich seinen henden entrinnen.
+27:2 Vnd macht sich auff / vnd gieng hinüber / sampt den sechs hundert Man / die bey jm waren / zu Achis dem son Maoch könige zu Gath.
+27:3 Also bleib Dauid bey Achis zu Gath mit seinen Mennern / ein jglicher mit seinem hause / Dauid auch mit seinen zweien Weibern / Ahinoam der Jesreelitin / vnd Abigail der Nabals weib der Charmelitin.
+27:4 Vnd da Saul angesagt ward / das Dauid gen Gath geflohen were / sucht er nicht mehr.
+27:5 VND Dauid sprach zu Achis / Hab ich gnade fur deinen augen funden / so las mir geben einen Raum in der Stedte einer auff dem Lande / das ich drinnen wone / Was sol dein Knecht in der königlichen Stad bey dir wonen?
+27:6 Da gab jm Achis des tags Ziklag / Daher ist Ziklag der Könige Juda bis auff diesen tag.
+27:7 Die zeit aber / die Dauid in der Philister lande wonet / ist ein jar vnd vier monden.
+27:8 DAuid aber zoch hinauff sampt seinen Mennern / vnd fiel ins Land der Gessuriter vnd Girsiter vnd Amalekiter / Denn diese waren die Einwoner von alters her dieses Lands / als man kompt gen Sur / bis an Egyptenland.
+27:9 Da aber Dauid das Land schlug / lies er weder Man noch Weib leben / vnd nam schaf / rinder / esel / kamel vnd Kleider / vnd keret wider vnd kam zu Achis.
+27:10 Wenn den Achis sprach / Seid jr heute nicht eingefallen? So sprach Dauid / Gegen dem mittag Juda / vnd gegen dem mittag der Jerahmeeliter / vnd gegen mittag der Keniter.
+27:11 Dauid aber lies weder Man noch Weib lebendig gen Gath komen / vnd gedacht / Sie möchten wider vns reden vnd schwetzen. Also thet Dauid / vnd das war seine weise / so lange er wonet in der Philister lande.
+27:12 Darumb gleub Achis Dauid / vnd gedacht / Er hat sich stinckend gemacht fur seinem volck Jsrael / Darumb sol er jmer mein Knecht sein.

@@ -1,0 +1,10 @@
+1 MACCABEES 6-8
+2026-12-02. Checker passed: py check.py --book "1 Maccabees" --range 6-8. No warn lines.
+
+RENDERINGS
+allein in 6:25 and 6:59 = alone.
+erwelet in 7:37 = elected. HERR = the LORD. Dauid in 7:32 = Dauid.
+Gottesdienst in 7:34 = service of God. Sennaherib kept.
+8:14 printed "14Vnd" read without the stray 14.
+Gallos = Gauls. Persen = Perses. Eumeni, Eupolemus, Eleasar kept.
+No Kirche, so no church. No Heiland in this range.

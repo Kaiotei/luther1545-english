@@ -1,0 +1,58 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 18
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 But he told them a parable of this, that one should pray at all times, and not become weary,
+18:2 and said, There was a judge in a city who did not fear before God, and shrank from no human.
+18:3 But there was a widow in that same city, who came to him and said, Rescue me from my adversary.
+18:4 And he would not for a long time. But after that he thought by himself, Even if I do not fear before God, nor shrink from any human,
+18:5 yet because this widow makes me so much trouble, I will rescue her, so that she not at last come and deafen me.
+NOTE: That is, that she not plague and torment me, as one says of the lechers, How well this human plagues me.
+18:6 Then the Lord said, Hear here what the unrighteous judge says.
+18:7 But should God not also rescue his chosen ones, who call to him day and night, and should he have patience over it?
+18:8 I say to you, he will rescue them in a shortness. Yet when the son of man will come, do you think that he will also find faith on earth?
+18:9 But he told such a parable to some who presumed of themselves that they were pious, and despised the others.
+18:10 Two humans went up into the temple to pray, one a Pharisee, the other a toll-collector.
+18:11 The Pharisee stood and prayed by himself thus, I thank you, God, that I am not like the other people, robbers, unrighteous ones, adulterers, or also like this toll-collector.
+18:12 I fast twice in the week, and give the tenth of everything that I have.
+18:13 And the toll-collector stood far off, and would not even lift his eyes up toward heaven, but struck on his breast, and said, God, be gracious to me, a sinner.
+18:14 I say to you, this one went down justified into his house, before that one. For whoever lifts himself up will be lowered. And whoever lowers himself will be lifted up.
+NOTE: That is, that one is not righteous, but has gone home condemned. It is a Hebraism, and is said negatively. As Psalm 118, It is good to trust in the LORD, rather than to trust in princes, that is, not in princes. The Hebrew letter Mem brings this about. So also Matthew 21, Whores and knaves will come into heaven before you. Before you, that is, you not.
+18:15 They also brought young little children to him, that he should touch them. But when the disciples saw it, they threatened them.
+18:16 But Jhesus called them to himself, and said, Let the little children come to me, and do not hinder them. For of such is the kingdom of God.
+18:17 Truly I say to you, whoever does not take the kingdom of God as a child will not come in.
+XREF: Matt. 19; Mar. 10.
+18:18 And a chief asked him and said, Good master, what must I do, that I inherit eternal life?
+18:19 But Jhesus said to him, Why do you call me good? No one is good except the only God.
+18:20 You know the commandments well. You shall not break marriage. You shall not kill. You shall not steal. You shall not speak false witness. You shall honor your father and your mother.
+18:21 But he said, I have kept all that from my youth up.
+18:22 When Jhesus heard that, he said to him, One thing still fails you. Sell everything that you have, and give it to the poor. Then you will have a treasure in heaven. And come, and follow after me.
+NOTE: That is, everything fails you, as above, Matth. 19. But selling is as above, Luc. 12.
+18:23 When he heard that, he became sad, for he was very rich.
+XREF: Mat. 19; Mar. 10; Exod. 20.
+18:24 But when Jhesus saw that he had become sad, he said, How hard will the rich come into the kingdom of God.
+18:25 It is easier that a camel go through a needle's eye, than that a rich one come into the kingdom of God.
+18:26 Then those who heard that said, Who then can be saved?
+18:27 But he said, What is impossible with the humans is possible with God.
+XREF: Matth. 19; Mar. 10.
+18:28 Then Petrus said, See, we have left everything, and have followed after you.
+18:29 He said to them, Truly I say to you, there is no one who leaves a house, or parents, or brothers, or wife, or child, for the sake of the kingdom of God,
+18:30 who does not receive it back manifold, in this time, and in the world to come, eternal life.
+18:31 But he took the twelve to himself, and said to them, See, we go up to Jerusalem, and everything will be completed that is written through the prophets of the son of man.
+18:32 For he will be handed over to the Gentiles, and he will be mocked and shamed and spit on,
+18:33 and they will scourge him and kill him, and on the third day he will rise again.
+18:34 But they understood none of it. And the speech was hidden from them. And they did not know what that was said.
+XREF: Mat. 20; Mar. 10.
+18:35 But it happened, when he came near to Jericho, a blind one sat at the way, and begged.
+18:36 But when he heard the people that went through, he inquired what that was.
+18:37 Then they announced to him, Jhesus of Nazareth was going by.
+18:38 And he called and said, Jhesu, you son of Dauid, have mercy on me.
+18:39 But those who went in front threatened him, that he should be silent. But he cried much more, You son of Dauid, have mercy on me.
+18:40 But Jhesus stood still, and had him led to himself. But when they brought him near to him, he asked him,
+18:41 and said, What do you want that I do for you? He said, Lord, that I may see.
+18:42 And Jhesus said to him, Be seeing. Your faith has helped you.
+18:43 And at once he became seeing, and followed after him, and praised God. And all the people that saw this praised God.

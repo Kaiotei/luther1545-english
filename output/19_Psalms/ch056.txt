@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 56
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+56:1 A golden jewel of Dauid, of the mute dove among the strangers, when the Philistines seized him at Gath.
+NOTE: Dauid had to be mute like a dove, that is, keep silent and not accuse King Saul among the Philistines.
+XREF: 1. Reg. 21.
+56:2 God, be gracious to me, for humans want to sink me; daily they fight and put me in anguish.
+56:3 My enemies sink me daily; for many fight proudly against me.
+NOTE: Saul's courtiers chase me into exile, and I must always live in flight.
+56:4 When I am afraid, I hope in you.
+56:5 I will boast of God's word; in God I will hope and not fear; what should flesh do to me?
+XREF: Jesa. 12.; Psal. 118.; Ebre. 13.
+56:6 Daily they attack my words; all their thoughts are that they may do me evil.
+56:7 They hold together and lurk, and watch my heels, how they may catch my soul.
+56:8 What evil they do is already forgiven. God, push such people down without any grace.
+NOTE: What they do, that is indulgence.
+56:9 Count my flight; gather my tears into your sack; without doubt you count them.
+NOTE: You know how many there are and do not forget them.
+56:10 Then my enemies will have to turn back; when I call, I become aware that you are my God.
+56:11 I will boast of God's word; I will boast of the LORD's word.
+56:12 In God I hope and do not fear; what can humans do to me?
+XREF: Psal. 118.
+56:13 I have vowed to you, God, that I will thank you.
+56:14 For you have rescued my soul from death, my feet from slipping, that I may walk before God in the light of the living.

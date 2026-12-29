@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — 2 Maccabees (2 Makkabäer) 14
+# German short name: 2Makk
+# Folder: 73_2_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 NAch dreien jaren darnach / vernam Judas vnd die seinen / Das Demetrius Seleuci son / zu Tripoli mit grossem Volck vnd viel Schiffen ankomen /
+14:2 vnd das Land eingenomen / vnd Antiochum / sampt Lysian des selben Vormünden erschlagen hatte.
+14:3 Alcimus aber / der zuuor Hoherpriester gewest / vnd schendlich abgefallen war / zur zeit der verfolgung / Vnd nu dacht / Das er weder beim leben bleiben / noch wider zum Hohenpriester ampt komen möchte /
+14:4 der zoch zum könige Demetrio / im hundert vnd ein vnd funffzigsten jar / vnd bracht jm eine güldene Kron vnd Palmen vnd Olezweige / die in den Tempel gehöreten /
+14:5 Vnd den ersten tag verzog er / bis er seine zeit ersahe / die jm hülffe zu seiner wüterey. DA jn nu Demetrius in den Rat foddern / vnd fragen lies / Wie es vmb die Jüden stünde / vnd was sie furhetten?
+14:6 Antwort er also / Die Jüden die sich die Fromen nennen / welcher Heubtman ist Judas Maccabeus / erregen jmerdar Krieg vnd Auffrhur / vnd lassen deim Reich keinen frieden.
+14:7 Haben auch mich meiner veterlichen herrligkeit / nemlich / des Priesterthums / beraubet / Darumb bin ich hie her komen /
+14:8 Zum ersten / dem Könige zu gut / vnd das ichs trewlich meine. Zum andern / das ich auch meinem Volck gern wolt ratschaffen / Denn mit solcher vnordnung wird vnser gantzes Geschlecht vntergehen.
+14:9 Darumb wolte der König in die sachen sehen / vnd nach seiner berümbten gütigkeit / dem Lande vnd vnserm gantzen Geschlecht in dieser sachen raten vnd helffen /
+14:10 Denn weil Judas lebet / ist es nicht müglich / das friede im Lande werde.
+14:11 DA er solchs geredt hatte / ergrimmeten die andern auch wider den Judam / Vnd verhetzten den Demetrium wider jn /
+14:12 Das er als bald Nicanor den Heubtman vber den Elephanten zeug foddert / vnd jn zum Heubtman wider die Jüden verordnet.
+14:13 Vnd befalh jm / das er Judam vmbbringen / vnd seinen Hauffen zutrennen / vnd Alcimum zum Hohenpriester einsetzen solt.
+14:14 Da schlugen sich zum Nicanor alle die Heiden / so Judas aus dem Lande veriaget hatte / vnd hoffeten der Jüden vnglück solt jr glück sein.
+14:15 ALS nu Judas vnd die seinen höreten / Das Nicanor wider sie zöge / vnd die Heiden allenthalben sich mit hauffen zu jm schlügen / Bestreweten sie sich mit asschen / vnd rieffen Gott an / der sein Volck von der Welt her er halten / vnd seinem Heufflin offenbarlich geholffen hatte.
+14:16 Da jnen nu jr Heubtman gebot / machten sie sich auff / vnd stiessen auff die Feinde beim flecken Dessa.
+14:17 Simon aber Judas bruder greiff Nicanor an / vnd Nicanor wer schier geschlagen / weil jn die Feinde angriffen / ehe ehr jr gewar ward.
+14:18 Da nu Nicanor höret / das Judas solche küne Leute bey sich hette / die Leib vnd gut getrost wagten fur jr Vaterland / furcht er sich / vnd wolt keine Schlacht mit jnen thun /
+14:19 Sondern sandte zu jm Possidonium / Theodotum vnd Mathathiam / frieden mit jm zu machen.
+14:20 Da sie nu lang drob beratschlagten vnd jr Heubtman dem Volck alle sache furhielt / vnd sie der sache einig waren / bewilligten sie in den Vertrag /
+14:21 Vnd stimmeten einen tag / da die beide allein zu hauff komen solten. DA nu der tag kam / setzet man jglichem einen Stuel.
+14:22 Vnd Judas verordnet etliche in jrem Harnisch / nicht fern dauon / Das die Feinde nicht vnuersehens jm einen tück beweiseten / vnd redten mit einander jre notdurfft.
+14:23 Vnd Nicanor bleib eine zeitlang zu Jerusalem / vnd nam nichts fur wider sie / vnd lies sein Kriegsvolck abziehen /
+14:24 vnd hielt den Judam ehrlich fur den Leuten / vnd that sich freundlich zu jm.
+14:25 Vermanete jn auch / Das er ein Weib nemen vnd Kinder zeugen solt / Also nam Judas ein Weib / vnd hatte guten friede / vnd wartet seiner narung.
+14:26 DA nu Alcimus sahe / das diese Zween eins mit einander waren / vnd frieden gemacht hatten / zoch er wider vmb zum Demetrio / vnd verklagte den Nicanor / das er vntrew worden were / Denn er hette Judam / des Königs feind / an seine stat zum Hohenpriester gemacht /
+14:27 Da ward der König / durch des Bösewichts lügen / bewegt / vnd seer zornig / vnd schreib dem Nicanor / Das jm gar nichts gefiele / das er einen frieden mit den Jüden gemacht hette / Vnd gebot jm / er solte eilends den Maccabeum fahen / vnd gen Antiochiam schicken.
+14:28 ALs nu solcher befelh dem Nicanor zukam / ward er betrübt / vnd war vbel zufrieden / das er nicht solt glauben halten / So doch Judas nichts verschuldet hette.
+14:29 Aber doch weil er wider den König nicht thun thurste / gedacht er jn mit list zu fahen.
+14:30 Da aber Maccabeus mercket / das er sich vnfreundlicher gegen jm stellet weder zuuor / vnd lies sich wol düncken / es bedeutet nichts guts / nam er etliche zu sich / vnd verbargen sich fur jm.
+14:31 ALs aber Nicanor sahe / das jm Maccabeus klüglich zuuor komen war / gieng er hinauff zu dem schönen heiligen Tempel / vnd gebot den Priestern so da opfferten / sie solten jm den Man her aus geben.
+14:32 Da sie aber hoch vnd tewr schwuren / sie wüsten nicht wo er were / Recket er seine rechte Hand gegen dem Tempel /
+14:33 vnd schwur / Werdet jr mir den Judam nicht gebunden vberantworten / So wil ich dis Gotteshaus schleiffen / vnd den Altar vmbreissen / vnd dem Bacho eine schöne Kirche an die stat setzen /
+14:34 Vnd da er dis geredt hatte / gieng er dauon. DJe Priester aber reckten jre Hende auff gen Himel / vnd rieffen den an / der allezeit vnser Volck beschützt hat /
+XREF: 1. Mac. 7.
+14:35 vnd sprachen / HERR wiewol du keines dings darffest / Hat es dir dennoch wolgefallen / das dein Tempel / darin du wonest / vnter vns sein solt.
+14:36 Darumb du heiliger Gott / dem allein gehöret alles was Heilig ist / beware fort an dein Haus / welches wir newlich gereinigt haben / Das es nicht wider verunreiniget werde / Vnd stopffe die bösen Meuler.
+14:37 ES ward aber Nicanori angezeigt einer aus den Eltesten zu Jerusalem mit namen Rhazis / das er ein Man were / der das veterlich Gesetz lieb / vnd allenthalben ein gut lob / vnd solche gunst vnter seinen Bürgern hette / das jn jederman der Jüden vater hies.
+14:38 Auch war er vor dieser zeit darumb verklagt vnd verfolget gewest / vnd hatte Leib vnd Leben manlich gewagt / vber der Jüden glauben.
+14:39 Da nu Nicanor sich erzeigen wolt / wie bitter feind er den Jüden were / sandte er vber fünff hundert Kriegsknechte / die jn solten fahen /
+14:40 Denn er meinet / wenn er jn gefangen hette / er würde jnen einen grossen schaden zuwenden.
+14:41 Da sie aber an dem Thurn / darin er war / das Thor stürmeten / vnd fewr bringen hiessen / vnd das Thor anzündten / Vnd er merckt / das er gefangen were / wolt er sich selbs erstechen /
+NOTE: Dis stück verdampt S. Augustinus billich / Darumb auch dis Buch nichts hat gegolten bey den alten Vetern / Wie wol auch sonst viel Jüdentzens drinnen ist.
+14:42 Denn er wolt lieber ehrlich sterben / denn den Gottlosen in die hende komen / vnd von jnen schendlich gehönet werden. Aber in der angst traff er sich nicht recht.
+14:43 DA sie nu mit hauffen zu jm einfielen / entlieff er auff die mauren / vnd stürtzt sich manlich hin ab vnter die Leute.
+14:44 Sie wichen jm aber / das er raum hette / Vnd er fiel auff die lenden /
+14:45 Er lebet aber gleich wol noch. Vnd macht sich in eim grimmen auff / wie wol er seer blutet / vnd die Wunden jm weh thaten / vnd lieff durch das Volck / vnd trat auff einen hohen felsen.
+14:46 Vnd da er gar verblutet hatte / nam er noch die Dermer aus dem Leibe / vnd warff sie vnter die Kriegsknechte / Vnd rieff zu Gott / der vber leben vnd geist HERR ist. Er wolte jm dis alles widergeben / Vnd starb also.

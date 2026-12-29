@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 40
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+40:1 Ein Psalm Dauids / vor zu singen.
+40:2 JCh harret des HERRN / Vnd er neiget sich zu mir / vnd höret mein schreien.
+40:3 Vnd zoch mich aus der grawsamen Gruben / vnd aus dem Schlam / Vnd stellet meine füsse auff einen Fels / das ich gewis tretten kan.
+40:4 Vnd hat mir ein Newlied in meinen Mund gegeben / zu loben vnsern Gott / Das werden viel sehen / vnd den HERRN fürchten / vnd auff jn hoffen.
+40:5 WOl dem / der seine hoffnung setzt auff den HERRN / Vnd sich nicht wendet zu den Hoffertigen / vnd die mit Lügen vmbgehen.
+40:6 HERR mein Gott / gros sind deine Wunder vnd deine Gedancken / Die du an vns beweisest / Dir ist nichts gleich / Jch wil sie verkündigen vnd dauon sagen / wiewol sie nicht zu zelen sind.
+40:7 OPffer vnd speisopffer gefallen dir nicht / Aber die Ohren hastu mir auffgethan / Du wilt weder Brandopffer noch Sündopffer.
+XREF: Ebre. 10.
+40:8 Da sprach ich / Sihe / Jch kome / Jm Buch ist von mir geschrieben.
+40:9 Deinen willen / mein Gott / thu ich gerne / Vnd dein Gesetz hab ich in meinem hertzen.
+40:10 JCh wil predigen die Gerechtigkeit in der grossen Gemeine / Sihe / Jch wil mir meinen Mund nicht stopffen lassen / HERR / das weissestu.
+40:11 DEine Gerechtigkeit verberge ich nicht in meinem hertzen / Von deiner Warheit vnd von deinem Heil rede ich / Jch verhele deine Güte vnd Trewe nicht / fur der grossen Gemeine.
+40:12 DV aber HERR / woltest deine Barmhertzigkeit von mir nicht wenden / Las deine Güte vnd Trewe allwege mich behüten.
+40:13 Denn es hat mich vmbgeben leiden on zal / Es haben mich meine Sünde ergriffen / das ich nicht sehen kan / Jr ist mehr denn har auff meinem Heubt / Vnd mein hertz hat mich verlassen.
+NOTE: Das mir das gesicht vergehet / fur grossem wehe.
+40:14 Las dirs gefallen HERR / das du mich errettest / Eile HERR mir zu helffen.
+40:15 SChemen müssen sich vnd zu schanden werden / die mir nach meiner Seelen stehen / das sie die vmbbringen / Zu rück müssen sie fallen / vnd zu schanden werden / die mir vbels gönnen.
+40:16 Sie müssen in jrer schande erschrecken / Die vber mich schreien / Da / da.
+40:17 ES müssen sich frewen vnd frölich sein / alle die nach dir fragen / Vnd die dein Heil lieben / müssen sagen allwege / Der HERR sey hoch gelobt.
+40:18 Denn ich bin Arm vnd Elend / Der HERR aber sorget fur mich / du bist mein Helffer vnd Erretter / Mein Gott verzeuch nicht.

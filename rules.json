@@ -1,0 +1,86 @@
+{
+  "_about": [
+    "Glossary rules enforced by check.py. A failing rule fails the chapter.",
+    "Each rule is checked per verse block (verse text plus its NOTE lines).",
+    "if_source: regex that must match the German for the rule to apply (omit = always applies).",
+    "unless_source: regex; if it matches the German, the rule does not apply.",
+    "forbid_english: regex that must NOT match the English.",
+    "require_english: regex that MUST match the English.",
+    "Regexes are case-insensitive unless \"case_sensitive\": true.",
+    "USER_LAW.txt outranks every rule here. If a rule fights the German, fix the rule."
+  ],
+  "rules": [
+    {
+      "id": "busse-not-penance",
+      "if_source": "bu(ss|ß)",
+      "forbid_english": "\\bpenance\\b",
+      "message": "Busse is repentance, never penance"
+    },
+    {
+      "id": "gnade-not-favor",
+      "if_source": "gnade",
+      "forbid_english": "\\bfavou?r",
+      "message": "Gnade is grace, not favor (Hulde may be favor)",
+      "unless_source": "huld"
+    },
+    {
+      "id": "justify-only-for-rechtfertigen",
+      "unless_source": "rechtfertig",
+      "forbid_english": "\\bjustif",
+      "message": "justify/justified only where the German has rechtfertigen; gerecht werden = become righteous"
+    },
+    {
+      "id": "church-only-for-kirche",
+      "unless_source": "kirch",
+      "forbid_english": "\\bchurch",
+      "message": "church only where the German has Kirche; Gemeine = congregation"
+    },
+    {
+      "id": "heiland-savior",
+      "if_source": "\\bhe[iy]land",
+      "require_english": "\\bSavio(u)?rs?\\b",
+      "message": "Heiland is Savior"
+    },
+    {
+      "id": "names-as-printed",
+      "case_sensitive": true,
+      "forbid_english": "\\b(David|Isaiah|Elijah)\\b",
+      "unless_source": "\\b(David|Isaiah|Elijah)\\b",
+      "message": "names stay as Luther printed them: Dauid, Jsaias, Elias"
+    },
+    {
+      "id": "names-as-printed-jhesus",
+      "case_sensitive": true,
+      "forbid_english": "\\bJesus\\b",
+      "unless_source": "\\bJesus\\b",
+      "message": "names stay as Luther printed them: Jhesus (Jesus only where the print has Jesus, e.g. Col 4:11)"
+    },
+    {
+      "id": "anbeten-worship-not-pray",
+      "if_source": "\\b(?:anbet|angebet|betet\\w*\\s+an)",
+      "unless_source": "\\bbeten\\b|\\bbete\\b|\\bbetet\\b(?!\\s+an)",
+      "forbid_english": "\\bpray\\w*\\b",
+      "message": "ENHG anbeten means worship, not pray (reserve pray for beten)"
+    },
+    {
+      "id": "geschichten-events-not-stories",
+      "if_source": "\\bgeschicht(?:e|en)?\\b",
+      "forbid_english": "\\bstor(?:y|ies)\\b",
+      "message": "ENHG Geschichte(n) means event(s)/happening(s), not story/stories"
+    },
+    {
+      "id": "mose-as-printed",
+      "case_sensitive": true,
+      "if_source": "\\bMose\\b",
+      "unless_source": "\\b(?:Moses|Mosi)\\b",
+      "forbid_english": "\\bMoses\\b",
+      "message": "printed Mose stays Mose (Moses only where the print has Moses or Latin genitive Mosi)"
+    },
+    {
+      "id": "steupen-flog-not-dust",
+      "if_source": "(?:ge)?steup",
+      "forbid_english": "\\bdust(?:ed|ing|s)?\\b",
+      "message": "ENHG steupen/gesteupt means flog/scourge/beat, never dust"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 35
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 VND der HERR redet mit Mose auff dem gefilde der Moabiter / am Jordan gegen Jeriho / vnd sprach.
+35:2 Gebeut den kindern Jsrael / das sie den Leuiten stedte geben von jren Erbgütern / das sie wonen mügen /
+35:3 Dazu die vorstedte vmb die stedte her solt jr den Leuiten auch geben / Das sie in den Stedten wonen / vnd in den Vorstedten jr vieh / vnd gut vnd allerley thier haben.
+XREF: Josu. 21.
+35:4 DJe weite aber der Vorstedte / die sie den Leuiten geben / sol tausent ellen ausser der Stadmauren vmb her haben.
+35:5 So solt jr nu messen aussen an der Stad von der ecken gegen dem Morgen zwey tausent ellen / Vnd von der ecken gegen Mittag zwey tausent ellen / Vnd von der ecken gegen dem Abend zwey tausent ellen / Vnd von der ecken gegen Mitternacht zwey tausent ellen / das die Stad im mittel sey / Das sollen jre Vorstedte sein.
+NOTE: Das ist Geometrica proportione geredt / nemlich / Die Vorstad / sol rings vmb her an der Stad / tausent ellen weit sein / vnd eine jgliche seite der Stad / zwey tausent ellen lang. Das heisst auff Deudsch / die Vorstad sol halb so weit sein / als eine seite der stad lang ist / Sie sey vierecket / rund / dreyecket oder wie sie kan / So sol man sie messen vnd in vier seiten teilen / Vnd darnach sie gros oder klein ist / wird die Vorstad auch gros oder klein / vt sic.
+35:6 VND vnter den Stedten / die jr den Leuiten geben werdet / sollet jr sechs Freistedte geben / das da hin ein fliehe / wer einen Todschlag gethan hat. Vber dieselben solt jr noch zwo vnd vierzig Stedte geben /
+NOTE: Freystedte.
+35:7 Das alle stedte / die jr den Leuiten gebt / seien acht vnd vierzig mit jren Vorstedten.
+35:8 Vnd solt der selben deste mehr geben / von denen / die viel besitzen vnter den kindern Jsrael / vnd deste weniger von denen / die wenig besitzen / Ein jglicher nach seinem Erbteil / das jm zugeteilet wird / sol stedte den Leuiten geben.
+XREF: Deut. 4.; Josu. 21.
+35:9 VND der HERR redet mit Mose / vnd sprach /
+35:10 Rede mit den kindern Jsrael / vnd sprich zu jnen / Wenn jr vber den Jordan ins land Canaan kompt /
+35:11 solt jr Stedte auswelen / das Freistedte seien / da hin fliehe / der einen Todschlag vnuersehens thut.
+35:12 Vnd sollen vnter euch solche Freistedte sein fur dem Blutrecher / das der nicht sterben müsse / der einen Todschlag gethan hat / Bis das er fur der Gemeine fur gericht gestanden sey.
+35:13 Vnd der Stedte / die jr geben werdet / sollen sechs Freistedte sein /
+35:14 Drey solt jr geben disseid des Jordans / vnd drey im lande Canaan.
+35:15 Das sind die sechs Freistedte / beide den kindern Jsrael vnd den Frembdlingen vnd den Hausgenossen vnter euch / das da hin fliehe / wer einen Todschlag gethan hat vnuersehens.
+XREF: Deut. 19.; Josu. 20.
+35:16 WEr jemand mit einem Eisen schlecht das er stirbt / der ist ein Todschleger / vnd sol des tods sterben.
+NOTE: Todschleger.
+35:17 Wirfft er jn mit einem Stein (da mit jemand mag getödtet werden) das er dauon stirbt / so ist er ein Todschleger / vnd sol des tods sterben.
+35:18 Schlegt er jn aber mit einem Holtz (damit jemand mag tod geschlagen werden) das er stirbet / so ist er ein Todschleger / vnd sol des tods sterben.
+35:19 Der Recher des bluts sol den Todschleger zum tod bringen / Wie er geschlagen hat / sol man jn wider tödten.
+35:20 Stösset er jn aus hass / Oder wirfft etwas auff jn aus list / das er stirbet /
+35:21 Oder schlegt jn durch feindschafft mit seiner hand / das er stirbt / So sol er des tods sterben der jn geschlagen hat / denn er ist ein Todschleger / Der Recher des bluts sol jn zum tod bringen.
+XREF: Exod. 21.
+35:22 WEnn er jn aber on gefehr stösset on feindschafft / Oder wirffet jrgend etwas auff jn vnuersehens /
+35:23 Oder jrgend einen Stein (dauon man sterben mag / vnd hats nicht gesehen) auff jn wirfft das er stirbt / vnd er ist nicht sein feind / hat jm auch kein vbels gewolt /
+35:24 So sol die Gemeine richten zwischen dem der geschlagen hat / vnd dem Recher des bluts in diesem gericht.
+35:25 Vnd die Gemeine sol den Todschleger erretten von der hand des Blutrechers / vnd sol jn widerkomen lassen zu der Freistad / dahin er geflohen war / Vnd sol daselbs bleiben bis das der Hohepriester sterbe / den man mit dem heiligen Ole gesalbet hat.
+XREF: Deut. 19.
+35:26 WJrd aber der Todschleger aus seiner Freienstad grentze gehen / da hin er geflohen ist /
+35:27 vnd der Blutrecher findet jn ausser der grentzen seiner Freienstad / vnd schlecht jn tod / der sol des bluts nicht schüldig sein.
+35:28 Denn er solt in seiner Freienstad bleiben / Bis an den tod des Hohenpriesters / vnd nach des Hohenpriesters tod wider zum Lande seines Erbguts komen.
+35:29 Das sol euch ein Recht sein bey ewren Nachkomen / wo jr wonet.
+35:30 DEn Todschleger sol man tödten nach dem mund zweier Zeugen / Ein Zeuge sol nicht antworten vber eine Seele zum tode.
+35:31 Vnd jr solt keine versünung nemen vber die seele des Todschlegers / denn er ist des tods schüldig / vnd er sol des tods sterben.
+35:32 Vnd solt keine versünung nemen vber dem / der zur Freistad geflohen ist / das er widerkome zu wonen im Lande / Bis der Priester sterbe.
+XREF: Deut. 17.; Deut. 19.
+35:33 VND schendet das Land nicht / darinnen jr wonet / Denn wer blut schüldig ist / der schendet das Land / vnd das Land kan vom blut nicht versünet werden / das drinnen vergossen wird / On durch das blut des / der es vergossen hat.
+35:34 Verunreiniget das Land nicht / darinnen jr wonet / darinnen ich auch wone / Denn ich bin der HERR / der vnter den kindern Jsrael wonet.

@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Galatians (Galater) 3
+# German short name: Gal
+# Folder: 48_Galatians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 O Jr vnuerstendigen Galater / Wer hat euch bezaubert / das jr der warheit nicht gehorchet? Welchen Christus Jhesus fur die augen gemalet war / vnd jtzt vnter euch gecreutziget ist.
+3:2 Das wil ich alleine von euch lernen / Habt jr den Geist empfangen / durch des Gesetzs werck / Oder durch die predigt vom glauben?
+3:3 Seid jr so vnuerstendig? Jm Geist habt jr angefangen / Wolt jrs denn nu im Fleisch volenden?
+3:4 Habt jr denn so viel vmb sonst erlitten? Jsts anders vmb sonst.
+3:5 Der euch nu den Geist reichet / vnd thut solche Thatten vnter euch / Thut ers durch des Gesetzes werck? Oder durch die predigt vom glauben?
+3:6 gleich wie abraham hat gott gegleubet / vnd es ist jm gerechnet zur gerechtigkeit.
+3:7 So erkennet jr ja nu / Das die des Glaubens sind / das sind Abrahams kinder.
+XREF: Gen. 15.
+3:8 DJe Schrifft aber hat es zuuor ersehen / Das Gott die Heiden durch den glauben gerecht macht. Darumb verkündiget sie dem Abraham / Jn dir sollen alle Heiden gesegenet werden.
+3:9 Also werden nu / die des glaubens sind / gesegenet mit dem gleubigen Abraham.
+3:10 Denn die mit des Gesetzes wercken vmbgehen / die sind vnter dem Fluch. Denn es stehet geschrieben / Verflucht sey jederman / der nicht bleibt in alle dem / das geschrieben stehet in dem buch des Gesetzes / das ers thue.
+XREF: Gen. 12; Deut. 27.
+3:11 DAs aber durchs Gesetz niemand gerecht wird fur Gott / ist offenbar / Denn der Gerechte wird seines Glaubens leben.
+3:12 Das Gesetz aber ist nicht des glaubens / Sondern der Mensch der es thut / wird dadurch leben /
+3:13 Christus aber hat vns erlöset von dem Fluch des Gesetzes / da Er ward ein Fluch fur Vns (Denn es stehet geschrieben / Verflucht ist jederman der am Holtz hanget)
+3:14 Auff das der segen Abrahe vnter die Heiden keme / in Christo Jhesu / vnd wir also den verheissen Geist empfiengen / durch den Glauben.
+XREF: Aba. 2; Rom. 1; Leu. 18; Deut. 21.
+3:15 LJeben Brüder / Jch wil nach menschlicher weise reden. Verachtet man doch eines Menschen testament nicht (wenn es bestetiget ist) vnd thut auch nichts dazu.
+3:16 Nu ist je die Verheissung Abrahe vnd seinem Samen zugesagt. Er spricht nicht / durch die Samen / als durch viele / sondern als durch einen / Durch deinen Samen / welcher ist Christus.
+3:17 Jch sage aber dauon / Das Testament / das von Gott zuuor bestetiget ist auff Christum / wird nicht auffgehaben / das die Verheissung solte durchs Gesetz auffhören / welches gegeben ist vber vierhundert vnd dreissig jar hernach.
+3:18 Denn so das Erbe durch das Gesetz erworben würde / So würde es nicht durch Verheissunge gegeben / Gott aber hats Abraham durch Verheissung frey geschenckt.
+XREF: Ebre. 9; Gen. 22; Rom. 4
+3:19 WAs sol denn das Gesetz? Es ist dazu komen vmb der Sünde willen / Bis der Samen keme / dem die Verheissunge geschehen ist / Vnd ist gestellet von den Engeln / durch die hand des Mitlers.
+NOTE: Gott hat Abraham das Erbe / das ist / Gerechtigkeit vnd ewiges Leben aus gnade zugesagt / was hülfft denn das Gesetz? Antwort. Das Gesetz offenbaret vnd mehret die sunde / so es viel foddert / das wir nicht vermögen. Vnd offenbaret sie darumb / das wir erkennen / das Gott aus gnaden gerecht mache / wenn das Gesetz allein gnug were / frum zu machen / was dürfften wir der verheissen gnade?
+NOTE: Mosi / welcher Mitler zwischen Gott vnd dem Volck war. Es hette aber keines Mitlers bedurfft / so das volck hette das gesetz hören mögen / Exo. 20 vnd Deu. 5 So sie es nu nicht hören mögen / Wie mag sie das Gesetz frum machen? Gott aber ist einig / das ist / Er ist alleine / vnd hat seines gleichen nicht / Darumb on Mitler nicht mit jm zu handeln ist / als auch Hiob sagt.
+3:20 Ein mitler aber ist nicht eines einigen mitler / Gott aber ist einig.
+3:21 Wie? Jst denn das Gesetz wider Gottes verheissen? Das sey ferne. Wenn aber ein Gesetz gegeben were das da kündte lebendig machen / So keme die Gerechtigkeit warhafftig aus dem Gesetze.
+3:22 Aber die Schrifft hat es alles beschlossen vnter die Sünde / Auff das die verheissung keme / durch den glauben an Jhesum Christum / gegeben denen / die da gleuben.
+XREF: Rom. 11.
+3:23 EHe denn aber der glaube kam / wurden wir vnter dem Gesetz verwaret vnd verschlossen / auff den glauben / der da solte offenbart werden.
+3:24 Also ist das Gesetz vnser Zuchtmeister gewesen auff Christum / das wir durch den glauben gerecht würden.
+3:25 Nu aber der glaube komen ist / sind wir nicht mehr vnter dem Zuchtmeister.
+3:26 Denn jr seid alle Gottes Kinder / durch den glauben an Christo Jhesu.
+3:27 Denn wie viel ewer getaufft sind / die haben Christum angezogen.
+3:28 Hie ist kein Jüde noch Grieche / hie ist kein Knecht noch Freier / hie ist kein Man noch Weib / Denn jr seid allzumal einer in Christo Jhesu.
+3:29 Seid jr aber Christi / so seid jr ja Abrahams samen / vnd nach der verheissunge Erben.

@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 71
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+71:1 LORD, I trust in you; let me never come to shame.
+71:2 Rescue me through your righteousness and help me out; incline your ears to me and help me.
+71:3 Be a strong refuge to me, where I may always flee, you who have promised to help me; for you are my rock and my fortress.
+71:4 My God, help me out of the hand of the godless, out of the hand of the unjust and tyrant.
+71:5 For you are my confidence, Lord LORD, my hope from my youth on.
+71:6 On you I have relied from my mother's womb on; you drew me out of my mother's womb; my boasting is always of you.
+71:7 I am before many like a wonder, but you are my strong confidence.
+71:8 Let my mouth be full of your fame and of your praise daily.
+71:9 Do not cast me off in my old age; do not forsake me when I become weak.
+71:10 For my enemies speak against me, and those who lie in wait for my soul take counsel together,
+71:11 and say: God has forsaken him; chase after and seize him, for there is no rescuer.
+71:12 God, do not be far from me; my God, hurry to help me.
+71:13 Let those who are against my soul be ashamed and perish; let those who seek my misfortune be covered over with shame and scorn.
+71:14 But I will always wait, and will always make more of your fame.
+71:15 My mouth shall proclaim your righteousness, daily your salvation, which I cannot count at all.
+71:16 I go along in the strength of the Lord LORD; I praise your righteousness alone.
+71:17 God, you have taught me from youth up; therefore I proclaim your wonders.
+71:18 Also do not forsake me, God, in old age, when I become gray, until I proclaim your arm to children's children, and your strength to all who are yet to come.
+71:19 God, your righteousness is high, you who do great things; God, who is like you?
+71:20 For you let me experience much and great anguish, and make me alive again, and fetch me up again from the depth of the earth.
+71:21 You make me very great, and comfort me again.
+71:22 So I also thank you with psaltery-playing for your faithfulness, my God; I sing praise to you on the harp, you Holy One in Jsrael.
+71:23 My lips and my soul, which you have redeemed, are joyful and sing praise to you.
+71:24 My tongue also composes daily of your righteousness; for those who seek my misfortune must be ashamed and come to shame.

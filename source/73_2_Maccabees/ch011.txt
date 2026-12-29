@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — 2 Maccabees (2 Makkabäer) 11
+# German short name: 2Makk
+# Folder: 73_2_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 DA nu Lysias des Königs vormünde vnd Vetter vnd öberster Rat / dis alles erfure / thet es jm seer wehe /
+11:2 Vnd brachte zusamen achzig tausent Man / vnd den gantzen reisigen Zeug / vnd zog wider die Jüden / der meinung / Das er Heiden in die Stad setzen /
+11:3 vnd den Tempel zu seinem jerlichen nutz brauchen wolt / wie ander Heidenkirchen / vnd das Priesterthum jerlich verleihen.
+11:4 Er gedachte aber nicht / das Gott noch mechtiger were / Sondern trotzet auff den grossen Hauffen / den er zu Ross vnd Fuss hatte / vnd auff die achzig Elephanten.
+11:5 Als er nu in Judeam kam / lagerte er sich fur einen flecken Bethzura genant / der von Jerusalem bey fünff Feldwegs lag in einem Gebirge.
+11:6 DA aber Maccabeus vnd die seinen höreten / das er den Flecken stürmet / baten sie vnd der gantze Hauff mit süfftzen vnd threnen / den HERRN / Das er einen guten Engel senden wolte / der Jsrael hülffe.
+11:7 Vnd Maccabeus war der erste der sich rüstet / vnd vermanet die andern / Das sie sich mit jm wogen vnd jren Brüdern helffen wolten /
+11:8 Vnd zogen also mit einander aus. Als bald sie aber fur die stad Jerusalem hin aus kamen / Erschiene jnen Einer zu Ross in einem weissen kleide / vnd güldenem Harnisch / vnd zoch fur jnen her.
+11:9 Da lobten sie alle den barmhertzigen Gott / vnd wurden keck / das sie jre Feinde schlagen wolten / wenn sie gleich die wildesten Thier weren / vnd hetten eiserne mauren fur sich.
+11:10 Mit einem solchen mut reisete der gantze Zeug fort / sampt jrem Gehülffen / den jnen der barmhertzige Gott von Himel gesand hatte /
+11:11 Vnd grieffen jre Feinde an / wie die Lewen / vnd erschlugen jr eilff tausent zu fuss / vnd sechzehen hundert zu Ross.
+11:12 Vnd trieben die andern alle in die Flucht / das der meiste hauff / so dauon kam / wund war. Vnd Lysias selbs flohe auch schendlich / vnd entran.
+11:13 Es war aber Lysias ein vernünfftiger Man. DA er nu die Schlacht / die er verloren hatte / bey sich selbs bedachte / vnd sahe / Das das Jüdische volck vnüberwindlich war / weil jnen Gott der allmechtige so beystünde / schicket er zu jnen / vnd bot jnen Friede an /
+11:14 Vnd verhies jnen daneben / er wolte den König dahin vermügen / das er jr guter Freund würde.
+11:15 Maccabeus lies es jm wolgefallen / denn er sahe / das es das beste war. Vnd der König verwilliget in den vertrag / den Lysias mit Maccabeo vnd den Jüden gemacht hatte.
+XREF: 1. Mac. 6.
+11:16 VND den Brieff den Lysias den Jüden zuschreib / lautet also. Lysias / Entbeut den Jüden seinen Grus.
+11:17 JOhannes vnd Absolom ewre Gesandten / haben einen Brieff gebracht / vnd gebeten vmb die Sach / derhalben sie gesand waren.
+11:18 Was nu dem König anzuzeigen gewesen ist / hab ich gethan / Vnd er hat alles was nützlich ist / gewilliget.
+11:19 Werdet jr nu trew vnd glauben halten / So wil ich auch hinfurt mich bevleissigen / Das ich ewer bestes schaffe.
+11:20 Vnd von jeglichem Artickel in sonderheit / haben ewre vnd meine Gesandten befelh / euch weiter zu vnterrichten / Hie mit Gott befolhen.
+11:21 Datum im cxlviij. jare / am xxiiij. tage des monden Dioscori.
+11:22 DEs Königes Brieff lautet also. König Antiochus / Entbeut seinem Bruder Lysia seinen Grus.
+11:23 NAch dem vnser Vater von hinnen geschieden / vnd ein Gott worden ist / Jst vns nichts liebers / denn das Friede in vnserm Reich sey / da mit jederman des seinen warten könne.
+11:24 Nu hören wir / Das die Jüden nicht haben wollen willigen in die verenderung jres Gottesdiensts auff Heidnische Weise / sondern wollen bey jrem Glauben bleiben Vnd bitten derhalben / das man sie da bey wolle bleiben lassen.
+11:25 Weil wir es nu fur gut ansehen / das dis Volck auch im Frieden lebe / vnd stille sey / So ist vnser meinung / Das man jnen jren Tempel wider eingebe / vnd sie bey jrem Regiment vnd wesen / wie es jre Vorfaren gehalten / bleiben lasse.
+11:26 Darumb woltestu etliche zu jnen senden / vnd Friede mit jnen auffrichten / Auff das sie / wenn sie vnser meinung wissen / sicher seien / vnd jrs thuns on alle sorg warten mügen.
+11:27 Des königs brieff an die jüden / lautet also. DEr könig Antiochus / Entbeut dem Rat vnd der Gemeine der Jüden seinen Grus.
+11:28 Wenn es euch allen wolgienge / das höreten wir gerne / Vns gehet es noch wol.
+11:29 Es hat vns Menelaus bericht / wie jr begert in vnser Land zu reisen / vnd ewr Gewerbe bey vns zu treiben.
+11:30 Darumb alle die Jüden / so zwisschen hie vnd dem dreissigsten tag des Aprilis reisen werden / sollen frey sicher Geleit haben /
+11:31 sich zu halten mit essen vnd anderm nach jrem Gesetz / wie vor. Es sol auch keinem kein leid widerfaren / vmb des willen / so bis an her wider vns gethan ist.
+11:32 Des zum zeugnis hab ich Menelaum zu euch senden wollen / euch da von weiter zu berichten.
+11:33 Hie mit Gott befolhen / Jm cxlviij. jar / am xv. tage des Aprilis.
+11:34 ES schrieben auch die Römer den Jüden / wie folget. Q. Mutius / T. Manlius / der Römer Botschafften / Entbieten den Jüden jren Grus.
+11:35 ALles was euch Lysias des Königs vetter / nachgelassen hat / willigen wir auch.
+11:36 Weil er aber fur gut ansihet / Das man etliche Artickel an den König gelangen lasse / So beratschlahet euch vnternander / vnd sendet auff das förderlichst jemand zu vns / das wir vns mit einander vereinigen / Denn wir ziehen jtzt gen Antiochien.
+11:37 Darumb fördert euch / vnd sendet etliche / das wir wissen / was jr gesinnet seid.
+11:38 Hie mit Gott befolhen.

@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 26
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 AGrippas aber sprach zu Paulo / Es ist dir erleubet fur dich zu reden. Da verantwortet sich Paulus / vnd recket die hand aus /
+NOTE: Agrippas.
+26:2 Es ist mir seer lieb / lieber könig Agrippa / das ich mich heute fur dir verantworten sol / alles des ich von den Jüden beschüldiget werde /
+26:3 Allermeist / weil du weissest / alle Sitten vnd Fragen der Jüden / Darumb bitte ich dich / woltest mich gedültiglich hören.
+26:4 ZWar mein Leben von Jugent auff / wie das von anfang vnter diesem volck zu Jerusalem zubracht ist / wissen alle Jüden /
+26:5 die mich vor hin gekand haben / wenn sie wolten bezeugen / Denn ich bin ein Phariseer gewest / welche ist die strengste Secten vnsers Gottesdiensts.
+NOTE: Phariseer Secte.
+26:6 Vnd nu stehe ich / vnd werde angeklagt vber der hoffnung an die Verheissunge / so geschehen ist von Gott zu vnsern Vetern /
+26:7 zu welcher hoffen die zwelff Geschlecht der vnsern zu komen / mit Gottesdienst tag vnd nacht emsiglich. Dieser hoffnung halben / werde ich / lieber könig Agryppa / von den Jüden beschüldiget.
+26:8 Warumb wird das fur vngleublich bey euch gerichtet / Das Gott Todten aufferweckt?
+26:9 ZWar ich meinete auch bey mir selbs / ich müsste viel zu wider thun dem namen Jhesu von Nazareth /
+26:10 Wie ich denn auch zu Jerusalem gethan hab / Da ich viel Heiligen in das Gefengnis verschlos / Darüber ich macht von den Hohenpriestern empfieng / vnd wenn sie erwürget wurden / halff ich das Vrteil sprechen.
+26:11 Vnd durch alle Schulen peiniget ich sie offte / vnd zwang sie zu lestern / vnd war vber aus vnsinnig auff sie / Verfolget sie auch bis in die frembden Stedte.
+26:12 Vber welchem / da ich auch gen Damascum reiset / mit macht vnd befelh von den Hohenpriestern /
+26:13 mitten am tage / lieber König / sahe ich auff dem wege / das ein Liecht vom Himel / heller denn der Sonnen glantz / mich vnd die mit mir reiseten vmbleuchtet.
+XREF: Act. 22; Act. 9.
+26:14 DA wir aber alle zur erden nider fielen / höret ich eine stimme reden zu mir / die sprach auff Ebreisch / Saul / Saul / was verfolgestu mich? Es wird dir schweer sein / wider den Stachel zu lecken.
+26:15 Jch aber sprach / HErr / wer bistu? Er sprach / Jch bin Jhesus den du verfolgest. Aber stehe auff / vnd trit auff deine füsse /
+26:16 Denn dazu bin ich dir erschienen / Das ich dich ordene zum Diener vnd Zeugen / des / das du gesehen hast / vnd das ich dir noch wil erscheinen lassen /
+26:17 Vnd wil dich erretten von dem Volck / vnd von den Heiden / vnter welche ich dich jtzt sende /
+26:18 auff zuthun jre Augen / Das sie sich bekeren von der Finsternis zu dem Liecht / vnd von der gewalt des Satans zu Gott / Zu empfahen vergebung der sünde / vnd das Erbe / sampt denen / die geheiliget werden durch den glauben an mich.
+26:19 DAher / lieber könig Agryppa / war ich der himlischen Erscheinung nicht vngleubig /
+26:20 sondern verkündiget / zu erst / denen zu Damasco / vnd zu Jerusalem vnd in alle gegend Jüdisches landes / auch den Heiden / Das sie Busse theten / vnd sich bekereten zu Gott / vnd theten rechtschaffen werck der Busse.
+26:21 Vmb des willen haben mich die Jüden im Tempel gegriffen / Vnd vnterstunden mich zu tödten.
+26:22 Aber durch hülffe Gottes ist mir gelungen / vnd stehe bis auff diesen tag / Vnd zeuge / beide dem kleinen vnd grossen / vnd sage nichts ausser dem / das die Propheten gesagt haben / das es geschehen solt / vnd Moses /
+26:23 Das Christus solt leiden / vnd der Erste sein aus der Aufferstehung von den Todten / vnd verkündigen ein Liecht dem Volck vnd den Heiden.
+XREF: 1. Cor. 15.
+26:24 DA er aber solchs zur Verantwortung gab / sprach Festus mit lauter stimme / Paule / du rasest / Die grosse kunst machet dich rasend.
+26:25 Er aber sprach / Mein thewr Feste / ich rase nicht / sondern ich rede ware vnd vernünfftige wort.
+26:26 Denn der König weis solchs wol / zu welchem ich freidig rede / denn ich achte / jm sey der keines nicht verborgen. Denn solchs ist nicht im winckel geschehen.
+26:27 Gleubestu könig Agrippa den Propheten? Jch weis das du gleubest.
+26:28 Agrippas aber sprach zu Paulo / Es feilet nicht viel / du vberredest mich / das ich ein Christen würde.
+26:29 Paulus aber sprach / Jch wündschet fur Gott / es feilet an viel oder an wenig / das nicht alleine du / sondern alle die mich heute hören / solche würden / wie ich bin / Ausgenomen diese Band.
+26:30 VND da er das gesaget / stund der König auff vnd der Landpfleger / vnd Bernice / vnd die mit jnen sassen /
+26:31 vnd entwichen beseits / redeten mit einander / vnd sprachen / Dieser Mensch hat nichts gethan / das des Todes oder der bande werd sey.
+26:32 Agryppas aber sprach zu Festo / Dieser Mensch hette künden los gegeben werden / wenn er sich nicht auff den Keiser beruffen hette.

@@ -1,0 +1,98 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 14
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 And after two days it was Passover, and the days of the sweet-bread. And the high priests and Scripture-learned sought how they might seize him with cunning, and kill him.
+14:2 But they said, Only not at the feast, so that there not be an uproar among the people.
+XREF: Mat. 26; Luc. 22.
+14:3 And when he was at Bethanien, in the house of Simon the set-out one, and sat at table, a woman came who had a glass of unadulterated and precious nard-water, and she broke the glass, and poured it on his head.
+14:4 Then some became unwilling, and said, What is this waste for?
+14:5 One could have sold the water for more than three hundred groschen, and given that to the poor. And they murmured over her.
+NOTE: One of these groschen would make among us almost thirty Meissen lion-pennies, or one and a half of our groschen.
+XREF: Joh. 12.
+14:6 But Jhesus said, Let her be with peace. Why do you trouble her? She has done a good work on me.
+14:7 You have the poor with you at all times, and when you will, you can do them good. But me you do not have at all times.
+14:8 She has done what she could. She has come beforehand to anoint my corpse for my burial.
+14:9 Truly I say to you, wherever this Gospel is preached in all the world, there one will also say, for her remembrance, what she has now done.
+14:10 And Judas Jscharioth, one of the twelve, went to the high priests, that he might betray him.
+14:11 When they heard that, they became glad, and promised to give him the money. And he sought how he might conveniently betray him.
+XREF: Mat. 26; Luc. 22.
+14:12 And on the first day of the sweet-bread, when one offered the Passover-lamb, his disciples said to him, Where do you want us to go and prepare, that you eat the Passover-lamb?
+NOTE: I. The old Easter lamb.
+14:13 And he sent two of his disciples, and said to them, Go into the city, and a human will meet you who carries a jug of water. Follow after him.
+14:14 And where he goes in, say to the house-host, The master lets you be told, Where is the guest-house in which I eat the Passover-lamb with my disciples?
+14:15 And he will show you a great hall, which is paved and ready. There prepare for us.
+14:16 And the disciples went out, and came into the city, and found it as he had told them, and prepared the Passover-lamb.
+14:17 But in the evening he came with the twelve.
+14:18 And when they sat at table and ate, Jhesus said, Truly I say to you, one among you, who eats with me, will betray me.
+14:19 And they became sad, and said to him, one after the other, Is it I? And the other, Is it I?
+14:20 He answered and said to them, One of the twelve, who dips with me in the dish.
+14:21 Indeed the son of man goes, as it stands written of him. But woe to the human through whom the son of man is betrayed. It would be better for that human that he had never been born.
+XREF: Mat. 26; Luc. 22.
+14:22 And while they ate, Jhesus took the bread, thanked, and broke it, and gave it to them, and said, Take, eat. This is my body.
+NOTE: The Supper of the LORD.
+14:23 And he took the cup, and thanked, and gave it to them. And they all drank from it.
+14:24 And he said to them, This is my blood of the new testament, which is poured out for many.
+14:25 Truly I say to you, that from now on I will not drink of the growth of the vine, until the day when I drink it new in the kingdom of God.
+XREF: 1. Cor. 11.
+14:26 And when they had spoken the song of praise, they went out to the oil-mountain.
+NOTE: II. Mount of Olives.
+14:27 And Jhesus said to them, In this night you will all be offended at me. For it stands written, I will strike the herdsman, and the sheep will scatter.
+14:28 But after I rise, I will go before you into Galilee.
+14:29 But Petrus said to him, Even if they all were offended, I would still not be offended.
+14:30 And Jhesus said to him, Truly I say to you, today, in this night, before the cock crows twice, you will deny me three times.
+14:31 But he spoke still further, Yes, even if I had to die with you, I would not deny you. They all said the same.
+XREF: Mat. 26; Luc. 22; Zach. 13; Joh. 18.
+14:32 And they came to the court named Gethsemane. And he said to his disciples, Sit here until I go and pray.
+14:33 And he took to himself Petrus and Jacobus and Johannes, and began to tremble and to be dismayed,
+NOTE: Christ's spiritual suffering in the garden.
+14:34 and said to them, My soul is grieved unto death. Stay here and watch.
+14:35 And he went a little on, fell on the earth, and prayed that, if it were possible, the hour might pass over,
+NOTE: Christ's bodily suffering in the garden.
+14:36 and said, Abba, my Father, all things are possible for you. Spare me this cup. Yet not what I will, but what you will.
+14:37 And he came and found them sleeping, and said to Petrus, Simon, are you sleeping? Could you not watch one hour?
+14:38 Watch and pray, that you not fall into temptation. The spirit is willing, but the flesh is weak.
+XREF: Mat. 26; Luc. 22.
+14:39 And he went again, and prayed, and spoke those same words.
+14:40 And he came again, and found them sleeping again, for their eyes were full of sleep, and they did not know what to answer him.
+14:41 And he came the third time, and said to them, Ah, will you now sleep and rest? It is enough. The hour has come. See, the son of man is handed over into the hands of sinners.
+14:42 Stand up, let us go. See, the one who betrays me is near.
+14:43 And at once, while he was still speaking, Judas, one of the twelve, came up, and a great crowd with him, with swords and with staves, from the high priests and Scripture-learned and elders.
+14:44 And the betrayer had given them a sign, and said, The one whom I kiss, that is he. Seize him, and lead him away surely.
+14:45 And when he came, he soon stepped to him, and said to him, Rabbi, Rabbi, and kissed him.
+14:46 But they laid their hands on him, and seized him.
+XREF: Mat. 26; Luc. 22; Joh. 18.
+14:47 And one of those who stood there drew his sword, and struck the high priest's servant, and cut off his ear.
+14:48 And Jhesus answered and said to them, You have gone out, as against a murderer, with swords and with staves, to seize me.
+14:49 I have been daily with you in the temple, and have taught, and you have not seized me. But so that the Scripture be fulfilled.
+14:50 And the disciples all left him, and fled.
+14:51 And there was a young man who followed after him, who was clothed with linen on the bare skin, and the young men seized him.
+14:52 But he let the linen go, and fled bare from them.
+14:53 And they led Jhesum to the high priest, where all the high priests and elders and Scripture-learned had come together.
+NOTE: III. Caiphas.
+14:54 But Petrus followed after him from a distance, in to the palace of the high priest. And he was there, and sat by the servants, and warmed himself by the light.
+XREF: Mat. 26; Luc. 22; Joh. 18.
+14:55 But the high priests and the whole council sought witness against Jhesum, so that they might bring him to death, and found nothing.
+14:56 Many gave false witness against him, but their witness did not agree together.
+14:57 And some stood up, and gave false witness against him, and said,
+14:58 We have heard that he says, I will break down the temple that is made with hands, and in three days build another that is not made with hands.
+14:59 But their witness still did not agree together.
+XREF: Joh. 2.
+14:60 And the high priest stood up among them, and asked Jhesum, and said, Do you answer nothing to what these witness against you?
+14:61 But he kept silent, and answered nothing. Then the high priest asked him again, and said to him, Are you Christus, the Son of the Highly Praised?
+14:62 But Jhesus said, I am he. And you will see the son of man sitting at the right hand of the Power, and coming with the clouds of heaven.
+14:63 Then the high priest tore his coat, and said, What further witnesses do we need?
+14:64 You have heard the blasphemy of God. What do you think? But they all condemned him, that he was guilty of death.
+14:65 Then some began to spit on him, and to cover his face, and to strike him with fists, and to say to him, Prophesy to us. And the servants struck him in the face.
+14:66 And Petrus was there below in the palace. Then one of the high priest's maidservants came,
+14:67 and when she saw Petrus warming himself, she looked at him, and said, You also were with Jhesu of Nazareth.
+14:68 But he denied, and said, I do not know him, and also do not know what you say. And he went out into the forecourt, and the cock crowed.
+14:69 And the maidservant saw him, and began again to say to those who stood there, This one is one of them.
+14:70 And he denied again. And after a little while those who stood there said again to Petrus, Truly you are one of them, for you are a Galilean, and your speech sounds just so.
+14:71 But he began to curse himself and to swear, I do not know the human of whom you speak.
+14:72 And the cock crowed the second time. Then Petrus remembered the word that Jhesus said to him, Before the cock crows twice, you will deny me three times. And he began to weep.
+XREF: Mat. 26; Luc. 22; Joh. 18.

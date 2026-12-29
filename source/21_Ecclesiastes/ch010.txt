@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 10
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 Also verderben die schedlichen Fliegen gute Salben. Darumb ists zu weilen besser Torheit / denn Weisheit vnd Ehre /
+10:2 Denn des Weisen hertz ist zu seiner rechten / Aber des Narren hertz ist zu seiner lincken.
+10:3 Auch ob der Narr selbst nerrisch ist in seim thun / noch helt er jederman fur Narren.
+10:4 Darumb wenn eins Gewaltigen trotz wider deinen willen fort gehet / so las dich nicht entrüsten / Denn nachlassen stillet gros vnglück.
+NOTE: Verhören vnd lassen gehen / das sich selbs stillet / ist grosse kunst und tugent.
+10:5 ES ist ein Vnglück das ich sahe vnter der Sonnen / nemlich / vnuerstand der vnter den Gewaltigen gemein ist /
+10:6 Das ein Narr sitzt in grosser wirde / vnd die Reichen hie nidden sitzen.
+10:7 Jch sahe Knechte auff rossen / vnd Fürsten zu fuss gehen wie Knechte.
+10:8 Aber wer eine Gruben macht / der wird selbs drein fallen / Vnd wer den Zaun zureisset / den wird eine Schlange stechen.
+10:9 Wer Steine weg waltzet / der wird mühe da mit haben / Vnd wer Holtz spaltet / der wird da von verletzt werden.
+NOTE: New Regiment machen / sticht zu letzt vbel / Denn der Pöbel ist vnbeding.
+10:10 Wenn ein Eisen stumpff wird / vnd an der schneiten vngeschlieffen bleibet / mus mans mit macht wider scherffen / Also folget auch Weisheit dem vleis.
+10:11 EJn Wesscher ist nichts bessers / denn eine Schlange / die vnbeschworen sticht.
+10:12 Die wort aus dem mund eines Weisen / sind holdselig / Aber des Narren lippen verschlingen den selben /
+10:13 Der anfang seiner wort ist Narrheit / Vnd das ende ist schedliche torheit.
+10:14 Ein Narr macht viel wort / Denn der Mensch weis nicht was gewesen ist / Vnd wer wil jm sagen / was nach jm werden wird?
+10:15 Die erbeit der Narren wird jnen sawr / Weil man nicht weis in der Stad zu gehen.
+NOTE: Er gedenckt nicht wie es vor hin andern gangen ist / Feret fort / vnd weis doch nicht wie es gehen wird.
+10:16 WEh dir Land / des König ein Kind ist / vnd des Fürsten früe essen.
+10:17 Wol dir Land / des König edel ist / vnd des Fürsten zu rechter zeit essen / zur stercke vnd nicht zur lust.
+10:18 (Denn durch faulheit sincken die Balcken / vnd durch hinlessige Hende / wird das Haus trieffend)
+10:19 Das macht / sie machen brot zum lachen / Vnd der wein mus die Lebendigen erfrewen / vnd das gelt mus jnen alles zu wegen bringen.
+NOTE: Das sind die im sausse leben / vnd mit freuden zeren.
+10:20 FLuch dem Könige nicht in deim Hertzen / vnd fluche dem Reichen nicht in deiner Schlaffkamer / Denn die Vögel des Himels füren die stim / vnd die fittig haben / sagens nach.

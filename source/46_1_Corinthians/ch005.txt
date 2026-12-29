@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — 1 Corinthians (1 Korinther) 5
+# German short name: 1Kor
+# Folder: 46_1_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 ES gehet ein gemein geschrey / Das Hurerey vnter euch ist / vnd eine solche hurerey / da auch die Heiden nicht von zu sagen wissen / Das einer seines Vaters weib habe.
+5:2 Vnd jr seid auffgeblasen / vnd habt nicht viel mehr leide getragen / Auff das / der das werck gethan hat / von euch gethan würde.
+5:3 Jch zwar / als der ich mit dem Leibe nicht da bin / doch mit dem Geist gegenwertig / habe schon als gegenwertig beschlossen / vber den / der solchs also gethan hat /
+5:4 in dem Namen vnsers HErrn Jhesu Christi / in ewer versamlung mit meinem Geist / vnd mit der krafft vnsers HErrn Jhesu Christi /
+5:5 jn zu vbergeben dem Satan / zum verderben des Fleisches / Auff das der Geist selig werde am tage des HErrn Jhesu.
+5:6 EWer rhum ist nicht fein. Wisset jr nicht das ein wenig Sawrteig den gantzen Teig versauret?
+5:7 Darumb feget den alten Sawrteig aus / Auff das jr ein newer Teig seid / gleich wie jr vngesewert seid. Denn wir haben auch ein Osterlamb / das ist Christus / fur vns geopffert.
+NOTE: Es ist noch vbrige sünde in den Heiligen / die aus zufegen ist / Darumb spricht er / Jr seid vngeseurt / das ist heilig. Aber schaffet / das jr alles aus feget / vnd gantz rein / ein gantz newer Teig werdet.
+5:8 Darumb lasset vns Ostern halten / nicht im alten Saurteig / auch nicht im Saurteig der bosheit vnd schalckheit Sondern in dem Süsteig der lauterkeit vnd der warheit.
+5:9 JCH habe euch geschrieben / in dem Brieue / Das jr nichts solt zuschaffen haben mit den Hurern /
+5:10 Das meine ich gar nicht von den Hurern in dieser welt / oder von den Geitzigen / oder von den Reubern / oder von den Abgöttischen / Sonst müstet jr die welt reumen.
+NOTE: Wer nicht vnter bösen Leuten sein wolte / der muste die gantze Welt meiden. Darumb wil er / Das man böse Christen meiden solle / das sie nicht den namen füren / oder sich bessern müssen. Denn die Vnchristen haben den namen nicht.
+5:11 Nu aber habe ich euch geschrieben / jr solt nichts mit jnen zu schaffen haben / nemlich / So jemand ist / der sich lesset einen bruder nennen / vnd ist ein Hurer / oder ein Geitziger / oder ein Abgöttischer / oder ein Lesterer / oder ein Trunckenbold / oder ein Reuber / Mit dem selbigen solt jr auch nicht essen.
+5:12 Denn was gehen mich die draussen an / das ich sie solt richten? Richtet jr nicht / die da hinnen sind?
+5:13 Gott aber wird die draussen sind / richten. Thut von euch selbs hin aus / wer da böse ist.

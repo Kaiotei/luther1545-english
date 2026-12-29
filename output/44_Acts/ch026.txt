@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 26
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 But Agrippa said to Paulus, It is allowed you to speak for yourself. Then Paulus answered for himself, and stretched out his hand.
+NOTE: Agrippas.
+26:2 It is very dear to me, dear King Agrippa, that I shall answer for myself today before you, of everything of which I am accused by the Jews,
+26:3 most of all because you know all the customs and questions of the Jews. Therefore I ask you that you hear me patiently.
+26:4 Indeed my life from youth up, how it has been spent from the beginning among this people at Jerusalem, all the Jews know,
+26:5 who have known me before, if they would witness. For I have been a Pharisee, which is the strictest sect of our service of God.
+NOTE: Sect of the Pharisees.
+26:6 And now I stand, and am accused over the hope in the promise that has happened from God to our fathers,
+26:7 to which the twelve lineages of ours hope to come, with service of God, day and night, diligently. For the sake of this hope, dear King Agrippa, I am accused by the Jews.
+26:8 Why is it judged unbelievable among you, that God raises the dead?
+26:9 Indeed I also meant within myself that I had to do much against the name of Jhesu of Nazareth,
+26:10 as I have also done at Jerusalem, when I shut many saints into the prison, over which I received power from the high priests, and when they were slain, I helped speak the verdict.
+26:11 And through all the schools I often tormented them, and forced them to blaspheme, and was exceedingly senseless against them, and also persecuted them into the strange cities.
+26:12 Over which, when I also traveled to Damascus, with power and command from the high priests,
+26:13 at midday, dear king, I saw on the way that a light from heaven, brighter than the sun's gleam, shone around me and those who traveled with me.
+XREF: Act. 22; Act. 9.
+26:14 But when we all fell down to the earth, I heard a voice speak to me, which said in Hebrew, Saul, Saul, why do you persecute me? It will be hard for you to kick against the goad.
+26:15 But I said, Lord, who are you? He said, I am Jhesus, whom you persecute. But stand up, and step onto your feet.
+26:16 For to this I have appeared to you, that I ordain you as a servant and witness of what you have seen, and of what I will yet let appear to you,
+26:17 and I will rescue you from the people, and from the Gentiles, among whom I now send you,
+26:18 to open their eyes, that they convert themselves from the darkness to the light, and from the power of Satan to God, to receive forgiveness of sins, and the inheritance, together with those who are sanctified through faith in me.
+26:19 Therefore, dear King Agrippa, I was not unbelieving of the heavenly appearance,
+26:20 but announced, first to those at Damascus, and at Jerusalem, and in all the region of the Jewish land, also to the Gentiles, that they do repentance, and convert themselves to God, and do upright works of repentance.
+26:21 For that sake the Jews seized me in the temple, and undertook to kill me.
+26:22 But through God's help it has succeeded for me, and I stand until this day, and witness both to the small and the great, and say nothing outside what the prophets have said, that it should happen, and Moses,
+26:23 that Christus should suffer, and be the first out of the resurrection from the dead, and announce a light to the people and to the Gentiles.
+XREF: 1. Cor. 15.
+26:24 But when he gave such for his answer, Festus said with a loud voice, Paulus, you rave. The great art makes you raving.
+26:25 But he said, My dear Festus, I do not rave, but I speak true and reasonable words.
+26:26 For the king knows such well, to whom I speak boldly, for I think none of it is hidden from him. For such has not happened in a corner.
+26:27 Do you believe the prophets, King Agrippa? I know that you believe.
+26:28 But Agrippa said to Paulus, It fails not much, you persuade me that I become a Christian.
+26:29 But Paulus said, I would wish before God, whether it fails in much or in little, that not you alone, but all who hear me today, become such as I am, except these bonds.
+26:30 And when he had said that, the king stood up, and the land-keeper, and Bernice, and those who sat with them,
+26:31 and stepped aside, spoke with one another, and said, This human has done nothing that is worthy of death or of bonds.
+26:32 But Agrippa said to Festus, This human could have been released, if he had not appealed to the emperor.

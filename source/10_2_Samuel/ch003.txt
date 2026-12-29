@@ -1,0 +1,54 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 3
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 VND es war ein langer streit zwisschen dem haus Saul vnd dem hause Dauid. Dauid aber gieng vnd nam zu / Vnd das haus Saul gieng vnd nam abe.
+XREF: 1. Par. 3.
+3:2 VND es wurden Dauid kinder geborn zu Hebron / sein Erstgeborner son Amnon von AhiNoam der Jesreelitin.
+NOTE: Dauids kinder.
+3:3 Der ander / Chileab von Abigail Nabals weib des Carmeliten. Der dritte / Absalom der son Maacha der tochter Thalmai des königs zu Gesur.
+3:4 Der vierde / Adonia der son Hagith. Der fünffte / SaphatJa der son Abital.
+3:5 Der sechst / Jethream von Egla dem weibe Dauid. Diese sind Dauid geborn zu Hebron.
+3:6 ALS nu der streit war zwisschen dem hause Saul / vnd dem hause Dauid stercket Abner das haus Saul.
+3:7 Vnd Saul hatte ein Kebsweib / die hies Rizpa / eine tochter Aia. Vnd Jsboseth sprach zu Abner / Warumb schleffestu bey meins vaters Kebsweib?
+NOTE: Rizpa Sauls Kebsweib.
+3:8 Da ward Abner seer zornig vber diese wort Jsboseth / vnd sprach / Bin ich denn ein Hundskopff / der ich wider Juda / an dem hause Saul deines Vaters / vnd an seinen Brüdern vnd Freunden barmhertzigkeit thu? Vnd habe dich nicht in Dauids hende gegeben / vnd du rechenest heute mir eine missethat zu vmb ein Weib?
+3:9 Gott thu Abner dis vnd das / wenn ich nicht thu / wie der HERR Dauid geschworen hat /
+3:10 Das das Königreich vom hause Saul genomen werde / vnd der stuel Dauid auffgerichtet werde vber Jsrael vnd Juda / von Dan bis gen BerSeba.
+3:11 Da kund er fürder jm kein wort mehr antworten / so furcht er sich fur jm.
+3:12 VND Abner sandte Boten zu Dauid fur sich / vnd lies jm sagen / Wes ist das Land? Vnd sprach / Mach deinen Bund mit mir / Sihe / meine hand sol mit dir sein / das ich zu dir kere das gantze Jsrael.
+3:13 Er sprach / Wol / Jch wil einen Bund mit dir machen / Aber eins bitte ich von dir / das du mein angesicht nicht sehest / du bringest denn zuuor zu mir / Michal Sauls tochter / wenn du kompst mein angesicht zu sehen.
+3:14 AVch sandte Dauid Boten zu Jsboseth dem son Saul / vnd lies jm sagen / Gib mir mein weib Michal / die ich mir vertrawet habe mit hundert vorheuten der Philister.
+3:15 Jsboseth sandte hin / vnd lies sie nemen von dem man Paltiel dem son Lais.
+3:16 Vnd jr Man gieng mit jr vnd weinet hinder jr / bis gen Bahurim. Da sprach Abner zu jm / Kere vmb vnd gehe hin / Vnd er keret vmb.
+XREF: 1. Reg. 18.
+3:17 VND Abner hatte eine rede mit den Eltesten in Jsrael / vnd sprach / Jr habt vorhin lengest nach Dauid getrachtet / das er König were vber euch.
+3:18 So thuts nu / Denn der HERR hat von Dauid gesagt / Jch wil mein volck Jsrael erretten durch die hand Dauid meines Knechts / von der Philister hand / vnd von aller jrer Feinde hand.
+3:19 Auch redet Abner fur den ohren BenJamin. Vnd gieng auch hin / zu reden fur den ohren Dauid zu Hebron alles was Jsrael vnd dem gantzen hause BenJamin wol gefiel.
+3:20 DA nu Abner gen Hebron zu Dauid kam / vnd mit jm zwenzig Man / macht jnen Dauid ein Mal.
+3:21 Vnd Abner sprach zu Dauid / Jch wil mich auffmachen vnd hin gehen / das ich das gantze Jsrael zu meinem Herrn dem Könige samle / vnd das sie einen Bund mit dir machen / auff das du König seiest / wie es deine Seele begert. Also lies Dauid Abner von sich / das er hin gienge mit frieden.
+3:22 VND sihe / die knechte Dauid vnd Joab kamen von den Kriegsleuten / vnd brachten mit sich einen grossen Raub. Abner aber war nu nicht bey Dauid zu Hebron / sondern er hatte jn von sich gelassen / das er mit frieden weggegangen war.
+3:23 Da aber Joab vnd das gantze Heer mit jm war komen / ward jm angesagt / das Abner der son Ner zum Könige komen war / vnd er hatte jn von sich gelassen / das er mit friede war weggegangen.
+3:24 Da gieng Joab zum Könige hin ein / vnd sprach / Was hastu gethan? Sihe / Abner ist zu dir komen / Warumb hastu jn von dir gelassen / das er ist weggegangen?
+3:25 Kennestu Abner den son Ner nicht? Denn er ist komen dich zu vberreden / das er erkennete dein ausgang vnd eingang / vnd erfüre alles was du thust.
+3:26 VND da Joab von Dauid ausgieng / sandte er Boten Abner nach / das sie jn widerumb holeten von Borhasira / vnd Dauid wuste nichts drumb.
+3:27 Als nu Abner wider gen Hebron kam / füret jn Joab mitten vnter das Thor / das er heimlich mit jm redet / Vnd stach jn daselbs in den Wanst das er starb / vmb seines bruders Asahel blut willen.
+NOTE: Abner erwürget von Joab etc.
+3:28 DA das Dauid hernach erfur / sprach er / Jch bin vnschüldig vnd mein Königreich fur dem HERRN ewiglich / an dem blut Abner des sons Ner.
+3:29 Es falle aber auff den kopff Joab / vnd auff gantz seins Vaters hause / vnd müsse nicht auffhören im hause Joab / der ein Eiterflus vnd Aussatz habe / vnd am Stabe gehe / vnd durchs Schwert falle / vnd an Brot mangele.
+3:30 Also erwürgeten Joab vnd sein bruder Abisai Abner / darumb / das er jren bruder Asahel getödtet hatte / im streit zu Gibeon.
+XREF: 3. Reg. 20.; Sup. 2.
+3:31 DAuid aber sprach zu Joab vnd allem Volck das mit jm war / Zureisset ewre Kleider / vnd gürtet Secke vmb euch / vnd tragt leide vmb Abner. Vnd der König gieng dem Sarck nach.
+NOTE: Klage Dauids vber Abner.
+3:32 Vnd da sie Abner begruben zu Hebron / hub der König seine stimme auff / vnd weinet bey dem grabe Abner / vnd weinet auch alles Volck.
+3:33 Vnd der König klaget Abner / vnd sprach / Abner ist nicht gestorben wie ein Thor stirbt /
+3:34 Deine hende sind nicht gebunden / deine füsse sind nicht in Fessel gesetzt / Du bist gefallen wie man fur bösen Buben felt. Da beweinete jn alles Volck noch mehr.
+3:35 DA nu alles Volck hin ein kam mit Dauid zu essen / da es noch hoch tag war / schwur Dauid / vnd sprach / Gott thu mir dis vnd das / wo ich brot oder etwas koste / ehe die Sonne vntergehet.
+3:36 Vnd alles Volck erkands / vnd gefiel jnen auch wol / alles gut was der König that / fur den augen des gantzen volcks.
+3:37 Vnd alles volck vnd gantz Jsrael merckten des tages / das nicht vom Könige war / das Abner der son Ner getödtet ward.
+3:38 Vnd der König sprach zu seinen Knechten / Wisset jr nicht / das auff diesen tag ein Fürst vnd grosser gefallen ist in Jsrael?
+3:39 Jch aber bin noch zart vnd ein gesalbeter König. Aber die Menner die kinder ZeruJa sind mir verdrieslich / Der HERR vergelte dem der böses thut nach seiner bosheit.

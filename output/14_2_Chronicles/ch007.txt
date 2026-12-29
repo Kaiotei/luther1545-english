@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 7
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 And when Salomo had finished praying, a fire fell from heaven and consumed the burnt offering and other offerings, and the glory of the LORD filled the house,
+7:2 so that the priests could not go into the house of the LORD, because the glory of the LORD filled the LORD's house.
+7:3 Also all the children of Jsrael saw the fire fall down, and the glory of the LORD over the house, and they fell on their knees with the face to the earth on the pavement, and worshiped and thanked the LORD, that he is good and his mercy endures forever.
+7:4 But the king and all the people offered before the LORD.
+7:5 For King Salomo offered twenty-two thousand oxen and a hundred and twenty thousand sheep, and so they dedicated the house of God, both the king and all the people.
+7:6 But the priests stood in their watch, and the Levites with the stringed instruments of the LORD that King Dauid had had made, to thank the LORD that his mercy endures forever, with the psalms of Dauid by their hand. And the priests blew trumpets opposite them, and all Jsrael stood.
+XREF: 3. Reg. 8.
+7:7 And Salomo sanctified the middle court that was before the house of the LORD; for he had made burnt offerings there and the fat of the thank offerings. For the brass altar that Salomo had had made could not hold all the burnt offerings, food offerings, and the fat.
+7:8 And Salomo kept a feast at that time seven days long, and all Jsrael with him, a very great congregation, from Hemath to the brook of Egypt,
+7:9 and held an assembly on the eighth day; for they kept the dedication of the altar seven days, and the feast also seven days.
+7:10 But on the twenty-third day of the seventh month he let the people go to their huts, joyful and of good cheer over all the good that the LORD had done to Dauid, Salomo, and his people Jsrael.
+7:11 So Salomo finished the house of the LORD and the house of the king, and all that had come into his heart to make in the house of the LORD and in his house, prosperously.
+7:12 And the LORD appeared to Salomo by night and said to him: I have heard your prayer, and have chosen this place for myself as a house of offering.
+7:13 See, if I shut heaven so that it does not rain, or bid the locusts eat the land, or let a pestilence come among my people,
+7:14 so that they humble my people that is called by my name, and they pray and seek my face and turn from their evil ways, then I will hear from heaven and forgive their sin and heal their land.
+7:15 So now my eyes shall be open and my ears attentive to the prayer at this place.
+7:16 So now I have chosen and sanctified this house, that my name shall be there forever, and my eyes and my heart shall be there always.
+XREF: 3. Reg. 9.
+7:17 And if you will walk before me as your father Dauid walked, that you do all that I bid you and keep my commandments and rights,
+7:18 then I will confirm the throne of your kingdom, as I bound myself to your father Dauid and said: You shall not lack a man who is lord over Jsrael.
+7:19 But if you will turn about and forsake my rights and commandments that I have laid before you, and go and serve other gods and worship them,
+7:20 then I will uproot them out of my land that I have given them. And this house that I have sanctified to my name I will cast from my face, and will give it over for a byword and a fable among all peoples.
+7:21 And at this house, which has become the highest, all who pass by will be appalled and say: Why has the LORD dealt so with this land and with this house?
+7:22 Then one will say: Because they have forsaken the LORD, the God of their fathers, who led them out of Egypt-land, and have hung on other gods and worshiped them and served them; therefore he has brought all this misfortune over them.
+XREF: Deut. 29.; Jere. 22.

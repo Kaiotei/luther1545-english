@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 8
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 Wer ist so weise? vnd wer kan das auslegen. Die Weisheit des Menschen erleuchtet sein angesicht / Wer aber frech ist / Der ist feindselig.
+NOTE: Wer ein schalckheit im sinn hat oder gethan / der sihet niemand frölich noch recht an. Der unschüldige sihet frölich vnd sicher.
+8:2 Jch halte das wort des Königes / vnd den eid Gottes.
+8:3 Eile nicht zu gehen von seinem angesicht / vnd bleibe nicht in böser sache / Denn er thut was jn gelüst.
+8:4 Jn des Königes wort ist gewalt / vnd wer mag zu jm sagen / was machstu?
+8:5 Wer das Gebot helt / der wird nichts böses erfaren / Aber eins Weisen hertz weis zeit vnd weise.
+8:6 Denn ein jglich furnemen hat seine zeit vnd weise / Denn des vnglücks des Menschen ist viel bey jm.
+8:7 Denn er weis nicht was gewesen ist / vnd wer wil jm sagen / was werden sol?
+8:8 Ein Mensch hat nicht macht vber den Geist / dem geist zu wehren / vnd hat nicht macht zur zeit des sterbens / vnd wird nicht los gelassen im streit / Vnd das gottlos wesen errettet den Gottlosen nicht.
+XREF: Pro. 17.
+8:9 DAS hab ich alles gesehen / vnd gab mein hertz auff alle werck die vnter der Sonnen geschehen. Ein Mensch herrschet zu zeiten vber den andern zu seim vnglück.
+8:10 Vnd da sahe ich Gottlosen die begraben waren / Die gegangen waren vnd gewandelt in heiliger Stete / vnd waren vergessen in der Stad / das sie so gethan hatten / Das ist auch eitel.
+8:11 WEil nicht bald geschicht ein vrteil vber die bösen werck / da durch wird das hertz der Menschen vol böses zu thun.
+8:12 Ob ein Sünder hundert mal böses thut / vnd doch lange lebt / So weis ich doch / das es wolgehen wird / denen die Gott fürchten / die sein Angesicht schewen.
+8:13 Denn es wird dem Gottlosen nicht wol gehen / vnd wie ein schatte / nicht lange leben / die sich fur Gott nicht fürchten.
+8:14 ES ist ein eitelkeit die auff erden geschicht / Es sind Gerechten / den gehet es / als hetten sie werck der Gottlosen / Vnd sind Gottlose / den gehet es / als hetten sie werck der Gerechten / Jch sprach / Das ist auch eitel.
+8:15 DArumb lobt ich die Freude / das der Mensch nicht bessers hat vnter der Sonnen / denn essen vnd trincken vnd frölich sein / Vnd solchs werde jm von der erbeit sein leben lang / das jm Gott gibt vnter der Sonnen.
+8:16 JCH gab mein hertz zu wissen die Weisheit / vnd zu schawen die mühe die auff Erden geschicht / das auch einer weder tag noch nacht den Schlaff sihet mit seinen augen.
+8:17 Vnd ich sahe alle werck Gottes / Denn ein Mensch kan das werck nicht finden / das vnter der Sonnen geschicht / Vnd je mehr der Mensch erbeitet zu suchen / je weniger er findet / Wenn er gleich spricht / Jch bin weise vnd weis es / So kan ers doch nicht finden.
+NOTE: Er meinet es wol zu treffen / Aber es ligt doch alles am geraten.

@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 36
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 A Psalm of Dauid, the LORD's servant, to sing before.
+36:2 It is spoken from the bottom of my heart about the being of the godless, that there is no fear of God with them.
+NOTE: If I am to tell the truth thoroughly. For the godless seem as if they were pious and holy, and yet are false at bottom.
+36:3 They adorn themselves among one another, that they may further their evil cause and disparage others.
+36:4 All their teaching is harmful and lying; they also do not let themselves be instructed to do good,
+36:5 but they plot harm on their bed, and stand firm on the evil way, and shun no wickedness.
+NOTE: That is, without ceasing; they do not rest, etc.
+36:6 LORD, your goodness reaches as far as heaven is, and your truth as far as the clouds go.
+36:7 Your righteousness stands like the mountains of God, and your right like a great deep. LORD, you help both humans and cattle.
+NOTE: That is, firm and indestructible.
+XREF: 1. Tim. 4.
+36:8 How precious is your goodness, God, that the children of men trust under the shadow of your wings.
+36:9 They become drunk from the rich goods of your house, and you give them delight to drink as from a stream.
+36:10 For with you is the living spring, and in your light we see the light.
+NOTE: That is, comfort, joy.
+36:11 Spread your goodness over those who know you, and your righteousness over the pious.
+36:12 Let me not be trodden under by the proud, and let not the hand of the godless overthrow me,
+36:13 but let them, the evildoers, fall there, that they be cast out and not be able to remain.

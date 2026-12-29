@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 37
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+37:1 A Psalm of Dauid. Do not be angered over the evil ones; do not be envious over the evildoers.
+NOTE: This saying (Blessed are the meek, for they will possess the earth) is a gloss and interpretation of this Psalm.
+37:2 For like the grass they will soon be cut down, and like the green herb they will wither.
+37:3 Hope in the LORD and do good; remain in the land and feed yourself honestly.
+NOTE: With God and with honor, that you fear God and do no one wrong.
+37:4 Have your delight in the LORD; he will give you what your heart wishes.
+37:5 Commit your ways to the LORD and hope in him; he will make it well.
+37:6 And he will bring forth your righteousness like the light, and your right like the midday.
+37:7 Be still to the LORD and wait for him; do not be angered over the one whose wantonness goes forward happily.
+NOTE: Wait, and do not rage.
+37:8 Stand off from wrath and leave fury; do not be angered, so that you too do evil.
+37:9 For the evil ones will be rooted out; but those who wait for the LORD will inherit the land.
+37:10 It is yet a little while, and the godless is no more; and when you look for his place, he will be gone.
+37:11 But the miserable will inherit the land, and have delight in great peace.
+37:12 The godless threatens the righteous, and gnashes his teeth together over him.
+37:13 But the LORD laughs at him; for he sees that his day is coming.
+37:14 The godless draw the sword and bend their bow, to fell the miserable and poor, and to slaughter the pious.
+37:15 But their sword will go into their own heart, and their bow will break.
+37:16 The little that a righteous one has is better than the great goods of many godless.
+37:17 For the arm of the godless will break, but the LORD upholds the righteous.
+37:18 The LORD knows the days of the pious, and their goods will remain forever.
+37:19 They will not come to shame in the evil time, and in the famine they will have enough.
+37:20 For the godless will perish, and the enemies of the LORD. Even if they are like a costly meadow, yet they will pass away as the smoke passes away.
+37:21 The godless borrows and does not pay; but the righteous is merciful and generous.
+37:22 For his blessed ones inherit the land, but his cursed ones will be rooted out.
+37:23 By the LORD such a man's going is furthered, and he has delight in his way.
+37:24 If he falls, he will not be cast away; for the LORD holds him by the hand.
+37:25 I have been young and have grown old, and have never yet seen the righteous forsaken, or his seed going after bread.
+37:26 He is merciful at all times and lends gladly, and his seed will be blessed.
+37:27 Leave off evil and do good, and remain continually.
+37:28 For the LORD loves right and does not forsake his saints; forever they are kept; but the seed of the godless will be rooted out.
+37:29 The righteous inherit the land and remain in it forever.
+37:30 The mouth of the righteous speaks wisdom, and his tongue teaches right.
+37:31 The Law of his God is in his heart; his steps do not slip.
+37:32 The godless lurks for the righteous and thinks to kill him.
+37:33 But the LORD does not leave him in his hands, and does not condemn him when he is sentenced.
+37:34 Wait for the LORD and keep his way; then he will exalt you, that you inherit the land; you will see that the godless are rooted out.
+37:35 I have seen a godless one who was defiant, and spread himself out and greened like a laurel tree.
+37:36 When one passed by, see, he was gone; I asked after him; then he was found nowhere.
+37:37 Remain pious and keep yourself right; for to such a one it will go well at last.
+37:38 But the transgressors will be destroyed together, and the godless will at last be rooted out.
+37:39 But the LORD helps the righteous; he is their strength in distress.
+37:40 And the LORD will stand by them and rescue them; he will rescue them from the godless and help them, for they trust in him.

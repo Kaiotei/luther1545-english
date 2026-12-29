@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 50
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+50:1 Then Joseph fell upon his father's face, and wept over him, and kissed him.
+50:2 And Joseph commanded his servants, the physicians, that they anoint his father. And the physicians anointed Jsrael,
+50:3 until forty days were over. For the anointing-days last so long. And the Egyptians wept for him seventy days.
+50:4 When the mourning-days were now over, Joseph spoke with Pharao's household, and said, If I have found grace before you, then speak with Pharao, and say,
+50:5 My father has taken an oath from me, and said, See, I die. Bury me in my grave that I have dug for myself in the land Canaan. So I will now move up, and bury my father, and come back.
+50:6 Pharao said, Move up, and bury your father, as you have sworn to him.
+50:7 Thus Joseph moved up to bury his father. And there moved with him all Pharao's servants, the elders of his house, and all the elders of the land of Egypten.
+50:8 Besides, Joseph's whole household, and his brothers, and his father's household. Alone, their children, sheep, and oxen they left in the land Gosen.
+50:9 And there also moved up with him wagons and riders, and it was a very great army.
+50:10 When they now came to the threshing-floor Atad, which lies on the far side of the Jordan, they held a very great and bitter lament. And he bore mourning over his father seven days.
+50:11 And when the people in the land, the Canaanites, saw the lament at the threshing-floor Atad, they said, The Egyptians hold a great lament there. Therefore one calls the place the Egyptians' lament, which lies on the far side of the Jordan.
+50:12 And his children did as he had commanded them,
+50:13 and led him into the land Canaan, and buried him in the double cave of the field that Abraham had bought, with the field, for a hereditary burial-place, from Ephron the Hittite, opposite Mamre.
+NOTE: Jacob buried in the land of Canaan, etc.
+50:14 When they had now buried him, Joseph moved back into Egypten with his brothers, and with all who had moved up with him to bury his father.
+50:15 But Joseph's brothers feared, when their father had died, and said, Joseph might be bitter toward us, and repay all the wickedness that we have done to him.
+50:16 Therefore they had him told, Your father commanded before his death, and said,
+50:17 Thus you shall say to Joseph: Dear one, forgive your brothers the iniquity and their sin, that they have done so badly to you. Dear one, so now forgive this iniquity to us, the servants of the God of your father. But Joseph wept when they spoke this with him.
+50:18 And his brothers went, and fell down before him, and said, See, we are your servants.
+50:19 Joseph said to them, Do not fear. For I am under God.
+50:20 You thought to make it evil with me. But God thought to make it good, that he did, as it is now in the day, to keep many people alive.
+50:21 So now do not fear. I will provide for you and your children. And he comforted them, and spoke friendly with them.
+50:22 Thus Joseph lived in Egypten with his father's house, and lived one hundred and ten years.
+NOTE: Joseph's age 110 years.
+50:23 And he saw Ephraim's children to the third link. Likewise the children of Machir, Manasse's son, also begot children on Joseph's lap.
+50:24 And Joseph said to his brothers, I die, and God will visit you, and lead you out of this land into the land that he swore to Abraham, Jsaac, and Jacob.
+50:25 Therefore he took an oath from the children of Jsrael, and said, When God visits you, then lead my bones from there.
+50:26 Thus Joseph died, when he was one hundred and ten years old. And they anointed him, and laid him in a chest in Egypten. End of the first book of Mose.

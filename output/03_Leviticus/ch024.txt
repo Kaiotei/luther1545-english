@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 24
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 And the LORD spoke with Mose and said:
+24:2 Command the children of Jsrael that they bring to you pounded, pure tree-oil for lights, that it be put up into the lamps daily,
+24:3 outside before the curtain of the Witness in the hut of the foundation. And Aaron shall prepare it in the evening and in the morning before the LORD daily. That be an eternal right for your descendants.
+24:4 But he shall prepare the lamps on the fine lampstand before the LORD daily.
+XREF: Exod. 27.
+24:5 And you shall take fine flour and bake twelve cakes of it; two tenths one cake shall have.
+NOTE: Show-bread.
+24:6 And you shall lay them, six each in one layer, on the fine table before the LORD.
+24:7 And you shall lay pure frankincense on them, that they be remembrance-breads for a fire to the LORD.
+NOTE: These are the show-breads, which here are called cakes because they were broad like cakes. And they are remembrance-breads because with them they shall remember God and preach of him; just as Christ commands us that we remember him, that is, shall proclaim and preach his death.
+NOTE: That is, offering.
+24:8 Every Sabbath, on and on, he shall prepare them before the LORD, from the children of Jsrael, as an eternal covenant.
+24:9 And they shall be Aaron's and his sons'; they shall eat them at a holy place. For that is his most holy of the offerings of the LORD, as an eternal right.
+XREF: Exod. 25.
+24:10 But there went out a son of an Jsraelite woman, who was the child of an Egyptian man, among the children of Jsrael, and he quarreled in the camp with an Jsraelite man,
+24:11 and blasphemed the name and cursed. Then they brought him to Mose (but his mother was called Selomith, a daughter of Dibri of the tribe of Dan),
+24:12 and they put him in custody until a clear answer would come to them through the mouth of the LORD.
+24:13 And the LORD spoke with Mose and said,
+24:14 Lead the curser out outside the camp, and let all who have heard it lay their hands on his head, and let the whole congregation stone him.
+24:15 And say to the children of Jsrael: Whoever curses his God shall carry his sin.
+24:16 Whoever blasphemes the name of the LORD shall die the death; the whole congregation shall stone him. As the stranger, so also shall the native be; when he blasphemes the name, then he shall die.
+24:17 Whoever strikes dead any human shall die the death.
+24:18 But whoever strikes dead a head of livestock shall pay for it, body for body.
+24:19 And whoever injures his neighbor, to him one shall do as he has done:
+24:20 damage for damage, eye for eye, tooth for tooth. As he has injured a human, so one shall do to him in return.
+24:21 So that whoever strikes dead a head of livestock shall pay for it; but whoever strikes dead a human shall die.
+24:22 There shall be one kind of right among you, for the stranger as for the native; for I am the LORD your God.
+XREF: Exod. 21.; Deut. 19.; Matt. 5.
+24:23 But Mose said it to the children of Jsrael, and they led the curser out outside the camp and stoned him. So the children of Jsrael did as the LORD had commanded Mose.

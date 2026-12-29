@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 11
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 LAS dein Brot vber das wasser faren / so wirstu es finden auff lange zeit.
+NOTE: Das ist / Gib frey weg jederman / was du vermagst / Denn es möcht die zeit komen / du thettests gern / vnd wirsts nicht können.
+11:2 Teil aus vnter sieben vnd vnter achte / Denn du weissest nicht was fur vnglück auff Erden komen wird.
+11:3 Wenn die wolcken vol sind / so geben sie Regen auff die erden / Vnd wenn der Bawm fellt / er falle gegen mittag / oder mitternacht / auff welchen ort er fellet / da wird er ligen.
+11:4 Wer auff den Wind achtet / der seet nicht / Vnd wer auff die Wolcken sihet / der erndtet nicht.
+11:5 GLeich wie du nicht weisst den weg des winds / vnd wie die gebeine in Mutterleibe bereit werden / Also kanstu auch Gottes werck nicht wissen / das er thut vberall.
+NOTE: Denn zukünfftigges ist vns alles verborgen. Darumb mus es alles gewogt sein in leiblichem Leben.
+11:6 FRue see deinen Samen / vnd las deine hand des abends nicht ab / Denn du weissest nicht / ob dis oder das geraten wird / Vnd obs beide geriete / so were es deste besser.
+11:7 ES ist das Liecht süsse / vnd den augen lieblich die Sonne zu sehen.
+11:8 WEnn ein Mensch lange zeit lebet / vnd ist frölich in allen dingen / So gedenckt er doch nur der bösen Tage / das jr so viel ist / Denn alles was jm begegent ist / ist eitel.
+11:9 SO frewe dich Jüngling in deiner Jugent / vnd las dein Hertz guter ding sein in deiner Jugent. Thu was dein Hertz lüstet / vnd deinen Augen gefelt / Vnd wisse / das dich Gott vmb dis alles wird fur Gericht füren.
+11:10 LAS die Trawrigkeit aus deinem Hertzen / vnd thu das vbel von deinem Leibe / Denn kindheit vnd jugent ist eitel.

@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 11
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 FAlsche Wage ist dem HERRN ein Grewel / Aber ein völlig Gewicht ist sein wolgefallen.
+XREF: Jnfr. 16.; Jnfr. 20.
+11:2 Wo stoltz ist / Da ist auch schmach / Aber Weisheit ist bey den Demütigen.
+11:3 Vnschuld wird die Fromen leiten / Aber die bosheit wird die Verechter verstören.
+11:4 Gut hilfft nicht am tage des zorns / Aber Gerechtigkeit errettet vom Tod.
+XREF: Sup. 10.
+11:5 Die gerechtigkeit des Fromen macht seinen weg eben / Aber der Gottlose wird fallen durch sein Gottlos wesen.
+11:6 Die gerechtigkeit der Fromen wird sie erretten / Aber die Verechter werden gefangen in jrer Bosheit.
+11:7 Wenn der gottlose Mensch stirbet / ist hoffnung verloren / Vnd das harren der Vngerechten wird zu nicht.
+11:8 Der Gerechte wird aus der Not erlöset / Vnd der Gottlose kompt an seine stat.
+11:9 Durch den mund des Heuchlers wird sein Nehester verderbet / Aber die Gerechten merckens vnd werden erlöset.
+11:10 Eine Stad frewet sich wens den Gerechten wolgehet / Vnd wenn die Gottlosen vmbkomen / wird man fro.
+11:11 Durch den segen der Fromen wird ein Stad erhaben / Aber durch den mund der Gottlosen wird sie zubrochen.
+11:12 Wer seinen Nehesten schendet / ist ein Narr / Aber ein verstendiger Man stillets.
+NOTE: Offenbart des andern gebrechen gern. Aber ein weiser decket zu vnd entschüldigts.
+11:13 Ein Verleumbder verrhet was er heimlich weis / Aber wer eins getrewen hertzen ist / verbirget dasselb.
+11:14 Wo nicht Rat ist / Da gehet das Volck vnter / Wo aber viel Ratgeber sind da gehet es wol zu.
+11:15 Wer für einen andern Bürge wird / Der wird schaden haben / Wer aber sich fur geloben hütet / ist sicher.
+XREF: Sup. 6.
+11:16 Ein holdselig weib erhelt die Ehre / Aber die Tyrannen erhalten den reichthum.
+NOTE: Ein from Weib erhelt bey ehren / obs gleich nicht reich ist. Tyrannen trachten nach Gut vnd achten keiner Ehre.
+11:17 Ein barmhertziger Man thut seinem Leibe guts / Aber ein Vnbarmhertziger betrübet auch sein fleisch vnd blut.
+11:18 Der Gottlosen erbeit wird feilen / Aber wer Gerechtigkeit seet / das ist gewis Gut.
+11:19 Denn Gerechtigkeit fordert zum leben / Aber dem vbel nachiagen fordert zum tod.
+11:20 Der HERR hat grewel an den verkerten Hertzen / Vnd wolgefallen an den Fromen.
+11:21 Den Bösen hilfft nichts / wenn sie auch alle hende zusamen thetten / Aber der Gerechten same wird errettet werden.
+11:22 Ein schön weib on zucht / Jst wie ein Saw mit einem gülden Harband.
+11:23 Der Gerechten wundsch mus doch wol geraten / Vnd der Gottlosen hoffen wird vnglück.
+11:24 Einer teilet aus / vnd hat jmer mehr / Ein ander karget / da er nicht sol / vnd wird doch ermer.
+11:25 Die Seele die da reichlich segenet / wird fett / Vnd wer truncken macht der wird auch truncken werden.
+NOTE: Das ist / Wer reichlich gibt / dem wird reichlich wider gegeben.
+11:26 Wer Korn inhelt / dem fluchen die Leute / Aber segen kompt vber den / so es verkeufft.
+11:27 Wer da Guts sucht / dem widerferet guts / Wer aber nach Vnglück ringet / dem wirds begegen.
+11:28 Wer sich auff sein Reichthum verlesst / Der wird vntergehen / Aber die Gerechten werden grunen wie ein blat.
+11:29 Wer sein eigen Haus betrübt / der wird Wind zu erbteil haben / Vnd ein Narr mus ein Knecht des Weisen sein.
+NOTE: Friede neeret. Vnfriede verzeret.
+11:30 Die frucht des Gerechten ist ein bawm des lebens / Vnd ein Weiser nimpt sich der Leute hertzlich an.
+NOTE: Was die Gerechten thun / das kompt jederman zu gut.
+11:31 So der Gerecht auff Erden leiden mus / Wie viel mehr der Gottlos vnd Sünder?
+NOTE: So die Fromen / so alles gutes andern thun / vnd Gott gefallen / dennoch viel geplagt werden / Wie wils den Gottlosen gehen?
+XREF: 1. Pet. 4.

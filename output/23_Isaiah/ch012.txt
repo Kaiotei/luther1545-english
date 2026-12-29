@@ -1,0 +1,15 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 12
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 At that same time you will say: I thank you, LORD, that you were angry with me, and your wrath has turned, and you comfort me.
+12:2 Behold, God is my salvation; I am secure and do not fear. For God the LORD is my strength and my psalm, and is my salvation. Exod. 15; Psal. 118.
+12:3 You will draw water with joy out of the wells of salvation.
+XREF: Joh. 7.
+12:4 And at that same time you will say: Thank the LORD, preach his name, make known his doing among the peoples, proclaim how high his name is.
+12:5 Sing praise to the LORD, for he has shown himself glorious; let this be known in all lands.
+12:6 Shout and boast, you inhabitant in Zion, for the Holy One of Jsrael is great with you.

@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 35
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 DJs ist das wort / das vom HERRN geschach zu Jeremia / zur zeit Joiakim des sons Josia des königes Juda / vnd sprach /
+35:2 Gehe hin in der Rechabiter haus / vnd rede mit jnen / vnd füre sie in des HERRN haus in der Capellen eine / vnd schencke jnen wein.
+NOTE: Rechabiter.
+35:3 Da nam ich Jasanja den son Jeremia / des sons Habazinja / sampt seinen Brüdern vnd allen seinen Sönen / vnd das gantze haus der Rechabiter /
+35:4 vnd füret sie in des HERRN Haus / in die Capellen der kinder Hanan / des sons Jegdalia / des mans Gottes / welche neben der Fürsten Capellen ist / vber der Capellen Maseja des sons Sallum des Thorhüters.
+35:5 VNd ich satzte den Kindern von der Rechabiter hause / becher vol Weins vnd schalen fur / vnd sprach zu jnen / Trinckt wein.
+35:6 Sie aber antworten / Wir trincken nicht wein / Denn vnser vater Jonadab / der son Rechab / hat vns geboten vnd gesagt / Jr vnd ewre Kinder sollet nimer mehr keinen Wein trincken /
+35:7 vnd kein Haus bawen / keinen Samen seen / keinen Weinberg pflantzen / noch haben / Sondern sollet in Hütten wonen ewr leben lang / Auff das jr lange lebet im Lande / darinn jr wallet.
+35:8 ALso gehorchen wir der stim vnsers vaters Jonadab des sons Rechab / in allem das er vns geboten hat / das wir keinen Wein trincken vnser Leben lang / weder wir noch vnser Weiber / noch Söne / noch Töchter.
+35:9 Vnd bawen auch keine Heuser / darinn wir woneten / vnd haben weder Weinberge / noch Ecker / noch samen /
+35:10 Sondern wonen in Hütten / vnd gehorchen vnd thun alles / wie vnser vater Jonadab geboten hat.
+35:11 Also aber NebucadNezar der König zu Babel erauff ins Land zog / sprachen wir / Kompt / lasst vns gen Jerusalem ziehen / fur dem Heer der Chaldeer vnd der Syrer / vnd sind also zu Jerusalem blieben.
+35:12 Da geschach des HERRN wort zu jeremia / vnd sprach /
+35:13 so spricht der HERR Zebaoth der Gott Jsrael / Gehe hin vnd sprich zu denen in Juda vnd zu den bürgern zu Jerusalem / Wolt jr euch denn nicht bessern / das jr meinen worten gehorchet? spricht der HERR.
+35:14 Die wort Jonadab des sons Rechab / die er seinen Kindern geboten hat / das sie nicht sollen Wein trincken / werden gehalten / vnd trincken keinen wein bis auff diesen tag / darumb / das sie jres Vaters gebot gehorchen. Jch aber habe stets euch predigen lassen / Noch gehorcht jr mir nicht.
+NOTE: Früe.
+35:15 So hab ich auch stets zu euch gesand alle meine Knechte die Propheten / vnd lassen sagen / Bekeret euch / ein jglicher von seinem bösen wesen / vnd bessert ewrn wandel / vnd folget nicht andern Göttern nach jnen zu dienen / So solt jr im Lande bleiben / welchs ich euch vnd ewern Vetern gegeben habe / Aber jr woltet ewer ohren nicht neigen / noch mir gehorchen.
+35:16 So doch die kinder Jonadab des sons Rechab / haben jres Vaters gebot / das er jnen geboten hat / gehalten / Aber dis Volck gehorcht mir nicht.
+35:17 DArumb / so spricht der HERR der Gott Zebaoth / vnd der Gott Jsrael / Sihe / Jch wil vber Juda vnd vber alle bürger zu Jerusalem komen lassen / alle das Vnglück / das ich wider sie geredt habe / Darumb / das ich zu jnen geredt habe / Vnd sie nicht wollen hören / Jch hab geruffen / vnd sie mir nicht wollen antworten.
+35:18 VND zum hause der Rechabiter sprach Jeremia / so spricht der HERR Zebaoth der Gott Jsrael / Darumb / das jr dem Gebot ewers vaters Jonadab gehorcht / vnd alle seine gebot gehalten / vnd alles gethan was er euch geboten hat /
+35:19 Darumb spricht der HERR Zebaoth der Gott Jsrael also / Es sol dem Jonadab dem son Rechab nimer feilen / Es sol jemand von den seinen allezeit fur mir stehen.

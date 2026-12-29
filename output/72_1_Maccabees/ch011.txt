@@ -1,0 +1,83 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 11
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And the king in Egypto brought people together, as much as the sand by the sea is, and many ships, and undertook to bring the kingdom of Alexander to himself with deceit, so that he might have both kingdoms.
+11:2 Therefore he went into Syrien with this appearance, as if he came like a friend. Then one opened all cities to him, and went to meet him, and received him gloriously, as Alexander had commanded, since this one was his father-in-law.
+11:3 But into whatever city Ptolemeus came, there he left a heap of war-people in it for a garrison.
+11:4 And when he came to Asdod, they showed him how Jonathan had burned and laid waste the temple of Dagon, and the city besides, and how the dead corpses lay scattered here and there, and hills were thrown up by the way, under which one had buried the slain in heaps.
+11:5 And they told the king that Jonathan had done this harm, so that they might make him an ungracious king. But the king kept silent at it.
+11:6 And Jonathan also went to meet the king, to Joppe. There they spoke to one another, and remained overnight there with one another.
+11:7 And Jonathan escorted the king as far as the water, named Eleutherus. After that he went home again to Jerusalem.
+11:8 And king Ptolemeus took in the cities, as far as Seleucia by the sea, and undertook to drive Alexander away.
+11:9 And he sent messengers to Demetrius, that he should come to him, to make a covenant with him. So he would give him his daughter, whom Alexander had, and would help him, so that he became king,
+11:10 and said, it had repented him that he had given the daughter to Alexander,
+11:11 and blamed Alexander, that he had striven after his life and kingdom.
+11:12 He also showed his hate publicly, and turned from Alexander, and took the daughter from him, and gave her to Demetrius.
+11:13 And when Ptolemeus came to Antiochia, he set both crowns on, of the kingdom of Egypti and of the kingdom of Asia.
+11:14 But king Alexander was at that time in Cilicia; for some cities had fallen away from him there.
+11:15 Now when he heard of Ptolemeo, he went against him, to make war with him. But Ptolemeus was strongly armed, and went to meet him, and drove him away.
+11:16 And Alexander fled into Arabia, so that he might be secure there. But king Ptolemeus was very mighty.
+11:17 Therefore Zabdiel the Arab had the head of his guest Alexander hewn off, and sent it to king Ptolemeo.
+11:18 And Ptolemeus died on the third day after that. Then the warriors whom Ptolemeus had laid in the cities were also killed by the people in the cities.
+11:19 So Demetrius took in the kingdom, in the hundred and sixty-seventh year.
+11:20 At this time Jonathan brought his people in the land of Juda together, to conquer the castle at Jerusalem again, and had bulwarks and ordnance set up before it.
+11:21 Then some apostates went to king Demetrius, and accused Jonathan, and said that he had besieged the castle.
+11:22 Then the king was greatly angry, and went hurrying to Ptolemais, and wrote to Jonathan that he should not besiege the castle, and should come hurrying to him to Ptolemais. There he would speak with him of some matters.
+11:23 But when this message came to Jonathan, he did not leave off from the siege, and chose some elders in Jsrael and priests, who should go with him, and made himself up, and wagered his life.
+11:24 And he took many precious jewels with him, of gold, silver, and clothes, and they went to Ptolemais to the king, and he found grace with him.
+11:25 Now when the apostates of his people accused him,
+11:26 the king held him honorably, as he had been held before, and did him great honor before all his princes,
+11:27 and confirmed him in his high-priest's office, and in all other honors that he had had till now, and held him for his foremost friend.
+11:28 Jonathan also asked the king that he would release all Judea, and the three bailiwicks in Samaria and Galilea, from the tax, and offered, to give for this freedom, three hundred hundredweight of gold.
+NOTE: It is called a talent, and three hundred talents make a hundred and eighty thousand crowns.
+11:29 The king consented to that, and gave Jonathan letters over it. They read thus:
+11:30 King Demetrius sends his greeting to his brother Jonathan, and to the Jewish people.
+11:31 We send you a copy of the letter that we have written to our father Lasthenes for your sake, so that you may know such.
+11:32 King Demetrius sends his greeting to Lasthenes his father.
+11:33 We think to do good to our friends and faithful covenant-companions, the Jews, for the sake of their faithfulness and friendship toward us.
+11:34 Therefore we confirm that the priests at Jerusalem shall have in hand all Judea, and the three cities, Lyda and Ramatha, and what belongs to them.
+11:35 We also release them from everything that they have before had to give the king yearly: grain, fruit, tithe, tax, salt-rent, crown-tax.
+11:36 From all these they shall henceforth be freed, and such freedom shall be held firm and constant for them.
+11:37 A copy of this letter one shall give to Jonathan, so that one set it on the holy mountain, as in an honorable and public place.
+11:38 Now when king Demetrius saw that there was peace in the whole kingdom, and no one set himself against him any more, he let the war-people go from him that was at home in the kingdom, each one back into his city. But the foreign war-people, which he had taken on here and there in the islands, he kept with him. Therefore the native people became very hostile to him.
+11:39 But when Tryphon, a captain, who had once been Alexander's friend, saw that the war-people had taken a hate against king Demetrius, he went to the Arab Emalkuel, who brought up the young Antiochus, the son of Alexander.
+11:40 With this one he pressed, that he should give him the boy, so he would set him back into his father's kingdom. And he told the Arab how and why the war-people hated king Demetrius. And so he remained a time with the Arab.
+11:41 Meanwhile Jonathan wrote to king Demetrius, and asked him, he would command those who lay on the castle to yield, and clear the castle for him, and give it in; for they did Jsrael much harm.
+11:42 Then Demetrius wrote to Jonathan thus: Not alone this that you desire, but much more honor and good I will do to you and your people, as soon as I can.
+11:43 But now I am in great danger. Therefore do so well by me, and send me help; for all my war-people has fallen away from me, and sets itself against me.
+11:44 Therefore Jonathan sent him three thousand good warriors. They came to Antiochia to the king, and the king was very glad of their coming.
+11:45 Now the people in the city set up an uproar, about a hundred and twenty thousand men, and would strike the king dead.
+11:46 But the king fled into his castle. Then the people took in the lanes, and would storm the castle.
+11:47 Therefore the king summoned the Jews, to protect him. Then the Jews all ran to the king, and divided themselves into the lanes,
+11:48 and struck dead that same day a hundred thousand men, and kindled the city, and plundered it. So they rescued the king.
+11:49 Now when the people in the city saw that the Jews had become mighty over the city, they fainted, and cried to the king, and asked for peace,
+11:50 so that the Jews left off killing the people, and did not make the city entirely waste.
+11:51 Then there was peace, and the Jews laid their weapons from themselves, and were highly honored by the king, and praised in the whole kingdom. And they went home again to Jerusalem, and brought great goods with them, which they had won in the war.
+11:52 Now when Demetrius was secure again, and had the kingdom in hand with rest,
+11:53 he kept Jonathan none of the things that he had promised him, and turned entirely from him, and was unthankful to him for his good deed, and showed him all unfaithfulness.
+11:54 Not long after, Tryphon came back with the young Antiochus. This Antiochus became king, and set the crown on.
+11:55 And all the war-people came to him, which Demetrius had dismissed. Now when they fought with Demetrius, they struck him into flight, and drove him away.
+11:56 And Tryphon took the elephants, and won Antiochien.
+11:57 And the young Antiochus wrote to Jonathan, and confirmed him in his high-priest's office, and consented that he should possess and keep the four cities, and be the king's friend.
+11:58 And he sent him golden vessels, and allowed him to use gold at table, and to wear purple and a golden belt.
+11:59 And Simon the brother of Jonathan he made captain over the land, from Tyro on as far as Egypten.
+11:60 When Jonathan went out over the Euphrates, and came into the cities round about, all the war-people in Syria drew to him, to help him. And when he came before Ascalon, the citizens went to meet him, and received him honorably, and gave themselves over.
+11:61 After that he went before Gaza. But those of Gaza would not let him in. Therefore he besieged the city, and burned the suburbs round about, and plundered them.
+11:62 Then those of Gaza asked for peace, and Jonathan made a peace with them, and took some of their children as hostages, and sent them to Jerusalem. But he went on through the land as far as Damasco.
+11:63 But when he heard that the captains of king Demetrius had come with a great army to Kedes in Galilea, to take in the lands which the king had given him,
+11:64 he went against them, and left his brother Simon in the land.
+11:65 He went before Bethzura, and besieged it a long time, so hard that they did not dare to fall out.
+11:66 Therefore they asked for peace, and Simon made peace with them, and let them draw off free, and took in the city, and laid war-people in it, in the garrison.
+11:67 But Jonathan went with his army to the lake Genesara, and was up early in the morning, and came into the plain field of Hazar.
+11:68 Then the heathen went against him in the plain field, and had a heap hidden in the mountain.
+11:69 Now when Jonathan attacked the other heap, the hidden heap fell out of the mountain, and also attacked.
+11:70 Then the whole army of Jonathan fled, and no one remained except alone the captains, Matathias the son of Absolomi, and Judas the son of Calphi.
+11:71 Then Jonathan tore his clothes, and strewed earth on his head, and prayed,
+11:72 and ran at the enemies again, and struck them into flight.
+11:73 Now when his people, which had fled before, saw such, they turned again, to help Jonathan, and chased after the enemies, as far as Kedes, into their camp, and they also made a camp there.
+11:74 And about three thousand heathen perished that day. After that Jonathan went back to Jerusalem.

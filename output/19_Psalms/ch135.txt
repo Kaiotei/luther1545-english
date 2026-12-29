@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 135
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+135:1 Halelu ia. Praise the name of the LORD; praise, you servants of the LORD,
+135:2 you who stand in the house of the LORD, in the courts of the house of our God.
+135:3 Praise the LORD, for the LORD is friendly; sing praise to his name, for it is lovely.
+135:4 For the LORD has chosen Jacob for himself, Jsrael for his own possession.
+135:5 For I know that the LORD is great, and our Lord before all gods.
+135:6 Whatever he will, that he does, in heaven, on earth, in the sea, and in all depths;
+135:7 who lets the clouds rise from the end of the earth, who makes the lightnings together with the rain, who lets the wind come out of secret places;
+XREF: Jere. 10.
+135:8 who struck the firstborn in Egypt, both of humans and of cattle,
+XREF: Exo. 12.
+135:9 and let his signs and wonders come over you, land of Egypt, over Pharao and all his servants;
+135:10 who struck many peoples and killed mighty kings,
+135:11 Sihon the king of the Amorites, and Og the king at Basan, and all the kingdoms in Canaan,
+XREF: Num. 21.
+135:12 and gave their land as an inheritance, as an inheritance to his people Jsrael.
+XREF: Josu. 12.
+135:13 LORD, your name lasts forever; your remembrance, LORD, lasts on and on.
+135:14 For the LORD will judge his people, and be gracious to his servants.
+135:15 The idols of the heathen are silver and gold, made by men's hands.
+XREF: Psal. 115.
+135:16 They have mouths and do not speak; they have eyes and do not see.
+135:17 They have ears and do not hear; nor is there any breath in their mouth.
+135:18 Those who make such things are just like them, all who hope in such things.
+135:19 House of Jsrael, praise the LORD; praise the LORD, you of the house of Aaron.
+135:20 You of the house of Leui, praise the LORD; you who fear the LORD, praise the LORD.
+135:21 Praised be the LORD out of Zion, who dwells at Jerusalem. Halelu ia.

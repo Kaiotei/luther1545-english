@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 9
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 For of such contribution as is made to the saints, it is not needful for me to write to you.
+9:2 For I know your good will, of which I boast among those of Macedonia (and say), Achaia has been ready since the year before. And your example has provoked many.
+9:3 But I have sent these brothers for this reason, that our boasting of you not become nothing in this piece, and that you be prepared, just as I have said of you.
+9:4 So that, if those of Macedonia came with me and found you unprepared, we (I will not say you) would not come to shame with such boasting.
+9:5 But I have regarded it as needful to admonish the brothers that they go ahead to you, to make ready this blessing promised beforehand, that it be prepared, so that it be a blessing, and not a greed.
+NOTE: That is, stinginess and giving little.
+9:6 But I mean this: whoever sows sparingly will also reap sparingly, and whoever sows in blessing will also reap in blessing.
+9:7 Each one according to his free choice, not with unwillingness or out of compulsion. For God holds a joyful giver dear.
+9:8 But God can make all kinds of grace be rich among you, that you have full enough in all things, and are rich toward all kinds of good works,
+9:9 As it is written, He has scattered and given to the poor; his righteousness remains in eternity.
+9:10 (But he who hands seed to the sower will indeed also hand bread for food, and will multiply your seed, and let grow the growth of your righteousness)
+9:11 that you may be rich in all things, with all simplicity, which works through us thanksgiving to God.
+NOTE: That the good deed happens not for the sake of gain, wage, or honor, but out of bare free love and delight.
+XREF: Psal. 112.
+9:12 For the handing-over of this contribution not alone fills the lack of the saints, but is also overflowing in this, that many thank God for this faithful service of ours,
+9:13 and praise God over your subject confession of the Gospel of Christi, and over your simple contribution to them and to all,
+9:14 and over their prayer for you, who long for you for the sake of the overflowing grace of God in you.
+9:15 But thanks be to God for his unspeakable gift.

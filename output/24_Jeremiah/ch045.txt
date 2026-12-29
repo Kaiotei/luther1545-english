@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 45
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+45:1 This is the word which the prophet Jeremia spoke to Baruch the son of Neria, when he wrote these speeches in a book from the mouth of Jeremia, in the fourth year of Joakim the son of Josia, the king of Juda, and said,
+45:2 thus says the LORD Zebaoth, the God of Jsrael, concerning you, Baruch:
+45:3 You say, Woe is me, how the LORD has added misery to my pain! I sigh myself weary and find no rest.
+45:4 Say to him thus, Thus says the LORD, Behold, what I have built I break down, and what I have planted I root out, together with this whole land of my own.
+45:5 And you desire great things for yourself? Do not desire them. For behold, I will let calamity come upon all flesh, says the LORD; but your soul I will give you as a booty, in whatever place you go.

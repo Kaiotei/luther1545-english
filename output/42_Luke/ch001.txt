@@ -1,0 +1,95 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 1
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Since many have undertaken to set in order the account of the events that have gone among us,
+1:2 as those have given it to us who from the beginning saw it themselves, and have been servants of the Word,
+1:3 I also have thought it good, after I have inquired into it all from the beginning, that I write it to you, my good Theophilus, carefully and in order,
+1:4 so that you experience a sure ground of the teaching in which you have been instructed.
+1:5 In the time of Herodes, the king of Judea, there was a priest of the order of Abia, named Zacharias, and his wife of the daughters of Aaron, who was called Elisabeth.
+1:6 But they were both pious before God, and walked in all the commandments and ordinances of the LORD without blame.
+1:7 And they had no child, for Elisabeth was unfruitful, and both were well aged.
+XREF: 1. Par. 24.
+1:8 And it happened, when he did the priest's office before God, at the time of his order,
+1:9 according to the custom of the priesthood, and it fell to him that he should burn incense, he went into the temple of the LORD.
+1:10 And the whole multitude of the people was outside and prayed, at the hour of the incense.
+1:11 But the angel of the LORD appeared to him, and stood at the right hand of the incense-altar.
+1:12 And when Zacharias saw him, he was frightened, and a fear came upon him.
+1:13 But the angel said to him, Do not fear, Zacharias, for your prayer is heard. And your wife Elisabeth will bear you a son. You shall call his name Johannes.
+1:14 And you will have joy and delight in him, and many will rejoice at his birth.
+1:15 For he will be great before the LORD. Wine and strong drink he will not drink. And he will yet be filled with the Holy Spirit in his mother's womb.
+1:16 And he will turn many of the children of Jsrael to God their LORD.
+1:17 And he will go before him, in the spirit and power of Elias, to turn the hearts of the fathers to the children, and the unbelievers to the cleverness of the righteous, to prepare for the LORD a ready people.
+XREF: Mal. 3.
+1:18 And Zacharias said to the angel, By what shall I recognize this? For I am old, and my wife is aged.
+1:19 The angel answered and said to him, I am Gabriel, who stands before God, and am sent to speak with you, that I announce this to you.
+1:20 And see, you will become mute, and not be able to speak, until the day when this happens, because you have not believed my words, which shall be fulfilled at their time.
+1:21 And the people waited for Zacharias, and wondered that he delayed so long in the temple.
+1:22 And when he went out, he could not speak with them. And they marked that he had seen a vision in the temple. And he beckoned to them, and remained mute.
+1:23 And it happened, when the time of his office was out, he went home to his house.
+1:24 And after the days his wife Elisabeth became pregnant, and hid herself five months, and said,
+1:25 Thus the LORD has done to me, in the days when he has looked at me, that he take my disgrace from me among the humans.
+1:26 And in the sixth month the angel Gabriel was sent from God into a city in Galilee that is called Nazareth,
+1:27 to a virgin who was entrusted to a man named Joseph, of the house of Dauid, and the virgin was called Maria.
+1:28 And the angel came in to her, and said, Be greeted, gracious one. The LORD is with you, you blessed one among the women.
+NOTE: That is in German, You highly praised one.
+1:29 But when she saw him, she was frightened at his speech, and thought, What kind of greeting is this?
+1:30 And the angel said to her, Do not fear, Maria. You have found grace with God.
+NOTE: That is, you have a gracious God.
+1:31 See, you will become pregnant in the body, and bear a son. You shall call his name Jhesus.
+1:32 He will be great, and be called a Son of the Highest. And God the LORD will give him the seat of his father Dauid,
+1:33 and he will be a king over the house of Jacob eternally, and of his kingdom there will be no end.
+1:34 Then Maria said to the angel, How shall this come about, since I know of no man?
+1:35 The angel answered and said to her, The Holy Spirit will come over you, and the power of the Highest will overshadow you. Therefore also the Holy One that is born of you will be called God's Son.
+1:36 And see, Elisabeth your kinswoman is also pregnant with a son, in her age, and is now in the sixth month, she of whom it is the report that she is unfruitful.
+1:37 For with God no thing is impossible.
+1:38 But Maria said, See, I am the LORD's maidservant. Let it happen to me as you have said. And the angel departed from her.
+1:39 But Maria stood up in those days, and went hastily onto the mountain-range, to a city of Judea,
+1:40 and came into the house of Zacharias, and greeted Elisabeth.
+1:41 And it happened, when Elisabeth heard the greeting of Maria, the child leaped in her body. And Elisabeth was filled with the Holy Spirit,
+1:42 and cried aloud, and said, Blessed are you among the women, and blessed is the fruit of your body.
+NOTE: In German thus: Praised are you, and so on.
+1:43 And from where does this come to me, that the mother of my Lord comes to me?
+1:44 See, when I heard the voice of your greeting, the child leaped with joy in my body.
+1:45 And O blessed are you, who have believed. For it will be completed, what is said to you from the LORD.
+1:46 And Maria said, My soul lifts up the LORD.
+1:47 And my spirit rejoices in God my Savior.
+1:48 For he has looked at his miserable maidservant. See, from now on all children's children will praise me blessed.
+1:49 For he has done great things to me, he who is mighty, and whose name is holy.
+1:50 And his mercy lasts ever and ever, with those who fear him.
+1:51 He uses power with his arm, and scatters those who are proud in the sense of their heart.
+1:52 He thrusts the mighty from the seat, and lifts up the miserable.
+1:53 The hungry he fills with goods, and lets the rich go empty.
+1:54 He thinks of the mercy, and helps up his servant Jsrael.
+1:55 As he has spoken to our fathers, Abraham and his seed, eternally.
+1:56 And Maria stayed with her about three months. After that she turned back home.
+1:57 And Elisabeth's time came, that she should bear. And she bore a son.
+1:58 And her neighbors and kinsfolk heard that the LORD had done great mercy to her, and rejoiced with her.
+1:59 And it happened on the eighth day, they came to circumcise the little child, and called him after his father, Zacharias.
+1:60 But his mother answered and said, By no means. Rather, he shall be called Johannes.
+1:61 And they said to her, There is no one in your kinship who is called thus.
+1:62 And they beckoned to his father, how he wanted him to be called.
+1:63 And he asked for a little tablet, wrote, and said, He is called Johannes. And they all wondered.
+1:64 And at once his mouth and his tongue were opened, and he spoke, and praised God.
+1:65 And a fear came over all the neighbors. And this event all became known on the whole Jewish mountain-range.
+1:66 And all who heard it took it to heart, and said, What do you think will become of the little child? For the hand of the LORD was with him.
+1:67 And his father Zacharias was filled with the Holy Spirit, prophesied, and said,
+1:68 Praised be the LORD, the God of Jsrael, for he has visited and redeemed his people.
+1:69 And has raised up for us a horn of salvation, in the house of his servant Dauid.
+1:70 As he spoke in former times, through the mouth of his holy prophets.
+1:71 That he rescue us from our enemies, and from the hand of all who hate us.
+1:72 And show mercy to our fathers, and remember his holy covenant.
+1:73 And the oath that he swore to our father Abraham, to give us,
+1:74 that we, redeemed out of the hand of our enemies, serve him without fear all our life long,
+1:75 in holiness and righteousness that is pleasing to him.
+1:76 And you, little child, will be called a prophet of the Highest. You will go before the Lord, that you prepare his way.
+1:77 And give knowledge of salvation to his people, which is in the forgiveness of their sin.
+NOTE: That they shall know how they must be saved. Not through the works of the Law, but through forgiveness of sins, and so on.
+1:78 Through the heartfelt mercy of our God, through which the rising from the height has visited us.
+NOTE: Christ, according to the Godhead, is the rising in the height from the Father.
+1:79 So that he appear to those who sit in darkness and the shadow of death, and direct our feet onto the way of peace.
+1:80 And the little child grew, and was strong in the spirit, and was in the wilderness, until he should step forth before the people of Jsrael.

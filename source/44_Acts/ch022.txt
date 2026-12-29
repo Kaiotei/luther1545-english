@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 22
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 JR Menner / lieben Brüder vnd Veter / höret mein verantworten an euch.
+22:2 Da sie aber höreten / das er auff Ebreisch zu jnen redet / wurden sie noch stiller. Vnd er sprach /
+22:3 Jch bin ein Jüdischer man / geborn zu Tarsen in Cilicia / vnd erzogen in dieser Stad zu den füssen Gamalielis / geleret mit allem vleis im veterlichen Gesetz / Vnd war ein Eiuerer vmb Gott / gleich wie jr alle seid heutiges tages /
+22:4 vnd hab diesen Weg verfolget bis an den tod. Jch band sie / vnd vberantwortet sie ins Gefengnis / beide Man vnd Weib /
+22:5 Wie mir auch der Hohepriester / vnd der gantze hauffe der Eltesten zeugnis gibt / von welchen ich Brieue nam an die Brüder / vnd reiset gen Damascon / das ich / die da selbs waren / gebunden fürete gen Jerusalem / das sie gepeiniget würden.
+22:6 ES geschach aber / da ich hin zoch / vnd nahe bey Damascon kam / vmb den mittag / vmblicket mich schnel ein gros Liecht vom Himel /
+22:7 Vnd ich fiel zum Erdboden / vnd höret eine stimme / die sprach zu mir / Saul Saul / was verfolgestu mich?
+22:8 Jch antwortet aber / Herr / wer bistu? Vnd er sprach zu mir / Jch bin Jhesus von Nazareth / den du verfolgest.
+22:9 Die aber mit mir waren / sahen das Liecht / vnd erschracken / die stimme aber des / der mit mir redet / höreten sie nicht.
+22:10 Jch sprach aber / HErr was sol ich thun? Der HErr aber sprach zu mir / Stehe auff vnd gehe in Damascon / da wird man dir sagen von allem / das dir zu thun verordnet ist.
+22:11 Als ich aber fur klarheit dieses Liechtes nicht sehen kund / ward ich bey der hand geleitet von denen die mit mir waren / vnd kam gen Damascon.
+XREF: Act. 9; Act. 26.
+22:12 ES war aber ein Gottfürchtiger man / nach dem Gesetz / Ananias / der ein gut gerüchte hatte bey allen Jüden / die da selbs woneten /
+NOTE: Ananias.
+22:13 der kam zu mir / vnd trat bey mich / vnd sprach zu mir / Saul / lieber Bruder / sihe auff. Vnd ich sahe jn an zu der selbigen stunde.
+22:14 Er aber sprach / Gott vnser Veter hat dich verordnet / das du seinen willen erkennen soltest / vnd sehen den Gerechten / vnd hören die stimme aus seinem munde /
+22:15 Denn du wirst sein Zeuge zu allen Menschen sein / des das du gesehen vnd gehöret hast.
+22:16 Vnd nu / was verzeuchstu? Stehe auff vnd las dich teuffen / vnd abwaschen deine sünde / Vnd ruffe an den Namen des HErrn.
+22:17 ES geschach aber / da ich wider gen Jerusalem kam vnd betet im Tempel / das ich entzücket ward / vnd sahe jn.
+22:18 Da sprach er zu mir / Eile vnd mache dich behend von Jerusalem hin aus / Denn sie werden nicht auffnemen dein Zeugnis von mir.
+22:19 Vnd ich sprach / HErr sie wissen selbs / Das ich gefangen legte / vnd steupte die / so an dich gleubten / in den Schulen hin vnd wider /
+22:20 Vnd da das Blut Stephani deines Zeugen vergossen ward / stund ich auch da neben / vnd hatte wolgefallen an seinem Tode / vnd verwartet denen die Kleider / die jn tödten.
+22:21 Vnd er sprach zu mir / Gehe hin / denn ich wil dich ferne vnter die Heiden senden.
+22:22 SJe höreten aber jm zu / bis auff dis wort / vnd huben jre stimme auff / vnd sprachen / Hin weg mit solchem von der erden / Denn es ist nicht billich / das er leben sol.
+22:23 Da sie aber schrien / vnd jre Kleider abworffen / vnd den staub in die lufft worffen /
+22:24 Hies jn der Heubtman in das Lager furen / vnd saget / das man jn steupen vnd erfragen solt / Das er erfüre / vmb welcher vrsach willen sie also vber jn rieffen.
+22:25 Als er jn aber mit Riemen anband / sprach Paulus zu dem Vnterheubtman / der da bey stund / Jsts auch recht bey euch / einen Römischen menschen / on vrteil vnd recht geisseln?
+22:26 Da das der Vnterheubtman höret / gieng er zu dem Oberheubtman / vnd verkündiget jm / vnd sprach Was wiltu machen? dieser Mensch ist Römisch.
+22:27 DA kam zu jm der Oberheubtman / vnd sprach zu jm / Sage mir / bistu Römisch? Er aber sprach / Ja.
+22:28 Vnd der Oberheubtman antwortet / Jch habe dis Bürgerrecht mit grosser Summa zu wegen gebracht. Paulus aber sprach / Jch aber bin auch Römisch geborn.
+22:29 Da tratten also balde von jm ab / die jn erfragen solten. Vnd der öberste Heubtman furchte sich / da er vernam / das er Römisch war / vnd er jn gebunden hatte.
+22:30 Des andern tags wolt er gewis erkunden / warumb er verklaget würde von den Jüden / vnd löset jn von den Banden / vnd hies die Hohenpriester vnd jren gantzen Rat komen / vnd füret Paulum erfür / vnd stellet jn vnter sie.

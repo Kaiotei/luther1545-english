@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 3
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 And when the seventh month had come, and the children of Jsrael were now in their cities, the people came together as one man to Jerusalem.
+3:2 And Jesua the son of Jozadak got up, and his brothers the priests, and Serubabel the son of Sealthiel and his brothers, and they built the altar of the God of Jsrael, to offer burnt offerings on it, as it stands written in the law of Mose the man of God.
+NOTE: Jesua and Serubabel build the altar, etc.
+3:3 And they set up the altar on its stand (for there was a terror among them from the peoples in the lands), and offered burnt offerings on it to the LORD, in the morning and in the evening.
+XREF: Math. 1.
+3:4 And they kept the feast of tabernacles, as it stands written, and made burnt offerings every day according to the number, as is fitting, each day its offering;
+NOTE: Feast of leaf-huts kept, etc.
+3:5 after that also the daily burnt offerings, and those of the new moons and of all the feast days of the LORD that were sanctified, and every kind of freewill offering that they made willingly to the LORD.
+3:6 On the first day of the seventh month they began to make burnt offerings to the LORD; but the foundation of the temple of the LORD was not yet laid.
+3:7 But they gave money to the stonecutters and carpenters, and food and drink and oil to those at Zidon and at Tyro, that they should bring cedar wood from Libanon by sea to Japho, according to the command of Cores the king in Persia to them.
+XREF: Leui. 23.
+3:8 In the second year of their coming to the house of God at Jerusalem, in the second month, Serubabel the son of Sealthiel, and Jesua the son of Jozadak, and the rest of their brothers, priests and Levites, and all who had come out of the captivity to Jerusalem, began, and appointed the Levites from twenty years and above to drive on the work at the house of the LORD.
+3:9 And Jesua stood with his sons and brothers, and Kadmiel with his sons, and the children of Juda, as one man, to drive on the workers at the house of God, namely the children of Henadad with their children and their brothers, the Levites.
+3:10 And when the builders laid the foundation of the temple of the LORD, the priests stood vested, with trumpets, and the Levites, the children of Assaph, with cymbals, to praise the LORD with the poem of Dauid the king of Jsrael.
+NOTE: Foundation of the temple laid.
+3:11 And they sang in turn with praising and thanking the LORD, that he is good and his mercy endures forever over Jsrael. And all the people shouted loudly with praising the LORD, that the foundation of the house of the LORD was laid.
+3:12 But many of the old priests and Levites and chief fathers, who had seen the former house, wept loudly when this house was founded before their eyes; but many shouted with joy, so that the cry rang out high,
+3:13 so that the people could not distinguish the shouting with joy from the cry of weeping among the people; for the people shouted loudly, so that one heard the cry far off.

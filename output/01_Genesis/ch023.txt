@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 23
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 Sara became one hundred seven and twenty years old,
+NOTE: Sara's age 127 years.
+23:2 and died in the head-city that is called Hebron in the land Canaan. Then Abraham came, that he might lament her and weep for her.
+NOTE: Hebron is Kiriath Arba (Mose says), that is, the Four-city. For the high head-cities were in former times all Arba, that is, divided into four parts, as Rome, Jerusalem, and Babylon also.
+23:3 After that he stood up from his corpse, and spoke with the children of Heth, and said,
+23:4 I am a stranger and an inhabitant with you. Give me a hereditary burial-place with you, that I may bury my dead who lies before me.
+23:5 Then the children of Heth answered Abraham, and said to him,
+23:6 Hear us, dear lord. You are a prince of God among us. Bury your dead in our most honorable graves. No human among us shall refuse you, that you not bury your dead in his grave.
+XREF: Gen. 10.
+23:7 Then Abraham stood up and bowed himself before the people of the land, namely, before the children of Heth,
+23:8 and he spoke with them, and said, If it pleases you that I bury my dead who lies before me, then hear me, and ask for me toward Ephron the son of Zohar,
+NOTE: Ephron.
+23:9 that he give me his double cave, which he has at the end of his field. Let him give it to me for money, as much as it is worth, among you, for a hereditary burial-place.
+23:10 For Ephron lived among the children of Heth. Then Ephron the Hittite answered Abraham, so that the children of Heth heard, before all who went out and in at his city-gate, and said,
+23:11 No, my lord. Rather, hear me. I gift you the field, and the cave in it besides, and hand it over to you before the eyes of the children of my people, to bury your dead.
+23:12 Then Abraham bowed himself before the people of the land,
+23:13 and spoke with Ephron, so that the people of the land heard, and said, If you will let it to me, then I ask, take from me the money for the field that I give you, then I will bury my dead there.
+23:14 Ephron answered Abraham and said to him,
+23:15 My lord, do hear me. The field is worth four hundred shekels of silver. But what is that between me and you? Only bury your dead.
+NOTE: A shekel is a weight. In coin, a quarter-gulden. For in former times one weighed money so, as one now does with gold.
+23:16 Abraham obeyed Ephron, and weighed out to him the money that he had said, so that the children of Heth heard, namely, four hundred shekels of silver that was current in trade.
+23:17 Thus Ephron's field, in which the double cave is, opposite Mamre, was confirmed to Abraham as his own property, with the cave in it, and with all the trees on the field round about,
+23:18 so that the children of Heth looked on, and all who went out and in at his city-gate.
+23:19 After that Abraham buried Sara his wife in the cave of the field, which is double, opposite Mamre, that is Hebron, in the land Canaan.
+NOTE: Sara buried, etc.
+23:20 Thus the field and the cave in it were confirmed to Abraham as a hereditary burial-place from the children of Heth.

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 16
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 Sarai, Abram's wife, bore him nothing. But she had an Egypten maidservant, who was called Hagar.
+16:2 And she said to Abram, See, the LORD has shut me, so that I cannot bear. Dear one, lie with my maidservant, that I may perhaps build myself from her. Abram obeyed the voice of Sarai.
+NOTE: Sarai gives Abram Hagar as wife, etc.
+NOTE: That is, get children.
+16:3 Then Sarai, Abram's wife, took her Egypten maidservant Hagar, and gave her to Abram her husband as a wife, after they had lived ten years in the land Canaan.
+XREF: Psal. 127.; Exo. 2.
+16:4 And he lay with Hagar. She became pregnant. When she now saw that she was pregnant, she regarded her lady as slight against herself.
+16:5 Then Sarai said to Abram, You do me wrong. I have laid my maidservant beside you. Now that she sees she has become pregnant, I must be regarded as slight against her. The LORD be judge between me and you.
+16:6 But Abram said to Sarai, See, your maidservant is under your power. Do with her as it pleases you. When Sarai now wanted to humble her, she fled from her.
+NOTE: Hagar flees from Sarai.
+16:7 But the angel of the LORD found her by a water-spring in the wilderness, namely, by the spring on the way to Sur.
+16:8 He said to her, Hagar, Sarai's maidservant, where do you come from, and where will you go? She said, I have fled from my lady Sarai.
+16:9 And the angel of the LORD said to her, Turn back again to your lady, and humble yourself under her hand.
+16:10 And the angel of the LORD said to her, I will so multiply your seed that it shall not be counted for the great multitude.
+16:11 Further the angel of the LORD said to her, See, you have become pregnant, and will bear a son. You shall call his name Jsmael, because the LORD has heard your misery.
+NOTE: Means, God has heard.
+16:12 He will be a wild human. His hand against everyone, and everyone's hand against him, and he will live against all his brothers.
+16:13 And she called the name of the LORD who spoke with her, You, God, see me. For she said, Surely here I have seen him who has looked at me afterward.
+16:14 Therefore she called the well a well of the Living One who has looked at me, which well is between Kades and Bared.
+16:15 And Hagar bore Abram a son, and Abram called the son whom Hagar bore him Jsmael.
+NOTE: Ismael born in the 86th year of Abram.
+16:16 And Abram was six and eighty years old when Hagar bore him Ismael.

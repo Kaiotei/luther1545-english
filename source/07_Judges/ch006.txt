@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — Judges (Richter) 6
+# German short name: Ri
+# Folder: 07_Judges
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 VND da die kinder Jsrael vbels theten fur dem HERRN / gab sie der HERR vnter die hand der Midianiter sieben jar.
+6:2 Vnd da der Midianiter hand zu starck ward vber Jsrael / machten die kinder Jsrael fur sich Klüfften in den gebirgen / vnd hölen / vnd Festunge.
+6:3 Vnd wenn Jsrael etwas seete / So kamen die Midianiter vnd Amalekiter vnd die aus dem Morgenland erauff vber sie /
+6:4 vnd lagerten sich wider sie / vnd verderbeten das gewechs auff dem land / bis hinan gen Gaza / vnd liessen nichts vberigs von Narung in Jsrael / weder schaf / noch ochsen / noch esel.
+6:5 Denn sie kamen erauff mit jrem Vieh vnd Hütten / wie ein grosse menge Hewschrecken / das weder sie noch jr Kamel zu zelen waren / vnd fielen ins Land / das sie es verderbeten.
+6:6 Also ward Jsrael seer geringe fur den Midianitern. Da schrien die kinder Jsrael zu dem HERRN.
+6:7 ALs sie aber zu dem HERRN schrien vmb der Midianiter willen /
+6:8 sandte der HERR einen Propheten zu jnen / der sprach zu jnen / So spricht der HERR der Gott Jsrael. Jch hab euch aus Egypten gefüret / vnd aus dem Diensthause bracht /
+6:9 vnd hab euch errettet von der Egypter hand / vnd von aller hand die euch drengeten / vnd hab sie fur euch her ausgestossen / vnd jr Land euch gegeben.
+6:10 Vnd sprach zu euch / Jch bin der HERR ewr Gott / fürchtet nicht der Amoriter Götter / in welcher Land jr wonet / Vnd jr habt meiner stim nicht gehorchet.
+6:11 Vnd ein engel des HERRN kam / vnd setzet sich vnter eine Eiche zu Ophra / die war Joas des vaters der Esriter / vnd sein son Gideon drasch weitzen an der kelter / das er flöhe fur den Midianitern.
+6:12 Da erschein jm der Engel des HERRN / vnd sprach zu jm / Der HERR mit dir / du streitbarer Helt.
+6:13 Gideon aber sprach zu jm / Mein Herr / ist der HERR mit vns / Warumb ist vns denn solchs alles widerfaren? Vnd wo sind alle seine Wunder / die vns vnser Veter erzeleten / vnd sprachen / Der HERR hat vns aus Egypten gefürt? Nu aber hat vns der HERR verlassen / vnd vnter der Midianiter hende gegeben.
+6:14 DEr HERR aber wand sich zu jm / vnd sprach / Gehe hin in dieser deiner krafft / Du solt Jsrael erlösen aus der Midianiter hende / Sihe / Jch hab dich gesand.
+6:15 Er aber sprach zu jm / Mein Herr / Wo mit sol ich Jsrael erlösen? Sihe / meine Freundschafft ist die geringst in Manasse / vnd ich bin der kleinest in meines Vaters hause.
+6:16 Der HERR aber sprach zu jm / Jch wil mit dir sein / das du die Midianiter schlagen solt / wie einen einzelen Man.
+6:17 Er aber sprach zu jm / Lieber / Hab ich gnade fur dir funden / So mach mir ein Zeichen / das du es seiest der mit mir redet.
+6:18 Weiche nicht bis ich zu dir kome / vnd bringe mein Speisopffer / das ich fur dir lasse. Er sprach / Jch wil bleiben bis das du widerkomest.
+6:19 VND Gideon kam vnd schlachtet ein Zigenböcklin / vnd ein Epha vngeseurts melhs / vnd legt Fleisch in einen korb / vnd thet die brühe in ein töpffen / vnd brachts zu jm eraus vnter die Eiche / vnd trat er zu.
+6:20 Aber der Engel Gottes sprach zu jm / Nim das fleisch vnd das vngeseurt / vnd las es auff dem Fels der hie ist / vnd geus die brühe aus / Vnd er thet also.
+6:21 Da recket der Engel des HERRN den stecken aus den er in der hand hatte / vnd rüret mit der spitzen das fleisch / vnd das vngeseurt melh an / Vnd das Fewr fur aus dem fels / vnd verzeret das fleisch vnd vngeseurt melh / Vnd der Engel des HERRN verschwand aus seinen augen.
+6:22 DA nu Gideon sahe das es ein Engel des HERRN war sprach er / O HErr HERR / habe ich also einen Engel des HERRN von angesicht gesehen?
+6:23 Aber der HERR sprach zu jm / Fried sey mit dir / Fürchte dich nicht / du wirst nicht sterben.
+6:24 Da bawet Gideon daselbs dem HERRN einen Altar / vnd hies jn / Der HERR des friedes / der stehet noch bis auff den heutigen tag / zu Ophra des vaters der Esriter.
+6:25 VND in der selben nacht sprach der HERR zu jm / Nim einen Farren / vnter den ochsen die deines Vaters sind / vnd einen andern Farren / der sieben jerig ist / vnd zubrich den Altar Baal / der deines vaters ist / vnd hawe ab den Hayn der dabey stehet /
+6:26 vnd bawe dem HERRN deinem Gott / oben auff der höhe dieses felsen einen Altar / vnd rüste jn zu / Vnd nim den andern Farren / vnd opffere ein Brandopffer mit dem holtz des Hayns / den du abgehawen hast.
+6:27 Da nam Gideon zehen Menner aus seinen Knechten / vnd thet wie jm der HERR gesagt hatte / Aber er furcht sich solchs zu thun des tages / fur seines Vaters haus vnd den Leuten in der Stad / vnd thets bey der nacht.
+6:28 DA nu die Leute in der Stad des morgens früe auffstunden / Sihe / da war der Altar Baal zubrochen / vnd der Hayn dabey abgehawen / vnd der ander Farr ein Brandopffer auff dem Altar der gebawet war.
+NOTE: Altar Baals zubrochen etc.
+6:29 Vnd einer sprach zu dem andern / Wer hat das gethan? Vnd da sie suchten vnd nachfragten / ward gesagt / Gideon der son Joas hat das gethan.
+6:30 Da sprachen die leute der stad zu Joas / Gib deinen son er aus / er mus sterben / das er den Altar Baal zubrochen / vnd den Hayn da bey abgehawen hat.
+6:31 Joas aber sprach zu allen die bey jm stunden / Wolt jr vmb Baal haddern? wolt jr jm helffen? Wer vmb jn haddert der sol dieses morgens sterben / Jst er Gott / so rechte er vmb sich selb / das sein Altar zubrochen ist.
+6:32 Von dem tag an hies man jn JerubBaal / vnd sprach / Baal rechte vmb sich selbs / das sein Altar zubrochen ist.
+NOTE: JerubBaal.
+6:33 DA nu alle Midianiter vnd Amalekiter vnd die aus dem Morgenland sich zu hauff versamlet hatten / vnd zogen er durch / vnd lagerten sich im grunde Jesreel /
+6:34 Zog der geist des HERRN Gideon an / Vnd er lies die Posaunen blasen / vnd rieff AbiEser / das sie jm folgeten.
+6:35 Vand sandte Botschafft in gantz Manasse / vnd rieff jn an / das sie jm auch nachfolgeten / Er sandte auch Botschafft zu Asser vnd Sebulon vnd Naphthali / die kamer erauff jm entgegen.
+6:36 VND Gideon sprach zu Gott / Wiltu Jsrael durch mein hand erlösen / wie du geredt hast /
+NOTE: Gideon foddert von Gott ein Zeichen etc.
+6:37 So wil ich ein Fell mit der wollen auff die Tenne legen / Wird der taw auff dem Fell allein sein / vnd auff der gantzen Erden trocken / So wil ich mercken / das du Jsrael erlösen wirst durch meine hand / wie du geredt hat.
+6:38 Vnd es geschach also / Vnd da er des andern morgens frue auffstund / drucket er den taw aus vom Fell / vnd füllet eine schale vol des wassers.
+NOTE: Man mus es so deudschen / Ein Fell / obs wol ist gewest die abgeschorne wolle.
+6:39 Vnd Gideon sprach zu Gott / Dein zorn ergrimme nicht wider mich / das ich noch ein mal rede / Jch wils nur noch ein mal versuchen mit dem Fell / Es sey allein auff dem Fell trocken / vnd taw auff der gantzen Erden.
+6:40 Vnd Gott thet also dieselbe nacht / das trocken war allein auff dem Fell / vnd taw auff der gantzen Erden.

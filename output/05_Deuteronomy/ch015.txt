@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 15
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 After seven years you shall keep a release-year.
+15:2 But so it shall go with the release-year: when one lends something to his neighbor, he shall release it to him, and shall not demand it back from his neighbor or from his brother; for it is called the release-year of the LORD.
+15:3 From a foreigner you may demand it back; but to him who is your brother you shall release it.
+XREF: Leuit. 25.
+15:4 There shall be no beggar at all among you; for the LORD will bless you in the land that the LORD your God will give you as an inheritance to take,
+NOTE: House-poor.
+15:5 alone that you obey the voice of the LORD your God and keep all these commandments that I command you today, that you do according to them.
+15:6 For the LORD your God will bless you, as he has spoken to you. So you will lend to many peoples, and you will borrow from no one; you will rule over many peoples, and no one will rule over you.
+XREF: Deut. 28.
+15:7 When any one of your brothers is poor in any city in your land that the LORD your God will give you, then you shall not harden your heart nor shut your hand toward your poor brother,
+15:8 but you shall open it to him and lend to him according to what he lacks.
+15:9 Guard yourself, that there be no Belial-trick in your heart that says, The seventh year, the release-year, is drawing near, and you look unkindly at your poor brother and do not give to him; then he will cry over you to the LORD, so you will have it as sin.
+15:10 But you shall give to him, and not let your heart be grieved that you give to him; for because of such the LORD your God will bless you in all your works and in what you undertake.
+15:11 There will always be poor in the land. Therefore I command you and say that you open your hand to your brother who is oppressed and poor in your land.
+XREF: Leuit. 25.; Matt. 26.
+15:12 When your brother, a Hebrew man or Hebrew woman, sells himself to you, then he shall serve you six years; in the seventh year you shall let him go free.
+15:13 And when you let him go free, you shall not let him go from you empty,
+15:14 but you shall load him with some of your sheep, of your threshing floor, of your winepress, that you give of that with which the LORD your God has blessed you.
+15:15 And remember that you also were a servant in Egypt-land, and the LORD your God has redeemed you. Therefore I command you such today.
+XREF: Exod. 21.; Leuit. 25.; Jere. 34.
+15:16 But if he will say to you, I will not go out from you, for I love you and your house (because it is well with him with you),
+15:17 then take an awl and bore it through his ear at the door, and let him be your servant forever. With your maid you shall also do so.
+15:18 And do not let it seem hard to you that you let him go free; for he has served you six years as a double day-laborer. So the LORD your God will bless you in all that you do.
+15:19 All the firstborn that is born among your cattle and sheep, that is a male, you shall sanctify to the LORD your God. You shall not plow with the firstling of your oxen, and not shear the firstlings of your sheep.
+15:20 Before the LORD your God you shall eat them yearly, at the place that the LORD chooses, you and your house.
+15:21 But if it has a defect, so that it limps or is blind, or any other evil defect, then you shall not offer it to the LORD your God,
+15:22 but within your gate you shall eat it (whether you be unclean or clean), like a roe and deer,
+15:23 alone that you do not eat its blood, but pour it on the earth like water.
+XREF: Exod. 13.; Num. 3.; Deut. 17.; Leuit. 22.

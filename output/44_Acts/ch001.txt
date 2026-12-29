@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 1
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 The first speech I have indeed made, dear Theophile, of all that Jhesus began, both to do and to teach,
+NOTE: Had commanded what he would command, namely, that they should be his apostles, and preach to all the world.
+1:2 until the day when he was taken up, after he, through the Holy Spirit, had given command to the apostles (whom he had chosen out),
+1:3 to whom he had shown himself living after his suffering, through many kinds of proof, and let himself be seen among them forty days long, and spoke with them of the kingdom of God.
+1:4 And when he had gathered them, he commanded them that they not depart from Jerusalem, but wait for the promise of the Father, which you have heard (he said) from me.
+1:5 For Johannes has baptized with water. But you shall be baptized with the Holy Spirit, not long after these days.
+1:6 But those who had come together asked him and said, Lord, will you at this time set up again the kingdom of Jsrael?
+1:7 But he said to them, It is not fitting for you to know time or hour, which the Father has reserved to his power.
+1:8 But you will receive the power of the Holy Spirit, who will come upon you. And you will be my witnesses at Jerusalem, and in all Judea and Samaria, and to the end of the earth.
+NOTE: Not witnesses of Moses, but of the grace alone in Christo.
+1:9 And when he had said such, he was lifted up as they looked, and a cloud took him up away before their eyes.
+1:10 And as they looked after him going toward heaven, see, there stood by them two men in white clothes,
+1:11 who also said, You men of Galilee, why do you stand and look toward heaven? This Jhesus, who is taken up from you to heaven, will come as you have seen him go to heaven.
+1:12 Then they turned back to Jerusalem, from the mountain that is called the oil-mountain, which is near by Jerusalem, and lies a Sabbath's way from it.
+1:13 And when they came in, they went up to the upper room, where Petrus and Jacobus, Johannes and Andreas, Philippus and Thomas, Bartholomeus and Mattheus, Jacobus son of Alpheus, and Simon Zelotes, and Judas of Jacobus, kept themselves.
+1:14 These all were steadily together, of one mind, with prayer and supplication, together with the women, and Maria the mother of Jhesu, and his brothers.
+1:15 And in those days Petrus stepped up among the disciples and spoke (but the crowd of the names together was about one hundred and twenty),
+1:16 You men and brothers, the Scripture had to be fulfilled, which the Holy Spirit said beforehand through the mouth of Dauid, of Juda, who was a fore-goer of those who seized Jhesum.
+1:17 For he was counted with us, and had received this office with us.
+1:18 This one acquired the field for the unrighteous wage, and hanged himself, and burst in two in the middle, and all his entrails poured out.
+NOTE: Judas hanged, etc.
+1:19 And it became known to all who dwell at Jerusalem, so that that same field is named in their speech Hakeldama, that is, a blood-field.
+1:20 For it stands written in the psalm-book, Their dwelling must become waste, and let there be no one who dwells in it. And, Let another receive his bishopric.
+XREF: Mat. 27; Psal. 69; Psal. 109.
+1:21 So now one among these men who have been with us the whole time over which the Lord Jhesus has gone out and in among us,
+1:22 from the baptism of Johannes on until the day when he was taken from us, must become a witness of his resurrection with us.
+1:23 And they set two, Joseph called Barsabas, with the surname Just, and Mathian.
+1:24 They prayed and said, LORD, knower of all hearts, show which one you have chosen out among these two,
+NOTE: Matthias chosen as apostle.
+1:25 that one receive this service and apostle-office, from which Judas has departed, that he go to his place.
+1:26 And they cast the lot over them, and the lot fell on Matthian, and he was assigned to the eleven apostles.

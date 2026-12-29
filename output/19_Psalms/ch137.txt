@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 137
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+137:1 By the waters at Babel we sat and wept, when we remembered Zion.
+137:2 Our harps we hung on the willows that are therein.
+137:3 For there those who held us captive bade us sing, and be joyful in our howling: Dear ones, sing us a song of Zion.
+137:4 How should we sing the LORD's song in strange lands?
+137:5 If I forget you, Jerusalem, then let my right hand be forgotten.
+137:6 Let my tongue cleave to my palate if I do not remember you, if I do not let Jerusalem be my highest joy.
+137:7 LORD, remember the children of Edom on the day of Jerusalem, who say: Clean off, clean off, down to its ground.
+137:8 You destroyed daughter Babel, well for him who repays you as you have done to us.
+137:9 Well for him who takes your young children and smashes them against the stone.
+XREF: Jesa. 13.

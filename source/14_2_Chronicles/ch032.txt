@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 32
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+32:1 NAch diesen Geschichten vnd trew / kam Sanherib der könig zu Assur / vnd zoch in Juda / vnd lagert sich fur die festen Stedte / vnd gedacht sie zu sich zu reissen.
+NOTE: Sanherib.
+32:2 Vnd da Hiskia sahe das Sanherib kam / vnd sein angesicht stund zu streiten wider Jerusalem /
+32:3 ward er rats mit seinen Obersten vnd Gewaltigen zu zudecken die wasser von den Brünnen / die draussen fur der Stad waren / vnd sie hulffen jm.
+32:4 Vnd es versamlet sich ein gros volck / vnd deckten zu alle Brünne vnd fliessende wasser mitten im Lande / vnd sprachen / Das die könige von Assur nicht viel wassers finden wenn sie komen.
+XREF: 4. Reg. 18.
+32:5 VND er ward getrost / vnd bawet alle mauren / wo sie lückicht waren / vnd macht thürne drauff / vnd bawet draussen noch eine andere Maure / vnd befestiget Millo an der stad Dauid / vnd machet viel Woffen vnd Schilde.
+32:6 Vnd stellet die Heubtleute zum streit neben das Volck. Vnd samlet sie zu sich auff die Breitegassen am thor der Stad / vnd redet hertzlich mit jnen / vnd sprach /
+32:7 Seid getrost vnd frisch / Fürchtet euch nicht / vnd zaget nicht fur dem könige von Assur / noch fur alle dem Hauffen der bey jm ist / Denn es ist ein Grösser mit vns weder mit jm.
+32:8 Mit jm ist ein fleischlicher Arm / Mit vns aber ist der HERR vnser Gott / das er vns helffe / vnd füre vnsern streit. Vnd das Volck verlies sich auff die wort Hiskia des königs Juda.
+XREF: 1. Joha. 4.
+32:9 DARnach sandte Sanherib der könig zu Assur seine knechte gen Jerusalem (Denn er lag fur Lachis / vnd alle seine Herrschafft mit jm) zu Hiskia dem könige Juda / vnd zum gantzen Juda / das zu Jerusalem war / vnd lies jm sagen /
+32:10 so spricht Sanherib der könig zu Assur / Wes vertröstet jr euch / die jr wonet in dem belagerten Jerusalem?
+32:11 Hiskia beredet euch / das er euch gebe in den Tod / Hunger vnd Durst / vnd spricht / Der HERR vnser Gott wird vns erretten von der hand des Königes zu Assur.
+32:12 Jst er nicht der Hiskia der seine Höhe vnd Altar weggethan hat / vnd gesagt zu Juda vnd zu Jerusalem / Für einem Altar solt jr anbeten / vnd drauff reuchern?
+32:13 WJsset jr nicht / was ich vnd meine Veter gethan haben allen Völckern in Lendern? Haben auch die Götter der Heiden in Lendern / mügen jre Lender erretten von meiner hand?
+32:14 Wer ist vnter allen Göttern dieser Heiden / die meine Veter verbannet haben / der sein Volck habe mügen erretten von meiner hand? das ewer Gott euch solt mügen erretten aus meiner hand?
+32:15 So lasst euch nu Hiskia nicht auffsetzen / vnd lasst euch solchs nicht bereden / vnd gleubt jm nicht. Denn so kein Gott aller Heiden vnd Königreich hat sein volck mügen von meiner vnd meiner Veter hand erretten / So werden euch auch ewr Götter nicht erretten von meiner hand.
+32:16 DA zu redten seine Knechte noch mehr wider den HERRN den Gott / vnd wider seinen knecht Hiskia.
+32:17 Auch schreib er Brieue zu hohn sprechen dem HERRN dem Gott Jsrael / vnd redet von jm / vnd sprach / Wie die Götter der Heiden in Lendern jr volck nicht haben errettet von meiner hand / So wird auch der Gott Hiskia sein volck nicht erretten von meiner hand.
+32:18 Vnd sie rieffen mit lauter stimme auff Jüdisch zum volck zu Jerusalem / das auff den mauren war / sie furchtsam zu machen vnd zu erschrecken / das sie die Stad gewünnen.
+32:19 Vnd redeten wider den Gott Jerusalem / wie wider die Götter der Völcker auff erden / die Menschenhende werck waren.
+32:20 ABer der könig Hiskia vnd der Prophet Jesaia der son Amoz betten dawider vnd schrien gen Himel.
+32:21 Vnd der HERR sandte einen Engel / der vertilget alle gewaltigen des Heers / vnd Fürsten vnd Obersten im Lager des königs zu Assur / das er mit schanden wider in sein Land zoch. Vnd da er in seines Gottes haus gieng / felleten jn daselbs durchs schwert / die von seinem eigen Leibe komen waren.
+32:22 Also halff der HERR Hiskia vnd den zu Jerusalem aus der hand Sanherib des königs zu Assur / vnd aller ander / vnd enthielt sie fur allen vmbher.
+NOTE: Wie ein Hirte seine Schafe helt wider die Wolffe / vnd hütet das sie gehen hin vnd her zur Weide. Also kundten die zu Jerusalem auch aus vnd ein ziehen sicher etc.
+32:23 Das viel dem HERRN Geschenck brachten gen Jerusalem / vnd Kleinote Hiskia dem könige Juda / Vnd er ward darnach erhaben fur allen Heiden.
+XREF: 4. Reg. 19.
+32:24 ZV der zeit ward Hiskia todkranck / Vnd er bat en HERRN / der geredt jm / vnd gab jm ein Wunder.
+32:25 Aber Hiskia vergalt nicht / wie jm gegeben war / denn sein hertz erhub sich / Darumb kam der zorn vber jn / vnd vber Juda vnd Jerusalem.
+32:26 Aber Hiskia demütiget sich / das sein hertz sich erhaben hatte / sampt denen zu Jerusalem / Darumb kam der zorn des HERRN nicht vber sie / weil Hiskia lebet.
+XREF: 4. Reg. 20. Jesa. 38.
+32:27 VND Hiskia hatte seer grossen Reichthum vnd Ehre / vnd macht jm Schetze von silber / gold / edelsteinen / würtze / schilde vnd allerley köstlichem gerete
+32:28 vnd Kornheuser zu dem einkomen des getreides / mosts vnd öles / vnd stelle fur allerley Vieh / vnd Hürten fur die schafe.
+32:29 Vnd bawet jm Stedte / vnd hatte Vieh an schafen vnd rindern die menge / Denn Gott gab jm seer gros gut.
+32:30 Er ist der Hiskia / der die hohe Wasserquelle in Gihon zudecket / vnd leitet sie hin vnter von abend werts zur stad Dauid / Denn Hiskia war glückselig in alle seinen wercken.
+32:31 DA aber die Botschafften der Fürsten von Babel zu jm gesand waren zu fragen nach dem Wunder / das im Lande geschehen war / verlies jn Gott also / das er jn versucht / Auff das kund würde alles / was in seinem hertzen war.
+32:32 WAS aber mehr von Hiskia zu sagen ist / vnd seine barmhertzigkeit / sihe das ist geschrieben in dem gesicht des Propheten Jesaia / des sons Amoz / im Buch der könige Juda vnd Jsrael.
+32:33 Vnd Hiskia entschlieff mit seinen Vetern / vnd sie begruben jn vber die greber der kinder Dauid / Vnd gantz Juda / vnd die zu Jerusalem theten jm ehre in seinem Tod / Vnd sein son Manasse ward König an seine stat.

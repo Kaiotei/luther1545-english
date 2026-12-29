@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 15
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 King Antiochus, the son of Demetrij, also wrote from the islands to Simon and the Jewish people, thus.
+NOTE: This Antiochus is called by the surname Gryphus, and has afterward also made war with the Jews, but accomplished little.
+15:2 King Antiochus sends his greeting to the high priest Simon, and to the Jewish people.
+15:3 After some rebels have taken my inherited kingdom from me,
+15:4 I think to take it in again, and bring it back onto the right inheritance. And I have therefore taken on foreign war-people, and had ships made, and will go into the kingdom, so that I punish the rebels, who do great harm in my kingdom, and have made many cities waste.
+15:5 Therefore I release you from everything that the kings have before released you from.
+15:6 And I give you power to strike your own coin in your land,
+15:7 and Jerusalem and the sanctuary shall be free. You shall also keep all the fortresses that you have built, and have had in hand till now, and all the war-gear that you have made.
+15:8 And I release you from everything that one owes the king, or otherwise is due the king, from this time on, on and on.
+15:9 And when we conquer our kingdom again, we will do you and your people, and the temple, yet greater honor, so that you shall be praised in the whole kingdom.
+15:10 In the hundred and seventy-fourth year Antiochus came back into his inherited land. And all the war-people fell away from Tryphon to him, and very few remained with Tryphon.
+15:11 Now when king Antiochus chased after him, he fled to Dora by the sea;
+15:12 for he saw that it was over with him, and that the war-people fell away from him.
+15:13 But Antiochus went after him to Dora, with a hundred and twenty thousand men on foot, and eight thousand on horse,
+15:14 and besieged the city by land and by water, so that no one could go out or in.
+15:15 About this time Numenius and the others who had been sent with him came from Rome, and brought letters to the kings and lordships, which read thus:
+15:16 Lucius, consul at Rome, sends his greeting to king Ptolemeo.
+15:17 Simon the high priest, and the Jewish people, have sent messengers to us, to renew the friendship and alliance between us,
+15:18 and have besides sent us a golden shield of a thousand pounds.
+15:19 Therefore we write to the kings and other lordships, that they shall do nothing against the Jews, and not overrun them and their cities and land. That they shall also help no one against them,
+15:20 for we have taken on the shield from them.
+15:21 If also some disobedient ones have fled out of their land to you, you would hand those same over to the high priest Simon, so that he punish them according to his Law.
+15:22 So we have also written to king Demetrium, to Attalum, to Aretan, to Arsacen,
+15:23 and into all lands, also to Sampsaci, and those at Sparta, to Delo, Mindo, Sicyon, Caria, Samos, Pamphylia, Lycia, Halicarnasso, Rhodis, Faselis, Co, Side, Gortyna, Gnido, Cypro, and Cyrene.
+15:24 And we have sent a copy of this letter to the high priest Simon, and to the Jewish people.
+15:25 Meanwhile Antiochus brought yet another army before Dora, to besiege the city harder, and made war-gear before it, and stormed the city mightily, so that Tryphon was shut in it, and could go neither in nor out.
+15:26 And Simon sent Antiocho two thousand men for help, good chosen people, and much gold and silver, and weapons.
+15:27 But Antiochus did not take such on, and did not keep what he had said before, and turned entirely from Simon.
+15:28 And he sent one of his friends, named Athenobius, to him, so that he should treat with him, and say thus: You have taken in Joppe, and Gaza, and the castle at Jerusalem, all of which belongs to my kingdom,
+15:29 and laid waste the land round about, and done great harm in my kingdom, and taken my inherited land from me.
+15:30 Therefore I require these cities back from you, which you have taken from me, and all the tax of the cities which you have in hand, outside the land of Juda.
+15:31 But if you will not hand such back to me, give me for the cities five hundred hundredweight of silver, and for the harm and the tax also five hundred hundredweight. But if you also do not think to do this, we will overrun you.
+NOTE: Reckoned all together, it makes six tons of gold.
+15:32 Now when Athenobius, the king's friend, came to Jerusalem, and saw the glorious state of Simon, and the pomp with gold and silver, how he was otherwise armed, he wondered greatly, and set before him what the king had commanded him.
+15:33 To that Simon gave him this answer: The land that we have conquered again is our fathers' inheritance, and belongs to no one else. But our enemies have had it in hand for a time with violence and wrong.
+15:34 Therefore we have now brought what is ours back to us, and taken no one's own from him.
+15:35 But that you complain over this, that we have taken in Joppe and Gaza, this is the cause: one does our land and our people great harm from there. Yet we will pay for it, a hundred hundredweight. To that Athenobius gave no answer.
+NOTE: A hundred talents make sixty thousand crowns.
+15:36 but was angry, and went away again to the king, and told him Simon's answer, and of his glory, and what he had seen. Then the king was greatly enraged.
+15:37 But Tryphon made himself away on the water, and fled to Orthosia.
+15:38 Then the king made Cendebeum captain over the land by the sea, and left him a war-people on horse and on foot.
+15:39 And he commanded him that he should camp on the border of Judea, and should fortify the city of Cedron there, and build a fortress on the mountain, and should fall into the land of the Jews. But the king chased after Tryphon, to catch him.
+15:40 Now when Cendebeus came to Jamnia, he attacked the Jews, laid waste their land, and had much people killed, and caught many people, and led them away. And he built the city of Cedron,
+15:41 and laid a war-people in it, so that they should fall out there on the border, and make the streets waste, as the king had commanded.

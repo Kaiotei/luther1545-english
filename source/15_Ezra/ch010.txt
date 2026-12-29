@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 10
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 VND da Esra also betet vnd bekennet / weinet / vnd fur dem hause Gottes lag / samleten sich zu jm aus Jsrael ein seer grosse gemeine von Mennern vnd Weibern vnd Kindern / Denn das volck weinet seer.
+NOTE: Jsrael hat sich versündiget / das sie Heidnische weiber genomen etc.
+10:2 Vnd Sachanja / der son Jehiel / aus den kindern Elam / antwortet vnd sprach zu Esra / Wolan / wir haben vns an vnserm Gott vergriffen / das wir frembde Weiber aus den völckern des Lands genomen haben / Nu / es ist noch hoffnung in Jsrael vber dem.
+10:3 So lasst vns nu einen Bund machen mit vnserm Gott / das wir alle Weiber vnd die von jnen geborn sind / hin aus thun / nach dem rat des HERRN / vnd dere / die die gebot vnsers Gottes furchten / das man thu nach dem Gesetze.
+10:4 So mach dich auff / denn dir gebürts wir wollen mit dir sein / Sey getrost vnd thu es.
+10:5 DA stund Esra auff / vnd nam einen Eid von den öbersten Priestern vnd Leuiten vnd gantzem Jsrael / das sie nach diesem wort thun solten. Vnd sie schwuren.
+10:6 Vnd Esra stund auff fur dem hause Gottes / Vnd gieng in die kamer Johanan des sons Eliasab / vnd da er daselbs hin kam / ass er kein brot / vnd tranck kein wasser / Denn er trug leide vmb die vergreiffung dere / die gefangen gewesen waren.
+10:7 Vnd sie liessen ausruffen durch Juda vnd Jerusalem zu allen Kindern die gefangen waren gewesen / das sie sich gen Jerusalem versamleten.
+10:8 Vnd welcher nicht keme in dreien tagen / nach dem rat der Obersten vnd Eltesten / des Habe solt alle verbannet sein / vnd er abgesondert von der gemeine der gefangenen.
+10:9 DA versamleten sich alle menner Juda vnd BenJamin gen Jerusalem in dreien tagen / das ist im zwenzigsten tage des neunden monden / Vnd alles volck sass auff der strassen fur dem hause Gottes / vnd zitterten vmb der Sach willen / vnd vom regen.
+10:10 VND Esra der Priester stund auff / vnd sprach zu jnen / Jr habt euch vergriffen / das jr frembde Weiber genomen habt / das jr der schuld Jsrael noch mehr machtet.
+10:11 So bekennet nu dem HERRN ewr veter Gott / vnd thut seinen wolgefallen / vnd scheidet euch von den Völckern des Lands / vnd von den frembden weibern.
+10:12 DA antwortet die gantze Gemeine / vnd sprach mit lauter stimme / Es geschehe / wie du vns gesagt hast.
+10:13 Aber des volcks ist viel / vnd regenicht wetter / vnd kan nicht haussen stehen / So ists auch nicht eines oder zweier tage werck / Denn wir habens viel gemacht solcher vbertrettung.
+10:14 Lasst vns vnsere Obersten bestellen in der gantze Gemeine / das alle die in vnsern Stedten / frembde weiber genomen haben / zu bestimpten zeiten komen / vnd die Eltesten einer jglichen Stad / vnd jr Richter mit / bis das von vns gewendet werde der zorn vnsers Gottes / vmb dieser sache willen.
+10:15 DA wurden bestellet Jonathan / der son Asahel / vnd Jehasja / der son Tikwa / vber diese Sachen / vnd Mesullam vnd Sabthai die Leuiten hulffen jnen.
+10:16 Vnd die kinder des Gefengnis theten also. Vnd der Priester Esra vnd die fürnemesten Veter vnter jrer veter hause / vnd alle jtzt benante / scheideten sie / vnd satzten sich am ersten tage des zehenden monden zu forschen diese sachen.
+10:17 Vnd sie richtens aus an allen Mennern die frembde Weiber hatten / im ersten tage des ersten monden.
+10:18 VND es wurden funden vnter den kindern der Priester die frembde weiber genomen hatten / nemlich / vnter den kindern Jesua / des sons Jozadak / vnd seinen brüdern Maeseja / Elieser / Jarib vnd Gedalja.
+10:19 Vnd sie gaben jre hand drauff / das sie die weiber wolten ausstossen / vnd zu jrem Schuldopffer einen Wider fur jre schuld geben.
+10:20 Vnter den kindern Jmmer / Hanani vnd Sebadja.
+10:21 Vnter den kindern Harim / Maeseja / Elia / Semaja / Jehiel / vnd Vsia.
+10:22 Vnter den kindern Pashur / Elioenai / Maeseja / Jsmael / Nethaneel / Josabad vnd Eleasa.
+10:23 Vnter den Leuiten / Josabad / Simei vnd Kelaja (Er ist der Klita) Pethathja / Juda vnd Eliezer.
+10:24 Vnter den Sengern / Eliasib. Vnter den Thorhütern / Sallum / Telem vnd Vri.
+10:25 VON Jsrael / Vnter den kindern Pareos / Ramja / Jesia / Malchja / Mejamin / Eleasar / Malchia vnd Benaja.
+10:26 Vnter den kindern Elam / Mathanja / Sacharja / Jehiel / Abdi / Jeremoth vnd Elia.
+10:27 Vnter den kindern Sathu / Elioenai / Eliasib / Mathanja / Jeremoth / Sabad vnd Asisa.
+10:28 Vnter den kindern Bebai / Johanan / Hananja / Sebai vnd Athlai.
+10:29 Vnter den kindern Bani / Mesullam / Malluch / Adaja / Jasub / Seal vnd Jeramoth.
+10:30 Vnter den kindern PahathMoab / Adna / Chelal / Benaja / Maeseja / Mathanja / Bezaleel / Benui vnd Manasse.
+10:31 Vnter den kindern Harim / Elieser / Jesia / Malchia / Semaja / Simeon /
+10:32 BenJamin / Malluch vnd Samarja.
+10:33 Vnter den kindern Hasum / Mathnai / Mathatha / Sabad / Eliphelet / Jeremai / Manasse vnd Simei.
+10:34 Vnter den kindern Bani / Maedai / Amram / Huel /
+10:35 Benaja / Bedja / Chelui /
+10:36 Naia / Meremoth / Eliasib /
+10:37 Mathanja / Mathnai / Jaesai /
+10:38 Bani / Benui / Simei /
+10:39 Selemja / Nathan / Adaja /
+10:40 Machnadbai / Sasai / Sarai /
+10:41 Asareel / Selemja / Samarja /
+10:42 Sallum / Amarja vnd Joseph.
+10:43 Vnter den kindern Nebo / Jeiel / Mathithja / Sabad / Sebina / Jaddai / Joel vnd Benaja.
+10:44 Diese hatten alle frembde weiber genomen / Vnd waren etliche vnter denselben weibern / die Kinder getragen hatten. - Ende des Buchs Esra.

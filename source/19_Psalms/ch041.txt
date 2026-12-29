@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 41
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+41:1 Ein Psalm Dauids / vor zu singen.
+41:2 WOl dem / der sich des Dürfftigen annimpt / Den wird der HERR erretten zur bösen zeit.
+41:3 Der HERR wird jn bewaren / vnd beim Leben erhalten / Vnd jm lassen wolgehen auff Erden / Vnd nicht geben in seiner Feinde willen.
+41:4 Der HERR wird jn erquicken auff seinem Siechbette / Du hilffest jm von aller seiner Kranckheit.
+41:5 JCh sprach / HERR sey mir gnedig / heile meine Seele / Denn ich habe an dir gesündiget.
+41:6 Meine Feinde reden arges wider mich / Wenn wird er sterben / vnd sein Name vergehen?
+41:7 Sie komen das sie schawen / vnd meines doch nicht von hertzen / Sondern suchen etwas / das sie lestern mügen / Gehen hin vnd tragens aus.
+41:8 Alle die mich hassen / rawnen mit einander wider mich / Vnd dencken böses vber mich.
+41:9 Sie haben ein Bubenstück vber mich beschlossen / Wenn er ligt / Sol er nicht wider auffstehen.
+41:10 Auch mein Freund / dem ich mich vertrawet / Der mein Brot ass / trit mich vnter die füsse.
+41:11 DV aber HERR sey mir gnedig / vnd hilff mir auff / So wil ich sie bezalen.
+41:12 Da bey mercke ich / das du gefallen an mir hast / Das mein Feind vber mich nicht jauchzen wird.
+41:13 Mich aber erheltestu vmb meiner frömkeit willen / Vnd stellest mich fur dein Angesicht ewiglich.
+41:14 Gelobt sey der HERR der Gott Jsrael / Von nu an bis in ewigkeit / Amen / Amen.

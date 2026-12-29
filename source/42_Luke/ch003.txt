@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 3
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 JN dem fünffzehenden jar des Keiserthums Keisers Tyberij / da Pontius Pilatus Landpfleger in Judea war / vnd Herodes ein Vierfürst in Galilea / vnd sein bruder Philippus ein Vierfürst in Jturea vnd in der gegend Trachonitis / vnd Lisanias ein Vierfürst zu Abilene /
+3:2 Da Hannas vnd Caiphas Hohepriester waren / Da geschach der befelh Gottes zu Johannes Zacharias son / in der wüsten.
+3:3 VND er kam in alle gegend vmb den Jordan / vnd prediget die Tauffe der busse / zur vergebung der sünde /
+3:4 Wie geschrieben stehet in dem Buch der rede Jesaias des Propheten / der da sagt / Es ist eine stimme eines Predigers in der Wüsten / Bereitet den weg des HERRN / vnd machet seine steige richtig.
+3:5 Alle Tal sollen vol werden / vnd alle Berge vnd Hügel sollen ernidriget werden / Vnd was krum ist / sol richtig werden / vnd was vneben ist / sol schlechter weg werden.
+3:6 Vnd alles Fleisch wird den Heiland Gottes sehen.
+XREF: Matt. 3; Mar. 1; Jesa. 42.
+3:7 DA sprach er zu dem Volck / das hin aus gieng / das es sich von jm teuffen liesse / Jr Ottern gezichte / Wer hat denn euch geweiset / das jr dem zukünfftigen zorn entrinnen werdet?
+3:8 Sehet zu / thut rechtschaffene frucht der Busse / Vnd nemet euch nicht fur zusagen / Wir haben Abraham zum vater. Denn ich sage euch / Gott kan dem Abraham aus diesen Steinen Kinder erwecken.
+3:9 Es ist schon die Axt den Bewmen an die wurtzel gelegt. Welcher Bawm nicht gute früchte bringet / wird abgehawen / vnd in das Fewer geworffen.
+3:10 VND das Volck fraget jn / vnd sprach / Was sollen wir denn thun?
+3:11 Er antwortet / vnd sprach zu jnen / Wer zween Röcke hat / der gebe dem / der keinen hat / Vnd wer Speise hat / thue auch also.
+3:12 ES kamen auch die Zölner / das sie sich teuffen liessen / vnd sprachen zu jm / Meister / Was sollen denn wir thun?
+3:13 Er sprach zu jnen / Foddert nicht mehr / denn gesetzt ist.
+3:14 DA fragten jn auch die Kriegsleute / vnd sprachen / Was sollen denn wir thun? Vnd er sprach zu jnen / Thut niemand gewalt noch vnrecht / vnd lasset euch benügen an ewrem Solde.
+NOTE: Gewalt ist öffentlicher freuel. Vnrecht / wenn man mit bösen tücken / dem andern sein Recht verdrückt / vnd seine sache verkeret.
+3:15 ALS aber das Volck im wahn war / vnd dachten alle in jren hertzen von Johanne / Ob er vieleicht Christus were /
+3:16 antwortet Johannes / vnd sprach zu allen. Jch teuffe euch mit wasser / Es kompt aber ein Stercker nach mir / dem ich nicht gnugsam bin / das ich die riemen seiner Schuch aufflöse / Der wird euch mit dem heiligen Geist vnd mit Fewer teuffen.
+3:17 Jn desselbigen Hand ist die Wurffschauffel / vnd er wird seine Tennen fegen / Vnd wird den Weitzen in seine Schewren samlen / Vnd die Sprew wird er mit ewigem Fewer verbrennen.
+3:18 Vnd viel anders mehr vermanet vnd verkündiget er dem Volck.
+XREF: Matt. 3; Mar. 1; Joh. 1.
+3:19 HErodes aber der Vierfürst / da er von jm gestrafft ward / vmb Herodias willen / seines Bruders weib / vnd vmb alles vbels willen / das Herodes thet /
+3:20 Vber das alles / legt er Johannes gefangen.
+XREF: Matt. 14; Mar. 6.
+3:21 VND es begab sich / da sich alles Volck teuffen lies / vnd Jhesus auch getaufft war / vnd betet / Das sich der Himel auffthet /
+3:22 vnd der heilige Geist fuhr ernidder / in leiblicher gestalt auff Jn / wie eine Taube / Vnd eine stimme kam aus dem Himel / die sprach / Du bist mein lieber Son / an dem ich wolgefallen habe.
+XREF: Matt. 3; Mar. 1; Joh. 1.
+3:23 VND Jhesus gieng in das dreissigst jar / Vnd ward gehalten fur einen son Joseph / welcher war ein son Eli.
+XREF: Mat. 1.
+3:24 Der war ein son Mathath. Der war ein son Leui. Der war ein son Melchi. Der war ein son Janna. Der war ein son Joseph.
+3:25 Der war ein son Mathathias. Der war ein son Amos. Der war ein son Nahum. Der war ein son Esli. Der war ein son Nange.
+3:26 Der war ein son Maath. Der war ein son Mathathias. Der war ein son Semei. Der war ein son Josech. Der war ein Son Juda.
+3:27 Der war ein son Johanna. Der war ein son Resia. Der war ein son Zorobabel. Der war ein son Salathiel. Der war ein son Neri.
+3:28 Der war ein son Melchi. Der war ein son Addi. Der war ein son Kosam. Der war ein son Elmadam. Der war ein son Her.
+3:29 Der war ein son Jeso. Der war ein son Eliezer. Der war ein son Jorem. Der war ein son Mattha. Der war ein son Leui.
+3:30 Der war ein son Simeon. Der war ein son Juda. Der war ein son Joseph. Der war ein son Jonam. Der war ein son Eliakim.
+3:31 Der war ein son Melea. Der war ein son Menam. Der war ein son Mathathan. Der war ein son Nathan. Der war ein son Dauid.
+3:32 Der war ein son Jesse. Der war ein son Obed. Der war ein son Boos. Der war ein son Salmon. Der war ein son Nahasson.
+3:33 Der war ein son Aminadab. Der war ein son Aram. Der war ein son Esrom. Der war ein son Phares. Der war ein son Juda.
+3:34 Der war ein son Jacob. Der war ein son Jsaac. Der war ein son Abraham. Der war ein son Thara. Der war ein son Nachor.
+3:35 Der war ein son Saruch. Der war ein son Ragahu. Der war ein son Phaleg. Der war ein son Eber. Der war ein son Sala.
+3:36 Der war ein son Cainan. Der war ein son Arphachsad. Der war ein son Sem. Der war ein Son Noe. Der war ein son Lamech.
+3:37 Der war ein son Mathusala. Der war ein son Enoch. Der war ein son Jared. Der war ein son Maleleel. Der war ein son Cainan.
+NOTE: Von diesen schreiben Philo vnd Josephus / der Mattheus etlich aussen lesst.
+3:38 Der war ein son Enos. Der war ein son Seth. Der war ein son Adam. Der war Gottes.

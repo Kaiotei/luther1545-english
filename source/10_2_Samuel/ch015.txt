@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 15
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 VND es begab sich darnach / das Absalom lies jm machen Wagen vnd Rosse / vnd funffzig Man die sein Drabanten waren.
+NOTE: Absalom ein Auffrhürer wider Dauid seinen Vater.
+15:2 Vnd Absalom macht sich alst des morgens früe auff vnd trat an den weg bey dem thor / Vnd wenn jemand einen Handel hatte / das er zum Könige fur gericht komen solt / rieff jm Absalom zu sich / vnd sprach / Aus welcher Stad bistu? Wenn denn der sprach / Dein knecht ist aus der stemmen Jsrael einem.
+15:3 So sprach Absalom zu jm / Sihe / deine Sache ist recht vnd schlecht / Aber du hast keinen Verhörer vom Könige.
+15:4 VND Absalom sprach / O wer setzt mich zum Richter im Lande / das jderman zu mir keme / der eine sache vnd gericht hat / das ich jm zum Rechten hülffe.
+15:5 Vnd wenn jemand sich zu jm thete / das er jn wolt anbeten / so reckt er seine hand aus vnd ergreiff jn / vnd küsset jn.
+15:6 Auff die weise thet Absalom dem gantzen Jsrael / wenn sie kamen fur gericht zum Könige / vnd stal also das hertz der menner Jsrael.
+15:7 Nach vierzig jaren sprach absalom zum Konige / Jch wil hin gehen / vnd mein Gelübd zu Hebron ausrichten / das ich dem HERRN gelobt habe.
+NOTE: Diese vierzig jare rechen wir von der ersten salbung Dauids / Denn er ist zwenzig jar alt gesalbet / vnd zehen jar verfolgung gelidden / vnd im dreissigsten jar König bestetigt vnd angenomen.
+15:8 Denn dein knecht thet ein Gelübde / da ich zu Gesur in Syria wonet / vnd sprach / Wenn mich der HERR wider gen Jerusalem bringet / So wil ich dem HERRN einen Gottesdienst thun.
+15:9 Der König sprach zu jm / Gehe hin mit frieden. Vnd er macht sich auff vnd gieng gen Hebron.
+15:10 ABsalom aber hatte Kundschaffer ausgesand in alle stemme Jsrael / vnd lassen sagen / Wenn jr der Posaunen schal hören werdet / So sprecht / Absalom ist König worden zu Hebron.
+15:11 Es giengen aber mit Absalom zwey hundert Man von Jerusalem beruffen / Aber sie giengen in jrer einfalt / vnd wusten nichts vmb die sache.
+15:12 Absalom aber sandte auch nach Ahitophel dem Giloniten / Dauids Rat / aus seiner stad Gilo. Da er nu die Opffer thet / ward der Bund starck / vnd das Volck lieff zu / vnd mehret sich mit Absalom.
+NOTE: Ahitophel.
+15:13 DA kam einer der sagts Dauid an / vnd sprach / Das hertz jdermans in Jsrael folget Absalom nach.
+15:14 Dauid sprach aber zu allen seinen Knechten / die bey jm waren zu Jerusalem / Auff / lasst vns fliehen / Denn hie wird kein entrinnen sein fur Absalom / Eilet / das wir gehen / das er vns nicht vbereile vnd ergreiffe vns / vnd treibe ein vnglück auff vns / vnd schlahe die Stad mit der scherffe des schwerts.
+15:15 Da sprachen die knechte des Königs zu jm / Was mein Herr der könig erwelet / sihe / hie sind deine Knechte.
+XREF: Psal. 3.
+15:16 VND der König gieng zu füssen hin aus mit seinem gantzen Hause / Er lies aber zehen Kebsweiber das haus zu bewaren.
+NOTE: Dauid fleucht fur Absalom.
+15:17 Vnd da der König vnd alles Volck zu füssen hin aus kamen / tratten sie ferne vom hause.
+15:18 Vnd alle seine Knechte giengen neben jm her / Da zu alle Crethi vnd Pleti / vnd alle Gethiter / sechs hundert Man / die von Gath zu füssen komen waren / giengen fur dem Könige her.
+15:19 VND der König sprach zu Jthai dem Gethiter / Warumb gehestu auch mit vns? Kere vmb vnd bleibe bey dem Könige / denn du bist frembd / vnd von deinem Ort gezogen hie her.
+15:20 Gestern bistu komen / vnd heute wagestu dich mit vns zu gehen / Jch aber wil gehen / wo ich hin kan gehen / Kere vmb / vnd deinen Brüdern mit dir widerfare barmhertzigkeit vnd trew.
+15:21 Jthai antwortet / vnd sprach / So war der HERR lebt / vnd so war mein Herr könig lebt / an welchem ort mein Herr der könig sein wird / es gerate zum tod oder zum leben / da wird dein Knecht auch sein.
+15:22 Dauid sprach zu Jthai / So kom vnd gehe mit. Also gieng Jthai der Gethiter vnd alle seine Menner / vnd der gantze hauffe Kinder die mit jm waren.
+15:23 Vnd das gantze Land weinet mit lauter stimme / vnd alles Volck gieng mit. Vnd der König gieng vber den bach Kidron / vnd alles volck gieng vor / auff dem wege der zur wüsten gehet.
+15:24 VND siehe / Zadok war auch da / vnd alle Leuiten die bey jm waren / vnd trugen die Lade des bunds Gottes / vnd stelleten sie dahin. Vnd AbJathar trat empor / bis das alles volck zur Stad aus kam.
+NOTE: Zadok. AbJathar.
+15:25 Aber der König sprach zu Zadok / Bringe die lade Gottes wider in die Stad / Werde ich gnade finden fur dem HERRN / So wird er mich widerholen / vnd wird mich sie sehen lassen / vnd sein Haus.
+15:26 Spricht er aber also / Jch hab nicht lust zu dir / Sihe / hie bin ich / Er machs mit mir / wie es jm wolgefellet.
+15:27 Vnd der König sprach zu dem Priester Zadok / O du Seher / Kere vmb wider in die Stad mit frieden / vnd mit euch ewr beide söne Ahimaaz dein son / vnd Jonathan der son AbJathar.
+15:28 Sihe / ich wil verziehen auff dem blachen felde in der wüsten / bis das Botschafft von euch kome / vnd sage mir an.
+15:29 Also brachte Zadok vnd AbJathar die lade Gottes wider gen Jerusalem / vnd blieben da selbs.
+15:30 DAuid aber gieng den Oleberg hin an vnd weinet / vnd sein Heubt war verhüllet / denn er gieng verhüllet / Da zu alles volck das bey jm war / hatte ein jglicher sein Heubt verhüllet / vnd giengen hin an vnd weineten.
+15:31 Vnd da es Dauid angesagt ward / das Ahitophel im Bund mit Absalom war / sprach er / HERR / Mache den ratschlag Ahitophels zur narrheit.
+NOTE: Ahitophel.
+15:32 VND da Dauid auff die Höhe kam / da man Gott pflegte an zu beten / Sihe / da begegenet jm Husai der Arachiter mit zurissenem Rock vnd erden auff seinem heubt.
+NOTE: Husai.
+15:33 Vnd Dauid sprach zu jm / Wenn du mit mir gehest wirstu mir eine last sein /
+15:34 Wenn du aber wider in die Stad giengest / vnd sprechst zu Absalom / Jch bin dein Knecht / ich wil des Königes sein / der ich deines Vaters knecht war zu der zeit / wil nu dein Knecht sein / So würdestu mir zu gut den Ratschlag Ahitophels zu nicht machen.
+15:35 So ist Zadok vnd AbJathar die Priester mit dir / Alles was du höretest aus des Königes hause / sagestu an den Priestern Zadok vnd AbJathar.
+15:36 Sihe / Es sind bey jnen jre zweene söne Ahimaaz Zadoks / vnd Jonathan AbJathars son / durch dieselbigen kanstu mir entbieten / was du hören wirst.
+15:37 Also kam Husai der freund Dauid in die Stad / Vnd Absalom kam gen Jerusalem.

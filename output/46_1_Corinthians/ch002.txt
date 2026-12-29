@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 1 Corinthians (1 Korinther) 2
+# German short name: 1Kor
+# Folder: 46_1_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 And I, dear brothers, when I came to you, did not come with high words or high wisdom, to proclaim to you the divine preaching.
+2:2 For I did not hold myself to know anything among you except alone Jhesum Christum, the crucified.
+2:3 And I was with you in weakness, and in fear, and in great trembling,
+2:4 And my word and my preaching was not in reasonable speeches of human wisdom, but in demonstration of the Spirit and of the power,
+2:5 So that your faith may stand, not on humans' wisdom, but on God's power.
+NOTE: Therefore men's teachings cannot be a foundation of the conscience or of faith.
+XREF: Gal. 6.
+2:6 But that of which we speak is nevertheless wisdom, among the perfect, not a wisdom of this world, nor of the rulers of this world, who pass away,
+2:7 But we speak of the secret, hidden wisdom of God, which God has ordained before the world, for our glory,
+NOTE: For it lies hidden under the foolishness and the cross, and does not shine in honors and riches.
+2:8 Which none of the rulers of this world has known. For if they had known it, they would not have crucified the Lord of glory.
+2:9 But as it is written, What no eye has seen, and no ear has heard, and has come into no human's heart, that God has prepared for those who love him.
+XREF: Jesa. 64.
+2:10 But to us God has revealed it through his Spirit. For the Spirit searches all things, also the depth of the Godhead.
+2:11 For what human knows what is in the human, except the spirit of the human that is in him? So also, no one knows what is in God, except the Spirit of God.
+2:12 But we have not received the spirit of the world, but the Spirit from God, that we can know what is given us by God,
+2:13 Which we also speak, not with words that human wisdom can teach, but with words that the Holy Spirit teaches, and judge spiritual matters spiritually.
+2:14 But the natural human perceives nothing of the Spirit of God. It is a foolishness to him, and he cannot know it, for it must be judged spiritually.
+NOTE: The natural human is as he is outside of grace, with all reason, skill, senses, and ability, even fitted out at the best.
+2:15 But the spiritual one judges all things, and is judged by no one.
+NOTE: (Judges) understands, feels, finds, is certain, and so on, which reason is not able to do, and also knows nothing of what faith or Gospel is. Here St. Paulus has condemned the papacy and all sects.
+2:16 For who has known the LORD's mind? Or who will instruct him? But we have Christus's mind.
+XREF: Jesa. 40.

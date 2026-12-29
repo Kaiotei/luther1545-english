@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 5
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 ES begab sich aber / da sich das Volck zu jm drang / zu hören das wort Gottes / Vnd er stund am see Genezareth /
+5:2 vnd sahe zwey schiff am see stehen / die Fischer aber waren ausgetretten / vnd wuschen jre Netze /
+5:3 Trat er in der schiff eins / welches Simonis war / vnd bat jn / das ers ein wenig vom lande füret. Vnd er satzte sich / vnd leret das Volck aus dem schiff.
+XREF: Matt. 4; Mar. 1.
+5:4 VND als er hatte auffgehört zu reden / sprach er zu Simon / Fare auff die höhe / vnd werffet ewre Netze aus / das jr einen zug thut.
+5:5 Vnd Simon antwortet / vnd sprach zu jm / Meister / wir haben die gantze Nacht geerbeitet / vnd nichts gefangen / Aber auff dein Wort / wil ich das Netze auswerffen.
+5:6 Vnd da sie das theten / beschlossen sie eine grosse menge Fische / vnd jr Netz zureis.
+5:7 Vnd sie wincketen jren Gesellen / die im andern schiff waren / das sie kemen / vnd hülffen jnen ziehen. Vnd sie kamen / vnd fülleten beide Schiff vol / also / das sie suncken.
+5:8 DA das Simon Petrus sahe / Fiel er Jhesu zu den knien / vnd sprach / HErr / gehe von mir hinaus / Jch bin ein sündiger Mensch.
+5:9 Denn es war jn ein schrecken ankomen / vnd alle die mit jm waren / vber diesem Fischzug / den sie mit einander gethan hatten /
+5:10 Desselbigen gleichen auch Jacobum vnd Johannem / die söne Zebedei / Simonis gesellen. Vnd Jhesus sprach zu Simon / Fürchte dich nicht / Denn von nu an wirstu Menschen fahen.
+5:11 Vnd sie füreten die Schiff zu lande / vnd verliessen alles / vnd folgeten jm nach.
+5:12 VND es begab sich / da er in einer stad war / Sihe / da war ein Man vol aussatzs / Da der Jhesum sahe / fiel er auff sein angesichte / vnd bat jn / vnd sprach / HErr / wiltu / so kanstu mich reinigen.
+5:13 Vnd er strecket die Hand aus / vnd rüret jn an / vnd sprach / Jch wils thun / Sey gereiniget. Vnd also bald gieng der aussatz von jm.
+5:14 Vnd er gebot jm / das ers niemand sagen solt / Sondern gehe hin / vnd zeige dich dem Priester / vnd opffer fur deine Reinigung / wie Moses geboten hat / jnen zum Zeugnis.
+5:15 Es kam aber die sage von jm je weiter aus / Vnd kam viel Volcks zusamen / das sie höreten / vnd durch jn gesund würden von jren Kranckheiten.
+5:16 Er aber entweich in die Wüsten / vnd betet.
+XREF: Matt. 8; Mar. 1; Leui. 14.
+5:17 VND es begab sich auff einen tag / das er lerete. Vnd sassen da die Phariseer vnd Schrifftgelerten / die da komen waren aus allen Merckten in Galilea vnd Judea / vnd von Jerusalem / Vnd die krafft des HErrn gieng von jm / vnd halff jederman.
+5:18 Vnd sihe / etliche Menner brachten einen Menschen auff einem bette / der war Gichtbrüchig / vnd sie suchten / wie sie jn hin ein brechten / vnd fur jn legten.
+5:19 Vnd da sie fur dem Volck nicht funden / an welchem ort sie jn hin ein brechten / stiegen sie auff das Dach / vnd liessen jn durch die ziegel ernider mit dem Bettlin / mitten vnter sie / fur Jhesum.
+5:20 Vnd da er jren glauben sahe / sprach er zu jm / Mensch / deine sunde sind dir vergeben.
+XREF: Matt. 9; Mar. 2.
+5:21 VND die Schrifftgelerten vnd Phariseer fiengen an zu dencken / vnd sprachen / Wer ist der / das er Gotteslesterung redet? Wer kan sünde vergeben / denn alleine Gott?
+5:22 Da aber Jhesus jre gedancken merckte / antwortet er / vnd sprach zu jnen / Was dencket jr in ewren hertzen?
+5:23 Welchs ist leichter zu sagen / Dir sind deine sunde vergeben / Oder zu sagen / Stehe auff vnd wandele?
+5:24 Auff das jr aber wisset / das des menschen Son macht hat auff Erden / sünde zu vergeben / sprach er zu dem Gichtbrüchigen / Jch sage dir / stehe auff / vnd hebe dein Betlin auff / vnd gehe heim.
+5:25 Vnd als bald stund er auff / fur jren augen / vnd hub das Betlin auff / darauff er gelegen war / vnd gieng heim / vnd preisete Gott.
+5:26 Vnd sie entsatzten sich alle / vnd preiseten Gott / vnd wurden vol furcht / vnd sprachen / Wir haben heute seltzame ding gesehen.
+5:27 VND darnach gieng er aus / vnd sahe einen Zölner / mit namen Leuis / am zol sitzen / vnd sprach zu jm / Folge mir nach.
+5:28 Vnd er verlies alles / stund auff / vnd folget jm nach.
+5:29 Vnd der Leuis richtet jm ein gros Malh zu in seinem hause / Vnd viel Zölner vnd ander sassen mit jm zu tisch.
+5:30 Vnd die Schrifftgelerten vnd Phariseer murreten wider seine Jünger / vnd sprachen / Warumb esset vnd trincket jr mit den Zölnern vnd Sündern?
+5:31 Vnd Jhesus antwortet / vnd sprach zu jnen / Die Gesunden dürffen des Artztes nicht / sondern die Krancken.
+5:32 Jch bin komen zu ruffen den Sündern zur Busse / vnd nicht den Gerechten.
+XREF: Matt. 9; Mar. 2.
+5:33 SJe aber sprachen zu jm / Warumb fasten Johannes Jünger so offt / vnd beten so viel / Desselbigen gleichen der Phariseer Jünger / Aber deine Jünger essen vnd trincken?
+5:34 Er sprach aber zu jnen / Jr müget die Hochzeitleute nicht zu fasten treiben / so lange der Breutgam bey jnen ist.
+5:35 Es wird aber die zeit komen / das der Breutgam von jnen genomen wird / Denn werden sie fasten.
+XREF: Matt. 9; Mar. 2.
+5:36 VND er saget zu jnen ein Gleichnis / Niemand flicket einen lappen vom newen Kleid / auff ein alt kleid / Wo anders / so reisset das newe / vnd der lappe vom newen reimet sich nicht auff das alte.
+5:37 Vnd niemand fasset Most in alte Schleuche / Wo anders / so zureisset der most die Schleuche / vnd wird verschüt / vnd die Schleuche komen vmb.
+5:38 Sondern den Most sol man in newe schleuche fassen / so werden sie beide behalten.
+5:39 Vnd niemand ist / der vom Alten trincket / vnd wölle bald des Newen / Denn er spricht / der alte ist milder.
+XREF: Mat. 9; Mar. 2.

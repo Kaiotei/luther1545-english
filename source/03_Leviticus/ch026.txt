@@ -1,0 +1,61 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 26
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 JR solt euch keinen Götzen machen noch Bilde / vnd solt euch keine Seulen auff richten / noch keinen Malstein setzen in ewrem Lande / das jr dafur anbetet / Denn ich bin der HERR ewr Gott.
+26:2 Haltet meine Sabbath / vnd fürchtet euch fur meinem Heiligthum / Jch bin der HERR.
+XREF: Exod. 20.; Deut. 5.; Psal. 96.
+26:3 WErdet jr in meinen Satzungen wandeln / vnd meine gebot halten vnd thun /
+26:4 So wil ich euch Regen geben zu seiner zeit / vnd das Land sol sein gewechs geben / vnd die Bewme auff dem felde jre früchte bringen.
+26:5 Vnd die Dresschezeit sol reichen bis zur Weinerndten / vnd die weinerndte sol reichen bis zur zeit der saat / Vnd sollet Brots die fülle haben / vnd solt sicher in ewrem Lande wonen.
+26:6 Jch wil Fried geben in ewrem Lande / das jr schlaffet vnd euch niemand schrecke. Jch wil die bösen Thier aus ewrem Lande thun / vnd sol kein Schwert durch ewr Land gehen.
+XREF: Deut. 28.
+26:7 JR solt ewr Feinde jagen / vnd sie sollen fur euch her ins schwert fallen.
+26:8 Ewer fünffe sollen hundert jagen / vnd ewr hundert sollen zehen tausent jagen / Denn ewre Feinde sollen fur euch her fallen ins schwert.
+26:9 Vnd ich wil mich zu euch wenden / vnd wil euch wachsen vnd mehren lassen / vnd wil meinen Bund euch halten.
+26:10 Vnd solt von dem Firnen essen / vnd wenn das Newe kompt / das firnen wegthun.
+26:11 Jch wil meine Wonung vnter euch haben / vnd meine Seele sol euch nicht verwerfen.
+26:12 Vnd wil vnter euch wandeln / vnd wil ewr Gott sein / so solt jr mein Volck sein.
+26:13 Denn ich bin der HERR ewr Gott / der euch aus Egyptenland gefüret hat / das jr nicht jre Knechte weret / Vnd hab ewr Joch zubrochen / vnd hab euch auffgericht wandeln lassen.
+XREF: 2. Cor. 6.
+26:14 Werdet jr aber mir nicht gehorchen / vnd nicht thun diese Gebote alle /
+26:15 vnd werdet meine Satzunge verachten / vnd ewre Seele meine Rechte verwerffen / das jr nicht thut alle meine Gebot / vnd werdet meinen Bund lassen anstehen.
+26:16 So wil ich euch auch solchs thun / Jch wil euch heimsuchen mit schrecken / schwulst vnd fieber / das euch die Angesicht verfallen / vnd der Leib verschmachte. Jr solt vmb sonst ewren Samen seen / vnd ewre Feinde sollen jn fressen.
+NOTE: Schrecken etc.
+26:17 Vnd ich wil mein Andlitz wider euch stellen / vnd solt geschlagen werden fur ewren Feinden / vnd die euch hassen / sollen vber euch herrschen / Vnd solt fliehen da euch niemand jagt.
+XREF: Deut. 28.; 1. Thre. 2.; Mal. 2.
+26:18 SO jr aber vber das noch nicht mir gehorchet / So wil ichs noch sieben mal mehr machen / euch zu straffen vmb ewre sünde /
+26:19 das ich ewrn stoltz vnd halsstarrigkeit breche. Vnd wil ewrn Himel wie Eisen / vnd ewre Erden wie Ertz machen /
+26:20 Vnd ewr mühe vnd erbeit sol verloren sein / Das ewr Land sein gewechs nicht gebe / vnd die Bewme im Lande jre früchte nicht bringen.
+26:21 VNd wo jr mir entgegen wandelt vnd mich nicht hören wolt / So wil ichs noch sieben mal mehr machen / auff euch zu schlahen vmb ewre sünde willen.
+26:22 Vnd vil wilde Thier vnter euch senden / die sollen ewr Kinder fressen / vnd ewr Vieh zureissen / vnd ewr weniger machen / vnd ewr strassen sollen wüste werden.
+26:23 WErdet jr euch aber da mit noch nicht von mir züchtigen lassen vnd mir entgegen wandeln /
+26:24 So wil ich euch auch entgegen wandeln / vnd wil euch noch sieben mal mehr schlahen vmb ewr sünde willen /
+26:25 Vnd wil ein Rachschwert vber euch bringen / das meinen Bund rechen sol. Vnd ob jr euch in ewre Stedte versamlet / wil ich doch die Pestilentz vnter euch senden / vnd wil euch in ewr Feinde hende geben.
+26:26 Denn wil ich euch den vorrat des Brots verderben / Das zehen Weiber sollen ewr brot in einem ofen backen / vnd ewr brot sol man mit gewicht auswegen / vnd wenn jr esset / solt jr nicht sat werden.
+26:27 WErdet aber jr da durch mir noch nicht gehorchen / vnd mir entgegen wandeln /
+26:28 So wil ich auch euch im grim entgegen wandeln / vnd wil euch sieben mal mehr straffen vmb ewre sünde /
+26:29 Das jr solt ewer Söne vnd Töchter fleisch fressen.
+26:30 Vnd wil ewre Höhen vertilgen / vnd ewre Bilder ausrotten / vnd wil ewre Leichnam auff ewre Götzen werffen / vnd meine Seele wird an euch ekel haben /
+26:31 Vnd wil ewre Stedte wüste machen / vnd ewrs Heiligthums kirchen einreissen / vnd wil ewren süssen Geruch nicht riechen.
+26:32 ALso wil ich das Land wüste machen / das ewre Feinde / so drinnen wonen / sich da fur entsetzen werden.
+26:33 Euch aber wil ich vnter die Heiden strewen / vnd das Schwert ausziehen hinder euch her / das ewr Land sol wüste sein vnd ewre Stedte verstöret.
+26:34 Als denn wird das Land jm seine Feire gefallen lassen / so lange es wüste ligt / vnd jr in der Feinde land seid / Ja denn wird das Land feieren / vnd jm seine Feier gefallen lassen /
+26:35 so lange es wüste ligt / Darumb / das es nicht feieren kund / da jrs soltet feieren lassen / da jr drinnen woneten.
+26:36 VND denen / die von euch vberbleiben / wil ich ein feig Hertz machen in jrer Feinde land / das sie sol ein rausschend Blat jagen / Vnd sollen fliehen da fur / als jaget sie ein Schwert / vnd fallen / da sie niemand jaget.
+26:37 Vnd sol einer vber den andern hin fallen / gleich als fur dem Schwert / vnd doch sie niemand jagt. Vnd jr solt euch nicht aufflehnen thüren wider ewre Feinde /
+NOTE: Wie es geschicht in der flucht / furcht vnd schrecken.
+26:38 vnd jr solt vmbkomen vnter den Heiden / vnd ewer feinde Land sol euch fressen.
+26:39 WElche aber von euch vberbleiben / Die sollen in jrer Missethat verschmachten / in der feinde Land / auch in jrer Veter missethat sollen sie verschmachten.
+26:40 Da werden sie denn bekennen jre missethat vnd jrer Veter missethat / da mit sie sich an mir versündiget / vnd mir entgegen gewandelt haben.
+26:41 Darumb wil ich auch jnen entgegen wandeln / vnd wil sie in jrer feinde Land wegtreiben / Da wird sich ja jr vnbeschnittens hertz demütigen / Vnd denn werden sie jnen die straffe jrer missethat gefallen lassen.
+NOTE: Das ist / Gleich wie sie lust an jren sünden / vnd ekel an meinen Rechten hatten / Also werden sie widerumb / lust vnd gefallen haben an der straffe / vnd sagen / Ah / wie recht ist vns geschehen / Danck hab vnser verfluchte sünde / Das haben wir nu dauon / O recht Lieber Gott / O recht. Vnd das sind gedancken vnd wort einer ernsten Rew vnd Busse / die sich selbs aus hertzen grund hassen vnd anspeien leret / Pfu dich / was hab ich gethan. Das gefellet denn Gott das er wider gnedig wird. Darumb haben wir das wort (Missethat) verdeudscht die straffe der missethat / solchen verstand zu geben / Sonst lautets / als solten sie gefallen an der missethat haben. Eben so ists auch zuuerstehen / Dem Lande gefellet seine Feire / Das ist / Es spricht / Gott habe recht in der straffe das es wüste ligen mus / vmb des Volcks willen / nach dem es sich sehnet. Solcher weise redet auch Jesa. 40. Dimissa est iniquitas / id est placita et accepta poena pro iniquitate eius / id est / per Christum est satisfactum pro ea.
+26:42 VND ich werde gedencken an meinen Bund mit Jacob / vnd an meinen Bund mit Jsaac / vnd an meinen bund mit Abraham / vnd werde an das Land gedencken /
+26:43 das von jnen verlassen ist / vnd jm seine Feier gefallen lesst / die weil es wüste von jnen ligt / vnd sie jnen die straffe jrer missethat gefallen lassen / Darumb / das sie meine Rechte verachtet / vnd jre Seele an meinen Satzungen ekel gehabt hat.
+26:44 Auch wenn sie schon in der feinde Land sind / habe ich sie gleichwol nicht verworffen / vnd ekelt mich jr nicht also / das mit jnen aus sein solt / vnd mein Bund mit jnen solt nicht mehr gelten / Denn ich bin der HERR jr Gott.
+26:45 Vnd wil vber sie an meinen ersten Bund gedencken / da ich sie aus Egyptenland füret / fur den augen der Heiden / das ich jr Gott were / Jch der HERR.
+26:46 DJS sind die Satzunge vnd Recht vnd Gesetz / die der HERR zwisschen jm vnd den kindern Jsrael gestellet hat / auff dem berge Sinai / durch die hand Mose.

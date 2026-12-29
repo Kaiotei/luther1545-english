@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 49
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+49:1 DER name Josias / ist wie ein eddel Reuchwerg aus der Apotheken /
+49:2 Er ist süsse wie honig im munde / vnd wie ein Seitenspiel beim wein.
+49:3 Er hatte gros gnade / das Volck zu bekeren / vnd die Grewel / die Abgötterey ab zuthun.
+49:4 Er wogets mit gantzem hertzen auff den HERRN / Er richtet den rechten Gottesdienst wider auff / da das Land vol Abgötterey war.
+XREF: 4. Reg. 23.
+49:5 ALle Könige / ausgenomen Dauid / Ezechias vnd Josias / haben sich verschuldet /
+49:6 Denn sie verliessen das gesetz des Höhesten.
+49:7 Darnach war es aus / mit den königen Juda / Denn sie musten jr Königreich andern lassen / vnd jre Herrligkeit einem frembden Volck /
+49:8 Die verbranten die auserweleten Stad des Heiligthums / vnd machten jre Gassen wüste / Wie Jeremias geweissagt hatte /
+49:9 welchen sie vbel plagten. Der in Mutterleib zum Propheten auserkoren war / das er ausrotten / zubrechen vnd zerstören / vnd widerumb auch bawen vnd pflantzen solte.
+XREF: Jere. 38.
+49:10 HEsekiel / sahe die herrligkeit des HERRN im Gesichte / welcher er jm zeiget aus dem wagen Cherubim.
+49:11 Er hat geweissaget wider die Feinde / Vnd trost verkündiget / denen / die da recht thun.
+XREF: Ezech. 1.
+49:12 VND der zwelff Propheten gebeine grunen noch / da sie ligen. Denn sie haben Jacob getröstet / vnd Erlösunge verheissen / der sie gewis hoffen solten.
+NOTE: Sind in ehren vnd wirden.
+49:13 WJE wollen wir Sorobabel preisen? der wie ein Ring an der rechten Hand war.
+49:14 Vnd Jesus den son Josedech / Welche zu jrer zeit den Tempel baweten / vnd das heilige Haus dem HERRN wider auffrichten / das da bleiben solte zu ewiger Herrligkeit.
+XREF: Zach. 3
+49:15 VND Nehemias ist allezeit zu loben / der vns die zerstöreten Mauren wider auffgericht hat / vnd die Thor mit schlossen gesetzt / vnd vnser Heuser wider gebawet.
+XREF: Nehe. 7.
+49:16 NJemand ist auff Erden geschaffen / der Henoch gleich sey / Denn er ist von der Erden weggenomen.
+49:17 Dem Joseph auch nicht / welcher war ein Herr vber seine brüder / vnd Erhalter seines Volcks.
+49:18 Seine Gebeine wurden widerumb heimgebracht.
+XREF: Sup. 44; Gen. 50.
+49:19 SEth vnd Sem / sind vnter den Leuten in grossen Ehren gewest.
+49:20 ADam aber ist geehret vber alles was da lebt / Das er der Erst von Gott geschaffen ist.

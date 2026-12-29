@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 9
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 VND da Salomo hatte ausgebawet des HERRN Haus / vnd des Königes haus / vnd alles was er begert vnd lust hatte zu machen /
+9:2 Erschein jm der HERR zum andern mal / wie er jm erschienen war zu Gibeon.
+NOTE: Gott erscheinet Salomo zum andern mal.
+9:3 Vnd der HERR sprach zu jm / Jch habe dein Gebet vnd flehen gehöret / das du fur mir geflehet hast / vnd habe dis Haus geheiliget / das du gebawet hast / das ich meinen Namen daselbs hin setze ewiglich / vnd meine Augen vnd mein Hertz sollen da sein alle wege.
+9:4 Vnd du / so du fur mir wandelst / wie dein vater Dauid gewandelt hat / mit rechtschaffenem hertzen vnd auffrichtig / das du thust alles / was ich dir geboten habe / vnd meine Gebot vnd meine Rechte heltest /
+9:5 So wil ich bestetigen den Stuel deines königreichs vber Jsrael ewiglich / wie ich deinem vater Dauid geredt habe / vnd gesagt / Es sol dir nicht gebrechen an einem Man vom stuel Jsrael.
+XREF: 2. Par. 7.; Sup. 3.; 2. Reg. 7.
+9:6 WErdet jr euch aber von mir hinden abwenden / jr vnd ewre Kinder / vnd nicht halten meine Gebot vnd Rechte / die ich euch furgelegt habe / vnd hin gehet vnd andern Göttern dienet vnd sie anbetet.
+9:7 So werde ich Jsrael ausrotten von dem Lande / das ich jnen gegeben habe. Vnd das Haus / das ich geheiliget habe meinem Namen / wil ich verlassen von meinem Angesicht / Vnd Jsrael wird ein Sprichwort vnd Fabel sein vnter allen Völckern.
+9:8 Vnd das Haus wird eingerissen werden / das alle die fur vbergehen / werden sich entsetzen vnd blasen / vnd sagen / Warumb hat der HERR diesem Lande vnd diesem Hause also gethan?
+9:9 So wird man antworten / Darumb / das sie den HERRN jren Gott verlassen haben / der jre Veter aus Egyptenland fürete / vnd haben angenomen andere Götter / vnd sie angebetet vnd jnen gedienet / Darumb hat der HERR alle dis vbel vber sie gebracht.
+XREF: Deut. 29.; Jere. 22.
+9:10 Da nu die zwenzig jar vmb waren in welchen Salomo die zwey Heuser bawet / des HERRN Haus / vnd des Königs haus /
+9:11 dazu Hiram der könig zu Tyro Salomo Cedernbewm vnd Tennenbewm / vnd Gold nach alle seinem beger brachte / Da gab der könig Salomo Hiram zwenzig Stedte im lande Galilea.
+9:12 Vnd Hiram zoch aus von Tyro die Stedte zu besehen / die jm Salomo gegeben hatte / Vnd sie gefielen jm nicht /
+9:13 vnd sprach / Was sind das fur Stedte / mein Bruder / die du mir gegeben hast / Vnd hies sie das land Cabul bis auff diesen tag.
+XREF: 2. Par. 8.
+9:14 VND Hiram hatte dem König gesand hundert vnd zwenzig Centner goldes.
+9:15 Vnd das selb ist die summa der Zinse / die der könig Salomo auffhub / zu bawen des HERRN Haus / vnd sein Haus / vnd Millo / vnd die mauren Jerusalem / vnd Hazor vnd Megiddo vnd Gaser.
+9:16 DEnn Pharao der könig in Egypten war er auff komen vnd hatte Gaser gewonnen / vnd mit fewr verbrand / vnd die Cananiter erwürget / die in der stad woneten / vnd hatte sie seiner tochter Salomos weib zum geschenck gegeben.
+9:17 Also bawet Salomo Gaser / vnd das nider BethHoron
+9:18 vnd Baleath vnd Thamar in der wüsten im lande /
+9:19 vnd alle stedte der Kornheuser die Salomo hatte / vnd alle stedte der Wagen / und die stedte der Reuter / vnd wo zu er lust hatte zu bawen zu Jerusalem / im Libanon / vnd im gantzen Lande seiner herrschafft.
+9:20 VND alles vbrige volck von den Amoritern / Hethitern / Pheresitern / Heuitern vnd Jebusitern / die nicht von den kindern Jsrael waren /
+9:21 derselben kinder die sie hinder sich vberbleiben liessen im Lande / die die kinder Jsrael nicht kundten verbannen / die macht Salomo zinsbar bis auff diesen tag.
+9:22 Aber von den kindern Jsrael macht er nicht knechte / sondern lies sie Kriegsleute / vnd seine knechte / vnd Fürsten vnd Ritter / vnd vber seine Wagen vnd Reutter sein.
+9:23 Vnd der Amptleute die vber Salomos gescheffte waren / der war fünff hundert vnd funffzig / die vber das Volck herrscheten / vnd die geschefft ausrichten.
+9:24 VND die tochter Pharao zoch er auff von der stad Dauid / in jr Haus / das er fur sie gebawet hatte / Da bawet er auch Millo.
+9:25 Vnd Salomo opfferte des jars drey mal Brandopffer vnd Danckopffer auff dem Altar / den er dem HERRN gebawet hatte / vnd reucherte vber jm fur dem HERRN / vnd ward also das Haus fertig.
+9:26 VND Salomo macht auch Schiffe zu EzeonGeber / die bey Eloth ligt am vfer des Schilffmeers im lande der Edomiter.
+9:27 Vnd Hiram sandte seine Knechte im Schiff / die gute Schiffleute / vnd auff dem Meer erfaren waren / mit den knechten Salomo /
+9:28 vnd kamen gen Ophir / vnd holeten daselbs vier hundert vnd zwenzig Centner golds / vnd brachtens dem könige Salomo.
+NOTE: Gold aus Ophir.

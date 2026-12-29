@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 76
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+76:1 A Psalm-song of Assaph, on stringed instruments, to sing before.
+76:2 God is known in Juda; in Jsrael his name is glorious.
+76:3 At Salem is his tent, and his dwelling at Zion.
+76:4 There he breaks the arrows of the bow, shield, sword, and battle. Sela.
+76:5 You are more glorious and mightier than the robber-mountains.
+NOTE: Those are the great kingdoms and principalities, such as Assyria, Babylon, and Egypt, which brought the lands under themselves by battle and so robbed them to themselves.
+76:6 The proud must be robbed and fall asleep, and all the warriors must let their hand sink.
+NOTE: They have no more fists, cannot strike, are cowardly and despairing.
+76:7 From your rebuke, God of Jacob, both horse and chariot sink into sleep.
+76:8 You are terrible; who can stand before you when you are angry?
+76:9 When you let the verdict be heard from heaven, the earth is terrified and becomes still,
+76:10 when God rises up to judge, that he may help all the miserable on earth. Sela.
+76:11 When humans rage against you, you lay up honor; and when they rage still more, you are still armed.
+76:12 Vow and keep it to the LORD your God, all you who are around him; bring gifts to the Terrible One,
+NOTE: That he shall be your God, as the first commandment wills; and do not vow to the saints, nor other vows.
+76:13 who takes the courage from the princes, and is terrible among the kings on earth.

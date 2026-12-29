@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 73
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+73:1 A Psalm of Assaph. Jsrael yet has God for comfort, whoever is only of pure heart.
+NOTE: That is, who holds to God's Word purely and cleanly.
+73:2 But I had almost stumbled with my feet; my step had very nearly slipped.
+73:3 For it vexed me against the boasters, when I saw that it went so well for the godless.
+73:4 For they are in no danger of death, but stand fast like a palace.
+73:5 They are not in misfortune like other people, and are not plagued like other humans.
+73:6 Therefore their defiance must be a costly thing, and their outrage must be called well done.
+73:7 Their person puffs itself up like a fat paunch; they do whatever they only think of.
+NOTE: That is, they are fat, that is, rich, mighty, in honor; therefore they puff themselves up and want to be in front and on top, and be seen before all. Whatever they do must be right and fine. Whatever they say is costly. Their pomp and pride are held to be as it were an honor and ornament. But whatever others say and do must stink and be nothing. Their tongue reigns in heaven and earth.
+73:8 They bring everything to nothing and speak evil of it, and speak and blaspheme loftily.
+73:9 Whatever they say must be spoken down from heaven; whatever they say must hold good on earth.
+73:10 Therefore their rabble falls to them, and they run to them in crowds, like water.
+73:11 And they say: Why should God ask after those? Why should the Most High regard them?
+73:12 See, those are the godless; they are fortunate in the world and become rich.
+73:13 Is it then for nothing that my heart lives blamelessly, and I wash my hands in innocence,
+73:14 and am plagued daily, and my punishment is there every morning?
+XREF: Psal. 38.
+73:15 I too had almost spoken as they do; but see, with that I would have condemned all your children who have ever been.
+73:16 I thought it over, that I might grasp it, but it was too hard for me,
+73:17 until I went into the sanctuary of God and noticed their end.
+NOTE: Where one hears God's Word and learns to understand such matters rightly.
+73:18 But you set them on slippery ground, and cast them down to the ground.
+73:19 How suddenly they come to nothing! They go under and come to an end with terror.
+73:20 Like a dream when one wakes, so you, LORD, make their image in the city despised.
+NOTE: That is, their temporal being, which is only a show and image.
+73:21 But it hurts me in my heart and stings me in my kidneys,
+73:22 that I must be a fool and know nothing, and must be like a beast before you.
+73:23 Yet I remain always with you, for you hold me by my right hand.
+73:24 You lead me according to your counsel, and at last receive me with honor.
+73:25 If I only have you, I ask nothing about heaven and earth.
+73:26 Even if body and soul waste away for me, yet you, God, are always the comfort of my heart and my portion.
+73:27 For see, those who depart from you will perish; you destroy all who whore away from you.
+73:28 But this is my joy, that I hold to God and put my confidence in the Lord LORD, that I proclaim your doing alone.

@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 34
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+34:1 And the LORD spoke with Mose and said:
+34:2 Command the children of Jsrael and say to them: When you come into the land of Canaan, then the land that falls to you as an inheritance in the land of Canaan shall have its borders.
+NOTE: Border of the land of Canaan.
+34:3 The corner toward midday shall begin at the wilderness of Zin by Edom, so that your border toward midday be from the end of the Salt Sea, which lies toward the morning,
+34:4 and that this same border turn from midday up toward Akrabbim, and go through Zinna, and its end from midday to KadesBarnea, and reach to the village Adar, and go through Azmon,
+34:5 and turn from Azmon to the brook of Egypti, and its end be at the sea.
+XREF: Josu. 15.
+34:6 But the border toward the evening shall be this, namely the great sea; that be your border toward the evening.
+34:7 The border toward midnight shall be this: you shall measure from the great sea to the mountain Hor,
+34:8 and from the mountain Hor measure until one comes to Hamath, so that its outlet be the border Zedada,
+34:9 and the end of the same border toward Siphron, and its end be at the village Enan. That be your border toward midnight.
+34:10 And you shall measure for yourselves the border toward the morning from the village Enan to Sepham,
+34:11 and the border go down from Sepham to Ribla, to Ain, from the morning side; after that let it go down and bend onto the side of the sea Cinereth toward the morning,
+34:12 and come down to the Jordan, so that its end be the Salt Sea. That be your land with its border round about.
+34:13 And Mose commanded the children of Jsrael and said: That is the land that you shall divide among you by lot, which the LORD has commanded to give to the nine tribes and the half tribe.
+34:14 For the tribe of the children of Ruben, of the house of their father, and the tribe of the children of Gad, of the house of their father, and the half tribe of Manasse have taken their part.
+34:15 So the two tribes and the half tribe have their inheritance there, on this side of the Jordan opposite Jeriho, toward the morning.
+XREF: Num. 38.
+34:16 And the LORD spoke with Mose and said:
+34:17 These are the names of the men who shall divide the land among you: Eleasar the priest, and Josua the son of Nun.
+NOTE: Names of those who shall divide the land, etc.
+34:18 In addition you shall take a prince of each tribe to divide out the land.
+34:19 And these are the men's names: Caleb the son of Jephunne, of the tribe of Juda.
+34:20 Semuel the son of Ammihud, of the tribe of Simeon.
+34:21 Elidad the son of Chislon, of the tribe of BenJamin.
+34:22 Buki the son of Jagli, prince of the tribe of the children of Dan.
+34:23 Haniel the son of Ephod, prince of the tribe of the children of Manasse, of the children of Joseph.
+34:24 Kemuel the son of Siphtan, prince of the tribe of the children of Ephraim.
+34:25 Elizaphan the son of Parnach, prince of the tribe of the children of Sebulon.
+34:26 Paltiel the son of Asan, prince of the tribe of the children of Jsaschar.
+34:27 Ahihud the son of Selomi, prince of the tribe of the children of Asser.
+34:28 Pedahel the son of Ammihud, prince of the tribe of the children of Naphthali.
+34:29 These are they whom the LORD commanded to divide the inheritance to the children of Jsrael in the land of Canaan.
+XREF: Josu. 14.

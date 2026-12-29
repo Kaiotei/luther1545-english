@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 1
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 VND der HERR rieff Mose / vnd redet mit jm von der Hütten des Stiffts / vnd sprach.
+1:2 Rede mit den kindern Jsrael / vnd sprich zu jnen / Welcher vnter euch dem HERRN ein Opffer thun wil / der thue es von dem Vieh / von rindern / vnd schafen.
+1:3 WJL er ein Brandopffer thun von rindern / So opffer er ein Menlin das on wandel sey / fur der thür der Hütten des Stiffts / das es dem HERRN angeneme sey von jm.
+NOTE: Brandopffer von Rindern.
+1:4 Vnd lege seine hand auff des Brandopffers heubt / So wird es angeneme sein / vnd jn versünen.
+1:5 Vnd sol das jung Rind schlachten fur dem HERRN / vnd die Priester / Aarons söne / sollen das Blut erzu bringen / vnd auff den Altar vmbher sprengen / der fur der thür der Hütten des Stiffts ist.
+1:6 Vnd man sol dem Brandopffer die haut abziehen / vnd es sol in stück zuhawen werden.
+1:7 Vnd die söne Aarons des Priesters sollen ein fewr auff den Altar machen / vnd holtz oben drauff legen /
+1:8 vnd sollen die stück / nemlich / den Kopff vnd das Fett auff das holtz legen / das auff dem fewr auff dem Altar ligt.
+1:9 Das Eingeweide aber vnd die Schenckel sol man mit wasser wasschen / vnd der Priester sol das alles anzünden auff dem Altar zum Brandopffer / Das ist ein Fewr zum süssen geruch dem HERRN.
+1:10 WJL er aber von schafen oder zigen ein Brandopffer thun / So opffer er ein Menlin das on wandel sey.
+1:11 Vnd sol es schlachten zur seiten des Altars gegen Mitternacht fur dem HERRN / vnd die Priester / Aarons söne / sollen sein Blut auff den Altar vmbher sprengen.
+1:12 Vnd man sol es in stücke zuhawen / vnd der Priester sol den Kopff vnd das Fett auff das holtz vnd fewr das auff dem Altar ist / legen.
+1:13 Aber das Eingeweide vnd die Schenckel sol man mit wasser wasschen / Vnd der Priester sol es alles opffern vnd anzünden auff dem Altar zum Brandopffer / Das ist ein Fewr zum süssen geruch dem HERRN.
+1:14 WJL er aber von Vogeln dem HERRN ein Brandopffer thun / so thue ers von Dorteltauben oder von Jungtauben.
+NOTE: Von vogeln.
+1:15 Vnd der Priester sols zum Altar bringen / vnd jm den Kopff abkneipen / das es auff dem Altar angezündet werde / vnd sein Blut ausbluten lassen an der wand des Altars.
+1:16 Vnd seinen Kropff mit seinen feddern sol man neben dem Altar gegen dem morgen auff den asschen hauffen werffen /
+1:17 vnd sol seine Flügel spalten / aber nicht abbrechen / Vnd also sols der Priester auff dem Altar anzünden auff dem holtz auffm fewr zum Brandopffer / Das ist ein Fewr zum süssen geruch dem HERRN.

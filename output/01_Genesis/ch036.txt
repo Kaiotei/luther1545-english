@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 36
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 This is the lineage of Esau, who is called Edom.
+36:2 Esau took wives from the daughters of Canaan: Ada, the daughter of Elon the Hittite, and Ahalibama, the daughter of Ana, the granddaughter of Zibeon the Hivite,
+NOTE: Esau's wives.
+36:3 and Basmath, Jsmael's daughter, Nebaioth's sister.
+36:4 And Ada bore Eliphas to Esau. But Basmath bore Reguel.
+36:5 Ahalibama bore Jehus, Jaelam, and Korah. Those are Esau's children who were born to him in the land Canaan.
+36:6 And Esau took his wives, sons and daughters, and all the souls of his house, his goods and all the livestock, with all the property that he had gained in the land Canaan, and moved into a land away from his brother Jacob.
+36:7 For their goods were too great, so that they could not live together, and the land in which they were strangers could not bear them for the multitude of their livestock.
+36:8 Thus Esau lived on the mountain-range Seir. And Esau is Edom.
+XREF: Gen. 13.
+36:9 This is the lineage of Esau, from whom the Edomites come, on the mountain-range Seir,
+NOTE: Esau's lineage.
+36:10 and thus the children of Esau are called. Eliphas, the son of Ada, Esau's wife. Reguel, the son of Basmath, Esau's wife.
+36:11 But the sons of Eliphas were these: Theman, Omar, Zepho, Gaetham, and Kenas.
+36:12 And Thimna was a concubine of Eliphas, Esau's son. She bore him Amalek. Those are the children of Ada, Esau's wife.
+36:13 But the children of Reguel are these: Nahath, Serah, Samma, Misa. Those are the children of Basmath, Esau's wife.
+36:14 But the children of Ahalibama, Esau's wife, the daughter of Ana, the grandson of Zibeon, are these, whom she bore to Esau: Jeus, Jaelam, and Korah.
+36:15 These are the princes among the children of Esau. The children of Eliphas, the first son of Esau, were these: the prince Theman, the prince Omar, the prince Zepho, the prince Kenas,
+36:16 the prince Korah, the prince Gaetham, the prince Amalek. Those are the princes of Eliphas in the land Edom, and they are children of Ada.
+36:17 And these are the children of Reguel, Esau's son: the prince Nahath, the prince Serah, the prince Samma, the prince Misa. Those are the princes of Reguel in the land of the Edomites, and they are children of Basmath, Esau's wife.
+36:18 These are the children of Ahalibama, Esau's wife: the prince Jeus, the prince Jaelam, the prince Korah. Those are the princes of Ahalibama, the daughter of Ana, Esau's wife.
+36:19 Those are the children, and their princes. He is Edom.
+36:20 But the children of Seir the Horites, who lived in the land, are these: Lothan, Sobal, Zibeon, Ana, Dison, Ezer, and Disan.
+NOTE: Children of Seir the Horite.
+36:21 Those are the princes of the Horites, children of Seir in the land Edom.
+36:22 But the children of Lothan were these: Hori and Heman. And Lothan's sister was called Thimna.
+36:23 The children of Sobal were these: Alwan, Manahath, Ebal, Sepho, and Onam.
+36:24 The children of Zibeon were Aia and Ana. That is the Ana who found mules in the wilderness, when he kept his father Zibeon's donkeys.
+36:25 But the children of Ana were Dison and Ahalibama. That is the daughter of Ana.
+36:26 The children of Dison were Hemdan, Esban, Jethran, and Charan.
+36:27 The children of Ezer were Bilhan, Sawan, and Akan.
+36:28 The children of Disan were Vz and Aran.
+36:29 These are the princes of the Horites: the prince Lothan, the prince Sobal, the prince Zibeon, the prince Ana,
+36:30 the prince Dison, the prince Ezer, the prince Disan. Those are the princes of the Horites who have ruled in the land Seir.
+36:31 But the kings who have ruled in the land Edom, before the children of Jsrael had kings, are these.
+NOTE: Kings in Edom, etc.
+36:32 Bela was king in Edom, a son of Beor, and his city was called Dinhaba.
+36:33 And when Bela died, Jobab, a son of Serah of Bazra, became king in his place.
+36:34 When Jobab died, Husam, from the land of the Themanites, became king in his place.
+36:35 When Husam died, Hadad, a son of Bedad, who struck the Midianites on the field of the Moabites, became king in his place, and his city was called Awith.
+36:36 When Hadad died, Samla of Masrek ruled.
+36:37 When Samla died, Saul became king, of Rehoboth by the water.
+36:38 When Saul died, Baal Hanan, the son of Achbor, became king in his place.
+36:39 When Baal Hanan, Achbor's son, died, Hadar became king in his place, and his city was called Pagu, and his wife was called Mehetabeel, a daughter of Matred, who was the daughter of Mesahab.
+36:40 Thus the princes of Esau are called, in their lineages, places, and names: the prince Thimna, the prince Alwa, the prince Jetheth,
+36:41 the prince Ahalibama, the prince Ela, the prince Pinon,
+36:42 the prince Kenas, the prince Theman, the prince Mibzar,
+36:43 the prince Magdiel, the prince Jram. Those are the princes in Edom, as they have lived in their hereditary land. And Esau is the father of the Edomites.

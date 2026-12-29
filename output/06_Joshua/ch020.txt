@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 20
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 And the LORD spoke with Josua and said:
+20:2 Say to the children of Jsrael: Give among you free-cities, of which I have spoken to you through Mose,
+NOTE: Free cities.
+20:3 to which a manslayer may flee who strikes a soul unexpectedly and unknowingly, that they be free among you before the blood-avenger.
+20:4 And he who flees to one of the cities shall stand outside before the city gate, and tell his case before the elders of the city. Then they shall take him to themselves into the city and give him room, that he dwell with them.
+XREF: Num. 35.; Deut. 19.
+20:5 And when the blood-avenger chases after him, they shall not give over the manslayer into his hands, because he has struck his neighbor unknowingly and has not been his enemy before.
+20:6 So he shall dwell in the city until he stands before the congregation in judgment, until the high priest dies who will be at that time. Then the manslayer shall come back into his city and into his house, to the city from which he has fled.
+20:7 Then they sanctified Kedes in Galilea on the mountains of Naphthali, and Sechem on the mountains of Ephraim, and KiriathArba, that is Hebron, on the mountains of Juda.
+20:8 And beyond the Jordan, where Jeriho lies toward the sunrise, they gave Bezer in the wilderness on the plain from the tribe of Ruben, and Ramoth in Gilead from the tribe of Gad, and Golan in Basan from the tribe of Manasse.
+20:9 These were the cities appointed for all the children of Jsrael and for the strangers who dwelt among them, that whoever strikes a soul unexpectedly may flee there, so that he not die through the blood-avenger until he has stood before the congregation.

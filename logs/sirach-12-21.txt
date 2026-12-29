@@ -1,0 +1,17 @@
+SIRACH 12-21
+2026-12-02. Checker passed: py check.py --book Sirach --range 12-21. No warn lines.
+
+RENDERINGS
+allein = alone: 17:26, 18:2, 18:12.
+Gnade / gnad / gnaden = grace: 15:10, 17:20, 18:21.
+Busse in 18:22 = repentance, not penance.
+HERR = the LORD. Herr in 17:15 = Lord, not LORD.
+Gemeine in 15:5 = congregation, not church. No Kirche, so no church.
+versünen = be reconciled. Abgötterey = idolatry.
+Vlenspiegel, Vincentius, Pfaff vom Kalenberg, Hyena, Sinai kept.
+Egypten kept in the hyena note.
+
+FOR REVIEW
+Sirach 14:3 "Lauser" kept as a louse.
+Sirach 21:5 note "scharhansen" kept as swagger-hanses.
+Sirach 18:26 "weder" read as "than."

@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 10
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 JCH aber Paulus / ermane euch / durch die sanfftmütigkeit vnd lindigkeit Christi / der ich gegenwertig vnter euch geringe bin / im abwescn aber bin ich thürstig gegen euch.
+10:2 Jch bitte aber / das mir nicht not sey / gegenwertig thürstig zu handeln / vnd der künheit zu brauchen / die man mir zumisset / gegen etliche / die vns schetzen / als wandelten wir fleischlicher weise.
+10:3 Denn ob wir wol im Fleisch wandeln / so streitten wir doch nicht fleischlicher weise.
+10:4 Denn die waffen vnser Ritterschafft sind nicht fleischlich / sondern mechtig fur Gott / zu verstören die Befestungen /
+10:5 da mit wir verstören die Anschlege / vnd alle Höhe / die sich erhebet wider das erkentnis Gottes / vnd nemen gefangen alle Vernunfft / vnter den gehorsam Christi /
+10:6 Vnd sind bereit zu rechen allen vngehorsam / wenn ewer gehorsam erfüllet ist.
+10:7 Richtet jr nach dem ansehen? VErlesset sich jemand darauff / das er Christum angehöre / Der dencke solches auch widerumb bey jm / das / gleich wie er Christum angehöret / also gehören wir auch Christum an.
+10:8 Vnd so ich auch etwas weiter mich rhümete von vnser Gewalt / welche vns der HErr gegeben hat / euch zu bessern / vnd nicht zu verderben / wolte ich nicht zu schanden werden.
+10:9 (Das sage ich aber) Das jr nicht euch düncken lasset / als hette ich euch wolt schrecken mit Brieuen.
+10:10 Denn die Brieue (sprechen sie) sind schwere vnd starck / Aber die gegenwertigkeit des Leibes ist schwach / vnd die Rede verachtlich.
+10:11 Wer ein solcher ist / Der dencke das / wie wir sind mit worten in den Brieuen im abwesen / So thüren wir auch wol sein mit der that gegenwertig.
+XREF: Jnf. 13.
+10:12 DEnn wir thüren vns nicht vnter die rechen oder zelen / so sich selbs loben. Aber dieweil sie sich bey sich selbs messen / vnd halten allein von sich selbs / verstehen sie nichts.
+10:13 Wir aber rhümen vns nicht vber das ziel / sondern nur nach dem ziel der Regel / da mit vns Gott abgemessen hat das ziel / zu gelangen auch bis an euch.
+10:14 Denn wir faren nicht zu weit / als hetten wir nicht gelanget bis an euch / Denn wir sind je bis auch zu euch komen mit dem Euangelio Christi /
+NOTE: Wir wolten vns nicht zu weit rhümen / wo wir nicht bis an euch komen weren / Wie jene thun / vnd rühmen sich frembder erbeit / die vnser ist.
+10:15 vnd rhümen vns nicht vbers ziel in frembder erbeit. Vnd haben hoffnung / wenn nu ewer glaube in euch gewechset / das wir vnser Regel nach / wollen weiter komen /
+10:16 vnd das Euangelium auch predigen / denen / die jenseid euch wonen / vnd vns nicht rhümen in dem / das mit frembder Regel bereitet ist.
+10:17 WER sich aber rhümet / der rhüme sich des HERRN.
+10:18 Denn darumb ist einer nicht tüchtig / das er sich selbs lobet / Sondern das jn der HERR lobet.

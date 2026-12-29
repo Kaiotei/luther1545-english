@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 9
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 Now when all the kings heard this who were beyond the Jordan, on the mountains and in the valleys and on all the shores of the great sea, also those who were beside the mountain Libanon, namely the Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites,
+9:2 they gathered together with one accord to fight against Josua and against Jsrael.
+9:3 But the citizens of Gibeon, when they heard what Josua had done with Jeriho and Ai, devised a cunning plan.
+NOTE: Cunning of the Gibeonites.
+NOTE: The Gibeonites ask for peace, etc.
+9:4 They went and sent an embassy, and took old sacks on their donkeys,
+9:5 and old, torn, patched wineskins, and old patched shoes on their feet, and put on old garments; and all the bread that they took with them was hard and moldy.
+9:6 And they went to Josua into the camp at Gilgal and said to him and to all Jsrael: We come from far lands; so now make a covenant with us.
+9:7 Then all Jsrael said to the Hivite: Perhaps you might come to dwell among us; how then could I make a covenant with you?
+9:8 But they said to Josua: We are your servants. Josua said to them: Who are you, and from where do you come?
+9:9 They said: Your servants have come from very far lands, for the sake of the name of the LORD your God. For we have heard his fame, and all that he has done in Egypten,
+9:10 and all that he has done to the two kings of the Amorites beyond the Jordan, to Sihon the king of Hesbon and to Og the king of Basan, who dwelt at Astharoth.
+9:11 Therefore our elders and all the inhabitants of our land said: Take food with you for the journey, and go to meet them and say to them, We are your servants; so now make a covenant with us.
+9:12 This our bread, which we took from our houses as our food, was still fresh when we moved out to you; but now see, it is hard and moldy.
+9:13 And these wineskins we filled new, and see, they are torn; and these our garments and shoes have become old because of the very long journey.
+9:14 Then the captains accepted their food, and did not ask the mouth of the LORD.
+9:15 And Josua made peace with them and set up a covenant with them, that they should remain alive; and the chiefs of the congregation swore to them.
+XREF: Num. 21.
+9:16 But after three days, after they had made a covenant with them, it came before them that those were near them and would dwell among them.
+9:17 For when the children of Jsrael moved on, they came on the third day to their cities, which were called Gibeon, Caphira, Beeroth, and Kiriath Jearim.
+9:18 And they did not strike them, because the chiefs of the congregation had sworn to them by the LORD, the God of Jsrael. But when the whole congregation murmured against the chiefs,
+9:19 all the chiefs of the whole congregation said: We have sworn to them by the LORD, the God of Jsrael; therefore we cannot touch them.
+9:20 But this we will do: let them live, so that no wrath come over us because of the oath that we have sworn to them.
+9:21 And the chiefs said to them: Let them live, that they be wood-hewers and water-carriers for the whole congregation, as the chiefs have told them.
+9:22 Then Josua called them and spoke with them and said: Why have you deceived us and said, You are very far from us, when yet you dwell among us?
+9:23 Therefore you shall be cursed, so that there not cease among you servants who hew wood and carry water for the house of my God.
+9:24 They answered Josua and said: It was told to your servants that the LORD your God had commanded Mose his servant that he would give you the whole land and destroy all the inhabitants of the land before you. Then we feared greatly for our life because of you, and have done such.
+9:25 But now see, we are in your hands; what seems good and right to you to do to us, that do.
+9:26 And he did so to them, and rescued them from the hand of the children of Jsrael, so that they did not slay them.
+9:27 So Josua made them on that same day wood-hewers and water-carriers for the congregation and for the altar of the LORD, until this day, at the place that he would choose.

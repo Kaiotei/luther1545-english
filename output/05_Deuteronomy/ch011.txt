@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 11
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 So now you shall love the LORD your God and keep his law, his ways, his rights, and his commandments all your life long.
+11:2 And know today what your children do not know nor have seen, namely the discipline of the LORD your God, his glory, in addition his mighty hand and outstretched arm,
+NOTE: Benefits which Jsrael received from God in Egypt and in the wilderness.
+11:3 and his signs and works that he has done among the Egyptians, on Pharao, the king in Egypten, and on all his land,
+11:4 and what he has done to the power of the Egyptians, to their horses and chariots, when he brought the water of the Reed Sea over them as they chased after you, and the LORD destroyed them until this day,
+11:5 and what he has done to you in the wilderness until you came to this place;
+11:6 what he did to Dathan and Abiram, the children of Eliab, the son of Ruben, how the earth opened its mouth and swallowed them with their household and huts and all their goods that they had acquired, in the midst of all Jsrael.
+NOTE: At their feet. I have run and raced to bring it together; I did not snore nor was I idle. It has been hard for me: hunted down, toiled for, run for.
+11:7 For your eyes have seen the great works of the LORD that he has done.
+11:8 Therefore you shall keep all the commandments that I command you today, so that you be strengthened to come in and take the land to which you move to take it,
+11:9 and that you live long on the land that the LORD has sworn to your fathers to give to them and to their seed, a land in which milk and honey flow.
+XREF: Num. 16.; Num. 26.
+11:10 For the land to which you come to take it is not like Egypt-land, from which you have moved out, where you had to sow your seed and water it yourself like a cabbage-garden,
+11:11 but it has mountains and meadows that the rain from heaven must water,
+11:12 a land on which the LORD your God has regard, and the eyes of the LORD your God look on it always, from the beginning of the year to the end.
+XREF: Deut. 8.
+11:13 Now if you will hear my commandments that I command you today, that you love the LORD your God and serve him with your whole heart and with your whole soul,
+11:14 then I will give your land rain at its time, early rain and late rain, that you gather in your grain, your must, and your oil.
+11:15 And I will give your livestock grass on your field, that you eat and become full.
+XREF: Deut. 28.
+11:16 But guard yourselves, that your heart does not let itself be persuaded, so that you step away and serve other gods and worship them,
+11:17 and that then the wrath of the LORD grow fierce over you, and he shut up heaven so that no rain come, and the earth not give its growth, and you soon perish from the good land that the LORD has given you.
+11:18 So now take these words to heart and into your soul, and bind them as a sign on your hand, that they be a memorial before your eyes.
+11:19 And teach them to your children, that you speak of them when you sit in your house, or go on the way, when you lie down and when you get up.
+11:20 And write them on the posts of your house and on your gates,
+11:21 that you and your children live long on the land that the LORD has sworn to your fathers to give them, as long as the days of heaven last on earth.
+XREF: Deut. 6.
+11:22 For if you will keep all these commandments that I command you, that you do according to them, that you love the LORD your God and walk in all his ways and cling to him,
+11:23 then the LORD will drive out all these peoples before you, so that you take peoples greater and stronger than you are.
+11:24 All places on which the sole of your foot treads shall be yours; from the wilderness on, and from the mountain Libanon, and from the water Phrath to the outermost sea shall be your border.
+11:25 No one will be able to withstand you. The fear and terror of you the LORD will let come over all lands in which you travel, as he has spoken to you.
+XREF: Josu. 1.; Num. 34.
+11:26 See, I lay before you today the blessing and the curse:
+NOTE: Blessing. Curse.
+11:27 the blessing, if you obey the commandments of the LORD your God that I command you today;
+11:28 but the curse, if you will not obey the commandments of the LORD your God, and step away from the way that I command you today, so that you walk after other gods that you do not know.
+XREF: Deut. 28.
+11:29 When the LORD your God brings you into the land into which you come to take it, then you shall have the blessing spoken on the mountain Grisim and the curse on the mountain Ebal,
+NOTE: Grisim. Ebal.
+11:30 which are beyond the Jordan, along the road toward the sunset, in the land of the Canaanites who dwell on the flat field opposite Gilgal, by the grove More.
+11:31 For you will go over the Jordan, that you come in to take the land that the LORD your God has given you, that you take it and dwell in it.
+11:32 So now keep it, that you do according to all the commandments and rights that I lay before you today.
+XREF: Deut. 27.

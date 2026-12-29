@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 14
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 WOl dem / der nicht bösen Rat gibt / Vnd dauon nicht böse Gewissen hat.
+14:2 WOl dem / der kein böse Gewissen hat / Vnd seine zuuersicht jm nicht empfallen ist.
+14:3 EJm Lauser stehets nicht wol an / das er Reich ist / Vnd was sol geld vnd gut einem kargen Hunde?
+14:4 WEr viel samlet / vnd jm selber nichts guts thut / Der samlets andern / vnd andere werdens verbrassen.
+XREF: Prou. 22.
+14:5 WEr jm selber nichts guts thut / Was solt der andern guts thun? Er wird seines guts nimer fro.
+14:6 ES ist kein schendlicher ding / Denn das einer jm selbs nichts guts gönnet / vnd das ist die rechte Plage fur seine bosheit.
+14:7 Thut er etwas guts / So weis er freilich nichts drumb / vnd zu letzt wird er vngedültig drüber.
+14:8 DAs ist ein böser Mensch / der nicht sehen wag / das man den Leuten guts thut / Sondern wendet sein angesicht weg / vnd erbarmet sich niemands.
+14:9 EJn vorteilischer Mensch / lesst jm nimer gnügen an seinem teil / Vnd kan fur Geitz nicht gedeien.
+14:10 EJn Neidischer sihet nicht gern essen / Vnd thut jm wehe / wenn er sol essen geben.
+14:11 MEin Kind / Thu dir selbs guts von dem deinen / Vnd gib dem HERRN Opffer / die jm gebüren.
+XREF: Sup. 4; Tob. 4.
+14:12 GEdenck / das der Tod nicht seumet / Vnd du weist ja wol / was du fur einen Bund mit dem Tod hast.
+14:13 THu gutes dem Freund fur deinem ende / Vnd reiche dem Armen nach deinem vermügen.
+14:14 VErgis der Armen nicht / wenn du den frölichen tag hast / So wird dir auch Freude widerfaren / die du begerest.
+14:15 Du must doch deinen sauren Schweis andern lassen / vnd deine erbeit den Erben vbergeben.
+14:16 GJb gern / So wirstu wider empfahen / vnd heilige deine Seele /
+NOTE: Gib den Priestern jr gebürliche Opffer / wie das Gesetze heisst.
+14:17 Denn wenn du tod bist / so hastu ausgezeret.
+14:18 ALes Fleisch verschleist wie ein Kleid / Denn es ist der alte Bund / Du must sterben.
+XREF: Esa. 40; Jacob. 1; 1. Pet. 1.
+14:19 GLeich wie die grünen Bletter / auff einem schönen Bawm / etliche abfallen / etliche wider wachsen / Also gehets mit den Leuten auch / Etliche sterben / etliche werden geborn.
+14:20 ALle vergenglich ding mus ein ende nemen /
+14:21 Vnd die damit vmbgehen / faren auch mit dahin.
+14:22 WOl dem / der stets mit Gottes wort vmbgehet / vnd dasselb auslegt vnd leret
+14:23 Ders von hertzen betracht vnd gründlich verstehen lernet / vnd der Weisheit jmer weiter nachforschet / vnd schleicht jr nach / wo sie hin gehet /
+14:24 vnd kucket zu jrem Fenster hinein / vnd horcht an der Thür /
+14:25 sucht Herberg nahe bey jrem Hause / vnd richtet an jrer wand seine Hütten auff / vnd ist jm eine gute Herberge.
+14:26 Er bringet seine Kinder auch vnter jr Dechlin / vnd bleibt vnter jrer Lauben /
+14:27 Darunter wird er fur der Hitze beschirmet / vnd ist jm eine herrliche Wonung.

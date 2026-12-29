@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Judges (Richter) 12
+# German short name: Ri
+# Folder: 07_Judges
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 And those of Ephraim cried out and went toward midnight, and said to Jephthah: Why have you moved into the battle against the children of Ammon and have not called us to go with you? We will burn your house with you with fire.
+12:2 Jephthah said to them: I and my people had a great matter with the children of Ammon, and I cried to you, but you did not help me out of their hands.
+12:3 Now when I saw that you would not help, I put my soul in my hand and moved against the children of Ammon, and the LORD gave them into my hand. Why then do you come up to me now to fight against me?
+12:4 And Jephthah gathered all the men in Gilead and fought against Ephraim. And the men in Gilead struck Ephraim, because they had said: You Gileadites are among Ephraim and Manasse after all as the fugitives to Ephraim.
+NOTE: That is, those who fled to Ephraim in dangers for safety: You do not rescue us, but we rescue you fugitives, because we are the royal tribe.
+12:5 And the Gileadites seized the ford of the Jordan before Ephraim. Now when the fugitives of Ephraim said: Let me go over, then the men of Gilead said to him: Are you an Ephraimite? If he then answered: No,
+12:6 then they bade him say: Schiboleth. Then he said: Siboleth, and could not speak it right. Then they seized him and struck him at the ford of the Jordan, so that at that time forty-two thousand of Ephraim fell.
+NOTE: Means an ear on the grain; means also a highway.
+12:7 But Jephthah judged Jsrael six years. And Jephthah the Gileadite died and was buried in the cities at Gilead.
+NOTE: Jephthah dies.
+12:8 After this Ebzan of Bethlehem judged Jsrael.
+12:9 He had thirty sons, and thirty daughters he gave out, and thirty daughters he took from outside for his sons. And he judged Jsrael seven years,
+12:10 and died and was buried at Bethlehem.
+12:11 After this Elon, a Zebulunite, judged Jsrael; and he judged Jsrael ten years,
+12:12 and died and was buried at Aialon in the land of Sebulon.
+12:13 After this Abdon, a son of Hillel, a Pireathonite, judged Jsrael.
+12:14 He had forty sons and thirty nephews, who rode on seventy donkey foals; and he judged Jsrael eight years,
+12:15 and died and was buried at Pireathon in the land of Ephraim, on the mountains of the Amalekites.

@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 3
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 NAch diesen Geschichten machte der könig Ahasueros / Haman gros / den son Medatha den Agagiter / vnd erhöhet jn / vnd setzt seinen stuel vber alle Fürsten / die bey jm waren.
+3:2 Vnd alle knechte des Königes / die im thor des Königes waren / beugeten die knie vnd beteten Haman an / Denn der König hatte es also geboten / Aber Mardachai beuget die knie nicht / vnd betet nicht an.
+3:3 Da sprachen des Königes knechte / die im thor des Königes waren / zu Mardachai / Warumb vbertrittestu des Königes gebot?
+3:4 Vnd da sie solchs teglich zu jm sagten / vnd er jnen nicht gehorchte / sagten sie es Haman an / das sie sehen / ob solch thun Mardachai bestehen würde / Denn er hatte jnen gesagt / das er ein Jüde were.
+3:5 VND da Haman sahe / das Mardachi jm nicht die knie beuget noch jn an betet / ward er vol grims /
+3:6 vnd verachtets / das er an Mardachai allein solt die hand legen / Denn sie hatten jm das volck Mardachai angesagt / Sondern er trachtet das volck Mardachai / alle Jüden / so im gantzen königreich Ahasueros waren / zu vertilgen.
+3:7 Jm ersten monden / das ist der mond Nissan / im zwelfften jar des königes Ahasueros / ward das Los geworffen fur Haman / von einem tage auff den andern / vnd vom monden bis auff den zwelfften monden / das ist der mond Adar.
+3:8 VND Haman sprach zum könige Ahasueros / Es ist ein volck zustrewet / vnd teilet sich vnter alle völcker in allen Landen deines Königreichs / vnd jr Gesetz ist anders / denn aller Völcker / vnd thun nicht nach des Königes gesetzen / vnd ist dem Könige nicht zu leiden / sie also zu lassen.
+NOTE: Hamans Rat wider die Jüden.
+3:9 Gefellet es dem Könige / so schreibe er / das mans vmbbringe / So wil ich zehen tausent Centner silbers dar wegen / vnter die hand der Amptleute das mans bringe in die Kamer des Königes.
+3:10 Da thet der König seinen Rinck von der hand / vnd gab jn Haman / dem son Medatha dem Agagiter / der Jüden feind.
+3:11 Vnd der König sprach zu Haman / Das silber sey dir gegeben / dazu das Volck / das du damit thust / was dir gefellet.
+3:12 DA rieff man den Schreibern des Königes / im dreizehenden tage des ersten monden / vnd ward geschrieben / wie Haman befalh / an die Fürsten des Königes / vnd zu den Landpflegern hin vnd her in den Lendern / vnd zu den Heubtleuten eines jglichen Volcks / in den Lendern hin vnd her / nach der Schrifft eines jglichen Volcks / vnd nach jrer Sprach / im namen des königes Ahasueros / vnd mit des Königes Ringe versiegelt.
+3:13 Vnd die Brieue wurden gesand durch die Leuffer in alle Lender des Königes / zu vertilgen / zu erwürgen / vnd vmb zubringen alle Jüden beide jung vnd alt / Kinder vnd Weiber auff einen tag / nemlich auff den dreizehenden tag des zwelfften monden / das ist der mond Adar / vnd jr Gut zu rauben.
+3:14 ALso war der inhalt der schrifft / Das ein Gebot gegeben were in allen Lendern / allen Völckern zu eröffenen / das sie auff den selbigen tag geschickt weren.
+3:15 Vnd die Leuffer giengen aus eilend nach des Königes gebot. Vnd zu schlos Susan ward angeschlagen ein gebot. Vnd der König vnd Haman sassen vnd truncken / Aber die stad Susan ward jrre.

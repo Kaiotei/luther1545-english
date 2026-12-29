@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 11
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 But Nahas the Ammonite went up and besieged Jabes in Gilead. And all the men at Jabes said to Nahas: Make a covenant with us, then we will serve you.
+11:2 But Nahas the Ammonite answered them: On this condition I will make a covenant with you, that I put out the right eye of all of you, and make you a disgrace among all Jsrael.
+11:3 Then the elders at Jabes said to him: Give us seven days, that we may send messengers into all the borders of Jsrael; if there is then no one who rescues us, then we will go out to you.
+11:4 Then the messengers came to Gibea to Saul and spoke such things before the ears of the people. Then all the people lifted up their voice and wept.
+11:5 And see, Saul came from the field behind the cattle and said: What is wrong with the people, that it weeps? Then they recounted to him the matter of the men of Jabes.
+11:6 Then the Spirit of God came over him when he heard such words, and his wrath grew very fierce.
+11:7 And he took a pair of oxen and cut them in pieces, and sent them into all the borders of Jsrael by the messengers, and had it said: Whoever does not go out after Saul and Samuel, to his cattle one shall do so. Then the fear of the LORD fell on the people, so that they went out as one single man.
+11:8 And he set them in order at Basek, and of the children of Jsrael there were three hundred times thousand men, and of the children of Juda thirty thousand.
+11:9 And they said to the messengers who had come: Say thus to the men at Jabes Gilead: Tomorrow help shall come to you when the sun begins to shine hot. When the messengers came and proclaimed that to the men at Jabes, they became glad.
+11:10 And the men of Jabes said: Tomorrow we will go out to you, that you may do to us all that pleases you.
+11:11 And the next morning Saul set the people in three bands, and they came into the camp about the morning watch, and struck the Ammonites until the day became hot. But those who were left over were so scattered that not two of them stayed with each other.
+11:12 Then the people said to Samuel: Who are they who said: Should Saul rule over us? Give the men here, that we may kill them.
+11:13 But Saul said: No one shall die on this day; for the LORD has given salvation in Jsrael today.
+XREF: Sup. 10.
+11:14 Samuel said to the people: Come, let us go to Gilgal and renew the kingdom there.
+11:15 Then all the people went to Gilgal, and made Saul king there before the LORD at Gilgal, and offered thank offerings before the LORD. And Saul together with all the men of Jsrael rejoiced there very greatly.

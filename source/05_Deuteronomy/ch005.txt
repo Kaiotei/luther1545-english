@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 5
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 VND Mose rieff dem gantzen Jsrael / vnd sprach zu jnen / Höre Jsrael die Gebot vnd Rechte / die ich heute fur ewren ohren rede / vnd lernet sie vnd behaltet sie / das jr darnach thut.
+5:2 Der HERR vnser Gott hat einen Bund mit vns gemacht zu Horeb /
+5:3 Vnd hat nicht mit vnsern Vetern diesen Bund gemacht / sondern mit vns / die wir hie sind heuts tags / vnd alle leben.
+5:4 Er hat von Angesicht mit vns aus dem Fewr auff dem Berge geredt.
+5:5 Jch stund zu der selben zeit zwisschen dem HERRN vnd euch / das ich euch ansagete des HERRN wort / Denn jr furchtet euch fur dem Fewr / vnd gienget nicht auff den Berg / Vnd er sprach.
+XREF: Exo. 19.
+5:6 JCH bin der HERR dein Gott / der dich aus Egyptenland gefüret hat aus dem Diensthause.
+NOTE: Zehen Gebot.
+5:7 Du solt kein ander Götter haben fur mir.
+5:8 Du solt dir kein Bildnis machen einicher gleichnis / weder oben im Himel / noch vnten auff Erden / noch im Wasser vnter der Erden /
+5:9 Du solt sie nicht anbeten / noch jnen dienen. DEnn ich bin der HERR dein Gott / ein eiueriger Gott / Der die missethat der Veter heimsucht vber die Kinder / ins dritte vnd vierde Gliede / die mich hassen.
+5:10 Vnd Barmhertzigkeit erzeige in viel tausent / die mich lieben vnd meine Gebot halten.
+XREF: Exo. 20.
+5:11 DV solt den Namen des HERRN deines Gottes / nicht misbrauchen / Denn der HERR wird den nicht vngestrafft lassen / der seinen Namen misbrauchet.
+5:12 DEN Sabbathtag soltu halten / das du jn heiligest / Wie dir der HERR dein Gott geboten hat.
+5:13 Sechs tage soltu erbeiten vnd alle deine werck thun.
+5:14 Aber am siebenden tag ist der Sabbath des HERRN deines Gottes / Da soltu kein erbeit thun / noch dein Son / noch deine Tochter / noch dein Knecht / noch deine Magd / noch dein ochse / noch dein esel / noch alle dein vieh / noch der Frembdling der in deinen thoren ist / Auff das dein knecht vnd deine magd ruge / gleich wie du.
+5:15 Denn du solt gedencken / Das du auch Knecht in Egyptenland warest / Vnd der HERR dein Gott dich von dannen ausgefüret hat mit einer mechtigen Hand vnd ausgerecktem Arm / Darumb hat dir der HERR dein Gott geboten / das du den Sabbathtag halten solt.
+5:16 DV solt deinen Vater vnd deine Mutter ehren / wie dir der HERR dein Gott geboten hat / Auff das du lange lebest / vnd das dirs wolgehe / in dem Lande / das dir der HERR dein Gott geben wird.
+XREF: Exod. 20.; Ephe. 6.
+5:17 DV solt nicht tödten.
+XREF: Matt. 5.
+5:18 DV solt nicht Ehebrechen.
+5:19 DV solt nicht stelen.
+5:20 DV solt kein falsch Zeugnis reden wider deinen Nehesten.
+5:21 LAs dich nicht gelüsten deines Nehesten Weib. DV solt nicht begeren deines Nehesten Haus / Acker / Knecht / Magd / ochsen / esel / Noch alles was sein ist.
+5:22 DAS sind die wort / die der HERR redet zu ewr gantzen Gemeine / auff dem Berge / aus dem Fewr vnd der wolcken vnd tunckel mit grosser stim / Vnd thet nichts dazu / vnd schreib sie auff zwo steinern Tafeln / vnd gab sie mir.
+5:23 DA jr aber die stim aus der finsternis höret / vnd den Berg mit fewr brennen / trattet jr zu mir / alle Obersten vnter ewrn stemmen vnd ewer Eltesten /
+5:24 vnd spracht / Sihe / der HERR vnser Gott hat vns lassen sehen / seine Herrligkeit vnd seine Maiestet / vnd wir haben seine stimme aus dem Fewr gehöret / Heuts tages haben wir gesehen / das Gott mit Menschen redet / vnd sie lebendig bleiben.
+5:25 Vnd nu / warumb sollen wir sterben / das vns dis grosse fewr verzehre? Wenn wir des HERRN vnsers Gottes stimme mehr hören / so müssen wir sterben.
+5:26 Denn was ist alles Fleisch das es hören müge die stimme des lebendigen Gottes aus dem fewr reden / wie wir / vnd lebendig bleibe?
+5:27 Trit du hin zu / vnd höre alles was der HERR vnser Gott saget / vnd sags vns / Alles was der HERR vnser Gott mit dir reden wird / das wöllen wir hören vnd thun.
+XREF: Exo. 20.
+5:28 DA aber der HERR ewre wort höret / die jr mit mir redet / sprach er zu mir / Jch hab gehöret die wort dieses Volcks / die sie mit dir geredt haben / Es ist alles gut / was sie geredt haben.
+5:29 Ah / das sie ein solch Hertz hetten / mich zufürchten / vnd zuhalten alle meine Gebot / jr leben lang / Auff das jnen wol gienge vnd jren Kindern ewiglich.
+5:30 Gehe hin vnd sage jnen / Gehet heim in ewre Hütten /
+5:31 Du aber solt hie fur mir stehen / das ich mit dir rede alle Gesetz vnd Gebot vnd Rechte / die du sie leren solt / Das sie darnach thun im Lande / das ich jnen geben werde einzunemen.
+5:32 SO behaltet nu das jr thut / wie euch der HERR ewr Gott geboten hat vnd weicht nicht weder zur Rechten noch zur Lincken.
+5:33 Sondern wandelt in allen wegen / die euch der HERR ewr Gott geboten hat / Auff das jr leben müget / vnd euch wolgehe / vnd lange lebet im Lande / das jr einnemen werdet.

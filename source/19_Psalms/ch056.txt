@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 56
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+56:1 Ein gülden Kleinot Dauids / von der stummen Tauben / vnter den Frembden / Da jn die Philister griffen zu Gath.
+NOTE: Dauid muste wie eine Taube stum sein / Das ist / still schweigen / vnd König Saul nicht verklagen vnter den Philistern.
+XREF: 1. Reg. 21.
+56:2 Gott sey mir gnedig / Denn Menschen wöllen mich versencken / Teglich streiten sie vnd engsten mich.
+56:3 Meine Feinde versencken mich teglich / Denn viel streiten wider mich stöltziglich.
+NOTE: Sauls Hofgesinde veriaget mich ins elend vnd mus jmer in der Flucht leben.
+56:4 Wenn ich mich fürchte / So hoff ich auff dich.
+56:5 JCh wil Gottes wort rhümen / Auff Gott wil ich hoffen / vnd mich nicht fürchten / Was solt mir Fleisch thun?
+XREF: Jesa. 12.; Psal. 118.; Ebre. 13.
+56:6 Teglich fechten sie meine wort an / All jre gedancken sind / das sie mir vbel thun.
+56:7 Sie halten zu hauff vnd lauren / Vnd haben acht auff meine fersen / wie sie meine Seele erhasschen.
+56:8 Was sie böses thun / das ist schon vergeben / Gott stosse solche Leute on alle gnade hinunter.
+NOTE: Was sie thun / das ist Ablas.
+56:9 Zele meine Flucht / fasse meine Threnen in deinen Sack / On zweiuel du zelest sie.
+NOTE: Du weissest wie viel der ist vnd vergissest sie nicht.
+56:10 Denn werden sich meine Feinde müssen zu rück keren / Wenn ich ruffe so werde ich inne / das du mein Gott bist.
+56:11 JCh wil rhümen Gottes wort / Jch wil rhümen des HERRN wort.
+56:12 Auff Gott hoffe ich / vnd fürcht mich nicht / Was können mir die Menschen thun?
+XREF: Psal. 118.
+56:13 JCh hab dir Gott gelobt / Das ich dir dancken wil.
+56:14 Denn du hast meine Seele vom Tode errettet / meine füsse vom gleiten / Das ich wandeln mag fur Gott im Liecht der lebendigen.

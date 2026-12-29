@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 1
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 WOl dem der nicht wandelt im Rat der Gottlosen / Noch tritt auff den Weg der Sünder / Noch sitzt da die Spötter sitzen.
+NOTE: Die es fur eitel narrheit halten / was Gott redet vnd thut.
+1:2 Sondern hat lust zum Gesetz des HERRN / Vnd redet von seinem Gesetz tag vnd nacht.
+1:3 Der ist wie ein Bawm gepflantzet an den Wasserbechen / Der seine Frucht bringet zu seiner zeit / Vnd seine Bletter verwelcken nicht / Vnd was er macht / das geret wol.
+XREF: Jere. 17.
+1:4 ABer so sind die Gottlosen nicht / Sondern wie Sprew / die der wind verstrewet.
+1:5 Darumb bleiben die Gottlosen nicht im Gerichte / Noch die Sünder in der gemeine der Gerechten.
+NOTE: Das ist / Sie werden weder Ampt haben / noch sonst in der Christen gemeine bleiben. Ja sie verweben sich selbs wie die sprew vom Korn.
+1:6 Denn der HERR kennet den weg der Gerechten / Aber der Gottlosen weg vergehet.

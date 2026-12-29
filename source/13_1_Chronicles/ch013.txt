@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 13
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 VND Dauid hielt einen Rat mit den Heubtleuten vber tausent vnd vber hundert / vnd mit allen Fürsten /
+13:2 vnd sprach zu der gantzen gemeine Jsrael / Gefelt es euch / vnd ists von dem HERRN vnserm Gott / so lasst vns allenhalben ausschicken zu den andern vnsern Brüdern / in allen landen Jsrael / vnd mit jnen die Priester vnd Leuiten in den Stedten / da sie vorstedte haben / das sie zu vns versamlet werden /
+13:3 Vnd last vns die Lade vnsers Gottes zu vns widerholen / Denn bey den zeiten Saul fragten wir nicht nach jr.
+13:4 Da sprach die gantze Gemeine / Man solt also thun / denn solchs gefiel allem Volck wol.
+XREF: 2. Reg. 6.
+13:5 ALso versamlet Dauid das gantz Jsrael von Sihor Egypti an / bis man kompt gen Hemath / die lade Gottes zu holen von KiriathJearim.
+13:6 Vnd Dauid zoch hinauff mit gantzem Jsrael zu KiriathJearim welche ligt in Juda / das er von dannen er auffbrecht die lade Gottes des HERRN / der auff den Cherubim sitzt / da der Name angeruffen wird.
+13:7 Vnd sie liessen die lade Gottes auff eim newen Wagen füren aus dem hause Abinadab / Vsa aber vnd sein Bruder trieben den Wagen.
+13:8 Dauid aber vnd das gantze Jsrael spieleten fur Gott her / aus gantzer macht / mit Lieden / mit Harffen / mit Psalter / mit Paucken / mit Cimbeln / vnd mit Posaunen.
+13:9 DA sie aber kamen auff den platz Chidon / recket Vsa seine hand aus / die Laden zu halten / denn die Rinder schritten beseit aus.
+13:10 Da erzürnet der grim des HERRN vber Vsa / vnd schlug jn / das er seine hand hatte ausgereckt an die Lade / das er daselbs starb fur Gott.
+13:11 Da ward Dauid traurig / das der HERR ein solchen Riss that an Vsa / vnd hies die stet PerezVsa / bis auff diesen tag.
+NOTE: Perez Vsa.
+13:12 Vnd Dauid furcht sich fur Gott des tages / vnd sprach / Wie sol ich die lade Gottes zu mir bringen?
+13:13 Darumb lies er die lade Gottes nicht zu sich bringen in die stad Dauid / sondern lencket sie hin ins haus ObedEdom des Githiters.
+13:14 Also bleib die lade Gottes bey ObedEdom in seinem hause drey monden / Vnd der HERR segenet das haus ObedEdom vnd alles was er hatte.
+XREF: Jnf. 15.; 2. Reg. 6.

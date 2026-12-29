@@ -1,0 +1,64 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 1
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 VNd da der König Dauid alt war vnd wol betaget / kund er nicht warm werden / ob man jn gleich mit Kleidern bedeckt.
+1:2 Da sprachen seine Knechte zu jm / Lasst sie meinem Herrn könige eine Dirne ein Jungfraw suchen / die fur dem Könige stehe vnd sein pflege / vnd schlaffe in seinen armen / vnd werme meinen Herrn den König.
+1:3 Vnd sie suchten eine schöne Dirne in allen grentzen Jsrael / vnd funden Abisag von Sunem / vnd brachten sie dem Könige.
+1:4 Vnd sie war ein seer schöne Dirne / vnd pflegt des Königs vnd dienet jm / Aber der König erkand sie nicht.
+1:5 Adonia aber der son hagith erhub sich / vnd sprach / Jch wil König werden. Vnd macht jm Wagen vnd Reuter / vnd funffzig Man zu Drabanten fur jm her.
+NOTE: Adonia stehet nach dem Reich.
+1:6 Vnd sein Vater wolt jn nicht bekümmern bey seiner zeit / das er hette gesagt / Warumb thustu also? Vnd er war auch ein seer schöner Man / vnd er hatte jn gezeuget nehest nach Absalom.
+1:7 Vnd hatte seinen Rat / mit Joab dem son ZeruJa / vnd mit AbJathar dem Priester / die hulffen Adonia.
+1:8 Aber Zadok der Priester / vnd Benaia der son Joiada / vnd Nathan der Prophet / vnd Simei vnd Rei / vnd die Helden Dauid waren nicht mit Adonia.
+1:9 Vnd da Adonia Schaf vnd Rinder vnd gemestet Vieh opfferte bey dem stein Soheleth / der neben dem brun Rogel ligt / lud er alle seine Brüder des Königes Söne / vnd alle menner Juda des Königs knechte.
+1:10 Aber den Propheten Nathan vnd Benaia vnd die Helden vnd Salomo seinen Bruder lud er nicht.
+1:11 DA sprach Nathan zu BathSeba Salomons mutter / Hastu nicht gehöret / das Adonia der son Hagith ist König worden / vnd vnser Herr Dauid weis nichts drumb?
+1:12 So kom nu / Jch wil dir einen Rat geben / das du deine seele vnd deines sons Salomo seele errettest.
+1:13 Hin / vnd gehe zum könige Dauid hin ein / vnd sprich zu jm / Hastu nicht / mein Herr König / deiner Magd geschworen vnd geredt / Dein son Salomo sol nach mir König sein vnd er sol auff meinem Stuel sitzen? Warumb ist denn Adonia König worden?
+1:14 Sihe / weil du noch da bist vnd mit dem Könige redest / wil ich dir nach hin ein komen vnd vollend dein wort ausreden.
+1:15 VND BathSeba gieng hin ein zum Könige in die kamer / vnd der König war seer alt / vnd Abisag von Sunem dienet dem Könige.
+1:16 Vnd BathSeba neiget sich / vnd bettet den König an. Der König aber sprach / Was ist dir?
+1:17 Sie sprach zu jm / Mein Herr / Du hast deiner Magd geschworen / bey dem HERRN deinem Gott / Dein son Salomo sol König sein nach mir / vnd auff meinem Stuel sitzen.
+1:18 Nu aber sihe / Adonia ist König worden / vnd mein Herr König du weisst nichts drumb.
+1:19 Er hat Ochsen vnd gemestet Vieh vnd viel Schaf geopffert / vnd hat geladen alle Söne des Königs / Da zu AbJathar den Priester / vnd Joab den Feldheubtman / Aber deinen knecht Salomo hat er nicht geladen.
+1:20 Du bist aber mein Herr König / die augen des gantzen Jsrael sehen auff dich / das du jnen anzeigest / wer auff dem Stuel meines Herrn königs nach jm sitzen sol.
+1:21 Wenn aber mein Herr könig mit seinen Vetern entschlaffen ist / so werden ich vnd mein son Salomo müssen Sünder sein.
+1:22 WEil sie aber noch redet mit dem Könige / kam der Prophet Nathan.
+NOTE: Nathan der Prophet.
+1:23 Vnd sie sagtens dem Könige an / Sihe / da ist der Prophet Nathan / Vnd als er hinein fur den König kam / bettet er an den König auff sein angesicht zur erden
+1:24 vnd sprach / Mein Herr könig / Hastu gesaget / Adonia sol nach mir König sein / vnd auff meinem Stuel sitzen?
+1:25 Denn er ist heute hin ab gegangen / vnd hat geopffert ochsen vnd Mastvieh / vnd viel Schaf / vnd hat alle Söne des Königes geladen / vnd die Heubtleute / dazu den Priester AbJathar / Vnd sihe / sie essen vnd trincken fur jm / vnd sagen / Glück zu dem Könige Adonia.
+1:26 Aber mich deinen knecht vnd Zadok den Priester / vnd Benaia den son Joiada / vnd deinen knecht Salomo hat er nicht geladen.
+1:27 Jst das von meinem Herrn König befolhen / vnd hasts deine Knechte nicht wissen lassen / wer auff dem Stuel meins Herrn Königs nach jm sitzen sol?
+1:28 DEr König Dauid antwortet vnd sprach / Rufft mir BathSeba. Vnd sie kam hin ein fur dem König / Vnd da sie fur dem Könige stund /
+1:29 schwur der könig / vnd sprach / So war der HERR lebt / der meine Seele erlöset hat aus aller not /
+1:30 Jch wil heute thun / wie ich dir geschworen habe bey dem HERRN / dem Gott Jsrael / vnd geredt / Das Salomo dein Son sol nach mir König sein / vnd er sol auff meinem Stuel sitzen fur mich.
+1:31 Da neiget sich BathSeba mit jrem andlitz zur erden vnd bettet den König an / vnd sprach / Glück meinem Herrn könig Dauid ewiglich.
+1:32 VND der könig Dauid sprach / Ruffet mir den Priester Zadok / vnd den Propheten Nathan / vnd Benaia den son Joiada. Vnd da sie hin ein kamen fur den König /
+1:33 sprach der König zu jnen / Nemet mit euch ewrs Herrn Knechte / vnd setzt meinen son Salomo auff mein Maul / vnd füret jn hin ab gen Gihon.
+1:34 Vnd der Priester Zadok sampt dem Propheten Nathan / salbe jn daselbs zum Könige vber Jsrael / vnd blaset mit den Posaunen / vnd sprecht / Glück dem könige Salomo.
+1:35 Vnd ziehet jm nach er auff / vnd kompt / So sol er sitzen auff meinem Stuel vnd König sein fur mich / Vnd ich wil jm gebieten / das er Fürst sey vber Jsrael vnd Juda.
+1:36 Da antwortet Benaia der son Joiada dem Könige / vnd sprach / Amen / Es sage der HERR der Gott meines Herrn königs auch also.
+1:37 Wie der HERR mit meinem Herrn könige gewesen ist / So sey er auch mit Salomo / das sein Stuel grosser werde denn der Stuel meins Herrn königs Dauid.
+1:38 DA giengen hin ab / der Priester Zadok / vnd der Prophet Nathan / vnd Benaia der son Joiada / vnd Crethi vnd Plethi / vnd satzten Salomo auff das Maul des königs Dauid / vnd füreten jn gen Gihon.
+1:39 Vnd der Priester Zadok nam das Olehorn aus der Hütten vnd salbete Salomo / Vnd sie bliesen mit der Posaunen / vnd alles volck sprach / Glück dem könige Salomo.
+NOTE: Salomo zum König gesalbet vom Priester Zadok.
+1:40 Vnd alles Volck zoch im nach er auff / vnd das volck pfeiff mit Pfeiffen / vnd war seer frölich / das die Erde von jrem geschrey erschall.
+1:41 VND Adonia höret es vnd alle die er geladen hatte / die bey jm waren / vnd sie hatten schon gessen. Vnd da Joab der Posaunen schall höret / sprach er / Was wil das geschrey vnd getümel der Stad?
+1:42 Da er aber noch redet / sihe / da kam Jonathan der son AbJathar des Priesters. Vnd Adonia sprach / Kom er ein / Denn du bist ein redlicher Man / vnd bringest gute Bottschafft.
+1:43 Jonathan antwort / vnd sprach zu Adonia / Ja / vnser Herr der könig Dauid hat Salomo zum Könige gemacht
+1:44 vnd hat mit jm gesand den Priester Zadok / vnd den Propheten Nathan / vnd Benaia den son Joiada / vnd Crethi vnd Plethi / vnd sie haben jn auffs Königs Maul gesetzt.
+1:45 Vnd Zadok der Priester / sampt dem Propheten Nathan / hat jn gesalbet zum König zu Gihon / vnd sind von dannen er auff gezogen mit freuden / das die Stad tummelt / Das ist das geschrey / das jr gehöret habt.
+1:46 DAzu sitzt Salomo auff dem königlichem Stuel.
+1:47 Vnd die knecht des Königs sind hin ein gegangen zusegenen vnsern Herrn den könig Dauid / vnd haben gesagt / Dein Gott mache Salomo einen bessern namen / denn dein name ist / vnd mache seinen Stuel grösser denn deinen Stuel. Vnd der König hat angebetet auff dem Lager.
+1:48 Auch hat der König also gesagt / Gelobet sey der HERR der Got Jsrael / der heute hat gelassen einen sitzen auff meinem Stuel / das meine augen gesehen haben.
+1:49 DA erschrocken vnd machten sich auff alle die bey Adonia geladen waren / vnd giengen hin / ein jglicher seinen weg.
+1:50 Aber Adonia furcht sich fur Salomo vnd macht sich auff / gieng hin vnd fasset die hörner des Altars.
+1:51 Vnd es ward Salomo angesagt / sihe Adonia fürchtet den könig Salomo / vnd sihe / er fasset die hörner des Altars / vnd spricht / der könig Salomo schwere mir heute / das er seinen Knecht nicht tödte mit dem schwert.
+1:52 Salomo sprach / Wird er redlich sein / so sol kein har von jm auff erden fallen / Wird aber böses an jm funden / so sol er sterben.
+1:53 Vnd der könig Salomo sandte hin / vnd lies jn er ab vom Altar holen / Vnd da er kam / betet er den könig Salomo an / Salomo aber sprach zu jm / Gehe in dein haus.

@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Revelation (Offenbarung) 4
+# German short name: Offb
+# Folder: 66_Revelation
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 DARnach sahe ich / vnd sihe / eine Thür ward auffgethan im Himel / vnd die erste stim / die ich gehöret hatte mit mir reden / als eine Posaunen / die sprach / Steig her / Jch wil dir zeigen / was nach diesem geschehen sol.
+NOTE: Dis Bilde ist die Christenheit auff Erden / in jrer gestalt vnd friedlichem wesen / die solch zukünfftige Plagen leiden sol / vnd dennoch bleiben.
+4:2 VND also bald war ich im Geist / vnd sihe / ein Stuel ward gesetzt im Himel / vnd auff dem stuel sass einer.
+4:3 Vnd der da sass / war gleich anzusehen / wie der stein Jaspis vnd Sardis / vnd ein Regenbogen war vmb den stuel / gleich anzusehen / wie ein Smaragd.
+4:4 Vnd vmb den stuel waren vier vnd zwenzig stüele / vnd auff den stüelen sassen vier vnd zwenzig Eltesten / mit weissen Kleidern angethan / vnd hatten auff jren Heubten güldene Krone.
+4:5 Vnd von dem stuel giengen aus / blitz / donner / vnd stimme / vnd sieben fackeln mit fewer brandten fur dem stuel / welchs sind die sieben geister Gottes.
+4:6 Vnd fur dem stuel war ein glesern Meer / gleich dem Christal / Vnd mitten im stuel / vnd vmb den stuel vier Thier / vol augen fornen vnd hinden.
+4:7 VND das erste Thier war gleich einem Lewen / vnd das ander thier war gleich einem Kalbe / vnd das dritte hatte ein andlitz wie ein Mensch / vnd das vierde thier gleich einem fliegenden Adeler.
+4:8 Vnd ein jglichs der vier thieren hatte sechs Flügel vmb her / vnd waren inwendig vol Augen / vnd hatten keine ruge tag vnd nacht / vnd sprachen / Heilig / heilig / heilig ist der Gott der HERR / der Allmechtige / der da war / vnd der da ist / vnd der da kompt.
+XREF: Ezech. 1; Jesa. 6.
+4:9 VND da die Thiere gaben preise vnd ehre vnd danck dem / der da auff dem stuel sass / der da lebet von ewigkeit zu ewigkeit /
+4:10 Fielen die vier vnd zwenzig Eltesten fur den / der auff dem stuel sass / vnd beteten an den / der da lebet von ewigkeit zu ewigkeit. Vnd worffen jre Kronen fur den stuel / vnd sprachen /
+4:11 HERR du bist wirdig zu nemen preis vnd ehre vnd krafft / Denn du hast alle ding geschaffen / vnd durch deinen willen haben sie das wesen / vnd sind geschaffen.

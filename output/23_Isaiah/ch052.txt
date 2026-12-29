@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 52
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+52:1 Rise up, rise up, Zion, put on your strength; adorn yourself gloriously, you holy city Jerusalem. For henceforth no uncircumcised or unclean one will rule in you.
+NOTE: Here Christ speaks against the Pharisees and seducers.
+52:2 Shake yourself out of the dust, stand up, you captive Jerusalem; loose yourself from the bonds of your neck, you captive daughter Zion.
+52:3 For thus says the LORD: You are sold for nothing; you shall also be redeemed without money.
+52:4 For thus says the Lord LORD: My people went down at first into Egypt, to be a guest there; and Assur has done it violence without cause.
+52:5 But how are they treating me now here? says the LORD. My people is led astray for nothing; its rulers make nothing but howling, says the LORD; and my name is continually blasphemed daily.
+NOTE: Their teaching is a howling, and they make the consciences heavy and howling with laws.
+52:6 Therefore my people shall know my name at that same time; for behold, I will speak myself.
+XREF: Gen. 46; 4. Reg. 18; Ezech. 36; Rom. 2.
+52:7 How lovely on the mountains are the feet of the messengers who proclaim peace, preach good, proclaim salvation, who say to Zion: Your God is King.
+52:8 Your watchmen call aloud with their voice and boast together; for one will see it with eyes when the LORD turns Zion back.
+52:9 Let the waste places at Jerusalem be joyful and boast together; for the LORD has comforted his people and redeemed Jerusalem.
+52:10 The LORD has revealed his holy arm before the eyes of all heathen, so that all the world's ends see the salvation of our God.
+XREF: Nahum. 1; Rom. 10; Psal. 98.
+52:11 Depart, depart, go out from there, and touch nothing unclean; go out from her, cleanse yourselves, you who bear the vessels of the LORD.
+52:12 For you shall not go out in haste nor walk in flight; for the LORD will go before you, and the God of Jsrael will gather you.
+NOTE: As they went out of Egypt with fear, etc.
+XREF: 2. Cor. 6; Exod. 12.
+52:13 Behold, my servant will deal wisely, and will be exalted and very highly lifted up,
+52:14 so that many will take offense at you, because his form is uglier than other people's, and his appearance than the children of men's.
+52:15 But so he will sprinkle many heathen that even kings will shut their mouths before him; for those to whom nothing of it was proclaimed will see it with delight, and those who have heard nothing of it will mark it.
+XREF: Jesa. 65; Rom. 15.

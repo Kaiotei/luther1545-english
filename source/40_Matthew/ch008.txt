@@ -1,0 +1,54 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 8
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 DA er aber vom Berge her ab gieng / folgete jm viel Volcks nach.
+8:2 Vnd sihe ein Aussetziger kam / vnd betet jn an / vnd sprach / HErr so du wilt / kanstu mich wol reinigen.
+NOTE: Der glaube weis nicht / vertrawet aber auff Gottes gnade.
+8:3 Vnd Jhesus strecket seine Hand aus / rüret jn an / vnd sprach / Jch wils thun / sey gereiniget / Vnd als bald ward er von seinem aussatz rein.
+8:4 Vnd Jhesus sprach zu jm / Sihe zu / sags niemand / Sondern gehe hin / vnd zeige dich dem Priester / Vnd opffere die gabe / die Moses befolhen hat / zu einem zeugnis vber sie.
+XREF: Marc. 1; Luc. 5; Leui. 14.
+8:5 DA aber Jhesus eingieng zu Capernaum / trat ein Heubtman zu jm / der bat jn /
+8:6 vnd sprach / HErr / mein Knecht ligt zu Hause / vnd ist Gichtbrüchig / vnd hat grosse qual.
+8:7 Jhesus sprach zu jm / Jch wil komen / vnd jn gesund machen.
+8:8 Der Heubtman antwortet / vnd sprach / HErr ich bin nicht werd / das du vnter mein Dach gehest / Sondern sprich nur ein Wort so wird mein Knecht gesund.
+8:9 Denn ich bin ein Mensch / da zu der Oberkeit vnterthan / vnd hab vnter mir Kriegsknechte / Noch wenn ich sage zu einem / Gehe hin / so gehet er. Vnd zum andern / Kom her / so kompt er / Vnd zu meinem Knecht / Thu das / so thut ers.
+NOTE: Das ist / sind meine wort so mechtig / Wie viel mechtiger sind denn deine wort?
+XREF: Luc. 7.
+8:10 DA das Jhesus höret / verwundert er sich / vnd sprach zu denen die jm nach folgeten / Warlich ich sage euch / solchen glauben hab ich in Jsrael nicht funden.
+8:11 Aber ich sage euch / viel werden komen vom Morgen vnd vom Abend / vnd mit Abraham vnd Jsaac vnd Jacob im Himelreich sitzen /
+NOTE: Das ist / Die Heiden werden angenommen / Darumb das sie gleuben werden / Die Jüden vnd Werckheiligen verworffen / Rom. 9
+8:12 Aber die Kinder des reichs werden ausgestossen in das finsternis hinaus / Da wird sein heulen vnd zeen klappen.
+8:13 Vnd Jhesus sprach zu dem Heubtman / Gehe hin / Dir geschehe wie du gegleubt hast. Vnd sein Knecht ward gesund zu der selbigen stunde.
+8:14 VND Jhesus kam in Peters haus / vnd sahe / Das seine Schwiger lag vnd hatte das Fieber /
+NOTE: Das ist / Den Ritten auff Deudsch / Fiber ist Latinisch.
+8:15 Da greiff er jre hand an / Vnd das Fieber verlies sie. Vnd sie stund auff / vnd dienete jnen.
+XREF: Marc. 1; Luc. 4.
+8:16 AM abend aber brachten sie viel Besessene zu jm / Vnd er treib die Geister aus mit worten / vnd machte allerley Krancken gesund /
+8:17 Auff das erfüllet würde / das gesagt ist durch den Propheten Jsaia / der da spricht / Er hat vnser Schwacheit auff sich genomen / vnd vnser Seuche hat er getragen.
+XREF: Marc. 1; Luc. 4; Jsa. 53.
+8:18 VND da Jhesus viel Volcks vmb sich sahe / hies er hinüber jenseid des Meers faren.
+8:19 Vnd es trat zu jm ein Schrifftgelerten / der sprach zu jm / Meister / ich wil dir folgen / wo du hin gehest.
+NOTE: Etliche wöllen Christo nicht folgen / sie seien denn gewis / wo hin. Darumb verwirffet Christus diesen als der nicht trawen / sondern zuuor der sach gewis sein wil.
+8:20 Jhesus sagt zu jm / Die Füchse haben Gruben / vnd die Vögel vnter dem Himel haben Nester / Aber des Menschen son hat nicht / da er sein heubt hin lege.
+XREF: Marc. 4.
+8:21 VND ein ander vnter seinen Jüngern sprach zu jm / HErr / Erleube mir / das ich hin gehe / vnd zuuor meinen Vater begrabe.
+8:22 Aber Jhesus sprach zu jm / Folge du mir / vnd las die Todten jre todten begraben.
+NOTE: Etliche wenden gute werck fur / das sie nicht folgen oder gleuben wöllen. Aber die deutet Christus todte vnd verlorne gute Werck.
+8:23 VND er trat in das Schiff / vnd seine Jünger folgeten jm /
+8:24 Vnd sihe / da erhub sich ein gros vngestüm im Meer / also / das auch das Schifflin mit Wellen bedeckt ward / Vnd er schlieff.
+8:25 Vnd die Jünger tratten zu jm / vnd weckten jn auff / vnd sprachen / HErr / hilff vns / wir verderben.
+8:26 Da sagt er zu jnen / Jr Kleingleubigen / Warumb seid jr so furchtsam? Vnd stund auff vnd bedrawete den Wind vnd das Meer / Da ward es gantz stille.
+8:27 Die Menschen aber verwunderten sich / vnd sprachen / Was ist das fur ein Man / das jm Wind vnd Meer gehorsam ist? Marc. 4; Luc. 8.
+8:28 VND er kam jenseid des Meers / in die gegend der Gergesener / Da lieffen jm entgegen zween Besessene / die kamen aus den Todtengrebern / vnd waren seer grimmig / also / das niemand dieselbigen strasse wandeln kund.
+8:29 Vnd sihe / sie schrien / vnd sprachen / Ah Jhesu du son Gottes / was haben wir mit dir zu thun? Bistu her komen / vns zu quelen / ehe denn es zeit ist?
+8:30 Es war aber ferne von jnen eine grosse herd sew an der weide.
+8:31 Da baten jn die Teufel / vnd sprachen / Wiltu vns austreiben / so erleube vns in die herd Sew zu faren.
+8:32 Vnd er sprach / faret hin. Da furen sie aus / vnd füren in die herd Sew / Vnd sihe / die gantze Herd sew störtzet sich mit einem sturm ins Meer / vnd ersoffen im wasser.
+8:33 Vnd die Hirten flohen / vnd giengen hin in die Stad / vnd sagten das alles / vnd wie es mit den Besessenen ergangen war.
+8:34 Vnd sihe / da gieng die gantze Stad er aus Jhesu entgegen. Vnd da sie jn sahen / baten sie jn / Das er von jrer Grentze weichen wolte.
+XREF: Marc. 2; Luc. 5.

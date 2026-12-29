@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Galatians (Galater) 4
+# German short name: Gal
+# Folder: 48_Galatians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 But I say: as long as the heir is a child, there is no difference between him and a servant, although he is a lord of all goods,
+4:2 But he is under the guardians and caretakers until the time appointed by the father.
+4:3 So also we, when we were children, were captive under the outward ordinances.
+4:4 But when the time was fulfilled, God sent his Son, born of a woman, and put under the Law,
+4:5 So that he might redeem those who were under the Law, that we might receive the childship.
+4:6 Because you are then children, God has sent the Spirit of his Son into your hearts, who cries, Abba, dear Father.
+4:7 So now there is here no servant any more, but purely children. But if they are children, then they are also heirs of God through Christum.
+XREF: Rom. 8.
+4:8 But at the time when you did not know God, you served those who by nature are not gods.
+4:9 But now that you have known God (yes, much more are known by God), how then do you turn around again to the weak and needy ordinances, which you want to serve anew?
+4:10 You keep days and months, and feasts and seasons of the year.
+4:11 I fear for you, that perhaps I have labored on you in vain.
+4:12 Be then as I, for I am as you. Dear brothers (I beg you), you have done me no harm.
+4:13 For you know that I have preached the Gospel to you in weakness according to the flesh, the first time,
+4:14 and my spiritual trials, which I suffer according to the flesh, you have not despised nor scorned, but you took me up as an angel of God, yes, as Christum Jhesum.
+4:15 How were you at that time so blessed? I am your witness that, if it had been possible, you would have torn out your eyes and given them to me.
+4:16 Have I then so become your enemy, because I hold the truth before you?
+4:17 They are not zealous for you finely, but they want to make you fall away from me, that you should be zealous for them.
+4:18 To be zealous is good, when it happens evermore for the good, and not alone when I am present with you.
+4:19 My dear children, whom I bear again with anxieties, until Christus gains a form in you.
+4:20 But I would that I were with you now, and could change my voice, for I am at a loss about you.
+4:21 Tell me, you who want to be under the Law, have you not heard the Law?
+4:22 For it is written that Abraham had two sons, one from the maidservant, the other from the free woman.
+4:23 But he who was from the maidservant is born according to the flesh, but he from the free woman is born through the promise.
+4:24 The words mean something. For these are the two testaments: one from the mountain Sina, which bears to servitude, which is Agar.
+4:25 For Agar is called in Arabia the mountain Sina, and reaches as far as Jerusalem, which is at this time, and is in servitude with its children.
+XREF: Gen. 16; Gen. 21.
+4:26 But the Jerusalem that is above, that is the free woman, who is the mother of us all.
+4:27 For it is written, Be joyful, you barren one, who does not bear, and break forth and cry, you who are not pregnant. For the lonely one has many more children than she who has the husband.
+4:28 But we, dear brothers, are, after Jsaac, children of the promise.
+4:29 But just as at that time he who was born according to the flesh persecuted him who was born according to the Spirit, so it goes now also.
+4:30 But what does the Scripture say? Thrust the maidservant out with her son. For the maidservant's son shall not inherit with the son of the free woman.
+4:31 So now, dear brothers, we are not the maidservant's children, but the free woman's.
+XREF: Jesa. 54; Rom. 9; Gen. 21.

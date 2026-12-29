@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 2
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 In the thirteenth year of NebucadNezar the king, on the twenty-second day of the first month, counsel was held in the house of NebucadNezar, the king of Assyria, that he would avenge himself.
+2:2 And he summoned all his counselors, princes, and captains,
+2:3 and took counsel secretly with them, and set before them how he thought to bring all these lands under his kingdom.
+2:4 When this pleased them all, king NebucadNezar summoned Holofernes his field-captain, and said,
+2:5 Go out against all kingdoms that lie toward evening, and especially against those who have despised my commandment.
+2:6 You shall spare no kingdom, and you shall make all fortified cities subject to me.
+2:7 Then Holofernes summoned the captains and the chiefs of the Assyrian war-people, and armed the people for the war, as the king had commanded him: a hundred and twenty thousand on foot, and twelve thousand archers on horseback.
+2:8 And he let all his war-people go on before him, with innumerable camels, a great store, and also with oxen and sheep without number, for his people.
+2:9 And he had grain brought from all Syria for his march.
+2:10 But gold and money he took with him beyond measure much, out of the king's chamber.
+2:11 And so he went on with the whole army, with wagons, riders, and archers, who covered the ground of the earth like locusts.
+2:12 When he had now gone over the border of the Assyrian land, he came to the great mountain Ange, on the left side of Cilicien, and took all their towns and fortified cities.
+2:13 And he destroyed Melothi, a famous city, and robbed all the people in Tharsis, and the children of Jsmael, who dwelt toward the wilderness and toward midday of the land of Chellon.
+2:14 He also went over the Phrat, and came into Mesopotamia, and destroyed all the high cities that he found, from the brook Mambre on, as far as the sea,
+2:15 and took in the borders there, from Cilicien on, as far as the borders of Joppe, which lie toward midday.
+2:16 And he also led away the children of Midian, and robbed all their goods, and struck all who withstood him with the sharpness of the sword.
+2:17 After that he traveled down into the land of Damasken, at the harvest, and burned all their grain, and had all the trees and vineyards hewn down.
+2:18 And the whole land feared before him.

@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 10
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 At that same time the LORD said to me: Hew yourself two stone tablets like the first, and come to me onto the mountain, and make yourself a wooden ark,
+NOTE: Two stone tablets.
+10:2 then I will write on the tablets the words that were on the first, which you broke, and you shall lay them in the ark.
+10:3 So I made an ark of fir-wood, and hewed two stone tablets like the first ones were, and went up onto the mountain, and had the two tablets in my hands.
+XREF: Exod. 34.; Exod. 32.; Deut. 9.
+10:4 Then he wrote on the tablets, as the first writing was, the ten words that the LORD spoke to you out of the fire on the mountain at the time of the assembly; and the LORD gave them to me.
+10:5 And I turned and went from the mountain, and laid the tablets in the ark that I had made, that they be there, as the LORD had commanded me.
+XREF: Exo. 34.
+10:6 And the children of Jsrael moved out from Beroth BneJakan to Moser (there Aaron died and is buried there, and his son Eleasar became priest in his place).
+10:7 From there they moved out to Gudegoda; from Gudegoda to Jathbath, a land where there are brooks.
+10:8 At that same time the LORD set apart the tribe of Leui to carry the ark of the covenant of the LORD, and to stand before the LORD, to serve him and to praise his name, until this day.
+10:9 Therefore the Levites shall have no part nor inheritance with their brothers; for the LORD is their inheritance, as the LORD your God has spoken to them.
+XREF: Nu. 20.; Nu. 33.; Num. 3.; Num. 4.; Num. 18.; Josu. 18.
+10:10 But I stood on the mountain as before, forty days and forty nights, and the LORD heard me that time also, and would not ruin you.
+10:11 But he said to me: Get up and go, that you move before the people, that they come in and take the land that I have sworn to their fathers to give them.
+XREF: Deut. 9.
+10:12 Now, Jsrael, what does the LORD your God require of you? But that you fear the LORD your God, that you walk in all his ways, and love him, and serve the LORD your God with your whole heart and with your whole soul,
+NOTE: Explanation of the first commandment.
+10:13 that you keep the commandments of the LORD and his rights that I command you today, so that it go well with you.
+10:14 See, heaven and the heaven of all heavens, and earth, and all that is in it, that is the LORD your God's.
+10:15 Yet he has had delight alone in your fathers, that he loved them, and has chosen their seed after them, you, above all peoples, as it stands today.
+10:16 So now circumcise the foreskin of your heart, and be no longer stiff-necked.
+10:17 For the LORD your God is a God of all gods and Lord over all lords, a great God, mighty and terrible, who regards no person and takes no gift,
+10:18 and does justice to the orphan and widow, and loves the strangers, that he give them food and clothing.
+10:19 Therefore you shall also love the strangers; for you also have been strangers in Egypt-land.
+XREF: Deut. 30.
+10:20 The LORD your God you shall fear, him you shall serve, to him you shall cling, and swear by his name.
+10:21 He is your glory and your God, who has done with you such great and terrible things as your eyes have seen.
+10:22 Your fathers went down into Egypten with seventy souls; but now the LORD your God has multiplied you like the stars in heaven.
+XREF: Gen. 46.

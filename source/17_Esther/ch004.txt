@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 4
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 DA Mardachai erfur alles was geschehen war / zureis er seine Kleider / vnd legt einen Sack an vnd asschen / vnd gieng hin aus mitten in die Stad / vnd schrey laut vnd kleglich /
+NOTE: Mardachai.
+4:2 vnd kam fur das thor des Königes / Denn es muste niemand zu des Königes thor eingehen / der einen sack anhette.
+4:3 Vnd in allen Lendern / an welchem ort des Königes wort vnd gebot gelanget / war ein gros klagen vnter den Jüden / vnd viel fasteten / weineten / trugen leide / vnd lagen in secken vnd in der asschen.
+4:4 Da kamen die Dirnen Esther vnd jre Kemerer / vnd sagtens jr an / Da erschrack die Königin seer. Vnd sie sandte kleider / das Mardachai anzöge / vnd den Sack von jm ableget / Er aber nam sie nicht.
+4:5 DA rieff Esther Hathach vnter des königes Kemerern / der fur jr stund / vnd befalh jm an Mardachai / das sie erfüre / was das were / vnd warumb er so thet?
+4:6 Da gieng Hathach hin aus zu Mardachai an die gassen in der Stad / die fur dem thor des Königes war.
+4:7 Vnd Mardachai saget jm alles was jm begegenet were / vnd die summa des silbers das Haman geredt hatte in des Königes kamer dar zu wegen vmb der Jüden willen / sie zu vertilgen.
+4:8 Vnd gab jm die abschrifft des Gebots / das zu Susan angeschlagen war sie zu vertilgen / das ers Esther zeiget vnd jr ansaget / Vnd geböte jr / das sie zum Könige hin ein gienge / vnd thet eine Bitte an jn / vnd thet eine Bitte an jn vmb jr volck.
+4:9 VND da Hathach hin ein kam / vnd saget Esther die wort Mardachai /
+4:10 sprach Esther zu Hathach / vnd gebot jm an Mardachai /
+4:11 Es wissen alle knechte des Königes / vnd das volck in den Landen des Königes / das wer zum Könige hin ein gehet inwendig in den hof / er sey Man oder Weib / der nicht geruffen ist / der sol stracks gebots sterben (Es sey denn / das der König den gülden Scepter gegen jm reiche / da mit er lebendig bleibe) Jch aber bin nu in dreissig tagen nicht geruffen zum Könige hin ein zu komen.
+4:12 VND da die wort Esther wurden Mardachai angesagt /
+4:13 hies Mardachai Esther wider sagen / Gedencke nicht das du dein Leben errettest / weil du im hause des Königes bist fur allen Jüden.
+4:14 Denn wo du wirst zu dieser zeit schweigen / So wird eine hülffe vnd errettung aus einem andern ort den Jüden entstehen / vnd du vnd deines Vaters haus werdet vmbkomen. Vnd wer weis ob du vmb dieser zeit willen zum Königreich komen bist?
+4:15 Esther hies Mardachai antworten /
+4:16 So gehe hin vnd versamle alle Jüden / die zu Susan fur handen sind / vnd fastet fur mich / das jr nicht esset vnd trincket in dreien tagen weder tag noch nacht / Jch vnd meine Dirnen wöllen auch also fasten. Vnd also wil ich zum Könige hin ein gehen wider das gebot / Kom ich vmb / so kom ich vmb.
+4:17 Mardachai gieng hin vnd thet alles was jm Esther geboten hatte.

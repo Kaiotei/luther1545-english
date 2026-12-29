@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 47
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+47:1 Ein Psalm / vor zu singen / der Kinder Korah.
+47:2 FRolocket mit Henden alle Völcker / Vnd jauchzet Gott mit frölichem schall.
+47:3 DEnn der HERR der Allerhöhest ist erschrecklich / Ein grosser König auff dem gantzen Erdboden.
+47:4 Er wird die Völcker vnter vns zwingen / Vnd die Leute vnter vnsere füsse.
+47:5 Er erwelet vns zum Erbteil / Die herrligkeit Jacob / den er liebet / Sela.
+47:6 GOtt feret auff mit jauchzen / Vnd der HERR mit heller Posaunnen.
+47:7 Lobsinget / lobsinget Gott / Lobsinget / lobsinget vnserm Könige.
+47:8 DEnn Gott ist König auff dem gantzen Erdboden / Lobsinget jm klüglich.
+NOTE: Das man im predigen das wort mit vleis handele vnd drauff bleibe / nicht einhin schreie vnd plaudere / wie die wilden / wüsten Schreier vnd Speier / vnd frechen Prediger / die da reden was sie dünckt.
+47:9 Gott ist König vber die Heiden / Gott sitzt auff seinem heiligen Stuel.
+47:10 DJe Fürsten vnter den Völckern sind versamlet zu eim Volck dem Gott Abraham / Denn Gott ist seer erhöhet bey den Schilden auff Erden.
+NOTE: Es müssen Fürsten auch Christen sein / so hie genant werden Schilde auff erden.

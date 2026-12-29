@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 11
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And when the year came round, at the time when the kings are accustomed to go out, Dauid sent Joab and his servants with him, and the whole of Jsrael, to destroy the children of Ammon, and they besieged Rabba. But Dauid stayed at Jerusalem.
+XREF: 1. Par. 20.
+11:2 And it happened that Dauid got up from his bed toward evening and walked on the roof of the king's house, and saw from the roof a woman washing herself, and the woman was of very beautiful form.
+NOTE: Dauid's fall, etc.
+11:3 And Dauid sent and had inquiry made after the woman, and had it said: Is this not BathSeba the daughter of Eliam, the wife of Vria the Hittite?
+11:4 And Dauid sent messengers and had her fetched. And when she came in to him, he slept with her. But she purified herself from her uncleanness and went back to her house.
+11:5 And the woman became pregnant, and sent and had Dauid told, and said: I have become pregnant.
+11:6 But Dauid sent to Joab: Send Vria the Hittite to me. And Joab sent Vria to Dauid.
+11:7 And when Vria came to him, Dauid asked whether things stood well with Joab, and with the people, and with the battle.
+11:8 And Dauid said to Vria: Go down into your house and wash your feet. And when Vria went out of the king's house, the king's gift followed after him.
+11:9 But Vria lay down to sleep before the door of the king's house, where all the servants of his lord lay, and did not go down into his house.
+11:10 But when it was told to Dauid: Vria has not gone down into his house, Dauid said to him: Have you not come from a journey? Why have you not gone down into your house?
+11:11 But Vria said to Dauid: The ark and Jsrael and Juda stay in tents, and Joab my lord and my lord's servants lie in the field, and I should go into my house to eat and drink and lie with my wife? As truly as you live and your soul lives, I will not do such a thing.
+11:12 Dauid said to Vria: Then stay here today also; tomorrow I will let you go. So Vria stayed at Jerusalem that day and the next as well.
+11:13 And Dauid invited him, so that he ate and drank before him, and made him drunk. And in the evening he went out to lie down to sleep on his bed with his lord's servants, and did not go down into his house.
+11:14 In the morning Dauid wrote a letter to Joab and sent it by Vria.
+NOTE: Vria's letter.
+11:15 And he wrote thus in the letter: Set Vria at the battle where it is hardest, and turn away behind him, so that he is struck down and dies.
+11:16 Now when Joab lay around the city, he set Vria at the place where he knew that there were valiant men.
+11:17 And when the men of the city fell out and fought against Joab, some of the people of Dauid's servants fell, and Vria the Hittite died also.
+11:18 Then Joab sent and had Dauid told the whole course of the battle,
+11:19 and commanded the messenger and said: When you have finished telling the king the whole course of the battle,
+11:20 and see that the king becomes angry and says to you: Why did you go so near to the city with the battle? Do you not know how one is accustomed to shoot from the wall?
+11:21 Who struck AbiMelech the son of JerubBeseth? Did not a woman throw a piece of a millstone on him from the wall, so that he died at Thebez? Why did you go so near to the wall? Then you shall say: Your servant Vria the Hittite is dead also.
+XREF: Jud. 9.
+11:22 The messenger went and came and told Dauid all for which Joab had sent him.
+11:23 And the messenger said to Dauid: The men got the upper hand against us and fell out at us onto the field; but we were on them as far as the door of the gate.
+11:24 And the archers shot from the wall at your servants and killed some of the king's servants; in addition your servant Vria the Hittite is dead also.
+11:25 Dauid said to the messenger: So you shall say to Joab: Do not let this displease you, for the sword devours now this one, now that one. Keep on with the battle against the city, that you may break it down; and be comforted.
+11:26 And when Vria's wife heard that her husband Vria was dead, she mourned for her householder.
+11:27 But when she had finished mourning, Dauid sent and had her fetched into his house, and she became his wife and bore him a son. But the deed that Dauid did displeased the LORD.
+NOTE: Dauid takes Bathseba as wife.

@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 36
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 VND die öbersten Veter der geschlechte der kinder Gilead / des sons Machir / der Manasse son war / von dem geschlecht der kinder Joseph / tratten erzu vnd redten fur Mose / vnd fur den Fürsten / den öbersten Vetern der kinder Jsrael /
+NOTE: Zelaphehad Töchter.
+36:2 vnd sprachen. Lieber Herr der HERR hat geboten / das man das Land zum Erbteil geben solt durchs Los den kindern Jsrael / Vnd du mein Herr hast geboten durch den HERRN / das man das Erbteil Zelaphehad vnsers Bruders / seinen Töchtern geben sol.
+36:3 Wenn sie jemand aus den stemmen Jsrael zu weiber nimpt / so wird vnsers Vaters erbteil weniger werden / Vnd so viel sie haben / wird zu dem Erbteil komen des Stams da hin sie komen / Also wird das Los vnsers erbteils geringert.
+36:4 Wenn denn nu das Halliar der kinder Jsrael kömpt / so wird jr erbteil zu dem erbteil des Stams komen / da sie sind / Also wird vnsers Vaters erbteil geringert / so viel sie haben.
+XREF: Josu. 14.; Num. 27.; Josu. 17.
+36:5 MOse gebot den kindern Jsrael nach dem befelh des HERRN / vnd sprach / Der stam der kinder Joseph hat recht geredt.
+NOTE: Non commiscendae tribus.
+36:6 Das ists / das der HERR gebeut den töchtern Zelaphehad / vnd spricht / Las sie freien / wie es jnen gefelt / Allein das sie freien vnter dem Geschlecht des stams jrs Vaters /
+36:7 Auff das nicht die Erbteil der kinder Jsrael fallen von einem Stam zum andern / Denn ein jglicher vnter den kindern Jsrael sol anhangen an dem Erbe des stams seines vaters.
+36:8 Vnd alle Töchter die erbteil besitzen vnter den stemmen der kinder Jsrael / sollen freien einen von dem geschlecht des Stams jrs vaters / Auff das ein jglicher vnter den kindern Jsrael seines Vaters erbe behalte /
+36:9 vnd nicht ein erbteil von einem stam falle auff den andern / sondern ein jglicher hange an seinem erbe vnter den stemmen der kinder Jsrael.
+36:10 WJe der HERR Mose geboten hatte / so theten die töchter Zelaphehad /
+36:11 Mahela / Thirza / Hagla / Milca vnd Noa / vnd freieten den kindern jrer vettern /
+36:12 des geschlechts der kinder Manasse des sons Joseph / Also bleib jr erbteil an dem stam des geschlechts jres Vaters.
+36:13 Das sind die Gebot vnd Rechte die der HERR gebot durch Mose den kindern Jsrael / auff dem gefilde der Moabiter / am Jordan gegen Jeriho. - Ende des Vierden Buchs Mose.

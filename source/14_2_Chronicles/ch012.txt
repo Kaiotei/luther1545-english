@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 12
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 DA aber das Königreich Rehabeam bestetiget vnd bekrefftiget ward / verlies er das Gesetz des HERRN vnd gantzes Jsrael mit jm.
+12:2 Aber im fünfften jar des königes Rehabeam zoch er auff Sisak der könig in Egypten wider Jerusalem (Denn sie hatten sich versündigt am HERRN)
+12:3 mit tausent vnd zwey hundert Wagen / vnd mit sechzig tausent Reutern / vnd das Volck war nicht zu zelen das mit jm kam aus Egypten / Libia / Suchim vnd Moren.
+12:4 Vnd er gewan die festen Stedte die in Juda waren / vnd kam bis gen Jerusalem.
+12:5 DA kam Semaja der Prophet zu Rehabeam vnd zu den öbersten Juda / die sich gen Jerusalem versamlet hatten fur Sisak / vnd sprach zu jnen / so spricht der HERR / Jr habt mich verlassen / Darumb habe ich euch auch verlassen in Sisaks hand.
+NOTE: Semaja.
+12:6 Da demütigeten sich die öbersten in Jsrael mit dem Könige / vnd sprachen / Der HERR ist gerecht.
+12:7 Als aber der HERR sahe / das sie sich demütigeten / kam das wort des HERRN zu Semaja / vnd sprach / Sie haben sich gedemütiget / drumb wil ich sie nicht verderben / Sondern ich wil jnen ein wenig errettung geben / das mein grim nicht trieffe auff Jerusalem durch Sisak.
+12:8 Doch sollen sie jm vnterthan sein / Das sie innen werden was es sey / mir dienen / vnd den Königreichen in Landen dienen.
+12:9 ALso zoch Sisak der könig in Egypten er auff gen Jerusalem / vnd nam die Schetze im Hause des HERRN / vnd die schetze im hause des Königs / vnd nams alles weg / Vnd nam auch die gülden Schilde / die Salomo machen lies.
+12:10 An welcher stat lies der könig Rehabeam eherne Schilde machen / vnd befalh sie den obersten der Drabanten die an der thür des Königs haus hutten.
+12:11 Vnd so offt der König in des HERRN Haus gieng / kamen die Drabanten vnd trugen sie / vnd brachten sie wider in der Drabanten kamer.
+12:12 Vnd weil er sich demütiget / wand sich des HERRN zorn von jm / das nicht alles verterbet ward / Denn es war in Juda noch was gutes.
+XREF: 3. Reg. 14.
+12:13 ALso ward Rehabeam der König bekrefftiget in Jerusalem / vnd regierte / Ein vnd vierzig jar alt war Rehabeam da er König ward / vnd regierte siebenzehen jar zu Jerusalem / in der Stad die der HERR erwelet hatte aus allen stemmen Jsrael / das er seinen Namen da hin stellet / Seine mutter hies Naema ein Ammonitin.
+NOTE: Rehabeam 17. jar König in Juda.
+12:14 Vnd er handelt vbel / vnd schickt sein hertz nicht das er den HERRN suchet.
+12:15 DJE Geschicht aber Rehabeam / beide die ersten / vnd die letzten / sind geschrieben in den geschichten Semaja des Propheten / vnd Jddo des Schawers / vnd auffgezeichnet / dazu die kriege Rehabeam vnd Jerobeam jr leben lang.
+12:16 Vnd Rehabeam entschlieff mit seinen Vetern / vnd ward begraben in der stad Dauid / Vnd sein son Abia ward König an seine stat.

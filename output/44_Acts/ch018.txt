@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 18
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 After that Paulus departed from Athens, and came to Corinth,
+NOTE: Corinthus.
+18:2 and found a Jew named Aquila, born of Pontus, who had newly come out of the Welsch land, together with his wife Priscilla, because the emperor Claudius had commanded all the Jews to depart from Rome.
+NOTE: Claudius.
+NOTE: Aquila, Priscilla.
+18:3 To those same ones he went in, and because he was of the same handwork, he stayed with them, and worked. But they were of the handwork of carpet-makers.
+18:4 And he taught in the school on all Sabbaths, and persuaded both Jews and Greeks.
+18:5 But when Silas and Timotheus came from Macedonia, the Spirit pressed Paulus to witness to the Jews that Jhesus is the Christ.
+18:6 But when they resisted and blasphemed, he shook out his clothes, and said to them, Your blood be on your head. From now on I go clean to the Gentiles.
+18:7 And he made himself off from there, and came into a house of one named Just, who was God-fearing, and that same one's house was nearest to the school.
+18:8 But Crispus, the chief of the school, believed in the Lord, with his whole house. And many Corinthians who listened became believing, and let themselves be baptized.
+NOTE: These also come without Law and works.
+18:9 But the Lord said through a vision in the night to Paulus, Do not fear, but speak, and do not be silent.
+18:10 For I am with you, and no one shall undertake to harm you, for I have a great people in this city.
+18:11 But he sat there a year and six months, and taught them the word of God.
+18:12 But when Gallio was land-governor in Achaia, the Jews rose up of one mind against Paulus, and led him before the judgment-seat,
+NOTE: Gallio.
+18:13 and said, This one persuades the people to serve God contrary to the Law.
+18:14 But when Paulus wanted to open his mouth, Gallio said to the Jews, If it were an outrage or knavery, dear Jews, I would rightly hear you.
+18:15 But because it is a question of the teaching, and of the words, and of the Law among you, see to it yourselves. I do not think to be a judge over that.
+18:16 And he drove them from the judgment-seat.
+18:17 Then all the Greeks seized Sosthenes, the chief of the school, and struck him before the judgment-seat. And Gallio took nothing of it on himself.
+NOTE: Sosthenes.
+18:18 But Paulus stayed yet long there. After that he made his farewell with the brothers, and wanted to sail into Syria, and with him Priscilla and Aquila. And he sheared his head at Cenchrea, for he had a vow.
+18:19 And he came down to Ephesus, and left them there. But he went into the school, and spoke with the Jews.
+18:20 But they asked him that he stay a longer time with them. And he did not consent,
+18:21 but made his farewell with them, and said, I must by all means keep the coming feast at Jerusalem. If God will, I will come to you. And he went away from Ephesus,
+18:22 and came to Cesarea, and went up, and greeted the congregation. And he went down to Antioch,
+18:23 and stayed some time. And he traveled out, and walked through one after another the Galatian land and Phrygia, and strengthened all the disciples.
+XREF: Num. 6.
+18:24 But there came to Ephesus a Jew named Apollos, born of Alexandria, an eloquent man, and mighty in the Scripture.
+18:25 This one was instructed in the way of the Lord, and spoke with a burning spirit, and taught diligently of the Lord, and knew alone of the baptism of Johannes.
+18:26 This one began to preach freely in the school. But when Aquila and Priscilla heard him, they took him to themselves, and laid out the way of God to him yet more diligently.
+18:27 But when he wanted to travel into Achaia, the brothers wrote, and admonished the disciples that they receive him. And when he had come there, he helped many who had become believing through grace.
+NOTE: That one should not believe the creepers-in without letters.
+18:28 For he overcame the Jews steadily, and proved publicly through the Scripture that Jhesus is the Christ.

@@ -1,0 +1,14 @@
+TOBIT 6-14 AND SIRACH 1
+2026-12-02. Checker passed: py check.py --book Tobit --range 6-14 and --book Sirach --range 1-1. No warn lines. Tobit is finished.
+
+RENDERINGS
+allein = alone: Tobit 6:18, 8:18, 13:3; Sirach 1:16 three times.
+Gnade = grace: Tobit 8:18, 12:7; Sirach 1:10.
+HERR = the LORD. Herr in Tobit 6:3 = lord.
+Anfechtung in Tobit 12:13 = spiritual trial. Auserweleten = elect.
+Gottesdienst in Sirach 1:17 = service of God. Heuam, Asaria, Tobie, Raguelis, Haleluia kept.
+No Kirche, so no church. Ende des Buchs Tobie translated.
+
+FOR REVIEW
+Tobit 11:8 keeps the printed question mark after "opened."
+Sirach 1:16 keeps three "alone," as the German repeats allein.

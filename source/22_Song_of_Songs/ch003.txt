@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 3
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 JCH sucht des nachts in meinem Bette / den meine Seele liebet / Jch sucht / Aber ich fand jn nicht.
+3:2 Jch wil auffstehen / vnd in der Stad vmbgehen auff den gassen vnd strassen / vnd suchen / den meine Seele liebet / Jch sucht / Aber ich fand jn nicht.
+3:3 Es funden mich die Wechter die in der Stad vmbgehen / Habt jr nicht gesehen den meine Seele liebet?
+3:4 Da ich ein wenig fur vber kam / da fand ich den meine Seele liebet / Jch halt jn / vnd wil jn nicht lassen / Bis ich jn bringe in meiner Mutter haus / in meiner Mutter kamer.
+3:5 JCH beschwere euch / jr töchter zu Jerusalem / bey den Rehen oder Hinden auff dem felde / Das jr meine Freundin nicht auffweckt / noch reget / Bis das jr selbs gefellet.
+3:6 WER ist die / die er auff gehet aus der Wüsten / wie ein gerader Rauch / wie ein Gereuch von myrrhen / weyrauch vnd allerley puluer eins Apotekers?
+3:7 SJhe / vmb das bette Salomo her / stehen sechzig starcken aus den starcken in Jsrael.
+3:8 Sie halten alle Schwerter / vnd sind geschickt zu streitten. Ein jglicher hat sein Schwert an seiner hüfften / vmb der furcht willen in der nacht.
+3:9 DEr könig Salomo lies jm eine Senffte machen von holtz aus Libanon /
+3:10 Der selben Seulen waren silbern / die Decke gülden / der Sitz purpern / der Boden mitten inne war lieblich gepflastert / vmb der Töchter willen zu Jerusalem.
+3:11 GEhet er aus vnd schawet an / jr töchter Zion / den könig Salomo / in der Krone / da mit jn seine Mutter gekrönet hat / am tage seiner Hochzeit / vnd am tage der freuden seines hertzens.

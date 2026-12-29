@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — 1 Corinthians (1 Korinther) 6
+# German short name: 1Kor
+# Folder: 46_1_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 WJe thar jemand vnter euch / so er einen Handel hat mit einem andern / haddern fur den Vnrechten / vnd nicht fur den Heiligen?
+6:2 Wisset jr nicht / das die Heiligen die welt richten werden? So denn nu die Welt sol von euch gerichtet werden / Seid jr denn nicht gut gnug / geringer sachen zu richten?
+6:3 Wisset jr nicht / das wir vber die Engel richten werden? Wie viel mehr vber die zeitliche Güter.
+6:4 Jr aber / wenn jr vber zeitlichen gütern sachen habt / So nemet jr die / so bey der Gemeine veracht sind / vnd setzet sie zu Richter.
+NOTE: Das sind die Heiden / die man nicht lesst mit den Christen zu Christlichen sachen / als Sacrament etc.
+6:5 EVch zur schande mus ich das sagen. Jst so gar kein Weiser vnter euch? oder doch nicht einer / der da künde richten zwischen Bruder vnd bruder?
+6:6 Sondern ein Bruder mit dem andern haddert / Da zu fur den vngleubigen.
+6:7 Es ist schon ein Feil vnter euch / das jr mit einander rechtet. Warumb lasset jr euch nicht viel lieber vnrecht thun? Warumb lasset jr euch nicht viel lieber verforteilen?
+6:8 Sondern jr thut vnrecht / vnd verforteilet / vnd solches an den Brüdern.
+6:9 WJsset jr nicht / Das die vngerechten werden das reich Gottes nicht ererben? Lasset euch nicht verfüren / Weder die Hurer / noch die Abgöttischen / noch die Ehebrecher / noch die Weichlingen / noch die Knabenschender /
+6:10 noch die Diebe / noch die Geitzigen / noch die Trunckenbold / noch die Lesterer / noch die Reuber / werden das reich Gottes ererben.
+6:11 Vnd solche sind ewr etlich gewesen / Aber jr seid abgewaschen / jr seid geheiliget / jr seid gerecht worden / durch den namen des HErrn Jhesu / vnd durch den geist vnsers Gottes.
+6:12 JCH hab es alles macht / Es fromet aber nicht alles. Jch hab es alles macht / Es sol mich aber nichts gefangen nemen.
+6:13 Die Speise dem bauche / vnd der Bauch der speise / Aber Gott wird diesen vnd jene hinrichten. Der Leib aber nicht der Hurerey / sondern dem HErrn / vnd der HErr dem leibe.
+6:14 Gott aber hat den HErrn aufferwecket / vnd wird vns auch auff erwecken / durch seine krafft.
+6:15 Wisset jr nicht / das ewre leibe Christi glieder sind? Solt ich nu die glieder Christi nemen / vnd Hurenglieder draus machen? Das sey ferne.
+6:16 Oder wisset jr nicht / das / wer an der Huren hanget / der ist ein Leib mit jr? Denn sie werden (spricht er) zwey in einem Fleische sein.
+6:17 Wer aber dem HErrn anhanget / der ist ein Geist mit jm.
+NOTE: Wie jene ein Fleisch sind.
+XREF: Gen. 2.
+6:18 FLiehet die Hurerey. Alle sünde die der Mensch thut / sind ausser seinem Leibe / Wer aber huret / der sündiget an seinem eigen Leibe.
+6:19 Oder wisset jr nicht das ewer leib ein Tempel des heiligen Geistes ist / der in euch ist / welchen jr habt von Gott / vnd seid nicht ewer selbs?
+6:20 Denn jr seid thewer erkaufft. Darumb so preiset Gott an ewrem Leibe / vnd in ewrem geist / welche sind Gottes.
+XREF: 2. Cor. 6.

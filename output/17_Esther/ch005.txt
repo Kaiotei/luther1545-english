@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 5
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 And on the third day Esther dressed herself royally and stepped into the inner court at the king's house, opposite the king's house. And the king sat on his royal seat in the royal house, opposite the door of the house.
+5:2 And when the king saw Esther the queen standing in the court, she found grace in his eyes. And the king held out the golden scepter in his hand toward Esther. Then Esther stepped near and touched the tip of the scepter.
+5:3 Then the king said to her: What is it with you, Queen Esther? And what do you request? Even half of the kingdom shall be given to you.
+5:4 Esther said: If it pleases the king, let the king and Haman come today to the meal that I have prepared.
+5:5 The king said: Hurry, that Haman may do what Esther has said. Now when the king and Haman came to the meal that Esther had prepared,
+5:6 the king said to Esther, when he had drunk wine: What do you ask, Esther? It shall be given to you. And what do you request? Even half of the kingdom, it shall be done.
+5:7 Then Esther answered and said: My request and desire is:
+5:8 If I have found grace before the king, and if it pleases the king to give me my request and to do my desire, let the king and Haman come to the meal that I will prepare for them; then tomorrow I will do what the king has said.
+5:9 Then Haman went out that day joyful and in good spirits. And when he saw Mardachai in the king's gate, that he did not stand up nor stir before him, he became full of wrath against Mardachai.
+5:10 But he restrained himself. And when he came home, he sent and had his friends fetched, and his wife Seres,
+5:11 and recounted to them the glory of his riches and the multitude of his children, and everything, how the king had made him so great, and that he was exalted above the princes and servants of the king.
+5:12 Haman also said: And Queen Esther has let no one come with the king to the meal that she has prepared except me; and tomorrow I am also invited to her with the king.
+5:13 But in all this I have no satisfaction so long as I see the Jew Mardachai sitting at the king's gate.
+5:14 Then his wife Seres and all his friends said to him: Let one make a tree fifty ells high, and tell the king tomorrow that one should hang Mardachai on it; then you will go joyfully with the king to the meal. That pleased Haman well, and he had a tree prepared.

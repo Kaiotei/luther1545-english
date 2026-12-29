@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Wisdom (Weisheit) 1
+# German short name: Weish
+# Folder: 68_Wisdom
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Love righteousness, you regents on earth. Think that the LORD can help, and fear him in earnest.
+1:2 For he lets himself be found by those who do not tempt him, and appears to those who do not mistrust him.
+1:3 But godless conceit is far from God, and when the punishment comes, it proves what fools those have been.
+1:4 For wisdom does not come into a wicked soul, and does not dwell in a body that is subject to sins.
+1:5 For the Holy Spirit, who teaches rightly, flees the idolatrous, and withdraws from the godless, who are punished with the sins that are laid upon them.
+1:6 For wisdom is so pious that she does not let the blasphemer go unpunished; for God is witness over all thoughts, and knows all hearts surely, and hears all words.
+1:7 For the circle of the world is full of the Spirit of the LORD, and he who knows the speech is everywhere.
+1:8 Therefore he cannot remain hidden who speaks the wrong, and the right that shall punish him will not fail him.
+1:9 For the plots of the godless must come before judgment, and his speeches must come before the LORD, so that his vice be punished.
+1:10 For the ear of the Zealous One hears everything, and the mocking of the blasphemers will not remain hidden.
+NOTE: That is, God's ear.
+1:11 So now guard yourselves from the harmful blaspheming, and hold the tongues back from cursing. For that you speak secretly with one another into the ears will not go so empty; for the mouth that lies kills the soul.
+1:12 Do not strive so after death with your error, and do not wrestle so after destruction through the work of your hands.
+1:13 For God has not made death, and has no pleasure in the destruction of the living.
+1:14 But he has created everything that it should be in being, and what is created in the world, that is good, and there is nothing harmful in it. Besides, the kingdom of hell is not on earth
+1:15 (for righteousness is immortal).
+1:16 But the godless wrestle after it, both with words and with works; for they hold him for a friend, and go off, and bind themselves with him; for they are also worthy that they are of his portion.
+NOTE: Death.

@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 8
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 BEnJamin aber zeuget Bela seinen ersten Son / Asbal den andern / Ahrah den dritten /
+NOTE: Kinder BenJamin.
+8:2 Noha den vierden / Rapha den fünfften.
+8:3 Vnd Bela hatte kinder / Addar / Gera / Abihud /
+8:4 Abisua / Naeman / Ahoah /
+8:5 Gera / Sphuphan vnd Huram.
+XREF: Gen. 46.
+8:6 DJs sind die kinder Ehud / die da Heubter waren der Veter vnter den bürgern zu Geba. Vnd zogen weg gen Mahanath /
+8:7 nemlich / Naeman / Ahia vnd Gera / derselb fürt sie weg / vnd er zeuget Vsa vnd Ahihud.
+8:8 Vnd Seharaim zeuget im lande Moab (da er jene von sich gelassen hatte) von Husim vnd Baera seinen weibern.
+8:9 Vnd er zeuget von Hodes seinem weibe / Jobab / Zibja / Mesa / Malcham /
+8:10 Jeuz / Sachja / vnd Mirma. Das sind seine kinder / Heubter der Veter.
+8:11 Von Husim aber zeuget er Abitob vnd Elpaal.
+8:12 Die kinder aber Elpaal waren / Eber / Miseam vnd Samed. Derselb bawet Ono / vnd Lod vnd jre töchter.
+8:13 Vnd Bria vnd Sama waren Heubter der Veter / vnter den bürgern zu Aialon / Sie veriagten die zu Gath.
+8:14 Sein bruder aber / Sasak / Jeremoth /
+8:15 Sebadia / Arad / Ader /
+8:16 Michael / Jespa / vnd Joha / Das sind kinder Bria.
+8:17 Sebadja / Mesullam / Hiski / Heber /
+8:18 Jesinerai / Jeslia / Jobab / Das sind kinder Elpaal.
+8:19 Jakim / Sichri / Sabdi /
+8:20 Elioenai / Zilthai / Eliel /
+8:21 Adaia / Braia vnd Simrath / Das sind die kinder Simei.
+8:22 Jespan / Eber / Eliel /
+8:23 Abdon / Sichri / Hanan /
+8:24 Hananja / Elam / Anthothja /
+8:25 Jephdeja vnd Pnuel / Das sind die kinder Sasak.
+8:26 Samserai / Seharja / Athalja /
+8:27 Jaeresja / Elia vnd Sichri / Das sind kinder Jeroham /
+8:28 Das sind die Heubter der Veter jrer geschlechten / die woneten zu Jerusalem.
+8:29 ABer zu Gibeon woneten / der vater Gibeon / vnd sein Weib hies Maecha /
+8:30 vnd sein erster son war Abdon / Zur / Kis / Baal / Nadab /
+8:31 Gedor / Ahio vnd Secher.
+8:32 Mikloth aber zeuget Simea / vnd sie woneten gegen jren Brüdern zu Jerusalem mit jnen.
+XREF: Jnf. 9.; 1. Reg. 14.
+8:33 NEr zeuget Kis / Kis zeuget Saul. Saul zeuget Jonathan / Melchisua / Abinadab vnd Esbaal.
+NOTE: Saul. Jonathan.
+8:34 Der son aber Jonathan war Meribaal. Meribaal zeuget Micha.
+8:35 Die kinder Micha waren Pithon / Melech / Thaerea vnd Ahas.
+8:36 Ahas aber zeuget Joadda. Joadda zeuget Alemeth / Asmaueth vnd Simri. Simri zeuget Moza.
+8:37 Moza zeuget Binea / des son war Rapha / des son war Eleasa / des son war Azel.
+8:38 Azel aber hatte sechs Söne die hiessen / Esrikam / Bochru / Jesmael / Searja / Abadja / Hanan / die waren alle söne Azel.
+8:39 Die kinder Esek seines bruders waren / Vlam sein erster son / Jeus der ander / Elipelet der dritte.
+8:40 Die kinder aber Vlam waren gewaltige Leute / vnd geschickt mit Bogen / vnd hatten viel Söne vnd sons söne / hundert vnd funffzig / Die sind alle von den kindern BenJamin.

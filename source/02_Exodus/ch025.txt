@@ -1,0 +1,59 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 25
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 VND der HERR redet mit Mose / vnd sprach /
+25:2 Sage den Kindern Jsrael / das sie mir ein Hebopffer geben / Vnd nemet die selben von jederman / der es williglich gibt.
+25:3 Das ist aber das Hebopffer / das jr von jnen nemen solt / Gold / silber / ertz /
+25:4 gele seiden / scharlacken / rosinrot / weisse seiden / zigenhar /
+25:5 rötlicht widerfel / dachsfel / foernholtz /
+25:6 öle zur lampen / specerey zur Salben vnd gutem Reuchwerg /
+25:7 Onychstein vnd eingefaste steine zum Leibrock / vnd zum Schiltin.
+25:8 VND sie sollen mir ein Heiligthum machen / Das ich vnter jnen wone.
+25:9 Wie ich dir ein Furbilde der Wonunge / vnd alles seines Geretes zeigen werde / so solt jrs machen.
+NOTE: Dis ist der Heubtsprüch einer / darin Mose zeuget / das sein Regiment solle auffhören / vnd nicht das rechte endlich wesen / sondern ein Fürbilde vnd Furspiel sein des Reichs Christi. Vnd on allen zweiuel hat hie von Christus mit den zween Jüngern zu Emaus geredt / Luc. xxiiij.
+25:10 MAchet eine Lade von foern holtz / Drithalb ellen sol die lenge sein / anderthalb ellen die breite / vnd anderhalb ellen die höhe.
+NOTE: Lade.
+25:11 Vnd solt sie mit feinem gold vberziehen / inwendig vnd auswendig / Vnd mache einen gülden Krantz oben vmbher.
+25:12 Vnd geus vier gülden Rincken / vnd mache sie an jre vier Ecken / also / das zween rincken seien auff einer seiten / vnd zween auff der ander seiten.
+25:13 Vnd mache Stangen von foern holtz / vnd vberzeuch sie mit golde /
+25:14 vnd steck sie in die rincken an der Laden seiten / das man sie da bey trage /
+25:15 Vnd sollen in den rincken bleiben / vnd nicht heraus gethan werden.
+25:16 Vnd solt in die Lade das Zeugnis legen / das ich dir geben werde.
+XREF: Exod. 37.; Exod. 40.
+25:17 DV solt auch einen Gnadenstuel machen von feinem golde / Drithalb ellen sol seine lenge sein / vnd anderthalb ellen seine breite.
+NOTE: Gnadenstuel.
+25:18 Vnd solt zween Cherubim machen von tichtem golde / zu beiden enden des Gnadenstuels /
+25:19 das ein Cherub sey an diesem ende / der ander an dem andern ende / Vnd also zween Cherubim seien an des Gnadenstuels enden.
+25:20 Vnd die Cherubim sollen jre Flügel ausbreiten oben vber her / das sie mit jren flügeln den Gnadenstuel bedecken / vnd eins jglichen Andlitz gegen dem andern stehe / Vnd jre Andlitz sollen auff den Gnadenstuel sehen.
+25:21 Vnd solt den Gnadenstuel oben auff die Lade thun / Vnd in die Lade das Zeugnis legen / das ich dir geben werde.
+25:22 Von dem Ort wil ich dir zeugen vnd mit dir reden / nemlich / von dem Gnadenstuel zwisschen den zween Cherubim / der auff der Laden des Zeugnis ist / alles was ich dir gebieten wil an die kinder Jsrael.
+NOTE: Das ist / Da bey als bey eim gewissen Zeichen vnd Zeugnis / wil ich dich wissen lassen das ich da bin gegenwertig / das ich daselbs reden werde etc.
+XREF: Exod. 29.
+25:23 DV solt auch einen Tisch machen von foern holtz / Zwo ellen sol seine lenge sein / vnd ein elle seine breite / vnd anderthalb ellen seine höhe.
+25:24 Vnd solt jn vberziehen mit feinem golde / Vnd einen gülden Krantz vmb her machen /
+25:25 vnd eine Leisten vmb her / einer handbreit hoch / vnd einen gülden Krantz vmb die leisten her.
+25:26 Vnd solt vier gülden Ringe dran machen / an die vier ort an seinen vier füssen /
+25:27 hart vnter der leisten sollen die ringe sein / das man Stangen drein thu / vnd den Tisch trage /
+25:28 Vnd solt die stangen von foernholtz machen / vnd sie mit golde vberziehen / das der Tisch da mit getragen werde.
+25:29 Du solt auch seine Schüsseln / Becher / Kannen Schalen / aus feinem golde machen / da mit man aus vnd einschencke.
+25:30 Vnd solt auff den Tisch allezeit Schawbrot legen fur mir.
+25:31 DV solt auch einen Leuchter von feinem tichten golde machen / daran sol der schafft mit röhren / schalen / kneuffen / vnd blumen sein.
+NOTE: Leuchter.
+25:32 Sechs röhren sollen aus dem Leuchter zun seiten ausgehen / aus jglicher seiten drey röhren /
+25:33 ein jgliche röhre sol drey offen schalen / kneuffe vnd blumen haben / Das sollen sein die sechs röhren aus dem Leuchter.
+25:34 Aber der schafft am Leuchter / sol vier offen schalen mit kneuffen vnd blumen haben /
+25:35 Vnd ja einen knauff vnter zwo röhren / welcher sechs aus dem Leuchter gehen.
+25:36 Denn beide jre kneuffe vnd röhren sollen aus jm gehen / alles ein ticht lauter gold.
+XREF: Exo. 37.
+25:37 VND solt sieben Lampen machen oben auff / das sie gegen ander leuchten /
+25:38 vnd Leuchtschneutzen vnd Lesschnepffe von feinem golde /
+25:39 aus einem Centner feines golds soltu das machen / mit allem diesem Geret.
+NOTE: dreißig pfund golds.
+25:40 Vnd sihe zu / Das du es machest nach jrem Bilde / das du auff dem Berge / gesehen hast.
+NOTE: Er widerholets hie zum andern mal / das er droben in diesem Cap. sagt / Es solle alles eitel Furbilde vnd Figur sein mit Mose / Auff das es zwey mal gesagt / ja gewislich gegleubt werde.
+XREF: Ebre. 8.; Act. 7.

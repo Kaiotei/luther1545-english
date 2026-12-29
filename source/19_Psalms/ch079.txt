@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 79
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+79:1 Ein Psalm Assaph. HERR / Es sind Heiden in dein Erbe gefallen / Die haben deinen heiligen Tempel verunreiniget / vnd aus Jerusalem Steinhauffen gemacht.
+79:2 Sie haben die Leichnam deiner Knechte den Vogeln vnter dem Himel zu fressen gegeben / Vnd das Fleisch deiner Heiligen den Thieren im Lande.
+79:3 Sie haben Blut vergossen vmb Jerusalem her / wie wasser / Vnd war niemand der begrub.
+79:4 Wir sind vnsern Nachbarn eine schmach worden / Ein spott vnd hohn denen / die vmb vns sind.
+79:5 HERR / Wie lange wiltu so gar zürnen? Vnd deinen Eiuer wie fewr brennen lassen?
+79:6 Schütte deinen grim auff die Heiden die dich nicht kennen / Vnd auff die Königreiche die deinen Namen nicht anruffen.
+XREF: Jere. 10.
+79:7 Denn sie haben Jacob auffgefressen / Vnd seine Heuser verwüstet.
+XREF: Jesa. 64.
+79:8 GEdenck nicht vnser vorigen Missethat / Erbarm dich vnser bald / Denn wir sind fast dünne worden.
+79:9 Hilff du vns Gott vnser Helffer / vmb deines Namens Ehre willen / Errette vns vnd vergib vns vnser Sünde / vmb deines Namens willen.
+79:10 Warumb lessestu die Heiden sagen / Wo ist nu jr Gott? Las vnter den Heiden fur vnsern augen kund werden die Rache des bluts deiner Knechte / das vergossen ist.
+79:11 LAS fur dich komen das seufftzen der Gefangenen / Nach deinem grossen Arm behalt die Kinder des todes.
+NOTE: Die man teglich da hin würget vnd gar auffreumen wil.
+79:12 Vnd vergilt vnsern Nachbarn siebenfeltig in jrem bosem / Jre schmach da mit sie dich HERR geschmecht haben.
+79:13 WJr aber dein Volck vnd Schafe deiner Weiden dancken dir ewiglich / vnd verkündigen deinen Rhum fur vnd fur.

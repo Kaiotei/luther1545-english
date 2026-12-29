@@ -1,0 +1,58 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 25
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 Then the kingdom of heaven will be like ten virgins, who took their lamps, and went out to meet the bridegroom.
+NOTE: The lamps without oil are the good works without faith. They must all go out. But the oil-vessel is the faith in the conscience upon God's grace, which does good works that stand. But as here no one gives the oil to another, so each one must believe for himself.
+25:2 But five among them were foolish, and five were clever.
+25:3 The foolish took their lamps, but they did not take oil with them.
+25:4 But the clever took oil in their vessels together with their lamps.
+25:5 When the bridegroom now delayed, they all became sleepy, and fell asleep.
+25:6 But at midnight there was a cry, See, the bridegroom comes. Go out to meet him.
+25:7 Then these virgins all stood up, and trimmed their lamps.
+25:8 But the foolish said to the clever, Give us of your oil, for our lamps are going out.
+25:9 Then the clever answered and said, Not so, so that there not be lack for us and for you. But go to the sellers, and buy for yourselves.
+25:10 And when they went to buy, the bridegroom came, and those who were ready went in with him to the wedding, and the door was shut.
+25:11 At last the other virgins also came, and said, Lord, Lord, open to us.
+25:12 But he answered and said, Truly I say to you, I do not know you.
+25:13 Therefore watch, for you know neither the day nor the hour in which the son of man will come.
+25:14 Just as a human who went over land called his servants, and handed his goods over to them.
+25:15 And to one he gave five hundredweight, to another two, to the third one, to each according to his capacity, and soon went away.
+NOTE: The hundredweight are the commanded word of God. Whoever drives that well has much of it, and teaches many others. Whoever lets it lie has little of it. For in itself it is one and the same word. But it works more through some than through others. Therefore it is now called five, now two hundredweight.
+25:16 Then the one who had received five hundredweight went and traded with them, and gained another five hundredweight.
+25:17 Likewise also the one who had received two hundredweight gained another two.
+25:18 But the one who had received one went and made a pit in the earth, and hid his lord's money.
+XREF: Mar. 13; Luc. 19.
+25:19 After a long time the lord of these servants came, and held account with them.
+25:20 Then the one who had received five hundredweight stepped up, and laid another five hundredweight there, and said, Lord, you have given me five hundredweight. See, I have gained another five hundredweight with them.
+25:21 Then his lord said to him, Ah, you pious and faithful servant, you have been faithful over a little. I will set you over much. Go in to your lord's joy.
+25:22 Then the one who had received two hundredweight also stepped up, and said, Lord, you have given me two hundredweight. See, I have gained another two with those.
+25:23 His lord said to him, Ah, you pious and faithful servant, you have been faithful over a little. I will set you over much. Go in to your lord's joy.
+25:24 Then the one who had received one hundredweight also stepped up, and said, Lord, I knew that you are a hard man. You reap where you have not sown, and gather where you have not scattered.
+25:25 And I feared, went, and hid your hundredweight in the earth. See, there you have what is yours.
+25:26 But his lord answered and said to him, You rogue and lazy servant, you knew that I reap where I have not sown, and gather where I have not scattered.
+25:27 Then you should have put my money with the changers, and when I came, I would have taken what is mine to myself with interest.
+25:28 Therefore take the hundredweight from him, and give it to the one who has ten hundredweight.
+25:29 For whoever has, to him it will be given, and he will have the fullness. But whoever does not have, from him will also be taken what he has.
+25:30 And throw the useless servant out into the darkness. There will be howling and teeth-clattering.
+25:31 But when the son of man comes in his glory, and all the holy angels with him, then he will sit on the seat of his glory,
+25:32 and all peoples will be gathered before him. And he will separate them from one another, just as a herdsman separates the sheep from the goats,
+25:33 and will set the sheep at his right, and the goats at the left.
+25:34 Then the king will say to those at his right, Come here, you blessed of my Father, inherit the kingdom that is prepared for you from the beginning of the world.
+25:35 For I have been hungry, and you have fed me. I have been thirsty, and you have given me drink. I have been a guest, and you have lodged me.
+25:36 I have been naked, and you have clothed me. I have been sick, and you have visited me. I have been captive, and you have come to me.
+XREF: Sup. 13; Mar. 4; Luc. 19.
+25:37 Then the righteous will answer him and say, Lord, when did we see you hungry, and fed you? Or thirsty, and gave you drink?
+25:38 When did we see you a guest, and lodged you? Or naked, and clothed you?
+25:39 When did we see you sick or captive, and came to you?
+25:40 And the king will answer and say to them, Truly I say to you, what you have done to one among these my least brothers, that you have done to me.
+25:41 Then he will also say to those at the left, Go away from me, you cursed, into the eternal fire that is prepared for the devil and his angels.
+25:42 I have been hungry, and you have not fed me. I have been thirsty, and you have not given me drink.
+25:43 I have been a guest, and you have not lodged me. I have been naked, and you have not clothed me. I have been sick and captive, and you have not visited me.
+25:44 Then they will also answer him and say, Lord, when did we see you hungry, or thirsty, or a guest, or naked, or sick, or captive, and have not served you?
+25:45 Then he will answer them and say, Truly I say to you, what you have not done to one among these least ones, that you have also not done to me.
+25:46 And they will go into the eternal torment, but the righteous into eternal life.

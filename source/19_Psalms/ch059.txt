@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 59
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+59:1 Ein gülden Kleinod Dauids (das er nicht vmbkeme) Da Saul hin sandte / vnd lies sein Haus bewaren / das er jn tödtet.
+XREF: 1. Reg. 19.
+59:2 ERrette mich mein Gott von meinen Feinden / Vnd schütze mich fur denen / so sich wider mich setzen.
+59:3 Errette mich von den Vbelthettern / Vnd hilff mir von den Blutgirigen.
+59:4 Denn sihe HERR / sie lauren auff meine seele / Die Starcken samlen sich wider mich / on meine schuld vnd missethat.
+59:5 Sie lauffen on meine schuld / vnd bereiten sich / Erwache vnd begegene mir / vnd sihe drein.
+59:6 DV HERR Gott Zebaoth / Gott Jsrael / wache auff / vnd süche heim alle Heiden / Sey der keinem gnedig / die so verwegene Vbelthetter sind / Sela.
+NOTE: Das ist / Las dir jr böses fürnemen nicht gefallen / vnd hilff nicht das jr bosheit fort gehe.
+59:7 Des abends las sie widerumb auch heulen wie die Hunde / Vnd in der Stad vmb her lauffen.
+59:8 Sihe / sie plaudern mit einander / Schwerter sind in jren Lippen / Wer solts hören?
+NOTE: Das ist / Sie thun als were kein Gott der es höret / Vnd sagen noch dencken nicht / das ein mal mus laut werden.
+59:9 ABer du HERR wirst jrer lachen / Vnd aller Heiden spotten.
+59:10 Fur jrer Macht halt mich zu dir / Denn Gott ist mein Schutz.
+NOTE: Das ist / wenn sie mir zu mechtig sind / so sehe ich auff dich.
+59:11 Gott erzeigt mir reichlich seine Güte / Gott lesst mich meine lust sehen an meinen Feinden.
+NOTE: Gott thut mir mehr guts / denn sie mir böses thun künnen.
+59:12 Erwürge sie nicht / das es mein Volck nicht vergesse / Zurstrewe sie aber mit deiner Macht / HERR vnser Schild / vnd stos sie hin vntern.
+59:13 Jr Lere ist eitel sünde / vnd verharren in jrer Hoffart / Vnd predigen eitel Fluchen vnd Widersprechen.
+NOTE: Das ist / sie bleiben auff jrem trotz vnd stoltz.
+59:14 Vertilge sie on alle gnade / vertilge sie / das sie nichts seien / Vnd inne werden / das Gott Herrscher sey in Jacob in aller welt / Sela.
+59:15 Des abends las sie widerumb auch heulen wie Hunde / Vnd in der Stad vmb her lauffen.
+59:16 Las sie hin vnd her lauffen vmb Speise / Vnd murren / wenn sie nicht sat werden.
+59:17 JCh aber wil von deiner Macht singen / vnd des morgens rhümen deine Güte / Denn du bist mein schutz vnd Zuflucht in meiner Not.
+59:18 Jch wil dir / mein Gott / lobsingen / Denn du Gott bist mein Schutz / vnd mein gnediger Gott.

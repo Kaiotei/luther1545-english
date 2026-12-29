@@ -1,0 +1,78 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 6
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 So now the children of Leui are these: Gerson, Kahath, Merari.
+6:2 But the children of Gerson are called Libni and Simei.
+6:3 But the children of Kahath are called Amram, Jezehar, Hebron, and Vsiel.
+6:4 The children of Merari are called Maheli and Musi. These are the lineages of the Levites among their fathers.
+XREF: Exod. 6.
+6:5 Gerson's son was Libni; his son was Jahath; his son was Sima;
+6:6 his son was Joah; his son was Jddo; his son was Serah; his son was Jeathrai.
+6:7 But Kahath's son was Amminadab; his son was Korah; his son was Assir;
+6:8 his son was Elkana; his son was AbiAssaph; his son was Assir;
+6:9 his son was Thahath; his son was Vriel; his son was Vsija; his son was Saul.
+6:10 The children of Elkana were Amasai and Ahimoth;
+6:11 his son was Elkana; his son was Elkana of Zoph; his son was Nahath;
+6:12 his son was Elijab; his son was Jeroham; his son was Elkana;
+6:13 his son was Samuel. His firstborn was Vasni, and Abija.
+XREF: 1. Reg. 1.
+6:14 Merari's son was Maheli; his son was Libni; his son was Simei; his son was Vsa;
+6:15 his son was Simea; his son was Haggija; his son was Asaja.
+6:16 But these are the ones whom Dauid set to sing in the house of the LORD when the ark rested,
+NOTE: Singers appointed by Dauid, etc.
+6:17 and they served before the dwelling of the hut of the foundation with singing, until Salomo built the house of the LORD at Jerusalem; and they stood in their office after their manner.
+6:18 And these are they who stood, and their children. Of the children of Kahath was Heman the singer, the son of Joel, the son of Samuel,
+6:19 the son of Elkana, the son of Jeroham, the son of Eliel, the son of Thoath,
+6:20 the son of Zuph, the son of Elkana, the son of Mahath, the son of Amasai,
+6:21 the son of Elkana, the son of Joel, the son of Asarja, the son of Zephanja,
+6:22 the son of Thahath, the son of Assir, the son of Abiassaph, the son of Korah,
+6:23 the son of Jezehar, the son of Kahath, the son of Leui, the son of Jsrael.
+6:24 And his brother Assaph stood at his right. And he, Assaph, was a son of Berechja, the son of Simea,
+6:25 the son of Mihael, the son of Baeseja, the son of Malchija,
+6:26 the son of Athni, the son of Serah, the son of Adaja,
+6:27 the son of Ethan, the son of Sima, the son of Simei,
+6:28 the son of Jahath, the son of Gersom, the son of Leui.
+6:29 But their brothers, the children of Merari, stood at the left, namely Ethan the son of Kusi, the son of Abdi, the son of Malluch,
+6:30 the son of Hasabja, the son of Amazja, the son of Hilkia,
+6:31 the son of Amzi, the son of Bani, the son of Samer,
+6:32 the son of Maheli, the son of Musi, the son of Merari, the son of Leui.
+6:33 But their brothers the Levites were given for every kind of office at the dwelling of the house of the LORD.
+6:34 But Aaron and his sons were in the office of kindling on the burnt-offering altar and on the incense altar, and for all the business in the Most Holy, and to reconcile Jsrael, as Mose the servant of God had commanded.
+6:35 But these are the children of Aaron: Eleasar his son; his son was Pinehas; his son was Abisua;
+6:36 his son was Buki; his son was Vsi; his son was Serahja;
+6:37 his son was Merajoth; his son was Amarja; his son was Ahitob;
+6:38 his son was Zadok; his son was Ahimaaz.
+6:39 And this is their dwelling and seat in their borders, namely of the children of Aaron of the lineage of the Kohathites; for the lot fell to them,
+6:40 and they gave them Hebron in the land of Juda, and its suburbs round about.
+6:41 But the field of the city and its villages they gave to Caleb the son of Jephunne.
+6:42 So now they gave the children of Aaron the free-cities, Hebron and Libna together with their suburbs, Jather and Esthemoa with their suburbs,
+6:43 Hilen, Debir,
+6:44 Asan, and Bethsemes, with their suburbs.
+6:45 And out of the tribe of BenJamin, Geba, Alemeth, and Anathoth with their suburbs, so that all the cities in their lineage were thirteen.
+XREF: Num. 35.; Josu. 21.
+6:46 But to the other children of Kahath of their lineage, out of the half tribe of Manasse, ten cities came by lot.
+6:47 To the children of Gersom of their lineage came, out of the tribe of Jsaschar, and out of the tribe of Asser, and out of the tribe of Naphthali, and out of the tribe of Manasse in Basan, thirteen cities.
+6:48 To the children of Merari of their lineage came by lot, out of the tribe of Ruben, and out of the tribe of Gad, and out of the tribe of Sebulon, twelve cities.
+6:49 And the children of Jsrael also gave the Levites cities with their suburbs,
+6:50 namely by lot, out of the tribe of the children of Juda, and out of the tribe of the children of Simeon, and out of the tribe of the children of BenJamin, the cities that they designated by name.
+6:51 But to the lineages of the children of Kahath came cities of their border out of the tribe of Ephraim.
+6:52 So now they gave them, the lineage of the other children of Kahath, the free-cities: Sichem on the mountains of Ephraim, Geser,
+6:53 Jakmeam, BethHoron,
+6:54 Aialon, and GadRimon with their suburbs.
+6:55 Besides, out of the half tribe of Manasse, Aner and Bileam with their suburbs.
+6:56 But to the children of Gersom they gave, out of the lineage of the half tribe of Manasse, Golan in Basan and Astharoth with their suburbs.
+6:57 Out of the tribe of Jsaschar, Kedes, Dabrath,
+6:58 Ramoth and Anem, with their suburbs.
+6:59 Out of the tribe of Asser, Masal, Abdon,
+6:60 Hukok and Rehob, with their suburbs.
+6:61 Out of the tribe of Naphthali, Kedes in Galilea, Hammon, and Kiriathaim with their suburbs.
+6:62 To the other children of Merari they gave, out of the tribe of Sebulon, Rimono and Thabor with their suburbs.
+6:63 And beyond the Jordan opposite Jeriho, toward the rising of the sun at the Jordan, out of the tribe of Ruben, Bezer in the wilderness, Jahza,
+6:64 Kedemoth and Mepaath with their suburbs.
+6:65 Out of the tribe of Gad, Ramoth in Gilead, Mahanaim,
+6:66 Hesbon and Jeaser with their suburbs.

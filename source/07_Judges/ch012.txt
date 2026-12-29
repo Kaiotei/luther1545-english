@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Judges (Richter) 12
+# German short name: Ri
+# Folder: 07_Judges
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 VNd die von Ephraim schrien vnd giengen zur Mitternacht werts / vnd sprachen zu Jephthah / Warumb bistu in den streit gezogen wider die kinder Ammon / vnd hastu vns nicht geruffen / das wir mit dir zögen? Wir wöllen dein Haus sampt dir mit fewr verbrennen.
+12:2 Jephthah sprach zu jnen / Jch vnd mein Volck hatten eine grosse sache mit den kindern Ammon / vnd ich schrey euch an / Aber jr halfft mir nicht aus jren henden.
+12:3 Da ich nu sahe / das jr nicht helffen woltet / stellet ich meine Seele in meine hand / vnd zoch hin wider die kinder Ammon / vnd der HERR gab sie in meine hand. Warumb kompt jr nu zu mir erauff / wider mich zu streitten?
+12:4 VND Jephthah samlet alle Menner in Gilead / vnd streit wider Ephraim / Vnd die menner in Gilead schlugen Ephraim / darumb das sie sagten / Seid doch jr Gileaditer vnter Ephraim vnd Manasse / als die Flüchtigen zu Ephraim.
+NOTE: Jd est / Qui ad Ephraim fugerunt in periculis pro salute / Non vos eripitis nos / sed nos vos fugitiuos / quia sumus regia tribus.
+12:5 Vnd die Gileaditer namen ein die furt des Jordans fur Ephraim. Wenn nu sprachen die flüchtigen Ephraim / Las mich hin über gehen / So sprachen die Menner von Gilead zu jm / Bistu ein Ephraiter? Wenn er denn antwortet / Nein /
+12:6 So hiessen sie jn sprechen / Schiboleth / So sprach er / Siboleth / vnd kunds nicht recht reden / So griffen sie jn vnd schlugen jn an der furt des Jordans / Das zu der zeit von Ephraim fielen zwey vnd vierzig tausent.
+NOTE: Heisst ein eher am korn / heisst auch wol ein Landstrass.
+12:7 Jephthah aber richtet Jsrael sechs jar / Vnd Jephthah der Gileaditer starb / vnd ward begraben in den Stedten zu Gilead.
+NOTE: Jephthah stirbt.
+12:8 NAch diesem richtet Jsrael Ebzan von Bethlehem /
+12:9 der hatte dreissig Söne / vnd dreissig Töchter satzt er aus / vnd dreissig töchter nam er von aussen seinen sönen. Vnd richtet Jsrael sieben jar /
+12:10 vnd starb / vnd ward begraben zu Bethlehem.
+12:11 NAch diesem richtet Jsrael Elon / ein Sebuloniter / vnd richtet Jsrael zehen jar /
+12:12 vnd starb / vnd ward begraben zu Aialon im lande Sebulon.
+12:13 NAch diesem richtet Jsrael Abdon ein son Hillel / ein Pireathoniter /
+12:14 Der hat vierzig Söne vnd dreissig Neffen / die auff siebenzig Eselfüllen ritten / vnd richtet Jsrael acht jar.
+12:15 Vnd starb / vnd ward begraben zu Pireathon im lande Ephraim / auff dem gebirge der Amalekiter.

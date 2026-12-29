@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 96
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+96:1 SJNget dem HERRN ein newes Lied / Singet dem HERRN alle Welt.
+XREF: 1. Par. 16.
+96:2 Singet dem HERRN vnd lobet seinen Namen / Prediget einen tag am andern sein Heil.
+96:3 Erzelet vnter den Heiden seine Ehre / Vnter allen Völckern seine Wunder.
+96:4 DEnn der HERR ist gros vnd hoch zu loben / Wunderbarlich vber alle Götter.
+96:5 Denn alle Götter der Völcker sind Götzen / Aber der HERR hat den Himel gemacht.
+96:6 Es stehet herrlich vnd prechtig fur jm / Vnd gehet gewaltiglich vnd löblich zu in seinem Heiligthum.
+96:7 JR Völcker bringet her dem HERRN / Bringet her dem HERRN Ehre vnd Macht.
+96:8 Bringet her dem HERRN die Ehre seinem Namen / Bringet Geschencke / vnd kompt in seine Vorhöfe.
+96:9 Betet an den HERRN in heiligem Schmuck / Es fürchte jn alle Welt.
+96:10 Sagt vnter den Heiden / das der HERR König sey / Vnd habe sein Reich / so weit die Welt ist / bereit / das es bleiben sol / Vnd richtet die Völcker recht.
+96:11 HJmel frewe sich / vnd Erde sey frölich / Das Meer brause / vnd was drinnen ist.
+96:12 Das Feld sey frölich / vnd alles was drauff ist / Vnd lasset rhümen alle Bewme im walde.
+96:13 Fur dem HERRN / denn er kompt / Denn er kompt zu richten das Erdreich.
+96:14 Er wird den Erdboden richten mit Gerechtigkeit / Vnd die Völcker mit seiner Warheit.

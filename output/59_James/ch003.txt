@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — James (Jakobus) 3
+# German short name: Jak
+# Folder: 59_James
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 Dear brothers, let not everyone undertake to be a teacher, and know that we will receive all the more verdict.
+3:2 For we all fail in many ways. But whoever also fails in no word is a perfect man, and can also hold the whole body in rein.
+3:3 See, we hold the horses in bridles, that they obey us, and steer the whole body.
+3:4 See, the ships, although they are so great and are driven by strong winds, yet they are steered with a small rudder wherever he who governs it wills.
+3:5 So also the tongue is a small member, and brings about great things. See, a small fire, what a forest it kindles!
+3:6 And the tongue also is a fire, a world full of unrighteousness. So is the tongue among our members, and defiles the whole body, and kindles all our conduct, when it is kindled by hell.
+3:7 For every nature, of the animals and of the birds and of the serpents and of the sea-wonders, is tamed and has been tamed by human nature.
+3:8 But the tongue no human can tame, the restless evil, full of deadly poison.
+3:9 Through it we praise God the Father, and through it we curse humans, made after the image of God.
+3:10 Out of one mouth go praising and cursing. It ought not, dear brothers, to be so.
+3:11 Does a spring also well out of one hole sweet and bitter?
+3:12 Can also, dear brothers, a fig tree bear oil, or a vine figs? So also a spring cannot give salty and sweet water.
+3:13 Who is wise and clever among you? Let him show his works with his good conduct, in gentleness and wisdom.
+3:14 But if you have bitter envy and strife in your hearts, then do not boast, and do not lie against the truth.
+3:15 For that is not the wisdom that comes down from above, but earthly, human, and devilish.
+3:16 For where envy and strife are, there is disorder and purely evil things.
+3:17 But the wisdom from above is first chaste, after that peaceable, mild, lets itself be told, full of mercy and good fruits, impartial, without hypocrisy.
+3:18 But the fruit of righteousness is sown in peace for those who keep peace.

@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 112
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+112:1 Halelu ia. Wol dem / der den HERRN fürchtet / Der grosse lust hat zu seinen Geboten.
+112:2 Des Same wird gewaltig sein auff Erden / Das Geschlecht der fromen wird gesegenet sein.
+112:3 Reichthum vnd die fülle wird in jrem Hause sein / Vnd jre Gerechtigkeit bleibet ewiglich.
+112:4 Den Fromen gehet das Liecht auff im finsternis / Von dem gnedigen / barmhertzigen / vnd gerechten.
+NOTE: Das ist / glück vnd heil / mitten in der not.
+112:5 WOL dem der barmhertzig ist / vnd gerne leihet / Vnd richtet seine Sachen aus / das er niemand vnrecht thue.
+112:6 Denn er wird ewiglich bleiben / Des Gerechten wird nimer mehr vergessen.
+112:7 Wenn eine Plage komen wil / so fürcht er sich nicht / Sein hertz hoffet vnuerzagt auff den HERRN.
+112:8 Sein hertz ist getrost vnd fürcht sich nicht / Bis er seine lust an seinen Feinden sihet.
+112:9 ER strewet aus / vnd gibt den Armen / Sein gerechtigkeit bleibet ewiglich / sein Horn wird erhöhet mit Ehren.
+XREF: 2. Cor. 9.
+112:10 Der Gottlose wirds sehen / vnd wird jn verdriessen / Seine zeene wird er zusamen beissen / vnd vergehen / Denn was die Gottlosen gerne wolten / das ist verloren.

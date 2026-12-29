@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 14
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 And Assa did what was right and pleased the LORD his God,
+14:2 and put away the foreign altars and the high places, and broke the pillars, and cut down the groves.
+14:3 And he had Juda told that they should seek the LORD the God of their fathers, and do according to the Law and commandment.
+14:4 And he put away out of all the cities of Juda the high places and the idols; for the kingdom was quiet before him.
+14:5 And he built fortified cities in Juda, because the land was quiet and there was no war against him in those years; for the LORD gave him rest.
+XREF: 3. Reg. 15.
+14:6 And he said to Juda: Let us build these cities and carry walls around them, and towers, doors, and bars, while the land is still before us; for we have sought the LORD our God, and he has given us rest round about. So they built, and it went on prosperously.
+14:7 And Assa had an army-force that carried shield and spear, out of Juda three hundred thousand, and out of BenJamin, who carried shields and could use the bow, two hundred and eighty thousand; and these were all strong heroes.
+14:8 But Serah the Moor went out against them with an army-force of a thousand times a thousand, besides three hundred chariots, and came as far as Maresa.
+14:9 And Assa went out against him, and they armed themselves for battle in the valley Zephatha by Maresa.
+14:10 And Assa called on the LORD his God and said: LORD, with you there is no difference, to help among many or where there is no strength. Help us, LORD our God; for we rely on you, and in your name we have come against this multitude. LORD our God, against you no human can do anything.
+NOTE: Assa's prayer.
+14:11 And the LORD plagued the Moors before Assa and before Juda, so that they fled.
+14:12 And Assa, together with the people who were with him, chased after them as far as Gerar. And the Moors fell, so that none of them remained alive; but they were struck before the LORD and before his army camp. And they carried off very much plunder.
+NOTE: Wondrous victory.
+14:13 And he struck all the cities around Gerar; for the fear of the LORD came over them. And they plundered all the cities; for there was much plunder in them.
+14:14 They also struck the huts of the cattle, and brought sheep in multitude, and camels, and came back to Jerusalem.

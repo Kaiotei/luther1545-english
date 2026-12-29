@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 19
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 In the third month after the going-out of the children of Jsrael from Egypt-land, on this day they came into the wilderness Sinai.
+NOTE: Jsrael comes into the wilderness of Sinai.
+19:2 For they had set out from Raphidim and wanted to go into the wilderness Sinai, and they camped in the wilderness there, opposite the mountain.
+19:3 And Mose climbed up to God. And the LORD called to him from the mountain and said, So you shall say to the house of Jacob, and proclaim to the children of Jsrael:
+19:4 You have seen what I have done to the Egyptians, and how I have carried you on eagles' wings and brought you to me.
+19:5 Now if you will obey my voice and keep my covenant, then you shall be my possession before all peoples; for the whole earth is mine.
+19:6 And you shall be to me a priestly kingdom and a holy people. These are the words that you shall say to the children of Jsrael.
+XREF: 1. Pet. 2.
+19:7 Mose came and summoned the elders among the people, and laid before them all these words that the LORD had commanded.
+19:8 And all the people answered together and said, All that the LORD has spoken we will do. And Mose told the speech of the people back to the LORD.
+19:9 And the LORD said to Mose, See, I will come to you in a thick cloud, so that this people may hear my words that I speak with you, and believe you eternally. And Mose proclaimed the speech of the people to the LORD.
+19:10 The LORD said to Mose, Go to the people and sanctify them today and tomorrow, that they wash their clothes,
+19:11 and be ready for the third day; for on the third day the LORD will come down before all the people on the mountain Sinai.
+19:12 And make a fence around for the people, and say to them, Guard yourselves that you do not climb up the mountain nor touch its edge; for whoever touches the mountain shall die the death.
+19:13 No hand shall touch him, but he shall be stoned or shot down with a missile; whether it be animal or human, he shall not live. But when it sounds long, then they shall go to the mountain.
+19:14 Mose climbed down from the mountain to the people, and sanctified them, and they washed their clothes.
+19:15 And he said to them, Be ready for the third day, and let no one come near a woman.
+XREF: Ebre. 12.
+19:16 Now when the third day came, and it was morning, a thundering and lightning arose, and a thick cloud on the mountain, and a sound of a very strong trumpet; but all the people who were in the camp were terrified.
+19:17 And Mose led the people out of the camp to meet God, and they stepped to the foot of the mountain.
+19:18 But the whole mountain Sinai smoked, because the LORD came down on the mountain with fire, and its smoke went up like a smoke from a furnace, so that the whole mountain shook greatly,
+19:19 And the sound of the trumpet became ever stronger. Mose spoke, and God answered him aloud.
+XREF: Deut. 4.
+19:20 Now when the LORD had come down on the mountain Sinai, up on its top, he summoned Mose up to the top of the mountain, and Mose climbed up.
+19:21 Then the LORD said to him, Climb down and testify to the people that they do not break through to the LORD to see him, and many of them fall.
+19:22 Besides, the priests who come near to the LORD shall sanctify themselves, that the LORD does not smash them.
+19:23 But Mose said to the LORD, The people cannot climb up the mountain Sinai, for you have testified to us and said, Make a fence around the mountain and sanctify it.
+19:24 And the LORD said to him, Go, climb down; you and Aaron with you shall climb up, but the priests and the people shall not break through to climb up to the LORD, that he does not smash them.
+19:25 And Mose climbed down to the people and told them.

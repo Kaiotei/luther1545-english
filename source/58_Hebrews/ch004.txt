@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 4
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 SO lasset vns nu fürchten / das wir die Verheissung / einzukomen zu seiner Ruge / nicht verseumen / vnd vnser keiner da hinden bleibe.
+4:2 Denn es ist vns auch verkündiget / gleich wie jenen. Aber das wort der prediger halff jene nichts / da nicht gleubeten / die so es höreten.
+4:3 Denn wir / die wir gleuben / gehen in die Ruge / wie er spricht / Das ich schwur in meinem zorn / Sie solten zu meiner Ruge nicht komen. VND zwar / da die werck von anbegin der Welt waren gemacht /
+4:4 sprach er an einem Ort / von dem siebenden tag also / Vnd Gott ruget am siebenden tage von allen seinen wercken.
+4:5 Vnd hie an diesem ort abermal / Sie sollen nicht komen zu meiner Ruge.
+XREF: Gen. 2.
+4:6 NAch dem es nu noch furhanden ist / das etliche sollen zu derselbigen komen / Vnd die / denen es zu erst verkündiget ist / sind nicht dazu komen / vmb des vnglaubens willen.
+4:7 Bestimpt er abermal einen tag / nach solcher langer zeit vnd saget / durch Dauid / Heute / wie gesagt ist / Heute / so jr seine stimme hören werdet / so verstocket ewre hertzen nicht.
+4:8 Denn so Josue sie hette zu Ruge bracht / würde er nicht hernach von einem andern tage gesagt haben.
+4:9 Darumb ist noch eine Ruge furhanden dem volck Gottes.
+4:10 Denn wer zu seiner Ruge komen ist / der ruget auch von seinen wercken / gleich wie Gott von seinen.
+XREF: Psal. 95.
+4:11 SO lasset vns nu vleis thun ein zukomen zu dieser Ruge / auff das nicht jemand falle in dasselbige Exempel des vnglaubens.
+4:12 Denn das wort Gottes ist lebendig vnd krefftig / vnd scherffer / denn kein zweischneidig Schwert / Vnd durch dringet / bis das scheidet seele vnd geist / auch marck vnd bein / vnd ist ein Richter der gedancken vnd sinnen des hertzen /
+4:13 vnd ist keine Creatur fur jm vnsichtbar / Es ist aber alles blos vnd entdeckt fur seinen augen / Von dem reden wir.
+4:14 DJEweil wir denn einen grossen Hohenpriester haben / Jhesum den Son Gottes / der gen Himel gefaren ist / So lasset vns halten an dem bekentnis.
+4:15 Denn wir haben nicht einen Hohenpriester / der nicht künde mitleiden haben mit vnser schwacheit / Sondern der versucht ist allenthalben / gleich wie wir / Doch / on sünde.
+4:16 Darumb lasset vns hinzu tretten / mit freidigkeit zu dem Gnadenstuel / Auff das wir barmhertzigkeit empfahen / vnd gnade finden / auff die zeit / wenn vns Hülffe not sein wird.

@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 16
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 And the word of the LORD came to me, and said,
+16:2 You shall take no wife, and beget neither sons nor daughters in this place.
+16:3 For thus says the LORD concerning the sons and daughters who are born in this place, and also concerning their mothers who bear them, and concerning their fathers who beget them in this land:
+16:4 They shall die of diseases, and be neither lamented nor buried, but shall become dung on the ground; besides that perish by sword and hunger, and their corpses shall be food for the birds of heaven and the beasts on earth.
+16:5 For thus says the LORD, You shall not go into the house of mourning, and shall not go anywhere to lament, nor have compassion over them; for I have taken away my peace from this people, says the LORD, together with my grace and mercy,
+16:6 so that both great and small shall die in this land, and not be buried nor lamented, and no one will cut himself for them nor make himself bald.
+16:7 And neither will they distribute among them at the mourning, to comfort them over the dead, nor give them to drink from the cup of comfort for father and mother.
+NOTE: Bread, food, or the like.
+16:8 Therefore you shall go into no drinking house, to sit with them, neither to eat nor to drink.
+16:9 For thus says the LORD Zebaoth, the God of Jsrael, Behold, I will take away from this place, before your eyes and in your lifetime, the voice of joy and gladness, the voice of the bridegroom and of the bride.
+XREF: Jere. 7.
+16:10 And when you have told this people all this, and they say to you, Why does the LORD pronounce all this great calamity over us? What is the iniquity and sin with which we have sinned against the LORD our God?
+16:11 You shall say to them, Because your fathers forsook me (says the LORD), and followed other gods, served them and worshipped them, but forsook me, and did not keep my law.
+16:12 And you do even worse than your fathers; for behold, each one lives after the fancy of his evil heart, so that he does not obey me.
+16:13 Therefore I will thrust you out of this land into a land of which neither you nor your fathers know; there you shall serve other gods day and night; there I will show you no grace.
+XREF: Jere. 5.
+16:14 Therefore behold, the time comes, says the LORD, that one will no longer say, As the LORD lives, who led the children of Jsrael out of the land of Egypt,
+16:15 but, As the LORD lives, who led the children of Jsrael out of the land of the north, and out of all lands to which he had driven them. For I will bring them back into the land that I gave to their fathers.
+XREF: Jere. 23.
+16:16 Behold, I will send out many fishers, says the LORD, who shall fish them. And afterward I will send out many hunters, who shall catch them on all mountains, and on all hills, and in all clefts of the rocks.
+16:17 For my eyes look on all their ways, so that they cannot hide themselves from me, and their iniquity is not concealed from my eyes.
+16:18 But first I will repay their iniquity and sin twofold, because they have defiled my land with the carcasses of their idolatry, and filled my inheritance with their abominations.
+NOTE: That they sacrificed many children, and burned them to Moloch.
+16:19 LORD, you are my strength and power, and my refuge in trouble. The heathen will come to you from the ends of the world, and say, Our fathers have had false and vain gods, which can profit nothing.
+16:20 How can a human make gods, which are not gods?
+16:21 Therefore behold, now I will teach them, and make known to them my hand and power, that they shall learn that my name is the LORD.

@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 1
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJs sind die Rede des Predigers / des sons Dauids / des Königes zu Jerusalem.
+1:2 ES ist alles gantz Eitel / sprach der Prediger / Es ist alles gantz eitel.
+1:3 Was hat der Mensch mehr von all seiner mühe / die er hat vnter der Sonnen?
+1:4 Ein Geschlecht vergehet / das ander kompt / Die Erde bleibets aber ewiglich.
+1:5 Die Sonne gehet auff vnd gehet vnter / vnd leufft an jren Ort / das sie wider daselbs auffgehe.
+1:6 Der Wind gehet gen mittag / vnd kompt herumb zur mitternacht / vnd wider herumb an den Ort da er anfieng.
+1:7 Alles Wasser lauffen ins Meer / noch wird das meer nicht völler / An den Ort da sie her fliessen / fliessen sie wider hin.
+1:8 ES ist alles thun so vol mühe / das niemand ausreden kan. Das Auge sihet sich nimer sat / vnd das Ohr höret sich nimer sat.
+NOTE: Das ist / Der jamer vnd eitelkeit auff Erden ist grösser denn man sagen kan / vnd mus doch dauon reden in diesem Buch.
+1:9 Was ists das geschehen ist? Eben das hernach geschehen wird. Was ists das man gethan hat? Eben das man hernach wider thun wird / Vnd geschicht nichts newes vnter der Sonnen.
+1:10 Geschicht auch etwas dauon man sagen möcht / Sihe / das ist new? Denn es ist vor auch geschehen in vorigen zeiten / die vor vns gewesen sind.
+1:11 Man gedenckt nicht / wie es zuuor geraten ist / Also auch des das hernach kompt / wird man nicht gedencken / bey denen die hernach sein werden.
+1:12 JCH Prediger war König vber Jsrael zu Jerusalem /
+1:13 Vnd begab mein Hertz zu suchen vnd zu forschen weislich / alles was man vnter dem Himel thut. Solche vnselige mühe hat Gott den Menschen kindern gegeben / das sie sich drinnen müssen quelen.
+1:14 Jch sahe an alles Thun das vnter der Sonnen geschicht / vnd sihe / es war alles eitel vnd jamer.
+1:15 Krum kan nicht schlecht werden / noch der Feil gezelet werden.
+1:16 JCh sprach in meinem hertzen / Sihe / Jch bin herrlich worden / vnd hab mehr Weisheit / denn alle die vor mir gewesen sind zu Jerusalem / vnd mein Hertz hat viel gelernt vnd erfaren.
+1:17 Vnd gab auch mein Hertz drauff / das ich lernete Weisheit vnd Torheit vnd Klugheit / Jch ward aber gewar / das solchs auch mühe ist.
+1:18 Denn wo viel Weisheit ist / Da ist viel gremens / Vnd wer viel leren mus / Der mus viel leiden.
+NOTE: Id est, Regere mundum.

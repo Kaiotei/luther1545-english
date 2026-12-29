@@ -1,0 +1,72 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 8
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 VND es begab sich darnach / das er reisete durch Stedte vnd Merckte / vnd prediget vnd verkündiget das Euangelium vom reich Gottes / vnd die Zwelffe mit jm.
+8:2 Da zu etliche Weiber / die er gesund hatte gemacht von den bösen Geisten / vnd kranckheiten / nemlich / Maria die da Magdalena heisset / von welcher waren sieben Teufel ausgefaren /
+8:3 vnd Johanna das weib Chusa des Pflegers Herodis / vnd Susanna / vnd viel andere / die jnen Handreichung theten von jrer Habe.
+XREF: Mar. 7.
+8:4 DA nu viel volcks bey einander war / vnd aus den Stedten zu jm eileten / sprach er durch eine Gleichnisse /
+8:5 Es gieng ein Seeman aus zu seen seinen Samen / Vnd in dem er seet / fiel etlichs an den Weg / vnd ward vertretten / vnd die Vogel vnter dem Himel frassens auff.
+8:6 Vnd etlichs fiel auff den Fels / vnd da es auffgieng / verdorret es / darumb / das es nicht safft hatte.
+8:7 Vnd etlichs fiel mitten vnter die Dornen / vnd die dornen giengen mit auff / vnd ersticktens.
+8:8 Vnd etlichs fiel auff ein gut Land / vnd es gieng auff / vnd trug hundertfeltige frucht. Da er das saget / rieff er / wer ohren hat zuhören / der höre.
+XREF: Mat. 13; Mar. 4.
+8:9 ES fragten jn aber seine jünger / vnd sprachen / Was diese Gleichnisse were?
+8:10 Er aber sprach / Euch ists gegeben zu wissen das Geheimnis des reichs Gottes / Den andern aber in Gleichnissen / Das sie es nicht sehen / Ob sie es schon sehen / vnd nicht verstehen / ob sie es schon hören.
+8:11 DAS ist aber die Gleichnis. Der Same ist das wort Gottes.
+8:12 Die aber an dem Wege sind / das sind die es hören / Darnach kompt der Teufel vnd nimpt das wort von jrem hertzen / Auff das sie nicht gleuben / vnd selig werden.
+8:13 Die aber auff dem Fels / sind die / Wenn sie es hören / nemen sie das wort mit freuden an / vnd die haben nicht wurtzel / Eine zeit lang gleuben sie / Vnd zu der zeit der anfechtung fallen sie abe.
+8:14 Das aber vnter die Dornen fiel / sind die / So es hören / vnd gehen hin vnter den sorgen / reichthum vnd wollust dieses Lebens / vnd ersticken / vnd bringen keine Frucht.
+8:15 Das aber auff dem guten Land / sind die das wort hören vnd behalten / in einem feinen guten Hertzen vnd bringen Frucht in gedult.
+8:16 NJemand aber zündet ein Liecht an / vnd bedeckts mit einem Gefess / oder setzts vnter eine Banck / Sondern er setzts auff einen Leuchter / Auff das / wer hin ein gehet / das liecht sehe.
+8:17 Denn es ist nichts verborgen / das nicht offenbar werde / Auch nichts heimlichs / das nicht kund werde / vnd an tag kome.
+8:18 So sehet nu drauff / wie jr zuhöret. Denn wer da hat / dem wird gegeben / Wer aber nicht hat / Von dem wird genomen auch das er meinet zu haben.
+XREF: Mat. 5; Mar. 4; Mat. 10; Mat. 13; Mat. 25; Mar. 4.
+8:19 ES giengen aber hin zu seine Mutter vnd Brüdere / vnd kundten fur dem Volck nicht zu jm komen.
+8:20 Vnd es ward jm angesagt / Deine Mutter vnd deine Brüder stehen draussen / vnd wollen dich sehen.
+8:21 Er aber antwortet / vnd sprach zu jnen / Meine Mutter vnd meine Brüder sind diese / die Gottes wort hören vnd thun.
+XREF: Mat. 12; Mar. 3.
+8:22 Vnd es begab sich auff der tage einen / das er in ein schiff trat / sampt seinen Jüngern / Vnd er sprach zu jnen / Lasset vns vber den See faren. Sie stiessen von lande /
+8:23 vnd da sie schiffeten / entschlieff er. Vnd es kam ein Windwürbel auff den See / vnd die Wellen vberfielen sie / vnd stunden in grosser fahr.
+8:24 Da tratten sie zu jm / vnd wecketen jn auff / vnd sprachen / Meister / Meister / wir verderben. Da stund er auff / vnd bedrawete den wind / vnd die woge des Wassers / Vnd es lies ab / vnd ward eine stille.
+8:25 Er sprach aber zu jnen / Wo ist ewer glaube? Sie furchten sich aber / vnd verwunderten sich / vnd sprachen vnternander / Wer ist dieser? denn er gebeut dem winde vnd dem wasser / vnd sie sind jm gehorsam?
+8:26 Vnd sie schifften fort / in die gegend der Gadarener / welche ist gegen Galilean vber.
+XREF: Matt. 8; Mar. 4.
+8:27 VND als er austrat auff das land / begegnete jm ein Man aus der stad / der hatte Teufel von langer zeit her / vnd thet keine Kleider an / vnd bleib in keinem Hause / sondern in den Grebern.
+8:28 Da er aber Jhesum sahe / schrey er / vnd fiel fur jm nider / vnd rieff laut / vnd sprach / Was hab ich mit dir zu schaffen / Jhesu du Son Gottes des allerhöhesten? Jch bitte dich / du woltest mich nicht quelen.
+8:29 Denn er gebot dem vnsaubern Geist / das er von dem Menschen ausfüre / denn er hatte jn lange zeit geplaget. Vnd er war mit Ketten gebunden / vnd mit Fesseln gefangen / vnd zureis die Bande / vnd ward getrieben von dem Teufel in die wüsten.
+XREF: Matt. 8; Mar. 5.
+8:30 VND Jhesus fraget jn / vnd sprach / Wie heissestu? Er sprach / Legion / Denn es waren viel Teufel in jn gefaren.
+8:31 Vnd sie baten jn / das er sie nicht hiesse in die Tieffe faren.
+8:32 Es war aber daselbs eine grosse herd Sew / an der weide auff dem Berge / Vnd sie baten jn / das er jnen erleubet in die selbigen zu faren. Vnd er erleubte jnen /
+8:33 Da furen die Teufel aus von den Menschen / vnd furen in die Sew / vnd die Herde stürtzet sich mit einem sturm in den See / vnd ersoffen.
+8:34 Da aber die Hirten sahen / was da geschach / flohen sie / vnd verkündigetens in der Stad vnd in den Dörffern.
+8:35 DA giengen sie hin aus zu sehen / was da geschehen war / vnd kamen zu Jhesu / vnd funden den Menschen / von welchem die Teufel ausgefaren waren / sitzend zu den füssen Jhesu bekleidet / vnd vernünfftig / vnd erschracken.
+8:36 Vnd die es gesehen hatten / verkündigetens jnen / wie der Besessene war gesund worden.
+8:37 Vnd es bat jn die gantze Menge der vmbligenden Lender der Gadarener / das er von jnen gienge / Denn es war sie eine grosse furcht ankomen. Vnd er trat in das Schiff / vnd wandte wider vmb.
+8:38 Es bat jn aber der Man / von dem die Teufel ausgefaren waren / das er bey jm möchte sein. Aber Jhesus lies jn von sich / vnd sprach /
+8:39 Gehe wider heim / vnd sage / wie gros ding dir Gott gethan hat. Vnd er gieng hin / vnd prediget durch die gantze Stad / wie gros ding jm Jhesus gethan hatte.
+8:40 VND es begab sich / da Jhesus widerkam / nam jn das Volck auff / denn sie warteten alle auff jn.
+8:41 Vnd sihe / da kam ein Man / mit namen Jairus / der ein Oberster der Schulen war / vnd fiel Jhesu zu den füssen / vnd bat jn / Das er wolte in sein Haus komen /
+8:42 Denn er hatte ein einge Tochter bey zwelff jaren / die lag in den letzten zügen. Vnd da er hin gieng / drang jn das Volck.
+XREF: Matt. 9; Mar. 5.
+8:43 VND ein Weib hatte den Blutgang zwelff jar gehabt / die hatte alle jre narung an die Ertzte gewand / vnd kundte von niemand geheilet werden /
+8:44 Die trat hin zu von hinden / vnd rüret seines kleides Sawm an / Vnd also bald bestund jr der Blutgang.
+8:45 Vnd Jhesus sprach / Wer hat mich angerüret? Da sie aber alle leugneten / sprach Petrus vnd die mit jm waren / Meister / das Volck drenget vnd drücket dich / vnd du sprichst / Wer hat mich angerüret?
+8:46 Jhesus aber sprach / Es hat mich jemand angerüret / Denn ich füle / das eine Krafft von mir gegangen ist.
+8:47 Da aber das Weib sahe / das nicht verborgen war / kam sie mit zittern / vnd fiel fur jn / vnd verkündiget fur allem Volck / aus was vrsach sie jn hette angerüret / vnd wie sie were als bald gesund worden.
+8:48 Er aber sprach zu jr / Sey getrost meine Tochter / Dein glaube hat dir geholffen / Gehe hin mit frieden.
+XREF: Matt. 9; Mar. 5.
+8:49 DA er noch redet / kam einer vom gesinde des Obersten der Schule / vnd sprach zu jm / Deine Tochter ist gestorben / bemühe den Meister nicht.
+8:50 Da aber Jhesus das hörete / antwortet er jm / vnd sprach / Fürchte dich nicht / Gleube nur / so wird sie gesund.
+8:51 Da er aber in das Haus kam / lies er niemand hin ein gehen / denn Petrum vnd Jacobum vnd Johannem / vnd des kindes Vater vnd Mutter.
+8:52 Sie weineten aber alle vnd klageten sie. Er aber sprach / weinet nicht / Sie ist nicht gestorben sondern sie schlefft.
+8:53 Vnd sie verlachten jn / wusten wol das sie gestorben war.
+8:54 Er aber treib sie alle hin aus / nam sie bey der hand / vnd rieff / vnd sprach / Kind / stehe auff.
+8:55 Vnd jr Geist kam wider / vnd sie stund also bald auff. Vnd er befalh / Man solt jr zu essen geben.
+8:56 Vnd jre Eltern entsatzten sich. Er aber gebot jnen / das sie niemand sagten was geschehen war.

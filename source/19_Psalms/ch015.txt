@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 15
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 Ein Psalm Dauids. HERR / wer wird wonen in deiner Hütten? Wer wird bleiben auff deinem heiligen Berge?
+15:2 WEr on wandel ein her gehet / Vnd recht thut / Vnd redet die warheit von hertzen.
+15:3 Wer mit seiner Zungen nicht verleumbdet / Vnd seinem Nehesten kein arges thut / Vnd seinen Nehesten nicht schmehet.
+15:4 Wer die Gottlosen nichts achtet / Sondern ehret die Gottfürchtigen / Wer seinem Nehesten schweret / vnd helts.
+15:5 Wer sein Gelt nicht auff Wucher gibt / Vnd nimpt nicht Geschencke vber den Vnschüldigen / Wer das thut / der wird wol bleiben.

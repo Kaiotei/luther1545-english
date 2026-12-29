@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 13
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 Ein Psalm Dauids / vor zu singen.
+13:2 HERR / wie lang wiltu mein so gar vergessen? Wie lange verbirgestu dein Andlitz fur mir?
+13:3 Wie lange sol ich sorgen in meiner Seele / vnd mich engsten in meinem hertzen teglich? Wie lange sol sich mein Feind vber mich erheben?
+13:4 SChaw doch vnd erhöre mich HERR / mein Gott / Erleuchte meine augen / das ich nicht im Tode entschlaffe.
+NOTE: Mach mir das angesicht frölich.
+13:5 Das nicht mein Feind rhüme / Er sey mein mechtig worden / Vnd meine Widersacher sich nicht frewen / das ich niderlige.
+13:6 JCh hoffe aber dar auff / das du so gnedig bist / Mein hertz frewet sich / das du so gerne hilffest.
+13:7 Jch wil dem HERRN singen / Das er so wol an mir thut.

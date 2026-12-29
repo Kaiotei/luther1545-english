@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 8
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 A Psalm of Dauid, to sing before, on the Githith.
+8:2 LORD our Ruler, how glorious is your name in all lands, where one thanks you in heaven.
+8:3 Out of the mouth of young children and sucklings you have prepared a might, for the sake of your enemies, that you may destroy the enemy and the vengeful.
+XREF: Matth. 21.
+8:4 For I will see the heavens, the work of your fingers, the moon and the stars that you prepare.
+8:5 What is the human, that you remember him, and the child of man, that you take him up?
+XREF: Ebre. 2.
+8:6 You will let him be forsaken by God a little time, but with honor and adornment you will crown him.
+8:7 You will make him lord over the work of your hands; you have put everything under his feet,
+8:8 sheep and oxen altogether, and also the wild beasts,
+NOTE: Christians also shall have something to eat on earth.
+8:9 the birds under heaven, and the fish in the sea, and what goes in the sea.
+8:10 LORD our Ruler, how glorious is your name in all lands.

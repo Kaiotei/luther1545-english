@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 17
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 And the lot fell to the tribe of Manasse, for he is Joseph's first son; and it fell on Machir, the first son of Manasse, the father of Gilead; for he was a man fit for battle; therefore Gilead and Basan became his.
+17:2 But to the other children of Manasse among their families it also fell, namely to the children of Abieser, to the children of Helek, to the children of Asriel, to the children of Sechem, to the children of Hepher, and to the children of Semida. These are the children of Manasse, the son of Joseph, the male persons among their families.
+XREF: Num. 26.
+17:3 But Zelaphehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasse, had no sons, but daughters; and their names are these: Mahala, Noa, Hagla, Milca, Tirza.
+NOTE: Zelaphehad.
+17:4 And they stepped before Eleasar the priest and before Josua the son of Nun and before the chiefs, and said: The LORD has commanded Mose that he shall give us an inheritance among our brothers. And one gave them an inheritance among the brothers of their father, according to the command of the LORD.
+XREF: Num. 27.; Num. 36.
+17:5 But ten cords fell to Manasse, besides the land of Gilead and Basan that lies beyond the Jordan.
+17:6 For the daughters of Manasse took inheritance among his sons, and the land of Gilead became the other children of Manasse's.
+17:7 And the border of Manasse was from Asser on to Michmethath, which lies before Sechem, and reaches on the right to those of EnThapuah.
+17:8 For the land Thapuah became Manasse's, and the border of Manasse is at the children of Ephraim.
+17:9 After that it comes down to NahalKana, toward the midday side, to the brook-cities that are Ephraim's among the cities of Manasse. But from midnight the border of Manasse is at the brook, and ends at the sea;
+17:10 to Ephraim toward midday, and to Manasse toward midnight, and the sea is its border; and it shall touch Asser from midnight and Jsaschar from the morning.
+17:11 So now Manasse had among Jsaschar and Asser BethSean and its daughters, Jeblaam and its daughters, and those at Dor and its daughters, and those at EnDor and its daughters, and those at Taanach and its daughters, and those at Megiddo and its daughters, and the third part of Napheth.
+17:12 And the children of Manasse could not take these cities, but the Canaanites began to dwell in that same land.
+NOTE: Canaanites.
+17:13 But when the children of Jsrael became mighty, they made the Canaanites tributary, and did not drive them out.
+17:14 Then the children of Joseph spoke with Josua and said: Why have you given me only one lot and one cord of inheritance? And yet I am a great people, as the LORD has so blessed me.
+17:15 Then Josua said to them: Since you are a great people, then go up into the forest and hew it down there in the land of the Perizzites and giants, since the mountains of Ephraim are too narrow for you.
+17:16 Then the children of Joseph said: The mountains we will not obtain; for there are iron chariots with all the Canaanites who dwell in the valley of the land, near whom lies BethSean and its daughters, and Jesreel in the valley.
+17:17 Josua said to the house of Joseph, to Ephraim and Manasse: You are a great people, and since you are so great, you must not have one lot,
+17:18 but the mountain region shall be yours where the forest is; hew it down; so it will be the end of your lot, when you drive out the Canaanites who have iron chariots and are mighty.

@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 1
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 ES war ein Man: mit namen Tobias / aus dem stamme Naphthali / aus einer Stad in Obergalilea / vber Aser / an der strassen zur lincken seiten gegen dem Meer /
+1:2 Der selbige ward mit gefangen / zu den zeiten Salmanasser des königes in Assyrien. Vnd wiewol er also vnter Frembden gefangen war / ist er dennoch von Gottes wort nicht abgefallen /
+1:3 Vnd alles was er hatte / teilet er seinen mitgefangenen Brüdern vnd verwandten mitte.
+1:4 Vnd wiewol er der jüngste Man war / des stams Naphthali / so hielt er sich doch nicht kindisch.
+1:5 Vnd da sonst jederman den gülden Kelbern dienete / welche Jerobeam der könig Jsrael hatte machen lassen / Meidet er doch solchen Grewel /
+1:6 vnd hielt sich zum Tempel vnd Gottesdienst zu Jerusalem / vnd dienet da dem HERRN / vnd betet an den Gott Jsrael. Gab auch seine Erstlinge vnd Zehenden gantz trewlich /
+1:7 also / das er allezeit / im dritten jar / den Frembdlingen / Widwen vnd Waisen jren zehende gab.
+1:8 Solchs hielt er von Jugent auff / nach dem Gesetz des HERRN.
+XREF: 4. Reg. 17; 3. Reg. 12; Exo. 22; Exo. 23; Deut. 12; Deut. 18; Deut. 26.
+1:9 DA er nu erwachsen war / nam er ein Weib / aus dem stam Naphthali / mit namen Hanna / vnd zeugete mit jr einen Son / welchen er auch Tobiam nennete /
+1:10 Vnd lerete jn Gottes wort von Jugent auff / das er Gott fürchtet / vnd die sünde meidete.
+XREF: Num. 36.
+1:11 VND als er mit seinem gantzen Stam / mit seinem Weib vnd Kindern / vnter den Gefangenen weggefürt ward / in die stad Nineue /
+1:12 vnd jederman ass von opffern vnd speisen der Heiden / Hütet er sich vnd verunreinigt sich nicht mit solcher speise.
+1:13 Vnd weil er von gantzem hertzen den HERRN fürchtet / gab jm Gott gnade fur Salmanassar dem könige zu Assyrien /
+1:14 Das er jm erleubt frey zugehen / wo er hin wolt / vnd ausrichten was er zuthun hatte.
+1:15 So zoch er nu zu allen / die Gefangen waren / vnd tröstet sie mit Gottes wort.
+1:16 VND er kam in die stad Rages in Meden / vnd hatte bey sich zehen Pfund silbers / damit jn der König begabt hatte.
+1:17 Vnd da er vnter andern Jsraeliten / sahe einen mit namen Gabel aus seinem Stam / der seer arm war / that er jm dasselbige Gelt / vnd nam eine Handschrifft von jm.
+XREF: Jnfr. 4; Jnfr. 9.
+1:18 LAng aber hernach / nach dem tod Salmanassar / da sein son Senaherib nach jm regieret / welcher den kindern Jsrael feind war /
+1:19 gieng Tobias teglich zu allen Jsraeliten / vnd tröstet sie / vnd teilet einem jglichen mit von seinen Gütern / was er vermocht /
+1:20 Die Hungerigen speiset er / die Nacketen kleidet er / die Erschlagenen vnd Todten begrub er.
+1:21 Senaherib aber der König war geflohen aus Judea / da jn Gott geschlagen hatte / vmb seiner lesterung willen. Da er nu widerkam / war er ergrimmet / vnd lies viel der kinder Jsrael tödten / Der selbigen Leichnam verschaffte Tobias zubegraben.
+1:22 Als aber solchs der König erfuhr / hies er jn tödten / vnd nam jm alle seine Güter.
+1:23 Tobias aber flohe mit seinem Weibe vnd Sone / vnd hielt sich heimlich bey guten Freunden.
+XREF: 4. Reg. 19.
+1:24 ABer nach fünff vnd vierzig tagen / ward der König von seinen eigenen Sönen erschlagen /
+1:25 Vnd Tobias kam wider heim / vnd alle sein Gut ward jm widergegeben.

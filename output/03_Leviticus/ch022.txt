@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 22
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 And the LORD spoke with Mose and said,
+22:2 Say to Aaron and his sons that they abstain from the holy things of the children of Jsrael, which they sanctify to me, and not profane my holy name; for I am the LORD.
+NOTE: That is, as the Nazarei holily keep themselves apart and avoid, Nasaru etc. Namely, that they shall not eat of the offering unless they be entirely clean and holy.
+22:3 So now say to them, for their descendants: Whoever of your seed steps near to the holy things that the children of Jsrael sanctify to the LORD, and so defiles himself over them, his soul shall be rooted out before my face; for I am the LORD.
+22:4 Whoever of the seed of Aaron is leprous or has a flow shall not eat of the holy things until he becomes clean. Whoever touches an unclean body, or whose seed escapes in sleep,
+22:5 and whoever touches any vermin that is unclean to him, or a human who is unclean to him, and all that defiles him,
+22:6 whatever soul touches one of these is unclean until the evening, and shall not eat of the holy things, but shall first bathe his body with water.
+22:7 And when the sun has gone down and he has become clean, then he may eat of it; for it is his nourishment.
+22:8 A carcass, and what is torn by wild animals, he shall not eat, so that he does not become unclean by it; for I am the LORD.
+22:9 Therefore they shall keep my ordinances, so that they do not load sin on themselves and die by it when they profane themselves; for I am the LORD who sanctifies them.
+22:10 No other shall eat of the holy things, neither the priest's house-companion nor day-laborer.
+22:11 But when the priest buys a soul for his money, that one may eat of it; and what is born to him in his house, that may also eat of his bread.
+22:12 But when the priest's daughter becomes the wife of a stranger, she shall not eat of the holy heave.
+22:13 But if she becomes a widow or is cast out, and has no seed, and comes back to her father's house, then she shall eat of her father's bread, as when she was still a maid. But no stranger shall eat of it.
+22:14 Whoever errs by oversight and otherwise eats of the holy things shall add the fifth part to it and give it to the priest together with the holy thing,
+22:15 so that they do not profane the holy things of the children of Jsrael which they heave to the LORD,
+22:16 so that they do not load themselves with misdeed and guilt when they eat their sanctified things; for I am the LORD who sanctifies them.
+22:17 And the LORD spoke with Mose and said,
+22:18 Say to Aaron and his sons and all the children of Jsrael: Whatever Jsraelite or stranger in Jsrael will make his offering, whether it be any vow of theirs or of free will, which they will make to the LORD as a burnt offering, that it be acceptable to him from you,
+22:19 it shall be a male and without blemish, from cattle or lambs or goats.
+22:20 Everything that has a defect you shall not offer, for it will not be acceptable for you.
+NOTE: Malach. 1 complains very harshly about this point. For what is not fit nor good, that one gives to God and his servants, and wants to be stingy there. But he condemns such here as unacceptable, for he loves a cheerful giver.
+XREF: Deut. 15.; Deut. 17.; Mala. 1.; Eccl. 35.
+22:21 And whoever will make a thank offering to the LORD, a special vow or of free will, from cattle or sheep, it shall be without blemish, that it be acceptable; it shall have no defect.
+22:22 If it is blind or crippled, or maimed, or withered, or mangy, or scabby, then you shall not offer such to the LORD, and give no offering of it on the altar of the LORD.
+22:23 An ox or sheep that has an unusual limb or a blemished limb you may offer of free will; but it may not be acceptable for a vow.
+NOTE: Such as one that has only one ear or none, one eye or none, that lacks one or more feet, or is otherwise deformed and misshapen. It means, whoever will give, let him give something good, or let it be.
+22:24 You shall also offer to the LORD nothing crushed, or bruised, or torn, or that is wounded; and in your land you shall not do such.
+22:25 You shall also offer none of such from a stranger's hand as the bread of your God; for it is not fit and has a defect; therefore it will not be acceptable for you.
+22:26 And the LORD spoke with Mose and said,
+22:27 When an ox or lamb or goat is born, then it shall be seven days with its mother; and on the eighth day and after that one may offer it to the LORD, so it is acceptable.
+22:28 Whether it be an ox or lamb, one shall not slaughter it with its young on one day.
+22:29 But when you will make a praise offering to the LORD that is acceptable for you,
+22:30 then you shall eat it on the same day, and you shall keep nothing over until the morning; for I am the LORD.
+22:31 Therefore keep my commandment and do according to it; for I am the LORD,
+22:32 that you do not profane my holy name, and I be sanctified among the children of Jsrael; for I am the LORD who sanctifies you,
+22:33 who has led you out of Egypt-land, that I be your God, I the LORD.

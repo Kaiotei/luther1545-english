@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 34
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+34:1 VND Mose gieng von dem gefilde der Moabiter / auff den berg Nebo / auff die spitze des gebirgs Pisga / gegen Jeriho vber / Vnd der HERR zeiget jm das gantze land Gilead bis gen Dan /
+34:2 vnd das gantze Naphthali / vnd das land Ephraim vnd Manasse / vnd das gantze land Juda / bis an das eusserste Meer /
+34:3 vnd gegen Mittag / vnd die Gegend der breite Jeriho der Palmenstad bis gen Zoar.
+34:4 Vnd der HERR sprach zu jm / Dis ist das Land / das ich Abraham / Jsaac vnd Jacob geschworen habe / vnd gesagt / Jch wil es deinem Samen geben / Du hast es mit deinen augen gesehen / Aber du solt nicht hin vber gehen.
+XREF: Deut. 3.; Ge. 12.; Ge. 15.
+34:5 ALso starb Mose der knecht des HERRN daselbs / im Lande der Moabiter / nach dem wort des HERRN.
+NOTE: Mose stirbt.
+34:6 Vnd er begrub jn im Tal im Lande der Moabiter / gegen dem hause Peor / vnd hat niemand sein Grab erfahren / bis auff diesen heutigen tag.
+34:7 Vnd Mose war hundert vnd zwenzig jar alt / da er starb / Seine augen waren nicht tunckel worden / vnd seine krafft war nicht verfallen.
+NOTE: Mose alter 120. jar.
+34:8 Vnd die kinder Jsrael beweineten Mose im gefilde der Moabiter / dreissig tage / vnd wurden volendet die tage des weinens vnd klagens vber Mose.
+XREF: Deut. 31.
+34:9 JOsua aber der son Nun ward erfüllet mit dem Geist der weisheit / Denn Mose hatte seine hende auff jn gelegt / Vnd die kinder Jsrael gehorchten jm / vnd thaten wie der HERR Mose geboten hatte.
+34:10 Vnd es stund hin furt kein Prophet in Jsrael auff / wie Mose / den der HERR erkennet hette von angesicht /
+34:11 zu allerley Zeichen vnd Wunder / dazu jn der HERR sandte / das er sie thete in Egyptenland / an Pharao vnd an allen seinen Knechten / vnd an allen seinem Lande /
+34:12 vnd zu aller dieser mechtiger Hand vnd grossen Gesichten / die Mose thet fur den augen des gantzen Jsraels. - Ende der Bücher Mose.
+NOTE: Alij / Schrecken.

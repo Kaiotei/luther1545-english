@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 39
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+39:1 Do you know the time when the chamois give birth on the rocks? Or have you noticed when the hinds go pregnant?
+39:2 Have you counted their months, when they become full, or do you know the time when they give birth?
+39:3 They bow down when they give birth, and tear themselves and let out their young.
+39:4 Their young become fat and multiply in the grain, and go out and do not come back to them.
+XREF: Psal. 147.
+39:5 Who has let the wild beast go so free? Who has loosened the bands of the wild beast,
+39:6 to which I have given the field as a house, and the wilderness as a dwelling?
+39:7 It laughs at the tumult of the city; it does not hear the pounding of the driver.
+39:8 It looks to the mountains where its pasture is, and seeks where it is green.
+39:9 Do you think the unicorn will serve you and stay at your manger?
+39:10 Can you tie your yoke on it to make the furrows, so that it breaks up the valleys behind you?
+39:11 Can you rely on it because it is so strong? And will you let it labor for you?
+39:12 Can you trust it to bring your seed back to you and gather it into your barn?
+39:13 The feathers of the peacock are more beautiful than the wings and feathers of the stork,
+39:14 which leaves its eggs on the earth and lets the hot earth hatch them.
+39:15 It forgets that they might be trodden down, and that a wild beast might break them.
+39:16 It becomes so hard toward its young as if they were not its own; it does not regard that it labors in vain.
+39:17 For God has taken wisdom from it, and has given it no share of understanding.
+39:18 At the time when it goes up high, it exalts itself and laughs at both horse and man.
+39:19 Can you give the horse strength, or adorn its neck with its neighing?
+39:20 Can you frighten it like the locusts? That is the glory of its nostrils, what is terrible.
+NOTE: That is, it is only all the more defiant and spirited, and snorts as if boasting, where terrible things, such as battle and war, are at hand.
+39:21 It stamps on the ground and is bold with strength, and goes out to meet the armored men.
+39:22 It mocks fear and is not terrified, and does not flee from the sword.
+39:23 Even when the quiver rattles against it, and both spear and lance glitter,
+39:24 it trembles and rages and paws the earth, and does not heed the sound of the trumpets.
+NOTE: That is, it acts as if it cared nothing for what is yet so terrible.
+39:25 When the trumpet sounds loud, it says: Hurrah! And it smells the battle from afar, the shouting of the princes and the cheering.
+39:26 Does the hawk fly by your understanding, and spread its wings toward midday?
+39:27 Does the eagle fly so high at your command, that it makes its nest on high?
+39:28 In the rocks it dwells, and stays on the peaks of the rocks and in fortified places.
+39:29 From there it looks for food, and its eyes see far.
+39:30 Its young drink blood, and where a carcass is, there it is.

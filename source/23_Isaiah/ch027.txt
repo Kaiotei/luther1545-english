@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 27
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 ZV der zeit wird der HERR heimsuchen mit seim harten / grossen vnd starcken Schwert / beide den Leuiathan / der eine schlechte Schlange / vnd den Leuiathan / der eine krumme Schlange ist / vnd wird die Drachen im Meer erwürgen.
+27:2 ZV der zeit wird man singen von dem Weinberge des bosten weins.
+27:3 Jch der HERR behüte jn / vnd feuchte jn balde / Das man seiner bletter nicht vermisse / Jch wil jn tag vnd nacht behüten.
+27:4 GOtt zürnet nicht mit mir. Ah das ich möcht mit den Hecken vnd Dornen kriegen / So wolt ich vnter sie reissen / vnd sie auff einen hauffen anstecken.
+NOTE: Mortificatio est, non traditio in mortem Psal. 118 Castigans castigat me Dominus et morti non tradit me, Castigat ut pereat fiducia sui, et crescat fides etc.
+27:5 Er wird mich erhalten bey meiner Krafft / vnd wird mir friede schaffen / Frieden wird er mir dennoch schaffen.
+27:6 ES wird dennoch dazu komen / das Jacob wurtzeln wird / vnd Jsrael blühen vnd grünen wird / das sie den Erdboden mit Früchten erfüllen.
+27:7 Wird er doch nicht geschlagen / wie jn seine Feinde schlahen / vnd wird nicht erwürget / wie jn seine Feinde erwürgen.
+27:8 Sondern mit massen richtestu sie / vnd lessest sie los / wenn du sie betrübet hast mit deinem rauhen Wind / nemlich mit dem Ostwind.
+27:9 Darumb wird da durch die sunde Jacob auffhören / Vnd das ist der nutz dauon / das seine sunde weggenomen werden / Jn dem / das er alle steine des Altars machet / wie zustossen steine zu asschen / das keine Hayne noch Bilder mehr bleiben.
+NOTE: Das ist / alle jr Abgötterey.
+27:10 DEnn die feste Stad mus einsam werden / die schöne heuser verstossen vnd verlassen werden / wie eine Wüste / Das Kelber da selbs weiden vnd rugen / vnd daselbst Reiser abfressen.
+27:11 Jre Zweige werden für dürre brechen / das die weiber komen vnd fewr damit machen werden. Denn es ist ein vnuerstendig volck / Darumb wird sich auch jr nicht erbarmen der sie gemacht hat / vnd der sie geschaffen hat / wird jnen nicht gnedig sein.
+27:12 ZV der zeit wird der HERR worffen / von dem vfer des wassers bis an den bach Egypti / Vnd jr kinder Jsrael werdet versamlet werden / einer nach dem andern.
+NOTE: Wie man in der Tennen das Korn worffet.
+27:13 ZV der zeit wird man mit einer grossen Posaunen blasen / So werden komen die verlornen im lande Assur / vnd die verstossenen im lande Egypti / Vnd werden den HERRN anbeten / auff dem Heiligen berge zu Jerusalem.

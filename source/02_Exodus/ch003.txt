@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 3
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 MOse aber hütet der schafe Jethro seins Schwehers / des Priesters in Midian / vnd treib die Schafe enhinder in die wüsten / vnd kam an den berg Gottes Horeb.
+3:2 VND der Engel des HERRN erschein jm in einer fewrigen Flammen aus dem Pusch / Vnd er sahe / das der Pusch mit fewr brandte / vnd ward doch nicht verzeret /
+3:3 Vnd sprach / Jch wil dahin / vnd besehen dis gros Gesicht / warumb der Pusch nicht verbrennet.
+3:4 Da aber der HERR sahe / das er hin gieng zu sehen / rieff jm Gott aus dem Pusch / vnd sprach / Mose / Mose. Er antwortet hie bin ich.
+3:5 Er sprach / Trit nicht herzu / zeuch deine schuch aus von deinen Füssen / Denn der Ort / da du auffstehest / ist ein heilig land.
+3:6 Vnd sprach weiter / Jch bin der Gott deines Vaters / der Gott Abraham / der Gott Jsaac / vnd der Gott Jacob. Vnd Mose verhüllet sein angesicht / Denn er furchte sich Gott an zu schawen.
+XREF: Mat. 22.; Mar. 12.; Luc. 20.; Ebre. 11.
+3:7 VND der HERR sprach / Jch hab gesehen das Elend meins Volcks in Egypten / vnd habe jr geschrey gehöret vber die / so sie treiben / Jch hab jr Leid erkand /
+3:8 vnd bin ernider gefahren / das ich sie errette von der Egypter hand / vnd sie ausfüre aus diesem Lande / in ein gut vnd weit Land / Jn ein land / darinnen milch vnd honig fleusst / nemlich / an den ort der Cananiter / Hethiter / Amoriter / Pheresiter / Heuiter / vnd Jebusiter.
+3:9 Weil denn nu das geschrey der kinder Jsrael fur mich komen ist / vnd hab auch dazu gesehen jr angst / wie sie die Egypter engsten /
+3:10 So gehe nu hin / Jch wil dich zu Pharao senden / das du mein Volck / die kinder Jsrael aus Egypten fürest.
+XREF: Act. 7.
+3:11 MOse sprach zu Gott / Wer bin ich / das ich zu Pharao gehe / vnd füre die kinder Jsrael aus Egypten?
+3:12 Er sprach / Jch wil mit dir sein. Vnd das sol dir das Zeichen sein / das ich dich gesand habe / Wenn du mein Volck aus Egypten gefüret hast / werdet jr Gott opffern auff diesem Berge.
+3:13 Mose sprach zu Gott / Sihe / wenn ich zu den kindern Jsrael kome / vnd spreche zu jnen / Der Gott ewer Veter hat mich zu euch gesand / Vnd sie mir sagen werden / wie heisst sein Name? Was sol ich jnen sagen?
+3:14 Gott sprach zu Mose / Jch werde sein der ich sein werde. Vnd sprach / Also soltu zu den kindern Jsrael sagen / Jch werds sein / der hat mich zu euch gesand.
+NOTE: Wenn jr dahin kompt / so wil ich bey euch sein / vnd mich so erzeigen / Das jr erkennen solt / das ichs sey.
+3:15 VND Gott sprach weiter zu Mose / Also soltu zu den kindern Jsrael sagen / Der HERR ewr veter Gott / der Gott Abraham / der Gott Jsaac / der Gott Jacob / hat mich zu euch gesand / Das ist mein Name ewiglich / da bey man mich nennen sol fur vnd fur.
+3:16 Darumb so gehe hin / vnd versamle die Eltesten in Jsrael / vnd sprich zu jnen / Der HERR ewr veter Gott ist mir erschienen / der Gott Abraham / der Gott Jsaac / der Gott Jacob / vnd hat gesagt / Jch hab euch heimgesucht / vnd gesehen was euch in Egypten widerfaren ist /
+3:17 vnd hab gesagt / Jch wil euch aus dem elende Egypti füren / in das land der Cananiter / Hethiter / Amoriter / Pheresiter / Heuiter / vnd Jebusiter / Jn das Land darinne milch vnd honig fleusst.
+3:18 VND wenn sie deine stimme hören / so solt du / vnd die Eltesten in Jsrael hin ein gehen / zum Könige in Egypten / vnd zu jm sagen / Der HERR der Ebreer Gott / hat vns geruffen / So las vns nu gehen drey Tagereise in die wüsten das wir opffern dem HERRN / vnserm Gott.
+3:19 Aber ich weis / Das euch der könig in Egypten nicht wird ziehen lassen / On durch eine starcke Hand.
+3:20 Denn ich werde meine Hand ausstrecken / vnd Egypten schlahen mit allerley Wunder / die ich drinnen thun werde / Darnach wird er euch ziehen lassen.
+3:21 VND ich wil diesem Volck gnade geben fur den Egyptern / das / wenn jr ausziehet / nicht leer ausziehet /
+3:22 Sondern ein jglich Weib / sol von jrer Nachbarin vnd Hausgenossen fordern / silbern vnd gülden Gefess / vnd kleider / die solt jr auff ewr Söne vnd Töchter legen / vnd den Egyptern entwenden.
+XREF: Exo. 11.; Exo. 12.

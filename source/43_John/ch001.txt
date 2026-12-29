@@ -1,0 +1,69 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 1
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 JM anfang war das Wort / Vnd das wort war bey Gott / vnd Gott war das Wort.
+1:2 Das selbige war im anfang bey Gott.
+1:3 Alle ding sind durch dasselbige gemacht / vnd on dasselbige ist nichts gemacht / was gemacht ist.
+1:4 Jn jm war das Leben / vnd das Leben war das Liecht der Menschen /
+1:5 vnd das Liecht scheinet in der Finsternis / vnd die Finsternis habens nicht begriffen.
+XREF: Gen. 1.
+1:6 ES ward ein Mensch von Gott gesand / der hies Johannes.
+1:7 Derselbige kam zum zeugnis / das er von dem Liecht zeugete / auff das sie alle durch jn gleubten.
+1:8 Er war nicht das Liecht / sondern das er zeugete von dem Liecht.
+1:9 Das war das warhafftige Liecht / welchs alle Menschen erleuchtet / die in diese Welt komen.
+NOTE: Das ist / Christus ist das Liecht der welt / derselbige erleuchtet durchs Euangelium alle Menschen. Denn es wird allen Creaturen gepredigt vnd allen furgetragen / die Menschen sind vnd werden.
+1:10 Es war in der Welt / vnd die Welt ist durch dasselbige gemacht / vnd die Welt kandte es nicht.
+XREF: Matt. 3; Mar. 1; Luc. 3.
+1:11 ER kam in sein eigenthum / Vnd die seinen namen jn nicht auff.
+1:12 Wie viel jn aber auffnamen / denen gab er macht / Gottes Kinder zu werden / die an seinen Namen gleuben /
+1:13 Welche nicht von dem Geblüt / noch von dem willen des Fleisches / noch von dem willen eines Mannes / Sondern von Gott geboren sind.
+1:14 Vnd das Wort ward Fleisch / vnd wonet vnter vns / Vnd wir sahen seine Herrligkeit / eine herrligkeit / als des eingeboren Sons vom Vater / voller Gnade vnd Warheit.
+XREF: Matt. 1; Luc. 2.
+1:15 JOhannes zeuget von jm / rüffet vnd spricht / Dieser war es / von dem ich gesagt habe / Nach mir wird komen / der vor mir gewesen ist / denn er war ehe denn ich.
+1:16 Vnd von seiner Fülle haben wir alle genomen / Gnade vmb gnade /
+NOTE: Vnser gnade ist vns gegeben vmb Christus gnade / die jm gegeben ist. Das wir durch jn das Gesetz erfüllen / vnd den Vater erkennen / damit heucheley auffhöre / vnd wir ware rechtschaffene Menschen werden.
+1:17 Denn das Gesetz ist durch Mosen gegeben / Die Gnade vnd Warheit ist durch Jhesum Christ worden.
+1:18 Niemand hat Gott je gesehen / der eingeborne Son / der in des Vaters schos ist / der hat es vns verkündiget.
+1:19 VND dis ist das zeugnis Johannis / Da die Jüden sandten von Jerusalem Priester vnd Leuiten / das sie jn fragten / Wer bistu?
+1:20 Vnd er bekandte vnd leugnet nicht / vnd er bekandte / Jch bin nicht Christus.
+1:21 Vnd sie fragten jn / Was denn? Bistu Elias? Er sprach / ich bins nicht. Bistu ein Prophet? Vnd er antwortet / Nein.
+1:22 Da sprachen sie zu jm / Was bistu denn? Das wir antwort geben / denen / die vns gesand haben. Was sagestu von dir selbs?
+1:23 Er sprach / Jch bin eine stimme eines Predigers in der Wüsten / Richtet den weg des HERRN / wie der Prophet Jsaias gesagt hat.
+XREF: Matt. 3; Mar. 1; Luc. 3; Jesa. 40.
+1:24 VND die gesand waren / die waren von den Phariseern.
+1:25 Vnd fragten jn / vnd sprachen zu jm / Warumb teuffestu denn / so du nicht Christus bist / noch Elias / noch ein Prophet?
+1:26 Johannes antwortet jnen / vnd sprach / Jch teuffe mit wasser / Aber er ist mitten vnter euch getretten / den jr nicht kennet.
+1:27 Der ists / der nach mir komen wird / welcher vor mir gewesen ist / Des ich nicht werd bin / das ich seine Schuchriemen aufflöse.
+1:28 Dis geschach zu Betharaba jenseid des Jordans / da Johannes teuffet.
+NOTE: Oder / Bethbara / Jud. 7 vt mysterium consonet.
+1:29 DES andern tages / sihet Johannes Jhesum zu jm komen / vnd spricht / Sihe / Das ist Gottes Lamb / welchs der Welt sünde tregt.
+1:30 Dieser ists / von dem ich euch gesagt habe / Nach mir kompt ein Man / welcher vor mir gewesen ist / denn er war ehe denn ich /
+1:31 vnd ich kandte jn nicht / Sondern auff das er offenbar würde in Jsrael / darumb bin ich komen zu teuffen mit Wasser.
+1:32 VND Johannes zeugete / vnd sprach / Jch sahe das der Geist er ab fuhr wie eine Taube / vom Himel / vnd bleib auff jm /
+1:33 vnd ich kandte jn nicht. Aber der mich sandte zu teuffen mit Wasser / der selbige sprach zu mir / Vber welchem du sehen wirst den Geist erab faren / vnd auff jm bleiben / derselbige ists / der mit dem heiligen Geist teuffet.
+1:34 Vnd ich sahe es / vnd zeugete / Das dieser ist Gottes son.
+XREF: Math. 3; Mar. 1; Luc. 3.
+1:35 DES andern tags stund abermal Johannes / vnd zween seiner Jünger.
+1:36 Vnd als er sahe Jhesum wandeln / sprach er / Sihe / das ist Gottes Lamb.
+1:37 Vnd zween seiner Jünger höreten jn reden / vnd folgeten Jhesu nach.
+1:38 Jhesus aber wandte sich vmb / vnd sahe sie nach folgen / vnd sprach zu jnen / Was suchet jr? Sie aber sprachen zu jm / Rabbi (das ist verdolmetscht / Meister) Wo bistu zur herberge?
+1:39 Er sprach zu jnen / Kompt vnd sehets. Sie kamen vnd sahens / vnd blieben denselbigen tag bey jm. Es war aber vmb die zehende stunde.
+1:40 EJner aus den Zween / die von Johanne höreten / vnd Jhesu nachfolgeten / war Andreas der bruder Simonis Petri.
+1:41 Derselbige findet am ersten seinen bruder Simon / vnd spricht zu jm / Wir haben den Messias funden (welches ist verdolmetscht / der Gesalbete)
+NOTE: Christus Griechisch / Gesalbeter deudsch / vnd Messias Ebreisch / ist ein ding.
+1:42 Vnd füret jn zu Jhesu. Da jn Jhesus sahe / sprach er / Du bist Simon Jonas son / du solt Kephas heissen / das wird verdolmetscht / ein fels.
+1:43 DES andern tages / wolte Jhesus wider in Galilean ziehen / vnd findet Philippum / vnd spricht zu jm / Folge mir nach.
+1:44 Philippus aber war von Bethsaida aus der stad Andreas vnd Peters.
+1:45 Philippus findet Nathanael / vnd spricht zu jm / Wir haben den funden / von welchem Moses im Gesetz vnd die Propheten geschrieben haben / Jhesum Josephs son von Nazareth.
+1:46 Vnd Nathanael sprach zu jm / Was kan von Nazareth gutes komen? Philippus spricht zu jm / Kom / vnd sihe es.
+1:47 JHEsus sahe Nathanael zu sich komen / vnd spricht von jm / Sihe / ein rechter Jsraeliter / in welchem kein falsch ist.
+1:48 Nathanael spricht zu jm / Wo her kennestu mich? Jhesus antwortet / vnd sprach zu jm / Ehe denn dir Philippus rieff / da du vnter dem Feigenbawm warest / sahe ich dich.
+1:49 Nathanael antwortet vnd spricht zu jm / Rabbi / Du bist Gottes son / du bist der König von Jsrael.
+1:50 Jhesus antwortet / vnd sprach zu jm / Du gleubest weil ich dir gesagt habe / das ich dich gesehen habe vnter dem Feigenbawm / Du wirst noch grössers denn das sehen.
+1:51 Vnd spricht zu jm / Warlich warlich / sage ich euch / Von nu an werdet jr den Himel offen sehen / vnd die Engel Gottes hinauff vnd erab faren / auff des menschen Son.
+XREF: Gen. 28.

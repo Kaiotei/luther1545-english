@@ -1,0 +1,74 @@
+# Luther 1545 (Letzte Hand) — Lamentations (Klagelieder) 3
+# German short name: Kla
+# Folder: 25_Lamentations
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 JCH bin ein elender Man / der die Rute seines grimmes sehen mus.
+3:2 Er hat mich gefüret vnd lassen gehen ins finsternis / vnd nicht ins liecht.
+3:3 Er hat seine Hand gewendet wider mich / vnd handelt gar anders mit mir / fur vnd fur.
+3:4 Er hat mein Fleisch vnd Haut alt gemacht / vnd mein Gebein zurschlagen.
+3:5 Er hat mich verbawet / vnd mich mit gall vnd mühe vmbgeben /
+3:6 Er hat mich in finsternis gelegt / wie die Todten in der Welt.
+3:7 Er hat mich vermauret / das ich nicht heraus kan / vnd mich in harte Fessel gelegt.
+3:8 Vnd wenn ich gleich schrey vnd ruffe / so stopffet er die Ohren zu fur meinem Gebet.
+3:9 Er hat meinen weg vermauret mit Werckstücken / vnd meinen steig vmbkeret.
+3:10 Er hat auff mich gelauret / wie ein Beer / wie ein Lewe im verborgen /
+3:11 Er lesst mich des weges feilen / Er hat mich zerstücket vnd zu nicht gemacht /
+3:12 Er hat seinen Bogen gespannen / vnd mich dem pfeil zum Ziel gesteckt.
+3:13 Er hat aus dem Köcher in meine nieren schiessen lassen.
+3:14 Jch bin ein spot allem meinem Volck / vnd teglich jr Liedlin.
+3:15 Er hat mich mit bitterkeit gesettigt / vnd mit Wermut getrenckt.
+3:16 Er hat meine Zeene zu klein stücken zurschlagen / Er weltzet mich in der asschen.
+3:17 Meine Seele ist aus dem Friede vertrieben / Jch mus des guten vergessen.
+3:18 Jch sprach / Mein vermügen ist dahin / vnd meine Hoffnung am HERRN.
+3:19 Gedenck doch / wie ich so elend vnd verlassen / mit Wermut vnd Gallen getrenckt bin /
+3:20 Du wirst ja daran gedencken / denn meine Seele sagt mirs /
+3:21 Das neme ich zu hertzen / darumb hoffe ich noch.
+3:22 DJe güte des HERRN ist / das wir nicht gar aus sind / Seine barmhertzigkeit hat noch kein ende /
+3:23 Sondern sie ist alle morgen new / vnd deine Trew ist gros.
+3:24 Der HERR ist mein Teil / spricht meine Seele / darumb wil ich auff jn hoffen.
+3:25 DEnn der HERR ist freundlich dem / der auff jn harret / vnd der Seelen / die nach jm fraget.
+3:26 Es ist ein köstlich ding / gedültig sein / vnd auff die hülffe des HERRN hoffen.
+3:27 Es ist köstlich ding einem Man / das er das Joch in seiner Jugent trage.
+3:28 Das ein verlassener gedültig sey / wenn jn etwas vberfelt.
+3:29 Vnd seinen mund in den staub stecke / vnd der Hoffnung erwarte /
+3:30 Vnd lasse sich auff die Backen schlahen / vnd jm viel schmach anlegen.
+3:31 Denn der HErr verstösset nicht ewiglich /
+3:32 Sondern er betrübt wol / vnd erbarmet sich wider / nach seiner grossen Güte /
+3:33 Denn er nicht von hertzen die Menschen plagt vnd betrübt.
+3:34 Als wolt er alle die Gefangenen auff erden gar vnter seine Füsse zutretten /
+3:35 Vnd eins Mans recht fur dem Allerhöchsten beugen lassen.
+3:36 Vnd eins Menschen sach verkeren lassen / gleich als sehe es der HErr nicht.
+3:37 Wer thar denn sagen / das solches geschehe / on des HErrn befelh?
+3:38 Vnd das weder böses noch gutes kome aus dem munde des Allerhöhesten?
+3:39 Wie murren denn die Leute im leben also? Ein jglicher murre wider seine sünde.
+3:40 Vnd lasst vns forschen vnd suchen vnser wesen / vnd vns zum HERRN bekeren /
+3:41 Lasst vns vnser hertz / sampt den Henden / auffheben zu Gott im Himel /
+3:42 Wir / wir haben gesündigt / vnd sind vngehorsam gewest / Darumb hastu billich nicht verschonet.
+3:43 Sondern du hast vns mit zorn vberschüttet vnd verfolget / vnd on barmhertzigkeit erwürget /
+3:44 Du hast dich mit einer Wolcken verdeckt / das kein Gebet hindurch kundte /
+3:45 Du hast vns zu kot vnd vnflat gemacht vnter den Völckern.
+3:46 Alle vnser Feinde sperren jr maul auff wider vns /
+3:47 Wir werden gedruckt vnd geplagt / mit schrecken vnd angst /
+3:48 Meine Augen rinnen mit Wasserbechen / vber dem jamer der Tochter meines Volcks.
+3:49 Meine Augen fliessen / vnd können nicht ablassen / denn es ist kein auffhören da /
+3:50 Bis der HERR von Himel herab schaw vnd sehe drein /
+3:51 Mein Auge frist mir das Leben weg / vmb die Tochter meiner Stad.
+3:52 Meine Feinde haben mich gehetzt / wie einen Vogel / on vrsach /
+3:53 Sie haben mein Leben in einer Gruben vmbbracht / vnd steine auff mich geworffen /
+3:54 Sie haben auch mein heubt mit wasser vberschüttet / Da sprach ich / Nu bin ich gar dahin.
+3:55 Jch rieff aber deinen Namen an / HERR / vnten aus der Gruben /
+3:56 Vnd du erhöretest meine stim / Verbirg deine Ohren nicht fur meinem seufftzen vnd schreien /
+3:57 Nahe dich zu mir / wenn ich dich anruffe / vnd sprich / Fürcht dich nicht.
+3:58 Füre du HErr die sache meiner Seelen / vnd erlöse mein Leben /
+3:59 HERR schaw / wie mir so vnrecht geschicht / vnd hilff mir zu meim Rechten /
+3:60 Du sihest alle jre Rache vnd alle jre gedancken wider mich.
+3:61 HERR / du hörest jre schmach vnd alle jre gedancken vber mich /
+3:62 Die Lippen meiner Widerwertigen / vnd jr tichten wider mich teglich /
+3:63 Schaw doch / Sie gehen nider oder stehen auff / so singen sie von mir Liedlin.
+3:64 Vergilt jnen HERR / wie sie verdienet haben /
+3:65 Las jnen das hertz erschrecken / vnd deinen Fluch fülen /
+3:66 Verfolge sie mit grim / vnd vertilge sie vnter dem Himel des HERRN.

@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 15
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 And soon in the morning the high priests held a council with the elders and Scripture-learned, and the whole council besides. And they bound Jhesum, and led him away, and handed him over to Pilatus.
+NOTE: IIII. Christ handed over to Pilatus.
+15:2 And Pilatus asked him, Are you a king of the Jews? But he answered and said to him, You say it.
+15:3 And the high priests accused him hard.
+15:4 But Pilatus asked him again, and said, Do you answer nothing? See how hard they accuse you.
+15:5 But Jhesus answered nothing more, so that Pilatus also wondered.
+XREF: Mat. 27; Luc. 23; Joh. 18.
+15:6 But he used to release to them at the Passover feast one prisoner, whichever they desired.
+15:7 But there was one, named Barrabas, imprisoned with the rioters, who had committed a murder in the riot.
+15:8 And the people went up, and asked that he do as he used to.
+15:9 But Pilatus answered them, Do you want me to release to you the king of the Jews?
+NOTE: Pilatus speaks mockingly, as if he would say, Do you complain that this poor human is king? Then you are mad and foolish. As above, Matthew 27, who is called Christus.
+15:10 For he knew that the high priests had handed him over out of envy.
+15:11 But the high priests stirred the people, that he much rather release Barrabas to them.
+15:12 But Pilatus answered again, and said to them, What then do you want me to do with the one whom you accuse, that he is a king of the Jews?
+15:13 But they cried again, Crucify him.
+15:14 But Pilatus said to them, What evil has he done? But they cried still much more, Crucify him.
+15:15 But Pilatus thought to do enough for the people, and released Barrabas to them, and handed Jhesum over to them, that he be scourged and crucified.
+15:16 But the war-servants led him in into the judgment-house, and called the whole crowd together.
+15:17 And they put a purple on him, and wove a crown of thorns, and set it on him,
+15:18 and began to greet him, Be greeted, king of the Jews.
+15:19 And they struck his head with the reed, and spat on him, and fell on their knees, and prayed to him.
+XREF: Mat. 27; Luc. 23; Joh. 18.
+15:20 And when they had mocked him, they took the purple off him, and put his own clothes on him, and led him out, that they might crucify him.
+15:21 And they compelled one who was going past, named Simon of Cyrene, who came from the field, who was a father of Alexander and Rufus, that he carry the cross for him.
+15:22 And they brought him to the place Golgatha, which is interpreted, skull-place.
+NOTE: V. Christ's suffering on the cross.
+15:23 And they gave him myrrh in wine to drink, and he did not take it to himself.
+15:24 And when they had crucified him, they divided his clothes, and cast the lot for them, which of them should get what.
+15:25 And it was about the third hour when they crucified him.
+NOTE: That is, they began to deal that he be crucified. But about the sixth hour he is crucified, as the other evangelists write. But some think the text has been shifted here by the copyists, that in place of the letter s, which in Greek means six, there is the letter g, which means three, because they are not very unlike one another.
+15:26 And there was written above him what one charged him with, namely, A king of the Jews.
+15:27 And they crucified with him two murderers, one at his right and one at the left.
+15:28 Then the Scripture was fulfilled that says, He is reckoned among the evil-doers.
+XREF: Jesa. 53.
+15:29 And those who went past blasphemed him, and shook their heads, and said, Fie on you, how finely you break down the temple, and build it in three days.
+15:30 Help yourself now, and climb down from the cross.
+15:31 Likewise the high priests mocked him among themselves, together with the Scripture-learned, and said, He has helped others, and cannot help himself.
+15:32 If he is Christus, and king in Jsrael, then let him climb down from the cross now, that we see and believe. And those who were crucified with him also reviled him.
+XREF: Mat. 27; Luc. 23.
+15:33 And after the sixth hour, there was a darkness over the whole land until about the ninth hour.
+15:34 And about the ninth hour Jhesus called aloud, and said, Eli, Eli, lama asabthani? That is interpreted, My God, my God, why have you forsaken me?
+15:35 And some who stood there, when they heard that, said, See, he calls Elias.
+15:36 Then one ran, and filled a sponge with vinegar, and stuck it on a reed, and gave him drink, and said, Hold. Let us see whether Elias comes and takes him down.
+15:37 But Jhesus cried aloud, and departed. Psalm 22.
+15:38 And the curtain in the temple tore in two pieces, from the top to the bottom out.
+15:39 But the head-human who stood there opposite him, and saw that he departed with such a cry, said, Truly this human has been God's Son.
+XREF: Mat. 27; Mat. 23; Joh. 19.
+15:40 And there were also women there, who looked on at this from a distance. Among whom was Maria Magdalena, and Maria the mother of the little Jacobus and of Joses, and Salome,
+15:41 who had also followed after him when he was in Galilee, and had served, and many others who had gone up with him to Jerusalem.
+15:42 And in the evening, because it was the preparation-day, which is the fore-Sabbath,
+NOTE: VI. Christ buried.
+15:43 Joseph of Arimathia came, an honorable council-man, who also waited for the kingdom of God. He dared it, and went in to Pilatus, and asked for the corpse of Jhesu.
+15:44 But Pilatus wondered that he was already dead. And he called the head-man, and asked him whether he had been dead long.
+15:45 And when he learned it from the head-man, he gave Joseph the corpse.
+15:46 And he bought a linen, and took him down, and wrapped him in the linen, and laid him in a grave that was hewn in a rock, and rolled a stone before the grave's door.
+15:47 But Maria Magdalena and Maria of Joses looked on, where he was laid.

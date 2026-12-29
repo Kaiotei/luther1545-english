@@ -1,0 +1,1378 @@
+CHUNK 001 RESOURCES
+Genesis 1-3 and Romans 3
+Authority is USER_LAW.txt. The user supersedes the kit. Direct printed German to English. No English Bible was opened, compared, or used as a check.
+
+FILES ACTUALLY USED
+--------------------
+source/01_Genesis/ch001.txt
+source/01_Genesis/ch002.txt
+source/01_Genesis/ch003.txt
+source/45_Romans/ch003.txt
+MASTER_INSTRUCTION.txt
+  REGISTER: modern
+  Translate Luther's German, not the Hebrew or Greek behind it.
+  Do not lean on any English Bible.
+  Keep allein / alleine. Translate NOTE lines. Copy XREF lines unchanged.
+  HERR for the divine name = the LORD. Herr of a human = Lord or master.
+GLOSSARY.txt
+  allein = alone
+  Glaube = faith; Gottes glaube kept as God's faith
+  Gnade = grace
+  Gerechtigkeit / die fur Gott gilt = righteousness / the righteousness that avails before God
+  gerecht werden = become righteous. Not "be justified."
+  Gesetz = the Law; Werck = works
+  Euangelium = Gospel; Verheissung = promise
+  selig werden / selig machen = be saved / save
+  Fleisch = flesh; Welt = world; Friede = peace
+  furcht Gottes = the fear of God
+  Gewissen = conscience; Sünde = sin; Verdienst = merit; on verdienst = without merit
+  Erlösung = redemption; Vergebung = forgiveness
+  Heiden, against Jews = Gentiles; Beschneidung = circumcision
+  Helle = hell; Creutz = cross; Verdammnis = damnation
+  siehe / Sihe, modern register = see
+  on = without; nu = now; darumb = therefore; fur = for / before
+ORTHOGRAPHY.txt
+  v often = u; j often = i; J often = I; y often = i
+  / is a pause, not and/or
+  Frewlin = female; Menlin = male
+  geschach = happened; ander, in "the second day" = second
+  allzumal = all together
+  das may be the article or daß; denn may be than or for
+  That sheet no longer allows an English Bible check. USER_LAW.txt forbids it.
+SOURCE_AND_LICENSE.txt
+  Text is Luther 1545 Letzte Hand, public-domain Zefania XML LUT.1545.LH.
+  Romans 3:26 in the XML reads "vng gerecht mache," noted there as a likely slip for "vnd gerecht mache."
+  Verse numbers are the German numbers in the source files.
+
+WORDING KEPT FOR LATER JUSTIFICATION
+------------------------------------
+Feste = firm structure. The German noun is the firm thing set between the waters, which he then names Heaven. Not the English Bible word "firmament," and not an added "vault."
+wüst und leer = waste and empty.
+Da ward aus abend und morgen = from evening and morning came the day.
+Walfische = whales.
+jm zum Bilde = as an image for himself. zum Bilde Gottes = as the image of God.
+Menlin und Frewlin = a male and a female.
+Erdenklos = a clod of earth. lebendigen Odem = the living breath.
+gegen dem morgen = toward the morning.
+Mennin kept. The verse coins the name from Mann.
+an seinem Weibe hangen = hang on his wife.
+des Todes sterben = die the death.
+erden essen = eat earth. Erden in 3:19 = earth.
+zutretten = tread on. stechen = sting. Versen = heel.
+blossen hawenden Schwert = a bare hewing sword.
+Heua kept. The note derives it from Hai, life.
+Gnadenstuhl = throne of grace. Gnade is grace, not mercy.
+on zuthun des gesetzes = without any adding of the Law.
+Vorhaut = foreskin. aus dem glauben = by faith. durch den glauben = through faith.
+Das sey ferne = Let that be far.
+Gottes glaube = God's faith.
+3:28 = through faith alone.
+3:26 printed "vng gerecht mache" is translated as printed: "make unrighteous." It is not corrected to "and make righteous."
+gerecht werde = become righteous, not the English doctrinal word "justified."
+Heer = army. zugesellet = joined to. furgestellet = set before. Herr of the husband = lord.
+Gewürm = vermin. fur in the curse = before. das Trocken = the dry.
+3:23 note "al lein" read as allein and rendered alone.
+3:18 citations stay inside the verse. They are not an XREF line.
+Present-tense German verbs were left present in English where Luther wrote them so.
+
+NOT APPLIED
+-----------
+No glossary line was added. One open choice, for the user: Ruhm is "glory" in 3:23, where it is the honor they ought to have in God, and "boast" in 3:27, where it is the human boast that is excluded.
+
+GENESIS 4-5, SAME LAW
+---------------------
+Printed German only. Names kept as printed: Kain, Habel, Heua, Hanoch, Henoch, Methusalah.
+4:1 "den Man des HERRN" = the man of the LORD. Not "a man with the help of the LORD."
+4:7 "from" = pious. "angeneme" = acceptable. Not "if you do well."
+4:7 sin "ruget fur der thür" = rests before the door. Her will, rule over her.
+4:13 sin greater than that it may be forgiven. Not "greater than I can bear."
+4:21 Geiger und Pfeiffer = fiddlers and pipers.
+4:22 ertz und eisenwerck = ore and ironwork.
+4:25 erwürget = strangled.
+4:26 "predigen von des HERRN Namen" = preach of the LORD's name. Not "call upon the name."
+5:1 geschlecht = lineage. gleichnis = likeness. Not "image" here. He uses Bild in 5:3.
+5:22 and 5:24 göttlich Leben = a divine life. Not "walked with God."
+5:24 "nam jn hin weg" and "nicht mehr gesehen" = took him away, and he was no longer seen.
+Sindflut in the note = sin-flood.
+
+GENESIS 6-8, SAME LAW
+---------------------
+Kasten = chest. Not a borrowed name for the vessel.
+tennen Holtz = fir wood. Ellen = ells. Sindflut = sin-flood.
+6:3 They will no longer let my Spirit chastise them. A term of one hundred and twenty years. Not "strive."
+6:4 Tyrannen = tyrants. beschlieffen = lay with. Not a borrowed name for the offspring.
+6:6 rewet = it rued him.
+6:8 Gnade = grace.
+6:9 from = pious. göttlich Leben = a divine life.
+6:11 frevel = outrage.
+7:1 Gerecht ersehen = seen righteous. Not "justified."
+7:4 wesen = being.
+7:15 lebendiger Geist = a living spirit. 7:22 lebendiger Odem = a living breath. 7:22 im Trocken = in the dry.
+7:23 Allein = Noah alone remained over.
+8:4 lies sich nider = the chest let itself down.
+8:11 Vesperzeit = vespers-time. Oleblat = olive leaf. The note: the leaf means the Gospel; oil means mercy and peace.
+8:13 dach = roof.
+8:21 lieblichen Geruch = lovely smell. tichten = devising. von Jugent auff = from youth on. schlahen = strike.
+
+GENESIS 9-11, SAME LAW
+----------------------
+9:4 Alleine = Alone, do not eat the flesh that still lives in its blood.
+9:5 rechen = avenge. 9:6 zu seinem Bilde = for his image. weltlich Schwert = worldly sword.
+9:13 Bogen = bow. Not a borrowed name for the sign.
+9:22 scham = shame. 9:25 Knecht = servant. 9:26 Gelobet = praised.
+9:27 breite aus = spread out. Hütten = huts.
+10 names kept as printed, including Gasa, Sodoma, RehobothJr, Vz, Vr, Jauan, Heuila.
+10:5 Heiden = heathen. 10:8 Herr = lord. 10:9 fur dem HERRN = before the LORD.
+10:25 note: In German, a division.
+11:1 einerley zungen und sprache = one and the same tongue and language.
+11:2 gen Morgen = toward the morning. eben Land = a level land.
+11:3 Ziegel streichen = strike bricks. thon zu kalck = clay for lime.
+11:5 Menschenkinder = children of humans.
+11:9 Babel, because he confused the language. Note: a mixing or a confusion.
+11:28 Vr in Chaldea. 11:30 vnfruchtbar = unfruitful.
+
+GENESIS 12-14, SAME LAW
+-----------------------
+12:1 Freundschafft = kinship. Vaterland = fatherland.
+12:5 Seelen = souls begotten. 12:6 hayn More = grove More. Sichem, Cananiter as printed.
+12:8 gegen Morgen / gegen abend = toward the morning / toward evening. predigte = preached of the name.
+12:9 mittag = midday. 12:10 Thewrung = dearth. Frembdling = stranger. Egypten, Egypter, Pharao as printed.
+12:12 erwürgen = strangle. 12:13 Seele bey dem Leben = soul remain with life.
+13 directions kept: midday, morning, midnight, evening. Not renamed as compass points.
+13:4 predigt = preaches of the name. 13:10 Sodoma and Gomorra as printed. wasserreich = rich in water.
+13:12 Sodom as printed in that verse. 13:16 staub = dust, because he wrote staub.
+13:18 Hayn Mamre = grove Mamre.
+14 names kept as printed, including Kedor Laomor and KedorLaomor, AstarothKarnaim, HazezonThamar, Melchisedech.
+14:1 Heiden = heathen. 14:3 Saltzmeer = Salt Sea. 14:5 Risen = giants, his word.
+14:10 Thongruben = clay-pits. 14:13 auslender = foreigner.
+14:18 brot und wein = bread and wine. höhesten = the highest. Note: he feeds the guests; Christ feeds the world with the Gospel.
+14:20 gelobet = praised. Zehenden = the tenth. 14:23 faden / schuchrimen = thread / shoe-strap.
+
+GENESIS 15-22, SAME LAW
+-----------------------
+15:2 Hausuogt = house-steward. Elieser of Damasco. HErr HERR = Lord LORD.
+15:6 gleubte / rechent zur Gerechtigkeit = believed, and he reckoned that to him for righteousness. Not "justified."
+15:9 dreyierig = three-year. Dordeltaube = turtledove. 15:16 vier Mansleben = four men's lives. Missetat = iniquity.
+15:18 Egypti, Phrat, and the people-names as printed. Risen = giants.
+16:13 Du Gott sihest mich = You, God, see me. 16:14 a well of the Living One who has looked at me. Jsmael in 16:15, Ismael in 16:16, as printed.
+17:1 from = pious. allmechtige = almighty. 17:5 note: high father / father of the heap.
+17:7 note keeps Ledorotham. 17:11 vorhaut = foreskin. 17:19 Jsaac as printed.
+18:2 note: Dreifaltigkeit = threefoldness. 18:3 gnade = grace. 18:10 and 18:14 so ich lebe = so I live.
+18:12 mein Herr = my lord. wollust = lust. 18:23 Gerechten / Gottlosen = righteous / godless.
+18:25 Das sey ferne = Let that be far. 18:27 Erde und Asschen = earth and ashes.
+19:8 Alleine = Alone, do nothing to these men. 19:24 Schwebel und Fewr from the LORD from heaven. 19:26 Saltzseule = salt-pillar.
+19:38 das kind Ammi = the child Ammi.
+20:3 des tods = of death. eheweib = wedded wife. 20:4 erwürgen = strangle. 20:7 des tods sterben = die the death.
+20:13 note: into the wandering, as if they were many, and yet one God. 20:16 Decke der augen = cover of the eyes.
+21:1 printed "thet mir jr" read as "did with her." 21:6 lachen = laughter. 21:9 Spötter = mocker.
+21:31 note: Swear-spring, Oath-spring, Seven-spring. BerSaba as printed.
+22:1 Versuchte = tried. 22:2 einigen = only. Brandopffer = burn-offering. schaf = sheep.
+22:10 schlachtet = slaughter. 22:14 Der HERR sihet = The LORD sees. The Latin note is put into English.
+22:18 note: does not become righteous through his faith for himself; he is already righteous. vt supra = as above.
+
+GENESIS 23-26, SAME LAW
+-----------------------
+23:2 Heubtstad = head-city. Note: Kiriath Arba = the Four-city.
+23:4 Erbbegrebnis = hereditary burial-place. 23:9 zwifache Höle = double cave.
+23:15 Sekel = shekel. Note: a quarter-gulden, weighed like gold.
+24:2 Hüffte = hip. 24:4 Freundschafft = kinship. 24:8 Alleine = Alone, do not bring my son back.
+24:10 Mesopotamian as printed. 24:14 Dirne = girl. 24:21 gnad = grace.
+24:27 printed "dei" read as "who." Gelobet = praised. 24:47 note put into English, including the Latin.
+24:55 einen tag oder zehen = a day or ten. 24:62 brunnen des Lebendigen und Sehenden = well of the Living One and Seeing One.
+25 names kept as printed: Ketura, Simron, Jaksan, and the rest. 25:6 Morgenland = morning-land.
+25:8 rügigem alter = a restful age. lebens sat = satisfied with life.
+25:27 from = pious. Ackerman = field-man. 25:28 printed "blieb" read as loved.
+25:30 rote gericht = red dish. Note: reddish. 25:34 Linsengericht = lentil-dish.
+26:1 Thewrung = dearth. 26:7 erwürgen = strangle. 26:11 des tods sterben = die the death.
+26:20 Eseck = wrong. 26:21 Sitna = resistance; Satan = an opposer. 26:22 Rehoboth = room.
+26:28 mit sehenden augen = with seeing eyes. 26:33 Saba = oath or fullness; Ber = spring.
+26:35 eitel hertzeleid = nothing but heart-sorrow.
+
+GENESIS 27-30, SAME LAW
+-----------------------
+27:1 grössern = greater. 27:15 kleinern = smaller. 27:3 zeug, köcher, bogen = gear, quiver, bow.
+27:11 rauch / glat = hairy / smooth. 27:28 fertigkeit = fatness. taw = dew.
+27:29 zu fusse fallen = fall at the foot. Herr = lord.
+27:36 note: Ekeb = foot-sole. Jacob = under-treader. Euangelium = Gospel.
+27:40 Schwert = sword. Joch = yoke. 27:41 erwürgen = strangle. 27:45 zorn = wrath.
+28:3 hauffen völcker = a heap of peoples. 28:11 schaffen = to sleep, as the verse continues.
+28:12 Leiter = ladder. 28:13 note: Heiland = Savior. Euangelium = Gospel.
+28:14 Abend, Morgen, Mitternacht, Mittag kept as his directions. staub = dust.
+28:17 Gotteshaus = God's house. Pforte = gate. Note put into English, including the Latin.
+28:18 Mal = mark. öle = oil. 28:19 BethEl, Lus as printed. 28:22 Zehenden = the tenth.
+29:1 gegen Morgen = toward the morning. 29:17 Blöde gesicht = a dull sight.
+29:21 beylige = lie with. 29:31 vnwerd = unvalued. vnfruchtbar = unfruitful.
+29 notes: Ruben = look-child. Simeon = hearer. Leui = attached. Juda = confessor or thanks-sayer.
+30:6 Dan = judgment. 30:8 Naphthali = turned about. 30:11 Gad = ready for the fight.
+30:13 Asser = blessed. 30:14 Dudaim kept. The note says no one knows what they are.
+30:18 Jsaschar = wage. 30:20 Sebulon = a dwelling-with. 30:21 Dina = a matter or a judgment.
+30:24 Joseph = an increase. 30:27 gnade = grace. 30:30 durch meinen fus = through my foot.
+30:32 flecket = speckled, bundt = pied, schwartz = black. 30:33 gerechtigkeit = righteousness.
+30:37 Papelnbawm, Haseln, Castaneen = poplar, hazel, chestnut. 30:41 Früelinge / Spetlinge = early ones / late ones.
+
+GENESIS 31-33, SAME LAW
+-----------------------
+31:3 Freundschafft = kinship. 31:7 geteuscht = deceived. zehen mal = ten times.
+31:19 Götzen = idols. 31:30 Götter = gods. Kept distinct.
+31:20 Hertz stelen = steal the heart. Note: behind another's knowledge.
+31:27 Paucken und Harffen = drums and harps. 31:42 Furcht Jsaac = the fear of Jsaac.
+31:47 Jegar Sahadutha and Gilead as printed. Note: Gilead = a witness-heap, and the Scripture.
+31:54 schwur bey der Furcht = swore by the fear.
+32:3 Gottes Heere = God's armies. Mahanaim = army-camp.
+32:7 gnade = grace. 32:11 barmhertzigkeit = mercy. trewe = faithfulness. Stab = staff.
+32:25 blieb allein = remained alone. Note: wrestling from the dust.
+32:26 hüfft = hip. 32:29 JsraEl as printed. Note: from Sara, fight or overpower. Zorn = wrath.
+32:31 von angesicht = from the face. Seele genesen = soul recovered. Pniel as printed. Creutz = cross.
+32:33 spanader = span-sinew.
+33:8 Heer = army. gnade = grace. 33:14 note: Gleubigen = believers. Werckheiligen = work-saints.
+33:17 Suchoth kept. 33:19 hundert grosschen = a hundred groschen. Note: Or sheep.
+33:20 rieff an = called on. starcken Gottes Jsrael = the strong God of Jsrael.
+
+GENESIS 34-37, SAME LAW
+-----------------------
+34:2 beschlieff = lay with. schwechet = weakened. 34:4 Meidlin = little maid.
+34:7 narrheit = a folly. zornig = wrathful. 34:11 gnade = grace. 34:12 Morgengabe = morning-gift.
+34:14 vnbeschnitten = uncircumcised. 34:25 erwürgeten = strangled. scherffe des schwerts = sharpness of the sword.
+34:30 stincke = stink. geringer Hauffe = a small heap. 34:31 Huren = a whore.
+35:4 Ohrenspangen = ear-clasps. Note put into English, including the Latin.
+35:7 ElBethEl = God at BethEl. 35:8 Klageiche = the lament-oak.
+35:14 Tranckopffer = drink-offering. Note: that was wine. 35:18 BenOni = son of my pain. BenJamin = son of the right.
+35:21 thurn Eder = tower Eder. 35:27 Heubtstad = head-city.
+36 names kept as printed, including Jehus and Jeus, Gaetham, Ahalibama, Maulpferde = mules.
+37:2 printed "dei" read as "the." 37:3 bundten Rock = a pied coat.
+37:19 Treumer = dreamer. 37:20 erwürgen = strangle. 37:25 Würtz, Balsam, Myrrhen = spice, balsam, myrrh.
+37:28 zwenzig Silberling = twenty silver-pieces. 37:35 note: that was Jsaac.
+37:36 kemerer und hofemeister = chamberlain and court-master. Pharao, Potiphar as printed.
+
+GENESIS 38-50, SAME LAW
+-----------------------
+38:8 Samen erwecken = raise up seed. 38:15 Hure = whore. 38:18 Ring, Schnur, Stab = ring, cord, staff.
+38:26 gerechter = more righteous. Not "justified." 38:29 Perez = a tearer. 38:30 Serah = rising.
+39:2 glückselig = fortunate. 39:4 gnade = grace. 39:9 On dich = except you. 39:21 Hulde and gnade kept distinct: favor and grace.
+40:1 Schenck / Becker = cupbearer / baker. 40:13 Heubt erheben = lift up the head. 40:14 Barmhertzigkeit = mercy. 40:19 Galgen = gallows. 40:20 Jartag = year-day.
+41:5 Ehern = ears. 41:8 Warsager = soothsayers. 41:27 Thewre zeit = dear time.
+41:40 Alleine = Alone, the royal seat. 41:42 weisser Seiden = white silk. 41:43 Landesuater = father of the land. Abrech left as his German rendering.
+41:45 heimlichen Rat = the secret counsel. 41:51 Manasse = forgotten. 41:52 Ephraim = grown.
+42:9 Kundschaffer = spies. 42:38 allein = he alone has remained over.
+43:1 Thewrung = dearth. 43:11 fruit names kept; the note says they are uncertain. 43:14 barmhertzigkeit = mercy. 43:29 gnedig = gracious. 43:32 grewel = abomination.
+44:9 des tods = of death. 44:16 rechtfertigen = justify, because that is the verb. Missethat = iniquity. 44:18 zorn = wrath. 44:20 allein = alone.
+45:8 Vater / Herr / Fürst = father / lord / prince. 45:22 Feierkleid = feast-garment. Silberling = silver-pieces.
+45:26 note put into English, including the Latin. 46:1 BerSeba as printed; 46:5 BerSaba as printed. Names in the list kept as printed.
+47:4 note: guest, stranger, not citizens of this world. 47:9 Walfart = wandering. 47:18 nicht allein = not the money alone.
+47:19 Leibeigen = body-owned. 47:25 gnade = grace. 47:29 Hüfften = hips. liebe und trew = love and faithfulness.
+48:4 hauffen Volcks = a heap of people. 48:16 erlöset = redeemed. Note: Christ, the God to be sent.
+48:22 Sichem, as the note says. 49:3 Priesterthum / Königreich = priesthood / kingdom.
+49:6 Kirchen = church. erwürget = strangled. 49:10 Helt = hero. Silo kept, and his note: the fortunate one, a hero.
+49:18 Heil = salvation. 49:19 Heer = army. 49:26 Nasir kept. 49:28 stemme = stems.
+50:2 salbeten = anointed. 50:4 gnade = grace. 50:8 Alleine = Alone, their children, sheep, and oxen.
+50:10 tennen Atad = threshing-floor Atad. 50:17 vergib = forgive. Missethat = iniquity. Sünde = sin.
+50:19 vnter Gott = under God. 50:23 Gelied = link. 50:26 Lade = a chest.
+
+MATTHEW 1-5, SAME LAW
+---------------------
+Names kept as printed: Jhesus, Christus, Dauid, Marie, Mariam, EmanuEl, Nazarenus, Jsaias, Jsaiam.
+1:19 from = pious. 1:21 selig machen = save. 1:23 verdolmetschet = interpreted.
+2:1 Weisen = the wise. Note: Magos were nature-knowers and priests. Morgenland = morning-land.
+2:6 Hertzog = duke. Herr = lord. 2:11 Weyrauch und Myrrhen = frankincense and myrrh.
+2:18 note: Helle = hell. Christenheit = Christendom.
+3:1 Teuffer = baptizer. 3:2 busse = repentance. Himelreich = kingdom of heaven.
+3:7 Zorn = wrath. 3:12 Worffschauffeln = winnowing-shovels. Tenne = threshing-floor.
+3:15 note: Gott allein = God alone. gerecht mache = make righteous. gerechtfertiget = justified, because that is the verb.
+4:1 versucht = tried. Versucher = tester. Teufel = devil.
+4:4 alleine = not from bread alone. 4:10 allein = serve him alone.
+4:15 heidnisch = heathen. 4:23 Euangelium = Gospel. Schulen = schools.
+4:24 Monsüchtigen = moon-sick. Gichtbrüchigen = gout-broken.
+5:3 Selig = blessed. geistlich arm = spiritually poor. 5:5 Senfftmütigen = the gentle-minded.
+5:6 Gerechtigkeit = righteousness. 5:7 Barmhertzigkeit = mercy. 5:9 Friedfertigen = peace-makers.
+5:17 Gesetz = the Law. 5:20 note: piety stands alone in outward works.
+5:22 Racha kept. hellischen Fewrs = hellish fire. 5:26 heller kept.
+5:46 Zölner = toll-collectors. Note: Publicani, godless heathen. 5:48 volkomen = complete.
+
+MATTHEW 6-8, SAME LAW
+---------------------
+6:1 Almosen = alms. 6:2 Schulen = schools. Heuchler = hypocrites.
+6:7 Heiden = heathen. 6:9 geheiliget = sanctified. 6:11 teglich Brot = daily bread.
+6:12 Schulde = debts. 6:13 versuchung = temptation. erlöse = redeem. vbel = the evil.
+6:14 feile = failings. 6:23 Schalck = a rogue. 6:24 Mammon kept. herrn = lords.
+6:27 elle = ell. 6:30 Kleingleubigen = little-believers. 6:33 Gerechtigkeit = righteousness.
+6:34 Plage = plague. Note: daily work.
+7:3 Splitter / Balcken = splinter / beam. 7:6 Heiligthum = the holy thing. Sew = sows.
+7:13 Verdamnis = damnation. 7:15 reissende Wolffe = tearing wolves.
+7:21 HErr = Lord. 7:22 Teufel = devils. 7:23 Vbeltheter = evil-doers.
+7:24 note: Glaube = faith. Sünde = sin. Hellen = hell. öle = oil.
+8:2 Aussatz = the setting-out. gnade = grace. 8:6 Gichtbrüchig = gout-broken.
+8:9 Kriegsknechte = war-servants. 8:11 Morgen / Abend = morning / evening. Heiden = heathen. Werckheiligen = work-saints.
+8:14 note: ague in German, fever is Latin. 8:17 Schwacheit = weakness. Seuche = plague.
+8:20 des Menschen son = the son of man. 8:28 Gergesener as printed. 8:30 Sew = sows.
+
+MATTHEW 9-16, SAME LAW
+----------------------
+9:2 Gicht = gout. vergeben = forgiven. 9:13 Barmhertzigkeit = mercy. busse = repentance. Fromen = the pious. Note: selig machen = save.
+9:15 Breutgam = bridegroom. 9:17 Most = must. Schleuche = skins. 9:20 Blutgang = blood-flow. 9:27 erbarm dich = have mercy.
+10 names kept as printed, including Judas Jscharioth and Simon von Cana. Note: the pious Judas.
+10:5 Heiden = heathen. 10:8 Aussetzigen = the set-out ones. 10:9 note: Mammon. 10:22 selig = saved. 10:28 Helle = hell.
+10:34 Schwert = sword. 10:38 Creutz = cross. 10:41 Gerechten = a righteous one.
+11:5 Euangelium = Gospel. 11:6 selig = blessed. 11:11 Teuffer = baptizer. Note: Christ.
+11:19 rechtfertigen = justify. Zölner = toll-collectors. 11:21 busse = repentance. 11:23 Helle = hell.
+11:25 HERR = Lord of heaven and earth. Note: the Gospel and faith. 11:29 Senfftmütig = gentle-minded. Demütig = humble. Ruge = rest. Creutz = cross.
+12:1 Ehren = ears. 12:4 allein = for the priests alone. Schawbrot = show-bread. 12:7 Barmhertzigkeit = mercy.
+12:18 Heiden = heathen. Gericht = judgment. 12:32 heiligen Geist = Holy Spirit. Note: an eternal debt.
+12:37 gerechtfertiget = justified. verdampt = condemned. 12:40 Walfisch = whale. 12:42 Mittag = midday.
+13:11 Geheimnis = secret. 13:16 selig = blessed. 13:31 note: Euangelium makes righteous those who believe. Gesetz and werck do not.
+13:33 Sawerteig = sour-dough. 13:39 Teufel = the devil. 13:44 note: gnade and gerechtigkeit without merit.
+14:1 Vierfürsten = four-princes. 14:2 Teuffer = baptizer. 14:6 Jarstag = year-day.
+14:13 and 14:23 alleine = alone. 14:31 Kleingleubiger = little-believer.
+15:4 des Tods sterben = die the death. 15:13 note: works God does not work are sin. 15:22 printed "don" read as "you."
+15:26 Hunde = dogs. 15:27 Hündlin = little dogs.
+16:8 Kleingleubigen = little-believers. 16:16 Christus, des lebendigen Gottes Son.
+16:18 Gemeine = congregation. Hellen = hell. 16:19 binden / lösen = bind / loose.
+16:24 Creutz = cross. 16:26 Seele = soul. 16:28 note: whoever believes in me will not see death.
+
+MATTHEW 17-20, SAME LAW
+-----------------------
+17:4 Hütten = huts. 17:8 Jhesum alleine = Jhesus alone. 17:13 Teuffer = baptizer.
+17:15 Monsüchtig = moon-sick. 17:17 Art = kind. 17:24 Zinsgrosschen = tax-groschen.
+17:27 Stater kept. Note: a lot, a half gulden.
+18:6 Mülstein = millstone. 18:9 hellische Fewr = hellish fire. 18:11 selig machen = save.
+18:15 alleine = rebuke him alone. 18:17 Gemeine = congregation. Heiden = heathen. Zölner = toll-collector.
+18:24 zehen tausent Pfund = ten thousand pounds. 18:28 hundert Grosschen = a hundred groschen.
+18:32 Schalckknecht = rogue-servant. 18:35 Feile = failings.
+19:5 hangen = hang on his wife. ein Fleisch = one flesh. 19:12 Verschnitten = cut ones.
+19:16 ewige Leben = eternal life. 19:17 der einige Gott = the only God. 19:21 volkomen = complete.
+19:25 selig werden = be saved. 19:28 Widergeburt = rebirth. geschlechte = lineages.
+20:2 Grosschen = groschen. 20:16 auserwelet = chosen out. 20:19 creutzigen = crucify. Heiden = heathen.
+20:22 note: crucified before it is glorious. 20:28 Erlösung = redemption. 20:30 erbarm dich = have mercy.
+
+MATTHEW 21 THROUGH MARK 2, SAME LAW
+-----------------------------------
+Ten-chapter sitting. Checker now also fails a verse still identical to the German, and a split "al lein."
+21:9 Hosianna. Note: Ah, help, or give fortune and salvation. 21:19 alleine Bletter = leaves alone.
+21:21 nicht allein = not the fig-tree alone. 21:31 Zölner und Huren = toll-collectors and whores. selig = saved.
+22:12 note: Glaube = faith. Werckheiligen = work-saints. 22:14 aus erwelet = chosen out.
+22:37 HERRN = LORD. 22:44 HERR / Herrn = the LORD / my lord.
+23:5 Denckzedel = remembrance-slips. 23:14 Verdamnis = damnation. 23:15 hellen = hell.
+23:23 Gericht, Barmhertzigkeit, Glauben = judgment, mercy, faith. 23:28 from = pious.
+24:13 selig = saved. 24:14 Euangelium = Gospel. 24:22 Ausserweleten = chosen-out ones.
+24:36 allein = my Father alone. 24:38 Sindflut = sin-flood. Arche = ark.
+25:1 note: öle = oil. glaube = faith. gnade = grace. 25:21 fromer = pious.
+26:10 note: glaube allein = faith alone. 26:15 dreissig Silberling = thirty silver-pieces.
+26:28 vergebung der sünden = forgiveness of sins. 26:41 anfechtung = assault.
+27:6 Gottes kasten = God's chest. Blutgeld = blood-money. 27:19 Gerechten = righteous one.
+27:33 Scheddelstet = skull-place. 27:46 Eli, Eli, lama Asabthani kept, with his German.
+28:19 heiligen Geists = Holy Spirit. End line kept.
+Mark 1:1 Euangeli = Gospel. 1:4 busse = repentance. 1:13 versucht = tried.
+Mark 2:7 allein Gott = God alone. 2:17 Gerechten = the righteous. 2:26 Schawbrot = show-bread.
+
+MARK 3-12, SAME LAW
+-------------------
+Ten-chapter sitting. 3:17 Bnehargem = thunder-children. Note: Euangelium = Gospel.
+3:22 Beelzebub = arch-fly. 3:29 heiligen Geist = Holy Spirit. vergebung = forgiveness.
+4:10 allein = alone. 4:14 Wort = the Word. 4:19 on Frucht = without fruit.
+5:7 Allerhöhesten = the All-highest. 5:19 erbarmet = had mercy. 5:41 Talitha kumi kept.
+6:8 allein einen Stab = a staff alone. 6:13 Ole = oil. 6:20 fromer = pious.
+6:47 alleine = alone. 6:52 note: glauben = faith.
+7:2 gemein = common. Note: set apart for Gottesdienst. 7:10 des tods sterben = die the death.
+7:11 Corban kept. 7:34 Hephethath = open yourself.
+8:24 note: stems. 8:34 Creutz = cross. 8:35 Euangelij = Gospel. 8:36 Seele = soul.
+9:2 alleine = alone. 9:8 allein Jhesum = Jhesus alone. 9:24 vnglauben = unbelief.
+9:43 Helle = hell. 9:49 note: Euangelium as fire and salt. gecreutziget = crucified.
+10:6 Menlin und Frewlin = a male and a female. 10:7 anhangen = hang on. 10:21 note: from = pious. Mammon.
+10:26 selig werden = be saved. 10:45 bezalung = payment.
+11:9 Hosianna. Gelobet = praised. 11:17 Bethaus = house of prayer. Mördergruben = murderers' pit.
+11:26 Feile = failings.
+12:29 ein einiger Gott = one only God. HERR = the LORD. 12:36 heiligen Geist = Holy Spirit.
+12:41 Gotteskasten = God's chest. 12:42 Scherfflin = little mites. Heller = heller.
+
+MARK 13 THROUGH LUKE 6, SAME LAW
+--------------------------------
+Ten-chapter sitting. 13:10 Euangelium = Gospel. 13:13 selig = saved. 13:20 Ausserweleten = chosen out. 13:32 allein der Vater = the Father alone.
+14:3 Nardenwasser = nard-water. 14:5 drey hundert Grosschen = three hundred groschen. 14:9 Euangelium = Gospel. 14:36 Abba kept. 14:38 versuchung = temptation.
+15:9 note put into English. 15:22 Scheddelstet = skull-place. 15:34 Eli, Eli, lama asabthani kept. 15:40 kleinen Jacobs = the little Jacobus.
+16:15 Euangelium = Gospel. 16:16 selig werden = be saved. verdampt = condemned. End line kept.
+Luke 1:6 from = pious. 1:15 heiligen Geist = Holy Spirit. 1:28 note: You highly praised one. 1:30 gnade = grace.
+1:47 Heiland = Savior. 1:48 selig preisen = praise blessed. 1:50 Barmhertzigkeit = mercy. 1:68 erlöset = redeemed. 1:69 Horn des Heils = horn of salvation.
+1:72 Bund = covenant. 1:77 Heil = salvation. vergebung = forgiveness. Note: not through the works of the Law.
+1:78 Auffgang = rising. Luke 2:11 Heiland = Savior. 2:14 Friede = peace. 2:25 frum = pious. trost = comfort.
+2:32 Heiden = heathen. 2:38 erlösung = redemption. 2:40 gnade = grace. Printed "Woche Widwe" read as widow, about four and eighty years.
+Luke 3:3 busse = repentance. 3:6 Heiland = Savior. 3:12 Zölner = toll-collectors. 3:14 note: Gewalt = open outrage.
+Luke 4:4 nicht allein = not from bread alone. 4:8 allein = serve him alone. 4:8 HERRN = LORD.
+4:18 Euangelium = Gospel. 4:26 denn allein = except alone. 4:27 alleine Naaman = Naaman alone. 4:28 zorn = wrath.
+Luke 5:12 aussatz = the setting-out. 5:21 alleine Gott = God alone. 5:30 Zölner = toll-collectors. 5:32 Gerechten = the righteous. 5:37 Most = must. Schleuche = skins.
+Luke 6:1 Affter sabbath = after-Sabbath. 6:4 alleine = the priests alone. Schawbrot = show-bread.
+6:20 Selig = blessed. 6:24 trost = comfort. 6:35 Allerhöchsten = the All-highest. 6:36 barmhertzig = merciful.
+6:40 volkomen = complete.
+
+LUKE 7 THROUGH 16, SAME LAW
+--------------------------
+Ten-chapter sitting. py check.py --book Luke --range 7-16 passed after the HErr/HERR fix.
+HErr (address to Jhesus) = Lord, as in Luke 1-6. HERR / HERRN = LORD: 10:21 Father and LORD; 10:27 God your LORD; 13:35 the name of the LORD.
+allein kept: 9:18 alone; 9:36 Jhesus alone; 10:36 note not alone; 10:40 serve alone. No allein in 7, 8, 11-16.
+7:22 Euangelium = Gospel. 7:35 rechtfertigen = justify. 7:50 Glaube = faith.
+8:1 Euangelium = Gospel. 8:12 selig werden = be saved. 8:28 Allerhöchsten = the All-highest.
+9:20 Christ of God. 9:31 note: what kind of end he would take. 9:56 souls kept, not ruined.
+10:27 Nehesten = neighbor. 10:29 rechtfertigen = justify. 10:36 note translated. 10:42 the good part.
+11:2-4 the prayer kept in Luther's wording, not a later English form. 11:13 heiligen Geist = Holy Spirit. 11:20 Gottes finger = God's finger. 11:29 nur = only, not allein. 11:51 Abel, Zacharias kept.
+12:15 Geitz = greed. 12:25 Elle = ell. 12:33 note keeps Tanquam non habentes. 12:49 note: unrest through the Gospel. 12:59 Scherff = heller.
+13:3 bessert = better yourselves, not busse. 13:16 Satanas kept. 13:23 selig werden = be saved. 13:28 Jsaac kept. Zeenklappen = teeth-clattering. 13:34 nest kept, not brood.
+14:2 wassersüchtig = water-sick. 14:14 Gerechten = the righteous. 14:33 note: despair of all ability, seek grace. 14:34 thum = foolish.
+15:7 busse thut = does repentance. 15:8 Grosschen = groschen. 15:16 trebern = draff. 15:22 Fingerreiff = finger-ring.
+16:8 vngerechten = unrighteous. 16:9 Mammon kept; note: riches. 16:10 note translated. 16:13 sampt dem Mammon = together with the Mammon. 16:15 rechtfertiget = justify. 16:17 tütel = tittle. 16:23 Lazarum kept. 16:29 Mosen kept. Note: poltergeists and the appearing dead. 16:30 busse thun = do repentance.
+
+LUKE 17 THROUGH JOHN 2, SAME LAW
+-------------------------------
+Ten-chapter sitting. Luke ends at 24, so the ten are Luke 17-24 and John 1-2.
+py check.py --book Luke --range 17-24 passed. py check.py --book John --range 1-2 passed.
+HErr = Lord. HERR / HERRN = LORD: 19:38 the name of the LORD; 20:37 the LORD; 20:42 the LORD to my lord; 18:14 note trust in the LORD; John 1:23 the way of the LORD.
+allein kept: 24:12 lying alone; 24:18 Are you alone. No allein in 17-23 or John 1-2.
+17:27 Archa = chest. Sintflut = sin-flood. Noe kept. 17:36 kit line translated, not copied. 17:12 aussatz = the setting-out.
+18:9 frum = pious. 18:14 gerechtfertiget = justified, not become righteous. Note translated, including the Latin sense. 18:19 einige Gott = the only God, not allein. 18:26 selig werden = be saved.
+19:9 Heil = salvation. 19:10 selig zu machen = save. 19:17 fromer = pious. 19:29 bethphage kept lowercase. 19:36 printed sic / nuff read as sie / auff. 19:46 Bethaus = house of prayer. Mördergruben = murderers' pit.
+20:1 Euangelium = Gospel. 20:17 Eckstein = corner-stone. 20:22 Schos = tax. Keiser = emperor. 20:37 Jsaac kept. 20:44 HErrn = a Lord.
+21:1 Gotteskasten = God's chest. 21:2 Scherflin = little mites. 21:8 and 21:20 erbey = come near. 21:16 printed Er werdet read as you will be handed over. 21:24 note translated. Heiden = Gentiles.
+22:1 Süssenbrot = sweet-bread. Ostern = Passover, as in Mark 14. 22:3 Jscharioth, Satanas kept. 22:19-20 testament and remembrance kept. 22:36 Tasschen = bags. 22:37 gerechnet = reckoned. 22:38 note: the spiritual sword is the word of God. 22:54 Sje read as they seized.
+23:18 Barrabam kept. 23:26 Kyrenen kept. 23:33 Scheddelstet = skull-place. 23:43 Paradis = Paradise. 23:47 fromer = pious. 23:50 Joseph, Arimathia kept. 23:54 Rüstag = preparation-day.
+24:11 Merlin = fables. 24:12 alleine = alone. 24:13 Emmahus kept. Note: Hemaos, little castle. 24:18 allein = alone. 24:27 Mose kept. 24:44 Mosi kept. 24:47 Busse = repentance. Vergebung = forgiveness. 24:50 Bethania kept.
+John 1:1 Wort / wort kept as Word / word. 1:14 Gnade = grace. Warheit = truth. eingeboren = only-begotten. 1:16 note translated. 1:17 Mosen, Jhesum Christ kept. worden = have come to be. 1:23 HERRN = LORD. Jsaias kept. 1:28 Betharaba kept. Note: Bethbara, so that the mystery agree. 1:41 Messias kept. Note: Christus, Gesalbter, Messias. 1:42 Kephas kept. 1:43 Galilean kept as printed. 1:45 Moses as printed.
+John 2:4 note: what does it concern me and you. 2:6 Mas = measures. Note: Metreta, nearly one bucket. 2:13 Ostern = Passover. 2:16 Kauffhause = trade-house. 2:17 eiuer = zeal.
+
+JOHN 3 THROUGH 12, SAME LAW
+--------------------------
+Ten-chapter sitting. John 1-2 already passed. py check.py --book John --range 3-12 passed.
+HErr = Lord. HERR / HERRN = LORD: 12:13 the name of the LORD; 12:38 LORD, arm of the LORD. 6:23 des HErrn = the Lord's thanksgiving. 11:2 den HErrn = the Lord.
+allein kept: 5:18 not the Sabbath alone; 5:44 from God alone; 6:15 he himself alone; 6:22 his disciples alone; 6:27 note he alone; 8:9 left alone; 8:16 not alone; 8:29 not leave me alone; 11:52 not for the people alone; 12:9 not for Jhesus's sake alone; 12:24 remains alone. No allein in 3, 4, 7, 9, 10.
+3:2 note schweige = say nothing of, not alone. 3:3 von newen = born from new. 3:17 selig werde = be saved. 3:36 zorn = wrath.
+4:3 Galilean kept. 4:4 Samarian kept. 4:46 Galilea = Galilee, as in John 2. 4:22 Heil = salvation. 4:42 Heiland = Savior. 4:47 Königischer = a royal one. tod kranck = death-sick.
+5:2 Bethhesda kept. Note keeps Ab Hesed, Eleemosyna, misericordia. Schafhaus = sheep-house. 5:18 allein kept. 5:44 alleine kept. 5:46 Mosi kept.
+6:15 alleine kept. 6:19 Feldwegs = field-ways. 6:27 two notes. versiegelt = sealed. 6:39 Jüngstentag = the Last Day. 6:51 note: not the sacrament, spiritual eating is believing. 6:59 Schule = school. 6:70 erwelet = chosen out. 6:71 Juda Simon Jscharioth kept, no son inserted.
+7:2 Laubrust = leaf-booths. 7:3 Judean kept. 7:12 frum = pious. 7:34 printed nich read as not. 7:39 verkleret = transfigured, as Matthew 17 and Mark 9. 7:42 Dauid, Bethlehem kept.
+8:1 Oleberg = oil-mountain. 8:9 alleine kept. 8:16 alleine kept. 8:20 Gotteskasten = God's chest. 8:29 alleine kept. 8:44 von dem Vater dem Teufel kept. 8:52 note: word of faith or the Gospel. 8:56 note: Christum kept.
+9:7 Siloha kept. Note translated. 9:22 Bann = the ban. Christum kept. 9:28 fluchten = cursed.
+10:9-12 kept in Luther's verse split, not a later English split. 10:9 selig werden = be saved. 10:10 würge = strangle. 10:11 volle genüge = full enough. 10:12 Miedling = hireling. 10:22 Kirchweihe = church-consecration. Salomonis kept. 10:24 note translated. 10:33 Gotteslesterung = blasphemy of God. 10:36 geheiliget = sanctified.
+11:1 Bethania kept. 11:7 Judeam kept. 11:16 Zwilling = Twin. 11:18 Feldweges = field-ways. 11:35 die augen giengen vber = eyes went over. 11:38 Klufft = cleft. 11:44 Schweistuch = sweat-cloth. 11:52 alleine kept. 11:54 Ephrem kept.
+12:2 Abendmal here = evening meal, not the Lord's Supper. 12:3 vngefelschster Narden = unadulterated costly nard. 12:5 Grosschen = groschen. Note: lion-pennies of our Meissen coin. 12:9 allein kept. 12:13 Hosianna. Gelobet = praised. HERRN = LORD. 12:15 tochter Zion = daughter of Zion. 12:16 and 12:23 and 12:28 verkleren = transfigure. 12:24 alleine kept. 12:38 Jsaia as printed. 12:39 Jsaias as printed. 12:40 verstocket = hardened. 12:42 Bann = the ban. 12:47 selig mache = save.
+
+JOHN 13 THROUGH 21, SAME LAW
+---------------------------
+Nine chapters left in John. py check.py --book John --range 13-21 passed. py check.py --book John --range 1-21 passed. Book of John complete.
+HErr = Lord. No HERR in 13-21. 20:2 and 20:18 and 20:20 and 20:25 and 20:28 and 21:7 and 21:12 HErr = the Lord. 20:28 Mein HErr vnd mein Gott = My Lord and my God.
+allein kept: 13:9 not the feet alone; 14:31 note Christus alone; 16:32 leave me alone, I am not alone; 17:3 you alone are true God; 17:20 not for them alone. No allein in 15, 18-21.
+13:1 Ostern = Passover. 13:2 Abendessen = evening eating. 13:4 Abendmal = evening meal. 13:9 alleine kept. 13:16 note: apostle = one sent, or a messenger. 13:17 selig seid = blessed are. 13:18 erwelet = chosen out. trit mich mit Füssen kept. 13:27 Sathan kept. 13:31-32 verkleren = transfigure. 13:34 note translated.
+14:6 Weg, Warheit, Leben = way, truth, life. 14:16 Tröster = Comforter. Note keeps Paracletus, advocat, advocate, stand-by. Gewissen = conscience. 14:26 heilige Geist = Holy Spirit. 14:27 Friede = peace. 14:30 Fürste dieser Welt = prince of this world. 14:31 note allein Christus, Latin kept.
+15:1 Weinstock = vine-stock. Weingartner = vine-gardener. Rebe = shoot. 15:11 volkomen = complete. 15:16 and 15:19 erwelet = chosen out. 15:22 note: Erbsunde = inherited sin. Christum kept. 15:25 on vrsache = without cause. 15:26 Tröster = Comforter.
+16:1 ergert = offended. 16:2 Bann = the ban. 16:7 Tröster = Comforter. 16:8 straffen = punish. Gerechtigkeit = righteousness. Note translated. 16:14 verkleren = transfigure. 16:32 alleine kept twice. 16:33 Angst = anguish. getrost = be comforted.
+17:1 and 17:4 and 17:5 and 17:10 verkleren = transfigure. 17:5 Klarheit = clarity, not glory. 17:3 alleine = you alone are true God. Jhesum Christ kept. 17:9 note keeps Latin. bekeret = converted. 17:12 verlorne Kind = the lost child. 17:17 heiligen = sanctify. Warheit = truth. 17:20 alleine kept. 17:22 Herrligkeit = glory.
+18:1 Kidron kept. 18:10 Malchus kept. 18:13 Hannas, Caiphas kept. 18:14 note translated, verse not moved. Infra. A. kept. 18:28 Richthaus = judgment-house. Ostern = Passover. 18:29 note fromen = pious. 18:38 note Jronia est kept. 18:40 Barrabam, Barrabas kept.
+19:2 Kriegsknechte = war-servants. 19:12 Keiser = emperor. 19:13 Gabbatha kept. Hohpflaster = high-pavement. 19:14 Rüstag = preparation-day. 19:17 Scheddelstet = skull-place. Golgatha kept. 19:19 Vberschrifft = superscription. 19:28 and 19:30 volnbracht = completed. 19:29 Jsopen kept. 19:38 Arimathia kept. 19:42 Rüstag = preparation-day.
+20:1 Sabbather einem = one of the Sabbaths. 20:7 Schweistuch = sweat-cloth. 20:16 Rabuni kept. 20:17 note translated. 20:22 heiligen Geist = Holy Spirit. 20:23 erlasset = release, not vergeben. 20:29 Selig sind = Blessed are. 20:31 Christ as printed. durch den glauben = through faith.
+21:1 Tyberias kept. 21:2 CanaGalilea kept as printed. Zwilling = Twin. 21:8 Ellen = ells. 21:15 Simon Johanna kept. lieb haben = have dear. Weide = pasture. Lemmer = lambs. No allein in 21.
+
+ACTS 1 THROUGH 28, SAME LAW
+--------------------------
+Whole book. py check.py --book Acts --range 1-10 passed. 11-20 passed. 21-28 passed. py check.py --book Acts --range 1-28 passed.
+HErr = Lord. HERR / HERRN = LORD: 1:24; 2:20-21, 25, 34, 39; 3:20, 22; 4:24, 26, 29; 5:19; 7:30-33, 37, 49; 8:26; 13:47; 15:17; 16:31; 17:24. 2:36 HErrn = a Lord. 10:36 ein HErr = a Lord.
+allein kept: 1:8 note of the grace alone; 8:16 baptized alone; 11:19 to the Jews alone; 18:25 knew alone of the baptism of Johannes; 19:26 not at Ephesus alone; 19:27 not our trade alone; 21:13 not to be bound alone; 26:29 not you alone; 27:10 not of the load and of the ship alone.
+Latin notes translated, not left identical: 8:20; 9:5, 6, 12, 27, 35, 42; 12:15; 13:48.
+Pfingsten = Pentecost. Ostern = Passover. Süssenbrot = sweet-bread. Heiden in Acts = Gentiles. Heide in 25:20 note = Gentile. 28:11 note Heiden = heathen, as gods. Gemeine = congregation; 19:32, 39, 40 civic Gemeine = assembly. verkleren = transfigure. erwelet = chosen out. selig werden = be saved. 20:35 seliger = more blessed. Busse = repentance. Gnade = grace. Heil = salvation. Heiland = Savior. Euangelium = Gospel. anfechtung = spiritual trial. Keiser = emperor. Bistum = bishopric. Oleberg = oil-mountain. Hakeldama kept. 3:23-26 glued verse digits not copied. 21:26 Num. 6; Act. 15. kept in the verse, not as XREF. 28:31 end line translated.
+
+ROMANS 1-2, 4-16; 1 CORINTHIANS 1-16; 2 CORINTHIANS 1-9, SAME LAW
+-----------------------------------------------------------------
+40 chapters, ten at a time. py check.py passed: Romans 1-11 (with 3), Romans 12-16 + 1 Cor 1-5, 1 Cor 6-15, 1 Cor 16 + 2 Cor 1-9. py check.py --book Romans and --book "1 Corinthians" passed whole. Books Romans and 1 Corinthians complete.
+HErr = Lord. HERR / HERRN = LORD: Rom 9:28 (HERr); 10:12 ein HERR = one LORD; 10:13, 16; 11:3, 34; 12:19; 14:11 (HERr); 15:11. 1 Cor 1:31; 2:16; 3:20; 10:26, 28; 14:21. 2 Cor 6:17, 18 allmechtige HERR = almighty LORD. Rom 9:29 HErr Zebaoth = Lord Zebaoth, as marked.
+gerecht werden = become righteous; gerecht machen = make righteous; gerechtfertiget = justified (Rom 6:7; 1 Cor 4:4); rechtfertigung = justification (Rom 5:18). die fur Gott gilt = that avails before God. selig werden / machen = be saved / save. Selig sind = Blessed are. Heiden = Gentiles. Gemeine = congregation. Abendmal = Supper (1 Cor 11). Kindschafft = childship. Klarheit = clarity; verkleren = transfigure. Vorhaut = foreskin. Gottes glaube kept as God's faith (Rom 3).
+allein kept every place it is printed, incl. notes (Rom 4:8, 11:32; 1 Cor 13:2 faith alone makes righteous).
+Latin/Greek notes translated: Rom 2:4; 10:6 (Emphasis est in verbo); 11:15; 1 Cor 4:8 (Jronia); 16:22 (Vide Leu. 6).
+1 Cor 14:11 Vndeudsch = un-German, kept.
+Printed slips translated as printed, not emended:
+  2 Cor 3:14 "die selige Decke" = the blessed covering (likely slip for selbige).
+  2 Cor 4:10 source line is broken ("das sterben des HErrn Jhesum hat aufferweckt / wird vns auch das Leben ...") and translated as printed; part of the verse looks missing from the XML.
+  1 Cor 15:38 "3ott" read as Gott. 1 Cor 12:4 note "Feiheit" read as Freiheit.
+
+KIT UPDATE 2026-11-24, AND FIXES FOUND BY THE NEW CHECKS
+--------------------------------------------------------
+check.py now also fails a chapter for: HERR without LORD (and LORD without HERR), German left in the English, and the rules in rules.json. It warns (does not fail) on a verse word ratio outside 0.75-1.6.
+User decision: personal names stay as printed (Jhesus, Dauid, Paulus, Jsaias ...). Romans 1-16, 1 Corinthians 1-16, 2 Corinthians 1-9 converted from Jesus/David/Paul etc. to the printed form in each verse, possessive 's kept. MASTER_INSTRUCTION.txt NAMES section and GLOSSARY "an Jhesum gleuben" updated to match.
+Real errors fixed in earlier chapters:
+  Matthew 9:38 HERRN der Erndte = LORD of the harvest (was Lord).
+  Matthew 11:25 Vater vnd HERR Himels = Father and LORD of heaven (was Lord; Luke 10:21 already LORD).
+  Mark 2:28 ein HERR auch des Sabbaths = a LORD also of the Sabbath (was Lord).
+  Acts 13:6 BarJehu kept as printed (was Bar-Jesus; Luther's note explains Jehu).
+  Genesis 49:10 note: king Dauid (was David). Genesis 38:12 note and Matthew 16:3 note: Jesa. 7 / Jesa. 35 kept as printed (was Isaiah).
+Rule narrowed, not loosened: Genesis 39:21 Hulde = favor beside gnade = grace is right, so gnade-not-favor skips verses with Hulde. Genesis 18:22 HERrn added to the divine-name forms.
+1 Corinthians 15:3 "Christs" (printed slip) rendered Christ.
+
+SOURCE CHECKED AGAINST THE 1545 PRINT, 2026-11-24
+------------------------------------------------
+Scan: archive.org bibliagermanica10000vari (Biblia Germanica, Hans Lufft, Wittenberg 1545), cross-checked with 1545-biblia-wittenberg. The print outranks the XML. Verified corrections live in source/_original/print_corrections.json with page evidence; prepare_source.py applies them on every rebuild.
+  Romans 3:26: print reads "vnd gerecht mache". The XML "vng" was an electronic slip. English corrected from "make unrighteous" to "and make righteous". This reverses the earlier entry above (line about 3:26 translated as printed): that reading was of the XML, not the print.
+  2 Corinthians 3:14: print reads "die selbige Decke". English corrected to "that same covering".
+  2 Corinthians 4:10: print reads the full verse ("das sterben des HErrn Jhesu / an vnserm Leibe / Auff das auch das Leben des HErrn Jhesu an vnserm Leibe offenbar werde"). English retranslated.
+  1 Corinthians 15:38: print reads "Gott". English already God.
+  1 Corinthians 15:3: the print itself reads "Christs". Kept as printed: "Christs died".
+Not used: archive.org luthers_bible_1545_english_translation. It is a DeepL English machine translation of a modernized-spelling 1545 text; an English Bible under USER_LAW, and a different German base.
+
+2 CORINTHIANS 10-13; GALATIANS 1-6, SAME LAW
+-------------------------------------------
+py check.py passed, no warn lines. 2 Corinthians and Galatians complete.
+HERR = LORD: 2 Cor 10:17, 18. HErr = Lord elsewhere. Names as printed: Paulus, Titum/Titus, Lucam, Heua, Aretha, Petrum/Petro/Petrus, Jacobum/Jacobo/Jacobus, Kephas, Johannes, Barnaba/Barnabas, Agar, Sina, Jsaac, Abrahe (genitive), Hiob, Mosi. Places in English form: Damascus/Damasco as printed in 2 Cor 11:32, Antioch, Arabia, Syria, Cilicia, Judea.
+allein kept: 2 Cor 10:12; Gal 1:23; 2:10 (Alone that we should remember the poor); 3:2; 3:19 notes; 3:20; 4:18; 5:13; 6:4 note; 6:12; 6:14.
+2 Cor 10:4 Ritterschafft = knighthood. 11:3 Heua kept. 11:22 Ebreer = Hebrews, Jsraeliter = Israelites (peoples, not personal names). 12:7 Pfal = stake; note explains impaling. 12:15 fast gerne / fast seer = very gladly / very much (fast = very). 12:21 busse gethan = repented. Gal 1:13 Jüdenthum = Jewry. 1:16 fur ich zu = I went to it. 2:6 Ansehen = standing. 3:24 Zuchtmeister = tutor. 4:3, 4:9 Satzungen = ordinances. 4:14 anfechtungen = spiritual trials. 4:15 selig = blessed. 6:17 Malzeichen = brand-marks.
+
+EPHESIANS THROUGH REVELATION (92 CHAPTERS), SAME LAW. NEW TESTAMENT COMPLETE.
+----------------------------------------------------------------------------
+py check.py passed for every book; py check.py --all: 310 chapters pass (Genesis + all 27 NT books). One warn line kept: Eph 6:3 (dirs wolgehe needs more English words).
+Names as printed throughout (Paulus, Timotheo, Titum, Petrus, Jacobus, Johannes, Jhesu/Jhesum/Jhesus, Christus/Christi/Christo/Christum, Dauid, Mosi, Hiob, Heua, Elias, Melchisedech, Melschisedech in Heb 7:21 as printed, Josue, Habel, Kain/Cain as printed). Col 4:11 prints "Jesus der da heisst Just": kept "Jesus" there; rules.json names rule now exempts verses whose German prints Jesus.
+HERR = LORD: Heb 1:10; 7:21; 8:8-11; 10:16, 30; 12:5-6; 13:6. Jas 4:15. 1 Pet 1:25; 2:3 (HERr); 3:12, 15. 2 Pet 2:9; 3:8 (HERrn), 3:9. Jude 5, 9, 14. 1 Tim 6:15 HERR aller Herrn = LORD of all lords. Rev 4:8, 11; 6:10; 11:17; 15:3-4; 16:5, 7; 18:8; 19:1, 16; 21:22; 22:5. HErr = Lord everywhere else (Jas 5:4 HErrn Sabbaoth = Lord Sabbaoth; Rev 1:8; 17:14; 22:6).
+New fixed renderings: Widerchrist = Against-Christ (2 Thes 2:4 note; 1 Jo 2:18, 22; 4:3; 2 Jo 7). 1 Jo 2:18 note: Endechrist = End-Christ. Krebs (armor) = cuirass. Malzeichen = brand-mark. Ritterschafft = knighthood. Herzog (Heb 2:10) = duke. Lesterer (Eph 4:27; 1 Tim 3:6-7) = slanderer. Zurschneitung (Phil 3:2) = cutting-apart. Hütte = hut (Heb, Rev). Abendmal in Rev 3:20; 19:9, 17 = evening meal. Thier (Rev) = animal. Feldwegs = field-ways. Groschen, lion-pennies, Nössel, Metze kept (Rev 6:6 note).
+gerecht werden in James 2:21, 24, 25 = become righteous; 2:24 "nicht durch den glauben alleine" = not through faith alone.
+Latin in notes translated: Eph 3:18; 5:16; 1 Tim 4:14; 6:4; 2 Tim 2:23; Heb 11:3; 12:27; 1 Pet 3:21; 2 Pet 2:13; Rev 11:7; 13:2; 16:16; 17:16.
+Checked against the 1545 print (bibliagermanica10000vari), entries in source/_original/print_corrections.json:
+  Phil 2:5 "wir" -> "wie" (print). Phil 2:17 note: duplicated clause removed (print has it once).
+  Col 2:4 note: "gemes vnd eben sind / als die lere von wercken" (print; XML dropped "eben", misspelled "wercken").
+  1 Pet 1:10 "haben gesucht vnd geforschet" (print; XML dropped "gesucht").
+  2 Pet 2:13 note: "spotten zu jrem schaden / Wollen dazu" (print; XML scrambled).
+  1 Jo 3:19 "1Aran" -> "DAran" (decorated initial).
+Print itself has the slip, kept as printed: 1 Tim 4:5 "durch das Gottes vnd gebet" = "through that of God and prayer".
+Unverified small slips, sense unaffected: Col 3:25 "gethan that"; Jude 1 "bahalten"; Jude 3 "schrieben"; Heb 7:21 Melschisedech.
+Note: the facsimile follows Luther's own book order (Hebrews, James, Jude, Revelation last); page index differs from books.json order.
+
+REVIEW OF EARLIER NT CHAPTERS (Matthew-Acts, plus Genesis scan), 2026-11-25
+---------------------------------------------------------------------------
+Method: (1) slip scan of the German (digits glued to words, 7+ word repeats) -> only Acts 3:23-26 glued verse numbers; removed via print_corrections.json (English already right). (2) every verse with English/German word ratio below 0.86 or above 1.42 read side by side: 37 verses, no omissions or additions found. (3) key-term consistency between Matthew-Acts and Romans-Revelation.
+Fixed for consistency with glossary and the rest of the NT:
+  Klarheit = clarity (Luke 2:9; 9:31, 32 had "brightness").
+  Thier = animal (Acts 10:12; 11:6; 23:24; 28:4, 5 had "beast").
+  Anfechtung = spiritual trial (Matt 26:41; Luke 8:13; 22:28, 40, 46 had "assault"). Mark 14:38 has versuchung = temptation, kept: Luther's distinction now visible.
+  Mensch = human (earlier sessions' rendering, 293x). Romans-Revelation converted from man/men where the German has Mensch and no Man/Menner: 164 lines. Set phrase "des menschen Son" stays "son of man" as in the Gospels (85x); Heb 2:6 "der Mensch" = "the human".
+Not re-read line by line: the full text of Matthew-Acts and Genesis. Only the checks above.
+
+EXODUS 1-40, SAME LAW. EXODUS COMPLETE. (2026-11-25)
+---------------------------------------------------
+py check.py --book Exodus: 40 pass, no warn lines. Total passing: 350 (Genesis, Exodus, whole NT).
+Conventions followed from Genesis: names, peoples, and places as printed (Mose/Mosen/Mosi, Pharao, Egypten/Egypti, Egypter, Cananiter, Hethiter, Amoriter, Pheresiter, Heuiter, Jebusiter, Leui/Leuiten/Leuiter, Korinter, Jsrael/Jsraeliter, MirJam, Josua, Gosen, Heniter in 23:28 as printed). Egyptenland = Egypt-land.
+HERR = LORD throughout; HErr / Herr = Lord / lord / master (4:10, 13; 21:4-8; 32:22). 6:3 "mein Name / HERR" = "my name, LORD". 34:6 HERR / HERR = LORD, LORD. 23:17, 34:23 "dem Herrscher / dem HERRN" = the Ruler, the LORD.
+Fixed renderings: Wonung = dwelling; Hütte des Stiffts = hut of the foundation (Luther's 27:21 note explains Moed as Stifft / parish church); Zeugnis (in the ark) = the Witness; Gnadenstuel = mercy seat; Leibrock = body-robe; Seidenrock = silk-robe; Engenrock = narrow-robe; Schiltlin = little shield; Amptschiltlin = office-shield; Liecht vnd Recht = Light and Right (note: Vrim and Thumim); Hebe/Hebopffer = heave/heave-offering; Webe = wave; Füllung/fülle = filling; foern holtz = fir-wood; gele seiden = yellow silk; rosinrot = rose-red; Passah kept as Luther's word; Ostern/Osterfest/Osterlamb = Passover; Man (16:15, 31) kept as Luther's word (his note: a gift); Fronuögte = forced-labor overseers; Wehmütter = midwives; Götter in 21:6, 22:7-8, 27 = gods (Luther's note 22:8: the judges are called so). Month names in notes kept literal: Brachmond = fallow-month, Weinmond = wine-month.
+allein kept: 8:5, 7, 24, 25; 9:26; 10:24; 11:1; 12:16; 18:14, 18; 22:19; 23:13 note; 24:2; 34:5 note.
+Latin in notes translated: 13:4 (Mensis nouorum); 23:13 (Hoc facite in mei commemorationem); 29:18 (Per Synecdochen); 29:36 (Asperges me Jsopo); 32:34 (Nemo euadet poenam peccati sui); 6:8 (vt supra).
+Checked against the 1545 print (bibliagermanica10000vari):
+  9:33 "Mose vnd Pharao zur Stad hin aus": the print itself reads "vnd" (page image n92). Kept as printed: "Mose and Pharao went out of the city".
+  12:43 note: print reads "Passah heisset ein gang" (two words, "a going"), page image n96. XML "eingang" corrected in print_corrections.json.
+  36:4: XML spliced in words from 36:6; both scans read "die am werck des Heiligthums erbeiten / ein jglicher seines wercks / das sie machten". Corrected.
+  38:25 "tausent sieben hundert fünff vnd sechzig Sekel" is printed so (38:28 has fünff vnd siebenzig). Kept as printed.
+Unverified small items, sense unaffected: 1:8 note begins mid-phrase ("in Egypten / ist..."), translated as printed; 22:24 note "seinem nachten" read as "his loss"; 23:29 "se" = sie; 23:33 "die nest" = dienest; 34:26 "Bröcklin" = Böcklin (kid).
+XREF lines "1", "2", "3" in ch. 33 copied unchanged as printed in the XML.
+
+LEVITICUS 1-27, SAME LAW. LEVITICUS COMPLETE. (2026-11-25)
+-----------------------------------------------------------
+py check.py --book Leviticus: 27 pass. One warn line: 7:37 ratio 1.67, a list of compound offering names (Brandopffers = "of the burnt offering"); read side by side, nothing added or missing. Total passing: 377. Next: Numbers 1.
+Renderings carried from Exodus: versünen = reconcile, Versünung = reconciliation, entsündigen = un-sin; Hebe/heben = heave; Webe/weben = wave; Webebrust = wave-breast, Hebeschulder = heave-shoulder; Fülleopffer = filling offering; Brandopffer = burnt offering; Speisopffer = food offering; Danckopffer = thank offering; Tranckopffer = drink offering; on wandel = without blemish; zum süssen geruch = for a sweet smell; ein Fewr dem HERRN = a fire to the LORD; Gedechtnis = remembrance; Semelmelh = fine flour; knörbel = ear-cartilage; Niderwad = under-garments; ewiges Recht = eternal right; Satzung = statute, Satze = ordinances; Heiden (OT) = heathen; Gewürm = vermin; Vieh = livestock.
+New renderings: Schuldopffer = guilt offering (verschulden = become guilty); Sündopffer = sin offering; Lobopffer = praise offering; aus versehen / versehen = by oversight / err by oversight; sich vergreiffen = trespass; Aussatz = leprosy (Luther's 13:4 note: any scurf or mark like it); grind = scurf; eiterweis = pus-white; lediger Bock (16:8-26) = free goat; Versünetag = day of reconciliation; casteien = chastise (the body); Diensterbeit = service-work (Luther's 23:7 note); Laubhütten = leaf-huts; Feiertage / Feire = rest-days / rest; Feiriar = rest-year; Erlasiar = release-year; Halliar = sounding-year (Luther's coinage, from Hall = sound of the trumpets; not an English-Bible word); Schambd = shame; Blutfreund(in) = blood-relative; Wase = aunt; Vetter = uncle (father's brother; 10:4, 20:20, 25:49); Schnur = daughter-in-law; blutschande = blood-disgrace; Schew / schewen = a loathing / loathe; Warsager = soothsayers; Zeichendeuter = sign-interpreters; Feldteufel = field-devils; verbannen = ban; schetzen = assess; Mansbilde / Weibsbilde = male / female person; Wucher / Vbersatz = usury / surcharge (25:36 note).
+Animal names in ch. 11 rendered from Luther's German, not from the Hebrew: Caninichen = rabbits, Fischar = osprey, Kützlin = little owl, Huhu = eagle-owl, Rordomel = bittern, Heher = jay, Widhop = hoopoe, Wisel = weasel, Kröte = toad, Molch = newt, Aydex = lizard, Blindschleich = slow-worm, Maulworff = mole. Arbe, Selaam, Hargol, Hagab kept (Luther's note: keep the Hebrew names).
+26:31 "ewrs Heiligthums kirchen" = "the churches of your sanctuary" (Luther's word; check.py allows church only where the source has Kirch).
+26:41 note "Rew vnd Busse" = remorse and repentance.
+HERR in notes: 21:12 note "vnser HERR Christus" = our LORD Christ, as printed.
+allein kept: 6:2 (the altar's fire alone); 13:46 (dwell alone); 15:25 (not alone at the usual time).
+Latin in notes translated: 6:23 (Quorum animalium sanguis; Et supra Cap. 4); 10:18 (Su. ... Jnf. = Above ... Below); 26:41 (Dimissa est iniquitas ...).
+Checked against the 1545 print (bibliagermanica10000vari OCR):
+  7:35: print reads "von den Opffern des HERRN"; XML "vnd den Opffern" corrected in print_corrections.json.
+  8:24: "Exo. 29." at the end of the verse is a margin cross-reference beside 8:23 in the print; the XML glued it into the verse text. Left as the XML has it (copied at the end of the English verse) because moving it to an XREF line needs a prepare_source.py change. 16:19 "Luc. 1.; Ebre. 9." is the same case, left the same way.
+Printed slips translated by sense, not corrected: 4:14 Südopffer = Sündopffer; 14:40 darm = darin; 15:12 spüren = spülen (rinse); 18:21 note eintheiliget = entheiliget; 20:9 sev = sey; 23:15 Webegraben = Webegarben; 24:7 Denckbro = Denckbrot; 27:15 vnber = vber; 27:32 rinden = rindern.
+Book end: 27:34 "- Ende des Dritten Buchs Mose." = "- End of the third book of Mose." (Genesis 50:26 was rendered "Moses" by an earlier session; not changed.)
+
+NUMBERS 1-36, SAME LAW. NUMBERS COMPLETE. (2026-11-25)
+-------------------------------------------------------
+py check.py --book Numbers: 36 pass, no warn lines. Total passing: 413. Next: Deuteronomy 1.
+Renderings carried from Exodus/Leviticus (see entries above). Names as printed, including printed variants: Ehpraim (1:10, 2:18), Ephrahim (2:24), Abibu (3:4), Eleaser/Eleasar, Hebrom (3:19), HuriSadai (7:41), Emihud (7:48), Mosen.
+New renderings: Heubtman / Heubtleute = captain / captains; Panir = banner; Oberster = chief; Ampt = office; Last = burden; Eiuergeist = spirit of jealousy; Eiueropffer / Rügeopffer = jealousy offering / rebuke offering (5:15); Verlobter (ch. 6) = the vowed one; Sündwasser = sin-water (Luther's 8:7 note: entsündigen = absolve); Sprengwasser = sprinkling-water; Drometen / drometen = trumpets / sound the trumpets, schlecht blasen = blow plainly (10:3-7); Halldrometen (31:6) = sounding-trumpets (same Hall- as Halliar = sounding-year); Lustgreber = Lust-graves (11:34); Pöbeluolck = rabble; Morinne = Moorish woman (12:1; NT Morenland = Moor-land); 12:3 "ein seer geplagter Mensch" = a very afflicted human (Luther's note: one who had to suffer much); Rysen = giants; Hadderwasser = quarrel-water; Freistedte = free-cities; Blutrecher = blood-avenger; Todschleger = manslayer; Einhorn = unicorn; Gesinde = household servant; Hausherr = master of the house; Vetter = uncle (27:10-11, 36:11, as in Leviticus).
+HERR / Herr: 11:28, 12:11, 32:25, 27, 36:2 "mein Herr" = my lord; 36:2 "Lieber Herr der HERR" = Dear lord, the LORD. HERR in notes: 6:4 note "vnser HERR Jhesus Christus Nazarenus" = our LORD Jhesus Christus Nazarenus.
+allein kept: 11:14, 17; 12:2; 36:6 ("alone that they marry ..."); 4:6 note.
+Kirch-: 22:41 note "Kirchen Baal" = Churches of Baal; 29:35 note "Kirchoff" = churchyard.
+Latin in notes translated: 12:3 (Ante gloriam passio); 20:11 (Quia debuit semel percutere); 20:12 (Dubitatio est peccatum ...); 22:5 (Id Petrus dicit et Bojor); 23:7 (oracula); 28:7 (Sicera, hoc est inebriatiuum ...); 29:35 (vt liceat audire maledictiones); 35:5 (Geometrica proportione; vt sic). Reference-only note 22:6 written in English style ("2 Pet. 2; Joshua 24."), as earlier sessions did (check.py rejects a note identical to the German).
+Checked against the 1545 print (bibliagermanica10000vari OCR), XML corrected in print_corrections.json:
+  1:2 "Alles was nemlich ist" -> print "menlich" (all that is male).
+  1:14 Elisaph -> print "Eliasaph".
+  8:1 "der Herr redet" -> print "der HERR".
+  23:1 "sieben farren vnd sieben farren vnd sieben widder" -> print "sieben farren vnd sieben widder".
+  27:5 "fur den Herrn" -> print "fur den HERRN".
+  Scanned Genesis-Numbers for the same Herr/HERR slip in "der Herr redet/sprach", "fur den/dem Herrn": none left.
+Left as the XML has it (no print change needed or not verifiable): 2:14 note "Sup. 10. Deguel" (Deguel is at 1:14; translated "Above 10."); 7:14 note "Saltzsirichen" read as salt-cellars (uncertain word); 26:1 opens with "Vnd die plage darnach kam", the tail of 25:18, split there by the XML, translated in place; 26:58 "Num. 3.; Exod. 6." margin references glued into the verse text, copied as in Lev 8:24.
+Printed slips translated by sense: 3:9 zuordnenen; 5:30 ersstelle = er sie stelle; 11:22 wer den = werden; 11:25 seibenzig; 14:28 wir = wie; 21:29 bis = bist; 25:11 Einer = Eiuer; 29:4 siebenden = sieben.
+Large numbers kept in Luther's form: 1:46, 26:51 "six times a hundred thousand ..."; 31:32 "six times a hundred and seventy-five thousand"; 31:36, 43 "three hundred times and thirty-seven thousand and five hundred".
+Book end: 36:13 "- Ende des Vierden Buchs Mose." = "- End of the fourth book of Mose."
+
+DEUTERONOMY 1-34, SAME LAW. DEUTERONOMY COMPLETE; THE FIVE BOOKS OF MOSE COMPLETE. (2026-11-25)
+-----------------------------------------------------------------------------------------------
+py check.py --book Deuteronomy: 34 pass, no warn lines. Total passing: 447 (Genesis-Deuteronomy, whole NT). Next: Joshua 1.
+Renderings carried from Exodus-Numbers. Notable: eiuerig = zealous (5:9, 6:15, and 4:24 corrected from "jealous" to match Exodus 20:5); Diensthaus = house of service; Ehebrechen = commit adultery (as Exodus 20:14); Satzung = statute; Recht/Rechte = right/rights; Erlasiar = release-year; Dirne = girl (as Genesis 24); Warsager = soothsayer, Weissager = fortune-teller (kept distinct, 18:10-14), Tageweler = day-chooser, Beschwerer = conjurer, Zeichendeuter = sign-interpreter; Vetter = uncle; Einhorn = unicorn; Fels (God) = rock; Hayne = groves; Belial-tück = Belial-trick; Hausarme (15:4 note) = house-poor; Halliar not in this book.
+HERR / Herr: 3:24 "HERR HERR" = LORD LORD; 9:26 "HErr HERR" = Lord LORD; 10:17 "Herr vber alle Herrn" = Lord over all lords; 32:6 "dein Herr" = your Lord; 7:6, 16:11 Luther's "Gott dein HERR" = God your LORD (word order kept).
+allein kept: 1:9, 12; 3:11; 4:35; 8:3; 10:15; 12:23; 15:5, 23; 17:16; 22:25; 29:13; 32:3 (and note), 6, 12, 39; 33:28; 33:14 note.
+rechtfertigen: 32:4 note "Die weisheit mus sich lassen rechtfertigen" = must let itself be justified. 25:1 "den Gerechten recht sprechen" = pronounce the righteous in the right (not "justify").
+Kirch-: 3:29 note "Kirchen oder Tempel" = churches or temples.
+Latin in notes translated: 4:37 (Faciebus suis scilicet nube et columna); 11:6 (In pedibus eorum; Non sterti nec otiosus fui); 20:19 (Hic sensus congruit Allegoriae ...); 28:57 (Alij Jnfantes recens natos); 32:36 (Custoditum et neglectum ...); 18:22 (vt supra); 34:12 note (Alij = Others).
+Checked against the 1545 print (bibliagermanica10000vari), XML corrected in print_corrections.json:
+  4:30 The XML had a copy of 4:40 in place of 4:30. Print: "Wenn du geengstet sein wirst / vnd dich treffen werden alle diese ding in den letzten tagen / So wirstu dich bekeren zu dem HERRN deinem Gott / vnd seiner stimme gehorchen." English made from the print.
+    (My first draft of 4:30 had supplied this sense before the print was checked; it was corrected to the print's exact wording before publishing. To catch this class of error, the whole source was scanned for long verses identical to another verse in the same chapter: every other hit is a genuine refrain in the text itself: Num 4, 7, 29 offering formulas, 2 Kings 15:24/28, Ps 24:7/9, Ps 107 refrains, Luke 13:3/5.)
+  23:8 "7DJe Edomiter": stray digit glued to the first word removed (XML artifact).
+  33:12 "zwisschen seinen Schuldnern" -> print (page image n250) "Schuldern" (shoulders).
+  33:14 note "mit allein das": page image n250 shows the print reads "allein"; kept, rendered "with that alone which ...".
+Printed slips translated by sense: 7:9 "der HERR dem Gott" = der HERR dein Gott; 7:2 nach = noch; 26:12 Zehenden har = jar; 30:10 gehochest; 31:4 vertolget = vertilget; 32:25 note jemer lich = jemmerlich. 26:18 "der HERR hat mir heute geredt" translated as printed ("to me").
+Book end: 34:12 "- Ende der Bücher Mose." = "- End of the books of Mose."
+
+JOSHUA 1-24, SAME LAW. JOSHUA COMPLETE. (2026-11-25)
+----------------------------------------------------
+py check.py --book Joshua: 24 pass, no warn lines. Total passing: 471. Next: Judges 1.
+Conventions as in the Pentateuch: names and places as printed (incl. printed variants: Heuither 3:10, Gergositer 3:10 / Girgositer 24:11, Israel 7:11, Aroet 13:16, Jsreal 22:14, Bis iothJa 15:28, EnGanim Thapuah 15:34, Adithaim Gedera 15:36 kept as printed; "Beth- Dagon" and "Simron- Meron" joined with a hyphen). Halliar = sounding-year (6:4-13: "trumpets of the sounding-year", "sounding-year's horn"). Feldgeschrey = field-cry. Herrscher (3:11, 13) = Ruler. Fromen (10:13 "buch des Fromen") = the godly. zehendhalben Stemmen (14:2) = nine and a half tribes. schnur = cord (allotted portion). Hauswirt = householder. Dirne not in this book. grosschen = groschen (24:32, as Genesis 33:19).
+HERR / Herr: 5:14 "Was saget mein HERR seinem Knecht?" = "my LORD" (as printed, HERR); 7:7 "Ah HErr HERR" = Ah Lord LORD; 7:8 "Ah mein HErr" = Ah my Lord; 13:3 "fünff Herrn der Philister" = five lords.
+allein kept: 1:17; 3:17 note; 6:17, 18, 24; 11:13; 22:20.
+Latin in notes translated: 5:2 (Auertisti Petram gladij eius); 5:11 (tostas spicas); 12:1 (Alij = Others).
+Notes translated: 3:17 (the dry Jordan as the Gospel), 4:3, 7:21, 14:15 (KiriathArba = Arba-city, "as we Germans say Karlstad, Arnstad"), 15:63.
+Margin references glued into verse text by the XML, copied as they stand (same handling as Lev 8:24): 5:8 "Num. 14.", 13:14 "Num. 18.", 15:17 "Jud. 1.".
+Printed slips translated by sense: 4:4 vorordnet; 8:6 "bis das wie sie" = wir; 9:7 wonen werden; 15:47 mir = mit; 19:9 erbeten = erbten (inherited); 22:9 jereten = kereten; 24:27 verleucket = verleugnet.
+No XML corrections needed in this book (the long-duplicate scan found nothing in Joshua).
+Book end: 24:33 "- Ende des Buchs Josua." = "- End of the book of Josua."
+
+JUDGES 1-21, SAME LAW. JUDGES COMPLETE. (2026-11-25)
+----------------------------------------------------
+py check.py --book Judges: 21 pass. One warn line: 10:3 word ratio 0.73 ("zwey vnd zwenzig" = "twenty-two"; nothing missing). Total passing: 492. Next: Ruth 1.
+Conventions as before: names and places as printed (Jsrael, Egypten, Cananiter, Thimnath Heres 2:9, Amon 11:5 beside Ammon, BethSitta Zeredatha 7:22). Heiland (3:9, 15) = Savior. Hayn = grove. Götzen (3:19, 26) = idols. Sommerleube = summer-arbor. Feldheubtman = field-headman. Palmenstad = city of palms (as Deut 34:3). Morgenland = morning-land. Diensthaus = house of service. Freundschafft = kinship. Hurkind = whore-child. Verlobter Gottes = vowed one of God (as Num 6). Leibrock = body-robe. Ergernis = offense. Kebsweib = concubine. Schweher = father-in-law. Eidam = son-in-law. Dirne = girl. Neffen = nephews (as Gen 21:23). Paucken / Reigen = drums / round dance (as Exod 15:20). Fell (6:37-40) = hide, following Luther's note at 6:38. Heiligthumb = sanctuary; "das Heilige" (17:5) = the Holy. Metze (5:30) = wench. Feirkleider = holiday-garments. rewen = rue (as Gen 6:6). es jamert jn = he was moved to pity.
+HERR / Herr: 6:13, 15 "Mein Herr" = my lord; 6:22 "O HErr HERR" = O Lord LORD; 16:28 "HERR HERR" = LORD LORD; 8:22-23 "Herr vber vns ... der HERR sol Herr vber euch sein" = lord ... the LORD shall be lord over you; 4:18 "mein Herr" = my lord; 3:25 "jr Herr" = their lord.
+allein kept: 6:37, 39, 40 (dew/dry "on the hide alone"); 10:15 "Allein errette vns" = "alone rescue us".
+Latin in notes translated: 3:23 (vbi ordinati et erant sedes); 12:4 (Qui ad Ephraim fugerunt ... quia sumus regia tribus); 17:5 (vox ambigua = an ambiguous word); 20:18 (Non petunt victoriam ...); 20:35 (Gloria in excelsis Deo = Glory to God in the highest).
+Margin references glued into verse text by the XML, copied as they stand: 5:8 "1. Sam. 13.", 7:23 "Psal. 83.; Jesa. 9.", 7:25 "Jesa. 10.; Psal. 83.", 11:22 "Num. 21.", 19:26 "Gen. 19.". 5:31 carries the XML marker "(5:32)" before its last sentence; copied as it stands.
+Checked against the 1545 print (bibliagermanica10000vari), XML corrected in print_corrections.json:
+  2:17 "den n auch nicht" -> print "den Richtern auch nicht" (OCR index 284).
+  2:18 "der HERichterRR jnen Richter" -> print "der HERR jnen Richter" (the word lost from 2:17 had been pasted into HERR).
+  9:9 note cut off after "Es is" -> print margin (page image n293) "Es bestehet nicht / Es ist ein schuckel." = "It does not stand firm; it is a swaying thing."
+  17:5 note "vor ambigua" -> print (page image n305) "vox ambigua". The second note's "Exod. 39." checked on the same image: printed so, kept.
+Printed slips translated by sense: 11:4 "miJsrael" = mit Jsrael; 15:2 "Jch meiner" = meinet; 6:35 "Vand", "kamer erauff" = kamen; 6:37 "geredt hat" = hast; 9:18 "er er"; 20:23 stray "`"; 21:10 "schwerff" = scherff.
+5:14 note says Josua was "der erst Fürst aus dem stam Manasse"; translated as printed (Manasse), not changed.
+Book end: 21:25 "- Ende des Buchs der Richter." = "- End of the book of the Judges."
+
+RUTH 1-4, SAME LAW. RUTH COMPLETE. (2026-11-25)
+-----------------------------------------------
+py check.py --book Ruth: 4 pass, no warn lines. Total passing: 496. Next: 1 Samuel 1.
+Conventions: Tewrung = famine. "zoch wallen" = went to sojourn. Schnur = daughter-in-law (as Gen 11:31); Schwiger = mother-in-law; Schwegerin = sister-in-law. Ehern = ears. Schnitter = reapers. Freund (2:1, 3:2) = kinsman. weidlicher Man = valiant man. Dirne = girl; Metzen (2:9 note) = wenches. Erbe (2:20; 3:9, 12; 4:1-8) = heir, and beerben = inherit, kept literal throughout. Sangen = roasted ears. Mandel = shock (as Judges 15:5). tugentsam = virtuous. Warterin = nurse. zeuget = begot (as Genesis).
+HERR / Herr: 2:13 "mein Herr" = my lord.
+No allein in this book.
+Notes translated: 1:20 (Naemi = my delight; Mara = bitter, or grieved); 2:9 (the note on her diligence, printed at 2:9).
+Latin in notes translated: 4:1 (Ploni almoni, Nomen loci incerti, id est aliquo); 4:11 (Det Deus vt cum illa magnificeris ... auum Dauidis).
+Margin reference glued into verse text, copied as it stands: 4:12 "Gen. 38.".
+No XML corrections needed in this book.
+Book end: 4:22 "- Ende des Buchs Ruth." = "- End of the book of Ruth."
+
+1 SAMUEL 1-10
+- Header: "1 Samuel (1 Samuel)" / 1Sam, as in the source.
+- XML correction: 2:3 note 1 "noch ne wern" -> "noch newern" (print reads newern; hOCR).
+- Printed slips, translated by sense (print agrees with XML): 4:3 "Luger" (camp), 8:15 "Weiberge" (vineyards),
+  10:11 "gekand hattet" / "weissagetet". Not found in hOCR, translated by sense: 2:25 "der der Richter",
+  8:18 "derseelben", 10:12 "Vater?Da", 10:19 "zn jm".
+- allein: 1:13 "alone her lips moved"; 5:4 "the stump alone"; 7:3 "serve him alone"; 7:4 "served the LORD alone".
+- HERR -> LORD throughout (incl. 7:8 "dem HERR"); "mein Herr" (Hanna to Eli, 1:15, 1:26) -> "my lord".
+- Erse (6:4-17, 4:18 note) -> "arses", literal; heimliche orte -> "secret places"; Rumor -> "uproar".
+- Latin notes translated: 2:25, 2:33, 3:21.
+- Conventions kept: Farren = bulls; Leib = body; Hutte des Stiffts = hut of the foundation; Speisopffer = food offering;
+  Schuldopffer = guilt offering; Weissager = fortune-tellers; Leibrock = body-robe; Schnur/Schweher =
+  daughter-in-law/father-in-law; Vetter = uncle; Heiden = heathen; Mensch = human; Hohe = height; Psalter = psalter.
+
+1 SAMUEL 11-20
+- XML corrections: 14:3 "Ahitob Jacobs bruder" -> "Jcabods" (print "Ica bods", hOCR);
+  17:58 "Jsar" -> "Jsai" (page image n338); 18:10 "Geit" -> "Geist" (page image n338).
+- Printed slips, translated by sense (print agrees with XML): 11:7 "des Rindern"; 12:20 "nich"; 13:21 "schneiten";
+  13:22 and 20:40 "woffen/Woffen"; 14:16 "zuran"; 15:7 "van Heuila"; 17:51 "töotet"; 20:8 "missetaht".
+- allein: 20:39 "Jonathan and Dauid alone knew".
+- Heiland 14:39 -> "the Savior of Jsrael". "Vnser Herr" (16:16) -> "our lord"; "seinem Herrn" (20:38) -> "his lord";
+  "HERR Gott Jsrael" (20:12) -> "LORD God of Jsrael".
+- Glued "Act. 13." at 16:3 copied as it stands.
+- Latin note 20:30 translated. Helt (15:29) -> "hero"; Sangen (17:17) -> "roasted ears"; Vorheute -> foreskins;
+  Morgengab -> morning-gift; Zeug (army array) -> host; Eichgrund -> oak-valley; Seitenspiel -> strings.
+- Margin summary on page n338 at 17:51 ("Goliath von Dauid vberwunden...") is not in the XML; not added.
+
+1 SAMUEL 21-30
+- XML corrections: 21:4 "in meine hand / oder" -> "... oder was du findest." (XML dropped the end; hOCR);
+  26:15 "Wammb" -> "Warumb" (hOCR).
+- Printed slips, translated by sense (print agrees with XML): 22:9 "das er er"; 25:4 "Nabel" (name kept as printed);
+  23:7 "jst" / "thuren"; 23:21 and 24:22 "HERRRN" -> LORD. check.py DIVINE_SRC_RE now also accepts HERRRN
+  (comment added there); no other check changed.
+- allein: 21:2 "Why do you come alone".
+- "mein Herr" (22:12, 24:7-11, 25:24-31, 26:15-19, 29:8) -> "my lord"; "meines Herrn hand" (30:13, 30:15) -> "my master".
+- Glued "Sup. 15." at 28:25 copied as it stands. Note refs kept as printed ("Tit. j." at 21:6).
+- Latin note 25:36 translated ("He invited no one, nor did he care for the poor").
+- Zeug in 21:6 and its note -> "instrument" (user choice; the note plays on Zeug as tool/instrument, Acts 9 "chosen instrument");
+  Zeug (army) at 23:3 -> host. Burg -> stronghold; Heide (23:15-19) -> heath; Hayn -> grove; Drabanten -> guards;
+  heilos -> worthless; Rosin -> raisins; Floch -> flea; Rephun -> partridge; Gemsen -> chamois;
+  Warsager -> soothsayers, Warsager geist -> soothsaying spirit; Zeichendeuter -> sign-interpreters;
+  Zeuberin -> sorceress; Gespenst -> ghost; Liecht (28:6) -> the Light; Seidenrock -> silk robe;
+  Kriegsleute -> war-people; Reigen -> round dance; Kundschaffer -> spies.
+
+1 SAMUEL 31, 2 SAMUEL 1-9
+- Header for 2 Samuel: "2 Samuel (2 Samuel)" / 2Sam, as in the source.
+- No XML corrections. As printed (hOCR): 1 Sam 31:2 "Malchisna" (14:49 has Malchisua; name kept as printed);
+  2 Sam 7:9 "ausgeroteet" (rooted out).
+- Not verifiable in hOCR (margin notes scrambled), translated by sense: 2 Sam 5:6 note "auff die maure auff die maure"
+  (doubled phrase rendered once); 4:11 "jn seinem hause" (= in).
+- Book end 1 Sam 31:13 "- Ende des Ersten Buchs Samuel." = "- End of the First Book of Samuel."
+- Glued refs: none new. XREF lines copied.
+- allein: 2 Sam 7:19 note "which belongs to God alone".
+- HErr HERR (7:18-29) -> "Lord LORD", as Gen 15:2. HERR Gott -> "LORD God"; HERR Zebaoth -> "LORD Zebaoth".
+  "mein Herr" -> "my lord"; "deines Herrn son" (9:9-10) -> "your lord's son".
+- Waffentreger -> weapon-bearer; Harnisch -> armor; Armgeschmid -> arm-band; Kebsweib -> concubine;
+  Hebopffer -> heave-offerings; Kleinot -> jewels; Cantzler -> chancellor; Nossel kept as "Nössel";
+  gesichte (7:17) -> vision; Dienstzaum -> bridle of service; verdrieslich (3:39) -> vexing;
+  bereucherten (31:12) -> burned incense over; Rissman note (5:20) -> "Rip-man".
+
+2 SAMUEL 10-19
+- No XML corrections. As printed (hOCR): 11:13 "Dnd"; 11:15 "schreibe"; 14:17 "des König wort"; 14:20 "eines Engel";
+  18:14 "nocht"; 18:15 "in zu tod" (= jn). Not found in hOCR, translated by sense: 15:2 "alst" (always);
+  16:15 "vglck" (volck).
+- 18:9 note "Das ist / Esstrige." Page image n376: printed "Das ist / Eſtrige" (?), marker a on "dicke Eiche".
+  Read as "ästige" -> "That is, branchy." UNCERTAIN; flagged to user.
+- 18:12 note "Vernim / Leide thu." -> "Understand: do harm." (supplies the verb the verse leaves out).
+- allein: 10:8 "were alone in the field"; 13:32, 13:33 "Amnon alone is dead"; 17:2 "strike the king alone";
+  18:24-26 "running alone" / "If he is alone".
+- HERR -> LORD; "mein Herr" -> "my lord"; "Er könig" (16:16) -> "sir king".
+- Gewaltigen -> mighty ones; Hauswirt -> householder; Silberlinge -> silver-pieces; Blutrecher -> blood-avengers;
+  Gemüse (13:6-10) -> dish; Gericht (13:9) -> food; bundter Rock -> many-colored robe; Krantz -> garland;
+  Müllin -> millstone; Grütze -> groats; Gottesdienst (15:8) -> a service of God; Satan (19:23) -> Satan;
+  Seher -> seer; Drabanten -> guards; anbeten -> worship (incl. 18:21 Cusi to Joab).
+- 12:9 "Vriam" kept as printed.
+
+2 SAMUEL 20-24, 1 KINGS 1-5
+- Header for 1 Kings: "1 Kings (1 Könige)" / 1Kö, as in the source.
+- XML corrections: 1 Kgs 2:5 "5AVch" -> "AVch" and 2:21 "21Las" -> "Las" (verse numbers glued in XML);
+  2:22 "antworet" -> "antwortet" (hOCR).
+- Printed slips, translated by sense (print agrees with XML): 1 Kgs 2:30 "So hat Jacob geredt" -> "So Joab has
+  spoken" (FLAGGED to user: name changed by sense); 2 Sam 21:21 "honsprach"; 21:16 "woffen".
+  Kept as printed: 2 Sam 21:12 "Gabes"; 21:17, 23:18 "ZernJa"; 1 Kgs 1:48 "Got"; 2:35 "Zadock".
+- 2 Sam 22:42 "Sie lieben sich zu" is printed (later editions differ) -> "They curry favor", as the note supports.
+- Book end 2 Sam 24:25 "- Ende des Andern Buchs Samuel." = "- End of the Second Book of Samuel."
+- Glued ref 2 Sam 21:3 "Jos. 9." copied as it stands.
+- Latin in notes translated: 2 Sam 21:18 "Vel Gob." -> "Or Gob."; 23:8 "vt infra" -> "as below".
+- allein: 2 Sam 20:21 "that one alone"; 23:5 note "This kingdom alone"; 23:6 note "want to be alone useful".
+- Heiland 2 Sam 22:3 -> "my Savior". HErrn HERRN (1 Kgs 2:26) -> "the Lord LORD".
+- Hort -> refuge (as 1 Sam 2:2); Zuflucht -> retreat; Fels -> rock; Burg -> stronghold; Helle -> hell;
+  Belial kept; Rentmeister -> rent-master; Hoffmeister -> court-master; Amptleute -> officers;
+  Semelmelh -> fine flour; Reisigen -> horsemen; Tichter -> poets; Flecken -> market towns; Giblim kept;
+  anzal -> levy; Bluthaus -> blood-house; Trotz (2 Sam 20:11) -> "Defiance!" (literal, sense obscure).
+- 1 Kgs 5:10 tightened after ratio warning.
+
+1 KINGS 6-15
+- XML correction: 15:28 "im dritten jar vnd Assa" -> "im dritten jar Jerobeams vnd Assa" (hOCR).
+- Printed slips kept, translated by sense: 15:30 "erden HERRN" (= er den); 15:1 "das sons" (= des sons); 7:24 "giegen" (= giengen).
+- 8:25 "Nu HERR Jsrael" is so printed (hOCR); kept literally as "Now, LORD Jsrael".
+- 14:21 print says Rehabeam was "vierzig" (forty) years old; kept.
+- Latin in notes translated: 6:4 "mysterio / Spiritualis homo omnia iudicat / et ipse a nemine iudicatur" -> "mystery: The spiritual man judges all things, and he himself is judged by no one."; 14:14 "Mimesis / Jn futuro dicetur his impletis" -> "Imitation. In the future it will be said, when these things are fulfilled".
+- allein -> alone: 6:2 note, 8:39, 11:29, 12:20, 14:13.
+- HErr HERR (8:53) -> "Lord LORD".
+- Renderings: Chor = choir (inner sanctuary); Allerheiligst = Most Holy; Gestüle = stands; Kessel = kettles; Knauff = knob; keuliche = club-shaped; Reiffe = hoops; ertz = ore, ehern = brass (as in Genesis/Exodus); Gezeug = tool (6:7), implements (7:48); Hebenholtz = ebony; Tartschen = targes; Reicharabien kept as a name; Zeug (10:2) = host; Hurer = whoremongers (as Deut 23:18); Eiuer = zeal; Feldheubtman = field-headman.
+- 9:24 and 14:25, 15:17 "zoch ... er auff" read as erauff = "moved up".
+- 11:25 "den Hadad leid" read as litt = "suffered".
+
+1 KINGS 16-22, 2 KINGS 1-3
+- Header for 2 Kings: "2 Kings (2 Könige)" / 2Kö, as in the source.
+- Print correction: 2 Kgs 2:1 "der Herr wolt" -> "der HERR wolt" (page image n426); entry added to
+  print_corrections.json, prepare_source.py rerun. Rendered "the LORD".
+- 1 Kgs 22:38 note "Cauponae iderices": print (n424) reads "Cauponae idtri-/ces". Read as "lotrices" ->
+  "tavern-women, washerwomen". UNCERTAIN; flagged to user.
+- Printed slips, translated by sense: 1 Kgs 17:7 "VVD" (= VND); 19:8 "der selben selben speise" (doubled word
+  rendered once); 19:10 "das sie mit mein Leben nemen" (= mir, as 19:14); 22:6 "Zeug hin auff" (= Zeuch);
+  22:48 "kein Könige" (= König). Kept as printed: 16:3 "Basea"; 20:1 "Samariam"; 19:15 "Damascon".
+- 1 Kgs 22:54 book end "- Ende des Ersten Buchs / von den Königen. -" = "- End of the First Book, of the Kings. -"
+  (The print begins 2 Kings with 22:52-54; verse numbers kept as in the source.)
+- 1 Kgs 21:22 "vnd wil das haus Baesa" (verb left out) -> "and like the house of Baesa".
+- 1 Kgs 22:30 kept as printed: Josaphat to "come into the battle with your clothes put on".
+- Glued ref 1 Kgs 16:14 "Sup. 15." copied as it stands.
+- Latin in notes translated: 18:26 (Sic supra ... saltant), 21:7 "Tu nunc facis regnum super Jsrael",
+  2 Kgs 3:27 "Vel / quod ipsi Jsrael offensi ..."; 19:3 "Alij / Timuit" -> "Others: He feared."
+- allein -> alone: 18:6 (twice), 18:22, 19:10, 19:14, 22:31.
+- Inflected gentilics normalized as with Philistern: Jesreeliten -> Jesreeliter, Thisbiten -> Thisbiter,
+  Moabiten (2 Kgs 3:24) -> Moabiter.
+- Renderings: Vogt -> bailiff, Landvögte -> land-bailiffs; Cad kept as "Cad" (Luther's untranslated vessel word);
+  Krug/Kanne -> jug, Olekrug -> oil-jug; Hauswirtin -> householder (as Hauswirt); Saal -> hall; Farren -> bulls;
+  Kornmas -> grain-measures; grube -> pit; Auffmercker -> one paying heed; tichtet (18:27) -> composing;
+  verwirren -> confuse; erwürgen -> slay; Wacholder -> juniper; Sausen -> rushing; Rinder -> cattle;
+  holtzwerg -> woodwork; Hauffen -> heap; Was gilts -> What will you bet; Lieber -> Dear one;
+  hui (20:11 note, 2 Kgs 3:23) -> hurrah; Kolgarten -> cabbage-garden; Pitschir -> signet;
+  lose Buben -> loose knaves; gesegenet (21:10, 21:13) -> blessed (Luther's note explains it);
+  Burgermeister -> burgomaster; Kemerer -> chamberlain; Pantzer -> coat of mail; Hengel -> hanger;
+  Fuhrman -> driver; Wetter (2 Kgs 2) -> storm; Heubten (2 Kgs 2:3, 2:5) -> heads, as the note requires;
+  Spielman -> minstrel; Gewesser -> flood of water; Ziegelmauren -> brick walls; Gesinde -> household.
+
+2 KINGS 4-13
+- No XML corrections. 2 Kgs 6:22 "las sie zu jrem HERRN ziehen": print (OCR of the 1545 scan) also has HERRN,
+  though the sense is their master (the king of Syria; 6:23 has "Herrn"). User decision: rendered "their lord"; check.py HUMAN_HERRN_PHRASES exempts it.
+- Printed slips, translated by sense: 9:1 "EELisa"; 11:11 "zur zechten" (= rechten); 13:8 "Jsrae" (= Jsrael);
+  13:13 "bey die könige" (beside the kings). 9:13 note "lehu" -> Jehu.
+- Latin in notes translated: 4:17 "More anni currentis ..."; 9:11 "Non quoad attoniti ..." (quoad read as quod);
+  9:13 "Hic fingendum est ..."; 10:22 "Jd est / Vber die Sacristey" -> "That is, over the sacristy."
+- Kirche/Kirchen Baal (10:23-27, 11:18) -> "church of Baal", as the church rule requires.
+- Heiland (13:5) -> "a Savior". gnade (13:23) -> grace. allein: 4:13 note, 6:10, 10:23.
+- Renderings: Schuldherr -> creditor; Nachbarinnen -> neighbor-women; Sunamitin kept; Gemüse -> dish (as before);
+  Töpffen -> pot; Colochinten -> colocynths; Erstling brot -> firstling bread; Feierkleider -> feast-garments;
+  gülden -> gulden; Aussatz -> leprosy, aussetzig -> leprous; Dirne -> girl; teuffet sich (5:14) -> baptized himself;
+  Awe -> Alas; Kab kept; Daubenmist -> dove's dung; Mordkind -> murder-child; heilos -> worthless;
+  scheffel -> bushel; Semelmelh -> fine flour; Ritter -> knight; Kolter -> coverlet; Schwager -> brother-in-law;
+  Wechter -> watchman; Rasender -> raving one; Vormünden -> guardians; Hirtenhaus -> shepherds' house;
+  vntertretten (10:19) -> undermine; heimlich Gemach (10:27) -> secret chamber (user decision); Gelied -> generation;
+  Drometen -> trumpets; Psalter -> psalteries; genge vnd gebe -> current and valid; bawfellig -> dilapidated;
+  auff glauben (12:16) -> on faith; Thewrung -> famine (as 1 Kgs 18; Genesis has "dearth").
+
+2 KINGS 14-25
+- Print correction: 21:10 "der herr" -> "der HERR" (print OCR); entry in print_corrections.json, prepare_source.py rerun.
+- User decisions (2026-11-29): 6:22 "zu jrem HERRN" -> "their lord" (check.py HUMAN_HERRN_PHRASES exempts that
+  phrase, comment added there); 10:27 heimlich Gemach -> "secret chamber".
+- 19:31 "Der einer des HERRN Zebaoth" (print OCR also "einer") read as Eiuer -> "The zeal of the LORD Zebaoth". FLAGGED.
+- Printed slips, translated by sense: 18:14 "Hiskis"; 21:1 "Jersalem"; 24:5 "Chranica"; 16:18 note "Sahbaths".
+  Kept as printed: 14:13 "the son of Jonas" (= Joas); 23:17 note "Jermia".
+- Glued refs copied as they stand: 19:31 "Mach. 7." (and XREF "Eccl. 48.; 1.").
+- 25:4 note "Zidekia" (names the "he" who fled) -> "He: Zidekia." (a bare copy fails check.py as untranslated).
+- Book end 25:30 "- Ende des Buchs der Königen." = "- End of the Book of the Kings."
+- Latin in notes translated: 15:13 "Alij Vsia" -> "Others: Vsia."
+- allein: 17:18, 19:15, 19:19. gnade (18:31) -> grace.
+- Renderings: Blachenfeld -> plain field; Gesetzbuch -> law-book; Schawer -> beholders; Ertzkemerer -> arch-chamberlain;
+  Rabsake kept; Ertzschencke -> arch-cupbearer; Walckmüller -> fuller; Hofemeister -> court-master;
+  Moren -> Moors; Drüse -> boil; zeiger Ahas -> dial of Ahas; Hayngötze -> grove-idol; Vogel geschrey -> bird-cries;
+  Camarim kept; Staduogt -> city-bailiff; Gazophylacia kept; Bolwerg -> bulwarks; Pöbel -> rabble;
+  Getefeltem (16:18 note) -> paneled ceilings; Gestüle -> stands; Kessel -> kettles; auffsetzen -> deceive.
+
+1 CHRONICLES 1-10
+- Header for 1 Chronicles: "1 Chronicles (1 Chronik)" / 1Chr, as in the source.
+- XML correction: 8:13 "13Vnd" -> "Vnd" (verse number glued in XML).
+- Printed slips, translated by sense: 6:47 "sind aus dem stam Manasse" (= vnd). Kept as printed: 2:10 "AmmiNabab";
+  2:24 "in Caleb in Ephrata"; 3:15 order as punctuated.
+- Inflected gentilics normalized: 5:26 Rubeniten, Gadditen -> Rubeniter, Gadditer.
+- allein: 3:3 note "She alone is called Dauid's wife". glaube: 5:20 note, 9:22 and note -> faith.
+- Renderings: zeuget -> begot; Schnur -> daughter-in-law; Kebsweib -> concubine; Freundschafft -> kindred;
+  Sipschafft -> kinship; Linweber -> linen-weavers; Hausueter -> house-fathers; Erstegeburt -> firstbirthright;
+  Fürstenthum -> princedom; Freistedte -> free-cities (as Numbers); vorstedte -> suburbs;
+  Hütte des Stiffts -> hut of the foundation (as Exodus); Brandopffersaltar -> burnt-offering altar;
+  Reuchaltar -> incense altar; versünen (6:34) -> reconcile; Nethinim kept; Pförtener / Thorwarter -> gatekeepers /
+  gatewardens; Schawbrot -> showbread; Warsagerin -> soothsayeress; fürst Thimna etc. -> "the prince Thimna" (as Gen 36).
+
+1 CHRONICLES 11-20
+- No XML corrections. Printed slips, translated by sense: 18:1 "Phlister"; 19:10, 19:17 "rüstetet"; 20:2 "Eddel";
+  11:11 note "Hauf fen" (split word).
+- allein: 16:3 note "not alone the material".
+- Heiland (16:35) -> "God our Savior". Gemeine (13:2, 13:4) -> congregation.
+- 11:25 "heimlichen Rat" -> "secret counsel" (heimlich -> secret, following the user's 2 Kgs 10:27 choice).
+- 16:3 and note: Nössel kept as "Nössel" (as before); "ein lot Brots" -> "a Lot of bread" (German weight kept).
+- 17:17 verse and note: "der in der höhe Gott der HERR ist" -> "who in the height is God the LORD".
+  Latin in note: "scilicet in futurum et longinquum" -> "namely into the future and far off".
+- Renderings: heimlich Rat -> secret counsel; Helden -> heroes; Seitenspiele -> stringed instruments;
+  Sangmeister -> song-master; Maulberbewme -> mulberry trees; platz Chidon -> threshing place Chidon;
+  Riss -> breach; Hauswirt (14:11 note) -> householder; segenen (18:10) -> bless, note "Glück wündschen" ->
+  "Wish him good fortune"; Segen (20:3) -> saws; Spiesstange -> spear-shaft; zur hand -> at the king's hand.
+
+1 CHRONICLES 21-29
+- No XML corrections. Printed slips, translated by sense: 21:30 "süchen"; 21:8 note "Ab götterey" (split word).
+- Glued ref 23:11 "Sup. 6." copied as it stands.
+- Book end 29:30 "- Ende des Ersten Buchs / der Chronica." = "- End of the First Book, of the Chronicle."
+- 23:3 note: Luther says the Hebrew "thirty" seems falsified (twenty elsewhere). Translated as he wrote it.
+- Latin in notes translated: 21:8 "fiducia operis" -> kept, glossed "trust in the work"; 21:30 "Nota / quod non
+  electicium locum / sed ostensum elegit" -> "Note that he chose not a place picked out by himself, but one shown
+  to him"; 23:27 "Mutatio onerum Mosi" -> "A change of the burdens of Mose."; 22:14 note florins / crowns kept.
+- 22:9 note "friedsam / oder friedrich" -> "peaceable, or peace-rich" (plays on the name Friedrich).
+- Inflected gentilics normalized: Gersoniten, Korhiten, Jehieliten, Amramiten, Jezehariten, Hebroniten, Vsieliten
+  -> ...iter.
+- Gnadenstuel (28:11) -> mercy seat (as Exodus). Krewel -> forks (as Exodus). Kandel -> cans.
+- CONSISTENCY FIX: ellen -> "ells" (as 1 Kings); "cubits" I had written in 2 Kgs 14:13, 25:17 and 1 Chr 11:23
+  corrected to ells. (Judges 3:16 still has "a cubit"; not touched.)
+- Renderings: schawer -> beholder; Kittel -> smocks; Geschir zu holtz -> gear for wood; Lobesenger -> praise-singers;
+  Weidrinder -> grazing cattle; awen -> meadows; Marmelsteine -> marble stones; bundte Steine -> colored stones;
+  Werckmeister -> master-workmen; Maiestet -> majesty; Horn (25:5 and note) -> horn.
+
+2 CHRONICLES 1-36 (whole book)
+- Header: "2 Chronicles (2 Chronik)" / 2Chr, as in the source.
+- XML corrections (verse numbers glued in XML): 3:5 "5DAS", 32:5 "5VND"; also Ezra 6:7 "7Lasst" fixed ahead of time.
+- Printed slips, translated by sense: 9:1 "Würtze von Golds" (= vnd); 20:34 "auffgezeichent"; 32:24 "bat en HERRN"
+  (= den); 36:8 "die et thet" (= er). Kept as printed: 9:1 etc. "Reicharabia"; 10:12 "Jerobam"; 26:10 "Charmel";
+  28:25 "in der stad Juda" (25:28); 20:36 "EzeonGaber".
+- 25:4 NOTE is references only ("4. Reg. 14.; Deut. 24.; Ezech. 18."). A bare copy fails check.py as untranslated,
+  so it reads "See 4. Reg. 14.; ..." FLAGGED (same issue as 2 Kgs 25:4 "He: Zidekia.").
+- Glued ref 35:21 "4. Reg. 23." copied as it stands.
+- Book end 36:23 "- Ende des Andern Buchs / Der Chronica." = "- End of the Second Book, of the Chronicle."
+- Two NOTEs at 28:19 kept in order ("Alij / Jsrael" -> "Others: Jsrael.").
+- rechtfertigest (6:23) -> justify (the German verb). Gnade (6:42) -> grace. gleubt (20:20) -> believe.
+- allein: 6:30, 17:13 note, 18:30, 23:11 note. Kirchendiener (31:4 note) -> church-servants.
+- Inflected gentilics normalized: Kahathiten -> Kahathiter (34:12).
+- Renderings: gelseiden -> yellow silk; gelwerck / linwerck -> yellow-work / linen-work; Ketenwerck -> chainwork;
+  Bildener -> image-carver; Parwaimgold kept as "Parwaim-gold"; Bath kept as "bath" (like cor); Sandeln (2:7 note)
+  -> sandalwood; Schrancken -> enclosure; Schnautzen -> spouts; Nepffe -> bowls; Feldteufel -> field-devils;
+  Saltzbund -> covenant of salt; dönen -> shout; Liebhaber (20:7) -> lover (literal; "Abraham, your lover");
+  Lobetal -> Praise-valley (Luther's own German name, explained in the verse); Grundthor / Rosthor / Hohethor ->
+  Foundation / Horse / High Gate; Stewr -> levy; Osterlamb -> Easter lamb; Hebe -> heave offering;
+  entsündigen -> un-sin (as Leviticus); Lobopffer -> praise offering; Mansbilde -> males; Hürten -> folds;
+  Brustwehre -> breastworks; Hausfürst -> house-prince; effen -> ape; Grosueter -> grandfathers;
+  Klageliede -> laments; Zeichen deuter -> sign-interpreters; welet tage -> chose days.
+
+EZRA 1-10 (whole book)
+- Header: "Ezra (Esra)" / Esr, as in the source.
+- XML correction: 6:7 "7Lasst" -> "Lasst" (verse number glued; fixed during 2 Chronicles).
+- Printed slips, translated by sense: 2:28 "drey zwenzig" (= drey vnd zwenzig, 223); 4:12 "ire" (= jre).
+- Glued ref 2:63 "Exod. 28." copied as it stands. XREF 6:5 "Sup. 1. Sup. 5." copied.
+- Book end 10:44 "- Ende des Buchs Esra." = "- End of the Book of Esra."
+- 2:63 "mit dem Liecht vnd Recht" -> "with the Light and Right" (Urim and Thummim, as Luther renders them).
+- 7:26 "zur Busse am gut" -> "to a fine on goods" (a penalty, not repentance; the rule only forbids "penance").
+- 9:8 Gnade -> grace. allein: 4:3 "we will build alone".
+- Renderings: Landpfleger -> governor (as NT); Schrifftgelerter -> Scripture-learned (as NT); Ratherrn ->
+  councillors; Pfleger -> stewards; Cantzeley -> chancery; schos / zol / zinse / Rente -> tax / toll / rent /
+  yearly rent; Acht (7:26) -> ban; einsam (9:3-4) -> desolate; vergreiffung -> trespass; sich vergreiffen ->
+  lay hands where one should not (as 2 Chronicles); Nagel / Zaun (9:8-9 and note) -> nail / fence;
+  regenicht wetter -> rainy weather; "(Er ist der Klita)" -> "(he is the Klita)"; Mansbilde -> males.
+
+NEHEMIAH 1-13 (whole book)
+- Header: "Nehemiah (Nehemia)" / Neh, as in the source.
+- XML correction: 9:3 dittography removed ("vier mal des tages / vnd sie bekandten / vnd beten an den HERRN jres
+  Gottes" printed twice in the XML; the 1545 print has the clause once). Checked in the archive.org OCR.
+- Rule change: rules.json heiland-savior now accepts the plural "Saviors" (9:27 "Heilande"). Capital S as in
+  Judges 3:9 and 2 Kings 13:5.
+- Printed slips, translated by sense: 3:30 "srück" (= stück); 3:34 "verband" (= verbrand); 5:4 "dein Könige"
+  (= dem Könige); 5:13 "bosen" (= busen, lap); 9:21 "mangelst" (= mangelte).
+- 3:5 NOTE dice proverb: "Taus Ess hat nicht / Sees Zing gibt nicht / Quater Drey die helffen frey" ->
+  "Deuce-Ace has not, Six-Five gives not, Four-Three, they help freely." (dice throws named as Luther names them.)
+- 5:2 Latin NOTE "Scilicet / pro eis / Vmb sie" -> "Namely, for them: in exchange for them."
+- 6:14 "des Propheten Noadja" -> "the prophet Noadja" (masculine as printed).
+- 9:20 "dein Man" -> "your Man" (as Exodus 16); NOTE "Himelbrot" -> "Heaven-bread."
+- 12:11 NOTE on Jaddua and Alexander translated in full.
+- 8:10 "vnserm HERRN" -> "our LORD". 10:30 "des HERRN vnsers Herrschers" -> "the LORD our Ruler".
+- allein: 9:6 "LORD, you alone are it."
+- Inflected gentilics normalized: Ammoniten / Moabiten -> Ammoniter / Moabiter (13:1); Horoniten -> Horoniter (13:28).
+- Book end 13:31 "- Ende des Buchs Nehemia." = "- End of the Book of Nehemia."
+- Renderings: Schencke -> cupbearer (as Genesis 40); Holtzfürst -> timber-prince; Pallastuogt -> palace-bailiff;
+  Kremer -> sellers (as 1 Kings 10:15); Apoteker -> apothecaries; Harnischhaus -> armor-house; Kerckerhof ->
+  prison court; Drachenbrun -> Dragon Spring; Talthor / Mistthor / Brunthor / Wasserthor / Rosthor / Ratsthor /
+  Kerckerthor -> Valley / Dung / Spring / Water / Horse / Council / Prison Gate; Ofenthurm -> Oven Tower;
+  Zimmertal -> Carpenter-valley (as 1 Chr 4:14 "valley of the carpenters"); Laubhütten -> leaf-huts;
+  Breitegasse -> broad street; Danckchor -> thanks-choir; Danckampt -> thanks-office; ammechtig -> powerless;
+  jrthum (4:2) -> confusion; büssen (4:1) -> mend; Asdodisch / Jüdisch -> Asdodish / Jewish;
+  "lies das baden anstehen" -> "let bathing wait".
+
+ESTHER 1-10 (whole book; the Greek additions stand with the Apocrypha)
+- Header: "Esther (Ester)" / Est, as in the source.
+- Printed doublings kept as printed (both confirmed in the archive.org OCR, not XML errors):
+  4:8 "vnd thet eine Bitte an jn / vnd thet eine Bitte an jn vmb jr volck" -> "and make a request to him, and make a
+  request to him for her people."
+- 9:30 printed "hundert vnd zwey vnd siebenzig Lendern" (172; elsewhere 127, 1:1 and 8:9). Translated as printed:
+  "the hundred and seventy-two lands". Confirmed in the print OCR.
+- Printed slips, translated by sense: 1:12 "warb" (= ward); 1:14 "im" (= jm); 1:19 "tharvbertreten" (= thar
+  vbertreten, may transgress); 5:12 "königen" (= Königin); 6:14 "er bey" (= erbey, came up); 8:5 stray "in"
+  before "an allen Landen" left out.
+- 8:5 NOTE on revoking Haman's sealed letters translated in full.
+- allein: 1:16 "not alone against the king"; 3:6 "on Mardachai alone".
+- Gnade -> grace (2:15, 2:17, 5:2, 5:8, 7:3, 8:5).
+- Book end 10:3 "- Ende des Buchs Esther." = "- End of the Book of Esther."
+- Renderings: Dirne -> girl (as Genesis 24, Ruth 2); Frawenzimmer -> women's chamber; Frawenschmücken -> women's
+  adorning; Kemerer -> chamberlain; Schawer -> beholders; Leuffer -> runners (as 1 Kings 5:8); reitende Boten ->
+  riding messengers; Bawm (the gallows) -> tree, literal throughout; Fingerreiff -> finger-ring; Mal -> meal;
+  Marmelseulen -> marble pillars; wolleben -> good living; Flecken -> market towns; Oberherr -> over-lord;
+  "stracks gebots sterben" -> "die by straight command"; jrre (3:15) -> bewildered; schwertschlacht ->
+  sword-slaughter; vetter (2:7, 2:15) -> uncle.
+
+JOB 1-42 (whole book)
+- Header: "Job (Hiob)" / Hi, as in the source.
+- XML correction: 9:21 "21Bin ich" -> "Bin ich" (verse number glued). Also, ahead of time: Psalm 86:9 "9Alle Heiden"
+  -> "Alle Heiden" (glued).
+- Printed slips, translated by sense: 9:21 "So that" (= thar, dares); 10:17 "zeplagt" (= zerplagt); 15:35 "feil"
+  (= fehl, failure); 27:1 "feine Sprüche" (= seine); 29:22 "trouff" (= troff); 30:11 "Saelen" (= Seilen, cords);
+  37:21 "webd" (= weht); 40:15 NOTE "berschreibet" (= beschreibet); 40:30 "zuschneiten" (= zerschneiden);
+  42:12-13 "kreig" (= kriegte, got).
+- Garbled Latin NOTEs, translated by evident sense:
+  29:24 "Familia ritas mea non peperit apud eo mei contemptum" read as "familiaritas ... apud eos" -> "my
+  familiarity did not breed contempt of me among them."
+  30:11 "Deposuerunt, priuarunt curru et aurigatu, id est domino meo" -> "they have deposed me, deprived me of
+  chariot and charioteering, that is, of my lord."
+- Other Latin NOTEs translated: 1:1 (Hiob = Iobab, Gen. 36; Arabia Felix / Petraea; the Sabeans); 9:28 "Scilicet,
+  ne redeant" -> "Namely, lest they return"; 15:27; 19:25 (Retter, uindex ... Christ avenges us against our murderer,
+  the devil); 33:14 (Samuel's "Triumpher in Jsrael"); 35:10 "Et nocte canticum eius" -> "And by night his song";
+  36:26 "Descriptio poetica tempestatis"; 36:30 "ab Occidente in Orientem". 8:11 "Jd est / Pintzen" -> "That is,
+  rushes"; 12:5 "Jd est / Glommend tocht" -> "That is, a glimmering wick".
+- References-only NOTE 1:22 "Eccle. 5.; 1. Tim. 6." -> "See Eccle. 5.; 1. Tim. 6." (as 2 Chr 25:4).
+- Glued ref 15:35 "Psal. 7." copied as it stands.
+- segenen (1:5, 1:11, 2:5, 2:9) -> bless, literal; Luther's NOTE 1:11 explains "That is, curse and blaspheme."
+- Busse 42:6 "thu busse" -> "do repentance" (as Matt. 3:2). rechtfertig (9:2) -> justified. Gnade -> grace.
+- allein: 1:12 "on himself alone"; 1:15-19 "I alone have escaped"; 9:8; 12:12 note; 15:19; 21:31 note; 31:17;
+  31:27 note.
+- Helle -> hell throughout (7:9, 11:8, 14:13, 17:13, 17:16, 21:13, 24:19, 26:6).
+- Book end 42:17 "- Ende des Buchs Hiob." = "- End of the Book of Hiob."
+- Renderings: schlecht vnd recht -> plain and upright; Reicharabia -> Rich-Arabia; Menlin -> little male; Leuiathan /
+  Behemoth kept; Glucken -> Brood-hen; Jacobsstab -> Jacob's staff; Wagen (stars) -> Wagon; Einhorn -> unicorn (as
+  Num. 23:22); Gemsen -> chamois; Pfaw / Storck -> peacock / stork (as printed); Merlin (30:9) -> little tale;
+  Beinhaus -> bone-house; Hamen -> hook-net; Ramoth / Gabis kept; Onich -> onyx; Demant -> diamond; Topasius aus
+  Morenland -> topaz from Morenland; Grosschen -> groschen; Stirnband -> headband; Scheideman -> umpire; Wesscher ->
+  babbler; Heuchler -> hypocrite (Luther's 27:8 note defines it); Erlöser (19:25) -> Redeemer; Tham (38:10) -> dam;
+  Wasserschleuche -> water-hoses; gerade Schlange (26:13) -> straight serpent; hui -> hurrah (as before).
+
+PSALMS 1-41 (first book of the Psalter; Psalms continues at 42)
+- Header: "Psalms (Psalm)" / Ps, as in the source. Superscriptions stay as verse 1 where the source numbers them so.
+- XML correction (made during Job): 86:9 "9Alle Heiden" -> "Alle Heiden" (verse number glued).
+- Printed slips, translated by sense: 2:9 "zeschmeissen" (= zerschmeissen); 12:2 "Heligen" (= Heiligen); 16:9 NOTE
+  "Gott mir ehre" (= mit); 37:16 "Got" (= Gut); 41:7 "meines doch nicht" (= meinens).
+- Garbled Latin NOTE 11:7 "experiuntur Deo garciam esse iusticum" read as "experience that God is gracious and just".
+  9:17 "bra chio" read as brachio.
+- 34:6 NOTE "poliere" rendered "clatter" (read as poltern, beside "suche klopffe"). "die geilende Fraw" (Luke 18)
+  -> "the pestering woman".
+- Other Latin NOTEs translated: 9:17; 10:2; 17:1; 18:21 "Non personalis sed realis"; 18:22; 30:5 "Cum sancto sanctus
+  eris"; 34:22 "Perdentur sicut rei"; 35:12 "Sterelitatem animae meae" -> "The barrenness of my soul".
+- References-only NOTE 23:1 -> "See Jesai. 40.; ..." (as before). XREF 14:1 "Jnfr. 53." copied.
+- Titles: "vor zu singen" -> "to sing before" (Luther's 4:1 note explains the precentor); "auff Seitenspiel" -> "on
+  stringed instruments"; "auff acht Seiten" -> "on eight strings"; Githith kept; "Ein gülden Kleinot" -> "A golden
+  jewel"; "Ein Vnterweisung" -> "An instruction"; "zum Gedechtnis" -> "for remembrance".
+- Sela kept. "HERR Zebaoth" -> "LORD Zebaoth". "HErr" (16:2) -> "the Lord". "Lieben Herrn" (4:3) -> "Dear lords";
+  "die Herrn" (2:2) -> "the lords"; "zum Herrn" (8:7) -> "lord".
+- 7:1 "des Moren / des Jeminiten" -> "the Moor, the Jeminiter" (gentilic normalized).
+- Heiland 17:7 -> Savior. Erlöser 19:15 -> Redeemer. Gnade -> grace. Einhorn -> unicorn (22:22, 29:6).
+- allein: 4:9; 7:9 note; 32:3 note.
+- Helle -> hell (6:6, 9:18, 16:10, 18:6, 28:1, 30:4, 31:18).
+- Renderings: Wol dem -> Well for him; Gottlos -> godless; Hort -> refuge; Feste (19:2) -> firmament; Awe -> meadow;
+  Gottesdienst (27:4) -> worship; "grossen Hansen" (4:3 note) -> "big Hanses"; Schemen (39:7) -> phantom; Reigen ->
+  round dance; Bubenstück -> knavish trick; Siechbette -> sickbed; schlecht vnd recht (25:21) -> plain and upright
+  (as Job).
+
+PSALMS 42-72 (second book of the Psalter)
+- XML corrections from the 1545 print: 66:17 "treffe" -> "rieffe" (print: "Zu jm rieffe ich mit meinem Munde");
+  69:22 stray stop in "geben mir. Gallen" removed; 69:27 "sie deinen" -> "die Deinen" (print).
+- Latin NOTEs translated: 42:12 "Vt sup. Psal. 34." -> "as above, Psal. 34"; 60:5 (Judges/Kings: leaders raised up
+  to give rest); 60:9 "Qui tempore pacis legibus non armis gubernat".
+- References-only NOTE 55:23 -> "See Matth. 6.; Luce. 12.; 1. Pet. 5." Glued ref 68:19 "Ephe. 4." copied.
+- Lord LORD for "HErr HERR" (69:7, 71:5) and "HErrn HERRN" (71:16); "HERRN HERRN" (68:21) -> "LORD LORD"
+  (as Judges 16:28). 45:12 "er ist dein HERR" -> LORD as printed. 68:35 NOTE "lasst jn Herr sein" -> "let him be Lord".
+- Heiland 51:16 -> Savior. allein: 51:6; 62:12; 71:16; 72:18.
+- 56:8 NOTE "das ist Ablas" -> "that is indulgence". 60:1 "Rosenspahn" -> "rose-clasp" (NOTE: jewel or clasp).
+- 60:11 NOTE "Heisst alles was sicher ist vnd macht" -> "This means everything that is secure and gives might" (sense).
+- 69:13 "wasschen von mir" -> "gossip about me". 49:6 "Vntertretter" -> "those who tread me under".
+- Renderings: Kezia/Kasia kept (45:9); Zor/Tyrus kept; Hermonim kept; Koarah (49:1) kept as printed; Morenland ->
+  Moor-land; Reicharabien -> Rich-Arabia; Euangelisten -> evangelists; Hausehre -> house-honor; Rottengeister ->
+  sect-spirits; Harscheddel -> hairy skull; Treiber -> drivers; Brünlin -> little spring(s); Gottesdienst -> worship.
+- 72:20 "Ein ende haben die Gebet Dauids" -> "The prayers of Dauid, the son of Jsai, have an end."
+
+PSALMS 73-89 (third book of the Psalter)
+- XML corrections from the 1545 print: 75:8 "vnd jnen erhöhet" -> "vnd jenen erhöhet"; 76:2 "isi" -> "ist".
+- Printed/XML slips translated by sense: 75:4 NOTE "streckt sie doch" read as stercket (strengthens; OCR margin
+  unreadable); 75:9 NOTE "Got losen" (= Gottlosen); 77:10 "veschlossen"; 78:34 "kereren"; 79:12 "in jrem bosem"
+  -> "into their bosom".
+- Latin NOTEs translated: 75:6 "Ebreus" -> "Hebrew:"; 80:11 "Jd est, Regnum dilatatum vsque ad Libanum";
+  85:10 "Florente religione et politia sub coelo toto"; 86:2 "per antiphrasin" -> "by antiphrasis"; 89:11 "vt supra".
+- Lord LORD for "HErrn HERRN" (73:28). HErr -> Lord: 77:3, 77:8, 86:4-15, 89:50-51. 82:8 "Erbherr" (of God) ->
+  "hereditary Lord".
+- Heiland 85:5, 88:2 -> Savior. Erlöser 78:35 -> Redeemer. allein: 73:28; 83:19; 86:10.
+- 76:12 NOTE "gelobt nicht den Heiligen" -> "do not vow to the saints". 83:4 "Verborgene" -> "hidden ones".
+- Renderings: Laubrust (81:4) -> leaf-booths (as John 7:2); Hadderwasser (81:8) -> quarrel-water (as Numbers);
+  Spanrosen (80:1) -> clasp-roses; Jamertal (84:7) -> valley of misery; Raubeberge -> robber-mountains; Rhumrettigen
+  -> boasters; "meisterten" (78:41) -> schoolmastered; Vnzifer -> vermin; Schlosen -> hailstones; "im Hindern" ->
+  in the hinder parts; "Lust büssen" (78:29) -> sate their lust; Gemeine (74:2) -> congregation.
+- 89:45 NOTE ends without a stop in the source; kept so.
+
+PSALMS 90-106 (fourth book of the Psalter)
+- XML correction from the 1545 print: 95:8 "höret / 8so verstocket" -> "höret / so verstocket" (verse number glued
+  mid-verse; print: "so jr seine Stimme höret / so verstocket ewer Hertz nicht").
+- Printed/XML slips translated by sense: 94:3 NOTE "früchten" (= fürchten); 102:24 "demütigeit"; 103:3 "vergib"
+  (= vergibt); 106:38 "pefleckt" (= befleckt).
+- Latin NOTE 103:16 "Jd est, Nullum vestigium aut memoria relinquitur" -> "That is, no trace or memory is left."
+- XREF 106:20 "Das ist Gott. Rom. 1." contains German words; copied unchanged as an XREF line (rule). Flag for review.
+- HErr 94:12 -> Lord. "Der Herr vber Völcker" / "zum Herrn" (105:20-21, of Pharao and Joseph) -> lord.
+- Heiland 106:21 -> Savior. Halelu ia kept as printed (two words).
+- 106:45 "rewete jn" -> "it rued him" (as Genesis 6:6). 106:32 Hadderwasser -> quarrel-water. Schilffmeer -> Reed Sea.
+- Renderings: Rhordomel -> bittern; Kützlin -> little owl; Gemsen -> chamois; Kaninichen -> rabbits; Reiger ->
+  herons; Kefer -> beetles; Gemecht (103:14) -> making; "Ein Danckpsalm" -> "A thanks-psalm"; "zehen Seiten" -> ten
+  strings; Einhorn 92:11 -> unicorn.
+
+PSALMS 107-150 (fifth book of the Psalter; Psalms complete)
+- No XML corrections needed. Printed/XML slips translated by sense: 107:33 NOTE "vn fruchtbar"; 119:122 "Knccht";
+  119:131 "damach" (= darnach); 119:165 NOTE "ge walt"; 135:15 "siber"; 136:5 NOTE "Laufft"; 139:11 "die nach"
+  (= Nacht); 140:5 "Behüre"; 140:14 "bleibn"; 145:15 "ire"; 147:10 "gfallen".
+- Latin NOTE 140:11 "vt in mari rubro" -> "as in the Red Sea".
+- References-only NOTEs 110:1 and 118:22 -> "See ...". Glued refs copied: 107:1 NOTE "j. Tim. 2."; 144:12 NOTE
+  "Luc. 12.".
+- 110:1 "Der HERR sprach zu meinem HErrn" -> "The LORD said to my Lord"; 110:5 "Der HErr" -> "The Lord".
+  Lord LORD for "HErr HERR" (109:21); "HERR HErr" -> "LORD Lord" (140:8, 141:8). HErr -> Lord: 115:18; 118:17, 19;
+  119:159; 130:2, 3 (twice), 6. "vnser Herr" of God (135:5, 147:5) -> "our Lord"; "HErrn aller Herrn" (136:3) ->
+  "the Lord of all lords"; "jrer Herrn" (123:2, masters) -> "their lords".
+- Heiland 107:1 NOTE -> Savior. allein: 119:6; 119:139 NOTE ("Nicht allein" -> "Not alone"); 136:4; 144:7 NOTE;
+  148:13.
+- 110:4 "wird jn nicht gerewen" -> "it will not rue him" (as 106:45).
+- Titles: "Ein Lied im höhern Chor" -> "A song in the higher choir"; "Ein Lob Dauid" -> "A praise of Dauid".
+- Renderings: Fladdergeister (119:113) -> flutter-spirits; Meigen (118:27) -> may-boughs; sünderthören (133:1 NOTE)
+  -> sinner-fools; "Rein abe" (137:7) -> "Clean off"; Ercker (144:12) -> oriels; widerspiel (146:9 NOTE) -> reverse
+  game; Schlossen -> hailstones; watsack (119:83 NOTE) -> bag; Feste (150:1) -> firmament (as 19:2).
+- Rechte in Psalm 119 is rendered "statutes" or "judgments" by context (Luther uses the one word); flag if a single
+  rendering is wanted.
+
+PROVERBS 1-31
+- No XML corrections needed. Slips translated by sense: 5:11 and 19:20 "er nach" (= hernach; the print reads so);
+  6:27 "bosem" (= bosen, bosom); 18:19 NOTE "Ptad" (= Stad, city); 19:1 "wandet"; 25:28 "haiten"; 28:2 "sunde";
+  30:20 "verschlinge?" (= verschlinget).
+- Latin NOTEs: 1:32 "Stulti uertunt..." -> "Fools turn themselves from the counsels of the word to carnal things";
+  9:12 "Non me doctorem..." -> "You will have deceived not me, the teacher, but yourself"; 12:8 "Vincit ueritas" ->
+  "Truth conquers"; 18:1 -> "He seeks not the truth but his own things"; 20:1 "Asotia illa" -> "that dissoluteness";
+  20:30 "Mali non uerbis..." -> "The evil are corrected not with words but with blows. Lax rule and anarchy..."; 21:5
+  "Festina lente" -> "Make haste slowly"; 24:4 "Sic impetus..." -> "Thus force is not strong, but counsel is
+  mighty"; 15:26 NOTE "Vel" -> "Or:".
+- References-only NOTE 28:20 -> "See 1. Timot. 6.". Glued refs copied: 5:9 NOTE "Luc. 15."; 19:12 NOTE "Rom. 13.";
+  20:14 NOTE "Sup. 6."; 21:4 NOTE "Jac. 3."; 21:14 NOTE "Matt. 6."; 29:13 NOTE "Jsa. 53.".
+- Human Herr -> lord: 2:17 (husband), 6:7, 10:26 NOTE, 14:22 NOTE, 14:28, 18:16, 23:1, 24:11 NOTE, 25:2 NOTE, 25:13,
+  27:18, 29:12, 30:10; 16:32 "seines muts herr" -> "lord of his temper". 22:21 NOTE "Ja HErr" -> "Yes, Lord".
+- allein: 9:12, 16:2, 16:9, 21:2 -> alone; 5:17 "alleine" -> alone. Erlöser 23:11 -> Redeemer.
+- 17:15 "recht spricht" -> "declares in the right" (justify reserved for rechtfertigen).
+- Renderings: Albern -> the simple; Ruchlosen -> the reckless; Buben -> knaves; Verechter -> despisers; trotz (3:26,
+  10:29) -> defiance (as Psalms); Meister Hans -> Master Hans (hangman); Rabenstein -> raven-stone; Hümpler ->
+  bungler; Eigel -> leech; Caninichen -> conies; Wind (30:31) -> greyhound; Dirnen -> maids; Schawm -> dross.
+- 24:12 "der die hertzen weiset" rendered "he who directs the hearts"; flag if "weighs" is preferred.
+
+ECCLESIASTES 1-12
+- XML corrections (print_corrections.json, checked against the 1545 print): 1:5 "das sie wider herumb an den Ort da
+  er anfieng." -> "das sie wider daselbs auffgehe."; 1:6 "Alle mittag /" -> "Der Wind gehet gen mittag /" (the XML
+  had dropped words across the verse break).
+- Slips translated by sense: 4:1 "ECH" (= ICH); 7:25 "Weisheis".
+- Latin NOTEs: 1:18 "Id est, Regere mundum" -> "That is, to rule the world"; 2:12 "Praesentem fastidiunt, futurum
+  petunt" -> "They loathe the present one and seek the future one".
+- Prediger -> Preacher; eitel -> vain/vanity; jamer -> misery; Mittag/Mitternacht -> midday/midnight (as Psalms).
+- allein: 4:10 alleine; 7:29 "Alleine schaw das" -> "This alone behold"; 12:9 "nicht allein" -> "not alone".
+  9:17 "der Herrn schreien" -> "the crying of the lords".
+- 10:9 NOTE "vnbeding" rendered "unruly"; flag if another sense is preferred.
+
+SONG OF SONGS 1-8
+- No XML corrections needed.
+- "Das hohe lied Salomo" -> "The high song of Salomo"; end marker -> "End of the High Song of Salomo".
+- Freund/Freundin both -> "my friend" (English loses the gender); flag if "beloved" or a gendered form is wanted.
+- 8:6 HERR -> LORD; Eiuer -> zeal; Helle -> hell.
+- Renderings: reisigen Zeuge (1:9) -> horse-troop; Pöcklin -> little studs; Copher kept; "augen gewonnen" -> "put
+  forth eyes" (vine buds); Scheideberge -> mountains of separation; Heerspitzen -> the army's vanguards; fernigem
+  (7:10, 7:14) -> last year's; Kebsweiber -> concubines.
+
+ISAIAH 1-66
+- XML correction (print_corrections.json, checked against the 1545 print): 30:15 "Aber jr wolt mich /" -> "Aber jr
+  wolt nicht /".
+- Printer's slips kept in source (the print reads so), translated by sense: 24:15 "So spreiset nu der HERRN" -> "So
+  praise now the LORD"; 27:2 "bosten weins" -> "best wine"; 38:19 "die da eben" -> "those who live"; 7:20 "vnd in
+  die Har" -> "and the hair".
+- Other slips translated by sense: 1:12 "jr er ein komet" (herein); 3:3 "Eeute"; 10:27 "vnd deinem Halse" (von);
+  17:1 NOTE "Ephrraim"; 22:21 / 28:1 "dere"; 25:8 NOTE "Tood"; 28:15 "Oellen", "Oeucheley"; 28:19 "allcine" ->
+  alone; 29:8 / 33:3 "Oeiden"; 30:6 "anst"; 30:14 "Töpffen"; 38:16 "due"; 41:10 "erhaltte"; 43:9 "vetsamlen";
+  43:11 "ausser mit"; 44:27 "vertrockent"; 45:9 "WTEh"; 46:3 "hausse"; 46:4 "bis ins Altar" (= Alter) -> "into old
+  age"; 47:13 NOTE "vnseling"; 51:9 "vn"; 58:3 "aile"; 59:2 "Vntuget"; 62:11 NOTE "staffen"; 64:10 "Jemsalem";
+  65:1 "gesuch"; 66:5 "wolt" (wort); 66:19 "amMeer". Stray verse digits dropped: 17:14 "14Vmb", 62:5 "5Denn".
+  Kept as printed: 5:30 "(5:31)"; 28:10 unclosed "(they say"; 62:4 unclosed "(Dear lover"; 63:3 "(1)".
+- 36:8 "mit meinem HERRN dem könige zu Assyrien": print also has HERRN; rendered "my lord" under the 2026-11-29
+  user decision (2 Kgs 6:22); parallel 2 Kgs 18:23 prints "Herrn". Phrase added to HUMAN_HERRN_PHRASES in check.py.
+- Damaged notes checked against the page images (bibliagermanica10000vari): 8:8 NOTE (n733) completed from the print
+  "...fur Jerusalem komen / vnd doch mit schanden dauon zihen." (print correction added); 45:19 NOTE (n767) stray
+  "Heisst auff deudsch / Ein Ertzschenke" (the 36:2 note) removed (print correction added); 49:2 NOTE (n769) the
+  print also reads "glw" (likely glau = bright) -> "bright", no change.
+- Latin NOTEs translated: 2:2 (Contra dubia et vaga opera cultuum); 23:8; 26:8 (Hoc facite in mei memoriam);
+  27:4; 28:19 (Tentatio probationem); 28:21 (Plorauimus vobis...; Jn alijs linguis loquar...); 29:7; 29:14 (ex
+  operib. legis nemo iustificatur -> "no one is made righteous", since justify is reserved for rechtfertigen);
+  29:16; 30:33 (Ebraice Topheth); 49:12 (Sinim a Sinai); 57:19 (Offeramus fructum labiorum).
+- HErr HERR -> Lord LORD throughout; Herr/Herrn for men -> lord (24:2, 26:13, 32:5, 34:12, 36:9, 36:12, 37:4,
+  37:6, 45:11 NOTE); 19:4 and 51:22 "Herrscher" -> Ruler. Heiland -> Savior (19:20, 43:3, 43:11, 45:15, 45:21,
+  49:26, 60:16, 63:8). Erlöser -> Redeemer.
+- allein: 2:11, 2:17, 5:9, 26:13, 28:19, 37:16, 37:20, 43:25 NOTE, 44:24, 45:11 NOTE, 63:3 -> alone; 38:19 "allein
+  die da leben" -> "alone those who live".
+- gerecht machen/werden: 29:14 NOTE, 45:25, 53:11 -> made/become righteous; "recht sprechen" (5:24, 50:8) ->
+  declares in the right.
+- Renderings: Zebaoth kept; Lieber (interjection) -> Dear; Morenland -> Moor-land; Leuiten kept; Tageweler(in) ->
+  soothsayer(ess); Raubebald, Eilebeute, Jrheres, Zihim, Ohim, Saganim, Gad, Meni, Rahab kept; Ertzschencke ->
+  chief cupbearer; Schawtal -> Valley of Vision; Ritterschafft (40:2) -> knighthood; Feldteuffel -> field devil;
+  Kobold -> goblin; Einhörner -> unicorns; Pfaffen -> priests; Stifft (14:13, 33:20, 57:7) -> foundation;
+  Leuffer -> runners; Bule -> lover; trotz (41:23 "Trotz thut gutes") -> "Defiance! Do good"; fohern/kyfern (41:19)
+  -> pines / Scots pines; Dreiling -> three-measure; Kirche (16:12) -> church.
+- Isa 5 versification: source numbers 5:1-2 as two verses (5:2 = usual 5:1b), so chapter 5 runs one ahead; kept.
+- MARGIN AUDIT (2026-11-30, scans n727-n785 of bibliagermanica10000vari; method: hOCR margin blocks aligned to source
+  notes, flagged blocks checked by eye). Corrections in print_corrections.json, each citing its page:
+  Missing glosses added: 15:9 (Lewen, n740); 28:9 "Den Armen wird das Euangelium geprediget" (n749); 29:1 (Ariel, n750);
+  63:3 (the "(1)" note, n781). 30:24 NOTE split: "Thürme sind..." is its own note at 30:25 (n752). 19:4 NOTE
+  "Der Könige" -> "Der König" (n742).
+  Margin captions added as NOTEs (user decision: restore captions as NOTE lines; placed first among the verse's notes):
+  7:1 Rezin. Pekah.; 7:18 Assur.; 14:28 Ahas. Philister land.; 20:1 Sargon. Tharthan.; 20:3 Egypten. Morenland.;
+  21:11 Duma.; 21:13 Arabia.; 22:20 Eliakim.; 23:2 Zidon.; 28:21 Prazim. Tal Gibeon.; 31:8 Assur.; 37:9 Thirhaka.;
+  37:15 Hiskia Gebet.; 37:36 Sanheribs Heer vom Engel geschlagen.; 49:6 Christus der Heiden Liecht vnd Heil.
+  check.py: name-only captions may stay identical to the German.
+  XREFs: 22 print references flagged, all matched the source on inspection (OCR numeral errors); no changes.
+  15:9 "grossen Hansen" -> "the great Hanses" (idiom: big shots); flag if another rendering is wanted.
+
+GENESIS 1-50 — MARGIN AUDIT (2026-11-30, scans n22-n82)
+- 161 margin items missing from the XML restored as NOTEs (print_corrections.json add_note entries, each citing its
+  page): mostly captions in larger type (day numbers I.-V. in ch.1; names/topics: Adam., Paradis., Ehestand.,
+  Linea Christi., genealogy ages "Jared 962." etc., "Sems Geschlecht.", "Thurn zu Babel.", "Joseph ins Gefengnis
+  gelegt." ...) and one gloss (24:7 "Engel helffen auch Ehestifften."). Captions placed first among the verse's notes.
+- 49:20, 49:21, 49:27 NOTEs: the XML drops the opening name ("Asser", "Naphthali", "BenJamin"); restored (n81).
+- 47:28 caption prints "Jacobs Alter 174. jar." (the text says 147); kept as printed — flag.
+- 31:47 caption is Latin "Aceruus Testimonij." -> "Heap of witness."
+- Running heads ("Noah.", "Jacob.") are not captions and were skipped. XREFs: light check only, no changes.
+
+MATTHEW — MARGIN AUDIT (2026-11-30, scans n1206-n1243): 13 items missing from the XML restored as NOTEs (captions:
+  4:18 Vocatio Petri..., 6:16 Fasten., 6:19 Schetze samlen., Passion headings I.-VI. at 26:17, 26:30, 26:57, 27:2,
+  27:33, 27:57, 26:26 Abendmal des HERRN., 26:69 Petrus verleugnet...; lettered glosses 26:37/26:38 Geistlich/Leiblich
+  leiden Christi im Garten). n1240-n1241 column detection failed; checked by eye.
+MARK — MARGIN AUDIT (n1244-n1265): 9 items restored (Passion headings I.-VI. at 14:12, 14:26, 14:53, 15:1, 15:22,
+  15:42; 14:22 Abendmal des HERRN.; glosses 14:33/14:35 Geistlich/Leiblich leiden Christi im Garten).
+LUKE — MARGIN AUDIT (n1266-n1306): 6 items restored (3:37 note on Philo/Josephus; 9:51 'Hie fehet S. Lucas an...';
+  19:4 Greek/Latin note on συκάμινος; captions 22:19 Abendmal des Herrn., 22:54 III. ..., 23:33 V. ...).
+JOHN — MARGIN AUDIT (n1307-n1336): 4 Passion captions restored (18:13 II., 18:28 III., 19:17 IIII., 19:38 V.).
+ACTS — MARGIN AUDIT (n1338-n1375): 69 items restored (captions for names/events, e.g. 2:1 'H. Geist gesand am Pfingstag.',
+  7:30 'Engel des HERRN...', 20:4 list of companions; one gloss 16:31 'Dieser Man wird ja auch on werck vnd Gesetz frum...').
+  Acts 28:7 caption 'Publius.' (n1375).
+ROMANS — MARGIN AUDIT (n1376-n1400; n1376-n1381 is the preface, not in the source): 4 captions restored (1:1 Vnterschrifft.,
+  1:7 Vberschrifft. Grus., 1:8 Ehrbietung., 5:15 Gnade.). All flagged glosses otherwise present in the source.
+1-2 CORINTHIANS, GALATIANS, EPHESIANS — MARGIN AUDIT (n1401-n1440): 1 Cor 8 captions (1:1 Vnterschrifft., Sosthenes.;
+  1:2 Vberschrifft.; 1:3 Grus.; 4:17 Timotheus.; 15:33 Poeta Menander.; 16:17, 16:19 names); 2 Cor 3 captions (1:19, 2:13,
+  7:6); Gal 1:1 gloss 'Sihe / wie er alle wort richtet wider die eigen Gerechtigkeit.'; Ephesians: nothing missing.
+PHILIPPIANS-PHILEMON — MARGIN AUDIT (n1441-n1469): name captions restored (Phil 1:1, 2:19, 2:25; Col 1:1, 1:7, 4:7-4:17;
+  1 Thess 1:1, 3:2; 2 Thess 1:1; 1 Tim 1:20; 2 Tim 1:15, 3:8, 4:10, 4:19-21; Titus 1:12 Epimenides.; Phm 1:1, 1:2, 1:10).
+  Abbreviated print names (Hermo., Trophi., Onesi., Tychi., Eubulu., Crescen., Alexan.) kept as printed; full names in English.
+HEBREWS-JUDE — MARGIN AUDIT (n1470-n1504): Heb 11 name captions (11:4, 11:5, 11:17, 11:20, 11:22, 11:23); Phm 1:23 names;
+  2 Pet 3:3 Cerinther., 3:15 Paulus.; 3 John 1:12 Demetrius.; James, 1 Peter, 1-2 John, Jude: nothing missing.
+REVELATION — MARGIN AUDIT (n1505-n1537; n1504-n1506 is the preface): 11 items restored (1:20, 2:6, 2:14, 2:15 captions;
+  4:1 gloss 'Dis Bilde ist die Christenheit auff Erden...'; woodcut-keyed captions with text: 8:7 H. Tatianus., 8:10 K. Origenes.,
+  9:13 N. Mahomet., 10:1 O. Bapst., 18:1 Y. Bapst., 20:8 BB. Gog. Magog.). Bare woodcut key letters (A., C., D., F., G., I., L., P.,
+  R., V., Z.) skipped — they refer to the illustrations, not the text; flag.
+EXODUS — MARGIN AUDIT (n83-n131): 98 items restored. 87 captions (plague numbers I., III., V.-X. with their names; tabernacle
+  furniture and vestments: Lade, Gnadenstuel, Leuchter, Leibrock, Stirnblat etc.; names; 23:11 and 34:11 Kirchen Rechte.).
+  Missing glosses: 2:22 'Non est in Ebreo.'; 15:22 'Hie gehet bereit ... das murren an.'; 25:40 'Er widerholets hie zum andern
+  mal...'; 35:4 'Was Gott droben vom 25. Cap. an...'. 33:10, 33:14, 33:20: the XML had only the note numbers 1/2/3 as XREF lines;
+  the notes are restored from n123-n124 and the bare numbers dropped (new 'drop_xref' entry in prepare_source.py). Same fix for
+  Isaiah 15:9 (bare 'XREF: 2' dropped). Page-top header captions (big word + subtitle) skipped as running heads; note that
+  'II. Plage Frösche.' (n90) and 'Die IIII. Plage vnzifer.' (n91) appear only there. Flag: 25:22 XREF prints 'Exod. 24', source
+  'Exod. 29' (left). New audit checks: CAPTION_IN_PAIR / JOINED_EXTRA / KIND_MISMATCH (captions hidden in matched note blocks).
+HIDDEN-CAPTION RE-CHECK (Genesis, Isaiah, NT): new audit checks found captions merged into matched note blocks. Restored:
+  Gen 4:19 LAMECH. (n26), 9:8 'Gottes Bunde nach der Sindflut mit Noah etc.' (n31), 23:8 EPHRON. (n46); Isa 22:1 Jerusalem. (n744),
+  36:1 Sanherib. (n756); Acts 2:14 'S. Peters predigt am Pfingstag etc.' (n1340), 13:16 'Paulus predigt zu Antiochia in Pisidia
+  etc.' (n1355), 18:12 Gallion., 18:17 Sosthenes. (n1362); 1 Cor 16:10 Timotheus., 16:12 Apollo. (n1417). Other flags were OCR
+  noise or already restored. check.py --all: 1005 ok.
+
+LEVITICUS — MARGIN AUDIT (n132–n164), 38 items, 2026-11-30
+- 36 captions restored as NOTE (position 1), placed by the verse beside the caption, moved to the adjacent verse that names the content: 3:1 Danckopffer von Rindern (beside 2:16/3:1), 7:1 Gesetz den Schuldopffers (print reads "den"), 8:6, 9:8, 15:19 Blutflus, 19:9 Weltlich Rechte, 23:4/23:5/23:15/23:24/23:27/23:34, 24:5 Schawbrot, 25:2 Feiriar, 25:10 Erlasiar, 26:16 Schrecken etc. 23:3 Sabbath: caption sits beside the chapter head, placed 2 verses down at the Sabbath verse.
+- Flag: 6:13 "Gesetz des Sündopffers." prints beside 6:12–13; the sin-offering law starts at 6:18. Placed by print position.
+- Gloss restored: 3:11 "(Speise) Das vom fewr auffgefressen wird." (n134).
+- Note corrected: 24:7 "welche die Kuchen" -> "welche hie Kuchen" (n159); English "which here are called cakes".
+- Page-top header captions skipped (Weihe Aarons, Rein vnd vnreine Thiere, Gesetz den Aussetzigen, Aussatz der heuser, Blutflus eins Weibs, Kirchen Rechte, Straffe des Fluchers).
+- XREF light check: all print XREFs present in source (placement differs by a verse in places). Flags only: 19:27 source "Leui. 24." print reads "Leui. 21."; 26:17 source "1. Thre. 2." print "Thre. 2."; 8:5 print "Exo. 28. 29." source "Exod. 28.".
+- n165–166 captions (Summa der kinder Jsrael, tribe names) belong to Numbers; deferred.
+- check.py --all: 1005 ok.
+
+NUMBERS — MARGIN AUDIT (n165–n209), 115 items, 2026-11-30
+- 114 captions restored as NOTE (pos. 1; 31:8 has two): census tribe names (ch1, ch26), the twelve princes (ch7, one per day), Leuite sections (ch3–4), Eiueropffer, murmuring/journey captions, Bileam captions, Machir/Jair/Nobah, Freystedte, Todschleger, etc. Several were hidden in matched blocks (7:12 Nahesson, 2:17 Lager der Leuiten) or missed by the matcher (1:24–1:42 tribes, 7:24–7:78 princes, 26:15/19/38/42/44) and found by word search on the page.
+- Placement moved to the adjacent verse naming the content where the caption sits at a verse boundary (e.g. 1:2, 3:1-style shifts: 11:1, 11:3, 11:34, 17:23, 18:26, 20:2, 22:7, 25:7, 27:1, 33:1, 35:6). 28:3 Teglich Opffer sits beside 28:2, placed at 28:3 (names "teglich").
+- Note corrected: 15:30 — the XML fused the caption "Man der am Sabbath holtz lase / gesteiniget" onto the end of the (Freuel) note. Removed there (print_corrections find/replace) and restored as its own caption at 15:32 (n184). English adjusted.
+- Page-top header captions skipped (Summa der kinder Jsrael, Lager der Stemme, Summa der Leuiten, Opffer der 12 Fürsten, Einweihung des Altars, Caleb vnd Josua ermanen…, Kundschaffer…, Straffe…, Aarons stecke grünet, Was die Priester…, Sprengwasser, Mirjam stirbt, Aaron stirbt…, Ehrne Schlange, Bileam het zu Balak…, Bileam Eselin redet, Midianiter erwürget, Raub ausgeteilet, Mose gibt die Königreich…, Der kinder Jsrael reisen…, Einwoner des Lands…, Namen dere so das Land sollen austeilen).
+- Flag (not changed): 22:6 source has "NOTE: 2. Pet. 2.; Josua. 24." — print has these as XREFs (KIND_MISMATCH); output carries it as a NOTE.
+- XREF light check: no gaps found.
+- n210 rows belong to Deuteronomy; deferred.
+- check.py --all: 1005 ok.
+
+DEUTERONOMY — MARGIN AUDIT (n210–n251), 40 items, 2026-12-01
+- 37 captions restored as NOTE (2:9 and 2:19 carry two each: left-margin people name + right-margin "Lande der …"); hidden ones found: 19:1 Freystedte, 19:4 Todschleger, 32:1 Mose Lied, 18:15 Christus verheissen etc. (printed between the 18:15 and 18:22 notes).
+- Margin note (small type) restored: 11:2 "Wolthat / so Jsrael von Gott in Egypten vnd in der Wüsten empfangen hat." (n223).
+- Notes completed: 4:2 + "Titum 1." (n214); 33:18 + "Jud. 5." (n250). English updated.
+- Placement shifts to the verse naming the content: 1:4, 3:23, 4:1, 7:9, 9:6, 9:25, 11:2, 16:9, 16:13, 19:16, 26:1.
+- Page-top header captions skipped (Mose widerholet die vorigen Geschichten, Lande der kinder Esau, Königreich Sihons vnd Ogs, Land … den Rubenitern, Erklerung des ersten Gebots, Jsrael sol kein Bund…, Gott gibt Jsrael das gelobt Land…, Mose … wie from sie je gewest, Mose helt Jsrael fur beide Segen vnd Fluch, Straffe eines falschen Propheten, Reine vnd vnreine Thier, Feste der Jüden, Straffe der Abgöttischen, Rechte der Priester, Erste früchte…, Flüche des Gesetzs ×3, Mose tröstet Jsrael…, Mose Liede, Mose segnet…, Mose alter).
+- n252 "Gott stercket vnd tröstet Josua etc." belongs to Joshua; deferred.
+- XREF light check: no gaps found.
+- check.py --all: 1005 ok.
+
+JOSHUA — MARGIN AUDIT (n252–n281), 51 items, 2026-12-01
+- 50 captions restored as NOTE (incl. Deut-page n252 "Gott stercket…" is a page header → skipped; hidden under headers: 10:2 Gibeon., 21:4 Kahath., 5:13 Josua erscheinet ein Man etc.). Tribal Erbteil captions ch13–19, Freystedte, 48 Stedte der Leuiten, etc. 9:3 carries two (List der Gibeoniter; Gibeoniter begeren frieden etc.).
+- Margin note restored: 1:8 "Wer nach Gottes wort sich richtet / der handelt weislich vnd glücklich. Wer nach seinem Kopff feret / der handelt vnweislich vnd vergeblich." (n253; scan is blurred there, "feret" is the best reading).
+- Caption names follow body forms (Jebusiter, Cananiter).
+- Page-top header captions skipped (Gott stercket vnd tröstet Josua, Jsrael gehet trucken durch den Jordan, XII. steine auffgericht, Volck so in wüsten geboren…, Achan gesteiniget…, Bund mit den von Gibeon…, Josua rettet die Gibeoniter, V. Könige…, Stedte Josua erobert, Land Canaan…, Erbteil des stams Gad vnd Manasse, Stedte der stemme Juda, Land ausgeteilet…, Erbteil der kinder Dan, Stedte der Leuiten, Altar gebawet…, Ermanung Josua…, Josua gebein begraben).
+- n281 Caleb/Athniel, Jerusalem erobert, AdoniBesek belong to Judges; deferred.
+- check.py --all: 1005 ok.
+
+JUDGES — MARGIN AUDIT (n281–n310), 39 items, 2026-12-01
+- 37 captions restored as NOTE (judges and years, Gideon/AbiMelech/Jephthah/Simson captions, etc.; hidden: 6:36 Gideon foddert von Gott ein Zeichen etc., 12:7 Jephthah stirbt).
+- Margin notes restored: 18:7 "Sie hatten weder Feinde noch Herrn." (n305); 20:23 "Adhuc non petunt / Ideo neque promittitur victoria." (n309).
+- 19:24 "Grewliche that." sits under the page header "Grewliche that der Bürger zu Gibea" (n308); treated as its own caption.
+- Page-top header captions skipped (Jsrael hat die Heiden nicht alle vertreiben künnen, Nach Josua todt versündigt sich Jsrael, Debora vnd Baraks Liede, Lais von Daniten erobert, Historia von des Leuiten Weibe, Grewliche that der Bürger zu Gibea, Stam BenJamin schier ausgetilget, Wie die Vbrigen … weiber bekomen).
+- n311–312 captions belong to Ruth; deferred.
+- check.py --all: 1005 ok.
+
+RUTH — MARGIN AUDIT (n311–n315), 5 items, 2026-12-01
+- Captions restored: 1:1 Thewrung., 1:2 Elimelech., 1:14 Arpa., 4:17 Obed., 4:18 Perez geschlechte. Notes all present. Headers skipped (Naemi kompt wider gen Bethlehem…, Boas nimpt Ruth zum weib).
+
+1 SAMUEL — MARGIN AUDIT (n315–n354), 34 items, 2026-12-01
+- 33 captions restored as NOTE (Hophni/Pinehas, Samuel geborn, Eli söne, Jcabod, Kis/Saul, Recht des Königs, Jonathan, Goliath, Michal, AbJathar, Siphiter, Samuel stirbt, Nabal, Abigail, Ahinoam, Ziklag, Saul kompt vmb, etc.).
+- Margin note restored: 10:22 "Ehre sol man fliehen / vnd sich dazu treiben lassen." (n327).
+- Page-top header captions skipped (Hanna Liede, Drewung Gottes wider das hause Eli, Lade Gottes in der Philister lande 7. monde, Samuel…, Saul zum König gesalbet, Dauid zum König gesalbet, Saul stehet Dauid nach dem leben, Dauid errettet die zu Kegila, Saul stellet Dauid nach etc.).
+- n356 (Bogen) note belongs to 2 Samuel; deferred.
+
+2 SAMUEL — MARGIN AUDIT (n356–n386), 69 items, 2026-12-01
+- 68 captions restored as NOTE (incl. captions printed beneath page headers: 7:12 Christus Dauid verheissen., 9:12 Micha MephiBoseth Son., 11:14 Vrias brieue). Multi-caption verses: 21:18 (Sibechai., Saph.), 23:8 (Die Helden an Dauids Hofe., Jasabe.).
+- Margin note restored: 8:1 "Das sind alles grosse Krieg gewest / aber zu mal kurtz beschrieben." (n363).
+- 4:4 caption prints "MephiBo-set"; German kept as printed, English MephiBoseth.
+- Page-top header captions skipped (Dauid König vber Juda, Dauid…, Dauid trawrig…, etc.).
+- n387 Adonia caption belongs to 1 Kings; deferred.
+
+1 KINGS — MARGIN AUDIT (n387–n424), 76 captions, 2026-12-01
+- Captions restored as NOTE (reign captions "X. jar König in Juda/Jsrael", prophets, Salomo's buildings, Elia captions; hidden: 8:44 Sieg im Streit., 8:46 Jsrael gefangen weggefüret., 21:19 Elia weissaget wider Ahabs hause.).
+- Flag: 16:29 "Samaria gebawet." prints beside 16:29 (Ahab), while the building of Samaria is 16:24; placed by print position (16:24 also carries the separate caption "Samaria.").
+- 14:2 caption prints "Abia der Prophet" (body: Ahia); kept as printed.
+- Notes all present. Page-top headers skipped.
+- n425 Ahasja / Elia / Baal Sebub captions belong to 2 Kings 1; deferred.
+
+2 KINGS — MARGIN AUDIT (n425–n459), 79 captions, 2026-12-01 (+ 1 Kings 22:52 "Ahasia 2. jar König vber Jsrael." from n425)
+- Captions restored as NOTE: reign captions for every king of Juda/Jsrael, Elisa/Elia captions, Assyrian kings, fall of Samaria and Jerusalem. Hidden ones: 2:12 Historia von Elisa. (under the header "Elia nimpt Gott hin weg"), 11:4 Joiada., 18:1 Hiskia 29. jar König in Juda., 18:13 Sanherib. (under folio CXV), 15:29 Thiglath Pillesser. (under folio).
+- Notes all present. Page-top headers skipped.
+- n461 captions (Kinder Abraham / Jsmael / Esau …) belong to 1 Chronicles; deferred.
+
+1 CHRONICLES — MARGIN AUDIT (n461–n491), 68 items, 2026-12-01
+- 67 captions restored as NOTE (genealogy captions "Kinder X", Dauid's heroes, Dauid's wars and preparations; hidden ones: 3:10 Salomos Geschlecht., 3:17 Kinder Jechanja., 11:7 Dauids Stad., 11:10 Die Helden Dauids., 11:11 Jasabeam.). Left/right duplicate margins kept both (20:4 Sibechai./Sibai., 20:5 Elhanan./Lahemi.).
+- Margin note restored: 28:11 "Salomo bawet aus Gottes befelh nach dem wort Gottes / seinem vater Dauid zugesagt / Sup. 17. auch gibt jm Dauid das Muster dazu. Denn selb erwelten Gottesdienst vnd werck mag er nicht." (n489).
+- Skipped as header-adjacent (decorative "Dauid" page header with subtitle): n475 "Lade Gottes", n481 "Syrer vnd Ammoniter geschlagen etc."
+- n492 captions belong to 2 Chronicles; deferred.
+
+2 CHRONICLES — MARGIN AUDIT (n492–n527), 78 captions, 2026-12-01
+- Captions restored as NOTE (temple furnishings, reign captions for every king of Juda, prophets, battles; hidden ones: 25:7 Man Gottes etc., 28:20 Tiglath Pilnesser.).
+- Flag (not changed): 25:4 source has "NOTE: 4. Reg. 14.; Deut. 24.; Ezech. 18." — these are cross-references in print (KIND_MISMATCH), same pattern as Numbers 22:6.
+- Notes all present. Page-top headers skipped.
+- n528 captions (Cores, Sesbazar, Summa…) belong to Ezra; deferred.
+
+EZRA — MARGIN AUDIT (n528–n537), 20 captions; NEHEMIAH (n539–n554), 11 captions; ESTHER (n556–n563), 12 captions — 2026-12-01
+- Captions restored as NOTE. Hidden: Esther 8:3 "Esther bitt fur jr Volck etc."; Neh 3:36 "Nehemia Gebet." (under the page header "Heiden vnterstehen sich den Baw zu hindern").
+- Esther 6:14 "Mardachai." placed by print position (beside 6:14/7:1).
+- Notes all present in all three books. Page-top headers skipped.
+
+JOB — MARGIN AUDIT (n565–n592), 17 captions, 2026-12-01
+- Speaker captions restored where the scan shows them beside the "N antwortet …" verse (4:1, 9:1, 11:1, 12:1, 15:1, 16:1, 18:1, 19:1, 20:1, 21:1, 23:1, 25:1, 42:1), plus 2:9 Hiobs weib., 3:1 Hiob verflucht den tag etc., 28:12 Gottes weisheit., 42:10 Hiob kriegt zwifeltig wider….
+- Speeches whose speaker caption the OCR did not surface (e.g. 6:1, 8:1, 22:1, 26:1, 32ff Elihu, 38:1) were not added — only scan-confirmed captions are restored.
+- Flag (not changed): 1:22 source "NOTE: Eccle. 5.; 1. Tim. 6." is an XREF in print (KIND_MISMATCH).
+- All ~95 study notes present; size flags were caption/note merges or OCR noise.
+- n593 rows belong to the Psalms preface; deferred.
+
+PSALMS — MARGIN AUDIT (n595–n674), 6 items, 2026-12-01
+- ~280 study notes checked; flagged size/joined blocks reviewed on the gloss and x-sheets — notes present and complete apart from:
+  - Margin notes restored: 10:5 "Erbeit vnd lessts jm sawr werden / doch gern / Das sein thun bestehe vnd fort gehe." (n599); 106:20 "(Ehre) Das ist / Gott. Rom. 1." (n652); 119:61 "Coloss. 2. Lasst euch niemand berauben." (n661).
+  - Note completed: 102:19 + "Psal. 87." (n649). English updated.
+- Captions restored: 104:2 Himel., 104:5 Erdreich. (n650).
+- Psalms preface (n593–594) and Proverbs preface (n675) rows skipped (prefaces are not in the source).
+
+PROVERBS (n676–n702), ECCLESIASTES (n703–n710), SONG OF SONGS (n711–n716) — MARGIN AUDIT, 2026-12-01
+- Proverbs: ~150 notes checked; restored 6:26 "Quia adulterium est capitale." (n680, placed after the existing 6:26 note); completed 21:21 + "Matth. 5." (n693). Most flagged blocks were body text mis-segmented on the two-column pages.
+- Ecclesiastes: all notes present and complete.
+- Song of Songs: 3 notes, all present; no captions.
+- Proverbs preface (n675–676) skipped. audit.py now skips scan pages with no OCR lines (one blank page in Song of Songs).
+- MARGIN AUDIT OF ALL TRANSLATED BOOKS COMPLETE (Genesis, NT, Isaiah, Exodus–Song of Songs). check.py --all: 1005 ok.
+
+2026-12-01 MARGIN AUDIT: Jeremiah (scan pages n787-n851), before translation.
+ - 44 margin captions restored as NOTE lines (position 1): 2:10, 5:24, 7:4, 7:31, 10:2, 14:19, 15:1, 15:3, 15:4, 15:15, 18:2, 18:19, 19:2, 22:13, 25:11, 26:20, 28:5, 29:4, 29:10, 29:21, 32:2, 32:7, 32:16, 34:7, 35:2, 36:14, 36:23, 37:1, 37:15, 38:7, 39:2, 39:14, 39:16, 40:5, 40:13, 41:2, 43:2, 44:30, 46:18, 47:1, 49:1, 51:27, 52:4, 52:31.
+ - 4:5: the bare "XREF: 1" was dropped and the gloss "(Ja denn) Wenn das Fewr angehen wird..." was restored (n791).
+ - Skipped: the preface captions on n786 (Sodom. Pharao. Jerusalem. / Ordenung der Prophecey), because the preface is not in the source.
+ - 22:13 "Joiakim." is placed by print position; the name appears at 22:18.
+ - 29:4 "Brieue Jeremie..." is printed beside 29:4-5; the letter begins at 29:1.
+ - All existing glosses were verified present.
+
+2026-12-01 TRANSLATED: Jeremiah 1-52 (after the margin audit above). check.py --book Jeremiah 1-52: all ok; check.py --all: 1057 ok.
+ - Name forms are kept as printed, including in captions ("Jeremia's prayer" for "Jeremie Gebet"). Source spellings kept: 41:1 "Jsamel", 44:30 body "Haphra" beside the caption "Hophra", 45:1 "Joakim".
+ - 12:17: the stray "Deut." at the end of the verse and the XREF "4; Deut. 30." are copied as in the source.
+ - Latin notes translated: 6:14 "Pax et securitas", 30:8 "Scilicet legis", 30:24, 44:18, 50:44.
+ - 52:34 ends with the source's colophon "- End of the prophet Jeremia."
+
+Lamentations margin audit (scans n852-n857): 1 missing caption restored, 5:1 "Jeremie Gebet." (n857). All 6 source notes and the 2:17 XREF match the print. Row n851 "Joiachin." belongs to Jer 52:31 (already present), skipped.
+Lamentations translated 1-5; check --all 1062 ok. 2:10 note "Es ist aus mit jnen Sind dahin." rendered as two sentences. 5:22 colophon kept: "End of the Lamentations of Jeremia."
+
+Ezekiel margin audit (scans n862-n923): 14 missing captions restored: 1:2 Joiachin (n864), 13:2 Falsche Propheten (n875), 14:13 Thewrung / 14:15 Thiere (n876), 16:49 Sodom missethat (n879), 22:25 Propheten / 22:26 Priester / 22:29 Volck im lande (n888, moved to the verses naming them), 24:3 Gleichnis vom Topff etc. (n890, caption beside 24:1), 25:15 Philister (n892), 28:2 Fuerst zu Tyro (n894), 30:5 Morenland (n896), 32:26 Mesech. Thubal. (n899), 33:24 Abraham (n901). Skipped: Ezekiel preface captions (n861-n862) and Daniel preface captions (n923-n924). Existing notes incl. 38:3/38:5/38:6/45:11/45:12 match print. 35 XREF row at n903 is the existing 35:5 xref.
+Ezekiel translated 1-48; check --all 1110 ok. Source issues left as printed in source: 21:5 stray "49" before Vnd (dropped in English); 21:20 stray closing parenthesis kept; 43:22 garbled clause "zum Farren entsuendigt ist" rendered literally; 16:49 note dittography "vnd macht vnd macht" rendered once. Latin notes translated (1:4 speciem Electri, 4:2 Arietes, 11:16 Alij imperatiue, 16:8 Jd est, 16:43 Vide Ebreum..., 20:35 Etiam extra captiuitatem Babylonis, 28:12 Entelechia, 36:2 Cultus perpetuus). Morenland rendered "land of the Moors". Colophon 48:35 kept.
+
+Daniel margin audit (scans n944-n962): 22 missing captions restored: 1:3 Aspenas; 2:1 Traum NebucadNezar des Koeniges; 2:12 NebucadNezar befilhet...; 2:27 Daniel entschueldiget die weisen...; 2:28 Daniel oeffnet NebucadNezar sein Traum; 2:44 Reich Christi; 4:7 Gesichte so NebucadNezar gesehen hat; 5:25 Mene. Tekel. Peres.; 6:17 Daniel zu den Lewen...; 7:1 1. jar Koenig Belsazer + Daniels Gesicht von den 4. Thieren; 7:6 III. Parde; 7:7 IIII. Thier; 7:8 Klein Horn; 8:1 3. jar Koenig Belsazer + Daniels Gesicht von dem Wider vnd Zigenbock; 8:14 2300. tage; 8:20 Widder; 8:21 Zigenbock + Alexander Magnus; 9:4 Daniels Gebet; 10:1 3. jar Cores. Skipped: Daniel preface (n922-n927) and Luther's long exposition of Dan 11-12 printed after the book (n929-n941), Hosea preface (n963). Existing notes match print. No I./II. beast captions were flagged; not added.
+Daniel translated 1-12; check --all 1122 ok. Source 3:34 carries a stray "(1)" and duplicates 4:34 (Luther's 4:1-3 numbered 3:31-33 in source); translated as given, marker dropped. Latin notes translated (4:13 Cum defecerit Prophetia, 11:39 presidia / Deus presidiorum).
+
+Hosea margin audit (scans n964-n973): no corrections needed. All 66 notes and the xrefs match the print; flagged rows were the Daniel/Hosea/Joel prefaces or OCR splits of correct notes. Print has xref Gen. 19 beside 11:8; source carries it as stray text at the end of 11:11 (also 10:8 4. Reg. 23; Sup. 5; Luc. 23, 11:7 Math. 2, 9:6 Deut. 16 inline) - left as in source. prepare_source.py gained the add_xref branch from the approved audit plan (unused for now).
+Hosea translated 1-14; check --all 1136 ok. Latin notes translated (5:15 Pauperes euangelisantur, 6:10 Israel manebit in Captiuitate, Iuda redibit, 7:16 Scilicet, 12:11 Assimilatus / Qui vos audit, Me audit).
+
+Joel margin audit (scans n974-n977): no corrections. Flagged rows were Joel/Amos preface captions (incl. "Tal Josaphat" in the Joel preface). Joel translated 1-4; check --all 1140 ok. 2:23 Latin note translated (Jn primo..., vtrumque regimen = both governments).

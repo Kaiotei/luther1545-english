@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 13
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 Saul had been king one year; and when he had reigned two years over Jsrael,
+13:2 he chose for himself three thousand men out of Jsrael. Two thousand were with Saul at Michmas and on the mountain of BethEl, and one thousand with Jonathan at Gibea BenJamin. But the other people he let go, each one into his hut.
+13:3 But Jonathan struck the Philistines in their camp that was at Gibea. That came before the Philistines. And Saul had the trumpets blown in the whole land, and said: Let the Hebrews hear this.
+13:4 And all Jsrael heard it said: Saul has struck the camp of the Philistines; for Jsrael stank before the Philistines. And all the people cried out after Saul to Gilgal.
+13:5 Then the Philistines gathered to fight with Jsrael, thirty thousand wagons, six thousand horsemen, and other people as many as the sand on the edge of the sea; and they went up and camped at Michmas, toward morning before BethAuen.
+13:6 When the men of Jsrael saw that they were in distress (for the people were anxious), they crept away into the caves and clefts and rocks and holes and pits.
+13:7 But the Hebrews went over the Jordan into the land of Gad and Gilead. But Saul was still at Gilgal, and all the people became faint-hearted behind him.
+13:8 Then he waited seven days for the time set by Samuel. And when Samuel did not come to Gilgal, the people scattered from him.
+13:9 Then Saul said: Bring here to me burnt offering and thank offering. And he offered burnt offering.
+13:10 But when he had finished the burnt offering, see, Samuel came. Then Saul went out toward him to bless him.
+13:11 But Samuel said: What have you done? Saul answered: I saw that the people were scattering from me, and you did not come at the set time, and the Philistines were gathered at Michmas.
+13:12 Then I said: Now the Philistines will come down to me to Gilgal, and I have not entreated the face of the LORD. Then I ventured it and offered burnt offering.
+13:13 But Samuel said to Saul: You have acted foolishly, and not kept the command of the LORD your God that he commanded you; for he would have confirmed your kingdom over Jsrael for ever and ever.
+13:14 But now your kingdom will not stand. The LORD has sought out for himself a man after his heart; him the LORD has commanded to be prince over his people; for you have not kept the LORD's command.
+13:15 And Samuel got up and went from Gilgal to Gibea BenJamin. But Saul counted the people that were with him, about six hundred men.
+XREF: Act. 13.
+13:16 But Saul and his son Jonathan, and the people that were with him, stayed on the hill of BenJamin; but the Philistines had camped at Michmas.
+13:17 And out of the camp of the Philistines went three bands to ravage the land. One turned onto the road to Ophra, into the land of Sual;
+13:18 the other turned onto the road of BethHoron; the third turned onto the road that reaches to the valley of Zeboim, by the wilderness.
+13:19 But no smith was found in the whole land of Jsrael; for the Philistines thought: The Hebrews might make sword and spear.
+13:20 And all Jsrael had to go down to the Philistines when anyone had a plowshare, hoe, axe, or scythe to sharpen.
+13:21 And the edges on the scythes, and hoes and forks and axes were worn out, and the goads had become blunt.
+13:22 Now when the day of battle came, no sword nor spear was found in the hand of all the people that were with Saul and Jonathan, except that Saul and his son had weapons.
+13:23 And the camp of the Philistines went out over before Michmas.
+XREF: Jud. 5.

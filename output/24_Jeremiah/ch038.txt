@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 38
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+38:1 But Saphatja the son of Mathan, and Gedalja the son of Pashur, and Juchal the son of Selemja, and Pashur the son of Malchia heard the speech that Jeremia spoke to all the people, saying,
+38:2 Thus says the LORD, Whoever stays in this city will have to die by sword, hunger and pestilence; but whoever goes out to the Chaldeans shall remain alive, and will carry off his life as a booty.
+38:3 For thus says the LORD, This city shall be handed over to the army of the king of Babel, and they shall take it.
+38:4 Then the princes said to the king, Let this man be killed; for in this way he turns away the soldiers who still remain in this city, and likewise the whole people too, because he says such words to them. For the man does not seek what serves this people's peace, but its calamity.
+38:5 King Zedekia said, Behold, he is in your hands; for the king can do nothing against you.
+38:6 Then they took Jeremia and threw him into the pit of Malchia the son of Hamelech, which was in the court of the prison, and let him down on ropes into the pit, where there was no water but mire; and Jeremia sank into the mire.
+38:7 But when EbedMelech the Moor, a chamberlain in the king's house, heard that they had thrown Jeremia into the pit, and the king was just sitting in the gate of BenJamin,
+NOTE: Ebed Melech
+38:8 EbedMelech went out of the king's house and spoke with the king, and said,
+38:9 My lord king, these men deal evilly with the prophet Jeremia, that they have thrown him into the pit, where he must die of hunger; for there is no more bread in the city.
+38:10 Then the king commanded EbedMelech the Moor, and said, Take thirty men with you from here, and draw the prophet Jeremia out of the pit before he dies.
+38:11 And EbedMelech took the men with him, and went into the king's house, under the treasury, and took from there torn and worn-out old rags, and let them down on a rope to Jeremia in the pit.
+38:12 And EbedMelech the Moor said to Jeremia, Put these torn, worn-out old rags under your armpits around the rope. And Jeremia did so.
+38:13 And they drew Jeremia up out of the pit with the cords. And so Jeremia remained in the court of the prison.
+38:14 And King Zedekia sent and had the prophet Jeremia brought to him, at the third entrance of the house of the LORD. And the king said to Jeremia, I will ask you something; pray, hide nothing from me.
+38:15 Jeremia said to Zedekia, If I tell you something, you will kill me anyway; and if I give you counsel, you will not obey me.
+38:16 Then King Zedekia swore to Jeremia secretly and said, As the LORD lives, who has made this soul for us, I will not kill you, nor give you into the hands of the men who seek your life.
+38:17 And Jeremia said to Zedekia, Thus says the LORD, the God Zebaoth, the God of Jsrael, If you will go out to the princes of the king of Babel, then you shall remain alive, and this city shall not be burned, but you and your house shall remain alive.
+38:18 But if you will not go out to the princes of the king of Babel, then this city will be given into the hands of the Chaldeans, and they will burn it with fire, and you also will not escape their hands.
+38:19 King Zedekia said to Jeremia, But I am afraid that I might be handed over to the Jews who have defected to the Chaldeans, so that they mock me.
+38:20 Jeremia said, They will not hand you over. Pray, obey the voice of the LORD which I tell you; then it will go well with you, and you will remain alive.
+38:21 But if you will not go out, then this is the word that the LORD has shown me:
+38:22 Behold, all the women who are still left in the house of the king of Juda will have to go out to the princes of the king of Babel; they will then say, Ah, your comforters have persuaded and misled you, and led you into the mire, and now leave you stuck.
+38:23 So then all your wives and children will have to go out to the Chaldeans, and you yourself will not escape their hands, but you will be seized by the king of Babel, and this city will be burned with fire.
+38:24 And Zedekia said to Jeremia, See to it that no one learns of this speech; then you will not die.
+38:25 And if the princes learn that I have spoken with you, and come to you and say, Tell us, what have you spoken with the king? do not deny it to us, then we will not kill you; and what has the king spoken with you?
+38:26 then say, I begged the king that he would not have me led back into Jonathan's house, lest I die there.
+38:27 Then all the princes came to Jeremia and asked him; and he told them as the king had commanded him. Then they let him be, since they could learn nothing.
+38:28 And Jeremia remained in the court of the prison until the day when Jerusalem was taken.

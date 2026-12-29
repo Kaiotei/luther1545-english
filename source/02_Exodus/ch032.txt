@@ -1,0 +1,55 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 32
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+32:1 DA aber das Volck sahe / das Mose verzog / von dem Berge zu komen / samlet sichs wider Aaron / vnd sprach zu jm / Auff / vnd mach vns Götter / die fur vns her gehen / Denn wir wissen nicht was diesem Man Mose widerfaren ist / der vns aus Egyptenland gefüret hat.
+NOTE: Das redet Moses mit einem wort also / als hab er das Volck verlassen mit schanden / vnd sey geflohen / das sie nicht wissen / wie sie nu thun sollen. Gleich als wenn vns Gott eine kleine zeit verlesst / dencken wir / Er lasse vns schanden stecken / müssen anderswo hülffe suchen / Da wird denn solch Kalb vnser Gott.
+32:2 Aaron sprach zu jnen / Reisset ab die gülden Ohrenringe an den ohren ewr Weiber / ewr Sönen vnd ewr Töchtern / vnd bringt sie zu mir.
+NOTE: Aarons fall.
+32:3 Da reiss alles Volck seine gülden Ohrenringe von jren ohren / vnd brachten sie zu Aaron.
+32:4 Vnd er nam sie von jren henden / vnd entwarffs mit eim griffel / Vnd machte ein gegossen Kalb / vnd sie sprachen / Das sind deine Götter Jsrael / die dich aus Egyptenlande gefüret haben.
+NOTE: Das ist / Er malet es jnen fur / was sie fur ein Bilde machen solten. / Das bedeut / das menschen lere dem volck furbilden / was sie fur werck thun sollen / da mit sie Gott dienen. Denn hie sihestu das die in diesem Kalbe vermeinet haben / dem rechten Gott zu dienen weil Aaron ruffen lesst / Es sey des HERRN Fest / vnd bawet jm einen Altar.
+XREF: Act. 7.; Psal. 106.
+32:5 DA das Aaron sahe / bawet er einen Altar fur jm / vnd lies ausruffen vnd sprach / Morgen ist des HERRN Fest.
+32:6 Vnd stunden des morgens früe auff / vnd opfferten Brandopffer / vnd brachten dazu Danckopffer / Darnach satzt sich das Volck zu essen vnd zu trincken / vnd stunden auff zu spielen.
+XREF: 1. Cor. 10.
+32:7 Der HERR sprach aber zu mose / gehe / steig hinab / Denn dein Volck / das du aus Egyptenland gefüret hast / hats verderbt.
+32:8 Sie sind schnel von dem wege getretten / den ich jnen geboten habe / Sie haben jnen ein gegossen Kalb gemacht / vnd habens angebetet / vnd jm geopffert / vnd gesagt / Das sind deine Götter Jsrael / die dich aus Egyptenland gefüret haben.
+32:9 Vnd der HERR sprach zu Mose / Jch sehe das ein halsstarrig Volck ist /
+32:10 Vnd nu las mich / Das mein zorn vber sie ergrimme / vnd sie auffresse / So wil ich dich zum grossen Volck machen.
+XREF: 3. Reg. 12.; Exo. 33.
+32:11 Mose aber flehet fur dem HERRN seinem Gott / vnd sprach / Ah HERR / Warumb wil dein zorn ergrimmen vber dein Volck / das du mit grosser Krafft vnd starcker Hand hast aus Egyptenland gefüret?
+NOTE: Mose Gebet fur das Volck.
+32:12 Warumb sollen die Egypter sagen / vnd sprechen / Er hat sie zu jrem vnglück ausgefürt / Das er sie erwürget im Gebirge / vnd vertilget sie von dem Erdboden. Kere dich von dem grim deines zorns / vnd sey gnedig vber die bosheit deines Volcks.
+32:13 Gedenck an deine diener Abraham / Jsaac / vnd Jsrael / denen du bey dir selbs geschworen / vnd jnen verheissen hast / Jch wil ewrn Samen mehren / wie die Stern am Himel / vnd alles Land das ich verheissen habe / wil ich ewrem Samen geben / vnd sollens besitzen ewiglich.
+32:14 Also gerewet den HERRN das vbel / das er drewete seinem Volck zu thun.
+XREF: Gen. 15.; Gen. 22.
+32:15 MOse wand sich / vnd steig vom Berge / vnd hatte zwo Tafeln des Zeugnis in seiner hand / die waren geschrieben auff beiden seiten /
+32:16 Vnd Gott hatte sie selbs gemacht / vnd selber die schrifft drein gegraben.
+32:17 Da nu Josua höret des Volcks geschrey / das sie jauchzeten / sprach er zu Mose / Es ist ein geschrey im Lager wie im streit.
+32:18 Er antwortet / Es ist nicht ein geschrey gegenander / dere die obligen vnd vnterligen / sondern ich höre ein geschrey eins Singentantzs.
+32:19 ALs er aber nahe zum Lager kam / vnd das Kalb vnd den Reigen sahe / ergrimmet er mit zorn / vnd warff die Tafeln aus seiner hand / vnd zubrach sie vnten am berge.
+NOTE: Mose zubricht die 2. Tafeln.
+32:20 Vnd nam das Kalb / das sie gemacht hatten / vnd verbrands mit fewr / vnd zumalmets zu puluer / Vnd steubts auffs wasser / vnd gabs den kindern Jsrael zu trincken.
+32:21 VNd sprach zu Aaron / Was hat dir das Volck gethan / das du so eine grosse sünde vber sie bracht hast?
+32:22 Aaron sprach / Mein Herr las seinen zorn nicht ergrimmen / Du weisst das dis Volck böse ist.
+32:23 Sie sprachen zu mir / Mache vns Götter / die fur vns her gehen / Denn wir wissen nicht / wie es diesem Man Mose gehet / der vns aus Egyptenland gefüret hat.
+32:24 Jch sprach zu jnen / Wer hat gold / der reiss es abe vnd gebs mir / Vnd ich warffs ins fewr / daraus ist das Kalb worden.
+32:25 DA nu Mose sahe / das das Volck los worden war (Denn Aaron hatte sie los gemacht / durch ein Geschwetz / da mit er sie fein wolt anrichten)
+NOTE: Das wort Phrea / lautet vnd heisst schier dem Deudschen gleich / Frey / Wil so sagen / Aaron hatte das Volck frey / ledig gemacht von Gottes wort vnd gehorsam / Wie die Menschen lere thut / macht das Volck wilde / frey / los vnd bereit zu aller Abgötterey. Vnd thuts noch der meinung / als wolt sie den Leuten auff helffen vnd besser machen. Vnd ist doch ein Schemetz a schama / ein Gehör oder Geschwetz / da nichts hinder ist.
+32:26 trat er in das thor des Lagers / vnd sprach / Her zu mir wer den HERRN angehört / Da samleten sich zu jm alle kinder Leui.
+32:27 Vnd er sprach zu jnen / So spricht der HERR der Gott Jsrael / Gürte ein jglicher sein Schwert auff seine Lenden / vnd durchgehet hin vnd wider / von einem thor zum andern im Lager / Vnd erwürge ein jglicher seinen Bruder / Freund vnd Nehesten.
+32:28 Die kinder Leui theten wie jnen Mose gesagt hatte / Vnd fiel des tages vom volck drey tausent Man.
+32:29 Da sprach Mose / Füllet heute ewre hende dem HERRN / ein jglicher an seinem Son vnd Bruder / das heute vber euch der Segen gegeben werde.
+32:30 DEs morgens sprach Mose zum volck / Jr habt eine grosse sünde gethan / Nu wil ich hin auff steigen zu dem HERRN / ob ich vieleicht ewre sünde versünen müge.
+32:31 Als nu Mose wider zum HERRN kam / sprach er / Ah / das Volck hat eine grosse sünde gethan / vnd haben jnen güldene Götter gemacht.
+32:32 Nu vergib jnen jre sünde / Wo nicht / so tilge mich auch aus deinem Buch / das du geschrieben hast.
+32:33 DER HERR sprach zu Mose / Was? Jch wil den aus meinem Buch tilgen / der an mir sündiget.
+32:34 So gehe nu hin / vnd füre das Volck / da hin ich dir gesagt habe / Sihe / mein Engel sol fur dir her gehen. Jch werde jre sünde wol heimsuchen / wenn mein zeit kompt heim zu suchen.
+NOTE: Nemo euadet poenam peccati sui.
+32:35 Also straffte der HERR das Volck / das sie das Kalb hatten gemacht / welchs Aaron gemacht hatte.
+XREF: Ex. 13.; Ex. 32.

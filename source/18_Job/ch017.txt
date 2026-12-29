@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 17
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 MEin odem ist schwach / vnd meine tage sind abgekürtzt / das Grab ist da.
+17:2 Niemand ist von mir geteuschet / noch mus mein Auge darumb bleiben in betrübnis.
+17:3 Ob du gleich einen Bürgen fur mich woltest / wer wil fur mich geloben?
+17:4 Du hast jren Hertzen den verstand verborgen / darumb wirstu sie nicht erhöhen.
+17:5 Er rhümet wol seinen Freunden die ausbeute / Aber seiner Kinder augen werden verschmachten.
+17:6 Er hat mich zum Sprichwort vnter den Leuten gesetzt / vnd mus ein Wunder vnter jnen sein.
+17:7 Mein gestalt ist tunckel worden fur trawren / vnd alle meine glieder sind wie ein schatten.
+17:8 Darüber werden die Gerechten vbel sehen / vnd die Vnschuldigen werden sich setzen wider die Heuchler.
+17:9 Der Gerechte wird seinen weg behalten / Vnd der von reinen henden wird starck bleiben.
+17:10 Wolan / so keret euch alle her vnd kompt / Jch werde doch keinen Weisen vnter euch finden.
+17:11 MEine tage sind vergangen / meine Anschlege sind zutrennet / die mein hertz besessen haben.
+17:12 Vnd haben aus der nacht tag gemacht / vnd aus dem tage nacht.
+17:13 Wenn ich gleich lange harre / so ist doch die Helle mein haus / vnd im finsternis ist mein Bette gemacht.
+17:14 Die Verwesung heis ich meinen Vater / vnd die würme meine Mutter vnd meine Schwester.
+17:15 Was sol ich harren? vnd wer achtet mein hoffen?
+17:16 Hinunter in die Helle wird es faren / vnd wird mit mir in dem staub ligen.

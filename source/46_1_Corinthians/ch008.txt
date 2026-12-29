@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — 1 Corinthians (1 Korinther) 8
+# German short name: 1Kor
+# Folder: 46_1_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 VOn dem Götzenopffer aber wissen wir / Denn wir haben alle das wissen. Das wissen bleset auff / Aber die liebe bessert.
+NOTE: Er spottet jr.
+NOTE: Hie fehet er an die Liebe zu preisen gegen den Schwachgleubigen.
+8:2 So aber sich jemand düncken lesst / er wisse etwas / der weis noch nichts / wie er wissen sol.
+8:3 So aber jemand Gott liebet / derselbige ist von jm erkand.
+8:4 So wissen wir nu von der speise des Götzenopffers / das ein Götz nichts in der welt sey / Vnd das kein ander Gott sey / on der einige.
+8:5 Vnd wiewol es sind die Götter genennet werden / se sey im Himel oder auff Erden (Sintemal es sind viel Götter vnd viel Herrn)
+8:6 So haben wir doch nur einen Gott / den Vater / von welchem alle ding sind / vnd wir jn jm / vnd einen HErrn Jhesu Christ / durch welchen alle ding sind / vnd wir durch jn.
+8:7 ES hat aber nicht jederman das wissen / Denn etliche machen jnen noch ein gewissen vber dem Götzen / vnd essens fur Götzenopffer / Da mit wird jr Gewissen / weil es so schwach ist / beflecket.
+8:8 Aber die Speise fordert vns fur Gott nicht. Essen wir / so werden wir darumb nicht besser sein / Essen wir nicht / so werden wir darumb nichts weniger sein.
+8:9 SEhet aber zu / das diese ewre Freiheit nicht gerate zu einem anstos der Schwachen.
+8:10 Denn so dich (der du das Erkentnis hast) jemand sehe zu Tische sitzen im Götzenhause / wird nicht sein Gewissen / die weil er schwach ist / verursachet / das Götzenopffer zu essen?
+8:11 Vnd wird also vber deinem Erkentnis der schwache Bruder vmbkomen / vmb welches willen doch Christus gestorben ist.
+8:12 Wenn jr aber also sündiget an den Brüdern / vnd schlahet jr schwaches Gewissen / so sündiget jr an Christo.
+8:13 Darumb / so die Speise meinen Bruder ergert / wolte ich nimer mehr Fleisch essen / auff das ich meinen Bruder nicht ergerte.

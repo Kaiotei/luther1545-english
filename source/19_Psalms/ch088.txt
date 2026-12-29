@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 88
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+88:1 Ein Psalmlied der Kinder Korah / vor zu singen / Von der schwachheit der Elenden. Ein vnterweisunge Heman des Esrahiten.
+88:2 HERR Gott mein Heiland / Jch schreie tag vnd nacht fur dir.
+88:3 Las mein gebet fur dich komen / Neige deine Ohren zu meinem geschrey.
+88:4 Denn meine Seele ist vol jamers / Vnd mein Leben ist nahe bey der Helle.
+88:5 Jch bin geacht gleich denen / die zur Helle fahren / Jch bin ein Man der keine hülffe hat.
+88:6 Jch lige vnter den Todten verlassen / wie die Erschlagene / die im Grabe ligen / Der du nicht mehr gedenckest vnd sie von deiner Hand abgesondert sind.
+88:7 Du hast mich in die Gruben hinunter gelegt / Jns finsternis vnd in die tieffe.
+88:8 Dein grim drücket mich / Vnd drengest mich mit allen deinen Fluten / Sela.
+88:9 Meine Freunde hastu ferne von mir gethan / Du hast mich jnen zum Grewel gemacht / Jch lige gefangen / vnd kan nicht auskomen.
+88:10 Meine gestalt ist jemerlich fur Elende / HERR ich ruffe dich an teglich / Jch breite meine Hende aus zu dir.
+XREF: Psal. 6.
+88:11 WJrstu denn vnter den Todten Wunder thun? Oder werden die Verstorbene auffstehen / vnd dir dancken? Sela.
+88:12 Wird man in Grebern erzelen deine Güte? Vnd deine Trewe im verderben?
+88:13 Mügen denn deine Wunder im finsternis erkand werden? Oder deine Gerechtigkeit im Lande da man nichts gedencket?
+88:14 ABer ich schrey zu dir HERR / Vnd mein gebet kompt früe fur dich.
+88:15 Warumb verstossestu HERR meine Seele / Vnd verbirgest dein Andlitz fur mir?
+88:16 Jch bin elend vnd ammechtig / das ich so verstossen bin / Jch leide dein schrecken / Das ich schier verzage.
+88:17 Dein Grim gehet vber mich / Dein schrecken drücket mich.
+88:18 Sie vmbgeben mich teglich wie wasser / Vnd vmbringen mich mit einander.
+88:19 Du machest das meine Freunde vnd Nehesten / vnd meine Verwandten sich ferne von mir thun / Vmb solches elends willen.

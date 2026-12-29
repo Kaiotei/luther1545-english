@@ -1,0 +1,84 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 9
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 But he called the twelve together, and gave them power and might over all devils, and that they could heal plagues.
+9:2 And he sent them out to preach the kingdom of God, and to heal the sick.
+9:3 And he said to them, You shall take nothing with you on the way, neither staff nor bag, nor bread, nor money. Also one shall not have two coats.
+9:4 And wherever you go into a house, stay there until you move from there.
+9:5 And those who do not receive you, go out from that city, and also shake off the dust from your feet, for a witness over them.
+9:6 And they went out, and went through the market-towns, preached the Gospel, and made healthy at all ends.
+XREF: Mat. 10; Mar. 6; Act. 13.
+9:7 But everything that happened through him came before Herodes the four-prince. And he was troubled, because it was said by some, Johannes is risen from the dead.
+9:8 But by some, Elias has appeared. But by some, it is one of the old prophets risen.
+9:9 And Herodes said, Johannes, him I have beheaded. But who is this of whom I hear such things? And he desired to see him.
+XREF: Mat. 14; Mar. 6.
+9:10 And the apostles came back, and told him how great a thing they had done. And he took them to himself, and withdrew apart into a wilderness by the city that is called Bethsaida.
+9:11 When the people learned of it, it followed after him. And he let them come to him, and told them of the kingdom of God, and made healthy those who needed it. But the day began to decline.
+9:12 Then the twelve stepped to him, and said to him, Let the people go from you, that they go into the market-towns round about, and into the villages, that they find lodging and food. For we are here in the wilderness.
+9:13 But he said to them, You give them to eat. They said, We have no more than five breads and two fish, unless we should go and buy food for so great a people.
+9:14 For there were about five thousand men. But he said to his disciples, Let them sit themselves by rows, yes, fifty and fifty.
+9:15 And they did thus, and they all sat themselves.
+9:16 Then he took the five breads and two fish, and looked up to heaven, and thanked over them, broke them, and gave them to the disciples, that they set them before the people.
+9:17 And they ate, and were all satisfied. And there were taken up, of what remained over of pieces, twelve baskets.
+XREF: Mat. 14; Mar. 6; Joh. 6.
+9:18 And it happened, when he was alone, and prayed, and his disciples were with him, he asked them, and said, Who do the people say that I am?
+9:19 They answered and said, They say you are Johannes the baptizer. But some, you are Elias. But some, it is one of the old prophets risen.
+9:20 But he said to them, But who do you say that I am? Then Petrus answered and said, You are the Christ of God.
+9:21 And he threatened them, and commanded that they tell that to no one,
+9:22 and said, For the son of man must yet suffer much, and be rejected by the elders and high priests and Scripture-learned, and be killed, and on the third day rise.
+XREF: Mat. 16; Mar. 8; Mat. 17; Mar. 9.
+9:23 Then he said to them all, Whoever will follow me, let him deny himself, and take his cross upon himself daily, and follow after me.
+9:24 For whoever will keep his life will lose it. But whoever loses his life for my sake will keep it.
+9:25 And what profit would the human have, if he gained the whole world, and lost himself, or harmed himself?
+9:26 But whoever is ashamed of me and of my words, of him the son of man will also be ashamed, when he comes in his glory, and of his Father, and of the holy angels.
+9:27 But truly I say to you, that some are of those who stand here who will not taste death, until they see the kingdom of God.
+XREF: Mat. 16; Mar. 8.
+9:28 And it happened after these speeches, about eight days, that he took to himself Petrus, Johannes, and Jacobus, and went onto a mountain to pray.
+9:29 And while he prayed, the form of his face became other, and his garment became white and shone.
+9:30 And see, two men spoke with him, who were Moses and Elias.
+9:31 They appeared in clarity, and spoke of the departure that he should fulfill at Jerusalem.
+NOTE: That is, what kind of end he would take.
+9:32 But Petrus and those who were with him were full of sleep. But when they woke, they saw his clarity, and the two men standing by him.
+XREF: Mat. 17; Mar. 9.
+9:33 And it happened, when they withdrew from him, Petrus said to Jhesu, Master, it is good to be here. Let us make three huts, one for you, one for Moses, and one for Elias. And he did not know what he said.
+9:34 But while he spoke this, a cloud came, and overshadowed them. And they were frightened when the cloud drew over them.
+9:35 And a voice fell from the cloud that said, This is my dear Son. Him you shall hear.
+9:36 And when this voice happened, they found Jhesus alone. And they kept silent, and announced nothing to anyone in those days, of what they had seen.
+9:37 But it happened the day after, when they came from the mountain, much people met them.
+9:38 And see, a man among the people called, and said, Master, I ask you, do look at my son, for he is my only son.
+9:39 See, the spirit seizes him, then he at once cries, and tears him, so that he foams, and with difficulty it withdraws from him when it has torn him.
+9:40 And I have asked your disciples that they drive it out, and they could not.
+9:41 Then Jhesus answered and said, O you unbelieving and perverted kind, how long shall I be with you, and bear you? Bring your son here.
+9:42 And when he came to him, the devil tore him, and pulled him. But Jhesus threatened the unclean spirit, and made the boy healthy, and gave him back to his father.
+9:43 And they were all dismayed at the glory of God. But when they all wondered at everything that he did, he said to his disciples,
+XREF: Mat. 17; Mar. 9.
+9:44 Take this speech to your ears, for the son of man must be handed over into the hands of humans.
+9:45 But they did not understand the word, and it was hidden from them, so that they did not grasp it. And they feared to ask him about that word. Below, 18.
+9:46 A thought also came among them, which among them was the greatest.
+9:47 But when Jhesus saw the thought of their heart, he grasped a child, and set it beside him,
+9:48 and said to them, Whoever receives this child in my name receives me. And whoever receives me receives the one who has sent me. But whoever is the least among you all will be great.
+XREF: Mat. 18; Mar. 9.
+9:49 Then Johannes answered and said, Master, we saw one who drove the devils out in your name, and we forbade him, for he does not follow you with us.
+9:50 And Jhesus said to him, Do not forbid him. For whoever is not against us is for us.
+XREF: Mar. 9.
+9:51 But it happened, when the time was fulfilled that he should be taken from here, he turned his face straight to walk to Jerusalem.
+NOTE: Here St. Luke begins to describe Christ's journey to Jerusalem.
+9:52 And he sent messengers before him. They went, and came into a market-town of the Samaritans, that they prepare lodging for him.
+9:53 And they did not receive him, because he had turned his face to walk to Jerusalem.
+9:54 But when his disciples Jacobus and Johannes saw that, they said, Lord, if you will, we will say that fire fall from heaven, and consume them, as Elias did.
+9:55 But Jhesus turned, and threatened them, and said, Do you not know of what spirit's children you are?
+9:56 The son of man has not come to ruin humans' souls, but to keep them.
+XREF: 4. Reg. 1.
+9:57 And they went into another market-town. But it happened, while they were on the way, one said to him, I will follow you wherever you go.
+9:58 And Jhesus said to him, The foxes have holes, and the birds under the heaven have nests. But the son of man has not where he may lay his head.
+XREF: Matt. 8.
+9:59 And he said to another, Follow after me. But he said, Lord, allow me that I first go and bury my father.
+9:60 But Jhesus said to him, Let the dead bury their dead. But you go, and announce the kingdom of God.
+XREF: Matt. 8.
+9:61 And another said, Lord, I will follow after you. But allow me first that I make a farewell with those who are in my house.
+9:62 Jhesus said to him, Whoever lays his hand on the plow, and looks back, is not fit for the kingdom of God.

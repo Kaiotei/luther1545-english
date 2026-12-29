@@ -1,0 +1,72 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 89
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+89:1 Ein Vnterweisung Ethan / des Esrahiten.
+89:2 JCH wil singen von der Gnade des HERRN ewiglich / Vnd seine Warheit verkündigen mit meinem munde fur vnd fur.
+89:3 Vnd sage also / Das ein ewige Gnade wird auffgehen / Vnd du wirst deine Warheit trewlich halten im Himel.
+NOTE: Durch Jhesum ist gnade vnd warheit worden.
+NOTE: Denn Christus Reich ist nicht ein jrdisch Reich / sondern Himlisch / vnd in wolcken / das ist / nicht auff Erden.
+XREF: Joh. 1.; 2. Reg. 7.
+89:4 JCh habe einen Bund gemacht mit meinem Ausserweleten / Jch habe Dauid meinem knechte geschworen.
+89:5 Jch wil dir ewiglich Samen verschaffen / Vnd deinen Stuel bawen fur vnd fur / Sela.
+89:6 Vnd die Himel werden HERR deine Wunder preisen / Vnd deine Warheit in der gemeine der Heiligen.
+89:7 DEnn wer mag in den Wolcken dem HERRN gleich gelten? Vnd gleich sein vnter den Kindern der Götter dem HERRN?
+89:8 Gott ist fast mechtig in der samlunge der Heiligen / Vnd Wunderbarlich vber alle die vmb jn sind.
+89:9 HERR Gott Zebaoth / Wer ist wie du / ein mechtiger Gott? Vnd deine Warheit ist vmb dich her.
+89:10 DV herrschest vber das vngestüme Meer / Du stillest seine Wellen / wenn sie sich erheben.
+89:11 Du schlehest Rahab zu tod / Du zurstrewest deine Feinde mit deinem starcken Arm.
+NOTE: Egypten / vt supra / vnd heisst stoltz.
+89:12 Himel vnd Erden ist dein / Du hast gegründet den Erdboden / vnd was drinnen ist.
+89:13 Mitternacht vnd Mittag hastu geschaffen / Thabor vnd Hermon jauchzen in deinem Namen.
+NOTE: Das gantze Land grunet vnd stehet lüstig.
+89:14 DV hast einen gewaltigen Arm / Starck ist deine Hand / Vnd hoch ist deine Rechte.
+89:15 Gerechtigkeit vnd Gericht ist deines Stuels festung / Gnade vnd Warheit sind fur deinem Angesichte.
+89:16 WOL dem Volck / das jauchzen kan / HERR sie werden im Liecht deines Andlitz wandeln.
+NOTE: Das ist / das frölich wort Gottes hat.
+89:17 Sie werden vber deinem Namen teglich frölich sein / Vnd in deiner Gerechtigkeit herrlich sein.
+89:18 DEnn du bist der Rhum jrer stercke / Vnd durch deine Gnade wirstu vnser Horn erhöhen.
+89:19 Denn der HERR ist vnser Schild / Vnd der Heilige in Jsrael ist vnser König.
+89:20 DA zumal redestu im Gesichte zu deinem Heiligen / vnd sprachest / Jch habe einen Helt erweckt der helffen sol / Jch habe erhöhet einen Ausserweleten aus dem volck.
+89:21 Jch habe funden meinen knecht Dauid / Jch hab jn gesalbet mit meinem heiligen Ole.
+XREF: 1. Reg. 16.; Act. 13.
+89:22 Meine Hand sol jn erhalten / Vnd mein Arm sol jn stercken.
+89:23 Die Feinde sollen jn nicht vberweldigen / Vnd die Vngerechten sollen jn nicht dempffen.
+89:24 Sondern ich wil seine Widersacher schlahen fur jm her / Vnd die jn hassen / wil ich plagen.
+89:25 ABer meine Warheit vnd Gnade sol bey jm sein / Vnd sein Horn sol in meinem Namen erhaben werden.
+89:26 Jch wil seine Hand ins Meer stellen / Vnd seine Rechte in die Wasser.
+89:27 ER wird mich nennen also / Du bist mein Vater / Mein Gott vnd Hort der mir hilfft.
+89:28 Vnd ich wil jn zum ersten Son machen / Allerhöhest vnter den Königen auff Erden.
+89:29 Jch wil jm ewiglich behalten meine Gnade / Vnd mein Bund sol jm feste bleiben.
+89:30 Jch wil jm ewiglich Samen geben / Vnd seinen Stuel / so lange der Himel wehret / erhalten.
+89:31 WO aber seine Kinder mein Gesetze verlassen / Vnd in meinen Rechten nicht wandeln.
+89:32 So sie meine Ordenung entheiligen / Vnd meine Gebot nicht halten.
+89:33 So wil ich jre Sünde mit der Ruten heimsuchen / Vnd jre Missethat mit plagen.
+89:34 Aber meine Gnade wil ich nicht von jm wenden / Vnd meine Warheit nicht lassen feilen.
+89:35 Jch wil meinen Bund nicht entheiligen / Vnd nicht endern / was aus meinem Munde gangen ist.
+89:36 JCh habe einst geschworen bey meiner Heiligkeit / Jch wil Dauid nicht liegen.
+XREF: 2. Reg. 7.
+89:37 Sein Same sol ewig sein / Vnd sein Stuel fur mir / wie die Sonne.
+89:38 Wie der Mond sol er ewiglich erhalten sein / Vnd gleich wie der Zeuge in wolcken gewis sein / Sela.
+NOTE: Das ist / Der Regenbogen / den Gott zum Zeugen setzet des ewigen Bunds mit Noah. Gen. 9.
+89:39 ABer nu verstössestu vnd verwirffest / Vnd zürnest mit deinem Gesalbeten.
+89:40 Du verstörest den Bund deines Knechtes / Vnd trittest seine Krone zu boden.
+89:41 Du zureissest alle seine Mauren / Vnd lessest seine Festen zubrechen.
+89:42 Es rauben jn Alle die fur vber gehen / Er ist seinen Nachbarn ein spot worden.
+89:43 Du erhöhest die Rechte seiner Widerwertigen / Vnd erfrewest alle seine Feinde.
+89:44 Auch hastu die Krafft seines schwerts weggenomen / Vnd lessest jn nicht siegen jm streit.
+89:45 Du zustörest seine Reinigkeit / Vnd wirffest seinen Stuel zu boden.
+NOTE: Das ist / Alle seinen schmuck vnd zierde des Gottesdiensts
+89:46 Du verkürtzest die zeit seiner Jugent / Vnd bedeckest jn mit Hohn / Sela.
+89:47 HERR / Wie lange wiltu dich so gar verbergen / Vnd deinen Grim / wie fewr / brennen lassen?
+89:48 GEdencke / wie kurtz mein Leben ist / Warumb wiltu alle Menschen vmb sonst geschaffen?
+89:49 Wo ist jemand der da lebet / vnd den Tod nicht sehe? Der seine Seele errette aus der Hellen hand? Sela.
+89:50 HErr / wo ist deine vorige Gnade? Die du Dauid geschworen hast in deiner Warheit.
+XREF: 2. Reg. 7.
+89:51 GEdencke HErr an die Schmache deiner Knechte / Die ich trage in meinem schos / von so vielen Völckern allen.
+89:52 Da mit dich HERR deine Feinde schmehen / Da mit sie schmehen die Fusstapffen deines Gesalbeten.
+89:53 GElobet sey der HERR ewiglich / Amen / Amen.

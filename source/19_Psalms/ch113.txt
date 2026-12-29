@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 113
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+113:1 Halelu ia. Lobet jr Knecht des HERRN / Lobet den Namen des HERRN.
+113:2 Gelobet sey des HERRN Name / Von nu an bis in ewigkeit.
+113:3 Von auffgang der Sonnen bis zu jrem nidergang / Sey gelobet der Name des HERRN.
+113:4 DER HERR ist hoch vber alle Heiden / Seine Ehre gehet so weit der Himel ist.
+113:5 Wer ist wie der HERR vnser Gott? Der sich so hoch gesetzt hat.
+113:6 Vnd auff das Nidrige sihet / Jn Himel vnd Erden.
+113:7 Der den Geringen auffrichtet aus dem staube / Vnd erhöhet den Armen aus dem kot.
+113:8 Das er jn setze neben die Fürsten / Neben die fürsten seines Volcks.
+113:9 Der die Vnfruchtbare im Hause wonen macht / Das sie ein fröliche Kindermutter wird / Halelu ia.

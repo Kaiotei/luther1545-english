@@ -1,0 +1,55 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 16
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 And when they brought the ark of God in, they set it in the tent that Dauid had set up for it, and offered burnt offerings and thank offerings before God.
+16:2 And when Dauid had finished the burnt offerings and thank offerings, he blessed the people in the name of the LORD.
+16:3 And he distributed to everyone in Jsrael, both men and women, a loaf of bread, and a piece of meat, and a Nössel of wine.
+NOTE: These three Hebrew words, Cicar, Espar, Asisa, mean not alone the material, as bread, meat, wine, but also the measure or weight, as if I said in German: He gave a Lot of bread, a pound of meat, a Nössel of wine.
+XREF: 2. Reg. 6.
+16:4 And he set some Levites before the ark of the LORD as servants, that they might praise, thank, and laud the LORD the God of Jsrael,
+16:5 namely Assaph the first, Sacharja the second, Jeiel, Semiramoth, Jehiel, Mathithja, Eliab, Benaja, ObedEdom, and Jeiel with psalters and harps; but Assaph with bright cymbals;
+16:6 but Benaja and Jehasiel the priests with trumpets, always before the ark of the covenant of God.
+16:7 At that time Dauid first appointed to thank the LORD through Assaph and his brothers:
+16:8 Thank the LORD, preach his name; make known among the peoples his doing.
+XREF: Psal. 105.
+16:9 Sing, play, and compose to him, of all his wonders.
+16:10 Boast of his holy name; let the heart of those who seek the LORD rejoice.
+16:11 Ask after the LORD and after his might; seek his face always.
+16:12 Remember his wonders that he has done, his wonders and his word.
+16:13 You, the seed of Jsrael his servant, you children of Jacob his chosen one.
+16:14 He is the LORD our God; he judges in all the world.
+16:15 Remember forever his covenant, what he has promised to a thousand generations,
+16:16 which he made with Abraham, and his oath with Jsaac.
+16:17 And he set the same for Jacob as a right, and for Jsrael as an eternal covenant,
+16:18 and said: To you I will give the land Canaan, the lot of your inheritance.
+16:19 When they were few and lowly, and strangers in it.
+16:20 And they went from one people to another, and from one kingdom to another people.
+16:21 He let no one do them harm, and punished kings for their sake.
+16:22 Do not touch my anointed ones, and do my prophets no harm.
+16:23 Sing to the LORD, all lands; proclaim daily his salvation.
+XREF: Psal. 96.
+16:24 Recount among the heathen his glory, and among the peoples his wonders.
+16:25 For the LORD is great and very praiseworthy, and glorious above all other gods.
+16:26 For all the gods of the heathen are idols; but the LORD has made heaven.
+16:27 It stands glorious and splendid before him, and goes mightily and joyfully in his place.
+16:28 Bring here to the LORD, you peoples; bring here to the LORD honor and might.
+16:29 Bring here to the LORD's name the honor; bring gifts and come before him, and worship the LORD in holy adornment.
+16:30 Let all the world fear him; he has prepared the ground of the earth, that it is not moved.
+16:31 Let heaven rejoice and the earth be joyful, and let one say among the heathen that the LORD reigns.
+16:32 Let the sea roar, and what is in it; and let the field be joyful, and all that is on it.
+16:33 And let all the trees in the forest shout before the LORD; for he comes to judge the earth.
+16:34 Thank the LORD, for he is kind, and his goodness endures forever.
+16:35 And say: Help us, God our Savior, and gather us and rescue us out of the heathen, that we may thank your holy name and say praise to you.
+16:36 Praised be the LORD the God of Jsrael from eternity to eternity. And let all the people say Amen, and praise the LORD.
+16:37 So he left there, before the ark of the covenant of the LORD, Assaph and his brothers, to serve before the ark always, each day its day's work;
+16:38 but ObedEdom and their brothers, sixty-eight, and ObedEdom the son of Jedithun, and Hossa, as gatekeepers.
+16:39 And Zadok the priest and his brothers the priests he left before the dwelling of the LORD on the high place at Gibeon,
+16:40 that they might make burnt offerings to the LORD daily on the burnt-offering altar, in the morning and in the evening, as it stands written in the Law of the LORD that he commanded Jsrael;
+16:41 and with them Heman and Jedithun, and the other chosen ones who were named by name, to thank the LORD that his goodness endures forever;
+16:42 and with them Heman and Jedithun with trumpets and cymbals to sound, and with the stringed instruments of God. But the children of Jedithun he made gatekeepers.
+16:43 So all the people went away, each one to his house. And Dauid also turned back to bless his house.

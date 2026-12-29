@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 16
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 ER sprach aber auch zu seinen Jüngern / Es war ein reicher Man / der hatte einen Haushalter / der ward fur jm berüchtiget / als hette er jm seine Güter vmbbracht.
+16:2 Vnd er foddert jn / vnd sprach zu jm / Wie höre ich das von dir? Thu rechnung von deinem haushalten / Denn du kanst hinfurt nicht Haushalter sein.
+16:3 Der Haushalter sprach bey sich selbs / Was sol ich thun? mein Herr nimpt das Ampt von mir / Graben mag ich nicht / So scheme ich mich zu betteln.
+16:4 Jch weis wol was ich thun wil / wenn ich nu von dem Ampt gesetzt werde / das sie mich in jre Heuser nemen.
+16:5 VND er rieff zu sich alle Schüldener seines Herrn / vnd sprach zu dem ersten / Wie viel bistu meinem Herrn schüldig?
+16:6 Er sprach / Hundert tunnen öles. Vnd er sprach zu jm / Nim deinen Brieff / setze dich / vnd schreib flugs funffzig.
+16:7 Darnach sprach er zu dem andern / Du aber / wie viel bistu schüldig? Er sprach / Hundert malter weitzen. Vnd er sprach zu jm / Nim deinen Brieff / vnd schreib achzig.
+16:8 Vnd der Herr lobete den vngerechten Haushalter / das er klüglich gethan hatte / Denn die Kinder dieser welt sind klüger / denn die Kinder des Liechtes / in jrem Geschlechte.
+16:9 Vnd ich sage euch auch / Machet euch Freunde mit dem vngerechten Mammon / Auff das / wenn jr nu darbet / sie euch auffnemen in die ewigen Hütten.
+NOTE: Mammon ist Ebreisch / vnd heisset Reichthum.
+16:10 WEr im geringesten trew ist / der ist auch im grossen trew / Vnd wer im geringesten vnrecht ist / der ist auch im grossen vnrecht.
+NOTE: Mammon heisst er vnrecht / darumb / das er vnrechtem brauch vnterworffen ist. Frembd / darumb das er nicht bleibet / wie das geistliche Gut / das ewig vnser vnd wahrhafftig ist. Trew sein in dem Mammon / ist sein göttlich brauchen / zu des Nehesten nutz. Wer das nicht thut / wird viel weniger im Geistlichen trew sein / ja er wird keines haben.
+16:11 So jr nu in dem vnrechten Mammon nicht trew seid / Wer wil euch das warhafftige vertrawen?
+16:12 Vnd so jr dem frembden nicht trew seid / Wer wil euch geben / das jenige das ewer ist?
+16:13 Kein Hausknecht kan zweien Herrn dienen / Entweder er wird einen hassen / vnd den andern lieben / Oder wird einem anhangen / vnd den andern verachten. Jr könnet nicht Gott sampt dem Mammon dienen.
+XREF: Mat. 6.
+16:14 DAs alles höreten die Phariseer auch / die waren geitzig / vnd spotteten sein.
+16:15 Vnd er sprach zu jnen / Jr seids / die jr euch selbs rechtfertiget fur den Menschen / Aber Gott kennet ewre hertzen / Denn was hoch ist vnter den Menschen / Das ist ein Grewel fur Gott.
+16:16 DAs Gesetz vnd die Propheten weissagen bis auff Johannes / Vnd von der zeit an / wird das reich Gottes durchs Euangelium gepredigt / vnd jederman dringet mit gewalt hin ein.
+16:17 Es ist aber leichter das Himel vnd Erden vergehen / denn das ein tütel am Gesetz falle.
+16:18 Wer sich scheidet von seinem Weibe / vnd freiet ein ander / der bricht die Ehe / Vnd wer die Abgescheidene von dem Manne freiet / der bricht auch die Ehe.
+XREF: Matt. 11; Mat. 5; Mat. 19; Mar. 10.
+16:19 ES war aber ein reicher man / der kleidet sich mit Purpur vnd köstlichem Linwand / vnd lebet alle tage herrlich vnd in freuden.
+16:20 Es war aber ein Armer / mit namen Lazarus / der lag fur seiner Thür voller Schweren /
+16:21 vnd begeret sich zu settigen von den Brosamen / die von des Reichen tische fielen. Doch kamen die Hunde / vnd lecketen jm seine Schweren.
+16:22 Es begab sich aber / das der Arme starb / vnd ward getragen von den Engeln in Abrahams schos. Der Reiche aber starb auch / vnd ward begraben.
+16:23 ALs er nu in der Helle vnd in der qual war / hub er seine Augen auff / vnd sahe Abraham von fernen / vnd Lazarum in seinem Schos /
+16:24 rieff vnd sprach / Vater Abraham / Erbarme dich mein / vnd sende Lazarum / das er das eusserste seines Fingers ins wasser tauche / vnd küle meine Zungen / Denn ich leide pein in dieser flammen.
+16:25 Abraham aber sprach / Gedencke Son / das du dein gutes empfangen hast in deinem Leben / vnd Lazarus da gegen hat böses empfangen / Nu aber wird er getröstet / Vnd du wirst gepeiniget.
+16:26 Vnd vber das alles / ist zwisschen vns vnd euch eine grosse Klufft befestiget / das die da wolten von hinnen hin ab faren zu euch / könden nicht / vnd auch nicht von dannen zu vns herüber faren.
+16:27 DA sprach er / So bitte ich dich Vater / das du jn sendest in meines Vaters haus /
+16:28 Denn ich habe noch fünff Brüder / das er jnen bezeuge / Auff das sie nicht auch komen an diesen Ort der qual.
+16:29 Abraham sprach zu jm / Sie haben Mosen vnd die Propheten / Las sie die selbigen hören.
+NOTE: Hie ist verboten den Poltergeistern vnd erscheinenden Todten zu gleuben.
+16:30 Er aber sprach / Nein / Vater Abraham / sondern wenn einer von den Todten zu jnen gienge / so würden sie busse thun.
+16:31 Er sprach zu jm / Hören sie Mosen vnd die Propheten nicht / so werden sie auch nicht gleuben / ob jemand von den Todten auffstünde.

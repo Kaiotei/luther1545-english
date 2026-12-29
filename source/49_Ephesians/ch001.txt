@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Ephesians (Epheser) 1
+# German short name: Eph
+# Folder: 49_Ephesians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 PAulus ein Apostel Jhesu Christi / Durch den willen Gottes. Den Heiligen zu Epheso / vnd gleubigen an Christo Jhesu.
+1:2 GNade sey mit euch vnd Friede / von Gott vnserm Vater / vnd dem HErrn Jhesu Christo.
+1:3 Gelobet sey gott vnd der vater vnsers HErrn Jhesu Christi / der vns gesegenet hat mit allerley geistlichem Segen / in himlischen Gütern / durch Christum /
+1:4 Wie er vns denn erwelet hat durch denselbigen ehe der welt Grund gelegt war / Das wir solten sein heilig vnd vnstrefflich fur jm in der liebe.
+1:5 Vnd hat vns verordnet zur Kindschafft gegen Jm selbs / durch Jhesum Christ / nach dem wolgefallen seines willens /
+1:6 Zu lob seiner herrlichen gnade / durch welche er vns hat angenem gemacht / in dem Geliebten.
+1:7 an welchem wir haben die erlösung / durch sein Blut / nemlich / die Vergebung der sünde / Nach den reichthum seiner Gnade /
+1:8 welche vns reichlich widerfaren ist / durch allerley weisheit vnd klugheit /
+1:9 Vnd hat vns wissen lassen das Geheimnis seines willens / nach seinem wolgefallen / Vnd hat dasselbige erfür gebracht durch jn /
+1:10 das es geprediget würde / da die zeit erfüllet war / Auff das alle ding zusamen verfasset würde / in Christo / beide das im Himel vnd auch auff Erden ist / durch jn selbs.
+NOTE: Gott wil Christo alle ding vnterthan vnd fur einen HErrn vnd Heubt gehalten haben / Psalm 8 Also / das / wer den nicht hat / sol keinen Gott haben.
+1:11 Durch welchen wir auch zum Erbteil komen sind / die wir zuuor verordnet sind / nach dem Fursatz / des / der alle ding wircket / nach dem Rat seines willens /
+1:12 Auff das wir etwas seien zu lob seiner Herrligkeit / die wir zuuor auff Christo hoffen.
+1:13 DVrch welchen auch jr gehöret habt das Wort der warheit / nemlich / das Euangelium von ewer seligkeit / Durch welchen jr auch / da jr gleubetet versiegelt worden seid mit dem heiligen Geist der verheissung /
+1:14 welcher ist das pfand vnsers Erbes / zu vnser erlösung / das wir sein Eigenthum würden / zu lob seiner Herrligkeit.
+1:15 DArumb auch ich / nach dem ich gehöret hab von dem glauben bey euch / an den HErrn Jhesum / vnd von ewer lieb zu allen Heiligen /
+1:16 Höre ich nicht auff zu dancken fur euch / vnd gedencke ewer in meinem gebet /
+1:17 Das der Gott vnsers HErrn Jhesu Christi / der Vater der herrligkeit / gebe euch den Geist der weisheit vnd der offenbarung / zu seines selbs erkentnis /
+1:18 vnd erleuchtete Augen ewers verstentnis / Das jr erkennen müget / welche da sey die hoffnung ewres Beruffs / vnd welcher sey der reichthum seines herrlichen Erbes / an seinen Heiligen /
+1:19 vnd welche da sey die vberschwengliche grösse seiner Krafft an vns / die wir gleuben nach der wirckung seiner mechtigen Stercke /
+1:20 welche er gewircket hat in Christo / da er jn von den Todten aufferwecket hat / vnd gesetzt zu seiner Rechten / im Himel /
+1:21 vber alle Fürstenthum / Gewalt / Macht / Herrschafft / vnd alles was genant mag werden / nicht allein in dieser Welt / sondern auch in der zukünfftigen.
+1:22 Vnd hat alle ding vnter seine Füsse gethan / vnd hat Jn gesetzt zum Heubt der Gemeine vber alles /
+NOTE: Christus ist ein solch Heubt der Gemeine / das er gleich wol vber alles ein HErr ist / vber Teufel / welt etc.
+1:23 welche da ist sein Leib / nemlich die fülle / des der alles in allen erfüllet.
+NOTE: Christus ist vnd wircket alle werck in allen Creaturen. Darumb ist sein alle Creatur vol. Also ist auch seine gemeine Christenheit seine fülle / das sie sampt jm ein gantzer Leib vnd völliger hauffe ist.

@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 34
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+34:1 ACht jar alt war Josia da er könig ward / vnd regieret ein vnd dreissig jar zu Jerusalem.
+NOTE: Josia 31. jar König in Juda.
+34:2 Vnd thet das dem HERRN wolgefiel / vnd wandelt in den wegen seines vaters Dauid / vnd weich weder zur rechten noch zur lincken.
+34:3 Denn im achten jar seins Königreichs / da er noch ein Knabe war / fieng er an zu suchen den Gott seines vaters Dauids / Vnd im zwelfften jar fieng er an zu reinigen Juda vnd Jerusalem / von den Höhen vnd Haynen / vnd Götzen / vnd gegossen Bildern.
+34:4 Vnd lies fur jm abbrechen die Altar Baalim / vnd die Bilder oben drauff hieb er oben er ab / Vnd die Hayne / vnd Götzen vnd Bilder zubrach er / vnd macht sie zu staub / vnd strewet sie auff die Greber / dere / die jnen geopffert hatten.
+34:5 Vnd verbrand die Gebeine der Priester auff den Altaren / vnd reiniget also Juda vnd Jerusalem.
+34:6 Da zu in den stedten Manasse / Ephraim / Simeon / vnd bis an Naphthali in jren wüsten vmbher.
+34:7 Vnd da er die Altar vnd Hayne abgebrochen / vnd die Götzen klein zumalmet / vnd alle Bilder abgehawen hatte im gantzen lande Jsrael / kam er wider gen Jerusalem.
+XREF: 4. Re. 22.
+34:8 JM achzehenden jar seines Königreichs / da er das Land vnd das Haus gereiniget hatte / sandte er Saphan den son Azalja vnd Maeseija den Staduogt / vnd Joah den son Joahas den Cantzler / zu bessern das haus des HERRN seines Gottes.
+34:9 Vnd sie kamen zu dem Hohenpriester Hilkia / vnd man gab jnen das Geld / das zum hause Gottes gebracht war / welchs die Leuiten / die an der schwellen hütten / gesamlet hatten / von Manasse / Ephraim vnd von allen vbrigen in Jsrael / vnd von gantzem Juda vnd BenJamin / vnd von denen / die zu Jerusalem woneten /
+34:10 vnd gabens vnter die hende den Erbeitern / die bestellet waren am Hause des HERRN / Vnd sie gabens denen die da erbeiten am Hause des HERRN / vnd wo es bawfellig war / das sie das Haus besserten.
+34:11 Dieselben gabens fort den Zimmerleuten vnd Bawleuten / gehawen Steine / vnd gehöffelt holtz zu keuffen / zu den Balcken an den Heusern / welche die könige Juda verderbet hatten.
+34:12 Vnd die Menner erbeiten am Werck trewlich. Vnd es waren vber sie verordent / Jahath vnd Obadja die Leuiten aus den kindern Merari. Sacharja vnd Mesullam aus den kindern der Kahathiten / das Werck zu treiben / Vnd waren alle Leuiten die auff Seitenspiel kundten.
+34:13 Aber vber die Lasttreger vnd Treiber zu allerley erbeit in allen Empten / waren aus den Leuiten / die Schreiber / Amptleute / vnd Thorhüter.
+34:14 VND da sie das geld eraus namen / das zum Hause des HERRN eingelegt war / fand Hilkia der Priester das Buch des Gesetzs des HERRN / durch Mose gegeben.
+NOTE: Gesetzbuch gefunden.
+34:15 Vnd Hilkia antwortet / vnd sprach zu Saphan dem Schreiber / Jch habe das Gesetzbuch funden im Hause des HERRN / Vnd Hilkia gab das buch Saphan.
+34:16 Saphan aber brachts zum Könige / vnd sagt dem Könige wider / vnd sprach / Alles was vnter die hende deiner Knechte gegeben ist / das machen sie /
+34:17 vnd sie haben das geld zu hauff geschut / das im Hause des HERRN funden ist / vnd habens gegeben denen / die verordnet sind vnd den Erbeitern.
+34:18 Vnd Saphan der Schreiber sagt dem Könige an / vnd sprach / Hilkia der Priester hat mir ein Buch gegeben / vnd Saphan las drinnen fur dem Könige.
+34:19 Vnd da der König die wort des Gesetzes höret zureis er seine Kleider.
+34:20 VND der König gebot Hilkia vnd Ahikam dem son Saphan / vnd Abdon dem son Micha / vnd Saphan dem Schreiber / vnd Asaja dem knecht des Königs / vnd sprach /
+34:21 Gehet hin / fraget den HERRN fur mich vnd fur die vbrigen in Jsrael / vnd fur Juda / vber den worten Buchs das funden ist / Denn der grim des HERRN ist gros / der vber vns entbrand ist / Das vnser Veter nicht gehalten haben das wort des HERRN / das sie theten / wie geschrieben stehet in diesem Buch.
+34:22 DA gieng Hilkia hin / sampt den andern vom Könige gesand zu der Prophetin Hulda / dem weibe Sallum des sons Thakehath / des sons Hasra des Kleiderhüters / die zu Jerusalem wonete im andern teil / vnd redten solchs mit jr.
+NOTE: Hulda Prophetin.
+34:23 Vnd sie sprach zu jnen / so spricht der HERR der Gott Jsrael / Sagt dem Man / der euch zu mir gesand hat /
+34:24 so spricht der HERR / Sihe / Jch wil vnglück bringen vber diesen Ort vnd die Einwoner / alle die flüche / die geschrieben stehen im Buch / das man fur dem könige Juda gelesen hat /
+34:25 Darumb das sie mich verlassen haben / vnd andern Göttern gereuchert / das sie mich erzürneten mit allerley wercken jrer hende / Vnd mein grim sol angezündet werden vber diesen Ort / vnd nicht ausgelesschet werden.
+34:26 VND zum könige Juda / der euch gesand hat den HERRN zu fragen / solt jr also sagen / so spricht der HERR der Gott Jsrael von den worten die du gehöret hast.
+34:27 Darumb / das dein hertz weich worden ist / vnd hast dich gedemütiget fur Gott / da du seine wort höretest wider diesen Ort vnd wider die Einwoner / vnd hast dich fur mir gedemütiget / vnd deine Kleider zurissen / vnd fur mir geweinet / So hab ich dich auch erhöret / spricht der HERR.
+34:28 Sihe / Jch wil dich samlen zu deinen Vetern / das du in dein Grab mit frieden gesamlet werdest / Das deine augen nicht sehen alle das vnglück / das ich vber diesen Ort vnd die Einwoner bringen wil / Vnd sie sagten dem Könige wider.
+34:29 DA sandte der König hin / vnd lies zu hauffe komen alle Eltesten in Juda vnd Jerusalem.
+34:30 Vnd der König gieng hin auff ins Haus des HERRN vnd alle man Juda vnd einwoner zu Jerusalem / die Priester / die Leuiten / vnd alles volck / beide klein vnd gros / Vnd wurden fur jren ohren gelesen alle wort im Buch des Bunds / das im Hause des HERRN funden war.
+34:31 Vnd der König trat an seinen ort / vnd machet einen Bund fur dem HERRN / Das man dem HERRN nachwandeln solt / zu halten seine Gebot / Zeugnis vnd Rechte / von gantzem hertzen vnd von gantzer seelen / zu thun nach allen worten des Bunds / die geschrieben stunden in diesem Buch.
+34:32 Vnd stunden da alle die zu Jerusalem vnd in BenJamin fur handen waren / Vnd die einwoner zu Jerusalem theten nach dem bund Gottes jrer veter Gott.
+34:33 Vnd Josia thet weg alle Grewel aus allen Landen / die der kinder Jsrael waren / vnd schafft / das alle / die in Jsrael funden wurden / dem HERRN jrem Gott dieneten. So lange Josia lebt / wichen sie nicht von dem HERRN jrer veter Gott.
+XREF: 4. Reg. 23.

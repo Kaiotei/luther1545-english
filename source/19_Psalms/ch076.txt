@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 76
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+76:1 Ein Psalmlied Assaph / auff Seitenspiel / vor zu singen.
+76:2 GOtt ist in Juda bekand / Jn Jsrael ist sein Name herrlich.
+76:3 Zu Salem ist sein Gezelt / Vnd seine Wonunge zu Zion.
+76:4 DAselbst zubricht er die pfeile des bogens / Schild / schwert vnd streit / Sela.
+76:5 Du bist herrlicher vnd mechtiger / Denn die Raubeberge.
+NOTE: Das sind die grossen Königreich vnd Fürstenthum / Als Assyrien / Babylon vnd Egypten / die die Land vnter sich mit streit brachten / vnd also zu sich raubten.
+76:6 Die Stoltzen müssen beraubet werden vnd entschlaffen / Vnd alle Krieger müssen die Hand lassen sincken.
+NOTE: Haben keine Feuste mehr / können nicht schlahen / sind feige vnd verzaget.
+76:7 Von deinem schelten Gott Jacob / Sinckt in schlaff beide Ross vnd Wagen.
+76:8 DV bist erschrecklich / Wer kan fur dir stehen / wenn du zürnest?
+76:9 WEnn du das Vrteil lessest hören vom Himel / So erschrickt das Erdreich vnd wird still.
+76:10 Wenn Gott sich auffmacht zurichten / Das er Helffe allen Elenden auff Erden / Sela.
+76:11 Wenn Menschen wider dich wüeten / so legestu Ehre ein / Vnd wenn sie noch mehr wüeten / bistu auch noch gerüst.
+76:12 GElobet vnd haltet dem HERRN ewrem Gott / alle die jr vmb jn her seid / Brenget Geschenck dem Schrecklichen.
+NOTE: Das er sol ewr Gott sein / wie das erste Gebot wil / vnd gelobt nicht den Heiligen noch andere Gelübde.
+76:13 DEr den Fürsten den mut nimpt / Vnd schrecklich ist vnter den Königen auff Erden.

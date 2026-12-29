@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 29
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 Whoever is stiff-necked against rebuke will suddenly be ruined without any help.
+29:2 When the righteous are many, the people rejoice; but when the godless rules, the people sigh.
+29:3 Whoever loves wisdom gladdens his father, but whoever keeps company with harlots loses his goods.
+XREF: Luc. 15.
+29:4 A king sets up the land through right, but a greedy man ruins it.
+NOTE: One who taxes the land.
+29:5 Whoever flatters his neighbor spreads a net for his footsteps.
+29:6 When an evil man sins, he entangles himself; but a righteous man rejoices and has delight.
+29:7 The righteous knows the cause of the poor; the godless heeds no reason.
+29:8 The mockers boldly bring a city into misfortune, but the wise still wrath.
+NOTE: The councillors often drive straight in, caring nothing that they bring a city or princes into a misfortune from which they do not come out in many years.
+29:9 When a wise man comes to deal with a fool, whether he is angry or laughs, he has no rest.
+29:10 The bloodthirsty hate the pious, but the righteous seek his soul.
+29:11 A fool pours out his spirit entirely, but a wise man holds it back.
+29:12 A lord who has delight in lies, all his servants are godless.
+29:13 Poor and rich meet one another, but the LORD enlightens the eyes of both.
+NOTE: Here he calls a rich man one who can practice usury, as they all commonly do practice usury; as Jsa. 53. also calls the rich godless.
+NOTE: Comforts and gives enough.
+29:14 A king who judges the poor faithfully, his throne will stand forever.
+29:15 Rod and rebuke give wisdom, but a boy left to himself disgraces his mother.
+29:16 Where there are many godless, there is much sin; but the righteous will live to see their fall.
+29:17 Discipline your son, and he will delight you, and will do your soul good.
+NOTE: Punishment of children.
+29:18 When prophecy is at an end, the people become wild and desolate; but well for him who upholds the law.
+NOTE: Without God's word human can do nothing other than practice idolatry and his own will.
+29:19 A servant does not let himself be disciplined with words; for even if he understands it, he does not take it to heart.
+29:20 If you see one who is quick to speak, there is more hope for a fool than for him.
+29:21 When a servant is kept tenderly from his youth up, he will afterward want to be a young lord.
+29:22 An angry man stirs up quarreling, and a furious man does much sin.
+29:23 A man's pride will overthrow him, but the humble will receive honor.
+XREF: Hiob. 22.
+29:24 Whoever shares with thieves hears the cursing and does not report it; he hates his life.
+29:25 To be shy before humans brings one to a fall, but whoever relies on the LORD will be protected.
+29:26 Many seek the face of a prince, but each one's judgment comes from the LORD.
+NOTE: To rely on the grace of princes without God, that is for nothing.
+29:27 An unrighteous man is an abomination to the righteous, and whoever is of the right way is an abomination to the godless.

@@ -1,0 +1,67 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 2
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 Now when the time came near that Dauid was to die, he commanded his son Salomo and said:
+NOTE: Dauid's charge to Salomo before his end.
+2:2 I go the way of all the world. So be comforted and be a man,
+2:3 and attend to the charge of the LORD your God, that you walk in his ways and keep his customs, commandments, judgments, testimonies, as it stands written in the law of Mose, so that you may be prudent in all that you do and wherever you turn,
+2:4 so that the LORD may raise up his word which he has spoken about me and said: If your children guard their ways, so that they walk before me faithfully and with their whole heart and with their whole soul, then there shall never fail you a man on the throne of Jsrael.
+XREF: Deut. 17.
+2:5 You also know well what Joab the son of ZeruJa has done to me, what he did to the two field-headmen of Jsrael, Abner the son of Ner and Amasa the son of Jether, whom he slew, and shed the blood of war in peace, and put the blood of war on his belt that was around his loins, and on his shoes that were on his feet.
+NOTE: Joab.
+2:6 Do according to your wisdom, so that you do not bring his gray hair down to hell in peace.
+XREF: 2. Reg. 3.; 2. Reg. 20.
+2:7 Also to the children of Barsillai the Gileadite you shall show mercy, that they may eat at your table; for so they came near to me when I fled from Absalom your brother.
+NOTE: Barsillai.
+XREF: 2. Reg. 17.; 2. Reg. 19.
+2:8 And see, you have with you Simei the son of Gera, the son of Jemini, of Bahurim, who cursed me shamefully at the time when I went to Mahanaim. But he came down to meet me at the Jordan; then I swore to him by the LORD and said: I will not kill you with the sword.
+NOTE: Simei.
+2:9 But you, do not let him be innocent; for you are a wise man and will know well what you shall do to him, that you bring his gray hair down with blood into hell.
+XREF: 2. Reg. 16.; 2. Reg. 19.
+2:10 So Dauid fell asleep with his fathers and was buried in the city of Dauid.
+2:11 But the time that Dauid was king over Jsrael is forty years: seven years he was king at Hebron, and thirty-three years at Jerusalem.
+NOTE: Dauid lived 70 years, 2 Reg. 5, and reigned 40 years.
+2:12 And Salomo sat on the throne of his father Dauid, and his kingdom became very lasting.
+XREF: 1. Par. 3.
+2:13 But Adonia the son of Hagith came in to BathSeba the mother of Salomo. And she said: Do you also come in peace? He said: Yes.
+NOTE: Adonia.
+2:14 And he said: I have something to speak with you. She said: Speak.
+2:15 He said: You know that the kingdom was mine, and all Jsrael had set itself on me, that I should be king; but now the kingdom has turned and become my brother's; from the LORD it has become his.
+2:16 Now I ask one request of you; do not put my face to shame. She said to him: Speak.
+2:17 He said: Speak with King Salomo, for he will not put your face to shame, that he give me Abisag of Sunem as wife.
+2:18 BathSeba said: Good; I will speak with the king on your behalf.
+2:19 And BathSeba came in to King Salomo to speak with him on Adonia's behalf. And the king got up and went to meet her, and worshiped her, and sat down on his throne. And a throne was set for the king's mother, so that she sat at his right.
+2:20 And she said: I ask a small request of you; do not put my face to shame. The king said to her: Ask, my mother; I will not put your face to shame. She said:
+2:21 Let Abisag of Sunem be given to your brother Adonia as wife.
+2:22 Then King Salomo answered and said to his mother: Why do you ask for Abisag of Sunem for Adonia? Ask the kingdom for him too, for he is my eldest brother, and has the priest AbJathar and Joab the son of ZeruJa.
+2:23 And King Salomo swore by the LORD and said: God do to me this and that, Adonia shall have spoken this against his life.
+2:24 And now, as truly as the LORD lives, who has confirmed me and let me sit on the throne of my father Dauid, and who has made me a house as he spoke, today Adonia shall die.
+2:25 And King Salomo sent by Benaia the son of Joiada; he struck him so that he died.
+2:26 And to the priest AbJathar the king said: Go to Anathot to your field, for you are a man of death. But I will not kill you today, for you carried the ark of the Lord LORD before my father Dauid, and suffered along wherever my father suffered.
+2:27 So Salomo thrust out AbJathar, so that he might not be priest of the LORD, so that the word of the LORD might be fulfilled which he had spoken about the house of Eli at Silo.
+XREF: 1. Reg. 2.
+2:28 And this rumor came before Joab; for Joab had clung to Adonia, though not to Absalom. Then Joab fled into the hut of the LORD and took hold of the horns of the altar.
+2:29 And it was told to King Salomo that Joab had fled to the hut of the LORD, and see, he stands at the altar. Then Salomo sent Benaia the son of Joiada and said: Go, strike him.
+2:30 And when Benaia came to the hut of the LORD, he said to him: So says the king: Come out. He said: No, here I will die. And Benaia brought this back to the king and said: So Joab has spoken, and so he has answered me.
+2:31 The king said to him: Do as he has spoken, and strike him and bury him, that you put the blood that Joab shed for nothing away from me and from my father's house,
+2:32 and the LORD repay him his blood on his head, that he struck two men who were more righteous and better than he, and slew them with the sword, without my father Dauid knowing anything of it: namely Abner the son of Ner, the field-headman over Jsrael, and Amasa the son of Jether, the field-headman over Juda,
+2:33 that their blood be repaid on the head of Joab and of his seed forever; but may Dauid and his seed, his house and his throne have peace forever from the LORD.
+2:34 And Benaia the son of Joiada went up and struck him and killed him. And he was buried in his house in the wilderness.
+2:35 And the king set Benaia the son of Joiada in his place over the army, and Zadock the priest the king set in the place of AbJathar.
+2:36 And the king sent and had Simei called, and said to him: Build yourself a house at Jerusalem and dwell there, and do not go out from there, neither here nor there.
+2:37 On whatever day you will go out and go over the brook Kidron, know that you must die the death; your blood be on your head.
+2:38 Simei said to the king: That is a good opinion; as my lord the king has spoken, so shall your servant do. So Simei dwelt at Jerusalem a long time.
+2:39 But it happened after three years that two servants ran away from Simei to Achis the son of Maecha, the king of Gath. And it was told to Simei: See, your servants are at Gath.
+2:40 Then Simei got up and saddled his donkey and went to Gath to Achis to seek his servants. And when he came there, he brought his servants from Gath.
+2:41 And it was told to Salomo that Simei had gone from Jerusalem to Gath and come back.
+2:42 Then the king sent and had Simei called, and said to him: Did I not swear to you by the LORD, and testify to you and say: On whatever day you would go out and go here or there, you should know that you must die the death? And you said to me: I have heard a good opinion.
+2:43 Why then have you not kept yourself to the oath of the LORD and the command that I commanded you?
+2:44 And the king said to Simei: You know all the wickedness of which your heart is conscious, which you did to my father Dauid. The LORD has repaid your wickedness on your head.
+2:45 And King Salomo is blessed, and the throne of Dauid will be lasting before the LORD forever.
+2:46 And the king commanded Benaia the son of Joiada; he went out and struck him so that he died. And the kingdom was confirmed through Salomo's hand.
+XREF: 2. Reg. 16.

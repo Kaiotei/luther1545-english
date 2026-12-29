@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 5
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 Do not be quick with your mouth, and let not your heart hasten to speak anything before God. For God is in heaven and you are on earth; therefore let your words be few.
+NOTE: Secondly, lead no one astray.
+5:2 For where there is much care, dreams come; and where there are many words, one hears the fool.
+5:3 When you make a vow to God, do not delay to keep it; for he has no pleasure in fools. What you vow, keep.
+5:4 It is better that you vow nothing than that you do not keep what you vow.
+XREF: Deut. 23.
+5:5 Do not allow your mouth to lead your flesh astray, and do not say before the angel: I am innocent; God might be angered over your voice and condemn all the works of your hands.
+NOTE: That is, do not defend your leading astray, like the false spirits and dreamers. Angel here means the priests and teachers.
+5:6 Where there are many dreams, there is vanity and many words; but you, fear God.
+5:7 If you see the poor suffer wrong, and right and righteousness torn away in the land, do not marvel at the undertaking; for there is yet a high guardian over the high, and there are higher ones still over them both.
+5:8 Beyond that is the king in the whole land, to till the field.
+NOTE: That is, he rules over everything, and upholds the land so that it does not fall apart and become desolate, which is indeed a king's office and name.
+5:9 Whoever loves money never has his fill of money, and whoever loves riches will have no use from them. That too is vain.
+5:10 For where there are many goods, there are many who eat them; and what does he who has them enjoy of them, except that he looks at them with his eyes?
+5:11 Whoever labors, sleep is sweet to him, whether he has eaten little or much; but the fullness of the rich man does not let him sleep.
+5:12 There is an evil plague that I saw under the sun: riches kept to the harm of him who has them.
+5:13 For the rich man perishes with great misery, and if he has begotten a son, nothing remains in his hand.
+5:14 As he came naked from his mother's womb, so he goes away again as he came, and takes nothing of his labor with him in his hand when he goes away.
+5:15 That is an evil plague, that he goes away as he came. What does it help him then that he has labored into the wind?
+5:16 All his life long he has eaten in the dark, and in great grief and sickness and sadness.
+XREF: Hiob. 1.
+5:17 So now I regard this as good, that it is fine when one eats and drinks and is of good cheer in all the labor that one does under the sun all his life long, which God gives him; for that is his portion.
+5:18 For to whatever human God gives riches and goods and power, that he eats of them for his portion and is joyful in his labor, that is a gift of God.
+5:19 For he does not think much about the miserable life, since God gladdens his heart.
+XREF: Sup. 2.

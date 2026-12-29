@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 6
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 Ein Psalm Dauids / vor zu singen auff acht Seiten.
+6:2 AH HERR straffe mich nicht in deinem Zorn / Vnd züchtige mich nicht in deinem grim.
+6:3 HERR sey mir gnedig / denn ich bin schwach / Heile mich HERR / Denn meine gebeine sind erschrocken.
+6:4 Vnd meine Seele ist seer erschrocken / Ah du HERR / wie lange?
+6:5 Wende dich HERR / vnd errette meine Seele / Hilff mir vmb deiner Güte willen.
+6:6 Denn im Tode gedenckt man dein nicht / Wer wil dir in der Helle dancken?
+6:7 Jch bin so müde von seufftzen / Jch schwemme mein Bette die gantze nacht / Vnd netze mit meinen threnen mein Lager.
+NOTE: Jch bin im schweis gelegen.
+6:8 Meine Gestalt ist verfallen fur trawren / vnd ist alt worden / Denn ich allenthalben geengstet werde.
+6:9 WEichet von mir alle Vbeltheter / Denn der HERR höret mein weinen.
+XREF: Matth. 7.
+6:10 Der HERR höret mein flehen / Mein gebet nimpt der HERR an.
+6:11 Es müssen alle meine Feinde zu schanden werden / vnd seer erschrecken / Sich zu rück keren / vnd zu schanden werden plötzlich.

@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 10
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 But when the young Tobias was long out for the sake of his wedding, the old Tobias his father began to worry, and said, Why will my son be so long out, and what holds him up?
+10:2 Perhaps Gabel is dead, and no one will give him the money back.
+10:3 And they became very sad, Tobias and Hanna his housewife, and both wept that their son did not come home again at the appointed time.
+10:4 And his mother wept so that she would not let herself be comforted, and said,
+10:5 Ah my son, ah my son, why have we let you travel, our only joy, our only comfort in our age, our heart and our inheritance.
+10:6 We would have had treasure enough, if we had not let you go away.
+10:7 And Tobias said to her, Be silent, and be of good courage. It goes well with our son, if God will. He has a faithful companion with him.
+10:8 But she would not let herself be comforted, and ran out every day, and looked on all the streets where he should come, whether she might see him somewhere.
+XREF: Sup. 5.
+10:9 But Raguel said to his son-in-law Tobias, Stay with us. I will send a messenger to Tobias your father, and let him know that it goes well with you.
+10:10 And Tobias said, I know that my father and mother now count every day and hour, and are highly troubled for my sake.
+10:11 And when Raguel asked Tobias with many words, and he would not consent in any way, he committed Sara to him, and gave him the half of all his goods, in servants, maids, in cattle, camels, and oxen, and much money, and let him go from him healthy and glad, and said,
+10:12 The holy angel of the LORD be with you on the way, and bring you home again healthy, so that you find your parents healthy. And God grant that my eyes may see your children before I die.
+10:13 And the parents took the daughter and kissed her, and let her go from them, and admonished that she indeed would honor her husband's parents as her own parents, love her husband, rule the household diligently, and hold herself chastely.

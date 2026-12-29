@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 53
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+53:1 An instruction of Dauid, in the choir in turn, to sing before.
+53:2 The fools say in their heart: There is no God. They are good for nothing and have become an abomination in their evil being; there is none who does good.
+XREF: Psalm. 14.
+53:3 God looks from heaven on the children of men, to see whether anyone is wise and asks after God.
+53:4 But they have all fallen away and are all together unfit; there is none who does good, not even one.
+XREF: Rom. 3.
+53:5 Will the evildoers not let themselves be told, who eat my people that they may feed themselves? They do not call on God.
+53:6 But there they are afraid where there is nothing to fear; for God scatters the bones of the drivers. You put them to shame, for God despises them.
+NOTE: Those are the ones who want to make people pious in their own works with laws and force, as the captains drive the soldiery.
+53:7 Ah, that the help would come out of Zion over Jsrael, and God would redeem his captive people; then Jacob would rejoice and Jsrael be joyful.

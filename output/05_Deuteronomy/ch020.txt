@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 20
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 When you go into a war against your enemies, and see horses and chariots of a people that is greater than you, then do not fear them; for the LORD your God, who has led you out of Egypt-land, is with you.
+NOTE: Worldly rights.
+20:2 Now when you come near to the battle, then the priest shall step forward and speak with the people,
+20:3 and say to them: Jsrael, listen. Today you are going into battle against your enemies. Let your heart not be despondent; do not fear, and do not be terrified, and do not let yourselves dread them;
+20:4 for the LORD your God goes with you, that he fight for you with your enemies, to help you.
+20:5 But the officers shall speak with the people and say: Whoever has built a new house and has not yet dedicated it, let him go and stay in his house, so that he not die in the war and another dedicate it.
+20:6 Whoever has planted a vineyard and has not yet made it common, let him go and stay at home, so that he not die in the war and another make it common.
+20:7 Whoever has betrothed a woman to himself and has not yet brought her home, let him go and stay at home, so that he not die in the war and another bring her home.
+20:8 And the officers shall further speak with the people and say: Whoever is afraid and has a despondent heart, let him go and stay at home, so that he not also make his brothers' heart cowardly as his heart is.
+20:9 And when the officers have finished speaking with the people, then they shall set the captains before the people at the front.
+XREF: Jud. 7.
+20:10 When you go before a city to fight against it, then you shall offer it peace.
+20:11 If it answers you peaceably and opens to you, then all the people that are found in it shall be tributary and subject to you.
+20:12 But if it will not deal peaceably with you, and will make war with you, then besiege it.
+20:13 And when the LORD your God gives it into your hand, then you shall strike all that is male in it with the edge of the sword,
+20:14 except the women, children, and livestock; and all that is in the city, and all the plunder, you shall divide among yourselves, and you shall eat of the booty of your enemies that the LORD your God has given you.
+20:15 So you shall do to all the cities that lie very far from you and are not here of the cities of these peoples.
+XREF: Num. 21.
+20:16 But in the cities of these peoples that the LORD your God will give you as an inheritance you shall let nothing live that has breath,
+20:17 but you shall ban them, namely the Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites, as the LORD your God has commanded you,
+20:18 so that they do not teach you to do all the abominations that they do to their gods, and you sin against the LORD your God.
+20:19 When you must lie before a city a long time, against which you fight to conquer it, then you shall not ruin the trees by going at them with axes; for you can eat of them; therefore you shall not root them out. It is indeed wood in the field and not a human, that it could be a bulwark before you.
+NOTE: Why will you set yourself against the trees and hew them, as if it were a human or bulwark before you? It is wood in the field and not in the city; it does nothing to you and is useful to you. This sense agrees with the allegory: that one is not to fight against those who are not against us, but for us.
+20:20 But whatever trees you know that one does not eat of, those you shall ruin and root out, and build bulwarks of them against the city that makes war with you, until you become its master.

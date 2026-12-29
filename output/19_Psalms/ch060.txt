@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 60
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+60:1 A golden jewel of Dauid, to sing before, of a golden rose-clasp, to teach,
+NOTE: That is, a pendant or costly jewel in the shape of a rose. So he names here his kingdom, which is a divine jewel or clasp.
+60:2 when he had fought with the Syrians of Mesopotamia and with the Syrians of Zoba, when Joab turned back and struck twelve thousand of the Edomites in the Salt-valley.
+XREF: 2. Reg. 8.; 2. Reg. 10.
+60:3 God, you who have cast us off and scattered us and were angry, comfort us again.
+60:4 You who have moved the earth and torn it, heal its breaches, for it is so shattered.
+60:5 For you have shown your people a hard thing; you have given us a drink of wine, so that we reeled.
+NOTE: The history of the Judges and Kings testifies that leaders were raised up from time to time, who gave rest to this people and freed it.
+60:6 But you have yet given a sign to those who fear you, which they raised up, and it made them secure. Sela.
+60:7 So that your beloved may be set free, help now with your right hand and hear us.
+60:8 God speaks in his sanctuary, of which I am glad; and I will divide Sichem and measure out the valley of Suchoth.
+NOTE: That is, I reckon what people I have.
+60:9 Gilead is mine, Manasse is mine, Ephraim is the might of my head, Juda is my prince.
+NOTE: Who in time of peace governs by laws, not by arms.
+60:10 Moab is my washpot; I stretch my shoe over Edom; Philistea shouts to me.
+NOTE: That is, my subjects.
+60:11 Who will lead me into a fortified city? Who escorts me into Edom?
+NOTE: This means everything that is secure and gives might.
+60:12 Will you not do it, God, you who cast us off, and do not go out, God, upon our army?
+NOTE: That is, not on our might but on your might you do what you do for us.
+60:13 Get us support in distress, for the help of humans is of no use.
+60:14 With God we will do deeds; he will tread under our enemies.

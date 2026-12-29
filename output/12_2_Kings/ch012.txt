@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 12
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 And Joas was seven years old when he became king.
+12:2 In the seventh year of Jehu, Joas became king, and reigned forty years at Jerusalem. His mother was called Zibea, of Bersaba.
+NOTE: Joas reigns 40 years in Juda.
+12:3 And Joas did what was right and pleased the LORD, as long as the priest Joiada taught him.
+12:4 Except that they did not take away the high places; for the people still offered and burned incense on the high places.
+XREF: 2. Par. 24.
+12:5 And Joas said to the priests: All the money that is sanctified, that it be brought into the house of the LORD, that is current and valid, the money that each one gives in the assessment of his soul, and all the money that each one offers from a free heart, that it be brought into the LORD's house,
+12:6 let the priests take that to themselves, each one from his acquaintance. From it they shall repair what is dilapidated in the house of the LORD, wherever they find that it is dilapidated.
+12:7 But when the priests, up to the twenty-third year of King Joas, did not repair what was dilapidated in the house,
+12:8 King Joas called the priest Joiada together with the priests and said to them: Why do you not repair what is dilapidated in the house? So now you shall not take the money to yourselves, each one from his acquaintances, but shall give it for what is dilapidated in the house.
+12:9 And the priests agreed not to take money from the people, and to repair what was dilapidated in the house.
+12:10 Then the priest Joiada took a chest and bored a hole in the top of it, and set it at the right hand beside the altar, where one goes into the house of the LORD. And the priests who kept watch at the threshold put into it all the money that was brought to the LORD's house.
+12:11 When they then saw that there was much money in the chest, the king's scribe came up with the high priest, and they bound the money together and counted it, what was found for the LORD's house.
+12:12 And they handed the money over in cash to those who worked and were appointed for the house of the LORD; and they gave it out to the carpenters who built and worked on the house of the LORD,
+12:13 namely to the masons and stonecutters, and those who bought wood and hewn stone, that what was dilapidated in the house of the LORD might be repaired, and all that they found needful to repair on the house.
+12:14 Yet one did not have made silver bowls, psalteries, basins, trumpets, nor any golden or silver vessel in the house of the LORD from such money that was brought to the LORD's house,
+12:15 but one gave it to the workers, that they might repair with it what was dilapidated in the house of the LORD.
+12:16 Also the men to whom one gave the money, that they might give it to the workers, did not have to reckon, but they dealt on faith.
+12:17 But the money from guilt offerings and sin offerings was not brought to the house of the LORD, for it was the priests'.
+12:18 At that time Hasael the king of Syria moved up and fought against Gath and won it. And when Hasael set his face to move up to Jerusalem,
+12:19 Joas the king of Juda took all the sanctified things that his fathers Josaphat, Joram, and Ahasja, the kings of Juda, had sanctified, and what he had sanctified, besides all the gold that was found in the treasury in the LORD's house and in the king's house, and sent it to Hasael the king of Syria. Then he moved away from Jerusalem.
+12:20 But what more is to be said of Joas, and all that he has done, that is written in the Chronicle of the kings of Juda.
+12:21 And his servants rose up and made a covenant, and struck him in the house Millo, where one goes down to Silla.
+12:22 For Josabar the son of Simeath and Josabad the son of Somer, his servants, struck him dead. And one buried him with his fathers in the city of Dauid. And Amazja his son became king in his place.
+XREF: 2. Par. 24.

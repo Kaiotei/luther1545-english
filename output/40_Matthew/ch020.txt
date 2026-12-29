@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 20
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 The kingdom of heaven is like a house-father who went out in the morning to hire workers into his vineyard.
+20:2 And when he became one with the workers for a groschen as the day's wage, he sent them into his vineyard.
+20:3 And he went out about the third hour, and saw others standing idle at the market,
+20:4 and said to them, You also go into the vineyard. I will give you what is right.
+20:5 And they went. Again he went out about the sixth and ninth hour, and did the same.
+20:6 But about the eleventh hour he went out, and found others standing idle, and said to them, Why do you stand here idle the whole day?
+20:7 They said to him, No one has hired us. He said to them, You also go into the vineyard, and what is right shall become yours.
+20:8 When it now became evening, the lord of the vineyard said to his steward, Call the workers, and give them the wage. And begin at the last, on to the first.
+20:9 Then those who were hired about the eleventh hour came, and each received his groschen.
+20:10 But when the first came, they thought they would receive more. And they also each received his groschen.
+20:11 And when they received it, they murmured against the house-father,
+20:12 and said, These last have worked only one hour, and you have made them equal to us, who have borne the day's burden and the heat.
+20:13 But he answered and said to one among them, My friend, I do you no wrong. Did you not become one with me for a groschen?
+20:14 Take what is yours, and go. But I will give this last one the same as you.
+20:15 Or do I not have power to do what I will with what is mine? Do you look askance because I am so kind?
+20:16 Thus the last will be the first, and the first the last. For many are called, but few are chosen out.
+XREF: Sup. 19.
+20:17 And he moved up to Jerusalem, and took the twelve disciples to himself apart on the way, and said to them,
+20:18 See, we move up to Jerusalem, and the son of man will be handed over to the high priests and Scripture-learned, and they will condemn him to death,
+20:19 and will hand him over to the heathen, to mock, and to scourge, and to crucify. And on the third day he will rise again.
+XREF: Mar. 10; Luc. 18.
+20:20 Then the mother of the children of Zebedeus stepped to him, with her sons, fell down before him, and asked something of him.
+20:21 And he said to her, What do you want? She said to him, Let these two sons of mine sit in your kingdom, one at your right, and the other at your left.
+20:22 But Jhesus answered and said, You do not know what you ask. Can you drink the cup that I will drink, and let yourselves be baptized with the baptism with which I am baptized? They said to him, Yes, well.
+NOTE: That is suffering. But the flesh always wants to become glorious before it is crucified, raised up before it is lowered.
+20:23 And he said to them, My cup you shall indeed drink, and with the baptism with which I am baptized you shall be baptized. But to give the sitting at my right and left does not stand with me, but with those for whom it is prepared by my Father. Mar. 10.
+20:24 When the ten heard that, they became unwilling over the two brothers.
+20:25 But Jhesus called them to himself, and said, You know that the worldly princes rule, and the over-lords have power.
+20:26 It shall not be so among you. Rather, if someone will be powerful among you, let him be your servant.
+20:27 And whoever will be the foremost, let him be your servant.
+20:28 Just as the son of man has not come that he let himself be served, but that he serve, and give his life as a redemption for many.
+XREF: Mar. 10; Luc. 22.
+20:29 And when they moved out from Jericho, a great people followed after him.
+20:30 And see, two blind men sat by the way. And when they heard that Jhesus went past, they cried and said, Ah, Lord, you son of Dauid, have mercy on us.
+20:31 But the people threatened them, that they should be silent. But they cried much more, and said, Ah, Lord, you son of Dauid, have mercy on us.
+20:32 But Jhesus stood still, and called them, and said, What do you want me to do for you?
+20:33 They said to him, Lord, that our eyes be opened.
+20:34 And Jhesus pitied them, and touched their eyes. And at once their eyes saw again, and they followed after him.
+XREF: Mar. 10; Luc. 18.

@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 9
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 JM zwelfften monden / das ist der mond Adar / am dreizehenden tage / den des Königs wort vnd gebot bestimpt hatte / das mans thun solte / Eben desselben tages / da die Feinde der Jüden hoffeten / sie zu vberweldigen / Wand sichs / das die Jüden jre Feinde vberweltigen solten.
+NOTE: Jüden rechen sich an jren Feinden.
+9:2 Da versamleten sich die Jüden in jren Stedten in allen Landen des königes Ahasueros / das sie die hand legeten an die / so jnen vbel wolten. Vnd niemand kund jnen widerstehen / Denn jre furcht war vber alle Völcker komen.
+9:3 Auch alle Obersten in Landen vnd Fürsten vnd Landpfleger vnd Amptleute des Königes / erhuben die Jüden / denn die furcht Mardachai kam vber sie /
+9:4 Denn Mardachai war gros im hause des Königes / vnd sein gerüchte erschall in allen Lendern / wie er zuneme vnd gros würde.
+9:5 ALso schlugen die Jüden an allen jren Feinden mit der schwertschlacht / vnd würgeten vnd brachten vmb / vnd theten nach jrem willen an denen / die jnen feind waren.
+9:6 Vnd zu schlos Susan erwürgeten die Jüden vnd brachten vmb / fünff hundert Man.
+9:7 Da zu erwürgeten sie / Parsandatha / Dalphon / Aspatha /
+9:8 Poratha / Adalja / Aridatha /
+9:9 Parmastha / Arissai / Aridai / Vaiesatha /
+9:10 die zehen söne Haman / des sons Medatha / des Jüden feinds / Aber an seine Güter legten sie die hende nicht.
+9:11 ZV der selbigen zeit kam die zal der Erwürgeten gen schlos Susan fur den König.
+9:12 Vnd der König sprach zu der königin Esther / Die Jüden haben zu schlos Susan fünff hundert Man erwürget vnd vmbgebracht / vnd die zehen söne Haman / Was werden sie thun in den andern Lendern des Königes? Was bittestu das man dir gebe? Vnd was fodderstu mehr / das man thue?
+9:13 ESther sprach / Gefelts dem Könige / so las er auch morgen die Jüden zu Susan thun nach dem heutigen gebot / das sie die zehen söne Haman an den bawm hengen.
+9:14 Vnd der König hies also thun / vnd das gebot ward zu Susan angeschlagen / vnd die zehen söne Haman wurden gehenget.
+9:15 Vnd die Jüden versamleten sich zu Susan am vierzehenden tage des monden Adar / vnd erwürgeten zu Susan drey hundert Man / Aber an jre Güter legten sie jre hende nicht.
+9:16 ABer die andern Jüden in den Lendern des Königes / kamen zusamen / vnd stunden fur jr Leben / das sie ruge schafften fur jren Feinden / vnd erwürgeten jrer Feinde / fünff vnd siebenzig tausent / Aber an jre Güter legten sie jre hende nicht.
+9:17 Das geschach am dreizehenden tage des monden Adar / vnd rugeten am vierzehenden tage des selben monden / Den macht man zum tage des wollebens vnd freuden.
+9:18 Aber die Jüden zu Susan waren zusamen komen beide am dreizehenden vnd vierzehenden tage / vnd rugeten am funffzehenden tage / vnd den tag machet man zum tage des wollebens vnd freuden.
+9:19 Darumb machten die Jüden die auff den Dörffern vnd Flecken woneten / den vierzehenden tag des monden Adar zum tag des wollebens vnd freuden / vnd sandte einer dem andern Geschencke.
+9:20 VND Mardachai beschreib diese Geschichte / vnd sandte die brieue zu allen Jüden / die in allen Lendern des königes Ahasueros waren / beide nahen vnd fernen /
+9:21 Das sie annemen vnd hielten den vierzehenden vnd funffzehenden tag des monden Adar jerlich /
+9:22 Nach den tagen / darinnen die Jüden zu ruge komen waren von jren Feinden / vnd nach dem monden / darinnen jre schmertzen in freude / vnd jr leid in gute tage verkeret war / Das sie die selben halten solten fur tage des wollebens vnd freuden / vnd einer dem andern Geschenck schicken / vnd den Armen mitteilen.
+9:23 VND die Jüden namens an / das sie angefangen hatten zu thun / vnd das Mardachai zu jnen schreib.
+9:24 Wie Haman der son Madatha der Agagiter aller Jüden Feind / gedacht hatte alle Jüden vmb zu bringen vnd das Los werffen lassen / sie zuschrecken vnd vmb zubringen.
+9:25 Vnd wie Esther zum Könige gegangen war vnd geredt / Das durch brieue seine böse anschlege / die er wider die Jüden gedacht auff seinen Kopff gekeret würden / vnd wie man jn vnd seine Söne an die bawm gehenget hette.
+9:26 Daher sie diese tage Purim nenneten / nach dem namen des Los / nach allen worten dieses brieues / vnd was sie selbs gesehen hatten / vnd was an sie gelanget hatte.
+NOTE: Tage Purim.
+9:27 VND die Jüden richten es auff / vnd namens auff sich / vnd auff jren Samen / vnd auff alle die sich zu jnen thaten / Das sie nicht vbergehen wolten / zu halten diese zween tage jerlich / wie die beschrieben vnd bestimpt wurden /
+9:28 Das diese tage nicht zu vergessen / sondern zu halten seien / bey kinds kindern / bey allen Geschlechten in allen Lendern vnd Stedten. Es sind die tage Purim welche nicht sollen vbergangen werden vnter den Jüden / vnd jr gedechtnis nicht vmbkomen bey jrem Samen.
+9:29 VND die königin Esther die tochter Abihail / vnd Mardachai der Jüde / schrieben mit gantzer gewalt zu bestettigen diesen andern brieff von Purim /
+9:30 vnd sandte die brieue zu allen Jüden in den hundert vnd zwey vnd siebenzig Lendern des königreichs Ahasueros / mit freundlichen vnd trewen worten /
+9:31 das sie bestettigeten diese tage Purim auff jre bestimpte zeit / wie Mardachai der Jüde vber sie bestettiget hatte / vnd die königin Esther / wie sie auff jre Seele vnd auff jren Samen bestettiget hatten / die Geschichte der fasten vnd jres schreiens.
+9:32 Vnd Esther befalh / diese Geschichte dieser Purim zu bestettigen / vnd in ein Buch zu schreiben.

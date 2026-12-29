@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 7
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 And the Pharisees came to him, and some of the Scripture-learned who had come from Jerusalem.
+7:2 And when they saw some of his disciples eat the bread with common, that is, with unwashed hands, they found fault with it.
+NOTE: The Law calls holy what was set apart for the service of God. Against that, common is what was unclean and unfit for the service of God.
+7:3 For the Pharisees and all Jews do not eat unless they wash the hands often. Thus they keep the ordinances of the elders.
+7:4 And when they come from the market, they do not eat unless they wash themselves. And there is much of this that they have taken on to keep, of washing drinking-vessels, and jugs, and brass vessels, and tables.
+XREF: Matt. 15.
+7:5 Then the Pharisees and Scripture-learned asked him, Why do your disciples not walk according to the ordinances of the elders, but eat the bread with unwashed hands?
+7:6 But he answered and said to them, Well indeed has Jsaias prophesied of you hypocrites, as it stands written, This people honors me with the lips, but their heart is far from me.
+7:7 But it is in vain that they serve me, since they teach such teaching, which is nothing but human commandments.
+7:8 You leave God's commandment, and keep the humans' ordinances, of washing jugs and drinking-vessels, and you do much of the like.
+XREF: Jesa. 29.
+7:9 And he said to them, Well indeed you have lifted up God's commandment, so that you keep your ordinances.
+7:10 For Moses has said, You shall honor your father and your mother, and whoever curses father or mother shall die the death.
+7:11 But you teach, If someone says to father or mother, Corban, that is, If I offer it, it is much more useful to you, he does well.
+NOTE: It means an offering, and is said shortly, as much as, Dear father, I would gladly give it to you. But it is Corban. I lay it out better if I give it to God than to you, and it also helps you better.
+7:12 And so from now on you let him do nothing for his father or his mother,
+7:13 and lift up God's word through your ordinances that you have set up. And you do much of the like.
+XREF: Exod. 20; Leui. 20; Deut. 5; Matt. 15.
+7:14 And he called the whole people to himself, and said to them, Hear me, all of you, and perceive it.
+7:15 There is nothing outside the human that could make him common, if it goes into him. But what goes out from him, that is what makes the human common.
+7:16 If someone has ears to hear, let him hear.
+XREF: Matt. 15.
+7:17 And when he came from the people into the house, his disciples asked him about this parable.
+7:18 And he said to them, Are you then also so without understanding? Do you not yet perceive that everything that is outside, and goes into the human, cannot make him common?
+7:19 For it does not go into his heart, but into the belly, and goes out through the natural passage, which sweeps out all food.
+7:20 And he said, What goes out of the human, that makes the human common.
+7:21 For from inside, out of the heart of humans, go out evil thoughts, marriage-breaking, whoring, murder,
+7:22 theft, greed, roguery, cunning, unchastity, a rogue-eye, blasphemy of God, pride, unreason.
+NOTE: That is, coarseness and lack of discretion toward the neighbor, as those who knowingly and proudly despise others.
+7:23 All these evil pieces go out from inside, and make the human common.
+7:24 And he stood up and went from there, into the border of Tyre and Sidon, and went into a house, and wanted to let no one know it, and yet could not be hidden.
+7:25 For a woman had heard of him, whose little daughter had an unclean spirit, and she came, and fell down at his feet.
+7:26 And she was a Greek woman from Syrophoenicia. And she asked him that he drive the devil out from her daughter.
+7:27 But Jhesus said to her, First let the children be satisfied. It is not fine that one take the children's bread, and throw it before the dogs.
+7:28 But she answered and said to him, Yes, Lord. But yet the little dogs under the table eat of the crumbs of the children.
+7:29 And he said to her, For the sake of this word, go. The devil has gone out from your daughter.
+7:30 And she went into her house, and found that the devil had gone out, and the daughter lying on the bed.
+XREF: Matt. 15.
+7:31 And when he went out again from the borders of Tyre and Sidon, he came to the Galilean sea, in the midst of the border of the ten cities.
+7:32 And they brought to him a deaf man, who was mute, and they asked him that he lay his hand on him.
+7:33 And he took him apart from the people, and laid his fingers in his ears, and spat, and touched his tongue,
+7:34 and looked up to heaven, sighed, and said to him, Hephethath, that is, open yourself.
+7:35 And at once his ears opened, and the bond of his tongue was loosed, and he spoke rightly.
+7:36 And he forbade them, they should tell no one. But the more he forbade, the more they spread it,
+7:37 and wondered beyond measure, and said, He has done everything well. The deaf he makes hearing, and the speechless speaking.

@@ -1,0 +1,72 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 11
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 But faith is a certain confidence of that which one hopes, and not doubting that which one does not see.
+11:2 Through it the elders have obtained witness.
+11:3 Through faith we mark that the world is made ready through God's word, that all that one sees has come to be out of nothing.
+NOTE: That is, it is set in motion, so that it goes and stands according to God's word without ceasing, unhindered and without stopping.
+NOTE: That which stands here, invisibilibus, we call Nothing, and it is also still nothing until it happens.
+XREF: Gene. 1.
+11:4 Through faith Abel made God a greater offering than Kain, through which he obtained witness that he is righteous, when God testified of his gift; and through it he still speaks, although he has died.
+NOTE: Abel. Kain.
+XREF: Gen. 4.
+11:5 Through faith Enoch was taken away, that he would not see death, and was not found, because God took him away. For before his taking away he had witness that he had pleased God.
+NOTE: Enoch.
+11:6 But without faith it is impossible to please God. For whoever wants to come to God must believe that he is, and that he will be a rewarder to those who seek him.
+XREF: Gen. 5.
+11:7 Through faith Noe honored God and prepared the ark for the salvation of his house, when he received a divine command concerning that which one did not yet see, through which he condemned the world, and has inherited the righteousness that comes through faith.
+XREF: Gen. 6.
+11:8 Through faith Abraham became obedient, when he was called to go out into the land that he was to inherit, and went out, and did not know where he would come.
+XREF: Gen. 12.
+11:9 Through faith he has been a stranger in the promised land, as in a foreign one, and dwelt in huts with Jsaac and Jacob, the co-heirs of that same promise.
+11:10 For he waited for a city that has a foundation, whose builder and creator is God.
+11:11 Through faith Sara also received power, that she became pregnant and bore beyond the time of her age. For she regarded him faithful who had promised it.
+11:12 Therefore also from one, although of a died-away body, many are born, like the stars in heaven, and like the sand on the edge of the sea, which is uncountable.
+XREF: Gen. 21; Gen. 15.
+11:13 These all have died in faith, and have not received the promise, but have seen it from afar, and comforted themselves with it, and let themselves be well content, and confessed that they are guests and strangers on earth.
+11:14 For those who say such things give to understand that they seek a fatherland.
+11:15 And indeed, if they had meant that from which they had gone out, they had time indeed to turn back again.
+11:16 But now they desire a better one, namely a heavenly. Therefore God is not ashamed of them, to be called their God, for he has prepared a city for them.
+XREF: Exo. 3.
+11:17 Through faith Abraham offered Jsaac when he was tested, and gave over the only-begotten, when he had already received the promise,
+NOTE: Isaac.
+11:18 Of whom it was said, In Jsaac your seed shall be called for you,
+11:19 And thought, God can well raise even from the dead; from which he also received him back as a pattern.
+XREF: Gen. 22.
+11:20 Through faith Jsaac blessed Jacob and Esau concerning the coming things.
+NOTE: Jacob Esau.
+11:21 Through faith Jacob, when he died, blessed both sons of Joseph, and bowed toward the tip of his scepter.
+XREF: Gen. 27; Gen. 48.
+11:22 Through faith Joseph, when he died, spoke of the going-out of the children of Jsrael, and gave command concerning his bones.
+NOTE: Joseph.
+XREF: Gen. 50.
+11:23 Through faith Moses, when he was born, was hidden three months by his parents, because they saw how he was a beautiful child, and they did not fear the king's commandment.
+NOTE: Moses.
+XREF: Exod. 2.
+11:24 Through faith Moses, when he became great, would no longer be called a son of the daughter of Pharao,
+11:25 And chose much rather to suffer hardship with the people of God than to have the temporal delight of sins,
+11:26 And regarded the reproach of Christi as greater riches than the treasures of Egypti, for he looked at the reward.
+11:27 Through faith he left Egypt, and did not fear the king's fury. For he held himself to him whom he did not see, as if he saw him.
+11:28 Through faith he kept the Passover and the blood-pouring, so that he who slew the firstborn would not strike them.
+XREF: Exod. 12.
+11:29 Through faith they went through the Red Sea as through dry land, which the Egyptians also attempted, and drowned.
+XREF: Exod. 14.
+11:30 Through faith the walls of Jericho fell, when they had gone around them seven days.
+XREF: Josu. 6.
+11:31 Through faith the harlot Rahab was not lost with the unbelievers, when she took up the spies in a friendly way.
+XREF: Josu. 2.
+11:32 And what shall I say more? The time would be too short for me if I were to tell of Gedeon, and Barac, and Samson, and Jephthahe, and Dauid, and Samuel, and the prophets,
+11:33 who through faith have subdued kingdoms, worked righteousness, attained the promise, stopped the jaws of lions,
+11:34 quenched the power of fire, escaped the edge of the sword, have become powerful out of weakness, have become strong in battle, have laid low the armies of strangers.
+NOTE: In suffering they have become more powerful, 2 Cor. 12: My power becomes strong in weakness.
+11:35 The women have received their dead back from the resurrection. But the others have been beaten to pieces, and have accepted no redemption, so that they might attain the resurrection that is better.
+11:36 Some have suffered mockery and scourges, and also bonds and prison.
+11:37 They have been stoned, hacked apart, stabbed through, killed by the sword. They have gone about in pelts and goatskins, with lack, with tribulation, with hardship,
+11:38 Of whom the world was not worthy, and have gone in exile, in the wildernesses, on the mountains, in the clefts and holes of the earth.
+11:39 These all have obtained witness through faith, and have not received the promise,
+11:40 Because God has foreseen something better for us beforehand, that they should not be perfected without us.

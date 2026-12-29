@@ -1,0 +1,14 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 125
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+125:1 Ein Lied im höhern Chor. DIE auff den HERRN hoffen / Die werden nicht fallen / Sondern ewig bleiben / wie der berg Zion.
+125:2 Vmb Jerusalem her sind Berge / Vnd der HERR ist vmb sein Volck her / von nu an bis in ewigkeit.
+125:3 Denn der Gottlosen Scepter wird nicht bleiben vber dem Heufflin der gerechten / Auff das die Gerechten jre hand nicht ausstrecken zur Vngerechtigkeit.
+XREF: Psal. 85.
+125:4 HERR thu wol / Den guten vnd fromen hertzen.
+125:5 Die aber abweichen auff jre krumme wege / wird der HERR wegtreiben mit den Vbelthettern / Aber Friede sey vber Jsrael.

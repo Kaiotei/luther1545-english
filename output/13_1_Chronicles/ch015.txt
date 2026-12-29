@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 15
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 And he built himself houses in the city of Dauid, and prepared a place for the ark of God, and prepared a tent over it.
+NOTE: Dauid builds a place for the ark of God.
+15:2 At that time Dauid said: No one shall carry the ark of God except the Levites; for those the LORD has chosen to carry the ark of the LORD and to serve him forever.
+15:3 Therefore Dauid gathered all Jsrael to Jerusalem, that they might bring up the ark of the LORD to the place that he had prepared for it.
+15:4 And Dauid brought together the children of Aaron and the Levites:
+15:5 of the children of Kahath, Vriel the chief together with his brothers, a hundred and twenty;
+15:6 of the children of Merari, Asaja the chief together with his brothers, two hundred and twenty;
+15:7 of the children of Gersom, Joel the chief together with his brothers, a hundred and thirty;
+15:8 of the children of Elizaphan, Semaja the chief together with his brothers, two hundred;
+15:9 of the children of Hebron, Eliel the chief together with his brothers, eighty;
+15:10 of the children of Vsiel, Amminadab the chief together with his brothers, a hundred and twelve.
+15:11 And Dauid called Zadok and AbJathar the priests, and the Levites, namely Vriel, Asaja, Joel, Semaia, Eliel, Amminadab,
+15:12 and said to them: You are the heads of the fathers among the Levites. So sanctify now yourselves and your brothers, that you may bring up the ark of the LORD the God of Jsrael to where I have prepared for it.
+15:13 For before, when you were not there, the LORD our God made a breach among us, because we did not seek him as is fitting.
+NOTE: Ark of God.
+15:14 So the priests and Levites sanctified themselves, that they might bring up the ark of the LORD the God of Jsrael.
+15:15 And the children of Leui carried the ark of God the LORD on their shoulders with the poles on it, as Mose had commanded according to the word of the LORD.
+XREF: Sup. 13.
+15:16 And Dauid said to the chiefs of the Levites that they should set their brothers as singers, with stringed instruments, with psalter, harps, and bright cymbals, that they might sing loudly and with joy.
+15:17 Then the Levites appointed Heman the son of Joel, and of his brothers Assaph the son of Berechia, and of the children of Merari, their brothers, Ethan the son of Kusaja;
+NOTE: Assaph. Ethan.
+15:18 and with them their brothers of the second part, namely Sacharja, Ben, Jaesiel, Semiramoth, Jehiel, Vnni, Eliab, Benaia, Maeseia, Mathithja, Elipheleia, Mikneia, ObedEdom, Jeiel, the gatekeepers.
+15:19 For Heman, Assaph, and Ethan were singers with brass cymbals, to sound brightly;
+15:20 but Sacharja, Asiel, Semiramoth, Jehiel, Vnni, Eliab, Maeseia, and Benaia with psalters, to sing after;
+15:21 but Mathithja, Elipheleia, Mikneia, ObedEdom, Jeiel, and Asasia with harps of eight strings, to sing before them;
+15:22 but ChenanJa, the chief of the Levites, the song-master, to instruct them to sing; for he was understanding.
+15:23 And Berechia and Elkana were gatekeepers of the ark.
+15:24 But Sachanja, Josaphat, Nethaneel, Amasai, Sacharja, Benaja, Elieser, the priests, blew with trumpets before the ark of God. And ObedEdom and Jehia were gatekeepers of the ark.
+15:25 So Dauid and the elders of Jsrael and the chiefs over the thousands went to fetch up the ark of the covenant of the LORD out of the house of ObedEdom with joy.
+15:26 And when God helped the Levites who carried the ark of the covenant of the LORD, one offered seven bulls and seven rams.
+15:27 And Dauid had a linen robe on, and so had all the Levites who carried the ark, and the singers, and Chenanja the song-master with the singers. Dauid also had a linen body-robe on.
+15:28 So all Jsrael brought up the ark of the covenant of the LORD with shouting, trumpets, horns, and bright cymbals, with psalters and harps.
+15:29 Now when the ark of the covenant of the LORD came into the city of Dauid, Michal the daughter of Saul looked out of the window. And when she saw King Dauid hopping and playing, she despised him in her heart.
+XREF: 2. Reg. 6.

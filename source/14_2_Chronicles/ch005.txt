@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 5
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 Also ward alle erbeit vollenbracht / die Salomo thet am Hause des HERRN. VND Salomo brachte hin ein / alles was sein vater Dauid geheiliget hatte / nemlich / Silber vnd Gold vnd allerley Gerete / vnd legts in den Schatz im hause Gottes.
+XREF: 3. Reg. 7.
+5:2 DA versamlet Salomo alle Eltesten in Jsrael / alle Heubtleute der stemme / Fürsten der veter vnter den kindern Jsrael / gen Jerusalem / Das sie die lade des Bunds des HERRN hin auff brechten aus der stad Dauid / das ist Zion.
+NOTE: Lade des Bunds in den Tempel bracht.
+5:3 Vnd es versamlet sich zum Könige alle man Jsrael auffs Fest / das ist im siebenden monden /
+5:4 vnd kamen alle Eltesten Jsrael. Vnd die Leuiten huben die Lade auff /
+5:5 vnd brachten sie hin auff sampt der Hütten des Stiffts / vnd allem heiligen Gerete / das in der Hütten war / vnd brachten sie mit hin auff die Priester die Leuiten.
+5:6 Aber der König Salomo vnd die gantze gemeine Jsrael zu jm versamlet fur der Laden / opfferten Schafe vnd Ochsen / so viel das niemand zelen noch rechnen kund.
+XREF: 3. Reg. 8.
+5:7 ALso brachten die Priester die lade des Bunds des HERRN an jre Stet in den Chor des Hauses / in das Allerheiligste / vnter die flügel der Cherubim.
+5:8 Das die Cherubim jre flügel ausbreitten vber die Stete der Laden / vnd die Cherubim bedeckten die Lade vnd jre stangen von oben her.
+5:9 Die Stangen aber waren so lang / das man jr kneuff sahe von der Laden fur dem Chor / Aber haussen sahe man sie nicht / Vnd sie war daselbs bis auff diesen tag.
+5:10 Vnd war nichts in der Lade / on die zwo Tafeln / die Mose in Horeb drein gethan hatte / Da der HERR einen Bund machte mit den kindern Jsrael / da sie aus Egypten zogen.
+5:11 VND da die Priester er aus giengen aus dem Heiligen (Denn alle Priester die fur handen waren / heiligeten sich / das auch die Ordenung nicht gehalten wurden)
+5:12 Vnd die Leuiten mit allen die vnter Assaph / Heman / Jedithun / vnd jren kindern vnd brüdern waren / angezogen mit Linwand / sungen mit Cymbaln / Psaltern / vnd Harffen / vnd stunden gegen morgen des Altars / vnd bey jnen hundert vnd zwenzig Priester die mit Drometen bliesen.
+5:13 Vnd es war / als were es einer der drometet vnd sünge / als höret man eine stimme zu loben vnd zu dancken dem HERRN. Vnd da die stim sich erhub von den Drometen / Cymbeln / vnd andern Seitenspielen / vnd von dem loben des HERRN / Das er gütig ist / vnd seine Barmhertzigkeit ewig weret / Da ward das Haus des HERRN erfüllet mit einem Nebel /
+5:14 das die Priester nicht stehen kunden / zu dienen fur dem nebel / Denn die Herrligkeit des HERRN erfüllet das Haus Gottes.

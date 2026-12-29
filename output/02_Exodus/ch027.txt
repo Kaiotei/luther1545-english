@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 27
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 And you shall make an altar of fir-wood, five ells long and broad, so that it is evenly four-cornered, and three ells high.
+27:2 Horns you shall make on its four corners, and you shall overlay it with brass.
+NOTE: That is, small upright pillars, with knobs or flowers on top.
+27:3 Make also ash-pots, shovels, basins, forks, coal-pans; all its vessels you shall make of brass.
+27:4 You shall also make a brass grating like a net, and four brass rings at its four corners.
+27:5 But you shall make it from below upward around the altar, so that the grating reaches to the middle of the altar.
+27:6 And you shall also make poles for the altar of fir-wood, overlaid with brass,
+27:7 and you shall put the poles into the rings, so that the poles are on both sides of the altar, with which one may carry it.
+27:8 And you shall so make it of boards that it is hollow inside, as was shown you on the mountain.
+XREF: Exod. 38.
+27:9 You shall also make a court for the dwelling, a hanging of twisted white silk, on one side a hundred ells long, toward midday,
+27:10 and twenty pillars on twenty brass feet, and brass knobs with their bands of silver.
+27:11 So also toward midnight there shall be a hanging a hundred ells long, twenty pillars on twenty brass feet, and their knobs with their bands of silver.
+27:12 But toward the evening the breadth of the court shall have a hanging fifty ells long, ten pillars on ten feet.
+27:13 But toward the morning the breadth of the court shall have fifty ells,
+27:14 so that the hanging have fifteen ells on one side, with three pillars on three feet,
+27:15 and again fifteen ells on the other side, with three pillars on three feet.
+XREF: Exod. 38.
+27:16 But in the gate of the court there shall be a cloth twenty ells broad, woven of yellow silk, scarlet, rose-red, and twisted white silk, with four pillars on their four feet.
+27:17 All the pillars around the court shall have silver bands and silver knobs and brass feet.
+27:18 And the length of the court shall be a hundred ells, the breadth fifty ells, the height five ells, of twisted white silk, and its feet shall be brass.
+27:19 Also all the vessels of the dwelling for every kind of office, and all its nails, and all the nails of the court shall be brass.
+27:20 Command the children of Jsrael that they bring you the very purest clear oil of olive trees, pounded, for the light, that one put it up in the lamps always,
+NOTE: Oil for the lamp.
+27:21 in the hut of the foundation, outside the curtain that hangs before the Witness. And Aaron and his sons shall prepare them, both in the morning and in the evening, before the LORD. That shall be an eternal custom for you for your descendants among the children of Jsrael.
+NOTE: The Hebrew word Moed we have known and wanted to put into German no other way. But it is to mean as much as a certain place or site, like a parish church or foundation, to which the people Jsrael were to come and hear God's word, so that they would not run here and there after their own devotion, on mountains, in valleys, and other places, to offer to God.

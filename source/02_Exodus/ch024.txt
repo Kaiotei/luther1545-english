@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 24
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 VND zu Mose sprach er / Steig erauff zum HERRN / du vnd Aaron / Nadab vnd Abihu / vnd die siebenzig Eltesten Jsrael / vnd betet an von ferne /
+24:2 Aber Mose alleine nahe sich zum HERRN / vnd las jene sich nicht erzu nahen / vnd das Volck kome auch nicht mit jm erauff.
+24:3 MOse kam vnd erzelet dem Volck alle wort des HERRN / vnd alle Rechte / Da antwortet alles Volck mit einer stim / vnd sprachen / Alle wort / die der HERR gesagt hat / wollen wir thun.
+24:4 Da schreib Mose alle wort des HERRN / vnd macht sich des morgens früe auff / vnd bawet einen Altar vnten am Berge / mit zwelff Seulen / nach den zwelff stemmen Jsrael.
+24:5 Vnd sandte hin Jüngling aus den kindern Jsrael / das sie Brandopffer drauff opfferten / vnd Danckopffer dem HERRN von Farren.
+XREF: Exo. 19.
+24:6 VND Mose nam die helffte des Bluts / vnd thets in ein becken / Die an der helfft sprenget er auff den Altar.
+24:7 Vnd nam das buch des Bunds / vnd las es fur den ohren des volcks / Vnd da sie sprachen / Alles was der HERR gesagt hat / wollen wir thun vnd gehorchen /
+24:8 Da nam Mose das Blut vnd sprenget das Volck damit / vnd sprach / Sehet / Das ist blut des Bunds / den der HERR mit euch macht / vber allen diesen worten.
+24:9 DA stiegen Mose / Aaron / Nadab vnd Abihu / vnd die siebenzig Eltesten Jsrael hin auff /
+24:10 vnd sahen den Gott Jsrael. Vnter seinen Füssen war es / wie ein schöner Saphir / vnd wie die gestalt des Himels / wens klar ist.
+24:11 Vnd er lies seine Hand nicht vber die selben Obersten in Jsrael / Vnd da sie Gott geschawet hatten assen vnd truncken sie.
+NOTE: Er schrecket sie nicht / mit donner vnd blitz / wie zuuor das Volck erschrecket ward / Cap. 20.
+24:12 VND der HERR sprach zu Mose / Kom er auff zu mir auff den Berg / vnd bleib da selbs / das ich dir gebe steinern Taffeln / vnd Gesetz / vnd Gebot / die ich geschrieben habe / die du sie leren sollst.
+24:13 Da macht sich Mose auff / vnd sein diener Josua / vnd steig auff den berg Gottes /
+24:14 vnd sprach zu den Eltesten / Bleibt hie / bis wir wider zu euch komen / Sihe / Aaron vnd Hur sind bey euch / Hat jemand eine Sache der kome fur die selben.
+24:15 DA nu Mose auff den Berg kam / bedeckt eine wolcke den berg /
+24:16 Vnd die Herligckeit des HERRN wonete auff dem berge Sinai / vnd decket jn mit der wolcken sechs tage / vnd rieff Mose am siebenden tage aus der wolcken.
+24:17 Vnd das ansehen der herrligkeit des HERRN war wie ein verzerend fewr / auff der spitze des Bergs / fur den kindern Jsrael.
+24:18 vnd Mose gieng mitten in die wolcken / vnd steig auff den Berg / vnd bleib auff dem berge viertzig tage vnd vierzig nacht.
+NOTE: Moses bleibt auffm Berge 40. tage.
+XREF: Ex. 34.; Ex. 35.

@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 20
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 VND der HERR redet mit Josua / vnd sprach
+20:2 Sage den kindern Jsrael / Gebt vnter euch Freistedte / dauon ich durch Mose euch gesagt habe /
+NOTE: Freystedte.
+20:3 Dahin fliehen möge ein Todschleger / der eine Seele vnuersehens vnd vnwissend schlegt / das sie vnter euch frey seien fur dem Blutrecher.
+20:4 Vnd der da fleucht zu der Stedte eine / sol stehen aussen fur der Stadthor / vnd fur den Eltesten der stad seine sache ansagen / So sollen sie jn zu sich in die stad nemen / vnd jm raum geben / das er bey jnen wone.
+XREF: Num. 35.; Deut. 19.
+20:5 VND wenn der Blutrecher jm nachiaget / Sollen sie den Todschleger nicht in seine hende vbergeben / weil er vnwissend seinen Nehesten geschlagen hat / vnd ist jm zuuor nicht feind gewesen.
+20:6 So sol er in der Stad wonen / bis das er stehe fur der Gemeine fur gericht / bis das der Hohepriester sterbe / der zur selben zeit sein wird / Als denn sol der Todschleger wider komen in seine Stad / vnd in sein Haus / zur stad / dauon er geflohen ist.
+20:7 DA heiligeten sie Kedes in Galilea auff dem gebirge Naphthali / vnd Sechem auff dem gebirge Ephraim / vnd KiriathArba / das ist Hebron / auff dem gebirge Juda.
+20:8 Vnd jenseid des Jordans da Jeriho ligt gegen dem auffgang / gaben sie Bezer in der wüsten auff der ebene aus dem stam Ruben / vnd Ramoth in Gilead aus dem stam Gad / vnd Golan in Basan aus dem stam Manasse.
+20:9 Das waren die Stedte bestimpt allen kindern Jsrael / vnd den Frembdlingen die vnter jnen woneten / das dahin fliehe / wer eine Seele vnuersehens schlegt / Das er nicht sterbe durch den Blutrecher / bis das er fur der Gemeine gestanden sey.

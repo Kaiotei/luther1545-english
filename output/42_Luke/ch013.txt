@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 13
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 But there were at that same time some there who announced to him of the Galileans, whose blood Pilatus had mixed together with their offering.
+13:2 And Jhesus answered, and said to them, Do you think that these Galileans have been sinners before all Galileans, because they have suffered this?
+13:3 I say, no. But if you do not better yourselves, you will all also perish thus.
+NOTE: The Jews held it for this, that whoever it went well with temporally was acceptable before God. And on the other hand, where it went badly with him, he was a sinner.
+13:4 Or do you think that the eighteen, on whom the tower in Siloha fell and struck them dead, have been guilty before all humans who live at Jerusalem?
+13:5 I say, no. But if you do not better yourselves, you will all also perish thus.
+13:6 But he told them this parable. Someone had a fig-tree, which was planted in his vineyard, and he came and sought fruit on it, and did not find it.
+13:7 Then he said to the vineyard-keeper, See, I have now for three years, every year, come, and have sought fruit on this fig-tree, and I do not find it. Cut it down. Why does it hinder the land?
+13:8 But he answered and said to him, Lord, let it yet this year, until I dig around it, and dung it,
+13:9 whether it would bring fruit. If not, then cut it down after that.
+13:10 And he taught in a school on the Sabbath.
+13:11 And see, a woman was there who had a spirit of sickness eighteen years, and she was bent, and could not well look up.
+13:12 But when Jhesus saw her, he called her to himself, and said to her, Woman, be free from your sickness.
+13:13 And he laid the hands on her. And at once she straightened herself up, and praised God.
+13:14 Then the chief of the school answered, and was displeased that Jhesus healed on the Sabbath, and said to the people, There are six days on which one should work. On those come, and let yourselves be healed, and not on the Sabbath day.
+13:15 Then the Lord answered him and said, You hypocrite, does not each one among you loose his ox or ass from the crib on the Sabbath, and lead it to the drink?
+13:16 But should not this one be loosed on the Sabbath, who is indeed Abraham's daughter, from this bond, whom Satanas had bound, now a good eighteen years?
+13:17 And when he said this, all who had been against him had to be ashamed. And all the people rejoiced over all the glorious deeds that happened by him.
+13:18 But he said, To whom is the kingdom of God like, and to whom shall I compare it?
+13:19 It is like a mustard-seed, which a human took, and threw it into his garden. And it grew, and became a great tree, and the birds of heaven lived under its branches.
+XREF: Mat. 13; Mar. 4.
+13:20 And again he said, To whom shall I compare the kingdom of God?
+13:21 It is like a leaven, which a woman took, and hid it under three measures of meal, until it became wholly sour.
+13:22 And he went through cities and market-towns, and taught, and took his way toward Jerusalem.
+XREF: Gen. 18.
+13:23 But one said to him, Lord, do you think that few be saved? But he said to them,
+13:24 Strive after it, that you go in through the narrow gates. For many will (this I say to you) strive after it, how they may come in, and will not be able to do it.
+NOTE: Those are the ones who without faith toil with works to come to heaven.
+13:25 From then on, when the householder has stood up, and has shut the door, then you will begin to stand outside, and knock at the door, and say, Lord, Lord, open to us. And he will answer, and say to you, I do not know you, where you are from.
+XREF: Mat. 7.
+13:26 Then you will begin to say, We have eaten and drunk before you, and on the streets you have taught us.
+13:27 And he will say, I say to you, I do not know you, where you are from. Withdraw, all of you, from me, you evildoers.
+13:28 There will be howling and teeth-clattering, when you will see Abraham and Jsaac and Jacob, and all the prophets in the kingdom of God, but you thrust out.
+13:29 And there will come from the morning and from the evening, from midnight, and from midday, those who will sit at table in the kingdom of God.
+13:30 And see, there are last ones who will be the first, and there are first ones who will be the last.
+XREF: Matt. 7; Psal. 6; Mat. 8.
+13:31 On that same day some Pharisees came, and said to him, Lift yourself out, and go from here. For Herodes wants to kill you.
+13:32 And he said to them, Go, and tell that fox, See, I drive devils out, and make healthy today and tomorrow, and on the third day I will take an end.
+13:33 Yet I must walk today and tomorrow, and on the day after. For it does not do, that a prophet perish outside Jerusalem.
+NOTE: I do not flee for Herodes's sake, but I must otherwise walk, to carry out my office.
+13:34 Jerusalem, Jerusalem, you who kill prophets, and stone those who are sent to you, how often have I wanted to gather your children, as a hen her nest under her wings, and you have not wanted it?
+13:35 See, your house shall be left waste to you. For I say to you, you will not see me until it comes that you will say, Praised is he who comes in the name of the LORD.
+XREF: Mat. 23.

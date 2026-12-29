@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 75
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+75:1 Ein Psalm vnd Lied Assaph / Das er nicht vmbkeme / vor zu singen.
+75:2 WJR dancken dir Gott / wir dancken dir / Vnd verkündigen deine Wunder / das dein Name so nahe ist.
+NOTE: Der vns bald vnd getrost hilfft vnd erhelt.
+75:3 Denn zu seiner zeit / So werde ich recht richten.
+75:4 Das Land zittert / vnd alle die drinnen wonen / Aber ich halte seine Seulen feste / Sela.
+NOTE: Die fromen erschrecken fur Gott / Aber er streckt sie doch. Die Gottlosen bleiben stoltz / vnd gehen also vnter.
+75:5 JCh sprach zu den Rhumrettigen / Rhümet nicht so / Vnd zu den Gottlosen / Pochet nicht auff gewalt.
+75:6 Pochet nicht so hoch auff ewer gewalt / Redet nicht halsstarrig.
+NOTE: Ebreus / Auff die Hörner / Welche bedeuten gewalt.
+75:7 Es habe kein not / weder von auffgang / noch von nidergang / Noch von dem gebirge in der Wüsten.
+75:8 DEnn Gott ist Richter / Der diesen nidriget / vnd jenen erhöhet.
+75:9 DEnn der HERR hat einen Becher in der Hand / vnd mit starcken Wein vol eingeschenckt / vnd schenckt aus dem selben / Aber die Gottlosen müssen alle trincken / vnd die Hefen aussauffen.
+NOTE: Das ist / Er teilet eim jglichen sein Mas zu das er leide. Aber die grundsuppe bleibet den Got losen.
+75:10 JCh aber wil verkündigen ewiglich / Vnd lobsingen dem Gott Jacob.
+75:11 Vnd wil alle gewalt der Gottlosen zubrechen / Das die gewalt des Gerechten erhöhet werde.

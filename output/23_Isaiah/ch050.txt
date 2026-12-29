@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 50
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+50:1 Thus says the LORD: Where is the bill of divorce of your mother, with which I have let her go? Or where is my usurer to whom I have sold you? Behold, you are sold for the sake of your sins, and your mother is let go for the sake of your transgressing.
+50:2 Why did I come, and there was no one there? I called, and no one answered? Has my hand now become so short that it cannot redeem? Or is there no strength with me to rescue? Behold, with my rebuke I make the sea dry, and make the water streams like a wilderness, so that their fish stink for lack of water and die of thirst.
+50:3 I clothe the heaven with gloom, and make its covering like a sack.
+XREF: Jesa. 59; Exod. 14; Exod. 19.
+50:4 The Lord LORD has given me a learned tongue, so that I may know how to speak with the weary at the right time. He wakes me every morning; he wakes my ear, that I may hear like a disciple.
+NOTE: Which does not invent of itself, but teaches what it has been taught by God. It is not the mistress, but the pupil.
+50:5 The Lord LORD has opened my ear, and I am not disobedient, and do not go back.
+50:6 I held out my back to those who struck me, and my cheeks to those who plucked me; I did not hide my face from disgrace and spittle.
+50:7 For the Lord LORD helps me; therefore I will not be put to shame. Therefore I have set my face like a flint, for I know that I will not be put to shame.
+50:8 He is near who declares me in the right; who will contend with me? Let us step up together. Who is it that has a case against me? Let him come here to me.
+50:9 Behold, the Lord LORD helps me; who is he that will condemn me? Behold, they will all together grow old like a garment; moths will eat them.
+XREF: Mat. 26; Psal. 102.
+50:10 Whoever is among you who fears the LORD, who obeys the voice of his servant, who walks in darkness and has no light shining on him, let him hope in the name of the LORD and rely on his God.
+50:11 Behold, all you who kindle a fire, armed with flames, walk on in the light of your fire and in the flames that you have kindled. This befalls you from my hand: in pain you must lie.
+NOTE: Ruined in the calamity that you prepare for me.

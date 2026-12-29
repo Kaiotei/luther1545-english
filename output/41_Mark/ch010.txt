@@ -1,0 +1,70 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 10
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 And he got himself up, and came from there to the places of the Jewish land, on the far side of the Jordan. And the people went again in a heap to him. And as his custom was, he taught them again.
+10:2 And the Pharisees stepped to him, and asked him whether a man may separate himself from his wife, and tried him with that.
+10:3 But he answered and said, What has Moses commanded you?
+10:4 They said, Moses has allowed one to write a divorce-letter, and to separate oneself.
+10:5 Jhesus answered and said to them, Because of the hardness of your hearts he has written you such a commandment.
+10:6 But from the beginning of the creature, God created them a male and a female.
+10:7 Therefore the human will leave his father and mother, and hang on his wife,
+10:8 and the two will be one flesh. So they are now not two, but one flesh.
+10:9 What God has then joined together, the human shall not separate.
+XREF: Mat. 19; Deut. 24; Gen. 1; Gen. 2; Ephe. 5.
+10:10 And at home his disciples asked him again about that same thing.
+10:11 And he said to them, Whoever separates himself from his wife, and marries another, breaks the marriage against her.
+10:12 And if a woman separates herself from her husband, and marries another, she breaks her marriage.
+10:13 And they brought little children to him, that he might touch them. But the disciples threatened those who carried them.
+10:14 But when Jhesus saw it, he became unwilling, and said to them, Let the little children come to me, and do not forbid them. For of such is the kingdom of God.
+10:15 Truly I say to you, whoever does not receive the kingdom of God as a little child will not come in.
+10:16 And he embraced them, and laid his hands on them, and blessed them.
+XREF: Mat. 19; Luc. 18.
+10:17 And when he had gone out onto the way, one ran on ahead, knelt before him, and asked him, Good master, what shall I do, that I inherit eternal life?
+10:18 But Jhesus said to him, Why do you call me good? No one is good except the only God.
+10:19 You know the commandments well. You shall not break marriage. You shall not kill. You shall not steal. You shall not speak false witness. You shall deceive no one. Honor your father and mother.
+10:20 But he answered and said to him, Master, all that I have kept from my youth on.
+10:21 And Jhesus looked at him, and loved him, and said to him, One thing you lack. Go, sell everything that you have, and give it to the poor, and you will have a treasure in heaven. And come, follow after me, and take the cross upon you.
+NOTE: That is, you lack it altogether. For you will be pious, and yet not leave your goods for my sake, nor suffer with me. Therefore Mammon is certainly your God, and you love him more than me.
+10:22 But he became downcast over the speech, and went away sad, for he had many goods.
+XREF: Mat. 19; Luc. 18; Exo. 20; Deut. 5.
+10:23 And Jhesus looked around, and said to his disciples, How hardly will the rich come into the kingdom of God.
+10:24 But the disciples were dismayed at his speech. But Jhesus answered again and said to them, Dear children, how hard it is that those who set their trust on riches come into the kingdom of God.
+10:25 It is easier that a camel go through a needle's eye, than that a rich man come into the kingdom of God.
+10:26 But they were dismayed still much more, and said among themselves, Who then can be saved?
+10:27 But Jhesus looked at them, and said, With humans it is impossible, but not with God. For all things are possible with God.
+XREF: Mat. 19; Luc. 18.
+10:28 Then Petrus said to him, See, we have left everything, and have followed after you.
+10:29 Jhesus answered and said, Truly I say to you, there is no one who leaves house, or brothers, or sister, or father, or mother, or wife, or children, or fields, for my sake, and for the Gospel's sake,
+10:30 who will not receive a hundredfold, now in this time, houses and brothers, and sisters and mothers, and children, and fields, with persecutions, and in the world to come, eternal life.
+NOTE: Whoever believes must suffer persecution, and set everything on it. Yet he has enough. Wherever he comes, he finds father, mother, brothers, goods, more than he could ever leave.
+10:31 But many will be the last who are the first, and the first who are the last.
+10:32 But they were on the way, and went up to Jerusalem. And Jhesus went before them, and they were dismayed, followed after him, and feared. And Jhesus again took the twelve to himself, and told them what would happen to him.
+10:33 See, we go up to Jerusalem, and the son of man will be handed over to the high priests and Scripture-learned, and they will condemn him to death, and hand him over to the heathen.
+10:34 They will mock him, and scourge him, and spit on him, and kill him, and on the third day he will rise.
+XREF: Mat. 20; Mat. 20; Luc. 18.
+10:35 Then Jacobus and Johannes, the sons of Zebedeus, went to him, and said, Master, we want you to do for us what we will ask you.
+10:36 He said to them, What do you want me to do for you?
+10:37 They said to him, Give us that we sit, one at your right and one at your left, in your glory.
+10:38 But Jhesus said to them, You do not know what you ask. Can you drink the cup that I drink, and let yourselves be baptized with the baptism with which I am baptized?
+10:39 They said to him, Yes, we can well. But Jhesus said to them, You will indeed drink the cup that I drink, and be baptized with the baptism with which I am baptized.
+10:40 But to sit at my right and at my left does not stand with me to give you, but to those for whom it is prepared.
+XREF: Mat. 20.
+10:41 And when the ten heard that, they became unwilling over Jacobus and Johannes.
+10:42 But Jhesus called them, and said to them, You know that the worldly princes rule, and the mighty among them have power.
+10:43 But it shall not be so among you. Rather, whoever will become great among you shall be your servant.
+10:44 And whoever among you will become the foremost shall be the servant of you all.
+10:45 For the son of man also has not come that he let himself be served, but that he serve, and give his life as a payment for many.
+XREF: Mat. 20; Luc. 22.
+10:46 And they came to Jericho. And when he went out of Jericho, he and his disciples, and a great people, a blind man, Bartimeus, the son of Timeus, sat by the way and begged.
+10:47 And when he heard that it was Jhesus of Nazareth, he began to cry, and say, Jhesu, you son of Dauid, have mercy on me.
+10:48 And many threatened him, that he should be silent. But he cried much more, You son of Dauid, have mercy on me.
+10:49 And Jhesus stood still, and had him called. And they called the blind man, and said to him, Be comforted, stand up, he calls you.
+10:50 And he threw his garment from himself, stood up, and came to Jhesu.
+10:51 And Jhesus answered and said to him, What do you want me to do for you? The blind man said to him, Rabboni, that I become seeing.
+10:52 But Jhesus said to him, Go. Your faith has helped you. And at once he became seeing, and followed after him on the way.
+XREF: Mat. 20; Luc. 18.

@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 8
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 So now there is nothing damnable in those who are in Christo Jhesu, who do not walk according to the flesh, but according to the Spirit.
+NOTE: Although sin still rages in the flesh, yet it does not condemn, because the Spirit is righteous and fights against it. Where that same Spirit is not, there the Law is weakened through the flesh and transgressed, so that it is impossible that the Law should help the human, except only to sin and death. Therefore God sent his Son, and loaded our sins upon him, and so helped us fulfill the Law, through his Spirit.
+8:2 For the law of the Spirit, who makes alive in Christo Jhesu, has made me free from the Law of sins and of death.
+8:3 For what was impossible for the Law (since it was weakened through the flesh), that God did, and sent his Son in the form of the sinful flesh, and condemned sin in the flesh through sin,
+8:4 So that the righteousness demanded by the Law might be fulfilled in us, who now do not walk according to the flesh, but according to the Spirit.
+8:5 For those who are fleshly are fleshly minded, but those who are spiritual are spiritually minded.
+8:6 But to be fleshly minded is death, and to be spiritually minded is life and peace.
+NOTE: To be fleshly minded is that one asks nothing after God, or does not heed him, and understands nothing of it.
+8:7 For to be fleshly minded is an enmity against God, since it is not subject to the law of God, for it is also not able to.
+8:8 But those who are fleshly cannot please God.
+8:9 But you are not fleshly, but spiritual, if indeed God's Spirit dwells in you. But whoever does not have Christus's Spirit, he is not his.
+8:10 But if Christus is in you, then the body is indeed dead for the sake of sin, but the Spirit is the life for the sake of righteousness.
+8:11 Now if the Spirit of him who has raised Jhesum from the dead dwells in you, then that same one who has raised Christum from the dead will also make your mortal bodies alive, for the sake of this, that his Spirit dwells in you.
+8:12 So now, dear brothers, we are debtors, not to the flesh, that we should live according to the flesh.
+8:13 For if you live according to the flesh, then you will have to die. But if through the Spirit you put to death the dealings of the flesh, then you will live.
+8:14 For those whom the Spirit of God drives, they are God's children.
+8:15 For you have not received a servile spirit, that you must fear once again, but you have received a childlike spirit, through whom we call, Abba, dear Father.
+8:16 That same Spirit gives witness to our spirit that we are God's children.
+8:17 But if we are children, then we are also heirs, namely, God's heirs, and co-heirs of Christi, if indeed we suffer with him, so that we may also be lifted up with him into the glory.
+8:18 For I hold it for this, that the suffering of this time is not worth the glory that shall be revealed in us.
+8:19 For the anxious waiting of the creature waits for the revelation of the children of God.
+8:20 Since the creature is subjected to vanity, without its will, but for the sake of him who has subjected it, upon the hope.
+8:21 For the creature also will become free from the service of the corruptible being, into the glorious freedom of the children of God.
+8:22 For we know that every creature yearns with us, and is anxious still continually.
+NOTE: Like a woman in the pains of childbirth.
+8:23 But not alone they, but also we ourselves, who have the firstling of the Spirit, also yearn within ourselves after the childship, and wait for our body's redemption.
+8:24 For we are indeed saved, yet in the hope. But the hope that one sees is not hope. For how can one hope for that which one sees?
+8:25 But if we hope for that which we do not see, then we wait for it through patience.
+8:26 In the same way the Spirit also helps up our weakness. For we do not know what we should pray, as is fitting, but the Spirit himself represents us at the best, with unspeakable sighing.
+8:27 But he who searches the hearts knows what the Spirit's mind is. For he represents the saints according to what pleases God.
+8:28 But we know that to those who love God all things serve for the best, who are called according to the purpose.
+8:29 For those whom he has foreseen, he has also ordained, that they should be like the image of his Son, so that that same one might be the firstborn among many brothers.
+8:30 But those whom he has ordained, he has also called. But those whom he has called, he has also made righteous. But those whom he has made righteous, he has also made glorious.
+8:31 What then shall we say further? If God is for us, who can be against us?
+8:32 Who also has not spared his own Son, but has given him over for us all, how should he not give us all things with him?
+8:33 Who will accuse the elect of God? God is here, who makes righteous.
+8:34 Who will condemn? Christus is here, who has died, yes, much more, who is also raised, who is at the right hand of God, and represents us.
+8:35 Who will separate us from the love of God? Tribulation or anguish? or persecution? or hunger? or nakedness? or peril? or sword?
+8:36 As it is written, For your sake we are put to death the whole day; we are regarded as slaughter-sheep.
+8:37 But in all that we overcome far, for the sake of him who has loved us.
+8:38 For I am certain that neither death nor life, neither angels nor principality, nor power, neither things present nor things to come,
+8:39 neither high nor deep nor any other creature can separate us from the love of God that is in Christo Jhesu our Lord.
+XREF: Psal. 44.

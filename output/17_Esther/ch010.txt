@@ -1,0 +1,11 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 10
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 And King Ahasueros laid tribute on the land and on the islands in the sea.
+10:2 But all the works of his power and might, and the great glory of Mardachai that the king gave him, see, that is written in the Chronicle of the kings in Meden and Persians.
+10:3 For Mardachai the Jew was the second after King Ahasueros, and great among the Jews, and well-liked among the multitude of his brothers, who sought good for his people and spoke the best for all his seed. - End of the Book of Esther.

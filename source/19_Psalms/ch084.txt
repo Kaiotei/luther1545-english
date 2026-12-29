@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 84
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+84:1 Ein Psalm der kinder Korah / Auff der Githith / vor zu singen.
+84:2 WJe lieblich sind deine Wonunge / HERR Zebaoth.
+84:3 Meine Seele verlanget vnd sehnet sich nach den Vorhöfen des HERRN / Mein leib vnd seele frewen sich in dem lebendigen Gott.
+84:4 DEnn der Vogel hat ein haus funden / Vnd die Schwalbe jr nest / da sie Jungen hecken / nemlich / Deine altar HERR Zebaoth / mein König vnd mein Gott.
+84:5 WOl denen die in deinem Hause wonen / Die loben dich jmerdar / Sela.
+84:6 Wol den Menschen / die dich fur jre Stercke halten / Vnd von hertzen dir nach wandeln.
+84:7 Die durch das Jamertal gehen / vnd machen daselbs Brunnen / Vnd die Lerer werden mit viel Segen geschmückt.
+NOTE: Ziehen hin vnd wider / vnd leren die Leute.
+84:8 Sie erhalten einen Sieg nach dem andern / Das man sehen mus / der rechte Gott sey zu Zion.
+84:9 HERR Gott Zebaoth höre mein Gebet / Vernims Gott Jacob / Sela.
+84:10 Gott vnser Schild schawe doch / Sihe an das Reich deines Gesalbeten.
+84:11 Denn ein tag in deinen Vorhöfen ist besser denn sonst tausent / Jch wil lieber der Thür hüten in meines Gottes hause / denn lange wonen in der Gottlosen Hütten.
+84:12 DEnn Gott der HERR ist Sonn vnd Schild / der HERR gibt Gnade vnd Ehre / Er wird kein guts mangeln lassen den Fromen.
+NOTE: Er leret vnd schützet / Tröstet vnd hilfft.
+NOTE: Fur den hass vnd schmach der Welt.
+84:13 HERR Zebaoth / Wol dem Menschen / der sich auff dich verlesst.

@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Zechariah (Sacharja) 1
+# German short name: Sach
+# Folder: 38_Zechariah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 JM achten monden des andern jars des königs Darij / Geschach dis wort des HERRN zu Sacharja / dem son Berechja / des sons Jddo / dem Propheten / vnd sprach /
+1:2 Der HERR ist zornig gewest vber ewer Veter.
+1:3 VND sprich zu jnen / so spricht der HERR Zebaoth / Keret euch zu mir / spricht der HERR Zebaoth / So wil ich mich zu euch keren / spricht der HERR Zebaoth.
+1:4 Seid nicht / wie ewre Veter / welchen die vorigen Propheten predigten / vnd sprachen / so spricht der HERR Zebaoth / Keret euch von ewren bösen wegen / vnd von ewrem bösen thun / Aber sie gehorchten nicht / vnd achten nicht auff mich / spricht der HERR.
+1:5 Wo sind nu ewre Veter vnd die Propheten? Leben sie auch noch?
+1:6 Jsts nicht also / Das meine wort vnd meine Rechte / die ich durch meine Knechte / die Propheten / gebot / haben ewre Veter troffen? Das sie sich haben müssen keren vnd sagen / Gleich / wie der HERR Zebaoth furhatte / vns zu thun / darnach wir giengen vnd theten / Also hat er vns auch gethan.
+1:7 JM vier vnd zwenzigsten tage des eilfften mondes / welcher ist der mond Sebat / im andern jar (des Königs) Darij / Geschach dis wort des HERRN zu Sacharja / dem son Berechja / des sons Jddo / dem Propheten / vnd sprach /
+1:8 Jch sahe bey der nacht / vnd sihe / Ein Man sass auff eim roten Pferde / vnd er hielt vnter den Myrten in der Awe / vnd hinder jm waren / rote / braune vnd weisse Pferde.
+1:9 Vnd ich sprach / Mein Herr / wer sind diese? Vnd der Engel / der mit mir redet / sprach zu mir / Jch wil dir zeigen / wer diese sind.
+1:10 Vnd der Man / der vnter den Myrten hielt / antwortet / vnd sprach / Diese sind / die der HERR ausgesand hat / das Land durch zuziehen.
+1:11 Sie aber antworten dem Engel des HERRN / der vnter den Myrten hielt / vnd sprachen / Wir sind durchs Land gezogen / Vnd sihe / alle Lender sitzen stille.
+1:12 DA antwortet der Engel des HERRN / vnd sprach / HERR Zebaoth / Wie lang wiltu denn dich nicht erbarmen vber Jerusalem / vnd vber die stedte Juda / Vber welche du zornig bist gewest / diese siebenzig jar?
+1:13 Vnd der HERR antwortet dem Engel / der mit mir redet / freundliche wort vnd tröstliche wort.
+1:14 Vnd der Engel / der mit mir redet / sprach zu mir / Predige vnd sprich / so spricht der HERR Zebaoth / Jch habe seer geeiuert vber Jerusalem vnd Zion.
+1:15 Aber ich bin seer zornig / vber die stoltzen Heiden / Denn ich war nur ein wenig zornig / Sie aber helffen zum verderben.
+1:16 DARumb so spricht der HERR / Jch wil mich wider zu Jerusalem keren mit Barmhertzigkeit / vnd mein Haus sol drinnen gebawet werden / spricht der HERR Zebaoth / Da zu sol die zimerschnur in Jerusalem gezogen werden.
+1:17 Vnd predige weiter / vnd sprich / so spricht der HERR Zebaoth / Es sol meinen Stedten wider wolgehen / vnd der HERR wird Zion wider trösten / vnd wird Jerusalem wider erwelen.

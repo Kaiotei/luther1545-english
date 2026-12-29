@@ -1,0 +1,78 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 1
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 VND der HERR redet mit Mose in der wüsten Sinai / in der Hütten des Stiffts am ersten tage des andern monden / im andern jar / da sie aus Egyptenland gegangen waren / vnd sprach.
+1:2 Nemet die Summa der gantzen Gemeine der kinder Jsrael / nach jren Geschlechten / vnd jrer Veter heuser vnd namen / Alles was menlich ist von heubt zu heubt /
+NOTE: Summa der kinder Jsrael.
+1:3 von zwenzig jaren an vnd drüber / was ins Heer zu ziehen taug in Jsrael / Vnd solt sie zelen nach jren Heeren / du vnd Aaron /
+1:4 vnd solt zu euch nemen ja vom Geschlecht einen Heubtman vber seins Vaters haus.
+1:5 DJS sind aber die namen der Heubtleute / die neben euch stehen sollen. Von Ruben sey Elizur der son Zedeur.
+NOTE: Namen der xij. Fürsten Jsrael.
+1:6 Von Simeon sey Selumiel der son ZuriSadai.
+1:7 Von Juda sey Nahesson der son Amminadab.
+1:8 Von Jsaschar sey Nethaneel der son Zuar.
+1:9 Von Sebulon sey Eliab der son Helon.
+1:10 Von den kindern Joseph von Ehpraim sey Elisama der son Amihud. Von Manasse sey Gamliel der son PedaZur.
+1:11 Von BenJamin sey Abidan der son Gideoni.
+1:12 Von Dan sey Ahieser der son AmmiSadai.
+1:13 Von Asser sey Pagiel der son Ochran.
+1:14 Von Gad sey Eliasaph der son Deguel.
+1:15 Von Naphthali sey Ahira der son Enan.
+1:16 DAS sind die Fürnemesten der Gemeine / die Heubtleute vnter den Stemmen jrer Veter / die da Heubter vnd Fürsten in Jsrael waren.
+1:17 Vnd Mose vnd Aaron namen sie zu sich / wie sie da mit namen genennet sind.
+1:18 Vnd sameleten auch die gantzen Gemeine / am ersten tage des andern monden / vnd rechneten sie nach jrer Geburt / nach jren Geschlechten / vnd Veter heuser vnd namen / von zwenzig jaren an vnd drüber / vnd heubt zu heubt /
+1:19 Wie der HERR Mose geboten hatte / vnd zeleten sie in der wüsten Sinai.
+1:20 DER kinder Ruben des ersten sons Jsrael / nach jrer Geburt / Geschlechte / jrer Veter heuser vnd namen / vnd heubt zu heubt / alles was menlich war / von zwenzig jaren vnd drüber / vnd ins Heer zu ziehen tuchte /
+NOTE: Stam Ruben.
+1:21 wurden gezelet zum stam Ruben / sechs vnd vierzig tausent vnd fünff hundert.
+1:22 DER kinder Simeon nach jrer Geburt / Geschlechte / jrer Veter heuser zal vnd namen / von heubt zu heubt / alles was menlich war / von zwenzig jaren vnd drüber / vnd ins Heer zu ziehen tuchte /
+NOTE: Simeon.
+1:23 wurden gezelet zum stam Simeon neun vnd funffzig tausent vnd drey hundert.
+1:24 DER kinder Gad nach ihrer Geburt / Geschlechte / jrer Veter heuser vnd namen / von zwenzig jaren vnd drüber / was ins Heer zu ziehen tuchte /
+NOTE: Gad.
+1:25 wurden gezelet zum stam Gad / fünff vnd vierzig tausent / sechs hundert vnd funffzig.
+1:26 DER kinder Juda nach jrer Geburt / Geschlechte / jrer Veter heuser vnd namen / von zwenzig jaren vnd drüber / was ins Heer zu ziehen tuchte /
+NOTE: Juda.
+1:27 worden gezelet zum stam Juda / vier vnd siebenzig tausent vnd sechs hundert.
+1:28 DER kinder Jsaschar nach jrer Geburt / Geschlechte / jrer Veter heuser vnd namen / von zwenzig jaren vnd drüber / was ins Heer zu ziehen tuchte /
+NOTE: Jsaschar.
+1:29 wurden gezelet zum stam Jsaschar / vier vnd funffzig tausent vnd vier hundert.
+1:30 DER kinder Sebulon nach jrer Geburt / Geschlechte / jrer Veter heuser vnd namen / von zwenzig jaren vnd drüber / was ins Heer zu ziehen tuchte /
+NOTE: Sebulon.
+1:31 wurden gezelet zum stam Sebulon / sieben vnd funffzig tausent vnd vier hundert.
+1:32 DER kinder Joseph von Ephraim nach jrer Geburt / Geschlechte / jrer Veter heuser vnd namen / von zwenzig jaren vnd drüber / was ins Heer zu ziehen tuchte /
+NOTE: Ephraim.
+1:33 wurden gezelet zum stam Ephraim / vierzig tausent vnd fünffhundert.
+1:34 DER kinder Manasse nach jrer Geburt / Geschlechte / jrer Veter heuser vnd namen / von zwenzig jaren vnd drüber / was ins Heer zu ziehen tuchte /
+NOTE: Manasse.
+1:35 wurden zum stam Manasse gezelet / zwey vnd dreissig tausent vnd zwey hundert.
+1:36 DER kinder BenJamin nach jrer Geburt / Geschlechte / jrer Veter heuser vnd namen / von zwenzig jaren vnd drüber / was ins Heer zu ziehen tuchte /
+NOTE: BenJamin.
+1:37 wurden zum stam BenJamin gezelet / fünff vnd dreissig tausent vnd vier hundert.
+1:38 DER kinder Dan nach jrer Geburt / Geschlechte / jrer Veter heuser vnd namen / von zwenzig jaren vnd drüber / was ins Heer zu ziehen tuchte /
+NOTE: Dan.
+1:39 wurden gezelet zum stam Dan / zwey vnd sechzig tausent vnd sieben hundert.
+1:40 DER kinder Asser nach jrer Geburt / Geschlechte / jrer Veter heuser vnd namen / von zwenzig jaren vnd drüber / was ins Heer zu ziehen tuchte /
+NOTE: Asser.
+1:41 wurden zum stam Asser gezelet / ein vnd vierzig tausent vnd fünff hundert.
+1:42 DER kinder Naphthali nach jrer Geburt / Geschlechte / jrer Veter heuser vnd namen / von zwenzig jaren vnd drüber / was ins Heer zu ziehen tuchte /
+NOTE: Naphthali.
+1:43 wurden zum stam Naphthali gezelet / drey vnd funffzig tausent vnd vier hundert.
+1:44 DJS sind / die Mose vnd Aaron zeleten sampt den zwelff Fürsten Jsrael / der ja einer vber ein Haus jrer Veter war.
+1:45 Vnd die summa der kinder Jsrael nach jrer Veter heuser / von zwenzig jaren vnd drüber / was ins Heer zu ziehen tuchte in Jsrael /
+1:46 der war sechs mal hundert tausent vnd drey tausent / funff hundert vnd funffzig.
+1:47 Aber die Leuiten nach jrer Veter stam wurden nicht mit vnter gezelet.
+XREF: Exod. 12.
+1:48 VND der HERR redet mit Mose / vnd sprach.
+1:49 Den stam Leui soltu nicht zelen / noch jre summa nemen vnter den kindern Jsrael.
+NOTE: Stam Leui.
+1:50 Sondern du solt sie ordenen zur Wonung bey dem Zeugnis / vnd zu allem Gerete vnd allem was dazu gehöret / Vnd sie sollen die Wonung tragen vnd alles Gerete / vnd sollen sein pflegen / vnd vmb die Wonung her sich lagern.
+1:51 Vnd wenn man reisen sol / So sollen die Leuiten die Wonung abnemen / Wenn aber das Heer zu lagern ist / sollen sie die Wonung auffschlahen / Vnd wo ein Frembder sich da zu machet / der sol sterben.
+1:52 Die kinder Jsrael sollen sich lagern ein jglicher in sein Lager vnd bey das Panir seiner Schar.
+1:53 Aber die Leuiten sollen sich vmb die Wonung des Zeugnis her lagern / Auff das nicht ein zorn vber die Gemeine der kinder Jsrael kome / Darumb sollen die Leuiten der Hut warten an der Wonung des Zeugnis.
+1:54 Vnd die kinder Jsrael theten alles / wie der HERR Mose geboten hatte.

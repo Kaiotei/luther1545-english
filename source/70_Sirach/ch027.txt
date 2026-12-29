@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 27
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 Denn vmb Gutes willen thun viel vnrecht / Vnd die reich werden wöllen / wenden die Augen ab.
+NOTE: Das ist / sie achten des Gewissens nicht.
+27:2 Wie ein Nagel in der mauren zwisschen zween steinen stickt /
+27:3 Also stickt auch Sünde zwisschen Kauffer vnd Verkauffer.
+27:4 Helt er sich nicht mit vleis in der furcht des HERRN / So wird sein Haus bald zerstöret werden.
+27:5 WEnn man siebet / so bleibet das vnflettige drinnen / Also / was der Mensch furnimpt / So klebet jmer etwas vnreins dran.
+27:6 Gleich wie der Ofen bewert die newen Töpffe / Also bewert die trübsal des Menschen sinn.
+27:7 AN den Früchten mercket man / wie des Baums gewartet ist / Also mercket man an der Rede / wie das Hertz geschickt ist.
+27:8 DV solt niemand loben / du habest jn denn gehöret / Denn an der Rede kennet man den Man.
+27:9 FOlgestu der Gerechtigkeit nach / So wirstu sie kriegen / vnd anziehen wie einen schönen Rock.
+27:10 DJe Vogel gesellen sich zu jres gleichen / Also helt sich die warheit zu denen / die jr gehorchen.
+27:11 WJe der Lew auff den Raub lauret / Also ergreiffet zu letzt die Sünde den Vbeltheter.
+27:12 EJn Gottfürchtiger redet allezeit das heilsam ist / Ein Narr aber ist wandelbar / wie der Mond.
+27:13 WEnn du vnter den Vnweisen bist / so mercke was die zeit leiden wil / Aber vnter den Weisen magstu fortfaren.
+27:14 DEr Narren rede / ist vber die mas verdrieslich / Vnd jr lachen ist eitel sünde / vnd kutzeln sich doch damit.
+NOTE: Thut jnen wol / das sie andere betrüben vnd schaden thun.
+27:15 WO man viel schweren höret / da gehen einem die Har zu berge / Vnd jr haddern macht / das man die Ohren zuhalten mus.
+27:16 WEnn die Hoffertigen mit einander haddern / so folget Blut vergiessen darnach / Vnd ist verdrieslich zu hören / wenn sie sich so zuschelten.
+27:17 WEr heimligkeit offenbart / Der verleurt den glauben / Vnd wird nimer mehr einen trewen Freund kriegen.
+27:18 HAlt deinen Freund werd / vnd halt jm glauben /
+27:19 Wo du aber seine heimligkeit offenbarest / So wirstu jn nicht wider kriegen.
+27:20 WEr seinen Freund verleurt / Dem geschicht wol so vbel / als dem sein Feind entgehet.
+27:21 Gleich als wenn du einen Vogel aus der hand lessest / Also ists / wenn du deinen Freund verlessest.
+27:22 Du fehest jn nicht wider / du darffest jm nicht nachlauffen / Er ist zu fern weg / er ist entsprungen / wie ein Rehe aus dem Netze.
+27:23 Wunden kan man verbinden / Scheltwort kan man sünen /
+27:24 Aber wer heimligkeit offenbart / mit dem ists aus.
+27:25 WEr mit den Augen wincket / der hat böses im sinn / vnd lesset sich nicht dauon wenden.
+27:26 Fur dir kan er süsse reden / vnd lobet seer was du redest / Aber hinderwerts / redet er anders / vnd verkeret dir deine wort.
+27:27 Jch bin keinem ding so feind / als dem / Vnd der HERR ist jm auch feind.
+27:28 WEr den Stein in die höhe wirfft / dem fellet er auff den kopff / Wer heimlich sticht / Der verwundet sich selbs.
+27:29 Wer eine Grube grebt der fellt selbs drein. Wer einem andern stellet / der fehet sich selbs.
+27:30 Wer dem andern schaden thun wil / dem kompts selbs vber seinen Hals / das er nicht weis wo her.
+27:31 DJe Hoffertigen hönen vnd spotten / Aber die Rache lauret auff sie / wie ein Lewe.
+27:32 DJe sich frewen / wens den Fromen vbel gehet / werden im Strick gefangen / Das hertzleid wird sie verzeren / ehe sie sterben.
+27:33 ZOrn vnd wüten sind grewel / Vnd der Gottlose treibt sie.

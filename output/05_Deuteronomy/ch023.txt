@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 23
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 No one shall take his father's wife, and not uncover his father's covering.
+NOTE: Who shall come into the congregation of the LORD, who not.
+XREF: Exo. 22.; Leui. 18.; Deut. 27.
+23:2 No crushed one nor castrated one shall come into the congregation of the LORD.
+23:3 Also no whore-child shall come into the congregation of the LORD, even after the tenth generation, but shall simply not come into the congregation of the LORD.
+23:4 The Ammonites and Moabites shall not come into the congregation of the LORD, even after the tenth generation, but they shall never more come in; because
+23:5 they did not come to meet you with bread and water on the way when you moved out of Egypten, and besides they hired against you Bileam the son of Beor, from Pethor out of Mesopotamia, that he should curse you.
+23:6 But the LORD your God would not hear Bileam, and turned the curse into the blessing for you, because the LORD your God loved you.
+23:7 You shall wish them neither fortune nor good your life long, forever.
+XREF: Num. 22.; Josu. 24.
+23:8 The Edomites you shall not hold as an abomination; he is your brother. The Egyptians you shall also not hold as an abomination, for you have been a stranger in his land.
+23:9 The children whom they beget in the third generation shall come into the congregation of the LORD.
+XREF: Gen. 25.
+23:10 When you go out of the camp against your enemies, then guard yourself from all evil.
+NOTE: That you yourself be not punishable, and so lose the victory as punishment and be struck, as happened in the time of Eli and Saul.
+23:11 When there is anyone among you who is not clean, so that something has happened to him by night, he shall go out outside the camp, and not come back in,
+23:12 until before evening he bathes himself with water; and when the sun has gone down, he shall go back into the camp.
+23:13 And you shall have a place outside the camp to which you go out for your need.
+23:14 And you shall have a little shovel, and when you will sit down outside, you shall dig with it, and when you have sat, you shall cover up what has gone from you.
+23:15 For the LORD your God walks in the midst of your camp, that he rescue you and give your enemies before you. Therefore your camp shall be holy, so that no shame be seen among you and he turn away from you.
+23:16 You shall not deliver up to his master the servant who has escaped from him to you.
+23:17 He shall remain with you in the place that he chooses within one of your gates, for his good; and you shall not flay him.
+23:18 There shall be no whore among the daughters of Jsrael, and no whoremonger among the sons of Jsrael.
+XREF: Num. 25.
+23:19 You shall bring no whore's wage nor dog-money into the house of God your LORD from any vow; for both are an abomination to the LORD your God.
+XREF: Exod. 22.; Leui. 25.
+23:20 You shall not practice usury on your brother, neither with money nor with food, nor with anything with which one can practice usury.
+23:21 On the foreigner you may practice usury, but not on your brother, so that the LORD your God bless you in all that you undertake in the land into which you come to take it.
+23:22 When you make a vow to the LORD your God, then you shall not delay to keep it; for the LORD your God will require it of you, and it will be sin to you.
+23:23 If you leave the vowing undone, then it is no sin to you.
+23:24 But what has gone out of your lips you shall keep and do according to it, as you have freely vowed to the LORD your God, what you have spoken with your mouth.
+XREF: Num. 30.
+23:25 When you go into your neighbor's vineyard, then you may eat of the grapes as you will, until you have enough; but you shall put nothing into your vessel.
+23:26 When you go into your neighbor's grain, then you may pluck ears with your hand; but you shall not go here and there in it with the sickle.

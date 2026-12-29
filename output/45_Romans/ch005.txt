@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 5
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 Now since we have become righteous through faith, we have peace with God through our Lord Jhesu Christ,
+5:2 Through whom we also have an access in faith to this grace in which we stand, and boast of the hope of the coming glory that God shall give.
+5:3 But not alone that, but we also boast of the tribulations, since we know that tribulation brings patience,
+5:4 but patience brings experience, but experience brings hope.
+NOTE: Experience is when one is well tested, and can speak of it as one who has been there.
+5:5 But hope does not let one come to shame. For the love of God is poured out into our heart through the Holy Spirit, who is given to us.
+5:6 For Christus also, when we were still weak according to the time, has died for us godless.
+5:7 Now hardly anyone dies for the sake of the right. For the sake of something good someone perhaps might dare to die.
+5:8 Therefore God praises his love toward us, that Christus has died for us when we were still sinners.
+5:9 So we will indeed much more be kept through him from the wrath, now that we have become righteous through his blood.
+5:10 For if we are reconciled to God through the death of his Son when we were still enemies, much more will we be saved through his life, now that we are reconciled?
+5:11 But not alone that, but we also boast of God through our Lord Jhesum Christ, through whom we have now received the reconciliation.
+NOTE: That God is ours, and we are his, and have all goods in common from him and with him, in all confidence.
+5:12 Therefore, as through one human sin has come into the world, and death through sin, and so death has pressed through to all humans, since they have all sinned.
+5:13 For sin was indeed in the world until the Law. But where there is no Law, there one does not heed the sin.
+5:14 But death reigned from Adam on until Mosen, also over those who have not sinned with the same transgression as Adam, who is an image of him who was to come.
+NOTE: As Adam has ruined us with another's sin, without our guilt, so Christus has saved us with another's grace, without our merit.
+5:15 But it does not hold with the gift as with the sin. For if through one's sin many have died, then much more has God's grace and gift befallen many richly, through Jhesum Christ, who was the one human in grace.
+NOTE: Grace.
+5:16 And the gift is not alone over one sin, as through the one sinner's one sin all ruin came. For the verdict has come out of one sin to damnation, but the gift helps also out of many sins to righteousness.
+5:17 For if for the sake of the one's sin death has reigned through the one, much more will those who receive the fullness of grace and of the gifts to righteousness reign in life, through one, Jhesu Christ.
+NOTE: Mark that he speaks here of inherited sin, which has come from Adam's disobedience, from which everything that is in us is sinful.
+XREF: Joh. 1.
+5:18 Now as through one's sin the damnation has come over all humans, so also through one's righteousness the justification of life has come over all humans.
+NOTE: As Adam's sin has become our own, so Christus's righteousness has become our own.
+5:19 For just as through one human's disobedience many have become sinners, so also through one's obedience many become righteous.
+5:20 But the Law has come in beside, so that sin might become mightier. But where sin has become mighty, there grace has yet become much mightier,
+5:21 So that, just as sin has reigned unto death, so grace also may reign through righteousness unto eternal life, through Jhesum Christ.

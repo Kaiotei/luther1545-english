@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 38
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+38:1 And he made the burnt-offering altar of fir-wood, five ells long and broad, evenly four-cornered, and three ells high.
+NOTE: Burnt-offering altar.
+38:2 And he made four horns that went out of it, on its four corners, and overlaid it with brass.
+38:3 And he made all kinds of vessels for the altar, ash-pots, shovels, basins, forks, coal-pans, all of brass.
+38:4 And he made on the altar a grating like a net, of brass, round about, from below upward to the half of the altar.
+38:5 And he cast four rings at the four corners of the brass grating, for poles.
+38:6 These he made of fir-wood, and overlaid them with brass,
+38:7 and put them into the rings at the sides of the altar, that one might carry it with them. And he made it hollow inside.
+XREF: Exo. 27.; 2. Par. 1.
+38:8 And he made the hand-basin of brass, and its foot also of brass, over against the women who served before the door of the hut of the foundation.
+NOTE: Hand-basin.
+NOTE: These women were the devout widows and wives who served God before the hut with fasting and praying, as 1 Reg. 2 shows, and Paulus describes, 1 Tim. 5, as St. Lucas also praises the holy prophetess Hanna, Luke 2.
+XREF: Exo. 30.
+38:9 And he made a forecourt toward midday with a hanging, a hundred ells long, of twisted white silk,
+NOTE: Forecourt with its hangings.
+38:10 with its twenty pillars and twenty feet of brass, but their knobs and bands of silver.
+38:11 In the same way toward midnight a hundred ells, with twenty pillars and twenty feet of brass, but their knobs and bands of silver.
+38:12 But toward the evening fifty ells, with ten pillars and ten feet, but their knobs and bands of silver.
+38:13 But toward the morning fifty ells,
+38:14 fifteen ells on each side of the gate
+38:15 at the forecourt, yes, with three pillars and three feet.
+38:16 So that all hangings of the forecourt were of twisted white silk,
+38:17 and the feet of the pillars of brass, and their knobs and bands of silver, so that their heads were overlaid with silver, but their bands were silver on all pillars of the forecourt.
+XREF: Exo. 27.
+38:18 And the cloth in the gate of the forecourt he made embroidered of yellow silk, scarlet, rose-red, and twisted white silk, twenty ells long and five ells high, according to the measure of the hangings of the forecourt.
+38:19 Besides, four pillars and four feet of brass, and their knobs of silver, and their heads overlaid, and their bands silver.
+38:20 And all the nails of the dwelling and of the forecourt round about were of brass.
+XREF: Exo. 27.
+38:21 This now is the sum for the dwelling of the Witness, which is counted, as Mose has said, for the service of God of the Levites, under the hand of Jthamar, the son of Aaron the priest,
+38:22 which Bezaleel, the son of Vri, the son of Hur, of the tribe of Juda, made, all as the LORD had commanded Mose,
+38:23 and with him Ahaliab, the son of Ahisamach, of the tribe of Dan, a master in cutting, working, and embroidering with yellow silk, scarlet, rose-red, and white silk.
+38:24 All the gold that is worked up in this whole work of the sanctuary, which was given as a wave, is twenty-nine hundredweight, seven hundred and thirty shekels, according to the shekel of the sanctuary.
+NOTE: Sum of the gold, silver, and brass that is worked up in this work.
+38:25 But of the silver that came from the congregation there were a hundred hundredweight, a thousand seven hundred sixty-five shekels, according to the shekel of the sanctuary.
+38:26 As many heads, so many half shekels, according to the shekel of the sanctuary, from all who were counted, from twenty years on and above: six hundred times thousand, three thousand, five hundred and fifty.
+38:27 Out of the hundred hundredweight of silver one cast the feet of the sanctuary and the feet of the curtain, a hundred feet out of a hundred hundredweight, yes, one hundredweight for a foot.
+38:28 But out of the thousand seven hundred and seventy-five shekels were made the knobs of the pillars, and their heads overlaid, and their bands.
+38:29 But the wave of the brass was seventy hundredweight, two thousand and four hundred shekels.
+38:30 From it were made the feet in the door of the hut of the foundation, and the brass altar, and the brass grating on it, and all the vessels of the altar,
+38:31 besides the feet of the forecourt round about, and the feet of the gate at the forecourt, all the nails of the dwelling, and all the nails of the forecourt round about.

@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 12
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 These are the priests and Levites who went up with Serubabel the son of Sealthiel and Jesua: Seraja, Jeremja, Esra,
+12:2 Amarja, Malluch, Hattus,
+12:3 Sechanja, Rehum, Meremoth,
+12:4 Jddo, Ginthoi, Abia,
+12:5 Meiamin, Maadia, Bilga,
+12:6 Semaja, Joiarib, Jedaia,
+12:7 Sallu, Amok, Hilkia, and Jedaia. These were the heads among the priests and their brothers in the times of Jesua.
+12:8 But the Levites were these: Jesua, Benui, Kadmiel, Serebja, Juda, and Mathanja, over the thanks-office, he and his brothers.
+12:9 Bakbukja and Vnni, their brothers, were about them for the watch.
+12:10 Jesua begot Joiakim, Joiakim begot Eliasib, Eliasib begot Joiada,
+12:11 Joiada begot Jonathan, Jonathan begot Jaddua.
+NOTE: This is Jaddua who received Alexander the Great at Jerusalem. So Nehemja, perhaps Esra also, reached Alexander, and became very old, and outlived four or five high priests.
+12:12 And in the times of Joiakim these were chief fathers among the priests, namely: of Seraja was Meraja, of Jeremja was Hananja,
+12:13 of Esra was Mesullam, of Amarja was Johanan,
+12:14 of Malluch was Jonathan, of Sebanja was Joseph,
+12:15 of Harim was Adna, of Meraioth was Helkai,
+12:16 of Jddo was Sacharja, of Ginthon was Mesullam,
+12:17 of Abia was Sichri, of MeiaminMoadja was Piltai,
+12:18 of Bilga was Sammua, of Semaja was Jonathan,
+12:19 of Joiarib was Mathnai, of Jedaja was Vsi,
+12:20 of Sallai was Kallai, of Amok was Eber,
+12:21 of Hilkia was Hasabja, of Jedaja was Nethaneel.
+12:22 And in the times of Eliasib, Joiada, Johanan, and Jaddua, the chief fathers among the Levites, and the priests, were written down under the kingdom of Darius the Persian.
+12:23 But the children of Leui, the chief fathers, were written down in the Chronicle up to the time of Johanan the son of Eliasib.
+12:24 And these were the chiefs among the Levites: Hasabja, Serebja, and Jesua the son of Kadmiel, and their brothers beside them, to praise and to give thanks, as Dauid the man of God had commanded, one watch after the other.
+12:25 Mathanja, Bakbukja, Obadja, Mesullam, Talmon, and Akub were gatekeepers on watch at the thresholds in the gates.
+12:26 These were in the times of Joiakim the son of Jesua, the son of Jozadak, and in the times of Nehemja the governor, and of the priest Esra, the Scripture-learned.
+12:27 And at the dedication of the walls at Jerusalem, one sought out the Levites from all their places, to bring them to Jerusalem, to keep the dedication with joy, with thanksgiving, with singing, cymbals, psalteries, and harps.
+NOTE: Dedication of the walls at Jerusalem.
+12:28 And the children of the singers gathered, both from the region around Jerusalem and from the courts of Netophathi,
+12:29 and from the house of Gilgal, and from the fields at Gibea and Asmaueth; for the singers had built themselves courts around Jerusalem.
+12:30 And the priests and Levites cleansed themselves, and cleansed the people, the gates, and the walls.
+12:31 And I had the princes of Juda climb up on top of the wall, and appointed two great thanks-choirs. They went toward the right on top of the wall, toward the Dung Gate.
+12:32 And after them went Hosaja and half of the princes of Juda,
+12:33 and Asarja, Esra, Mesullam,
+12:34 Juda, BenJamin, Semaja, and Jeremja;
+12:35 and some of the priests' children with trumpets, namely Sacharja the son of Jonathan, the son of Semaja, the son of Mathanja, the son of Michaja, the son of Sachur, the son of Assaph,
+12:36 and his brothers, Semaja, Asareel, Milalai, Gilalai, Maai, Nethaneel, and Juda, Hanani, with the stringed instruments of Dauid the man of God; but Esra the Scripture-learned before them,
+12:37 toward the Spring Gate. And they went beside them on the steps to the city of Dauid, up along the wall, toward the house of Dauid, up to the Water Gate toward the morning.
+12:38 The second thanks-choir went opposite them, and I after it, and half of the people, along the wall, up toward the Oven Tower, up to the broad wall,
+12:39 and along to the gate of Ephraim, and to the Old Gate, and to the Fish Gate, and to the tower Hananeel, and to the tower Mea, up to the Sheep Gate; and they stood still in the Prison Gate.
+12:40 And so the two thanks-choirs stood in the house of God, and I and half of the chiefs with me,
+12:41 and the priests, namely ElJakim, Maeseja, MinJamin, Michaja, Elioenai, Sacharja, Hananja, with trumpets,
+12:42 and Maeseja, Semaja, Eleasar, Vsi, Johanan, Malchia, Elam, and Asar. And the singers sang aloud, and Jesrahia was the overseer.
+12:43 And on that same day great offerings were offered, and they were joyful; for God had made them a great joy, so that both women and children rejoiced. And one heard the joy of Jerusalem far off.
+12:44 At that time men were ordained over the treasure-chests, in which the heave offerings, firstfruits, and tithes were, that they should gather from the fields and around the cities, to distribute according to the Law for the priests and Levites; for Juda had a joy in the priests and Levites, that they stood
+12:45 and tended the watch of their God and the watch of the cleansing. And the singers and gatekeepers stood according to the command of Dauid and of his son Salomo.
+12:46 For in the times of Dauid and Assaph the chief singers were founded, and songs of praise and thanks to God.
+12:47 But all Jsrael gave the singers and gatekeepers portions in the times of Serubabel and Nehemja, each day his portion; and they gave hallowed things for the Levites, but the Levites gave hallowed things for the children of Aaron.

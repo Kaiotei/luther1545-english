@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 10
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 And in all this we make a covenant, and write it, and have our princes, Levites, and priests seal it.
+10:2 But the sealers were: Nehemja, Hathirsatha, the son of Hachalja, and Zidekia,
+10:3 Seraia, Asarja, Jeremja,
+10:4 Pashur, Amaria, Malchia,
+10:5 Hattus, Sebanja, Malluch,
+10:6 Harim, Meremoth, Obadja,
+10:7 Daniel, Ginthun, Baruch,
+10:8 Mesullam, Abia, Meiamin,
+10:9 Maasga, Bilgai, and Semaia. These were the priests.
+10:10 But the Levites were: Jesua the son of Asanja, Binui among the children of Henadad, Kadmiel,
+10:11 and their brothers, Sechanja, Hodia, Klita, Plaja, Hanan,
+10:12 Micha, Rehob, Hasabja,
+10:13 Sachur, Serebja, Sebanja,
+10:14 Hodia, Bani, and Beninu.
+10:15 The heads among the people were: Pareos, PahathMoab, Elam, Sathu, Bani,
+10:16 Buni, Asgad, Bebai,
+10:17 Adonia, Biguai, Adin,
+10:18 Ater, Hiskia, Asur,
+10:19 Hodia, Hasum, Bezai,
+10:20 Hariph, Anathoth, Neubai,
+10:21 Magpias, Mesullam, Hesir,
+10:22 Mesesabeel, Zadok, Jaddua,
+10:23 Platja, Hanan, Anaja,
+10:24 Hosea, Hananja, Hasub,
+10:25 Halohes, Pilha, Sobek,
+10:26 Rehum, Hasabna, Maeseja,
+10:27 Ahia, Hanan, Anan,
+10:28 Malluch, Harim, and Baena.
+10:29 And the rest of the people, priests, Levites, gatekeepers, singers, Nethinim, and all who had separated themselves from the peoples in the lands to the law of God, together with their wives, sons, and daughters, all who could understand it,
+10:30 and their mighty ones took it up on behalf of their brothers. And they came to swear and to bind themselves with an oath to walk in the law of God, which is given through Mose the servant of God, that they would keep and do according to all the commandments, rights, and customs of the LORD our Ruler;
+10:31 and that we would not give our daughters to the peoples in the land, nor take their daughters for our sons.
+10:32 Also, when the peoples in the land bring wares and all kinds of fodder to sell on the Sabbath day, that we would not take it from them on the Sabbath and holy days; and that we would leave the seventh year free of every kind of burden.
+10:33 And we lay a commandment on ourselves, that we give yearly a third part of a shekel for the service in the house of our God,
+10:34 namely for showbread, for the daily food offering, for the daily burnt offering, of the Sabbaths, of the new moons and feast days, and for the hallowed things, and for sin offering, that Jsrael may be atoned, and for all the business in the house of our God.
+10:35 And we cast the lot among the priests, Levites, and the people for the offering of the wood, which one should bring to the house of our God yearly, according to the houses of our fathers, at appointed times, to burn on the altar of the LORD our God, as it stands written in the Law;
+10:36 and to bring yearly the firstfruits of our land, and the firstfruits of all fruits on all trees, to the house of the LORD;
+10:37 and the firstborn of our sons and of our livestock, as it stands written in the Law, and the firstborn of our cattle and of our sheep, that we should bring all of that to the house of our God, to the priests who serve in the house of our God.
+10:38 We shall also bring the firstfruits of our dough and our heave offering, and the fruits of all kinds of trees, new wine and oil, to the priests, into the chests at the house of our God; and the tithe of our land to the Levites, that the Levites may have the tithe in all the cities of our farming.
+10:39 And the priest, the son of Aaron, shall also have part with the Levites in the tithe of the Levites, that the Levites bring up the tithe of their tithes to the house of our God, into the chests in the treasure-house.
+10:40 For the children of Jsrael and the children of Leui shall bring the heave offering of the grain, new wine, and oil up into the chests. There are the vessels of the sanctuary, and the priests who serve there, and the gatekeepers and singers, so that we do not forsake the house of our God.

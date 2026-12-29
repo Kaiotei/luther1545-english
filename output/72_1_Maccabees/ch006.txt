@@ -1,0 +1,72 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 6
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 But when king Antiochus traveled here and there up in the kingdom, he heard of the famous city Elimais in Persia, that there was much gold and silver, and great riches there,
+6:2 and that in the temple there were great goods, and the golden clothes, armor, and shields, which the son of Philippi, Alexander the king out of Macedonia, had given there.
+6:3 Therefore Antiochus came before the city, to conquer and plunder it. But those in the city were warned.
+6:4 Therefore they were up, to defend themselves. And Antiochus could accomplish nothing, but had to draw off again, and turned toward Babylon with great ill humor.
+6:5 Then a message came to him, that his army, which he had sent into the land of Juda, was struck,
+6:6 and that Lysias had had to flee, and that the Jews had won great goods in his camp, and many weapons, with which they had afterward armed themselves better, and become mightier,
+6:7 and had thrown the abomination out of the temple at Jerusalem, and guarded the sanctuary again with firm walls, as before, and besides also fortified Bethzura.
+6:8 When Antiochus heard such, he was greatly terrified, and became highly troubled, laid himself down, and became sick for suffering, that his purpose had not succeeded,
+6:9 and remained long in this city; for the grief became ever greater, and made him so weak that he saw he must die.
+6:10 Therefore he summoned his friends to himself, and said to them, I can no longer have any sleep, for great grief and heart-suffering that I have.
+6:11 Ah, how it has so entirely turned about with me. So long as I have ruled, I have had joy and victory, and have also been dear and worthy with my own.
+6:12 But now I am so troubled from the heart, and I remember the evil that I have done at Jerusalem, when I led away all the golden and silver vessels out of the temple, and had innocent people killed in Judea.
+6:13 From that all misfortune comes on me now, and I must die of this sadness in a foreign land.
+6:14 And he summoned one of his friends, Philippus. Him he appointed captain over the whole kingdom,
+6:15 and gave him the crown, cloak, and ring, and commanded him to bring up his son, the young Antiochus, and set him into the kingdom.
+6:16 After that Antiochus died in that same city, in the hundred and forty-ninth year.
+6:17 Now when Lysias heard that the king was dead, he made king the son of Antiochus the Noble, the young Antiochus, whose tutor he had been, and named him Eupator.
+6:18 Now the heathen who still had the castle on Zion in hand did the people of Jsrael much harm in the sanctuary; for they had a good fortress.
+6:19 Therefore Judas undertook to besiege them, so that he might wipe them out.
+6:20 And the people came together, in the hundred and fiftieth year, and brought there all kinds of war-gear and ordnance.
+6:21 And some heathen came out of the castle, so that they might go to the king, to seek help. To these many apostates out of Jsrael joined themselves. They went with them to the king, and said,
+6:22 Why will you not punish, and avenge our brothers?
+6:23 For we would be subject to your father, and obedient to his commandments.
+6:24 Then our people fell away from us, and where they caught one of us, they killed him, and divided our inheritance among themselves,
+6:25 and plagued not alone us, but practised such in the whole land.
+6:26 And now they besiege the castle at Jerusalem, to conquer it, and have fortified the sanctuary and Bethzura.
+6:27 If you will not hurry to bar them, they will become stronger, and do more harm, and you will no longer be able to subdue them.
+6:28 When the king heard such, he was greatly enraged, and had his princes and captains summoned together, over the foot-people and over the horsemen,
+6:29 and took on foreign servants out of the islands,
+6:30 and brought together a hundred thousand men on foot, twenty thousand on horse, and thirty-two elephants, trained for war.
+6:31 This army went through Idumea. And when they came to the land, they besieged Bethzura, and made before it many kinds of war-gear for the storm. But the Jews fell out, and burned these works, and fought knightly.
+6:32 And Judas drew off from the castle of Zion, and came with the army to Bethzachara, over against the king's camp.
+6:33 Then the king was up early in the morning, before day, and led the army onto the street before Bethzachara, and had the battle-order made, and the trombones blown,
+6:34 and the elephants sprinkled with red wine and mulberry-juice, to bring them on and enrage them.
+6:35 And they divided the elephants into the heaps, so that to each elephant a thousand men on foot, in iron helmet and armor, and five hundred horses, were appointed.
+6:36 These so waited on the elephant, that they did not yield from him, and wherever one turned the elephant, there they also had to go.
+6:37 And each elephant carried a wooden tower, in which there were thirty-two warriors, and the Moor who guided the beast.
+6:38 The remaining horsemen's gear he ordered on both sides, to guard the foot-people, so that it not be torn apart.
+6:39 And when the sun rose, and shone on the golden shields, the whole mountain shone from it, as if it were sheer fire.
+6:40 And the king's army went, one part on the mountain, one part down in the plain field, in good order and carefully.
+6:41 And whoever heard them was dismayed before the gruesome sound, and the great multitude and tumult that they made with the armor and iron; for it was a very great and well-armed people.
+6:42 And Judas also went against them in his order, to defend himself, and struck six hundred dead out of the king's army.
+6:43 And one named Eleasar, the son of Saura, marked an elephant. It was higher and better armed than the others, and he thought the king was on it,
+6:44 and wagered himself, so that he might rescue the people of Jsrael, and obtain an eternal name.
+6:45 He ran up with great daring, pressed through the enemies, and killed many of them on both sides,
+6:46 and made himself under the elephant, and stabbed it, so that the elephant fell over on him, and died, and also struck him dead.
+6:47 But meanwhile the Jews saw that the king's army was such a great might, they yielded aside, and let the enemies off from them this time.
+6:48 Therefore the king's army went on to Jerusalem, and came into Judea.
+6:49 But those on Bethzura could not remain in it longer for hunger's sake; for it was the seventh year, in which one had to let the fields rest. And they obtained safe-conduct from the king, so that they might go out securely.
+6:50 Then the king took in Bethzura, and laid war-people in it, to guard this fortress.
+6:51 And he went on against Zion, and besieged the sanctuary a long time, and set up all kinds of ordnance against it.
+6:52 But the people of Jsrael defended themselves in the sanctuary many days, and also made ordnance and war-gear against the enemies.
+6:53 But they also had nothing to eat, since it was the seventh year. And the foreign Jews, who had been led out of the lands of the heathen into Judea for safety's sake, had consumed all the store,
+6:54 and the saints became very few; for they died of hunger. Therefore they had to go apart from one another, and divide themselves into other cities.
+6:55 Meanwhile Lysias learned that Philippus, to whom the king's father Antiochus had in his lifetime commanded the young king and the kingdom,
+6:56 had come back out of Persia and Media, with the war-people that the king had led there, and that Philippus undertook the government,
+6:57 therefore he hurried away out of Judea back into the kingdom, and said to the king and to the captains, We suffer need here, and have nothing to eat, and lose many people, and this place is very firm, while we yet have more needful matters to do at home, to keep peace in the kingdom.
+6:58 Let us make peace with this people,
+6:59 and allow that they keep their Law, as before; for they are angry and fight alone for this, that we will put away their Law from them.
+6:60 This opinion pleased the king and the princes well. And the king sent to them, to set up a peace with them.
+XREF: Sup. 6.
+6:61 But when they came out of their fortress, the king went in.
+6:62 And when he saw that it was so firm, he did not keep his oath, but commanded the walls round about to be torn down again.
+6:63 After that he went hurrying away to Antiochia. Then he learned that Philippus had set himself up there for a king. With him he fought, and conquered the city again.

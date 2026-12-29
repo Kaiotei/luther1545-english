@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 19
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 But Josaphat the king of Juda came back home in peace to Jerusalem.
+19:2 And Jehu the son of Hanani, the beholder, went out to meet him and said to King Josaphat: Should you so help the godless and love those who hate the LORD? And for the sake of this the wrath from the LORD is over you.
+19:3 But yet something good is found in you, that you have swept the groves out of the land and have directed your heart to seek God.
+19:4 So Josaphat stayed at Jerusalem. And he went out again among the people, from Berseba to the mountains of Ephraim, and brought them back to the LORD the God of their fathers.
+XREF: Sup. 16.
+19:5 And he appointed judges in the land, in all the fortified cities of Juda, in each city some.
+19:6 And he said to the judges: See to what you do; for you hold the judgment not for humans but for the LORD, and he is with you in judgment.
+NOTE: Exhortation to the judges.
+19:7 Therefore let the fear of the LORD be with you, and take heed and do it; for with the LORD our God there is no wrong, nor respect of persons, nor taking of gifts.
+19:8 Josaphat also appointed at Jerusalem some of the Levites and priests, and of the chief fathers among Jsrael, over the judgment of the LORD and over the cases, and had them dwell at Jerusalem.
+19:9 And he commanded them and said: Do so in the fear of the LORD, faithfully and with an upright heart.
+19:10 In all cases that come to you from your brothers who dwell in their cities, between blood and blood, between law and commandment, between customs and rights, you shall instruct them, that they do not incur guilt against the LORD, and a wrath come over you and your brothers. Do so, then you will not incur guilt.
+19:11 See, Amarja the priest is the chief over you in all matters of the LORD; so is Sabadja the son of Jsmael prince in the house of Juda in all matters of the king; so you have the Levites as officers before you. Be of good courage and do it, and the LORD will be with the good.

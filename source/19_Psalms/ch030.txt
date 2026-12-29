@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 30
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+30:1 Ein Psalm zu singen / von der Einweihung des hauses Dauids.
+30:2 JCh preise dich HERR / Denn du hast mich erhöhet / Vnd lessest meine Feinde sich nicht vber mich frewen.
+30:3 HERR mein Gott / da ich schrey zu dir / Machtestu mich gesund.
+30:4 HERR du hast meine Seele aus der Helle gefüret / Du hast mich lebend behalten / da die in die Helle furen.
+30:5 JR Heiligen lobsinget dem HERRN / Dancket vnd preiset seine Heiligkeit.
+NOTE: Das ist / predigt das Gott nicht sey ein Gott der falschen Heuchler / wie sie sich rhümen / Sondern er ist heilig / vnd hat die rechten Heiligen lieb / Psal. 18. Cum sancto sanctus eris etc.
+30:6 DEnn sein Zorn weret ein augenblick / Vnd er hat lust zum Leben / Den abend lang weret das Weinen / Aber des morgens die Freude.
+NOTE: Es ist sein ernst nicht Er meinets gut vnd nicht das sterben / wie sichs fület.
+30:7 JCh aber sprach / da mirs wolgieng / Jch werde nimer mehr darnider ligen.
+30:8 Denn HERR durch dein wolgefallen hastu meinen Berg starck gemacht / Aber da du dein Andlitz verbargest / erschrack ich.
+30:9 JCh wil HERR ruffen zu dir / Dem HERRN wil ich flehen.
+30:10 Was ist nütze an meinem Blut / wenn ich tod bin? Wird dir auch der Staub dancken / vnd deine Trewe verkündigen?
+30:11 HERR höre vnd sey mir gnedig / HERR sey mein Helffer.
+30:12 DV hast mir meine Klage verwandelt in einen Reigen / Du hast meinen Sack ausgezogen / vnd mich mit Freuden gegürtet.
+30:13 Auff das dir lobsinge meine Ehre vnd nicht stille werde / HERR mein Gott / Jch wil dir dancken in ewigkeit.
+NOTE: Meine Zunge vnd Seitenspiel / da ich dich mit ehre.
+XREF: Psal. 16.

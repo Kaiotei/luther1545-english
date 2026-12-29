@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Ephesians (Epheser) 3
+# German short name: Eph
+# Folder: 49_Ephesians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 DERhalben ich Paulus der gefangener Christi Jhesu / fur euch Heiden /
+3:2 nach dem jr gehöret habt von dem Ampt der gnade Gottes / die mir an euch gegeben ist /
+3:3 Das mir ist kund worden dieses Geheimnis / durch offenbarung / wie ich droben auffs kürtzest geschrieben habe /
+3:4 Daran jr / so jrs leset / mercken künd meinen verstand an dem geheimnis Christi /
+3:5 welchs nicht kund gethan ist / in den vorigen zeiten den Menschen kindern / als es nu offenbart ist seinen heiligen Aposteln vnd Propheten / durch den Geist /
+3:6 nemlich / Das die Heiden miterben seien / vnd mit eingeleibet vnd mitgenossen seiner Verheissung in Christo / Durch das Euangelium /
+3:7 des ich ein Diener worden bin / nach der gabe aus der gnade Gottes / die mir nach seiner mechtigen Krafft gegeben ist.
+3:8 MJr dem allergerinsten vnter allen Heiligen / ist gegeben diese gnade / vnter die Heiden zu verkündigen den vnausforschlichen Reichthum Christi /
+3:9 vnd zu erleuchten jederman / welche da sey die Gemeinschafft des Geheimnis / das von der Welt her in Gott verborgen gewesen ist / der alle ding geschaffen hat / durch Jhesum Christ /
+3:10 Auff das jtzt kund würde / den Fürstenthümen / vnd Herrschafften in dem Himel / an der Gemeine / die manchfeltige weisheit Gottes /
+NOTE: Die Engel im Himmel / ob sie wol vol Gottes sind / so erfaren sie doch teglich an der Christenheit newe gnaden vnd Gaben / die Gott teglich ausgibt. Wie auch Christus Luc. 15 spricht / Das sich die Engel frewen vber einen Sünder der busse thut.
+3:11 nach dem Fursatz von der Welt her / welche er beweiset hat in Christo Jhesu vnserm HErrn /
+3:12 Durch welchen wir haben freidigkeit vnd zugang in aller zuuersicht / durch den glauben an jn.
+3:13 DArumb bitte ich / das jr nicht müde werdet / vmb meiner trübsaln willen / die ich fur euch leide / welche euch eine Ehre sind.
+3:14 Derhalben beuge ich meine Knie / gegen dem Vater vnsers HErrn Jhesu Christi /
+3:15 der der rechte Vater ist vber alles was da Kinder heisset / im Himel vnd auff Erden /
+NOTE: Es sind auch alle Engel / alle Christen / ja auch aller Menschen kinder / Gottes kinder / Denn er sie alle geschaffen hat.
+3:16 Das er euch Krafft gebe / nach dem reichthum seiner Herrligkeit / starck zu werden durch seinen Geist / an dem inwendigen Menschen /
+3:17 vnd Christum zu wonen durch den glauben in ewren hertzen / vnd durch die Liebe eingewurtzelt vnd gegründet werden /
+3:18 Auff das jr begreiffen möget mit allen Heiligen / welches da sey die breite / vnd die lenge / vnd die tieffe / vnd die höhe /
+NOTE: Die liebe beweiset das der Glaube rechtschaffen sey. Derselbige begreiffet / denn das nichts so breit / lang / tieff / hoch sey / da Christus nicht macht habe vnd helffen künde / Vnd fürchtet sich nicht weder fur sunde / tod noch helle / es sey breit / lang / tieff etc. Wie Psal. 139 auch sagt Quo ibo a spiritu tuo?
+3:19 Auch erkennen das Christum liebhaben / viel besser ist / denn alles wissen / Auff das jr erfüllet werdet mit allerley Gottes fülle.
+NOTE: Viel ein grösser ding ists Christum liebhaben / denn viel predigen können j. Cor. 3 Wissen blehet auff / lieben bessert / Jtem So jemand Gott liebet / der ist von jm erkand / Joh. 21 Petre amas me etc.
+NOTE: Das Gott alleine in euch regiere vnd wircke / vnd jr sein vol seid.
+3:20 DEm aber / der vberschwenglich thun kan / vber alles / das wir bitten oder verstehen / nach der Krafft / die da in vns wircket /
+3:21 Dem sey Ehre in der Gemeine / die in Christo Jhesu ist / zu aller zeit / von ewigkeit zu ewigkeit / Amen.

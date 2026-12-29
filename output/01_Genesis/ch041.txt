@@ -1,0 +1,76 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 41
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+41:1 And after two years Pharao had a dream, how he stood by the water,
+NOTE: Pharao's dreams.
+41:2 and saw seven beautiful fat cows come up out of the water, and they went grazing in the grass.
+41:3 After these he saw another seven cows come up out of the water. They were ugly and thin, and they stepped beside the cows at the shore by the water.
+41:4 And the ugly and thin ones ate the seven beautiful fat cows. Then Pharao awoke.
+41:5 And he fell asleep again, and dreamed again, and saw that seven ears grew out of one stalk, full and thick.
+41:6 After that he saw seven thin and scorched ears come up.
+41:7 And the seven thin ears swallowed the seven thick and full ears. Then Pharao awoke, and marked that it was a dream.
+41:8 And when it became morning, his spirit was troubled, and he sent out, and had all the soothsayers in Egypten called, and all the wise, and told them his dreams. But there was none who could interpret them to Pharao.
+41:9 Then the chief cupbearer spoke to Pharao, and said, I remember today my sin.
+41:10 When Pharao became wrathful over his servants, and put me with the chief baker in the prison, in the court-master's house,
+41:11 then we both dreamed in one night, each his dream, whose interpretation concerned him.
+41:12 There was with us a Hebrew young man, the court-master's servant. We told it to him, and he interpreted our dreams to us, each according to his dream.
+41:13 And as he interpreted to us, so it has gone. For I am set back in my office, and that one is hanged.
+41:14 Then Pharao sent, and had Joseph called. And they let him hastily out of the hole. And he had himself shaved, and put on other clothes, and came in to Pharao.
+NOTE: Joseph is released from prison.
+41:15 Then Pharao said to him, A dream has dreamed to me, and there is no one who can interpret it. But I have heard it said of you, when you hear a dream, you can interpret it.
+41:16 Joseph answered Pharao, and said, That does not stand with me. God will yet declare good to Pharao.
+NOTE: He means to say, I am not the one who has interpreted the dreams, or can. God is the one who has done it through me, and can also do it for you. He gives the glory to God, and yet does not deny his own ministry.
+XREF: Psal. 105.
+41:17 Pharao began to tell Joseph, I dreamed, I stood at the shore by the water,
+41:18 and saw seven beautiful fat cows come up out of the water, and they went grazing in the grass.
+41:19 And after them I saw another seven dry, very ugly and thin cows come up. I have not seen such ugly ones in the whole land of Egypten.
+41:20 And the seven thin and ugly cows ate up the seven first fat cows.
+41:21 And when they had eaten them in, one did not mark it on them, that they had eaten them, and they were ugly just as before. Then I awoke.
+41:22 And I saw again in my dream seven ears growing on one stalk, full and thick.
+41:23 After that seven dry ears came up, thin and scorched.
+41:24 And the seven thin ears swallowed the seven thick ears. And I have told it to the soothsayers, but they cannot interpret it to me.
+41:25 Joseph answered Pharao, Both of Pharao's dreams are one and the same. For God announces to Pharao what he has in hand.
+NOTE: Joseph interprets Pharao's dreams for him.
+41:26 The seven beautiful cows are seven years. And the seven good ears are also the seven years. It is one and the same dream.
+41:27 The seven thin and ugly cows that came up after those, those are seven years. And the seven thin and scorched ears are seven years of dear time.
+41:28 That is now what I have said to Pharao, that God shows Pharao what he has in hand.
+41:29 See, seven rich years will come in the whole land of Egypten.
+41:30 And after those, seven years of dear time will come, so that one will forget all such fullness in the land of Egypten. And the dear time will consume the land,
+41:31 so that one will know nothing of the fullness in the land, before the dear time that comes after, for it will be very heavy.
+41:32 But that it dreamed to Pharao a second time means that God will do this certainly and hastily.
+41:33 Now let Pharao look for an understanding and wise man, whom he may set over the land of Egypten,
+41:34 and arrange that he appoint officers in the land, and take the fifth in the land of Egypten in the seven rich years,
+41:35 and gather all the food of the good years that will come, that they pour grain into Pharao's grain-houses for a store in the cities, and keep it,
+41:36 so that one find appointed food for the land in the seven dear years that will come over the land of Egypten, that the land not be ruined by hunger.
+41:37 The speech pleased Pharao and all his servants well.
+41:38 And Pharao said to his servants, How could we find such a man, in whom the spirit of God is?
+41:39 And he said to Joseph, Because God has made all this known to you, none is so understanding and wise as you.
+41:40 You shall be over my house, and all my people shall be obedient to your word. Alone, I will be higher than you in the royal seat.
+41:41 And Pharao said further to Joseph, See, I have set you over the whole land of Egypten.
+NOTE: Joseph is highly exalted and honored, after his great misfortune and suffering.
+41:42 And he took his ring from his hand, and put it on Joseph's hand, and clothed him with white silk, and hung a golden chain on his neck.
+41:43 And he had him ride on his second wagon, and had it called out before him, This is the father of the land. And he set him over the whole land of Egypten.
+NOTE: What Abrech means, we let the quarrelers search until the last day. Meanwhile we will understand it as it is put into German.
+41:44 And Pharao said to Joseph, I am Pharao. Without your will, no one shall move his hand or his foot in the whole land of Egypten.
+41:45 And he named him the secret counsel, and gave him a wife, Asnath, the daughter of Potiphera, the priest at On. Thus Joseph went out to look over the land of Egypten.
+NOTE: Asnath, Joseph's wife.
+41:46 And he was thirty years old when he stood before Pharao, the king in Egypten. And he went out from Pharao, and moved through the whole land of Egypten.
+41:47 And the land did thus in the seven rich years,
+41:48 and they gathered all the food of the seven years that were in the land of Egypten, and put it in the cities. Whatever food grew on the field around each city, that they put in.
+41:49 Thus Joseph poured up the grain, beyond measure much, like sand at the sea, so that he ceased to count, for one could not count it.
+41:50 And two sons were born to Joseph, before the dear time came, whom Asnath bore him, the daughter of Potiphera, the priest at On.
+41:51 And he called the first Manasse. For God, he said, has let me forget all my misfortune, and all my father's house.
+NOTE: Means forgotten.
+41:52 The second he called Ephraim. For God, he said, has let me grow in the land of my misery.
+NOTE: Means grown.
+41:53 When the seven rich years were now over in the land of Egypten,
+41:54 then the seven dear years began to come, of which Joseph had spoken. And there was a dearth in all lands. But in the whole land of Egypten there was bread.
+NOTE: Famine seven years long in Jacob's times.
+41:55 When the whole land of Egypten now also suffered hunger, the people cried to Pharao for bread. But Pharao said to all the Egyptians, Go to Joseph. What he says to you, do that.
+41:56 When there was now dearth in the whole land, Joseph opened grain-houses everywhere, and sold to the Egyptians. For the dearth became greater the longer it lasted in the land.
+41:57 And all lands came into Egypten to buy from Joseph. For the dearth was great in all lands.

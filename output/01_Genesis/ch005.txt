@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 5
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 This is the book of the man's lineage. When God created the man, he makes him after the likeness of God.
+NOTE: Line of Christ.
+5:2 And he created them a male and a female, and blessed them, and called their name Human, at the time when they were created.
+5:3 And Adam was one hundred and thirty years old, and begot a son who was similar to his image, and called him Seth.
+5:4 And lived after that eight hundred years, and begot sons and daughters,
+5:5 that his whole age became nine hundred and thirty years, and died.
+NOTE: Adam lived 930 years.
+XREF: Luc. 3.; 1. Par. 1.
+5:6 Seth was one hundred and five years old, and begot Enos.
+5:7 And lived after that eight hundred and seven years, and begot sons and daughters,
+5:8 that his whole age became nine hundred and twelve years, and died.
+NOTE: Seth 912.
+5:9 Enos was ninety years old, and begot Kenan.
+5:10 And lived after that eight hundred and fifteen years, and begot sons and daughters,
+5:11 that his whole age became nine hundred and five years, and died.
+NOTE: Enos 905.
+5:12 Kenan was seventy years old, and begot Mahalaleel.
+5:13 And lived after that eight hundred and forty years, and begot sons and daughters,
+5:14 that his whole age became nine hundred and ten years, and died.
+NOTE: Kenan 910.
+5:15 Mahalaleel was five and sixty years old, and begot Jared.
+5:16 And lived after that eight hundred and thirty years, and begot sons and daughters,
+5:17 that his whole age became eight hundred five and ninety years, and died.
+NOTE: Maha. 895.
+5:18 Jared was one hundred and two and sixty years old, and begot Henoch.
+5:19 And lived after that eight hundred years, and begot sons and daughters,
+5:20 that his whole age became nine hundred two and sixty years, and died.
+NOTE: Jared 962.
+5:21 Henoch was five and sixty years old, and begot Methusalah.
+5:22 And after he had begotten Methusalah, he remained in a divine life three hundred years, and begot sons and daughters.
+NOTE: That is, he will have gone about diligently with God's word above others, and have been a prophet, who everywhere preached the fear of God to the people, and announced the punishment (which the sin-flood afterward did), and suffered and done much over it.
+5:23 that his whole age became three hundred five and sixty years.
+5:24 And because he led a divine life, God took him away, and he was no longer seen.
+NOTE: God took Henoch away when he was 365 years old.
+XREF: Ebre. 11.
+5:25 Methusalah was one hundred seven and eighty years old, and begot Lamech.
+5:26 And lived after that seven hundred two and eighty years, and begot sons and daughters,
+5:27 that his whole age became nine hundred nine and sixty years, and died.
+NOTE: Methu. 969.
+5:28 Lamech was one hundred two and eighty years old, and begot a son,
+5:29 and called him Noah, and said, This one will comfort us in our toil and work upon the earth, which the LORD has cursed.
+5:30 After that he lived five hundred five and ninety years, and begot sons and daughters,
+5:31 that his whole age became seven hundred seven and seventy years, and died.
+NOTE: Lamech 777.
+5:32 Noah was five hundred years old, and begot Sem, Ham, and Japheth.

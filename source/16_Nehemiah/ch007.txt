@@ -1,0 +1,83 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 7
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 DA wir nu die mauren gebawet hatten / henget ich die thür vnd wurden bestellet die Thorhüter / Senger / vnd Leuiten.
+7:2 Vnd ich gebot meinem Bruder Hanani / vnd Hananja dem Pallastuogt zu Jerusalem (Denn er war ein trewer man vnd Gottfürchtig fur viel andern)
+7:3 vnd sprach zu jnen / Man sol die thor Jerusalem nicht auffthun / bis das die Sonne heis werde / vnd wenn man noch erbeitet / sol man die thür zuschlahen vnd verrigeln. Vnd es wurden Hüter bestellet aus den Bürgern Jerusalem / ein jglicher auff seine Hut vnd vmb sein haus.
+7:4 Die Stad aber war weit von raum vnd gros / Aber wenig volck drinnen vnd die Heuser waren nicht gebawet.
+7:5 VND mein Gott gab mir ins hertz / das ich versamlet die Ratherrn vnd die Obersten / vnd das Volck / sie zu rechnen / Vnd ich fand ein Register jrer rechnung / die vorhin er auffkomen waren
+7:6 aus dem Gefengnis / die NebucadNezar / der könig zu Babel / hatte weggefürt / vnd zu Jerusalem woneten / vnd in Juda / ein jglicher in seiner Stad.
+7:7 Vnd waren komen mit Serubabel / Jesua / Nehemja / Asarja / Raamja / Nahemani / Mardachai / Bilsan / Misperet / Bigeuai / Nehum vnd Baena. Dis ist die zal der Menner vom volck Jsrael.
+7:8 Der kinder Pareos waren zwey tausent hundert vnd zwey vnd siebenzig.
+7:9 Der kinder Sephathja / drey hundert vnd zwey vnd siebenzig.
+7:10 Der kinder Arah / sechs hundert vnd zwey vnd funffzig.
+7:11 Der kinder PahathMoab vnter den kindern Jesua vnd Joab / zwey tausent acht hundert vnd achzehen.
+7:12 Der kinder Elam / tausent zwey hundert vnd vier vnd funffzig.
+7:13 Der kinder Sathu / acht hundert vnd fünff vnd vierzig.
+7:14 Der kinder Sacai / sieben hundert vnd sechzig.
+7:15 Der kinder Benui / sechs hundert vnd acht vnd vierzig.
+7:16 Der kinder Bebai / sechs hundert vnd acht vnd zwenzig.
+7:17 Der kinder Asgad / zwey tausent drey hundert vnd zwey vnd zwenzig.
+7:18 Der kinder Adonikam / sechs hundert vnd sieben vnd sechzig.
+7:19 Der kinder Bigeuai / zwey tausent vnd sieben vnd sechzig.
+7:20 Der kinder Adin / sechs hundert vnd funff vnd funffzig.
+7:21 Der kinder Ater von Hiskia / acht vnd neunzig.
+7:22 Der kinder Hasum / drey hundert vnd acht vnd zwenzig.
+7:23 Der kinder Bezai / drey hundert vnd vier vnd zwenzig.
+7:24 Der kinder Hariph / hundert vnd zwelffe.
+XREF: Esra. 2.
+7:25 DER kinder Gibeon / fünff vnd neunzig.
+7:26 Der menner von Bethlehem vnd Nethopha / hundert vnd acht vnd achzig.
+7:27 Der menner von Anathoth / hundert vnd acht vnd zwenzig.
+7:28 Der menner von BethAsmaueth / zwey vnd vierzig.
+7:29 Der menner von KiriathJearim / Caphira vnd Beeroth / sieben hundert vnd drey vnd vierzig.
+7:30 Der menner von Rama vnd Gaba / sechs hundert vnd ein vnd zwenzig.
+7:31 Der menner von Michmas / hundert vnd zwey vnd zwenzig.
+7:32 Der menner von BethEl vnd Ai / hundert vnd drey vnd zwenzig.
+7:33 Der menner vom andern Nebo / zwey vnd funffzig.
+7:34 Der kinder des andern Elam / tausent zwey hundert vnd vier vnd funffzig.
+7:35 Der kinder Harim / drey hundert vnd zwenzig.
+7:36 Der kinder Jereho / drey hundert vnd fünff vnd vierzig.
+7:37 Der kinder Lodhadid vnd Ono / sieben hundert vnd ein vnd zwenzig.
+7:38 Der kinder Senaa / drey tausent neun hundert vnd dreissig.
+7:39 DJE Priester. Der kinder Jedaja / vom hause Jesua / neun hundert vnd drey vnd siebenzig.
+7:40 Der kinder Jmmer / tausent vnd zwey vnd funffzig.
+7:41 Der kinder Pashur / tausent zwey hundert vnd sieben vnd vierzig.
+7:42 Der kinder Harim tausent vnd siebenzehen.
+7:43 Die Leuiten. Der kinder Jesua vom Kadmiel vnter den kindern Hodua / vier vnd siebenzig.
+7:44 Die Senger. Der kinder Assaph / hundert vnd acht vnd vierzig.
+7:45 Die Thorhütter waren / die kinder Sallum. Die kinder Ater / Die kinder Thalmon / Die kinder Akub. Die kinder Hatita / Die kinder Sobai / Alle sampt hundert vnd acht vnd dreissig.
+7:46 DJe Nethinim. Die kinder Ziha / die kinder Hasupha / die kinder Tabaoth /
+7:47 die kinder Keros / die kinder Sia / die kinder Padon /
+7:48 die kinder Libana / die kinder Hagaba / die kinder Salmai /
+7:49 die kinder Hanan / die kinder Giddel / die kinder Gahar /
+7:50 die kinder Reaia / die kinder Rezin / die kinder Nekoda /
+7:51 die kinder Gasam / die kinder Vsa / die kinder Passeah /
+7:52 die kinder Bessai / die kinder Megunim / die kinder Nephussim /
+7:53 die kinder Bakbuk / die kinder Hakupha / die kinder Harhur /
+7:54 die kinder Bazlith / die kinder Mehida / die kinder Harsa /
+7:55 die kinder Barkos / die kinder Sissera / die kinder Thamah /
+7:56 die kinder Neziah / die kinder Hathipha.
+7:57 Die kinder der knechte Salomo waren die kinder Sotai / die kinder Sophereth / die kinder Prida /
+7:58 die kinder Jaela / die kinder Darkon / die kinder Giddel /
+7:59 die kinder Sephatja / die kinder Hatil / die kinder Pochereth von Zebaim / die kinder Amon.
+7:60 Aller Nethinim vnd kinder der knechte Salomo / waren drey hundert vnd zwey vnd neunzig.
+7:61 VND diese zogen auch mit er auff / Mithel / Melah / Thel / Harsa / Cherub / Addon vnd Jmmer / Aber sie kundten nicht anzeigen jrer Veter haus noch jren samen / ob sie aus Jsrael weren.
+7:62 Die kinder Delaia / die kinder Tobia / vnd die kinder Nekoda / waren sechs hundert vnd zwey vnd vierzig.
+7:63 Vnd von den Priestern waren / die kinder Habaja / die kinder Hakoz / die kinder Barsillai / der aus den töchtern Barsillai des Gileaditers ein weib nam / vnd ward nach der selben namen genennet.
+7:64 Diese suchten jrer geburt register / Vnd da sie es nicht funden / wurden sie los vom Priesterthum.
+7:65 Vnd Hathirsatha sprach zu jnen / Sie solten nicht essen vom allerheiligsten / bis das ein Priester auff keme mit dem Liecht vnd Recht.
+XREF: Exod. 28.
+7:66 DER gantzen Gemeine wie ein Man / war zwey vnd vierzig tausent / drey hundert vnd sechzig /
+7:67 Ausgenomen jre Knechte vnd Megde / der waren sieben tausent / drey hundert vnd sieben vnd dreissig / Vnd hatten zwey hundert vnd funff vnd vierzig Senger vnd Sengerin.
+7:68 Sieben hundert vnd sechs vnd dreissig Ros / zwey hundert vnd funff vnd vierzig Meuler /
+7:69 vierhundert vnd fünff vnd dreissig Kamelen / sechs tausent sieben hundert vnd zwenzig Esel.
+7:70 VND etliche der öbersten Veter gaben zum werck. Hathirsatha gab zum schatz tausent gülden / funffzig becken / fünffhundert vnd dreissig Priesterröcke.
+7:71 Vnd etliche öberste Veter gaben zum schatz ans Werck / zwenzig tausent gülden / zwey tausent vnd zwey hundert pfund silbers.
+7:72 Vnd das ander Volck gab zwenzig tausent gülden / vnd zwey tausent pfund silbers / vnd sieben vnd sechzig Priesterröcke.
+7:73 Vnd die Priester vnd die Leuiten / die Thorhütter / die Senger / vnd etliche des Volcks / vnd die Nethinim vnd gantz Jsrael / setzten sich in jre Stedte.

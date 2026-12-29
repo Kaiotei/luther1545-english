@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 30
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+30:1 WEr sein Kind lieb hat / der helt es stets vnter der Ruten / Das er hernach freude an jm erlebe.
+30:2 WEr sein Kind in der Zucht helt / der wird sich sein frewen / Vnd darff sich sein bey den Bekandten nicht schemen.
+30:3 WEnn einer sein Kind zeucht / das verdreusst seinen Feind / vnd erfrewet seine Freunde /
+30:4 Denn wo sein Vater stirbt / so ists / als were er nicht gestorben / Denn er hat seines gleichen hinder sich gelassen.
+30:5 Da er lebete / sahe er seine lust / vnd hatte freude an jm. Da er starb / dorfft er nicht sorgen /
+30:6 Denn er hat hinder sich gelassen einen Schutz wider seine Feinde / vnd der den Freunden wider dienen kan.
+30:7 WEr aber seinem Kinde zu weich ist / Der klaget seine striemen / vnd erschrickt / so offt es weinet.
+30:8 EJn verwehnet Kind / wird mutwillig / wie ein wild Pferd.
+30:9 ZErtle mit deinem Kinde / So mustu dich hernach fur jm fürchten / Spiele mit jm / So wird es dich hernach betrüben.
+30:10 SChertze nicht mit jm / Auff das du nicht mit jm hernach trawren müssest / Vnd deine Zeene zu letzt kirren müssen.
+30:11 LAs jm seinen willen nicht in der Jugent / Vnd entschüldige seine torheit nicht.
+30:12 Beuge jm den Hals / wen er noch jung ist / blewe jm den Rücken / weil er noch klein ist / Auff das er nicht halsstarrig vnd dir vngehorsam werde.
+30:13 ZEuch dein Kind / vnd las es nicht müssig gehen / Das du nicht vber jm zu schanden werdest.
+30:14 ES ist besser / einer sey Arm / vnd da bey frisch vnd gesund / Denn Reich vnd vngesund.
+30:15 Gesund vnd frisch sein / ist besser / denn Gold / Vnd ein gesunder Leib ist besser / denn gros gut.
+30:16 Es ist kein Reichthum zu vergleichen einem gesunden Leibe / Vnd keine freude / des hertzen Freude gleich.
+30:17 DEr Tod ist besser denn ein siech Leben / oder stete Kranckheit.
+30:18 Es ist eben als ein gut Gericht fur einem maul / das nicht essen kan / Vnd wie die Speise / so man bey eins Todten grab setzt.
+30:19 Denn was ist dem Götzen das Opffer nütze? kan er doch weder essen noch riechen?
+30:20 So ists mit dem Reichen auch / den Gott siech macht /
+30:21 Er sihet es wol mit den augen / vnd seufftzet darnach. Vnd ist wie ein Verschnittener / der bey einer Jungfrawen ligt / vnd seuffzet.
+30:22 MAch dich selbs nicht trawrig / vnd plage dich nicht selbs / mit deinen eigen gedancken /
+30:23 Denn ein frölich hertz ist des Menschen leben / Vnd seine freude ist sein langes leben.
+30:24 Thu dir guts / vnd tröste dein hertz / vnd treibe trawrigkeit fern von dir /
+30:25 Denn trawrigkeit tödtet viel Leute / vnd dienet doch nirgent zu.
+NOTE: Sie hilfft nichts / vnd machet keine sache besser / Was sol sie denn.
+30:26 EJuer vnd Zorn verkürtzen das Leben / Vnd sorge macht alt vor der zeit.
+30:27 Einem frölichen hertzen schmeckt alles wol / was er isset.

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 83
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+83:1 A Psalm-song of Assaph.
+83:2 God, do not keep silent so; do not be so still; God, do not hold back so.
+83:3 For see, your enemies rage, and those who hate you lift up their head.
+83:4 They make cunning schemes against your people, and take counsel against your hidden ones.
+NOTE: Those are the ones who live in faith hidden from the world, so that they are held for heretics.
+83:5 Come on, they say, let us root them out, so that they are no people, that the name of Jsrael be remembered no more.
+83:6 For they have united with one another, and made a covenant against you:
+83:7 the huts of the Edomites and Jsmaelites, of the Moabites and Hagarites,
+83:8 of the Gebalites, Ammonites, and Amalekites, the Philistines together with those of Tyro.
+83:9 Assur too has joined them, and they help the children of Lot. Sela.
+83:10 Do to them as to the Midianites, as to Sissera, as to Jabin at the brook Kison,
+XREF: Jud. 7.; Jud. 4.
+83:11 who were exterminated at Endor and became dung on the earth.
+83:12 Make their princes like Oreb and Seeb, all their chiefs like Sebah and Zalmuna,
+XREF: Jud. 7.; Jud. 8.
+83:13 who say: We will take the houses of God.
+83:14 God, make them like a whirl, like stubble before the wind.
+83:15 As a fire burns the forest, and as a flame sets the mountains alight,
+83:16 so pursue them with your storm, and terrify them with your tempest.
+83:17 Make their face full of shame, that they must ask after your name.
+83:18 Let them be ashamed and terrified more and more, and come to shame and perish.
+83:19 So they will know that you with your name are called LORD alone, and the Most High in all the world.

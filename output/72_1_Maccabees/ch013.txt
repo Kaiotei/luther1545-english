@@ -1,0 +1,64 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 13
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 Now when Simon heard that Tryphon had a great army together, to overrun and ruin the land of Juda,
+13:2 and saw that the people was very afraid and anxious, he came to Jerusalem,
+13:3 and comforted the people, and said, You know what hard wars I and my brothers and my father have made for the Law and the sanctuary, and you have seen the need in which all Jsrael has been,
+13:4 in which, for Jsrael's sake, all my brothers have perished, and no one lives any more except I.
+13:5 Now I do not desire to spare my life in this trouble; for I am not better than my brothers, and I do not desire to have it better than they,
+13:6 but I will avenge my people, our sanctuary, and our wives and children; for all the heathen round about are enraged at us, and band themselves together, to wipe us out.
+13:7 From this comfort the people got a heart again, and took a courage,
+13:8 and answered to that, and cried, You shall be our captain, in the place of Judas and Jonathan your brothers, to carry on our war,
+13:9 and we will be obedient to you in everything that you tell us.
+13:10 Then Simon summoned the war-people together. Also he saw to it that one had to build out the walls at Jerusalem hurrying, so that the city was well defended and firm all round about.
+13:11 And he sent Jonathan the son of Absalomi with an army to Joppen. And Jonathan drove the enemies out of Joppe, and kept the city in hand.
+13:12 Then Tryphon went out from Ptolemais with great might, to fall into the land of Juda, and led Jonathan captive with him.
+13:13 But Simon went against him, and camped at the front on the plain field, by Addus.
+13:14 But when Tryphon learned that Simon had become captain in his brother Jonathan's place, and thought to strike with him, he sent messengers to Simon, and had him told,
+13:15 I have kept Jonathan for the sake of a sum of money, which he has remained owing the king out of the offices.
+13:16 If you will now send me a hundred hundredweight, and give his two sons as hostages, so that he not fall away from us, and afterward set himself against us again, when he has become free, I will give him free to you.
+13:17 Though Simon well marked that it was sheer deceit, he yet saw to it that the money and the children were sent to Tryphon, so that the people not complain over him,
+13:18 that Jonathan had had to perish for that, that he had not wanted to ransom him.
+13:19 Therefore he sent Tryphon the children, together with the hundred hundredweight. But Tryphon did not keep faith, and would not give Jonathan free.
+NOTE: A hundred talents make sixty thousand crowns.
+13:20 Over that Tryphon also went on, so that he might come into the land, and might do a harm, and went beside the land along on the street that goes to Ador. But Simon was always on the side with his army, and where he would fall in, there Simon barred him.
+13:21 Those on the castle also sent a messenger to Tryphon, that he should go to them through the wilderness, before Simon expected it, and should have food led to them.
+13:22 Therefore Tryphon would be up hurrying with his whole horsemen's gear, and come to them. But in that same night a very deep snow fell, which hindered him, so that he did not come. After that he went into Galaad,
+13:23 and at Baschama he had Jonathan killed with his sons. They were buried there.
+13:24 After that Tryphon went away again into his land.
+13:25 Then Simon sent there, and had his brother's corpse fetched, and laid him in his father's grave at Modin.
+13:26 And all Jsrael mourned pitifully for Jonathan a long time.
+13:27 And Simon had a high grave made of hewn stones for his father and his brothers,
+13:28 and set seven pillars on it, one beside the other, for the father, the mother, and the four brothers,
+13:29 and had great pillars built round about, on which he hung their armor for an eternal memorial. And over the armor he had hewn ships set, which one could see on the sea.
+13:30 This grave at Modin still stands to this day.
+13:31 But Tryphon led the young Antiochum deceitfully here and there in the land, until he killed him secretly.
+13:32 After that he himself set the crown on, and became king in Asia, and plagued the land of Juda hard.
+13:33 But Simon built and fortified many cities in the land of Juda, with thick walls and high towers, and strong gates, and provided food into the fortified cities.
+13:34 And he sent messengers to king Demetrio, and asked for release from the burden that Tryphon had laid on him; for Tryphon practised sheer robbery and murder in the land.
+13:35 To that Demetrius answered, and spoke thus:
+13:36 King Demetrius sends his greeting to the high priest Simon, and to the elders, and to the Jewish people.
+13:37 The golden crown, together with the palms, which you have sent me, we have received. And we are ready to make a good peace with you, and to write to the officers, that they release you from all the burden which we have before promised to release you from.
+13:38 And what we have promised you, that shall be kept faithfully, constantly, and firmly. All the fortresses that you have built you shall keep and have in hand.
+13:39 And we forgive you what you have done against us meanwhile. The crown-tax, and other taxes, which Jerusalem has had to give, we release you from.
+13:40 And those who will serve us, those we will take on. And there shall be good peace and unity between us.
+13:41 In the hundred and seventieth year Jsrael first became free again from the heathen,
+13:42 and began to write in their letters and histories thus: In the first year of Simon, the high priest and prince of the Jews.
+13:43 At this time Simon besieged the city of Gaza, and set up bulwarks and ordnance before it, and stormed the city, and conquered a tower.
+13:44 And those same who came onto the tower sprang into the city. Then the people in the city was terrified, and fainted entirely,
+13:45 and ran with wives and children onto the walls, and tore their clothes, and cried aloud, and asked for grace, and said,
+13:46 Do not punish us according to our wickedness, but be gracious to us. So we will gladly be obedient.
+13:47 This grieved Simon, so that he did not kill them. But he commanded them to go away out of the city, and had the houses cleansed again, in which they had set idols.
+13:48 After that he went into the city, and had all abominations put away and rooted out, and set people in who kept God's Law. And he made the city firm, and built himself a house in it.
+13:49 And those on the castle at Jerusalem were besieged, so that no one could go out or in, and could neither buy nor sell there, and suffered so great a hunger that many had to die of hunger.
+13:50 Therefore they called to Simon, and asked for peace, and gave themselves over. Then Simon showed them grace, and let them live. But they had to go away out of the castle. And Simon had the castle cleansed again from all abominations,
+13:51 and took it in on the twenty-third day of the second month, in the hundred and seventy-first year. And he went in with a song of praise, and palm-branches, and all kinds of string-play, and they thanked God, that they had become free of this great tyranny out of Jsrael.
+NOTE: Antiochus took in the castle in the hundred and forty-fifth year. So the heathen have had it in hand about twenty-five years, until the hundred and seventy-first year.
+13:52 And he commanded that one should celebrate this day yearly with joy.
+13:53 And on the mountain he built walls about the temple round about, under the castle, and made it yet firmer, and dwelt up there, he and those whom he had with him.
+13:54 And because he saw that his son John was a fit man, he made him captain over all the war-people, and had him dwell at Gaza.

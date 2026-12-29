@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 33
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+33:1 FRewet euch des HERRN / jr Gerechten / Die Fromen sollen jn schon preisen.
+33:2 Dancket dem HERRN mit Harffen / vnd lobsinget jm auff dem Psalter von zehen seiten.
+33:3 Singet jm ein newes Lied / Machts gut auff Seitenspielen mit schalle.
+33:4 DEnn des HERRN wort ist warhafftig / Vnd was er zusaget / das helt er gewis.
+33:5 Er liebet Gerechtigkeit vnd gericht / Die Erde ist vol der Güte des HERRN.
+33:6 DEr Himel ist durchs wort des HERRN gemacht / Vnd all sein Heer durch den Geist seines Munds.
+XREF: Gen. 1.; Gen. 2.
+33:7 Er helt das Wasser im Meer zusamen / wie in einem Schlauch / Vnd legt die Tieffen ins verborgen.
+33:8 ALle Welt fürchte den HERRN / Vnd für jm schewe sich alles was auff dem Erdboden wonet.
+33:9 Denn so er spricht / so geschichts / So er gebeut / so stehets da.
+33:10 Der HERR macht zunicht der Heiden Rat / Vnd wendet die gedancken der Völcker.
+33:11 ABer der Rat des HERRN bleibet ewiglich / Seines hertzen gedancken fur vnd fur.
+33:12 WOl dem Volck / des der HERR ein Gott ist / Das Volck / das er zum Erbe erwelet hat.
+33:13 DEr HERR schawet vom Himel / Vnd sihet aller Menschen kinder.
+33:14 Von seinem festen Thron sihet er auff alle / Die auff Erden wonen.
+33:15 Er lencket jnen allen das Hertz / Er mercket auff alle jre werck.
+NOTE: Das ist / Was sie gedencken / das lencket vnd wendet er wie er will.
+33:16 EJm Könige hilfft nicht seine grosse Macht / Ein Rise wird nicht errettet durch seine grosse Krafft.
+33:17 Rosse helffen auch nicht / Vnd jre grosse stercke errettet nicht.
+33:18 SJhe / des HERRN Auge sihet auff die so jn fürchten / Die auff seine Güte hoffen.
+33:19 Das er jre Seele errete vom Tode / Vnd erneere sie in der Thewrunge.
+XREF: Psal. 34.; Psal. 37.
+33:20 VNser seele harret auff den HERRN / Er ist vnser Hülffe vnd Schild.
+33:21 Denn vnser hertz frewet sich sein / Vnd wir trawen auff seinen heiligen Namen.
+33:22 DEine Güte HERR sey vber vns / Wie wir auff dich hoffen.

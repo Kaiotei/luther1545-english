@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 83
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+83:1 Ein Psalmlied Assaph.
+83:2 GOtt schweige doch nicht also / Vnd sey doch nicht so still / Gott halt doch nicht so inne.
+83:3 Denn sihe / deine Feinde toben / Vnd die dich hassen / richten den Kopff auff.
+83:4 Sie machen listige anschlege wider dein Volck / Vnd ratschlahen wider deine Verborgene.
+NOTE: Das sind die im glauben der welt verborgen leben / das man sie fur Ketzer helt.
+83:5 Wol her / sprechen sie / Lasst vns sie ausrotten / das sie kein Volck seien / Das des namens Jsrael nicht mehr gedacht werde.
+83:6 Denn sie haben sich mit einander vereiniget / Vnd einen Bund wider dich gemacht.
+83:7 Die hütten der Edomiter vnd Jsmaeliter / Der Moabiter vnd Hagariter.
+83:8 Der Gebaliter / Ammoniter vnd Amalekiter / Die Philister sampt denen zu Tyro.
+83:9 Assur hat sich auch zu jnen geschlagen / Vnd helffen den kindern Lot / Sela.
+83:10 THu jnen wie den Midianitern / Wie Sissera / wie Jabin am bach Kison.
+XREF: Jud. 7.; Jud. 4.
+83:11 Die vertilget wurden bey Endor / Vnd wurden zu kot auff Erden.
+83:12 Mache jre Fürsten wie Oreb vnd Seeb / Alle jre Obersten / wie Sebah vnd Zalmuna.
+XREF: Jud. 7.; Jud. 8.
+83:13 Die da sagen / Wir wöllen die heuser Gottes einemen.
+83:14 GOtt mache sie wie einen Wirbel / Wie stoppel fur den Winde.
+83:15 Wie ein Fewr den Wald verbrent / Vnd wie eine flamme die Berge anzündet.
+83:16 Also verfolge sie mit deinem Wetter / Vnd erschrecke sie mit deinem Vngewitter.
+83:17 Mache jr angesicht vol schande / Das sie nach deinem Namen fragen müssen.
+83:18 Schemen müssen sie sich vnd erschrecken jmer mehr vnd mehr / Vnd zu schanden werden vnd vmbkomen.
+83:19 So werden sie erkennen / das du mit deinem Namen heissest HERR alleine / Vnd der Höhest in aller Welt.

@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 1
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 And Salomo the son of Dauid was strengthened in his kingdom, and the LORD his God was with him and made him ever greater.
+XREF: 3. Reg. 3.
+1:2 And Salomo spoke with all Jsrael, with the chiefs over thousands and hundreds, with the judges, and with all the princes in Jsrael, with the chief fathers,
+1:3 that they should go, Salomo and the whole congregation with him, to the high place that was at Gibeon; for there was the hut of the foundation of God that Mose the servant of the LORD had made in the wilderness.
+NOTE: Hut of the foundation at Gibeon.
+1:4 For the ark of God Dauid had brought up from Kiriath Jearim to where he had prepared for it; for he had pitched a tent for it at Jerusalem.
+1:5 But the brass altar that Bezaleel the son of Vri, the son of Hur, had made was there before the dwelling of the LORD. And Salomo and the congregation were wont to seek it.
+1:6 And Salomo offered on the brass altar before the LORD, which stood before the hut of the foundation, a thousand burnt offerings.
+XREF: Exo. 38.
+1:7 But in that same night God appeared to Salomo and said to him: Ask, what shall I give you?
+NOTE: Salomo asks God for wisdom.
+1:8 And Salomo said to God: You have done great mercy to my father Dauid, and have made me king in his place.
+1:9 So now, LORD God, let your word become true to my father Dauid; for you have made me king over a people that is as many as the dust on earth.
+1:10 So give me now wisdom and knowledge, that I may go out and in before this people; for who can judge this your great people?
+1:11 Then God said to Salomo: Because you have this in mind, and have not asked for riches, nor for goods, nor for honor, nor for the souls of your enemies, nor for long life, but have asked for wisdom and knowledge, that you may judge my people over whom I have made you king,
+1:12 so let wisdom and knowledge be given to you. Besides, I will give you riches and goods and honor, such that your equal has not been among the kings before you, nor shall be after you.
+1:13 So Salomo came from the high place that was at Gibeon to Jerusalem, from the hut of the foundation, and reigned over Jsrael.
+1:14 And Salomo gathered chariots and horsemen for himself, so that he brought together one thousand four hundred chariots and twelve thousand horsemen, and left them in the chariot cities and with the king at Jerusalem.
+1:15 And the king made silver and gold at Jerusalem as plentiful as the stones, and cedars as the mulberry trees in the valleys.
+1:16 And one brought Salomo horses out of Egypt, and all kinds of wares; and the king's merchants bought those same wares,
+1:17 and brought them out of Egypt, a chariot for six hundred silver-pieces, a horse for a hundred and fifty. So they also brought them to all the kings of the Hittites and to the kings of Syria.
+XREF: 3. Reg. 10.
+1:18 And Salomo thought to build a house to the name of the LORD, and a house of his kingdom.

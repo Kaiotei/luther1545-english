@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 20
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 Ein Psalm Dauids / vor zu singen.
+20:2 DER HERR erhöre dich in der not / Der Name des Gottes Jacob schütze dich.
+20:3 Er sende dir hülffe vom Heiligthum / Vnd stercke dich aus Zion.
+20:4 Er gedencke all deines Speisopffers / Vnd dein Brandopffer müsse fett sein / Sela.
+20:5 Er gebe dir was dein Hertz begeret / Vnd erfülle all deine anschlege.
+20:6 WJr rhümen / das du vns hilffest / Vnd im Namen vnsers Gottes werffen wir Panier auff / Der HERR gewere dich aller deiner bitte.
+20:7 NV mercke ich / das der HERR seinem Gesalbeten hilfft / Vnd erhöret jn in seinem heiligen Himel / Seine rechte Hand hilfft gewaltiglich.
+NOTE: Das ist / Gott mus helffen vnd raten / vnser anschlege vnd thun ist sonst kein nütz.
+20:8 Jene verlassen sich auff Wagen vnd Rosse / Wir aber dencken an den Namen des HERRN vnsers Gottes.
+20:9 Sie sind nidergestürtzt vnd gefallen / Wir aber stehen auffgericht.
+20:10 HJlff HERR / Der König erhöre vns / wenn wir ruffen.

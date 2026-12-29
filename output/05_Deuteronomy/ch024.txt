@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 24
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 When anyone takes a wife and marries her, and she does not find grace before his eyes because of some displeasure, then he shall write a letter of divorce and give it into her hand and let her go out of his house.
+NOTE: Bill of divorce.
+24:2 Now when she has gone out of his house, and goes and becomes another's wife,
+24:3 and that same other husband also becomes hostile to her, and writes a letter of divorce and gives it into her hand and lets her go out of his house, or if that same other husband dies who had taken her as his wife,
+24:4 then her first husband, who let her go, cannot take her again, that she be his wife, since she is unclean; for such is an abomination before the LORD, so that you do not bring sin on the land that the LORD your God has given you as an inheritance.
+XREF: Mat. 5.; Mat. 19.
+24:5 When anyone has newly taken a wife, he shall not go into the army, and one shall lay nothing on him. He shall be free in his house a year long, that he be joyful with his wife whom he has taken.
+XREF: Deut. 20.
+24:6 You shall not take as a pledge the lower and the upper millstone; for he has set his soul to you as a pledge.
+24:7 When anyone is found who steals a soul of his brothers from among the children of Jsrael, and pawns or sells it, such a thief shall die, that you put the evil away from you.
+XREF: Exod. 21.; 1. Tim. 1.
+24:8 Guard yourself in the plague of leprosy, that you diligently keep and do all that the priests, the Levites, teach you; and as they command you, that you shall keep and do according to it.
+24:9 Consider what the LORD your God did with MirJam on the way when you moved out of Egypten.
+XREF: Leu. 13.; Leu. 14.; Num. 12.
+24:10 When you lend your neighbor any debt, then you shall not go into his house and take a pledge from him,
+24:11 but you shall stand outside, and he to whom you lend shall bring his pledge out to you.
+24:12 But if he is a needy one, then you shall not lie down to sleep over his pledge,
+24:13 but you shall give him back his pledge when the sun goes down, that he sleep in his garment and bless you. That will be a righteousness to you before the LORD your God.
+24:14 You shall not withhold his wage from the needy and poor, whether he be of your brothers or of the strangers who are in your land and within your gate,
+24:15 but you shall give him his wage on the day, so that the sun does not go down over it; for he is needy and sustains his soul with it; so that he not call on the LORD against you, and it be sin to you.
+XREF: Leu. 19.
+24:16 The fathers shall not die for the children, nor the children for the fathers, but each one shall die for his own sin.
+24:17 You shall not bend the right of the stranger and of the orphan, and you shall not take the widow's garment as a pledge.
+24:18 For you shall remember that you have been a servant in Egypten, and the LORD your God has redeemed you from there. Therefore I command you that you do such.
+XREF: Ezech. 18.
+24:19 When you have harvested on your field and have forgotten a sheaf on the field, then you shall not turn back to fetch it, but it shall be the stranger's, the orphan's, and the widow's, so that the LORD your God bless you in all the works of your hands.
+24:20 When you have shaken your olive tree, then you shall not shake after; it shall be the stranger's, the orphan's, and the widow's.
+24:21 When you have gathered your vineyard, then you shall not glean after; it shall be the stranger's, the orphan's, and the widow's.
+24:22 And you shall remember that you have been a servant in Egypt-land. Therefore I command you that you do such.
+XREF: Leu. 19.; Leu. 23.

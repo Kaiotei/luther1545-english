@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 58
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+58:1 Ein gülden Kleinod Dauids / vor zu singen / das er nicht vmbkeme.
+58:2 SEid jr denn stum / das jr nicht reden wolt was recht ist / Vnd richten was gleich ist / jr Menschen kinder?
+58:3 Ja mutwillig thut jr Vnrecht / im Lande / Vnd gehet stracks durch mit ewren henden zu freueln.
+58:4 Die Gottlosen sind verkeret von Mutter leib an / Die Lügner jrren von Mutter leib an.
+NOTE: Das ist / Art ist nicht gut / vnd lesst von art nicht.
+58:5 Jr wüten ist gleich wie das wüten einer Schlangen / Wie eine taub Otter / die jr ohr zustopfft.
+58:6 Das sie nicht höre die stimme des Zeuberers / Des Beschwerers / der wol beschweren kan.
+58:7 GOtt zubrich jre Zeene in jrem maul / Zestosse HERR die Backenzeene der jungen Lewen.
+58:8 Sie werden zergehen wie Wasser / das da hin fleusst / Sie zielen mit jren Pfeilen / Aber dieselben zubrechen.
+58:9 Sie vergehen wie eine Schnecke verschmachtet / Wie ein vnzeitige Geburt eines Weibes / sehen sie die Sonne nicht.
+58:10 Ehe ewre Dornen reiff werden am Dornstrauche / Wird sie dein zorn so frisch wegreissen.
+NOTE: Das ist / Ehe denn sie es halb da hin bringen / da hin sie es haben wöllen / wird sie Gottes zorn zerstören / vnd den Gerechten helffen.
+58:11 DEr Gerecht wird sich frewen / wenn er solche Rache sihet / Vnd wird seine füsse baden in des Gottlosen blut.
+NOTE: Das ist / Die Rache wird grösser werden denn jemands begert / Das / wo er einen tropffen bluts vnd Rache begert / wird sein so viel sein / das er möcht drinnen baden.
+58:12 Das die Leute werden sagen / Der Gerechte wird sein ja geniessen / Es ist ja noch Gott Richter auff Erden.

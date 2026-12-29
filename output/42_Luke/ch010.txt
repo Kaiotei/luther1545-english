@@ -1,0 +1,58 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 10
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 After that the Lord set apart another seventy, and sent them, yes, two and two, before him, into all cities and places where he wanted to come.
+10:2 And he said to them, The harvest is great, but the workers are few. Ask the Lord of the harvest, that he send workers into his harvest.
+10:3 Go. See, I send you as the lambs in the midst of the wolves.
+10:4 Carry no purse, nor bag, nor shoe, and greet no one on the street.
+XREF: Matt. 9; Matt. 10; Mar. 6.
+10:5 Wherever you come into a house, first say, Peace be in this house.
+10:6 And if a child of peace is there, your peace will rest on him. But if not, your peace will turn back to you.
+10:7 But stay in that same house, eat and drink what they have. For a worker is worthy of his wage. You shall not go from one house to another.
+XREF: 1. Tim. 5.
+10:8 And wherever you come into a city, and they receive you, eat what is set before you,
+10:9 and heal the sick who are there, and tell them, The kingdom of God has come near to you.
+10:10 But wherever you come into a city where they do not receive you, go out onto their streets, and say,
+10:11 Even the dust that has hung on us from your city we strike off onto you. Yet you shall know that the kingdom of God has been near to you.
+10:12 I say to you, it will go more bearably for Sodom on that day than for such a city.
+XREF: Matt. 10.
+10:13 Woe to you, Chorazin. Woe to you, Bethsaida. For if such deeds had happened at Tyre and Sidon as have happened among you, they would long ago have sat in sack and in ashes, and done repentance.
+10:14 Yet it will go more bearably for Tyre and Sidon at the judgment than for you.
+10:15 And you, Capernaum, who are lifted up to heaven, you will be thrust down into hell.
+10:16 Whoever hears you hears me. And whoever despises you despises me. But whoever despises me despises the one who has sent me.
+XREF: Matt. 11; Matt. 10.
+10:17 But the seventy came back with joy, and said, Lord, the devils also are subject to us in your name.
+10:18 But he said to them, I indeed saw Satan fall from heaven like a lightning.
+10:19 See, I have given you power to tread on serpents and scorpions, and over all the power of the enemy, and nothing will harm you.
+10:20 Yet do not rejoice in this, that the spirits are subject to you. But rejoice that your names are written in heaven.
+10:21 At that hour Jhesus rejoiced in the spirit, and said, I praise you, Father and LORD of heaven and earth, that you have hidden such things from the wise and the clever, and have revealed them to the unspeaking. Yes, Father, thus it was well-pleasing before you.
+10:22 All things are handed over to me by my Father. And no one knows who the Son is except only the Father, nor who the Father is except only the Son, and the one to whom the Son will reveal it.
+XREF: Matt. 11; Joh. 1.
+10:23 And he turned to his disciples, and said in particular, Blessed are the eyes that see what you see.
+10:24 For I say to you, many prophets and kings wanted to see what you see, and have not seen it, and to hear what you hear, and have not heard it.
+XREF: Matt. 13.
+10:25 And see, a Scripture-learned one stood up, tried him, and said, Master, what must I do, that I inherit eternal life?
+10:26 But he said to him, How does it stand written in the Law? How do you read?
+10:27 He answered and said, You shall love God your LORD, from the whole heart, from the whole soul, from all powers, and from the whole mind, and your neighbor as yourself.
+10:28 But he said to him, You have answered right. Do that, and you will live.
+XREF: Deut. 6.
+10:29 But he wanted to justify himself, and said to Jhesu, Who then is my neighbor?
+10:30 Then Jhesus answered and said, A human went down from Jerusalem to Jericho, and fell among the murderers. They stripped him, and struck him, and went away, and left him lying half dead.
+10:31 But it happened by chance that a priest went down that same street, and when he saw him, he went past.
+10:32 Likewise also a Levite, when he came by the place and saw him, he went past.
+10:33 But a Samaritan traveled, and came there, and when he saw him, he pitied him,
+10:34 went to him, bound his wounds, and poured oil and wine into them, and lifted him onto his animal, and led him into the lodging, and cared for him.
+10:35 The next day he traveled, and drew out two groschen, and gave them to the host, and said to him, Care for him. And if you spend anything more, I will pay you when I come back.
+10:36 Which of these three do you think was the neighbor to the one who had fallen among the murderers?
+NOTE: The neighbor is not alone the one who does good, but also the one who needs the good deed. For we are all neighbors to one another.
+10:37 He said, The one who did the mercy to him. Then Jhesus said to him, So go, and do the same.
+10:38 But it happened, while they walked, he went into a market-town. There was a woman named Martha, who received him into her house.
+10:39 And she had a sister who was called Maria, who sat herself at Jhesus's feet, and listened to his speech.
+10:40 But Martha made herself much to do, to serve him. And she stepped up, and said, Lord, do you not ask about it, that my sister lets me serve alone? Do tell her that she also take hold of it.
+10:41 But Jhesus answered and said to her, Martha, Martha, you have much care and toil.
+10:42 But one thing is needful. Maria has chosen the good part. That shall not be taken from her.

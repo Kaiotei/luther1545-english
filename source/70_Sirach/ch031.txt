@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 31
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 WAchen nach Reichthum verzehret den Leib / Vnd darumb sorgen / lesst nicht schlaffen.
+31:2 Wenn einer ligt vnd sorget / so wachet er jmer auff / Gleich wie grosse kranckheit jmer auffweckt.
+31:3 DEr ist Reich / der da erbeitet vnd samlet Geld / Vnd höret auff / vnd geneusst sein auch.
+31:4 Der ist aber Arm / der da erbeitet / deiet nicht / Vnd wenn er schon auffhöret / so ist er doch ein Bettler.
+31:5 WEr Geld lieb hat / der bleibet nicht on sünde / Vnd wer vergenglichs vnd gesucht / der wird mit vergehen.
+31:6 VJel komen zu vnfal vmb Gelds willen / vnd verderben drüber / fur jren augen.
+31:7 Die jm opffern / die stürtzt es / Vnd die vnfursichtigen fehet es.
+NOTE: Die dem Mammon dienen / Wie S. Paulus auch sagt / Das Geitz sey Abgötterey / Vnd die Geitzigen sind des Mammon Pfaffen vnd Diener.
+31:8 8Ol dem Reichen / der vnstrefflich funden wird / vnd nicht das Geld sucht /
+31:9 Wo ist der? so wöllen wir jn loben / Denn er thut gros ding vnter seinem Volck.
+31:10 Der bewert hierin vnd rechtschaffen erfunden ist / der wird billich gelobet. Er kunde wol vbels thun / vnd thets doch nicht / schaden thun / vnd thets auch nicht /
+31:11 Darumb bleiben seine Güter / vnd die Heiligen preisen seine Almosen.
+31:12 WEnn du bey eins reichen Mans tisch sitzest / so sperr deinen Rachen nicht auff /
+31:13 vnd dencke nicht / nie ist viel zu fressen.
+31:14 Sondern gedencke / das ein vntrewes auge / neidisch ist
+31:15 (denn was ist neidischer weder ein solch auge?) vnd weinet / wo es sihet einen zugreiffen.
+31:16 GReiff nicht nach allem / was du sihest /
+31:17 vnd nim nicht / das fur jm in der Schüssel ligt.
+31:18 Nims bey dir selbs abe / was dein Nehester gern oder vngern hat / Vnd halte dich vernünfftig in allen stücken.
+31:19 JSs wie ein Mensch / was dir furgesetzt ist / Vnd friss nicht zu seer / Auff das man dir nicht gram werde.
+NOTE: Nicht wie ein Saw.
+31:20 VMb der Zucht willen höre du am ersten auff / Vnd sey nicht ein vnsetiger Fras / das du nicht vngunst erlangest.
+31:21 Wenn du bey vielen sitzest / So greiff nicht am ersten zu.
+31:22 EJn sittiger Mensch / lesst jm am geringen genügen / drumb darff er in seinem Bette nicht so keichen.
+31:23 Vnd wenn der Magen messig gehalten wird / so schlefft man sanfft / So kan einer des morgens früe auffstehen / vnd ist fein bey sich selbs.
+31:24 Aber ein vnsettiger Fras / schlefft vnrügig / vnd hat das grimmen vnd Bauchwehe.
+31:25 WEnn du zu viel gessen hast / so stehe auff / vnd gehe weg / vnd lege dich zur ruge.
+31:26 MEin Kind / gehorche mir / vnd verachte mich nicht / Das dich zuletzt meine wort nicht treffen.
+31:27 Nim dir etwas fur zu erbeiten / So widerferet dir keine Kranckheit.
+31:28 EJnen kostfreien Man / loben die Leute / vnd sagen / Er sey ein ehrlicher Man / Vnd solches ist ein guter rhum.
+31:29 Aber von einem kargen Filtze / redet die gantze Stad vbel / vnd man saget recht daran.
+31:30 SEy nicht ein Weinseuffer / Denn der Wein bringet viel Leute vmb.
+31:31 DJe esse prüfet das gelötet Eisenwerg / Also prüfet der Wein / der freueln hertzen / wenn sie truncken sind.
+31:32 DEr Wein erquickt den Menschen das Leben / so man jn messiglich trinckt /
+31:33 Vnd was ist das Leben / da kein wein ist?
+31:34 Der wein ist geschaffen / das er Menschen frölich sol machen.
+31:35 Der wein / zur notdurfft getruncken / erfrewet Leib vnd Seel /
+31:36 Aber so man sein zu viel trincket / bringet er das hertzleid.
+31:37 DJe Trunckenheit macht einen tollen Narren noch töller /
+31:38 Das er trotzt vnd pocht / Bis er wol geblewet / geschlagen vnd verwund wird.
+31:39 SChilt deinen Nehesten nicht beim Wein / vnd schmehe jn nicht in seiner Freude /
+31:40 Gib jm nicht böse wort / vnd begegne jm nicht mit harter rede.

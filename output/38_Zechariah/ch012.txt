@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Zechariah (Sacharja) 12
+# German short name: Sach
+# Folder: 38_Zechariah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 This is the burden of the word from the LORD over Jsrael, says the LORD, who spreads out the heaven, and founds the earth, and makes the breath of the human in him.
+12:2 Behold, I will make Jerusalem a reeling-cup for all peoples who are round about; for it will also apply to Juda when Jerusalem is besieged.
+12:3 Yet at that same time I will make Jerusalem a burden-stone for all peoples. All who want to lift that same away shall cut themselves on it; for all the heathen on earth will gather themselves against her.
+12:4 At that time, says the LORD, I will make all horses shy, and their riders afraid. But over Jerusalem I will have my eyes open, and plague all the horses of the peoples with blindness.
+12:5 And the princes in Juda will say in their heart, Let the citizens of Jerusalem only be of good courage to me, in the LORD Zebaoth their God.
+12:6 At that time I will make the princes of Juda a fiery oven in the wood, and a torch in the straw, so that they consume, both on the right and on the left, all peoples round about. And Jerusalem shall also remain further in her place at Jerusalem.
+12:7 And the LORD will rescue the huts of Juda, as in former times, so that the house of Dauid not boast highly, nor the citizens at Jerusalem, against Juda.
+12:8 At that time the LORD will shield the citizens at Jerusalem, and it will happen that whoever is weak among them at that time will be like Dauid, and the house of Dauid will be like God's house, like the angel of the LORD before them.
+12:9 And at that time I will think to destroy all heathen who have gone against Jerusalem.
+12:10 But over the house of Dauid, and over the citizens at Jerusalem, I will pour out the Spirit of grace and of prayer; for they will look on me, whom those have pierced, and will lament him as one laments an only child, and will grieve over him as one grieves over a first child.
+XREF: Joh. 19.
+12:11 At that time there will be a great lament at Jerusalem, as there was at Hadadrimon in the field of Megiddo.
+12:12 And the land will lament, each family by itself: the family of the house of Dauid by itself, and their women by itself; the family of the house of Nathan by itself, and their women by itself;
+12:13 the family of the house of Leui by itself, and their women by itself; the family of Simei by itself, and their women by itself;
+12:14 so all the remaining families, each one by itself, and their women also by itself.
+XREF: 4. Re. 23; 2. Par. 35.

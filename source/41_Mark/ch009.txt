@@ -1,0 +1,68 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 9
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 Vnd er sprach zu jnen / Warlich ich sage euch / Es stehen etliche hie / die werden den tod nicht schmecken / Bis das sie sehen das Reich Gottes mit Krafft komen.
+XREF: Mat. 10.
+9:2 VND nach sechs tagen / nam Jhesus zu sich Petrum / Jacobum vnd Johannem / vnd füret sie auff einen hohen Berg besonders alleine / vnd verkleret sich fur jnen.
+9:3 Vnd seine Kleider wurden helle vnd seer weis / wie der Schnee / das sie kein Ferber auff erden kan so weis machen.
+9:4 Vnd es erschein jnen Elias mit Mose / vnd hatten eine rede mit Jhesu.
+9:5 Vnd Petrus antwortet / vnd sprach zu Jhesu / Rabbi / hie ist gut sein / Lasset vns drey Hütten machen / Dir eine / Mosi eine / vnd Elias eine.
+9:6 Er wuste aber nicht was er redet / denn sie waren verstörtzt.
+9:7 Vnd es kam eine Wolcken / die vberschattet sie. Vnd eine stimme fiel aus der wolcken / vnd sprach / Das ist mein lieber Son / den solt jr hören.
+9:8 Vnd bald darnach sahen sie vmb sich / vnd sahen niemand mehr / denn allein Jhesum bey jnen.
+9:9 Da sie aber vom berge erab giengen / verbot jnen Jhesus / das sie niemand sagen solten / was sie gesehen hatten / Bis des menschen Son aufferstünde von den Todten.
+9:10 Vnd sie behielten das wort bey sich / Vnd befragten sich vnternander / Was ist doch das aufferstehen von den Todten?
+XREF: Mat. 17; Luc. 9.
+9:11 VND sie fragten jn / vnd sprachen / Sagen doch die Schrifftgelerten / das Elias mus vor komen?
+9:12 Er antwortet aber / vnd sprach zu jnen / Elias sol ja zuuor komen / vnd alles wider zu recht bringen / Dazu des menschen Son sol viel leiden vnd verachtet werden / Wie denn geschrieben stehet.
+9:13 Aber ich sage euch / Elias ist komen / Vnd sie haben an jm gethan / was sie wolten / nach dem von jm geschrieben stehet.
+XREF: Mal. 3.
+9:14 VND er kam zu seinen Jüngern / vnd sahe viel volcks vmb sie / vnd Schrifftgelerten / die sich mit jnen befrageten.
+9:15 Vnd als bald da alles Volck jn sahe / entsatzten sie sich / lieffen zu / vnd grüsseten jn.
+9:16 Vnd er fragete die Schrifftgelerten / Was befraget jr euch mit jnen?
+9:17 Einer aber aus dem Volck antwortet / vnd sprach / Meister / Jch habe meinen Son her bracht zu dir / der hat einen sprachlosen Geist /
+9:18 vnd wo er jn erwisschet / so reisset er jn / vnd schewmet vnd knirsschet mit den zeenen / vnd verdorret. Jch habe mit deinen Jüngern geredt / das sie jn austrieben / vnd sie könnens nicht.
+XREF: Mat. 17; Luc. 9.
+9:19 Er antwortet jm aber / vnd sprach / O du vngleubiges Geschlecht / wie lange sol ich bey euch sein? wie lange sol ich mich mit euch leiden? Bringet jn her zu mir.
+9:20 Vnd sie brachten jn her zu jm. Vnd als bald da jn der Geist sahe / reis er jn / vnd fiel auff die erden / vnd waltzet sich vnd schewmet.
+9:21 Vnd er fraget seinen Vater / Wie lange ists / das jm widerfaren ist? Er sprach / Von kind auff /
+9:22 vnd offt hat er jn in fewr vnd wasser geworffen / das er jn vmbbrechte. Kanstu aber was / so erbarm dich vnser / vnd hilff vns.
+9:23 Jhesus aber sprach zu jm / Wenn du kündest gleuben / Alle ding sind müglich dem der da gleubet.
+9:24 Vnd als bald schrey des kindes Vater mit threnen / vnd sprach / Jch gleube / Lieber HErr Hilff meinem vnglauben.
+9:25 DA nu Jhesu sahe / das das Volck zulieff / bedrawet er den vnsaubern Geist / vnd sprach zu jm / Du sprachloser vnd tauber Geist / Jch gebiete dir / das du von jm ausfarest / vnd farest hinfurt nicht in jn.
+9:26 Da schrey er / vnd reis jn seer / vnd fur aus / Vnd er ward als were er tod / Das auch viel sagten / er ist tod.
+9:27 Jhesus aber ergreiff jn bey der hand / vnd richtet jn auff / Vnd er stund auff.
+9:28 Vnd da er heim kam / Frageten jn seine Jünger besonders / Warumb kundten wir jn nicht austreiben?
+9:29 Vnd er sprach / Diese Art kan mit nichte aus faren / denn durch beten vnd fasten.
+9:30 VND sie giengen von dannen hinweg / vnd wandelten durch Galileam / vnd er wolte nicht / das es jemand wissen solt.
+9:31 Er leret aber seine Jünger / vnd sprach zu jnen / Des menschen Son wird vberantwortet werden in der Menschen hende / vnd sie werden jn tödten / Vnd wenn er getödtet ist / so wird er am dritten tage aufferstehen.
+9:32 Sie aber vernamen das wort nicht / vnd furchten sich jn zu fragen.
+XREF: Mat. 17; Luc. 9.
+9:33 VND er kam gen Capernaum / Vnd da er daheim war / fraget er sie / Was handelt jr mit einander auff dem wege?
+9:34 Sie aber schwigen / Denn sie hatten mit einander auff dem wege gehandelt / welcher der grössest were?
+9:35 Vnd er satzte sich vnd rieff den Zwelffen / vnd sprach zu jnen / So jemand wil der Erste sein / der sol der Letzte sein fur allen / vnd aller Knecht.
+9:36 Vnd er nam ein Kindlin / vnd stellet es mitten vnter sie / vnd hertzete dasselbige / vnd sprach zu jnen /
+9:37 Wer ein solches Kindlin in meinem Namen auffnimpt / Der nimpt Mich auff / Vnd wer mich auffnimpt / der nimpt nicht mich auff / sondern Den / der mich gesand hat.
+XREF: Mat. 18; Luc. 9; Mat. 10.
+9:38 JOhannes aber antwortet jm / vnd sprach / Meister / Wir sahen einen / der treib Teufel in deinem Namen aus / welcher vns nicht nachfolget / Vnd wir verbotens jm / darumb das er vns nicht nachfolget.
+9:39 Jhesus aber sprach / Jr solts jm nicht verbieten / Denn es ist niemand der eine That thue in meinem Namen / vnd müge bald vbel von mir reden.
+9:40 Wer nicht wider vns ist / der ist fur vns.
+9:41 Wer aber euch trencket mit einem Becher wassers / in meinem Namen / darumb das jr Christum angehöret / Warlich / Jch sage euch / Es wird jm nicht vnuergolten bleiben.
+9:42 Vnd wer der Kleinen einen ergert / die an Mich gleuben / dem were es besser / das jm ein Mülstein an seinen Hals gehenget würde / vnd ins Meer geworffen würde.
+XREF: Luc. 9; Mat. 18; Luc. 17.
+9:43 SO dich aber deine Hand ergert / So hawe sie abe / Es ist dir besser / das du ein Kröpel zum Leben eingehest / Denn das du zwo Hende habest / vnd farest in die Helle / in das ewige fewr /
+9:44 Da jr Wurm nicht stirbt / vnd jr Fewr nicht verlesscht.
+9:45 Ergert dich dein fus / So hawe jn abe / Es ist dir besser / das du Lam zum Leben eingehest / Denn das du zween füsse habest / vnd werdest in die Helle geworffen / in das ewige fewr /
+9:46 Da jr Wurm nicht stirbt vnd jr Fewr nicht verlesscht.
+9:47 Ergert dich dein Auge / so wirffs von dir / Es ist dir besser / das du Eineugig in das reich Gottes gehest / Denn das du zwey Augen habest / vnd werdest in das Hellische fewr geworffen /
+9:48 Da jr Wurm nicht stirbet / vnd jr Fewr nicht verlesscht.
+XREF: Jesa. 66.
+9:49 ES mus alles mit Fewr gesaltzen werden / vnd alles Opffer wird mit Saltz gesaltzt.
+NOTE: Jm alten Testament wird alles Opffer gesaltzen / vnd von allem opffer ward etwas verbrant mit fewer. Das zeucht Christus hie an / vnd leget es geistlich aus / nemlich / das durchs Euangelium / als durch ein fewr vnd saltz der alte mensch gecreutziget / verzeret / vnd wolgesaltzen wird. Denn vnser leib ist das rechte Opffer. Rom. 12 Wo aber das Saltz thum wird / vnd das Euangelium mit menschenlere verderbet / da ist kein würtzen mehr des alten Menschen / da wachsen denn maden. Saltz beisset aber darumb ist not gedult vnd friede haben im saltz.
+9:50 Das saltz ist gut / So aber das saltz thum wird / wo mit wird man würtzen? Habt saltz bey euch / vnd habt Friede vnternander.
+XREF: Mat. 5; Luc. 14.

@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 3
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 VND die Königin Esther keret sich auch zum HERRN / in solchem Todeskampff /
+3:2 vnd leget jre köstliche Kleider ab / vnd zog Trawrkleider an / vnd fur das edle Wasser vnd Balsam / strewet sie asschen vnd staub auff jr Heubt / vnd demütiget jren Leib mit fasten / vnd an allen örtern / da sie zuuor frölich gewest war / raufft sie jr Har aus /
+3:3 vnd betet zu dem Gott Jsrael / vnd sprach.
+3:4 HERR / Der du allein vnser König bist / hilff mir elenden / Jch hab keinen andern Helffer / denn dich / vnd die not ist fur augen.
+3:5 Jch hab von meinem Vater gehöret / HERR / das du Jsrael aus allen Heiden gesondert / vnd vnser Veter / von alters her / zum ewigen Erbe angenomen / vnd jnen gehalten / was du geredt hast.
+3:6 Wir haben fur dir gesündigt / Darumb hastu vns vbergeben in vnser Feinde hende. HERR / Du bist gerecht / Denn wir haben jre Götter geehret.
+3:7 ABer nu lassen sie jnen nicht dran benügen / das sie vns in grossem zwang halten / Sondern jren Sieg schreiben sie zu der macht jrer Götzen / vnd wöllen deine Verheissung zu nicht machen / vnd dein Erbe ausrotten / vnd den Mund dere / so dich loben / verstopffen / vnd die Ehre deines Tempels vnd Altars vertilgen. Vnd den Heiden das maul auffthun / zu preisen die macht der Götzen / vnd ewiglich zu rhümen einen sterblichen König.
+3:8 HERR gib nicht dein Scepter denen / die nichts sind / das sie nicht vnsers jamers spotten / Sondern wende jr furnemen vber sie vnd zeichne den / der das wider vns anrichtet.
+3:9 GEdenck an vns HERR / vnd erzeige dich in vnser not / Vnd stercke mich HERR / du König aller Götter vnd Herrschafften. Lere mich wie ich reden sol fur dem Lewen / vnd wende sein hertz / das er vnserm Feinde gram werde / Auff das er selbs / sampt seinem Anhang vmbkome.
+3:10 Vnd errette vns durch deine Hand / vnd hilff mir deiner Magd / die kein ander hülffe hat / denn dich HERR alleine / der du alle ding weissest /
+3:11 Vnd erkennest / das ich keine freude habe an der Ehre / die ich bey den Gottlosen habe / auch keine lust an der heidnischen vnd frembden Heyrat. Du weissest das ichs thun mus vnd nicht achte den herrlichen Schmuck / den ich auff meinem Heubte trage / wenn ich prangen mus / Sondern halts wie ein vnrein tuch / vnd trags nicht ausser dem geprenge. Auch hab ich nie mit Haman gessen / noch freude gehabt am königlichen Tissch / noch getruncken vom Opfferwein. Vnd deine Magd hat sich nie gefrewet / sint ich bin hieher gebracht / bis auff diese zeit /
+3:12 On dein allein HERR / du Gott Abraham. Erhöre die stim der verlassenen / du starcker Gott vber alle / Vnd errette vns von der Gottlosen hand / vnd erlöse mich aus meinen nöten.

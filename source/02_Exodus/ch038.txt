@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 38
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+38:1 VND machte den Brandopffersaltar von foern holtz / fünff ellen lang vnd breit / gleich vierecket / vnd drey ellen hoch.
+NOTE: Brandopffersaltar.
+38:2 Vnd machte vier Hörner die aus jm giengen / auff seinen vier ecken / vnd vberzog jn mit ertz.
+38:3 Vnd macht allerley gerete zu dem Altar / Aschentöpffe / schauffeln / becken / kreuel / kolpfannen / alles von ertz.
+38:4 Vnd macht am Altar ein Gitter / wie ein netze / von ertz vmbher / von vnten auff bis an die helfft des Altars.
+38:5 Vnd gos vier Rincken / an die vier ort des ehrnen gitters zu stangen /
+38:6 Die selben macht er von foern holtz / vnd vberzog sie mit ertz /
+38:7 vnd thet sie in die rincken an den seiten des Altars / das man jn da mit trüge. Vnd machet jn inwendig hol.
+XREF: Exo. 27.; 2. Par. 1.
+38:8 VND macht das Handfas von ertz / vnd seinen Fus auch von ertz / gegen den Weibern / die fur der thür der Hütten des Stiffts dieneten.
+NOTE: Handfas.
+NOTE: Diese Weiber waren die andechtigen Widwen vnd Weiber / die mit fasten vnd beten fur der Hütten Gott dienten / Wie 1. Reg. 2. zeiget. Vnd Paulus 1. Tim. 5. beschreibet. Wie auch S. Lucas die heilige Prophetin Hanna rühmet / Luc. 2.
+XREF: Exo. 30.
+38:9 VND er machte einen Vorhof gegen Mittag mit einem vmbhang / hundert ellen lang / von gezwirnter weisser seiden /
+NOTE: Vorhof mit seinen vmbhengen.
+38:10 mit jren zwenzig seulen / vnd zwenzig füssen von ertz / aber jre kneuffe vnd reiffe von silber.
+38:11 Des selben gleichen gegen Mitternacht hundert ellen / mit zwenzig seulen / vnd zwenzig füssen / von ertz / aber jre kneuffe vnd reiffe von silber.
+38:12 Gegen dem Abend aber funffzig ellen / mit zehen seulen / vnd zehen füssen / aber jre kneuffe vnd reiffe von silber.
+38:13 Gegen dem Morgen aber funffzig ellen /
+38:14 Funffzehen ellen auff jglicher seiten des thors
+38:15 am Vorhof / ja mit drey seulen / vnd dreien füssen.
+38:16 Das alle vmbheng des Vorhofs waren von gezwirneter weisser seiden /
+38:17 vnd die füsse der seulen von ertz / vnd jre kneuffe vnd reiffe von silber / also / das jre köpffe vberzogen waren mit silber / Aber jre reiffe waren silbern an allen seulen des Vorhofs.
+XREF: Exo. 27.
+38:18 VND das Tuch in dem thor des Vorhofs / macht er gestick von geler seiden / scharlacken / rosinrot vnd gezwirneter weisser seiden / zwentzig ellen lang / vnd fünff ellen hoch / nach der mas der Vmbhenge des Vorhofs.
+38:19 Da zu vier seulen / vnd vier füsse von ertz / vnd jre kneuffe von silber / vnd jre köpffe vberzogen / vnd jre reiffe silbern.
+38:20 Vnd alle negel der Wonung vnd des Vorhofs rings rumb waren von ertz.
+XREF: Exo. 27.
+38:21 DAS ist nu die summa zu der Wonung des Zeugnis / die erzelet ist / wie Mose gesagt hat / zum Gottesdienst der Leuiten / vnter der hand Jthamar Aarons des Priesters son.
+38:22 Die Bezaleel der son Vri / des sons Hur / vom stam Juda machte / alles wie der HERR Mose geboten hatte /
+38:23 Vnd mit jm Ahaliab / der son Ahisamach / vom stam Dan / ein Meister zu schneiten / zu wircken / vnd zu sticken mit geler seiden / scharlacken / rosinrot / vnd weisser seiden.
+38:24 ALes Golde / das vererbeit ist in diesem gantzen Werck des Heiligthums / das zur Webe gegeben ward / ist neun vnd zwentzig Centner / sieben hundert vnd dreissig Sekel / nach dem sekel des Heiligthums.
+NOTE: Summa des golds / silbers / vnd ertz das in diesem werck verarbeitet ist.
+38:25 Des Silbers aber / das von der Gemeine kam / war hundert Centner / tausent sieben hundert fünff vnd sechzig Sekel / nach dem sekel des Heiligthums.
+38:26 So manch Heubt / so manch halber sekel / nach dem sekel des Heiligthums / von allen die gezelet wurden / von zwentzig jaren an vnd drüber / Sechs hundert mal tausent / drey tausent / fünff hundert vnd funffzig.
+38:27 AVs den hundert Centnern silbers / gos man die füsse des Heiligthums / vnd die füsse des Furhangs / hundert füsse aus hundert Centner / ja einen Centner zum fus.
+38:28 Aber aus den tausent / sieben hundert / vnd fünff vnd siebenzig Sekel / wurden gemacht der seulen kneuffe / vnd jre köpffe vberzogen / vnd jre reiffe.
+38:29 DJe Webe aber des Ertzs war / siebenzig Centner / zwey tausent vnd vier hundert Sekel.
+38:30 Daraus wurden gemacht die füsse / in der thür der Hütten des Stiffts. Vnd der ehrne Altar / vnd das ehrne Gitter dran / vnd alles gerete des Altars.
+38:31 Dazu die füsse des Vorhofs rings rumb / vnd die füsse des thors am Vorhofe / alle negel der Wonung / vnd alle negel des Vorhofs rings rumb.

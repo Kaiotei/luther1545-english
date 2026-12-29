@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 98
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+98:1 Ein Psalm. Singet dem HERRN ein newes Lied / Denn er thut Wunder. ER sieget mit seiner Rechten / vnd mit seinem heiligen Arm.
+98:2 Der HERR lesst sein Heil verkündigen / Fur den Völckern lesst er seine Gerechtigkeit offenbaren.
+98:3 Er gedencket an seine Gnade vnd Warheit / dem hause Jsrael / Aller welt ende sehen das Heil vnsers Gottes.
+98:4 JAuchzet dem HERRN alle Welt / Singet / rhümet vnd lobet.
+98:5 Lobet den HERRN mit Harffen / Mit Harffen vnd Psalmen.
+98:6 Mit Drometen vnd Posaunen / Jauchzet fur dem HERRN dem Könige.
+98:7 Das Meer brause vnd was drinnen ist / Der Erdboden vnd die drauff wonen.
+98:8 Die Wasserströme frolocken / Vnd alle Berge seien frölich.
+98:9 Fur dem HERRN / denn er kompt das Erdreich zu richten / Er wird den Erdboden richten mit Gerechtigkeit / vnd die Völcker mit Recht.

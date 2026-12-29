@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 23
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 PAulus aber sahe den Rat an / vnd sprach / Jr Menner / lieben Brüder / Jch habe mit allem guten Gewissen gewandelt fur Gott bis auff diesen tag.
+23:2 Der Hohepriester aber Ananias befalh denen die vmb jn stunden / das sie jn auffs maul schlügen.
+23:3 Da sprach Paulus zu jm / Gott wird dich schlahen / du getünchte wand. Sitzestu vnd richtest mich nach dem Gesetze / vnd heissest mich schlahen wider das Gesetze?
+23:4 Die aber vmb her stunden / sprachen / Schiltestu den Hohenpriester Gottes?
+23:5 Vnd Paulus sprach / Lieben Brüder / ich wust es nicht / das er der Höhepriester ist / Denn es stehet geschrieben / Dem Obersten deines Volcks soltu nicht fluchen.
+XREF: Exo. 22.
+23:6 ALs aber Paulus wuste / das ein teil Saduceer war / vnd das ander teil Phariseer / rieff er im Rat / Jr menner / lieben Brüder / Jch bin ein Phariseer vnd eines Phariseers son / Jch werde angeklaget vmb der hoffnung vnd aufferstehung willen der Todten.
+NOTE: Phariseer.
+23:7 Da er aber das saget / ward ein Auffrhur vnter den Phariseern vnd Saduceern / vnd die menge zurspaltet sich.
+23:8 Denn die Saduceer sagen / es sey keine Aufferstehung / noch Engel / noch Geist / die Phariseer aber bekennens beides.
+23:9 Es ward aber ein gros geschrey / Vnd die Schrifftgelerten der Phariseer teil stunden auff / stritten vnd sprachen / Wir finden nichts arges an diesem Menschen. Hat aber ein Geist oder ein Engel mit jm geredt / so können wir mit Gott nicht streitten.
+23:10 Da aber die Auffrhur gros ward / besorget sich der öberste Heubtman / sie möchten Paulum zureissen / vnd hies das Kriegsuolck hin ab gehen / vnd jn von jnen reissen / vnd in das Lager füren.
+XREF: Phil. 3; Mat. 22.
+23:11 DEs andern tages aber in der nacht / stund der HErr bey jm / vnd sprach / Sey getrost Paule / Denn wie du von mir zu Jerusalem gezeuget hast / Also mustu auch zu Rom zeugen.
+23:12 DA es aber tag ward / schlugen sich etliche Jüden zusamen / vnd verbanneten sich / weder zu essen noch zu trincken / bis das sie Paulum getödtet hetten.
+23:13 Jrer aber waren mehr denn vierzig / die solchen bund machten /
+23:14 Die tratten zu den Hohenpriestern vnd Eltesten / vnd sprachen / wir haben vns hart verbannet / nichts an zu beissen / bis wir Paulum getödtet haben.
+23:15 So thut nu kund dem Oberheubtman / vnd dem Rat / das er jn morgens zu euch füre / als woltet jr jn bas verhören / Wir aber sind bereit jn zu tödten / ehe denn er fur euch kompt.
+23:16 DA aber Paulus schwester Son den Anschlag höret / kam er dar / vnd gieng in das Lager / vnd verkündigets Paulo.
+23:17 Paulus aber rieff zu sich einen von den Vnterheubtleuten / vnd sprach / Diesen Jüngling füre hin zu dem Obernheubtman / denn er hat jm etwas zu sagen.
+23:18 Der nam jn an / vnd füret jn zum Obernheubtman / vnd sprach / Der gebunden Paulus rieff mir zu sich / vnd bat mich / diesen Jüngling zu dir zufüren / der dir etwas zu sagen habe.
+23:19 Da nam jn der Oberheubtman bey der hand / vnd weich an einen sondern Ort / vnd fraget jn / Was ists / das du mir zu sagen hast?
+23:20 Er aber sprach / Die Jüden sind eins worden / dich zu bitten / das du morgen Paulum fur den Rat bringen lassest / als wolten sie jn bas verhören.
+23:21 Du aber trawe jnen nicht / Denn es halten auff jn mehr denn vierzig Menner vnter jnen / die haben sich verbannet / weder zu essen noch zu trincken / bis sie Paulum tödten / Vnd sind itzt bereit / vnd warten auff deine verheissung.
+23:22 DA lies der Oberheubtman den Jüngling von sich / vnd gebot jm / das er niemand sagete / das er jm solchs eröffnet hette.
+23:23 Vnd rieff zu sich zween Vnterheubtleuten / vnd sprach / Rüstet zwey hundert Kriegsknecht / das sie gen Cesarien ziehen / vnd siebenzig Reuter / vnd zwey hundert Schützen / auff die dritte stund der nacht /
+23:24 vnd die Thiere richtet zu / das sie Paulum drauff setzen / vnd bringen jn bewaret zu Felix dem Landpfleger /
+23:25 Vnd schreib einen Brieff / der hielt also.
+23:26 CLaudius Lysias / Dem theweren Landpfleger Felix / Freude zuuor.
+23:27 Diesen Man hatten die Jüden gegriffen / vnd wolten jn getödtet haben. Da kam ich mit dem Kriegsuolck da zu / vnd reis jn von jnen / vnd erfur das er ein Römer ist.
+23:28 Da ich aber mich wolte erkündigen der Vrsache / darumb sie jn beschüldigeten / füret ich jn in jren Rat.
+23:29 Da befand ich / das er beschüldiget ward von den Fragen jres Gesetzes / Aber keine anklage hatte / des Todes oder der bande werd.
+23:30 Vnd da fur mich kam / Das etliche Jüden auff jn hielten / sandte ich jn von stund an zu dir / vnd entbot den Klegern auch / das sie fur dir sagten / was sie wider jn hetten. Gehab dich wol.
+23:31 DJe Kriegsknechte / wie jnen befolhen war / namen Paulum / vnd füreten jn hin bey der nacht gen Antipatriden.
+23:32 Des andern tages aber liessen sie die Reuter mit jm ziehen / vnd wandten widerumb zum Lager.
+23:33 Da die gen Cesarien kamen / vberantworten sie den Brieff dem Landpfleger / vnd stelleten jm Paulum auch dar.
+23:34 Da der Landpfleger den Brieff las / fraget er / Aus welchem Lande er were? Vnd da er erkundet / das er aus Cilicia were / sprach er /
+23:35 Jch wil dich verhören / wenn deine Verkleger auch da sind. Vnd hies jn verwaren in dem richthause Herodis.

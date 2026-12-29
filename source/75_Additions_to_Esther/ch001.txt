@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 1
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 SO lautet aber der Brieff: Der grosse könig Artaxerxes von Jndia bis an Morenland / entbeut den hundert vnd sieben vnd zwenzig Fürsten / sampt den Vnterthanen / seinen Grus.
+NOTE: Dis stück möcht gelesen werden nach dem 3. Cap. im buch Esther.
+1:2 WJewol ich ein mechtiger König bin / vnd der grössest Herr auff Erden / hab ich doch mich meiner gewalt nicht wöllen vberheben / Sondern mich gevlissen / gnediglich vnd sanfft zu regieren / vnd den lieben Friede / des sich jederman frewet zu halten / Da mit ein jglicher rügiglich leben vnd werben möcht.
+1:3 Demnach hielt ich mit meinen Fürsten rat / wie solchs geschehen möchte. Da zeigt mir an Haman mein klügster / liebster vnd trewester Rat / der nach dem König der höhest ist / Wie ein Volck sey / das in allen Landen zerstrewet / sonderlich Gesetze halte / wider aller Lande vnd Leute weise / vnd stets der Könige gebot verachte / da durch sie Friede vnd einigkeit im Reich verhindern.
+1:4 DA wir nu vernamen / Das sich ein einiges Volck / wider alle Welt sperrete / vnd jr eigen Weise hielte / vnd vnsern Geboten vngehorsam were / Dadurch sie gros schaden theten / vnd Friede vnd einigkeit in vnserm Reich zerstöreten / Befolhen wir / das / welche Haman der öberst Fürst vnd der höhest nach dem Könige / vnser Vater / anzeigen wird / mit Weib vnd Kind / durch jrer Feinde schwert / on alle barmhertzigkeit vmbbracht / vnd niemand verschonet werde / Vnd das auff den vierzehenden tag Adar des zwelfften monden in diesem jare / Auff das die Vngehorsamen alle auff einen tag erschlagen werden / vnd ein bestendiger Friede in vnserm Reich bleiben müge.

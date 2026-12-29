@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 16
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 SArai Abrams weib gebar jm nichts / Sie hatte aber eine Egyptische magd / die hies Hagar.
+16:2 Vnd sie sprach zu Abram / Sihe / der HERR hat mich verschlossen / das ich nichts geberen kan / Lieber / lege dich zu meiner Magd / ob ich doch vieleicht aus jr mich bawen müge. Abram der gehorcht der stimme Sarai.
+NOTE: Sarai gibt Abram Hagar zum weibe etc.
+NOTE: Das ist / kinder kriegen.
+16:3 Da nam Sarai Abrams weib jr Egyptische magd Hagar / vnd gab sie Abram jrem Man zum Weibe / nach dem sie zehen jar im lande Canaan gewonet hatten.
+XREF: Psal. 127.; Exo. 2.
+16:4 VND er legt sich zu Hagar / die ward schwanger. Als sie nu sahe / das sie schwanger war / achtet sie jr Frawen geringe gegen sich.
+16:5 Da sprach Sarai zu Abram / Du thust vnrecht an mir / Jch hab meine Magd dir beygelegt / Nu sie aber sihet / das sie schwanger worden ist / mus ich geringe geachtet sein gegen jr / Der HERR sey Richter zwischen mir vnd dir.
+16:6 Abram aber sprach zu Sarai / Sihe / Deine Magd ist vnter deiner gewalt / thue mit jr wie dirs gefelt. DA sie nu Sarai wolt demütigen flohe sie von jr.
+NOTE: Hagar fleucht von Sarai.
+16:7 Aber der Engel des HERRN fand sie bey einem Wasserbrun in der wüsten / nemlich / bey dem Brun am wege zu Sur /
+16:8 der sprach zu jr / Hagar Sarai magd / wo komstu her? vnd wo wiltu hin? Sie sprach / Jch bin von meiner Frawen Sarai geflohen.
+16:9 Vnd der Engel des HERRN sprach zu jr / Kere vmb wider zu deiner Frawen / vnd demütige dich vnter jre hand.
+16:10 VND der Engel des HERRN sprach zu jr / Jch wil deinen Samen also mehren / das er fur grosser menge nicht sol gezelet werden.
+16:11 Weiter sprach der Engel des HERRN zu jr / Sihe / Du bist schwanger worden / vnd wirst einen Son geberen / des namen soltu Jsmael heissen / Darumb / das der HERR dein elend erhöret hat.
+NOTE: Heist Gott erhöret.
+16:12 Er wird ein wilder Mensch sein / Seine hand wider jderman / vnd jedermans hand wider jn / vnd wird gegen allen seinen Brüdern wonen.
+16:13 VND sie hies den Namen des HERRN / der mit jr redet / Du Gott sihest mich / denn sie sprach / Gewislich hie hab ich gesehen den / der mich hernach angesehen hat /
+16:14 Darumb hies sie den Brunnen / ein brunnen des Lebendigen / der mich angesehen hat / welcher Brun ist zwischen Kades vnd Bared.
+16:15 VND Hagar gebar Abram einen son / vnd Abram hies den Son / den jm Hagar gebar / Jsmael.
+NOTE: Ismael geborn im. 86. jar Abrams.
+16:16 Vnd Abram war sechs vnd achzig jar alt / da jm Hagar den Ismael gebar.

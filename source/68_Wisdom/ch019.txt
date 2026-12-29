@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Wisdom (Weisheit) 19
+# German short name: Weish
+# Folder: 68_Wisdom
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 ABer die Gottlosen vberfiel der zorn / on barmhertzigkeit bis zum ende.
+19:2 Denn er wuste zuuor wol / was sie künfftig thun würden / nemlich / Da sie jnen geboten hatten weg zu ziehen / vnd dazu sie mit vleis lassen geleiten / das sie es gerewen würde / vnd jnen nachjagen.
+19:3 Denn da sie noch leide trugen / vnd bey den Todtengrebern klagten / fielen sie auff ein anders thörlich fürnemen / das sie verfolgen wolten / als die Flüchtigen / welche sie doch mit flehen hatten ausgestossen.
+19:4 Aber es muste also gehen / das sie zu solchem ende kemen / wie sie verdienet hatten / vnd musten vergessen / was jnen widerfaren war / Auff das sie vollend die Straffe vberkemen / die noch dahinden war /
+19:5 Vnd dein Volck ein wunderliche Reise erfüre / jene aber ein newe weise des Todes fünden.
+19:6 DEnn die gantze Creatur / so jr eigen art hatte / verenderte sich widerumb / nach deinem Gebot / dem sie dienet / Auff das deine Kinder vnuerseert bewart wurden.
+19:7 Da war die Wolcke vnd beschattet das Lager / Da zuuor Wasser stund sahe man trocken Land erfur komen / Da ward aus dem Rotenmeer ein weg on hindernis / vnd aus den mechtigen Fluten ein grünes feld /
+19:8 Durch welchs gieng alles Volck / so vnter deiner Hand beschirmet ward / die solche wünderliche Wunder sahen /
+19:9 vnd giengen wie die Rosse an der weide / vnd lecketen wie die Lemmer / vnd lobten dich HERR der sie erlöset hatte.
+19:10 Denn sie gedachten noch daran / wie es ergangen war im elende / Wie die Erde an stat der geborne Thier / Fliegen brachte / vnd das Wasser an stat der Fische / Frösche die menge gab.
+19:11 Hernach aber sahen sie auch ein newe art der Vogel / da sie lüstern wurden / vnd vmb niedliche Speise baten /
+19:12 Denn es kamen jnen Wachteln vom Meer / jr lust zu büssen.
+19:13 AVch kam die straffe vber die Sünder / durch Zeichen / so mit mechtigem blitzen geschahen / Denn es war recht / das sie solchs lidden vmb jrer bosheit willen / weil sie hatten die Geste vbel gehalten. Etliche / wenn die kamen / so nirgent hin wusten / namen sie dieselbigen nicht auff. Etliche aber zwungen die Geste / so jnen guts gethan hatten / zum dienst
+19:14 (Vnd das nicht allein / sondern es wird auch noch ein anders einsehen vber sie komen /
+19:15 das sie die Frembden so vnfreundlich hielten) Etliche aber / die / so sie mit freuden hatten angenomen / vnd Stadrecht mit geniessen lassen / plagten sie mit grossem schmertzen.
+19:16 Sie wurden aber auch mit blindheit geschlagen (Gleich wie jene fur der Thür des Gerechten) mit so dicker finsternis vberfallen / das ein jglicher suchte den gang zu seiner Thüre.
+XREF: Gen. 19.
+19:17 DJe Element giengen durch einander / wie die seiten auff dem Psalter durch einander klingen / vnd doch zusamen lauten / wie man solchs an der that wol sihet.
+19:18 Denn was auff dem Lande zu sein pflegt / das war im wasser / Vnd was im wasser zu sein pflegt / gieng auffm lande.
+19:19 Das Fewr war mechtig im Wasser / vber seine krafft / vnd das wasser vergas seine krafft zu lesschen.
+19:20 Widerumb die Flammen verzereten nicht das fleisch der sterblichen Thiere / so drunter giengen / vnd zurschmeltzten nicht die vnsterbliche Speise / die doch / wie ein eiss / leichtlich zurschmaltz.
+NOTE: Das Himelbrot / welchs von der Sonnen zurschmeltzt / etc.
+19:21 HERR du hast dein Volck allenthalben herrlich gemacht vnd geehret / vnd hast sie nicht veracht / Sondern allezeit / vnd an allen Orten / jnen beygestanden. - Ende des Buchs der Weisheit.

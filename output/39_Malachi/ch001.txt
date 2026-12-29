@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Malachi (Maleachi) 1
+# German short name: Mal
+# Folder: 39_Malachi
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 This is the burden that the LORD speaks against Jsrael, through Maleachi.
+1:2 I love you, says the LORD. Then you say, With what do you love us? Is not Esau Jacob's brother? says the LORD. Yet I love Jacob,
+1:3 and hate Esau, and have made his mountain desolate, and his inheritance a waste for the dragons.
+1:4 And if Edom would say, We are ruined, but we will build the waste again, thus says the LORD Zebaoth, If they build, I will break it down. And it shall be called the damned border, and a people over whom the LORD is angry forever,
+1:5 so that your eyes shall see it, and you will say, The LORD is glorious in the borders of Jsrael.
+XREF: Gen. 25; Rom. 9; Obad. 1.
+1:6 A son shall honor his father, and a servant his lord. If I then am a Father, where is my honor? If I am Lord, where does one fear me? says the LORD Zebaoth to you priests, who despise my name. Then you say, With what do we despise your name?
+1:7 With this, that you offer unclean bread on my altar. Then you say, With what do we offer you what is unclean? With this, that you say, The table of the LORD is despised.
+1:8 And when you offer a blind one, it must not be called evil; and when you offer a lame one or a sick one, it must also not be called evil. Bring it to your prince. What do you wager, whether you will please him, or whether he will regard your person? says the LORD Zebaoth.
+XREF: Exod. 20.
+1:9 So ask now God that he be gracious to us; for such has happened from you. Do you think he will regard your person? says the LORD Zebaoth.
+1:10 Who also is there among you who shuts a door? You also kindle no fire on my altar for nothing. I have no pleasure in you, says the LORD Zebaoth, and the meal offering from your hands is not acceptable to me.
+1:11 But from the rising of the sun to its going-down, my name shall become glorious among the heathen, and in all places incense shall be burned to my name, and a clean meal offering be offered; for my name shall become glorious among the heathen, says the LORD Zebaoth.
+1:12 But you desecrate it, with this, that you say, The table of the LORD is unholy, and his offering is despised, together with his food.
+1:13 And you say, Behold, it is only weariness, and strike it into the wind, says the LORD Zebaoth. And you offer what is robbed, lame, and sick, and then offer the meal offering. Should such please me from your hand? says the LORD.
+1:14 Cursed be the trickster who has a male in his flock, and when he makes a vow, offers the LORD an unfit one. For I am a great King, says the LORD Zebaoth, and my name is terrible among the heathen.

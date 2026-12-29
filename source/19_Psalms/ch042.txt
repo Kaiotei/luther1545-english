@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 42
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+42:1 Ein vnterweisung der kinder Korah / vor zu singen.
+42:2 WJe der Hirsch schreiet nach frischem Wasser / So schreiet meine seele Gott zu dir.
+42:3 Meine Seele dürstet nach Gott / nach dem lebendigen Gott / Wenn werde ich da hin komen / das ich Gottes angesicht schawe?
+NOTE: Da Gott wonet / Als im Tempel vnd wo sein Wort ist.
+42:4 Meine Threne sind meine Speise tag vnd nacht / weil man teglich zu mir sagt / Wo ist nu dein Gott?
+42:5 Wenn ich denn des innen werde / so schütte ich mein hertz heraus bey mir selbs / Denn ich wolt gerne hin gehen mit dem Hauffen / vnd mit jnen wallen zum Hause Gottes / mit frolocken vnd dancken / vnter dem Hauffen die da feiren.
+42:6 WAS betrübestu dich meine Seele / vnd bist so vnrügig in mir? harre auff Gott / Denn ich werde jm noch dancken / das er mir hilfft mit seinem Angesicht.
+NOTE: Jst sein erkentnis vnd gegenwertigkeit durchs wort vnd glauben.
+42:7 Mein Gott / betrübt ist meine Seele in mir / Darumb gedencke ich an dich im Lande am Jordan vnd Hermonim / auff dem kleinen Berg.
+NOTE: Das ist / im Jüdischenlande welches er so nennet / weil der Jordan drinnen fleusset / als das Landwasser. Vnd Hermonim die grossen Berge drumb sind / Gegen welche der berg Zion klein ist.
+42:8 Deine Flut rauschen da her / das hie eine tieffe vnd da eine tieffe brausen / Alle deine Wasserwogen vnd Wellen gehen vber mich.
+NOTE: Gleich wie im Rotten meer den Egyptern geschah.
+42:9 DEr HERR hat des tages verheissen seine Güte / Vnd des nachts singe ich jm / vnd bette zu Gott meins lebens.
+42:10 JCh sage zu Gott meinem Fels / Warumb hastu mein vergessen? Warumb mus ich so trawrig gehen / wenn mein Feind mich drenget?
+42:11 Es ist als ein mord in meinen beinen / das mich meine Feinde schmehen / Wenn sie teglich zu mir sagen / Wo ist nu dein Gott?
+42:12 WAs betrübstu dich meine Seele / vnd bist so vnrügig in mir? harre auff Gott / Denn ich werde jm noch dancken / das er meines angesichts hülffe vnd mein Gott ist.
+NOTE: Das ist / Er wird mein Angesicht nicht lassen zu schanden werden / Vt sup. Psal. 34. Sondern mich frölich lassen erhöret sein.

@@ -1,0 +1,69 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 12
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 At that time Jhesus went through the crop on the Sabbath, and his disciples were hungry, and began to pluck ears, and ate.
+12:2 When the Pharisees saw that, they said to him, See, your disciples do what is not fitting to do on the Sabbath.
+XREF: Marc. 2; Luc. 6.
+12:3 But he said to them, Have you not read what Dauid did, when he hungered, and those who were with him?
+12:4 How he went into God's house, and ate the show-bread, which yet was not fitting for him to eat, nor for those who were with him, but for the priests alone.
+12:5 Or have you not read in the Law, how the priests on the Sabbath in the temple break the Sabbath, and yet are without guilt?
+12:6 But I say to you, that here is the one who is also greater than the temple.
+12:7 But if you knew what this is, I have pleasure in mercy, and not in offering, you would not have condemned the innocent.
+12:8 The son of man is a Lord also over the Sabbath.
+NOTE: Whoever believes in Christ is over all laws, and is not accused by the Law.
+XREF: 1. Reg. 21; Osee. 6.
+12:9 And he went on from there, and came into their school.
+12:10 And see, there was a human who had a withered hand. And they asked him, and said, Is it also right to heal on the Sabbath? so that they might have a case against him.
+12:11 But he said to them, Who among you, if he has a sheep that falls into a pit on the Sabbath, would not grasp it and lift it up?
+12:12 How much better now is a human than a sheep? Therefore one may well do good on the Sabbath.
+12:13 Then he said to the human, Stretch out your hand. And he stretched it out, and it became healthy for him again, just like the other.
+XREF: Mar. 3; Luc. 6.
+12:14 Then the Pharisees went out, and held a council over him, how they might do away with him.
+12:15 But when Jhesus learned that, he withdrew from there. And a great people followed after him, and he healed them all,
+12:16 and threatened them, that they not report him,
+12:17 so that what is said through the prophet Jsaiam might be fulfilled, who says,
+12:18 See, that is my servant, whom I have chosen, and my dearest, in whom my soul has pleasure. I will lay my Spirit on him, and he shall announce the judgment to the heathen.
+12:19 He will not quarrel nor cry, and one will not hear his cry on the streets.
+12:20 The bruised reed he will not break, and the glowing wick he will not put out, until he carries out the judgment to victory.
+12:21 And the heathen will hope in his name.
+XREF: Marc. 3; Jsa. 42.
+12:22 Then a possessed one was brought to him, who was blind and mute. And he healed him, so that the blind and mute one both spoke and saw.
+12:23 And all the people were dismayed, and said, Is this not Dauid's son?
+12:24 But the Pharisees, when they heard it, said, He does not drive the devils out otherwise than through Beelzebub, the chief of the devils.
+XREF: Luc. 11.
+12:25 But Jhesus perceived their thoughts, and said to them, Every kingdom, if it becomes at odds with itself, becomes waste. And every city or house, if it becomes at odds with itself, cannot stand.
+12:26 If then one Satan drives out the other, he must be at odds with himself. How then can his kingdom stand?
+12:27 But if I drive out the devils through Beelzebub, through whom do your children drive them out? Therefore they will be your judges.
+12:28 But if I drive out the devils through the Spirit of God, then the kingdom of God has indeed come to you.
+12:29 Or how can someone go into a strong man's house, and rob his household goods, unless he first bind the strong man, and then rob his house?
+12:30 Whoever is not with me is against me. And whoever does not gather with me scatters.
+12:31 Therefore I say to you, all sin and blasphemy will be forgiven humans. But the blasphemy against the Spirit will not be forgiven humans.
+12:32 And whoever speaks something against the son of man, it will be forgiven him. But whoever speaks something against the Holy Spirit, it will not be forgiven him, neither in this world nor in that world.
+NOTE: What Matthew says here, neither in this nor in that world, Mark says thus: he is guilty of an eternal debt.
+XREF: Luc. 12.
+12:33 Set either a good tree, and the fruit will be good, or set a rotten tree, and the fruit will be rotten. For by the fruit one knows the tree.
+12:34 You adder's brood, how can you speak good, since you are evil? Of what the heart is full, of that the mouth runs over.
+12:35 A good human brings good forth out of the good treasure of his heart. And an evil human brings evil forth out of his evil treasure.
+12:36 But I say to you, that humans must give account at the last judgment for every useless word that they have spoken.
+12:37 By your words you will be justified, and by your words you will be condemned.
+12:38 Then some among the Scripture-learned and Pharisees answered, and said, Master, we would gladly see a sign from you.
+12:39 And he answered and said to them, The evil and marriage-breaking kind seeks a sign, and no sign will be given to it except the sign of the prophet Jonas.
+12:40 For just as Jonas was three days and three nights in the whale's belly, so the son of man will be three days and three nights in the middle of the earth.
+12:41 The people of Nineve will step up at the last judgment with this generation, and will condemn it. For they did repentance after the preaching of Jonas. And see, here is more than Jonas.
+12:42 The queen of the midday will step up at the last judgment with this generation, and will condemn it. For she came from the end of the earth to hear Salomon's wisdom. And see, here is more than Salomon.
+XREF: Marc. 8; Luc. 11; Joh. 2; Joh. 3; 3. Reg. 10.
+12:43 When the unclean spirit has gone out from the human, he wanders through dry places, seeks rest, and does not find it.
+12:44 Then he says, I will turn back into my house, out of which I have gone. And when he comes, he finds it empty, swept, and adorned.
+12:45 Then he goes, and takes to himself seven other spirits, worse than he himself. And when they come in, they live there. And it becomes worse afterward with that human than it was before. Thus it will also go with this bad generation.
+XREF: Luc. 11.
+12:46 While he was still speaking thus to the people, see, his mother and his brothers stood outside. They wanted to speak with him.
+12:47 Then someone said to him, See, your mother and your brothers stand outside, and want to speak with you.
+12:48 But he answered and said to the one who told him, Who is my mother, and who are my brothers?
+12:49 And he stretched his hand out over his disciples, and said, See, that is my mother and my brothers.
+12:50 For whoever does the will of my Father in heaven, that same one is my brother, sister, and mother.
+XREF: Marc. 3; Luc. 8.

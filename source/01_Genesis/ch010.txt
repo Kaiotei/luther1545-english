@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 10
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 DJS ist das Geschlecht der kinder Noah / Sem / Ham / Japheth / Vnd sie zeugeten Kinder nach der Sindflut.
+NOTE: Japheths Geschlecht.
+10:2 Die kinder Japheth sind diese / Gomer / Magog / Madai / Jauan / Thubal / Mesech / vnd Thiras.
+10:3 Aber die kinder von Gomer sind diese / Ascenas / Riphath / vnd Thogarma.
+10:4 Die kinder von Jauan sind diese / Elisa / Tharsis / Kithim / vnd Dodanim.
+10:5 Von diesen sind ausgebreitet die Jnsulen der Heiden in jren Lendern / jgliche nach jrer Sprach / Geschlecht vnd Leuten.
+10:6 DJe kinder von Ham sind diese / Chus / Mizraim / Put / vnd Canaan.
+NOTE: Hams Geschlecht.
+10:7 Aber die kinder von Chus / sind diese / Seba / Heuila / Sabtha / Raema / vnd Sabtecha. Aber die kinder von Raema sind diese / Scheba vnd Dedan.
+10:8 Chus aber zeuget den Nimrod / Der fieng an ein gewaltiger Herr zu sein auff Erden.
+NOTE: Nimrod.
+10:9 Vnd war ein gewaltiger Jeger fur dem HERRN / Da her spricht man / Das ist ein gewaltiger Jeger fur dem HERRN / wie Nimrod.
+10:10 Vnd der anfang seins Reichs war / Babel / Erech / Acad vnd Chalne im land Sinear.
+NOTE: Babel. Assur. Niniue.
+10:11 Von dem Land ist darnach komen der Assur / vnd bawete Niniue vnd RehobothJr vnd Calah /
+10:12 da zu Ressen zwischen Niniue vnd Calah / Dis ist eine grosse Stad.
+10:13 Mizraim zeuget Ludim / Anamim / Leabim / Naphtuhim /
+10:14 Pathrusim / vnd Casluhim / Von dannen sind komen die Philistim vnd Caphthorim.
+10:15 CAnaan aber zeuget Zidon seinen ersten son / vnd Heth /
+10:16 Jebusi / Emori / Girgosi /
+10:17 Hiui / Arki / Sini /
+10:18 Aruadi / Zemari / vnd Hamathi. Da her sind ausgebreitet die Geschlecht der Cananiter.
+NOTE: Cananiter.
+10:19 Vnd jre Grentze waren von Zidon an / durch Gerar / bis gen Gasa / bis man kompt gen Sodoma / Gomorra / Adama / Zeboim / vnd bis gen Lasa.
+10:20 Das sind die kinder Ham in jren Geschlechten / Sprachen / Lendern / vnd Leuten.
+10:21 SEm aber / Japheths des grössern bruder / zeuget auch Kinder / der ein Vater ist aller kinder von Eber.
+NOTE: Sems Geschlecht.
+10:22 Vnd dis sind seine Kinder / Elam / Assur / Arphachsad / Lud vnd Aram.
+10:23 Die kinder aber von Aram sind diese / Vz / Hul / Gether vnd Mas.
+10:24 Arphachsad aber zeuget Salah. Salah zeuget Eber.
+10:25 Eber zeuget zween Söne / einer hies Peleg / darumb / das zu seiner zeit / die Welt zurteilet ward / des Bruder hies Jaketan.
+NOTE: Auff Deudsch / Ein zurteilung.
+10:26 Vnd Jaketan zeuget Almodad / Saleph / Hazarmaueth / Jarah /
+10:27 Hadoram / Vsal / Dikela /
+10:28 Obal / Abimael / Seba /
+10:29 Ophir / Heuila / vnd Jobab / Das sind alle Kinder von Jaketan.
+10:30 Vnd jr Wonung war von Mesa an / bis man kompt gen Sephar / an den Berg gegen dem morgen.
+10:31 Das sind die Kinder von Sem / in jren Geschlechten / Sprachen / Lendern vnd Leuten.
+10:32 Das sind nu die Nachkomen der Kinder Noah / in jren Gschlechten vnd Leuten / Von denen sind ausgebreittet die Leute auff Erden nach der Sindflut.

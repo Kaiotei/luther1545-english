@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 3
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 DA schickten die Könige vnd Fürsten von Syrien / Mesopotamien / SyrienSobal / Lyblien / vnd Cilicien jre Botschafften / aus allen Stedten vnd Landen / die kamen zu Holofernes / vnd sprachen /
+3:2 Wende deinen zorn von vns /
+3:3 Denn es ist besser / das wir NebucadNezar dem grossen König dienen / vnd dir gehorsam sein / vnd lebendig bleiben / Denn das wir vmbkomen / vnd gewünnen gleichwol nichts.
+3:4 Alle vnser Stedte / Güter / berge / hügel / ecker / ochsen / schafe / zigen / rosse vnd kamel / vnd was wir nur haben / Dazu auch vnser Gesinde / ist alles dein / schaffe da mit was du wilt /
+3:5 Ja auch wir sampt vnsern Kindern / sind deine knechte. Kom zu vns / vnd sey vnser gnediger Herr / vnd brauche vnsers diensts / wie dirs gefelt.
+3:6 DA zoch Holofernes vom Gebirge herab / mit dem gantzen Kriegsuolck / vnd nam die festen Stedte vnd das gantze Land ein.
+3:7 Vnd lase da Knecht aus / das beste Volck / das er vnter jnen fand.
+3:8 Da von erschracken alle Lande so seer / das die Regenten vnd Furnemesten aus allen Stedten / sampt dem Volck / jm entgegen kamen / vnd namen jn an / mit Krentzen / Kertzen / Reigen / paucken vnd pfeiffen.
+3:9 Vnd kundten dennoch mit solcher ehre keine gnade erlangen /
+3:10 Denn er zubrach jre Stedte / vnd hawet jre Haynen vmb.
+3:11 Denn NebucadNezar der König hatte jm geboten / das er alle Götter in den Landen vertilgen solte / Auff das alle Völcker / die Holofernes bezwingen würde jn allein fur Gott preiseten.
+3:12 DA er nu SyrienSobal / Apamean vnd Mesopotamien durchzogen hatte / kam er zu den Edomitern ins land Gabaa / vnd nam jre Stedte ein / vnd lag alda dreissig tage lang / Jn des fodderte er sein Kriegsuolck alles zusamen.

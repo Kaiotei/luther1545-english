@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 13
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 Let everyone be subject to the authority that has power over him. For there is no authority except from God. But where there is authority, it is ordained by God.
+13:2 Now whoever sets himself against the authority resists God's order. But those who resist will receive a verdict upon themselves.
+13:3 For the powerful are not to be feared by the good works, but by the evil. But if you will not fear before the authority, then do good, so you will have praise from that same.
+13:4 For it is God's servant, for your good. But if you do evil, then fear, for it does not bear the sword for nothing. It is God's servant, an avenger to punishment over him who does evil.
+13:5 So now be subject out of necessity, not alone for the sake of the punishment, but also for the sake of the conscience.
+NOTE: Worldly power is for the sake of temporal peace. Therefore the conscience, out of dutiful love, is bound to be subject to it.
+13:6 For this reason you must also give tax. For they are God's servants, who are to handle such protection.
+NOTE: See how good it is to give tax and to obey, that you help with it to protect the pious and to punish the evil. Therefore do not let it vex you.
+13:7 So now give everyone what you owe: tax to whom the tax is due, toll to whom the toll is due, fear to whom the fear is due, honor to whom the honor is due.
+13:8 Owe no one anything, except that you love one another. For whoever loves the other has fulfilled the Law.
+13:9 For what is said, You shall not commit adultery, You shall not kill, You shall not steal, You shall not give false witness, You shall lust for nothing, and if there is any other commandment more, that is contained in this word, You shall love your neighbor as yourself.
+13:10 Love does nothing evil to the neighbor. So now love is the Law's fulfillment.
+XREF: Exod. 20; Leu. 19.
+13:11 And since we know this, namely the time, that the hour is here to stand up from sleep (since our salvation is now nearer than when we believed),
+13:12 The night is past, but the day come near. So let us lay off the works of darkness, and put on the weapons of light.
+13:13 Let us walk honorably, as in the day, not in gluttony and drunkenness, not in chambers and lewdness, not in quarreling and envy,
+13:14 But put on the Lord Jhesu Christ. And wait on the body, yet so that it does not become lustful.
+NOTE: That is, do not torment the body beyond strength with unbearable holiness, of waking, fasting, freezing, as the hypocrites do.

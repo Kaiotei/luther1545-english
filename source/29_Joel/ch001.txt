@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Joel (Joel) 1
+# German short name: Joe
+# Folder: 29_Joel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJS ist das wort des HERRN / das geschehen ist zu Joel dem son Pethuel.
+1:2 Höret dis jr Eltesten / vnd merckt auff alle einwoner im Lande / Ob ein solchs geschehen sey bey ewr zeiten / oder bey ewr Veter zeiten?
+1:3 Sagt ewern Kindern dauon / vnd lassts ewr Kinder jren Kindern sagen / vnd die selbigen kinder jren andern Nachkomen.
+1:4 Nemlich / was die Raupen lassen / das fressen die Hewschrecken / Vnd was die Hewschrecken lassen / das fressen die Kefer / Vnd was die Kefer lassen / das frisset das Geschmeis.
+1:5 WAchet auff jr Truncken vnd weinet / vnd heulet alle Weinseuffer vmb den Most / Denn er ist euch fur ewrm maul weggenomen.
+1:6 Denn es zeucht herauff in mein Land ein mechtig Volck / vnd des on zal / Das hat Zeene / wie Lewen / vnd Backenzeene / wie Lewinne.
+1:7 Dasselbige verwüstet meinen Weinberg / vnd streiffet meinen Feigenbawm / schelet jn vnd verwirfft jn / das seine Zweige weis da stehen.
+1:8 Heule / wie eine Jungfraw / die einen Sack anleget vmb jren Breutigam.
+1:9 Denn das Speisopffer vnd Tranckopffer ist vom Hause des HERRN weg / vnd die Priester / des HERRN diener / trauren.
+1:10 Das Feld ist verwüstet / vnd der Acker stehet jemerlich / Das Getreide ist verdorben / der Wein stehet jemerlich / vnd das Ole kleglich.
+1:11 Die Ackerleute sehen jemerlich / vnd die Weingartner heulen / vmb den Weitzen vnd vmb die Gersten / das aus der Erndte auff dem felde nichts werden kan.
+1:12 So stehet der Weinstock auch jemerlich / vnd der Feigenbaum kleglich / dazu die Granatbeume / Palmbeume / Epffelbeume vnd alle Beume auff dem felde sind verdorret / Denn die freude der Menschen ist zum jamer worden.
+1:13 BEgürtet euch vnd klaget jr Priester / heulet jr Diener des Altars / Gehet hinein vnd ligt in secken / jr Diener meines Gottes / Denn es ist beide Speisopffer vnd Tranckopffer vom Hause ewrs Gottes weg.
+1:14 Heiliget eine Fasten / rufft der Gemeine zusamen / versamlet die Eltesten / vnd alle einwoner des Landes zum Hause des HERRN ewrs Gottes / vnd schreiet zum HERRN /
+1:15 O weh des tages / Denn der tag des HERRN ist nahe / vnd kompt wie ein verderben vom Allmechtigen.
+1:16 Da wird die Speise fur vnsern augen weggenomen werden / vnd vom Hause vnsers Gottes freude vnd wonne.
+1:17 Der Same ist vnter der erden verfaulet / Die Kornheuser stehen wüste / die Scheuren zerfallen / Denn das Getreide ist verdorben.
+1:18 O wie seufftzet das Vihe / die Rinder sehen kleglich / Denn sie haben keine weide / vnd die Schafe verschmachten.
+XREF: Joel. 2.
+1:19 HERR / dich ruffe ich an / Denn das fewr hat die Awen in der wüsten verbrand / vnd die flamme hat alle Beume auff dem acker angezündet.
+1:20 Es schreien auch die wilden Thiere zu dir / Denn die wasserbeche sind ausgetrockent / vnd das fewr hat die Awen in der wüsten verbrand.

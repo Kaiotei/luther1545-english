@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 11
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And the LORD spoke with Mose and Aaron and said to them,
+11:2 Speak with the children of Jsrael and say: These are the animals that you shall eat among all animals on earth.
+11:3 Everything among the animals that splits the hoofs and chews the cud, that you shall eat.
+11:4 But what chews the cud and has hoofs, and yet does not split them, such as the camel, that is unclean to you, and you shall not eat it.
+11:5 The rabbits do chew the cud, but they do not split the hoofs; therefore they are unclean.
+11:6 The hare also chews the cud, but he does not split the hoofs; therefore he is unclean to you.
+11:7 And a swine does split the hoofs, but it does not chew the cud; therefore it shall be unclean to you.
+11:8 Of the flesh of these you shall not eat, nor touch their carcass, for they are unclean to you.
+XREF: Deut. 14.
+11:9 This you shall eat among what is in the waters: everything that has fins and scales in the waters, in the sea and brooks, you shall eat.
+NOTE: Clean and unclean fish.
+11:10 But everything that does not have fins and scales, in the sea and brooks, among all that stirs in the waters and all that lives in the water, shall be a loathing to you,
+11:11 so that you do not eat of their flesh, and loathe their carcass.
+11:12 For everything that does not have fins and scales in the waters you shall loathe.
+11:13 And this you shall loathe among the birds, so that you do not eat it: the eagle, the hawk, the osprey,
+11:14 the vulture, the kite, and what is of its kind,
+11:15 and all ravens with their kind,
+11:16 the ostrich, the night-owl, the cuckoo, the sparrowhawk with its kind,
+11:17 the little owl, the swan, the eagle-owl,
+11:18 the bat, the bittern,
+11:19 the stork, the heron, the jay with its kind, the hoopoe, and the swallow.
+11:20 Also everything that stirs among the birds and goes on four feet shall be a loathing to you.
+11:21 Yet this you shall eat of birds that stir and go on four feet, and do not hop on the earth with two legs:
+NOTE: Clean birds.
+NOTE: These four animals are not in our lands, although Arbe and Hagab are commonly held to be locusts, which are also four-footed birds. But it is more certain to use these Hebrew names, as we do with Haleluia and other names of a foreign language.
+11:22 of these same you may eat, namely, Arbe with its kind, and Selaam with its kind, and Hargol with its kind, and Hagab with its kind.
+11:23 But everything else that has four feet among the birds shall be a loathing to you,
+11:24 and you shall consider them unclean. Whoever touches the carcass of such will be unclean until the evening.
+11:25 And whoever will carry one of the carcasses of these shall wash his garments, and will be unclean until the evening.
+11:26 Therefore every animal that has hoofs and does not split them, and does not chew the cud, that shall be unclean to you; whoever touches it will be unclean.
+11:27 And everything that goes on paws, among the animals that go on four feet, shall be unclean to you; whoever touches their carcass will be unclean until the evening.
+11:28 And whoever carries their carcass shall wash his garments and be unclean until the evening; for such are unclean to you.
+11:29 These also shall be unclean to you among the animals that creep on the earth: the weasel, the mouse, the toad, each one with its kind;
+11:30 the hedgehog, the newt, the lizard, the slow-worm, and the mole.
+11:31 These are unclean to you among all that creeps. Whoever touches their carcass will be unclean until the evening.
+11:32 And everything on which such a dead carcass falls becomes unclean, whether it be any kind of wooden vessel, or garments, or hide, or sack; and every tool with which one does any work, one shall put into the water, and it is unclean until the evening; then it becomes clean.
+11:33 Every kind of earthen vessel into which one of such carcasses falls, everything that is in it becomes unclean, and you shall break it.
+11:34 All food that one eats, if such water comes into it, is unclean. And all drink that one drinks, in any such vessel, is unclean.
+11:35 And everything on which such a carcass falls becomes unclean, whether it be oven or kettle; one shall break it, for it is unclean, and it shall be unclean to you.
+11:36 Yet the springs and pools and ponds are clean. But whoever touches their carcass is unclean.
+11:37 And if such a carcass fell on seed that one has sown, it is still clean.
+11:38 But if one poured water over the seed, and afterward such a carcass fell on it, it would become unclean to you.
+11:39 When an animal dies that you may eat, whoever touches the carcass is unclean until the evening.
+11:40 Whoever eats of such a carcass shall wash his garment and will be unclean until the evening. Likewise, whoever also carries such a carcass shall wash his garment and will be unclean until the evening.
+11:41 What creeps on the earth shall be a loathing to you, and one shall not eat it.
+11:42 And everything that creeps on the belly, and everything that goes on four or more feet, among all that creeps on the earth, you shall not eat; for it shall be a loathing to you.
+11:43 Do not make your souls a loathsome thing, and do not defile yourselves with them, so that you soil yourselves.
+11:44 For I am the LORD your God. Therefore you shall sanctify yourselves, that you be holy, for I am holy. And you shall not defile your souls with any creeping animal that creeps on the earth.
+11:45 For I am the LORD, who has led you out of Egypt-land, that I be your God. Therefore you shall be holy, for I am holy.
+XREF: Leui. 19.; 1. Pet. 1.
+11:46 This is the law of the animals and birds, and of every kind of creeping animal in the water, and of every kind of animal that creeps on the earth,
+11:47 so that you can distinguish what is unclean and clean, and which animal one shall eat and which one shall not eat.

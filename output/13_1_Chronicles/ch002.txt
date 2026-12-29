@@ -1,0 +1,72 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 2
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 These are the children of Jsrael: Ruben, Simeon, Leui, Juda, Jsaschar, Sebulon,
+2:2 Dan, Joseph, BenJamin, Naphthali, Gad, Asser.
+2:3 The children of Juda are Ger, Onan, Sela; these three were born to him of the Cananitin, the daughter of Suha. But Ger, the first son of Juda, was evil before the LORD; therefore he killed him.
+2:4 But Thamar his daughter-in-law bore him Perez and Serah, so that all the children of Juda were five.
+XREF: Gen. 38.; Gen. 46.; Math. 1.
+2:5 The children of Perez are: Hezron and Hamul.
+2:6 But the children of Serah are Simri, Ethan, Heman, Chalcol, Dara; of them all there are five.
+2:7 The children of Charmi are: Achar, who troubled Jsrael when he laid hands on the banned thing.
+2:8 The children of Ethan are: Asarja.
+XREF: Josu. 7.
+2:9 But the children of Hezron who were born to him: Jerahmeel, Ram, Chalubai.
+NOTE: Hezron.
+2:10 But Ram begot AmmiNadab. AmmiNabab begot Nahesson, the prince of the children of Juda.
+2:11 Nahesson begot Salma. Salma begot Boas.
+2:12 Boas begot Obed. Obed begot Jsai.
+2:13 Jsai begot his first son Eliab, AbiNadab the second, Simea the third,
+NOTE: Jsai.
+2:14 Nethaneel the fourth, Raddai the fifth,
+2:15 Ozem the sixth, Dauid the seventh.
+NOTE: Dauid.
+2:16 And their sisters were Zeruja and Abigail. The children of Zeruja are: Abisai, Joab, Asahel, the three.
+NOTE: Zeruja. Abigail.
+2:17 But Abigail bore Amasa. But the father of Amasa was Jether, a Jsmaelite.
+XREF: Ruth. 4.; Math. 1.; 1. Reg. 16.
+2:18 Caleb the son of Hezron begot with Asuba his wife, and with Jerigoth; and these are their children: Jeser, Sobab, and Ardon.
+NOTE: Caleb.
+2:19 But when Asuba died, Caleb took Ephrath; she bore him Hur.
+2:20 Hur bore Vri. Vri bore Bezaleel.
+2:21 Afterward Hezron lay with the daughter of Machir, the father of Gilead, and he took her when he was sixty years old, and she bore him Segub.
+2:22 But Segub bore Jair, who had twenty-three cities in the land of Gilead.
+2:23 And from them he won Gesur and Aram, the market towns of Jair; besides Kenath with its daughters, sixty cities. Those are all children of Machir the father of Gilead.
+2:24 After the death of Hezron in Caleb in Ephrata, Hezron left Abia his wife; she bore him Ashur the father of Thekoa.
+2:25 Jerahmeel, the first son of Hezron, had children: the first Ram, Buna, Oren, and Ozem, and Ahia.
+2:26 And Jerahmeel had yet another wife, who was called Atara; she is the mother of Onam.
+2:27 But the children of Ram, the first son of Jerahmeel, are: Maaz, Jamin, and Eker.
+2:28 But Onam had children: Samai and Jada. But the children of Samai are: Nadab and Abisur.
+2:29 But the wife of Abisur was called Abihail, who bore him Ahban and Molid.
+2:30 But the children of Nadab are: Seled and Appaim; and Seled died without children.
+2:31 The children of Appaim are Jesei. The children of Jesei are Sesan. The children of Sesan are Ahelai.
+2:32 But the children of Jada, the brother of Samai, are Jether and Jonathan; but Jether died without children.
+2:33 But the children of Jonathan are: Peleth and Sasa. Those are the children of Jerahmeel.
+2:34 But Sesan had no sons, but daughters. And Sesan had an Egyptian servant who was called Jarha,
+2:35 and Sesan gave his daughter to Jarha his servant for a wife; she bore him Athai.
+2:36 Athai begot Nathan. Nathan begot Sabad.
+2:37 Sabad begot Ephlal. Ephlal begot Obed.
+2:38 Obed begot Jehu. Jehu begot Asarja.
+2:39 Asarja begot Halez. Halez begot Elleasa.
+2:40 Elleasa begot Sissemai. Sissemai begot Sallum.
+2:41 Sallum begot Jekamia. Jekamia begot Elisama.
+2:42 The children of Caleb, the brother of Jerahmeel, are: Mesa his first son, who is the father of Siph, and the children of Maresa the father of Hebron.
+2:43 But the children of Hebron are: Korah, Thapuah, Rekem, and Sama.
+2:44 But Sama begot Raham the father of Jarkaam. Rekem begot Samai.
+2:45 But the son of Samai was called Maon, and Maon was the father of Bethzur.
+2:46 But Epha, the concubine of Caleb, bore Haran, Moza, and Gases. But Haran begot Gases.
+2:47 But the children of Jahdai are: Rekem, Jotham, Gesan, Peleth, Epha, and Saaph.
+2:48 But Maecha, the concubine of Caleb, bore Seber and Thirhena.
+2:49 And she also bore Saaph the father of Madmanna, and Sewa the father of Machbena, and the father of Gibea. But Achsa was Caleb's daughter.
+2:50 These were the children of Caleb: Hur, the first son of Ephrata; Sobal, the father of Kiriath Jearim;
+2:51 Salma, the father of Bethlehem; Hareph, the father of Bethgader.
+2:52 And Sobal the father of Kiriath Jearim had sons; he saw the half of Manuhoth.
+NOTE: The prophets are called seers or beholders in the Scripture, and to see means to teach or preach. So this Sobal was a prophet or preacher in the half of Manuhoth; that is the name of a little country that was perhaps quiet and well situated; therefore it is called Manuhoth, that is, rest.
+2:53 But the kindreds at Kiriath Jearim were the Jethrites, Puthites, Sumahites, and Misraites. From these have come the Zaregathites and Esthaolites.
+2:54 The children of Salma are Bethlehem and the Netophatites, the crown of the house of Joab, and the half of the Manahthites of the Zareithite.
+2:55 And the kindreds of the scribes who dwelt at Jaebez are the Thireathites, Simeathites, Suchathites. Those are the Kenites who have come from Hamath, the father of Bethrechab.

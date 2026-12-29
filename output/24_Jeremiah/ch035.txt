@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 35
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 This is the word that came from the LORD to Jeremia in the time of Joiakim the son of Josia, the king of Juda, and said,
+35:2 Go to the house of the Rechabites, and speak with them, and lead them into the LORD's house, into one of the chapels, and pour them wine.
+NOTE: Rechabites.
+35:3 Then I took Jasanja the son of Jeremia, the son of Habazinja, together with his brothers and all his sons, and the whole house of the Rechabites,
+35:4 and led them into the LORD's house, into the chapel of the children of Hanan, the son of Jegdalia, the man of God, which is beside the princes' chapel, above the chapel of Maseja the son of Sallum, the doorkeeper.
+35:5 And I set before the children of the house of the Rechabites cups full of wine and bowls, and said to them, Drink wine.
+35:6 But they answered, We do not drink wine; for our father Jonadab, the son of Rechab, commanded us and said, You and your children shall never drink any wine,
+35:7 and build no house, sow no seed, plant no vineyard nor have one, but shall dwell in tents all your life, that you may live long in the land in which you sojourn.
+35:8 So we obey the voice of our father Jonadab the son of Rechab in all that he has commanded us, that we drink no wine all our life, neither we nor our wives nor sons nor daughters.
+35:9 And we build no houses to dwell in, and have neither vineyards nor fields nor seed,
+35:10 but dwell in tents, and obey and do everything as our father Jonadab commanded.
+35:11 But when NebucadNezar the king of Babel came up into the land, we said, Come, let us go to Jerusalem before the army of the Chaldeans and of the Syrians; and so we have remained at Jerusalem.
+35:12 Then the word of the LORD came to Jeremia, and said,
+35:13 thus says the LORD Zebaoth, the God of Jsrael, Go and say to those in Juda and to the citizens of Jerusalem, Will you then not amend, so that you obey my words? says the LORD.
+35:14 The words of Jonadab the son of Rechab, which he commanded his children, that they should not drink wine, are kept, and they drink no wine until this day, because they obey their father's command. But I have constantly had you preached to, yet you do not obey me.
+NOTE: Early.
+35:15 So I have also constantly sent to you all my servants the prophets, and had you told, Turn, each one from his evil ways, and amend your conduct, and do not follow other gods to serve them; then you shall remain in the land which I have given to you and your fathers. But you would not incline your ears nor obey me.
+35:16 While the children of Jonadab the son of Rechab have kept their father's command, which he commanded them, this people does not obey me.
+35:17 Therefore thus says the LORD, the God Zebaoth and the God of Jsrael, Behold, I will let come upon Juda and upon all the citizens of Jerusalem all the calamity that I have spoken against them, because I have spoken to them and they will not hear; I have called, and they will not answer me.
+35:18 And to the house of the Rechabites Jeremia said, Thus says the LORD Zebaoth, the God of Jsrael, Because you have obeyed the command of your father Jonadab, and kept all his commands, and done all that he commanded you,
+35:19 therefore the LORD Zebaoth, the God of Jsrael, says thus, Jonadab the son of Rechab shall never lack someone of his own to stand before me always.

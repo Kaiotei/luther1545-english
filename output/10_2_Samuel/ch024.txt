@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 24
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 And the wrath of the LORD grew fierce once again against Jsrael, and he stirred up Dauid among them, so that he said: Go, count Jsrael and Juda.
+NOTE: Dauid has the people counted, etc.
+24:2 And the king said to Joab his field-headman: Go round about in all the tribes of Jsrael, from Dan on to BerSeba, and count the people, that I may know how many there are.
+24:3 Joab said to the king: The LORD your God do to this people, as it now is, yet a hundred times as much, so that my lord the king may see his eyes' delight in it. But what delight has my lord king in this matter?
+24:4 But the king's word prevailed against Joab and the headmen of the army. So Joab and the headmen of the army went out from the king to count the people of Jsrael.
+24:5 And they went over the Jordan and camped at Aroer, on the right of the city that lies in the brook Gad, and at Jaeser.
+24:6 And they came to Gilead and into the lowland Hadsi, and came to DanJaan and around about Zidon.
+24:7 And they came to the fortified city Tyro and all the cities of the Hivites and Canaanites, and came out to the south of Juda, to Berseba.
+24:8 And they went around the whole land, and came after nine months and twenty days to Jerusalem.
+24:9 And Joab gave the king the sum of the people that was counted. And there were in Jsrael eight hundred times a thousand strong men who drew the sword, and in Juda five hundred times a thousand men.
+NOTE: Sum of the people of Jsrael and Juda.
+24:10 And Dauid's heart struck him after the people were counted. And Dauid said to the LORD: I have sinned gravely in doing this. And now, LORD, take away the misdeed of your servant, for I have acted very foolishly.
+24:11 And when Dauid got up in the morning, the word of the LORD came to Gad the prophet, Dauid's seer, and said:
+24:12 Go and speak with Dauid: So says the LORD: Three things I bring to you; choose one of them for yourself, that I do it to you.
+24:13 Gad came to Dauid and told him, and said to him: Do you want seven years of famine to come into your land? Or that you must flee three months before your adversaries and they pursue you? Or that there be three days of pestilence in your land? So mark now and see what I shall say again to him who sent me.
+24:14 Dauid said to Gad: I am in great anguish; but let us fall into the hand of the LORD (for his mercy is great). I will not fall into the hand of humans.
+24:15 So the LORD let pestilence come into Jsrael from the morning on until the appointed time, so that of the people there died, from Dan to BerSeba, seventy thousand men.
+NOTE: Seventy thousand men died of the pestilence, etc.
+XREF: Eccl. 27.
+24:16 And when the angel stretched out his hand over Jerusalem to destroy it, the LORD repented over the evil, and said to the angel, to the destroyer among the people: It is enough; now let your hand go. But the angel of the LORD was by the threshing floor of Arafna the Jebusite.
+24:17 But Dauid, when he saw the angel who struck the people, said to the LORD: See, I have sinned, I have done the misdeed; what have these sheep done? Let your hand be against me and my father's house.
+24:18 And Gad came to Dauid at that same time and said to him: Go up and set up an altar to the LORD on the threshing floor of Arafna the Jebusite.
+NOTE: Arafna.
+24:19 So Dauid went up, as Gad had said and the LORD had commanded.
+24:20 And when Arafna turned, he saw the king with his servants coming to him, and worshiped on his face to the earth,
+24:21 and said: Why does my lord the king come to his servant? Dauid said: To buy the threshing floor from you, and to build an altar to the LORD, so that the plague may stop from the people.
+24:22 But Arafna said to Dauid: Let my lord the king take and offer as it pleases him. See, there is a cow for the burnt offering, and threshing sledges and the oxen's harness for wood.
+24:23 All this Arafna the king gave to the king. And Arafna said to the king: The LORD your God let you be acceptable to him.
+NOTE: This Arafna will have been the king of the Jebusites at Jerusalem, and afterward converted to God, become pious and saved, and renounced the kingdom for God's sake.
+24:24 But the king said to Arafna: Not so, but I will buy it from you for its money; for I will not offer burnt offerings to the LORD my God that I have for nothing. So Dauid bought the threshing floor and the cow for fifty shekels of silver,
+24:25 and built there an altar to the LORD, and offered burnt offerings and thank offerings. And the LORD was reconciled to the land, and the plague stopped from the people of Jsrael. - End of the Second Book of Samuel.

@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 6
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 In that same night the king could not sleep, and he commanded the Chronicle and the histories to be brought. When they were read before the king,
+6:2 it happened that it was written how Mardachai had reported that the two chamberlains of the king, Bigthana and Theres, who kept watch at the threshold, had sought to lay their hand on King Ahasueros.
+NOTE: Bigthana. Theres.
+6:3 And the king said: What honor and good have we done Mardachai for this? Then the king's young men who served him said: Nothing has been done for him.
+6:4 And the king said: Who is in the court? (For Haman had gone into the court outside before the king's house, to tell the king to hang Mardachai on the tree that he had prepared for him.)
+6:5 And the king's young men said to him: See, Haman is standing in the court. The king said: Let him come in.
+6:6 And when Haman came in, the king said to him: What shall one do to the man whom the king would gladly honor? But Haman thought in his heart: To whom else would the king gladly want to do honor than to me?
+6:7 And Haman said to the king: The man whom the king would gladly honor,
+6:8 one shall bring here, that one may put on him royal clothes that the king is accustomed to wear, and the horse that the king rides on, and that one set the royal crown on his head.
+6:9 And one shall give such clothing and horse into the hand of one of the king's princes, that he may clothe the man whom the king would gladly honor, and lead him on the horse in the city streets, and have it proclaimed before him: So shall one do to the man whom the king would gladly honor.
+6:10 The king said to Haman: Hurry and take the clothing and horse, as you have said, and do so with Mardachai the Jew, who sits before the king's gate; and let nothing fail of all that you have spoken.
+6:11 Then Haman took the clothing and horse, and clothed Mardachai, and led him on the city street, and proclaimed before him: So shall one do to the man whom the king would gladly honor.
+6:12 And Mardachai came back to the king's gate. But Haman hurried home, mourning with covered head,
+6:13 and recounted to his wife Seres and all his friends all that had befallen him. Then his wise men and his wife Seres said to him: If Mardachai, before whom you have begun to fall, is of the seed of the Jews, you can do nothing against him; but you will fall before him.
+6:14 But while they were still speaking with him, the king's chamberlains came up and urged Haman to come to the meal that Esther had prepared.
+NOTE: Mardachai.

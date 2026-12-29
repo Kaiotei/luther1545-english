@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 16
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 Ein gülden Kleinot Dauids. BEware mich Gott / Denn ich traw auff dich.
+16:2 Jch habe gesagt zu dem HERRN / Du bist ja der HErr / Jch mus vmb deinen willen leiden.
+16:3 Fur die Heiligen / so auff Erden sind / vnd fur die Herrlichen / An denen hab ich all mein gefallen.
+16:4 ABer jene / die einem Andern nach eilen / werden gros Hertzleid haben / Jch wil jres Tranckopffers mit dem blut nicht opffern / Noch jren namen in meinem Munde füren.
+NOTE: Das ist / Die mit Bocksblut Gott versünen Jch aber mit meinem eigen blut.
+NOTE: Das ist / Jch wil jr ding nicht leren / noch predigen / die mit wercken vmbgehen / Sondern vom glauben / den Gott gibt.
+16:5 DER HERR aber ist mein Gut / vnd mein Teil / Du erheltest mein Erbteil.
+16:6 Das Los ist mir gefallen auff Liebliche / Mir ist ein schön Erbteil worden.
+16:7 JCh lobe den HERRN der mir geraten hat / Auch züchtigen mich meine Nieren des nachts.
+16:8 Jch hab den HERRN allezeit fur augen / Denn er ist mir zur Rechten / Darumb werde ich wol bleiben.
+XREF: Act. 2.; Act. 13.
+16:9 Darumb frewet sich mein Hertz / vnd meine Ehre ist frölich / Auch mein Fleisch wird sicher ligen.
+NOTE: Das ist / meine Zunge / da ich Gott mir ehre vnd preise.
+16:10 DEnn du wirst meine Seele nicht in der Helle lassen / Vnd nicht zu geben / das dein Heilige verwese.
+16:11 Du thust mir kund den weg zum Leben / Fur dir ist Freude die fülle / vnd lieblich wesen zu deiner Rechten ewiglich.

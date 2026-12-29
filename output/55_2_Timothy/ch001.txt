@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 2 Timothy (2 Timotheus) 1
+# German short name: 2Tim
+# Folder: 55_2_Timothy
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Paulus, an apostle of Jhesu Christi through the will of God, according to the promise of life in Christo Jhesu.
+1:2 To my dear son Timotheo. Grace, mercy, peace from God the Father and Christo Jhesu our Lord.
+1:3 I thank God, whom I serve from my forefathers on, in pure conscience, that I remember you without ceasing in my prayer day and night,
+1:4 and long to see you (when I think of your tears), that I may be filled with joy,
+1:5 And I remind myself of the undyed faith in you, which dwelt before in your grandmother Loide and in your mother Eunike; but I am certain that in you also.
+1:6 For which reason I remind you that you stir up the gift of God that is in you through the laying on of my hands.
+1:7 For God has not given us the spirit of fear, but of power and of love and of discipline.
+NOTE: The little word discipline, which Paulus often uses, means what we say in German: measured, finely neat, reasonable in bearing.
+1:8 Therefore do not be ashamed of the witness of our Lord, nor of me, who am his bound one, but suffer with the Gospel, as I do, according to the power of God,
+1:9 Who has saved us and called us with a holy calling, not according to our works, but according to his purpose and grace, which is given to us in Christo Jhesu before the time of the world,
+1:10 But now revealed through the appearing of our Savior Jhesu Christi, who has taken the power from death, and brought life and an incorruptible being to light through the Gospel,
+1:11 For which I am set as a preacher and apostle and teacher of the Gentiles,
+1:12 For which reason I suffer such things. But I am not ashamed of it. For I know in whom I believe, and am certain that he can keep my deposit until that day.
+XREF: Rom. 8; Jnf. 2; Tit. 3.
+1:13 Hold to the pattern of the wholesome words which you have heard from me, of faith and of love in Christo Jhesu.
+1:14 This good deposit keep through the Holy Spirit, who dwells in us.
+XREF: 1. Tim. 6.
+1:15 This you know, that all who are in Asia have turned away from me, among whom is Phygellus and Hermogenes.
+NOTE: Phygel. Hermogenes. Onesiphorus.
+1:16 The Lord give mercy to the house of Onesiphori. For he has often refreshed me, and has not been ashamed of my chain,
+1:17 But when he was at Rome, he sought me most diligently, and found me.
+1:18 The Lord grant him that he find mercy with the Lord on that day. And how much he has served me at Ephesus, you know best.
+XREF: Jnf. 4.

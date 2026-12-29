@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 6
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 The LORD said to Mose, Now you shall see what I will do to Pharao. For through a strong hand he must let them go; through a strong hand he must yet drive them from him out of his land.
+XREF: Exod. 12.
+6:2 And God spoke with Mose and said to him, I am the LORD,
+6:3 and have appeared to Abraham, Jsaac, and Jacob, that I would be their almighty God; but my name, LORD, has not been revealed to them.
+NOTE: The patriarchs indeed knew God, but such an open, common preaching had not yet gone up from God at that time, as has happened through Mose and Christum.
+6:4 I have also set up my covenant with them, that I will give them the land Canaan, the land of their pilgrimage, in which they have been strangers.
+6:5 I have also heard the lament of the children of Jsrael, whom the Egyptians burden with forced labor, and have remembered my covenant.
+6:6 Therefore say to the children of Jsrael: I am the LORD, and will lead you out from your burdens in Egypten, and will rescue you from your forced labor, and will redeem you through an outstretched arm and great judgments.
+6:7 And will take you up as a people, and will be your God, that you shall learn that I am the LORD your God, who has led you out from the burden of Egypti,
+6:8 And brought you into the land over which I have lifted up my hand, that I would give it to Abraham, Jsaac, and Jacob; that I will give you as your own, I, the LORD.
+NOTE: That is, sworn, as above, Gen. 22.
+6:9 Mose told such things to the children of Jsrael, but they did not hear him for sighing and anguish and hard labor.
+6:10 Then the LORD spoke with Mose and said,
+6:11 Go in and speak with Pharao, the king in Egypten, that he let the children of Jsrael out of his land.
+6:12 But Mose spoke before the LORD and said, See, the children of Jsrael do not hear me; how then should Pharao hear me? Besides, I am of uncircumcised lips.
+6:13 So the LORD spoke with Mose and Aaron, and gave them command to the children of Jsrael and to Pharao, the king in Egypten, that they should lead the children of Jsrael out of Egypten.
+XREF: Exod. 4.
+6:14 These are the heads in each lineage of the fathers. The children of Ruben, the first son of Jsrael, are these: Hanoch, Pallu, Hezron, Charmi. These are the lineages of Ruben.
+6:15 The children of Simeon are these: Jemuel, Jamin, Ohad, Jachin, Zohar, and Saul, the son of the Cananite woman. These are Simeon's lineages.
+XREF: Gen. 46.; Num. 26.; 1. Par. 5.
+6:16 These are the names of the children of Leui in their lineages: Gerson, Kahath, Merari. But Leui became a hundred and thirty-seven years old.
+NOTE: Leui's age 137 years.
+6:17 The children of Gerson are these: Libni and Simei in their lineages.
+6:18 The children of Kahath are these: Amram, JeZear, Hebron, Vsiel. But Kahath became a hundred and thirty-three years old.
+6:19 The children of Merari are these: Maheli and Musi. These are the lineages of Leui in their tribes.
+XREF: Gen. 46.; Nu. 3.; Nu. 26.; 1. Par. 6.; 1. Par. 23.
+6:20 And Amram took his aunt Jochebed as wife; she bore him Aaron and Mose. But Amram became a hundred and thirty-seven years old.
+NOTE: Amram, father of Aaron and Mose, lives 137 years.
+6:21 The children of JeZear are these: Korah, Nepheg, Sichri.
+6:22 The children of Vsiel are these: Misael, Elzaphan, Sithri.
+XREF: Num. 26.
+6:23 Aaron took as wife Eliseba, the daughter of Amminadab, Nahasson's sister; she bore him Nadab, Abihu, Eleasar, Jthamar.
+NOTE: Eliseba, Aaron's wife.
+6:24 The children of Korah are these: Assir, Elkana, Abiassaph. These are the lineages of the Korahites.
+6:25 But Eleasar, Aaron's son, took a wife from the daughters of Putiel; she bore him Pinehas. These are the heads among the fathers of the Levites lineages.
+NOTE: Eleasar. Pinehas.
+XREF: Act. 7.
+6:26 That is the Aaron and Mose to whom the LORD said, Lead the children of Jsrael out of Egypt-land with their army.
+6:27 They are the ones who spoke with Pharao, the king in Egypten, that they might lead the children of Jsrael out of Egypten, namely Mose and Aaron.
+6:28 And on that day the LORD spoke with Mose in Egypt-land,
+6:29 and said to him, I am the LORD; speak with Pharao, the king in Egypten, all that I speak with you.
+6:30 And he answered before the LORD, See, I am of uncircumcised lips; how then will Pharao hear me?

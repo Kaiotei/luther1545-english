@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 14
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 DEn Schwachen im glauben nemet auff / vnd verwirret die gewissen nicht.
+NOTE: Zweierley Christen sind / Etliche starck im glauben / Etliche schwach. Jene verachten die schwachen allzufrech / Diese ergern sich an den starcken allzu leichtlich. So sollen sie nu beide sich nach der Liebe richten / das keiner den andern beledige noch richte / sondern thun vnd lassen / wie es dem andern nutz vnd not ist.
+14:2 Einer gleubet / er möge allerley essen / Welcher aber schwach ist / der isset Kraut.
+14:3 Welcher isset / der verachte den nicht / der da nicht isset / Vnd welcher nicht isset / der richte den nicht / der da isset / Denn Gott hat jn auffgenomen.
+14:4 Wer bistu / das du einen frembden Knecht richtest? Er stehet oder fellet seinem HErrn / Er mag aber wol auffgerichtet werden / Denn Gott kan jn wol auffrichten.
+14:5 EJner helt einen Tag fur den andern / Der ander aber helt alle tage gleich. Ein jglicher sey in seiner meinung gewis.
+NOTE: Das ist / Er wancke vnd zweiuele nicht in seinem Gewissen / sondern sey sicher / das fur Gott keine sünde sey / Er esse oder esse nicht.
+14:6 Welcher auff die tage helt / der thuts dem HErrn / Vnd welcher nichts drauff helt / der thuts auch dem HErrn. Welcher isset / der isset dem HErrn / denn er dancket Gott / Welcher nicht isset / der isset dem HErrn nicht / vnd dancket Gott.
+14:7 Denn vnser keiner lebet jm selber / vnd keiner stirbet jm selber.
+14:8 Leben wir / so leben wir dem HErrn / Sterben wir / so sterben wir dem HErrn. Darumb / wir leben oder sterben / so sind wir des HErrn.
+14:9 Denn dazu ist Christus auch gestorben vnd aufferstanden / vnd wider lebendig worden / das er vber Todte vnd Lebendige HErr sey.
+14:10 DV aber / was richtestu deinen Bruder? Oder du ander / was verachtestu deinen Bruder? Wir werden alle fur den richtstuel Christi dargestellet werden /
+14:11 Nach dem geschrieben stehet / So war als ich lebe / spricht der HERr / mir sollen alle Knie gebeuget werden / vnd alle Zungen sollen Gott bekennen.
+NOTE: So mus Christus rechter Gott sein / weil solches sol fur seinem Richtstuel geschehen.
+14:12 So wird nu ein jglicher fur sich selbs Gotte rechenschafft geben.
+14:13 Darumb lasset vns nicht mehr einer den andern richten / sondern das richtet viel mehr / das niemand seinem Bruder einen anstos oder ergernis darstelle.
+14:14 JCH weis vnd bins gewis / in dem HErrn Jhesu / das nichts gemein ist an jm selbs / On der es rechnet fur gemein / dem selbigen ists gemein.
+NOTE: Jst eben so viel / als vnrein / Als das da nicht geweihet oder geheiliget ist.
+14:15 So aber dein Bruder vber deiner Speise betrübet wird / so wandelstu schon nicht nach der liebe. Lieber / verderbe den nicht mit deiner Speise / vmb welches willen Christus gestorben ist.
+14:16 Darumb schaffet / Das ewer Schatz nicht verlestert werde.
+NOTE: Das Euangelium ist vnser Schatz / Das derselbige verlestert wird / machen die / so der Christlichen freiheit frech brauchen / den Schwachen zum ergernis.
+14:17 Denn das reich Gottes ist nicht essen vnd trincken / Sondern gerechtigkeit vnd friede / vnd freude in dem heiligen Geiste /
+14:18 Wer darinnen Christo dienet / der ist Gott gefellig / vnd den Menschen werd.
+14:19 DArumb lasset vns dem nachstreben / das zum Friede dienet / vnd was zur Besserung vnternander dienet.
+14:20 Lieber / verstöre nicht vmb der Speise willen Gottes werck. Es ist zwar alles rein / Aber es ist nicht gut / dem / der es isset mit einem anstos seines Gewissens.
+14:21 Es ist viel besser / du essest kein Fleisch / vnd trinckest keinen wein / oder das / dar an sich dein Bruder stösset / oder ergert oder schwach wird.
+14:22 Hastu den glauben / So habe jn bey dir selbs / fur Gott. Selig ist der jm selbs kein Gewissen machet / in dem / das er annimpt.
+14:23 Wer aber darüber zweiuelt / vnd isset doch / Der ist verdampt / Denn es gehet nicht aus dem glauben. Was aber nicht aus dem glauben gehet / das ist sünde.
+NOTE: Mercke / Dis ist ein gemeiner Heubtspruch wider alle werck / on glauben gethan. Vnd hüte dich fur falscher glosen / so hie ertichtet sind von vielen Lerern.

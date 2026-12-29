@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 104
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+104:1 Praise the LORD, my soul. LORD my God, you are very glorious; you are beautifully and splendidly adorned.
+104:2 Light is your garment that you have on; you spread out the heavens like a tapestry.
+NOTE: Heaven.
+104:3 You vault it above with water; you ride on the clouds as on a chariot, and go on the wings of the wind;
+104:4 you who make your angels into winds, and your servants into flames of fire.
+XREF: Ebre. 1.
+104:5 You who found the earth on its ground, so that it remains forever and ever.
+NOTE: Earth.
+104:6 With the deep you cover it as with a garment, and waters stand above the mountains.
+104:7 But at your rebuke they flee; at your thunder they go away.
+104:8 The mountains go up high, and the broad lands settle down to the place that you have founded for them.
+104:9 You have set a boundary which they do not pass over, and they must not cover the earth again.
+104:10 You let springs well up in the valleys, so that the waters flow between the mountains,
+104:11 that all the animals in the field may drink, and the wild beasts quench their thirst.
+104:12 By them sit the birds of heaven, and sing among the branches.
+104:13 You moisten the mountains from above; you make the land full of the fruits that you create.
+104:14 You let grass grow for the cattle, and seed for the use of humans, that you may bring bread out of the earth,
+104:15 and that wine may gladden man's heart, and his form become beautiful from oil, and that bread may strengthen man's heart;
+104:16 that the trees of the LORD stand full of sap, the cedars of Libanon which he has planted.
+NOTE: Trees of the LORD he calls those that stand in the forest, which are not planted by humans.
+104:17 There the birds nest, and the herons dwell on the firs.
+104:18 The high mountains are the refuge of the chamois, and the rock-clefts of the rabbits.
+104:19 You make the moon, to divide the year by it; the sun knows its going down.
+104:20 You make darkness, so that it becomes night; then all the wild animals stir,
+104:21 the young lions, which roar after the prey and seek their food from God.
+104:22 But when the sun rises, they take themselves off and lie down in their holes.
+104:23 Then human goes out to his labor and to his field-work until the evening.
+104:24 LORD, how great and many are your works! You have ordered them all wisely, and the earth is full of your goods.
+104:25 The sea, which is so great and wide, there it teems without number, both great and small animals.
+104:26 There the ships go; there are whales that you have made to play in it.
+104:27 Everything waits on you, that you give them food in its time.
+XREF: Psal. 145.; Matth. 6.
+104:28 When you give to them, they gather; when you open your hand, they are satisfied with good.
+NOTE: That is, joyful.
+104:29 If you hide your face, they are terrified; you take away their breath, then they pass away and become dust again.
+104:30 You let out your breath, then they are created, and you renew the form of the earth.
+104:31 The honor of the LORD is eternal; the LORD has pleasure in his works.
+104:32 He looks at the earth, and it quakes; he touches the mountains, and they smoke.
+104:33 I will sing to the LORD my life long, and praise my God as long as I am.
+104:34 Let my speech please him; I rejoice in the LORD.
+104:35 Let the sinners come to an end on earth, and the godless be no more. Praise the LORD, my soul. Halelu ia.

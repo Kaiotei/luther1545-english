@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 26
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 Ein Psalm Dauids. HERR schaffe mir Recht / Denn ich bin Vnschüldig. Jch hoffe auff den HERRN / Darumb werde ich nicht fallen.
+26:2 Prüfe mich HERR / vnd versuche mich / Leutere meine nieren vnd mein hertz.
+26:3 Denn deine Güte ist fur meinen augen / Vnd ich wandel in deiner warheit.
+26:4 Jch sitze nicht bey den eiteln Leuten / Vnd habe nicht gemeinschafft mit den Falschen.
+26:5 Jch hasse die versamlung der Boshafftigen / Vnd sitze nicht bey den Gottlosen.
+26:6 JCh wassche meine Hende mit vnschuld / Vnd halte mich HERR zu deinem Altar.
+XREF: Psal. 122.
+26:7 Da man höret die stim des Danckens / Vnd da man prediget alle deine Wunder.
+26:8 HERR ich habe lieb die Stete deines Hauses / Vnd den ort / da deine Ehre wonet.
+NOTE: Gottes haus vnd versamlung ist / wo Gottes wort gehet vnd sonst nirgend / Denn da selbst wonet Gott. Darumb preiset er so frölich Gottes haus vmb des worts willen.
+26:9 RAff meine Seele nicht hin mit den Sündern / Noch mein Leben mit den Blutdürstigen.
+26:10 Welche mit bösen Tücken vmbgehen / Vnd nemen gerne Geschencke.
+26:11 JCh aber wandele vnschüldig / Erlöse mich / vnd sey mir gnedig.
+26:12 Mein fus gehet richtig / Jch wil dich loben HERR in den Versamlungen.

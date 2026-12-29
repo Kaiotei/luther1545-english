@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 24
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 Ein Psalm Dauids. DJe Erde ist des HERRN / vnd was drinnen ist / Der Erdboden / vnd was drauff wonet.
+XREF: 1. Cor. 10.
+24:2 Denn er hat jn an die Meere gegründet / Vnd an den Wassern bereitet.
+24:3 WER wird auff des HERRN Berg gehen? Vnd wer wird stehen an seiner heiligen Stete?
+24:4 Der vnschüldige Hende hat / vnd reines Hertzen ist / Der nicht lust hat zu loser Lere / Vnd schweret nicht felschlich.
+24:5 Der wird den Segen vom HERRN empfahen / Vnd Gerechtigkeit von dem Gott seines Heils.
+24:6 Das ist das Geschlecht / das nach jm fraget / Das da sucht dein Andlitz Jacob / Sela.
+NOTE: Das ist / Gottes andlitz vnd gegenwertigkeit / die im volck Jsrael war / vnd sonst nirgend.
+24:7 MAchet die Thore weit / vnd die Thüre in der welt hoch / Das der König der Ehren einziehe.
+24:8 Wer ist der selbige König der ehren? Es ist der HERR / starck vnd mechtig / Der HERR mechtig im streit.
+24:9 MAchet die Thore weit / vnd die Thüre in der welt hoch / Das der König der Ehren einziehe.
+24:10 Wer ist der selbige König der ehren? Es ist der HERR Zebaoth / Er ist der König der Ehren / Sela.

@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 10
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 But there was a man at Cesarea named Cornelius, a head-man of the band that is called the Welsche,
+NOTE: See, this Cornelius is a Gentile, and uncircumcised, and without the Law, and yet has the faith of the Christ who was to come, which teaches him to do good works, although he is a warrior. And he is enlightened to the faith of the Christ who has appeared.
+10:2 godly and God-fearing, together with his whole house, and gave the people many alms, and prayed always to God.
+10:3 He saw in a vision, openly, about the ninth hour of the day, an angel of God going in to him, who said to him, Cornelius.
+10:4 But he looked at him, was frightened, and said, Lord, what is it? But he said to him, Your prayer and your alms have come up into remembrance before God.
+10:5 And now send men to Joppa, and have Simon fetched, with the surname Petrus,
+10:6 who is lodging with a tanner, Simon, whose house lies by the sea. He will tell you what you shall do.
+10:7 And when the angel who spoke with Cornelius had gone away, he called two of his house-servants, and a God-fearing war-servant of those who waited on him,
+10:8 and told them everything, and sent them to Joppa.
+10:9 The next day, as these were on the way and came near the city, Petrus went up onto the upper room to pray, about the sixth hour.
+10:10 And as he became hungry, he wanted to bite. But as they prepared for him, he was caught up,
+NOTE: Petrus caught up in a trance, etc.
+10:11 and saw heaven opened, and a vessel coming down to him, like a great linen cloth bound at four corners, and it was let down onto the earth.
+10:12 In it were all kinds of four-footed animals of the earth, and wild animals, and creeping things, and birds of heaven.
+10:13 And a voice came to him, Stand up, Petrus, slaughter, and eat.
+10:14 But Petrus said, O no, Lord, for I have never yet eaten anything common or unclean.
+10:15 And the voice said to him the second time, What God has cleansed, that do not make common. And that happened three times.
+10:16 And the vessel was taken up again to heaven.
+10:17 But as Petrus troubled himself within himself what the vision was that he had seen, see, the men sent from Cornelius asked for the house of Simon, and stood at the door,
+10:18 called, and inquired whether Simon with the surname Petrus lodged there.
+10:19 But while Petrus considered over the vision, the Spirit said to him, See, the men seek you.
+10:20 But stand up, go down, and go with them, and do not doubt, for I have sent them.
+10:21 Then Petrus went down to the men who were sent to him from Cornelius, and said, See, I am he whom you seek. What is the matter for which you are here?
+10:22 But they said, Cornelius the head-man, a pious and God-fearing man, and of good report with the whole people of the Jews, has received a command from the holy angel, that he should have you fetched into his house, and hear words from you.
+10:23 Then he called them in, and lodged them. The next day Petrus went out with them, and some brothers from Joppa went with him.
+NOTE: Petrus is summoned to Cornelius.
+10:24 And the next day they came into Cesarea. But Cornelius waited for them, and called together his kindred and friends.
+10:25 And when Petrus came in, Cornelius went to meet him, and fell at his feet, and worshiped him.
+10:26 But Petrus raised him up, and said, Stand up. I also am a human.
+10:27 And when he had spoken with him, he went in, and found many who had come together.
+10:28 And he said to them, You know how it is an unaccustomed thing for a Jewish man to join himself or come to a stranger. But God has shown me to call no human common or unclean.
+10:29 Therefore I have not refused to come, when I was fetched here. So I ask you now, why have you had me fetched?
+10:30 Cornelius said, I have fasted four days until this hour, and about the ninth hour I prayed in my house. And see, a man stepped before me in a bright coat,
+10:31 and said, Cornelius, your prayer is heard, and your alms have been remembered before God.
+10:32 So now send to Joppa, and have one called here, Simon, with the surname Petrus (who lodges in the house of the tanner Simon, by the sea). He will tell you, when he comes.
+10:33 Then I sent to you at once, and you have done well that you have come. Now we are all here present before God, to hear everything that is commanded you by God.
+10:34 But Petrus opened his mouth and said, Now I learn with the truth that God does not regard the person,
+NOTE: Petrus preaches to Cornelius.
+10:35 but in every kind of people, whoever fears him and does right is acceptable to him.
+10:36 You know well of the preaching that God has sent to the children of Jsrael, and has had the peace announced through Jhesum Christum (who is a Lord over all),
+10:37 which has happened through the whole Jewish land, and begun in Galilee after the baptism that Johannes preached,
+10:38 how God has anointed that same Jhesum of Nazareth with the Holy Spirit and power, who has gone about, and has done well, and made healthy all who were overpowered by the devil, for God was with him.
+10:39 And we are witnesses of everything that he has done in the Jewish land and at Jerusalem. Him they have killed, and hung on a wood.
+10:40 That same one God has raised on the third day, and let him become manifest,
+10:41 not to all the people, but to us, the witnesses chosen out beforehand by God, who have eaten and drunk with him after he is risen from the dead.
+10:42 And he has commanded us to preach to the people, and to witness that he is ordained by God a judge of the living and of the dead.
+10:43 Of this one all the prophets witness, that through his name all who believe in him shall receive forgiveness of sins.
+10:44 While Petrus still spoke these words, the Holy Spirit fell on all who listened to the Word.
+10:45 And the believers of the circumcision who had come with Petrus were dismayed that the gift of the Holy Spirit was poured out also upon the Gentiles,
+10:46 for they heard that they spoke with tongues, and praised God highly. Then Petrus answered,
+10:47 Can anyone also refuse the water, that these not be baptized, who have received the Holy Spirit, just as we also?
+10:48 And he commanded that they be baptized in the name of the Lord. Then they asked him that he stay some days there.

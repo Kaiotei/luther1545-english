@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 7
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 But this Melchisedech was a king at Salem, a priest of God the Most High, who went to meet Abraham when he came back from the battle of the kings, and blessed him,
+7:2 To whom Abraham also gave the tenth of all goods. First, he is interpreted a king of righteousness; but after that he is also a king of Salem, that is, a king of peace,
+7:3 Without father, without mother, without lineage, and has neither beginning of days nor end of life. But he is likened to the Son of God, and remains priest in eternity.
+XREF: Gen. 14.
+7:4 But look how great he is to whom even Abraham the patriarch gives the tenth of the captured spoil.
+7:5 Indeed the children of Leui, when they receive the priesthood, have a commandment to take the tenth from the people, that is, from their brothers, according to the Law, although these same also have come from the loins of Abrahe.
+7:6 But he whose lineage is not named among them took the tenth from Abraham, and blessed him who had the promise.
+7:7 Now it is so, without any contradiction, that the lesser is blessed by the better.
+7:8 And here dying humans take the tenth, but there he testifies that he lives.
+7:9 And, that I may say so, Leui also, who takes the tenth, is tithed through Abraham,
+7:10 For he was indeed still in the loins of the father when Melchisedech went to meet him.
+7:11 Now if perfection had happened through the Levitical priesthood (for under that same the people received the Law), what further need is there to say that another priest should arise according to the order of Melchisedech, and not according to the order of Aaron?
+7:12 For where the priesthood is changed, there the Law must also be changed.
+7:13 For he of whom such is said is of another tribe, from which no one has ever tended the altar.
+7:14 For it is indeed manifest that our Lord has sprung from Juda, of which tribe Moses has said nothing concerning the priesthood.
+XREF: Psal. 110.
+7:15 And it is still clearer, if after the manner of Melchisedech another priest arises,
+7:16 who is not made according to the Law of the fleshly commandment, but according to the power of the endless life.
+7:17 For he testifies, You are a priest eternally according to the order of Melchisedech.
+7:18 For with this the former Law is abolished (because it was too weak and not useful,
+7:19 for the Law could make nothing perfect), and a better hope is brought in, through which we draw near to God.
+XREF: Psal. 110.
+7:20 And besides, which is much, not without oath. For those have become priests without oath,
+7:21 But this one with the oath, through him who says to him, The LORD has sworn, and it will not repent him, You are a priest in eternity according to the order of Melschisedech.
+7:22 So very much of a better testament has Jhesus become the executor.
+XREF: Psal. 110.
+7:23 And of those there are many who became priests, because death did not let them remain.
+7:24 But this one, because he remains eternally, has an imperishable priesthood.
+7:25 Hence he also can save forever those who come to God through him, and lives forever, and intercedes for them.
+XREF: Rom. 8.
+7:26 For such a high priest we ought to have, who was holy, innocent, undefiled, separated from the sinners, and higher than heaven is,
+7:27 For whom it was not needful daily, like those high priests, first to make offering for his own sin, after that for the people's sin. For that he has done once, when he offered himself.
+7:28 For the Law makes humans high priests who have weakness; but this word of the oath, which is said after the Law, sets the Son eternal and perfect.

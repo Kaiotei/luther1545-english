@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 12
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 Then Samuel said to all Jsrael: See, I have obeyed your voice in all that you have said to me, and have made a king over you.
+12:2 And now see, there your king goes before you. But I have become old and gray, and my sons are with you; and I have gone before you from my youth on until this day.
+12:3 See, here I am; answer against me before the LORD and his anointed: whether I have taken anyone's ox or donkey? Whether I have done anyone violence or wrong? Whether I have taken a gift from anyone's hand and let my eyes be blinded? Then I will give it back to you.
+XREF: Eccl. 46.
+12:4 They said: You have done us no violence nor wrong, and have taken nothing from anyone's hand.
+12:5 He said to them: The LORD be witness against you, and his anointed this very day, that you have found nothing in my hand. They said: Yes, they shall be witnesses.
+12:6 And Samuel said to the people: Yes, the LORD who made Mose and Aaron and led your fathers out of Egypt-land.
+12:7 So now step here, that I may contend with you before the LORD over all the benefits of the LORD that he has done to you and your fathers.
+12:8 When Jacob had come into Egypt, your fathers cried out to the LORD, and he sent Mose and Aaron, that they might lead your fathers out of Egypt and let them dwell in this place.
+12:9 But when they forgot the LORD their God, he sold them under the power of Sissera, the headman at Hazor, and under the power of the Philistines, and under the power of the king of the Moabites, who fought against them.
+12:10 And they cried out to the LORD again and said: We have sinned, that we have forsaken the LORD and served Baalim and Astharoth; but now rescue us from the hand of our enemies, then we will serve you.
+12:11 Then the LORD sent Jerubaal, Bedan, Jephthah, and Samuel, and rescued you from the hands of your enemies round about, and let you dwell securely.
+XREF: Ju. 17.; Ju. 4.; Ju. 6.; Ju. 11.
+12:12 But when you saw that Nahas the king of the children of Ammon came against you, you said to me: Not you, but a king shall rule over us; though the LORD your God was your king.
+12:13 Now there you have your king, whom you have chosen and asked for; for see, the LORD has set a king over you.
+NOTE: God confirms the king, and yet is angry that they had chosen him. That is as much as: they did evil, that they set their trust from God onto a human, and set themselves up, since they had until now so often been rescued by God without a king. In addition, because it had been promised them to have kings, God does not permit that they choose him, but he himself chooses. So that it may stand: that all that God does not begin and do counts for nothing before God.
+12:14 If you will now fear the LORD and serve him and obey his voice, and not be disobedient to the mouth of the LORD, then both you and your king who rules over you will follow the LORD your God.
+12:15 But if you will not obey the voice of the LORD, but be disobedient to his mouth, then the hand of the LORD will be against you and against your fathers.
+12:16 Also step here now and see the great thing that the LORD will do before your eyes.
+12:17 Is it not now the wheat harvest? But I will call on the LORD, that he shall let it thunder and rain, that you may become aware and shall see the great evil that you have done before the eyes of the LORD, that you have asked for a king for yourselves.
+12:18 And when Samuel called on the LORD, the LORD let it thunder and rain that same day. Then all the people greatly feared the LORD and Samuel,
+12:19 and all said to Samuel: Pray for your servants to the LORD your God, that we not die. For beyond all our sins we have also done this evil, that we have asked for a king for ourselves.
+12:20 But Samuel said to the people: Do not fear; you have indeed done all this evil; yet do not turn aside from behind the LORD, but serve the LORD with your whole heart,
+12:21 and do not turn aside after the vain, for it does not profit and cannot rescue, since it is a vain thing.
+12:22 But the LORD does not forsake his people, for his great name's sake; for the LORD has begun to make you a people for himself.
+12:23 But far be it also from me to sin against the LORD in this way, that I should leave off praying for you and teaching you the good and right way.
+12:24 Only fear the LORD and serve him faithfully with your whole heart; for you have seen what great things he does with you.
+12:25 But if you will act wickedly, then you and your king will be lost.

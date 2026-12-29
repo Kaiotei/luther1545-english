@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 9
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 Wisdom built her house, and hewed seven pillars,
+9:2 slaughtered her cattle, and served her wine, and prepared her table,
+9:3 and sent out her maid to invite at the top of the palaces of the city:
+9:4 Whoever is simple, let him come here. And to the fool she said:
+9:5 Come, eat of my bread, and drink of the wine that I pour.
+9:6 Leave the simple ways, so you will live, and walk on the way of understanding.
+9:7 Whoever disciplines the mocker must take shame upon himself, and whoever rebukes the godless must be insulted.
+NOTE: So Salomo calls all despisers and resisters of the truth.
+NOTE: The world wants to be unrebuked.
+9:8 Do not rebuke the mocker; he hates you. Rebuke the wise; he will love you.
+9:9 Give to the wise, and he will become still wiser; teach the righteous, and he will increase in learning.
+9:10 The beginning of wisdom is the fear of the LORD, and understanding teaches what is holy.
+9:11 For through me your days will become many, and the years of your life will become more.
+9:12 If you are wise, you are wise for yourself; if you are a mocker, you will bear it alone.
+NOTE: You will have deceived not me, the teacher, but yourself.
+XREF: Sup. 1.; Psal. 111.
+9:13 But there is a foolish, wild woman, full of chatter, and knows nothing.
+9:14 She sits in the door of her house on a chair, up in the city,
+9:15 to invite all who pass by and walk straight on their way:
+9:16 Who is simple? Let him come here. And to the fool she says:
+9:17 Stolen waters are sweet, and hidden bread is dainty.
+9:18 But he does not know that the dead are there, and her guests in the depths of hell.

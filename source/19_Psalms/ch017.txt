@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 17
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 Ein Gebet Dauids. HERR erhöre die Gerechtigkeit / Merck auff mein geschrey / Vernim mein Gebet / das nicht aus falschem munde gehet.
+NOTE: Scio quod non mendacium, sed tuum uerbum doceo. Ideo si non uis me exaudire exaudi tuam iustam caussam.
+17:2 Sprich du in meiner Sache / Vnd schaw du auffs Recht.
+17:3 DV prüfest mein hertz / vnd besuchests des nachts / Vnd leuterst mich vnd findest nichts / Jch hab mir fur gesetzt / das mein mund nicht sol vbertretten.
+17:4 Jch beware mich in dem wort deiner Lippen / Fur Menschen werck / auff dem wege des Mörders.
+17:5 ERhalte meinen Gang auff deinen Fussteigen / Das meine tritt nicht gleitten.
+17:6 Jch ruffe zu dir / das du Gott woltest mich erhören / Neige deine Ohren zu mir / höre meine rede.
+17:7 BEweise deine wünderliche Güte / du Heiland dere die dir vertrawen / Wider die so sich wider deine rechte Hand setzen.
+17:8 BEhüte mich wie einen Augapffel im auge / Beschirme mich vnter dem schatten deiner Flügel.
+17:9 Fur den Gottlosen / die mich verstören / Fur meinen Feinden / die vmb vnd vmb nach meiner Seelen stehen.
+17:10 Jre Fetten halten zusamen / Sie reden mit jrem munde stoltz.
+NOTE: Das ist / Die grossen vnd gewaltigen.
+17:11 Wo wir gehen / so vmbgeben sie vns / Jre augen richten sie dahin / das sie vns zur erden störtzen.
+17:12 Gleich wie ein Lewe / der des Raubs begert / Wie ein junger Lewe der in der hüle sitzt.
+17:13 HERR mache dich auff / vberweldige jn / vnd demütige jn / Errette meine Seele von dem Gottlosen / mit deinem schwert.
+17:14 Von den Leuten deiner hand / HERR / Von den Leuten dieser welt / welche jr Teil haben in jrem Leben / welchen du den Bauch füllest mit deinem Schatz / Die da kinder die fülle haben / vnd lassen jr vbriges jren Jungen.
+NOTE: Die dir in deine hand komen zu straffen / Ebre. 10. Es ist schrecklich dem lebendigen Gott in die hende fallen / Psal. 21. Deine hand wird finden alle deine Feinde.
+17:15 JCh aber wil schawen dein Andlitz / in gerechtigkeit / Jch wil sat werden / wenn ich erwache nach deinem Bilde.
+NOTE: Wacker sein im wort vnd glauben nicht schnarcken.

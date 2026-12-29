@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Revelation (Offenbarung) 7
+# German short name: Offb
+# Folder: 66_Revelation
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 VND darnach sahe ich vier Engel stehen auff den vier ecken der Erden / die hielten die vier Winde der erden / Auff das kein wind vber die Erde bliese / noch vber das Meer / noch vber einigen Bawm.
+NOTE: Hie gehen an die geistlichen Trübsaln vnd Plagen / die Ketzereien. Vnd zuuor tröstet er die Christen / das sie sollen gezeichnet vnd behütet werden.
+7:2 Vnd sahe einen andern Engel auffsteigen von der Sonnen auffgang / der hatte das Siegel des lebendigen Gottes / vnd schrey mit grosser stimme zu den vier Engeln / welchen gegeben ist zu beschedigen die Erden / vnd das Meer /
+7:3 vnd er sprach / Beschediget die Erde nicht / noch das Meer / noch die Bewme / Bis das wir versiegeln die Knechte vnsers Gottes an jren stirnen.
+7:4 VND ich hörete die zal dere / die versiegelt wurden / hundert vnd vier vnd vierzig tausent / die versiegelt waren von allen Geschlechten der kinder Jsrael.
+7:5 Von dem geschlechte Juda zwelff tausent versiegelt. Von dem geschlechte Ruben / zwelff tausent versiegelt. Von dem geschlechte Gad / zwelff tausent versiegelt.
+7:6 Von dem geschlechte Aser / zwelff tausent versiegelt. Von dem geschlechte Nephthali / zwelff tausent versiegelt. Von dem geschlechte Manasse / zwelff tausent versiegelt.
+7:7 Von dem Geschlechte Simeon / zwelff tausent versiegelt. Von dem geschlechte Leui / zwelff tausent versiegelt. Von dem geschlechte Jsaschar / zwelff tausent versiegelt.
+7:8 Von dem geschlechte Zebulon / zwelff tausent versiegelt. Von dem geschlechte Joseph / zwelff tausent versiegelt. Von dem geschlechte BenJamin / zwelff tausent versiegelt.
+7:9 DARnach sahe ich / Vnd sihe / eine grosse Schar / welche niemand zelen kund / aus allen Heiden vnd Völckern vnd Sprachen / fur dem Stuel stehend vnd fur dem Lamb / angethan mit weissem Kleide / vnd Palmen in jren Henden /
+7:10 schrien mit grosser stimme / vnd sprachen / Heil sey dem / der auff dem stuel sitzt / vnserm Gott vnd dem Lamb.
+7:11 Vnd alle Engel stunden vmb den stuel / vnd vmb die Eltesten / vnd vmb die vier Thier / vnd fielen fur dem stuel auff jr angesicht / vnd beteten Gott an /
+7:12 vnd sprachen / Amen. Lob vnd ehre / vnd weisheit / vnd danck / vnd preis / vnd krafft / vnd stercke sey vnserm Gott / von ewigkeit zu ewigkeit / Amen.
+7:13 VNd es antwortet der Eltesten einer / vnd sprach zu mir / Wer sind diese mit dem weissen Kleide angethan? Vnd wo her sind sie komen?
+7:14 Vnd ich sprach zu jm / Herr / du weissests. Vnd er sprach zu mir / Diese sinds / die komen sind aus grossem trübsal / vnd haben jre Kleider gewasschen / vnd haben jre kleider helle gemacht im blut des Lambs /
+7:15 Darumb sind sie fur dem stuel Gottes / vnd dienen jm tag vnd nacht in seinem Tempel. Vnd der auff dem stuel sitzt / wird vber jnen wonen /
+7:16 Sie wird nicht mehr hungern noch dürsten / es wird auch nicht auff sie fallen die Sonne / oder jrgent eine hitze /
+7:17 Denn das Lamb mitten im stuel wird sie weiden / vnd leiten zu den lebendigen Wasserbrunnen / vnd Gott wird abwasschen alle threnen von jren augen.

@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 2
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 And on the third day there was a wedding at Cana in Galilee, and the mother of Jhesu was there.
+2:2 But Jhesus and his disciples were also invited to the wedding.
+2:3 And when the wine ran short, the mother of Jhesu says to him, They have no wine.
+2:4 Jhesus says to her, Woman, what have I to do with you? My hour has not yet come.
+NOTE: (Perhaps) What does it concern me and you.
+2:5 His mother says to the servants, Whatever he says to you, do that.
+2:6 But there were six stone water-jars set there, after the manner of the Jewish cleansing, and into each one went two or three measures.
+NOTE: Metreta in the Greek. Two metreta make with us nearly one bucket of wine.
+2:7 Jhesus says to them, Fill the water-jars with water. And they filled them up to the top.
+2:8 And he says to them, Draw now, and bring it to the food-master. And they brought it.
+2:9 But when the food-master tasted the wine that had been water, and did not know from where it came (but the servants knew, who had drawn the water), the food-master calls the bridegroom,
+2:10 and says to him, Everyone gives the good wine first, and when they have become drunk, then the lesser. You have kept the good wine until now.
+2:11 This is the first sign that Jhesus did, which happened at Cana in Galilee, and he revealed his glory. And his disciples believed in him.
+2:12 After that he went down to Capernaum, he, his mother, his brothers, and his disciples, and did not stay long there.
+2:13 And the Jews' Passover was near, and Jhesus went up to Jerusalem,
+2:14 and found sitting in the temple those who had oxen, sheep, and doves for sale, and the changers.
+2:15 And he made a scourge of cords, and drove them all out of the temple, together with the sheep and oxen, and poured out the changers' money, and overturned the tables.
+2:16 And he said to those who had the doves for sale, Carry that away from there, and do not make my Father's house a trade-house.
+2:17 But his disciples thought of it, that it stands written, The zeal for your house has eaten me.
+XREF: Psal. 69.
+2:18 Then the Jews answered and said to him, What sign do you show us, that you may do such?
+2:19 Jhesus answered and said to them, Break this temple, and on the third day I will raise it up.
+2:20 Then the Jews said, This temple was built in forty-six years, and you will raise it up in three days?
+2:21 But he spoke of the temple of his body.
+2:22 When he was now risen from the dead, his disciples thought of it, that he had said this, and they believed the Scripture, and the speech that Jhesus had said.
+2:23 But when he was at Jerusalem, at the Passover, at the feast, many believed in his name, when they saw the signs that he did.
+2:24 But Jhesus did not trust himself to them, for he knew them all,
+2:25 and did not need that anyone give witness of a human, for he knew well what was in the human.

@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 3
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 DJS ist das Geschlecht Aaron vnd Mose / zu der zeit / da der HERR mit Mose redet auff dem berge Sinai /
+3:2 vnd dis sind die namen der söne Aaron. Der Erstgeborne Nadab / darnach Abihu / Eleazar vnd Jthamar.
+3:3 Das sind die namen der söne Aaron / die zu Priester gesalbet waren vnd jre hende gefüllet zum Priesterthum.
+3:4 Aber Nadab vnd Abibu storben fur dem HERRN / da sie frembd Fewr opfferten fur dem HERRN in der wüsten Sinai / vnd hatten keine söne. Eleaser aber vnd Jthamar pflegten des Priesterampts vnter jrem vater Aaron.
+XREF: Exod. 6.; Leui. 10.; 1. Par. 24.
+3:5 VND der HERR redet mit Mose vnd sprach /
+3:6 Bringe den stam Leui erzu / vnd stelle sie fur den Priester Aaron / das sie jm dienen /
+NOTE: Ampt der Leuiten.
+3:7 vnd seiner vnd der gantzen Gemeine hut warten / für der Hütten des Stiffts / vnd dienen am dienst der Wonunge /
+3:8 vnd warten alles Gerets der Hütten des Stiffts / vnd der hut der kinder Jsrael / zu dienen am dienst der Wonunge.
+3:9 Vnd solt die Leuiten Aaron vnd seinen sönen zuordnenen zum geschenk von den kindern Jsrael.
+3:10 Aaron aber vnd seine Söne soltu setzen / das sie jres Priesterthums warten / Wo ein Frembder sich erzu thut / Der sol sterben.
+3:11 VND der HERR redet mit Mose / vnd sprach /
+3:12 Sihe / Jch habe die Leuiten genomen vnter den kindern Jsrael / fur alle Erstegeburt / die da mutter brechen vnter den kindern Jsrael / also / das die Leuiten sollen mein sein.
+3:13 Denn die ersten Geburt sind mein sint der zeit ich alle Erstegeburt schlug in Egyptenland / da heiliget ich mir alle Erstegeburt in Jsrael / von Menschen an bis auff das Vieh / das sie mein sein sollen / Jch bin der HERR.
+XREF: Num. 8.; Exod. 13.
+3:14 VND der HERR redet mit Mose in der wüsten Sinai / vnd sprach /
+3:15 Zele die kinder Leui nach jrer Veter heuser vnd geschlechten / alles was menlich ist eins monden alt vnd drüber.
+NOTE: Kinder Leui.
+3:16 Also zelet sie Mose nach dem wort des HERRN / wie er geboten hatte /
+3:17 Vnd waren dis die kinder Leui mit namen / Gerson / Kahath / Merari.
+3:18 Die namen aber der kinder Gerson in jrem Geschlecht waren / Libni vnd Simei.
+3:19 Die kinder Kahath in jrem Geschlecht waren / Amram / Jezehar / Hebrom vnd Vsiel.
+3:20 Die kinder Merari in jrem Geschlecht waren / Maheli vnd Musi / Dis sind die geschlecht Leui nach jrer Veter hause.
+XREF: Exod. 6.
+3:21 DJS sind die geschlechte von Gerson / Die Libniter vnd Simeiter /
+3:22 Dere summa war an der zall funden / sieben tausent vnd fünff hundert / alles was menlich war / eins monden alt vnd drüber.
+3:23 Vnd dasselb geschlecht der Gersoniter sollen sich lagern hinder der Wonunge gegen dem Abend.
+3:24 Jr Oberster sey Eliasaph der son Lael.
+3:25 Vnd sie sollen warten an der Hütten des Stiffts / nemlich / der Wonung vnd der Hütten vnd jrer Decken / vnd des Tuchs in der thür der Hütten des Stiffts /
+3:26 des Vmbhangs am Vorhoff / vnd des Tuchs in der thür des Vorhoffs / welcher vmb die Wonung vnd vmb den Altar her gehet / vnd seiner Seile / vnd alles was zu seinem dienst gehöret.
+3:27 DJS sind die geschlechte von Kahath / Die Amramiten / die Jezehariten die Hebroniten vnd Vsieliten /
+3:28 was menlich war eins monden alt vnd drüber / An der zal acht tausent vnd sechs hundert / die der hut des Heiligthums warten.
+3:29 Vnd sollen sich lagern an die seiten der Wonung gegen Mittag.
+3:30 Jr Oberster sey Elizaphan der son Vsiel.
+3:31 Vnd sie sollen warten der Laden / des Tischs / des Leuchters / des Altars / vnd alles Gerets des Heiligthums / dar an sie dienen / vnd des Tuchs vnd was zu seinem dienst gehört.
+3:32 Aber der Oberst vber alle Obersten der Leuiten sol Eleasar sein / Aarons son des Priesters / vber die verordnet sind zu warten der hut des Heiligthums.
+3:33 DJS sind die geschlechte Merari / die Maheliter vnd Musiter /
+3:34 Die an der zal waren / sechs tausent vnd zwey hundert / alles was menlich war / eins monden alt vnd drüber.
+3:35 Jr Oberster sey Zuriel der son Abihail. Vnd sollen sich lagern an die seiten der Wonung gegen Mitternacht.
+3:36 Vnd jr Ampt sol sein zu warten der bret vnd rigel / vnd seulen / vnd füsse der Wonung / vnd alles seins Gerets vnd seins diensts /
+3:37 Da zu der seulen vmb den Vorhof her / mit den füssen vnd negeln vnd seilen.
+3:38 ABer fur der Wonung vnd fur der Hütten des Stiffts / gegen Morgen sollen sich lagern Mose vnd Aaron vnd seine Söne / das sie des Heiligthums warten / vnd der kinder Jsrael / Wenn sich ein Frembder erzu thut / Der sol sterben.
+3:39 Alle Leuiten in der summa / die Mose vnd Aaron zeleten / nach jren Geschlechten / nach dem wort des HERRN / eitel Menlin eins monden alt vnd drüber / waren zwey vnd zwenzig tausent.
+3:40 VND der HERR sprach zu Mose / Zele alle Erstgeburt / was menlich ist vnter den kindern Jsrael / eins monden alt vnd drüber / vnd nim die zal jrer namen.
+3:41 Vnd solt die Leuiten mir / dem HERRN / aussondern fur alle Erstegeburt der kinder Jsrael / vnd der Leuiten vieh fur alle Erstegeburt vnter dem vieh der kinder Jsrael.
+3:42 Vnd Mose zelet / wie jm der HERR geboten hatte / alle Erstegeburt vnter den kindern Jsrael /
+3:43 VND fand sich an der zal der namen aller Erstegeburt was menlich war eins monden alt vnd drüber / in jrer summa zwey vnd zwenzig tausent / zwey hundert vnd drey vnd siebenzig.
+3:44 VND der HERR redet mit Mose / vnd sprach /
+3:45 Nim die Leuiten fur alle Erstegeburt vnter den kindern Jsrael / vnd das vieh der Leuiten fur jr vieh / das die Leuiten / mein / des HERRN seien.
+3:46 Aber das Lösegeld von den zwey hundert drey vnd siebenzig vberlengen Erstengeburten der kinder Jsrael / vber der Leuiten zal /
+3:47 soltu ja fünff sekel nemen von heubt zu heubt / nach dem sekel des Heiligthums (Zwenzig Gera gilt ein sekel)
+3:48 vnd solt das selb geld / das vberleng ist vber jre zal / geben Aaron vnd seinen Sönen.
+3:49 Da nam Mose das Lösegeld / das vberlenge war vber der Leuiten zal
+3:50 von den Erstengeburten der kinder Jsrael tausent drey hundert vnd fünff vnd sechzig sekel / nach dem sekel des Heiligthums /
+3:51 vnd gabs Aaron vnd seinen Sönen / nach dem wort des HERRN / wie der HERR Mose geboten hatte.
+XREF: Exo. 30.; Leui. 27.; Ezech. 45.

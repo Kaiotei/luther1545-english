@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 3
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 VND da Samuel der Knabe dem HERRN dienet vnter Eli / war des HERRN wort thewr zu derselben zeit / vnd war wenig Weissagung.
+NOTE: Es waren nicht Prediger noch Pfarher gnug / Die Bibel ist da vnter der Banck gelegen / hat niemand studirt / Samuel ist komen vnd hats wider erfur gezogen etc.
+3:2 VND es begab sich zur selben zeit lag Eli an seinem ort / vnd seine augen fiengen an tunckel zu werden / das er nicht sehen kund.
+3:3 Vnd Samuel hatte sich geleget im Tempel des HERRN / da die Lade Gottes war / ehe denn die Lampe Gottes vertunckelt.
+3:4 Vnd der HERR rieff Samuel / Er aber antwortet / Sihe / hie bin ich.
+3:5 Vnd lieff zu Eli vnd sprach / Sihe / hie bin ich / du hast mir geruffen / Er aber sprach Jch hab dir nicht geruffen / Gehe wider hin vnd leg dich schlaffen / vnd er gieng hin / vnd legt sich schlaffen.
+3:6 DEr HERR rieff aber mal / Samuel / Vnd Samuel stund auff vnd gieng zu Eli / vnd sprach / Sihe / Hie bin ich / du hasst mir geruffen / Er aber sprach / Jch hab dir nicht geruffen / mein Son / Gehe wider hin / vnd lege dich schlaffen.
+3:7 Aber Samuel kennete den HERRN noch nicht / vnd des HERRN wort war jm noch nicht offenbart.
+3:8 Vnd der HERR rieff Samuel aber zum dritten mal / Vnd er stund auff / vnd gieng zu Eli vnd sprach / Sihe / hie bin ich / du hast mir geruffen. Da merckt Eli das der HERR dem Knaben rieff /
+3:9 vnd sprach zu jm / Gehe wider hin / vnd lege dich schlaffen / Vnd so dir geruffen wird / so sprich / Rede HERR / denn dein Knecht höret / Samuel gieng hin vnd legt sich an seinen ort.
+3:10 DA kam der HERR vnd trat da hin / vnd rieff wie vormals / Samuel Samuel / Vnd Samuel sprach / Rede / denn dein Knecht höret.
+3:11 Vnd der HERR sprach zu Samuel / Sihe / Jch thu ein ding in Jsrael / das / wer das hören wird / dem werden seine beide Ohren gellen.
+3:12 An dem tage wil ich erwecken vber Eli / was ich wider sein Haus geredt habe / Jch wils anfahen vnd volenden.
+3:13 Denn ich habs jm angesagt / das ich Richter sein wil vber sein Haus ewiglich / vmb der missethat willen / das er wuste / wie seine Kinder sich schendlich hielten / vnd hette nicht ein mal saur dazu gesehen.
+3:14 Darumb hab ich dem hause Eli geschworen / das diese missethat des hauses Eli / solle nicht versünet werden / weder mit Opffer noch mit Speisopffer ewiglich.
+3:15 VND Samuel lag bis an den morgen / vnd thet die Thür auff am Hause des HERRN. Samuel aber furchte sich das gesicht Eli anzusagen.
+3:16 Da rieff jm Eli / vnd sprach / Samuel mein Son / Er antwortet / Sihe / hie bin ich.
+3:17 Er sprach / Was ist das wort das dir gesagt ist? Verschweige mir nichts / Gott thu dir dis vnd das / wo du mir etwas verschweigest / das dir gesagt ist.
+3:18 Da sagts jm Samuel alles an / vnd verschweig jm nichts. Er aber sprach / Es ist der HERR / er thu was jm wolgefellet.
+3:19 SAmuel aber nam zu / vnd der HERR war mit jm / vnd fiel keines vnter allen seinen worten auff die erden.
+3:20 Vnd gantz Jsrael von Dan an bis gen Bersaba erkandte / das Samuel ein trewer Prophet des HERRN war.
+3:21 Vnd der HERR erschein hinfurt zu Silo / Denn der HERR war Samuel offenbart worden zu Silo / durchs wort des HERRN.
+NOTE: Jd. est. Deus cepit apparere copioso verbo sub Samuele.

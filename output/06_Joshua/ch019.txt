@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 19
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 After that the second lot fell, of the tribe of the children of Simeon, according to their families; and their inheritance was within the inheritance of the children of Juda.
+NOTE: Inheritance of the children of Simeon.
+19:2 And there became theirs as inheritance BeerSeba, Seba, Molada,
+19:3 HazarSual, Bala, Azem,
+19:4 ElTholad, Bethul, Harma,
+19:5 Ziklag, BethMarcaboth, HazarSussa,
+19:6 BethLebaoth, Saruhen. These are thirteen cities and their villages.
+19:7 Ain, Rimon, Ether, Asan. These are four cities and their villages.
+19:8 In addition all the villages that lie round about these cities, as far as BaalathBeerRamath toward midday. That is the inheritance of the tribe of the children of Simeon in their families.
+19:9 For the inheritance of the children of Simeon is within the cord of the children of Juda. Because the inheritance of the children of Juda was too great for them, therefore the children of Simeon inherited within their inheritance.
+19:10 The third lot fell on the children of Sebulon according to their families, and the border of their inheritance was as far as Sarid,
+NOTE: Inheritance of the children of Sebulon.
+19:11 and goes up toward the evening side to Mareala, and touches Dabaseth, and touches the brook that flows before Jakneam,
+19:12 and turns from Sarid toward the sunrise as far as the border of CislothThabor, and comes out to Dabrath, and reaches up to Japhia,
+19:13 and from there it goes toward the sunrise through Githa, Hepher, Jtha, Kazin, and comes out to Rimon Mithoar and Nea,
+19:14 and bends around from midnight to Nathon, and ends in the valley JaphthahEl;
+19:15 Katath, Nahalal, Simron, Jedeala, and BethLehem. These are twelve cities and their villages.
+19:16 That is the inheritance of the children of Sebulon in their families; these are their cities and villages.
+19:17 The fourth lot fell on the children of Jsaschar according to their families,
+NOTE: Inheritance of the children of Jsaschar.
+19:18 and their border was Jesreel, Chesulloth, Sunem,
+19:19 Hapharaim, Sion, Anaharath,
+19:20 Rabith, Kiseon, Abez,
+19:21 Remeth, EnGannem, Enhada, BethPazez,
+19:22 and it touches Thabor, Sahazima, BethSemes, and its end is at the Jordan: sixteen cities and their villages.
+19:23 That is the inheritance of the tribe of the children of Jsaschar in their families, cities, and villages.
+19:24 The fifth lot fell on the tribe of the children of Asser according to their families,
+NOTE: Inheritance of the children of Asser.
+19:25 and their border was Helkath, Hali, Beten, Achsaph,
+19:26 AlaMelech, Amead, Miseal; and it touches the Carmel by the sea, and SihorLibnath,
+19:27 and turns toward the sunrise to BethDagon, and touches Sebulon and the valley JephthahEl at the midnight, BethEmek, Negiel, and comes out to Cabul on the left,
+19:28 Ebron, Rebob, Hamon, Kana, as far as great Zidon,
+19:29 and turns to Rama, as far as the fortified city Zor, and turns to Hossa, and ends at the sea, along the cord to Achsib,
+19:30 Vma, Aphek, Rehob: twenty-two cities and their villages.
+19:31 That is the inheritance of the tribe of the children of Asser in their families, cities, and villages.
+19:32 The sixth lot fell on the children of Naphthali in their families,
+NOTE: Inheritance of the children of Naphthali.
+19:33 and their borders were from Heleph, Elon, through Zaenannim, Adami-Nekeb, JabneEl, as far as Lakum, and ends at the Jordan,
+19:34 and turns toward evening to AsnothThabor, and comes out from there to Hukok, and touches Sebulon toward midday, and Asser toward evening, and Juda at the Jordan toward the sunrise.
+19:35 And it has fortified cities: Zidim, Zer, Hamath, Rakath, Chinnareth,
+19:36 Adama, Rama, Hazor,
+19:37 Kedes, Edrei, EnHazor,
+19:38 Jereon, MigdalEl, Harem, BethAnath, BethSames: nineteen cities and their villages.
+19:39 That is the inheritance of the tribe of the children of Naphthali in their families, cities, and villages.
+19:40 The seventh lot fell on the tribe of the children of Dan according to their families,
+19:41 and the borders of their inheritance were Zarea, Esthaol, Jrsames,
+19:42 Saelabin, Aialon, Jethla,
+19:43 Elon, Thimnatha, Ekron,
+19:44 Eltheke, Gibethon, Baalath,
+19:45 Jehud, BneBarak, GathRimon,
+19:46 MeJarkon, Rakon, with the borders beside Japho.
+19:47 And at these the border of the children of Dan ends. And the children of Dan went up and fought against Lesem, and won it and struck it with the edge of the sword, and took it and dwelt in it, and called it Dan after their father's name.
+19:48 That is the inheritance of the tribe of the children of Dan in their families, cities, and villages.
+19:49 And when they had entirely divided out the land with its borders, the children of Jsrael gave Josua the son of Nun an inheritance among them,
+NOTE: Josua's inheritance.
+19:50 and gave him, according to the command of the LORD, the city that he asked for, namely ThimnathSerah on the mountains of Ephraim. There he built the city and dwelt in it.
+19:51 These are the inheritances that Eleasar the priest and Josua the son of Nun and the chiefs of the fathers among the families divided out by lot to the children of Jsrael at Silo before the LORD, before the door of the hut of the foundation; and so they completed the dividing of the land.

@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 10
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 And when Esra thus prayed and confessed, wept, and lay before the house of God, a very great congregation of men and women and children gathered to him out of Jsrael; for the people wept greatly.
+NOTE: Jsrael has sinned in taking heathen wives, etc.
+10:2 And Sachanja the son of Jehiel, of the children of Elam, answered and said to Esra: Well then, we have laid hands on our God where we should not, in that we have taken foreign wives of the peoples of the land. Now there is still hope in Jsrael concerning this.
+10:3 So let us now make a covenant with our God, that we put away all the wives and those who are born of them, according to the counsel of the LORD and of those who fear the commandments of our God, that one may do according to the Law.
+10:4 So get up, for it belongs to you; we will be with you. Be of good courage and do it.
+10:5 Then Esra got up and took an oath from the chief priests and Levites and all Jsrael, that they would do according to this word. And they swore.
+10:6 And Esra got up before the house of God and went into the chamber of Johanan the son of Eliasab; and when he came there, he ate no bread and drank no water; for he mourned over the trespass of those who had been captive.
+10:7 And they had it proclaimed through Juda and Jerusalem to all the children who had been captive, that they should gather at Jerusalem.
+10:8 And whoever would not come within three days, according to the counsel of the chiefs and elders, all his possessions should be banned, and he separated from the congregation of the captives.
+10:9 Then all the men of Juda and BenJamin gathered at Jerusalem within three days, that is on the twentieth day of the ninth month. And all the people sat in the street before the house of God, and trembled for the sake of the matter and from the rain.
+10:10 And Esra the priest stood up and said to them: You have laid hands where you should not, in that you have taken foreign wives, so that you have made the guilt of Jsrael still more.
+10:11 So now confess to the LORD the God of your fathers, and do his good pleasure, and separate yourselves from the peoples of the land and from the foreign wives.
+10:12 Then the whole congregation answered and said with a loud voice: Let it happen as you have told us.
+10:13 But the people is many, and it is rainy weather, and one cannot stand outside; nor is it the work of one or two days, for we have done much of such transgression.
+10:14 Let us appoint our chiefs for the whole congregation, that all in our cities who have taken foreign wives come at appointed times, and the elders of each city and their judges with them, until the wrath of our God is turned from us for the sake of this matter.
+10:15 Then Jonathan the son of Asahel and Jehasja the son of Tikwa were appointed over these matters, and Mesullam and Sabthai, the Levites, helped them.
+10:16 And the children of the captivity did so. And the priest Esra and the foremost fathers among their fathers' house, and all now named, separated them, and sat down on the first day of the tenth month to search out these matters.
+10:17 And they finished it with all the men who had foreign wives on the first day of the first month.
+10:18 And there were found among the children of the priests some who had taken foreign wives, namely among the children of Jesua the son of Jozadak and his brothers: Maeseja, Elieser, Jarib, and Gedalja.
+10:19 And they gave their hand on it that they would thrust out the wives and give a ram for their guilt as their guilt offering.
+10:20 Among the children of Jmmer: Hanani and Sebadja.
+10:21 Among the children of Harim: Maeseja, Elia, Semaja, Jehiel, and Vsia.
+10:22 Among the children of Pashur: Elioenai, Maeseja, Jsmael, Nethaneel, Josabad, and Eleasa.
+10:23 Among the Levites: Josabad, Simei, and Kelaja (he is the Klita), Pethathja, Juda, and Eliezer.
+10:24 Among the singers: Eliasib. Among the gatekeepers: Sallum, Telem, and Vri.
+10:25 Of Jsrael: among the children of Pareos: Ramja, Jesia, Malchja, Mejamin, Eleasar, Malchia, and Benaja.
+10:26 Among the children of Elam: Mathanja, Sacharja, Jehiel, Abdi, Jeremoth, and Elia.
+10:27 Among the children of Sathu: Elioenai, Eliasib, Mathanja, Jeremoth, Sabad, and Asisa.
+10:28 Among the children of Bebai: Johanan, Hananja, Sebai, and Athlai.
+10:29 Among the children of Bani: Mesullam, Malluch, Adaja, Jasub, Seal, and Jeramoth.
+10:30 Among the children of PahathMoab: Adna, Chelal, Benaja, Maeseja, Mathanja, Bezaleel, Benui, and Manasse.
+10:31 Among the children of Harim: Elieser, Jesia, Malchia, Semaja, Simeon,
+10:32 BenJamin, Malluch, and Samarja.
+10:33 Among the children of Hasum: Mathnai, Mathatha, Sabad, Eliphelet, Jeremai, Manasse, and Simei.
+10:34 Among the children of Bani: Maedai, Amram, Huel,
+10:35 Benaja, Bedja, Chelui,
+10:36 Naia, Meremoth, Eliasib,
+10:37 Mathanja, Mathnai, Jaesai,
+10:38 Bani, Benui, Simei,
+10:39 Selemja, Nathan, Adaja,
+10:40 Machnadbai, Sasai, Sarai,
+10:41 Asareel, Selemja, Samarja,
+10:42 Sallum, Amarja, and Joseph.
+10:43 Among the children of Nebo: Jeiel, Mathithja, Sabad, Sebina, Jaddai, Joel, and Benaja.
+10:44 These had all taken foreign wives; and there were some among those same wives who had borne children. - End of the Book of Esra.

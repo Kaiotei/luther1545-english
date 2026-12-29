@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 6
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 Therefore we will now leave the teaching of the beginning of Christian life and go on to perfection, not laying again foundation of repentance from dead works, of faith in God,
+6:2 of baptism, of teaching, of laying on of hands, of the resurrection of the dead, and of eternal judgment.
+6:3 And that we will do, if God indeed permits it.
+6:4 For it is impossible that those who are once enlightened, and have tasted the heavenly gifts, and have become partakers of the Holy Spirit,
+6:5 and have tasted the kind word of God and the powers of the coming world,
+6:6 if they fall away (and crucify again for themselves the Son of God, and hold him for mockery), that they should be renewed again to repentance.
+6:7 For the earth that drinks the rain which often comes over it, and bears suitable herbs for those who till it, receives blessing from God.
+6:8 But that which bears thorns and thistles is unfit and near the curse, which one burns at last.
+6:9 But we are confident of better things for you, dearest, and that salvation is nearer, although we speak thus.
+6:10 For God is not unrighteous, that he should forget your work and labor of love which you have shown toward his name, when you served the saints and still serve.
+6:11 But we desire that each of you show that same diligence, to hold the hope firm until the end,
+6:12 That you do not become wavering, but followers of those who through faith and patience inherit the promises.
+6:13 For when God promised Abraham, since he had no one greater to swear by, he swore by himself,
+6:14 and said, Truly, I will bless you and multiply you.
+6:15 And so he bore patience, and attained the promise.
+6:16 Humans indeed swear by one greater than they are, and the oath makes an end of all quarreling, by which it remains firm among them.
+6:17 But God, when he wanted to show overflowingly to the heirs of the promise that his counsel does not waver, has added an oath to it,
+6:18 So that through two pieces that do not waver (for it is impossible that God should lie) we may have a strong comfort, we who have refuge and hold to the offered hope,
+6:19 which we have as a sure and firm anchor of our soul, which also goes in into the inward part of the curtain,
+6:20 where the forerunner has gone in for us, Jhesus, become a high priest in eternity according to the order of Melchisedech.
+NOTE: Melchisedech means in German a king of righteousness; Melchisalem means a king of peace. For Christus gives righteousness and peace, and his kingdom is righteousness and peace before God through faith, Rom. 1 and 5.
+XREF: Gen. 22.

@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 19
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 A poor man who walks in his piety is better than one perverse with his lips, who is a fool besides.
+19:2 Where one does not deal with reason, it does not go well; and whoever is quick with his feet does harm.
+NOTE: For one must bear with the other.
+XREF: Jnfr. 28.
+19:3 A man's folly misleads his way, so that his heart rages against the LORD.
+19:4 Goods make many friends, but the poor man is forsaken by his friends.
+19:5 A false witness does not remain unpunished, and whoever boldly speaks lies will not escape.
+XREF: Deut. 19.; Jnfr. 21.; Jnfr. 24.; Jnfr. 25.
+19:6 Many wait on the person of the prince, and all are friends of him who gives gifts.
+19:7 All his brothers hate the poor man; yes, even his friends keep far from him; and whoever relies on words gets nothing.
+19:8 Whoever is prudent loves his life, and the understanding man finds good.
+NOTE: He guards himself against danger, and does not trust humans in their good words.
+19:9 A false witness does not remain unpunished, and whoever boldly speaks lies will perish.
+19:10 It does not suit a fool to have good days, much less a servant to rule over princes.
+19:11 Whoever is patient is a prudent human, and it is honorable for him that he can let misconduct pass unheard.
+NOTE: Whoever can let things pass unheard will become wise.
+XREF: Jnfr. 28.
+19:12 The king's disfavor is like the roaring of a young lion, but his grace is like dew on the grass.
+NOTE: Rom. 13. He does not bear the sword for nothing.
+19:13 An imperious son is his father's heartache, and a quarrelsome wife a constant dripping.
+XREF: Sup. 17.; Jnfr. 27.
+19:14 House and goods are inherited from parents, but a sensible wife comes from the LORD.
+XREF: Sup. 18.
+19:15 Laziness brings sleep, and a slack soul will suffer hunger.
+19:16 Whoever keeps the commandment keeps his life, but whoever despises his way will die.
+NOTE: He comes into the hands of Master Hans, and to the gallows. For disobedient children do not escape him.
+19:17 Whoever has mercy on the poor lends to the LORD; he will repay him good again.
+19:18 Discipline your son while there is hope, but do not let your soul be moved to kill him.
+19:19 For great fury brings harm; therefore let him go, so you can discipline him more.
+19:20 Obey counsel and accept discipline, that you may be wise afterward.
+19:21 There are many plans in a man's heart, but the counsel of the LORD remains standing.
+XREF: Sup. 16.
+19:22 A human delights in his kindness, and a poor human is better than a liar.
+19:23 The fear of the LORD furthers to life, and it will remain satisfied, so that no evil will visit it.
+19:24 The sluggard hides his hand in the pot, and does not bring it back to his mouth.
+NOTE: As one says: He is so lazy that for laziness he will not eat, even when he has his hand in the bowl or the food before him. These are teachers, rulers, and servants who neglect their office, although they could easily carry it out.
+19:25 If one strikes the mocker, the simple becomes clever; if one rebukes an understanding man, he becomes reasonable.
+19:26 Whoever destroys his father and drives away his mother is a shameful and cursed child.
+19:27 Cease, my son, to hear the discipline that leads away from reasonable teaching.
+19:28 A loose witness mocks at right, and the mouth of the godless swallows down wrong.
+19:29 Punishments are prepared for the mockers, and blows for the backs of fools.
+NOTE: Disobedient, loose knaves Master Hans must flog; they surely come to that.

@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 31
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 These are the words of King Lamuel, the teaching that his mother taught him.
+NOTE: But this is an addition by a king to the proverbs of Salomo.
+31:2 Ah, my chosen one! Ah, you son of my womb! Ah, my wished-for son!
+31:3 Do not leave your strength to women, and do not go the ways in which kings ruin themselves.
+NOTE: As those do who are driven out or stabbed, or otherwise perish shamefully.
+31:4 O not to kings, Lamuel; give kings no wine to drink, nor princes strong drink.
+31:5 They might drink and forget the right, and alter the cases of any of the miserable people.
+31:6 Give strong drink to those who are to perish, and wine to the troubled souls,
+31:7 that they may drink and forget their misery, and remember their misfortune no more.
+XREF: Eccle. 13.
+31:8 Open your mouth for the mute, and for the cause of all who are forsaken.
+31:9 Open your mouth and judge rightly, and get justice for the miserable and poor.
+31:10 Whoever is granted a virtuous wife, she is much nobler than the most costly pearls.
+NOTE: Nothing is dearer on earth than a woman's love, for him to whom it can come.
+XREF: Sup. 18.
+31:11 Her husband's heart dares to rely on her, and he will not lack nourishment.
+31:12 She does him good and no harm all his life long.
+31:13 She deals with wool and flax, and works gladly with her hands.
+31:14 She is like a merchant's ship, that brings its nourishment from afar.
+31:15 She rises in the night and gives food to her house, and meals to her maids.
+31:16 She considers a field and buys it, and plants a vineyard from the fruits of her hands.
+31:17 She girds her loins firmly, and strengthens her arms.
+NOTE: That is, she is vigorous in the house.
+31:18 She notices how her trade brings profit; her lamp does not go out at night.
+NOTE: She prevents harm, and sees what profits.
+NOTE: In need she has what is needful.
+31:19 She stretches out her hand to the distaff, and her fingers grasp the spindle.
+31:20 She spreads out her hands to the poor, and reaches out her hand to the needy.
+31:21 She does not fear the snow for her house, for her whole house has double clothing.
+31:22 She makes herself coverings; white silk and purple are her clothing.
+31:23 Her husband is renowned in the gates, when he sits with the elders of the land.
+31:24 She makes a garment and sells it; she gives a girdle to the merchant.
+31:25 Her adornment is that she is clean and diligent, and she will laugh afterward.
+31:26 She opens her mouth with wisdom, and on her tongue is gracious teaching.
+NOTE: She raises her little children and household finely in God's word.
+31:27 She looks to how things go in her house, and does not eat her bread in laziness.
+31:28 Her sons come up and call her blessed; her husband praises her.
+31:29 Many daughters bring riches, but you surpass them all.
+31:30 To be lovely and beautiful is nothing; a woman who fears the LORD shall be praised.
+NOTE: That is, a woman can dwell honorably and godly with a husband, and be a housewife with a good conscience; but above and besides that she shall fear God, believe, and pray.
+31:31 She will be praised from the fruits of her hands, and her works will praise her in the gates. - End of the Proverbs of Salomo.

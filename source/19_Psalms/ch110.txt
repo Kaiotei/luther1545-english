@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 110
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+110:1 Ein Psalm Dauids. Der HERR sprach zu meinem HErrn / Setze dich zu meiner Rechten / Bis ich deine Feinde zum schemel deiner Füsse lege.
+NOTE: Matth. 22.; Act. 2.; 1. Cor. 15.
+110:2 Der HERR wird das Scepter deines Reichs senden aus Zion / Herrsche vnter deinen Feinden.
+110:3 Nach deinem Sieg / wird dir dein Volck williglich opffern / in heiligem Schmuck / Deine Kinder werden dir geborn / wie der Thaw aus der Morgenröte.
+XREF: Ebre. 5.; Ebre. 7.
+110:4 DEr HERR hat geschworen / vnd wird jn nicht gerewen / Du bist ein Priester ewiglich / nach der weise Melkisedek.
+110:5 DER HErr zu deiner Rechten / Wird zeschmeissen die Könige / zur zeit seines zorns.
+110:6 Er wird richten vnter den Heiden / Er wird grosse Schlacht thun / Er wird zeschmeissen das Heubt vber grosse Lande.
+110:7 Er wird trincken vom Bache auff dem wege / Darumb wird er das Heubt empor heben.
+NOTE: Er wird leiden vnd aufferstehen.

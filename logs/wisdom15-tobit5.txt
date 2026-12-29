@@ -1,0 +1,16 @@
+WISDOM 15-19 AND TOBIT 1-5
+2026-12-01. Checker passed: py check.py --book Wisdom --range 15-19 and --book Tobit --range 1-5. No warn lines. Wisdom is finished.
+
+RENDERINGS
+allein = alone: Wisdom 16:4, 16:26 note, 17:21, 18:9 note, 18:25, 19:14.
+Gnade / gnad = grace: Tobit 1:13, 3:6, 3:14, 3:22.
+Heiland in Wisdom 16:7 = Savior of all.
+HERR = the LORD. HErr in Tobit 3:6 = Lord. Herrn in Tobit 2:21 = lord.
+Anfechtung = spiritual trial. Gottesdienst = service of God.
+Names kept: Salmanasser / Salmanassar, Senaherib, Tobiam, Asmodi, Azarias, Ananie, Egbatana, Obergalilea, Meden, Hiob.
+No Kirche, so no church. Ende des Buchs der Weisheit translated.
+
+FOR REVIEW
+Tobit 5:9 prints "stag Rages." Kept as stag, not changed to stad.
+Wisdom 15:4 "Bundbilde" kept as covenant-image.
+Wisdom 17:20-21 kept as a sentence split across the two verses.

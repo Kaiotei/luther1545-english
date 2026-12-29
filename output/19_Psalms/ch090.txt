@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 90
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+90:1 A prayer of Mose, the man of God. LORD God, you are our refuge on and on.
+90:2 Before the mountains came to be, and the earth and the world were created, you are God from eternity to eternity.
+90:3 You who let men die, and say: Come back, children of men.
+NOTE: People are always dying away, and others come again through God's Word; therefore our life is as nothing compared to him.
+90:4 For a thousand years are before you like the day that passed yesterday, and like a night-watch.
+90:5 You let them go away like a stream, and they are like a sleep, just like grass that yet soon becomes withered,
+90:6 which blooms early and soon becomes withered, and in the evening is cut down and dries up.
+90:7 Your wrath does this, that we so pass away, and your fury, that we must go away so suddenly.
+90:8 For you set our misdeed before you, our unknown sin in the light before your face.
+NOTE: That is, Adam's sin, Rom. 5., by which death was earned, and yet the world does not know this.
+90:9 Therefore all our days go away through your wrath; we spend our years like a chatter.
+90:10 Our life lasts seventy years; when it comes high, it is eighty years; and when it has been costly, it has been toil and labor; for it goes away quickly, as if we flew off.
+XREF: Eccl. 18.
+90:11 But who believes that you are so very angry? And who fears before such fury of yours?
+NOTE: That is, that such is your wrath, and our sin is so great, which has earned such wrath.
+90:12 Teach us to consider that we must die, so that we become wise.
+90:13 LORD, turn back to us, and be gracious to your servants.
+90:14 Fill us early with your grace; then we will boast and be joyful our life long.
+90:15 Gladden us now again, after you have plagued us so long, after we have suffered misfortune so long.
+90:16 Show your servants your works, and your honor to their children.
+NOTE: That is, life and help and everything good.
+90:17 And let the LORD our God be friendly to us, and further the work of our hands with us; yes, the work of our hands may he further.
+NOTE: That is, spiritual and worldly rule.

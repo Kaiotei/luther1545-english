@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 6
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 JN den tagen aber / da der Jünger viel worden / Erhub sich ein murmel vnter den Griechen / wider die Ebreer / darumb / das jre Widwen vbersehen wurden in der teglichen Handreichung.
+6:2 Da rieffen die Zwelffe die menge der Jünger zu samen / vnd sprachen / Es taug nicht / das wir das wort Gottes vnterlassen / vnd zu Tische dienen.
+6:3 Darumb / jr lieben Brüder / sehet vnter euch nach sieben Mennern / die ein gut gerücht haben / vnd vol heiliges Geists vnd weisheit sind / welche wir bestellen mügen zu dieser Notdurfft.
+6:4 Wir aber wollen anhalten am Gebet / vnd am ampt des Worts.
+6:5 VND die rede gefiel der gantzen Menge wol / vnd erweleten Stephanum / einen Man vol glaubens vnd heiliges Geists / vnd Philippum / vnd Prochorum / vnd Nicanor / vnd Timon / vnd Parmenam / vnd Nicolaum den Jüdegenossen von Antiochia.
+NOTE: Stephanus sampt andern erwelet etc.
+6:6 Diese stelleten sie fur die Apostel / vnd betten vnd legten die Hende auff sie.
+6:7 Vnd das wort Gottes nam zu / vnd die zal der Jünger ward seer gros zu Jerusalem / Es wurden auch viel Priester dem glauben gehorsam.
+6:8 STephanus aber vol glaubens vnd krefften / that Wunder vnd grosse Zeichen vnter dem Volck.
+6:9 Da stunden etliche auff von der Schule / die da heisset der Libertiner / vnd der Cyrener / vnd der Alexanderer / vnd derer / die aus Cilicia vnd Asia waren / vnd befragten sich mit Stephano /
+6:10 Vnd sie vermochten nicht wider zustehen der weisheit vnd dem Geiste der da redete.
+6:11 DA richten sie zu etliche Menner / die sprachen / Wir haben jn gehöret Lesterwort reden wider Mosen / vnd wider Gott.
+6:12 Vnd bewegten das Volck / vnd die Eltesten vnd die Schrifftgelerten vnd tratten erzu vnd rissen jn hin / vnd füreten jn fur den Rat /
+6:13 Vnd stelleten falsche Zeugen dar / die sprachen / Dieser Mensch höret nicht auff zu reden Lesterwort wider diese heilige Stete vnd Gesetz.
+6:14 Denn wir haben jn hören sagen / Jhesus von Nazareth wird diese Stete zustören / vnd endern die Sitten die vns Moses gegeben hat.
+6:15 Vnd sie sahen auff jn alle die im Rat sassen / vnd sahen sein angesichte / wie eines Engels angesichte.

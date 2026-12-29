@@ -1,0 +1,12 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 123
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+123:1 A song in the higher choir. I lift up my eyes to you, who sit in heaven.
+123:2 See, as the eyes of the servants look to the hands of their lords, as the eyes of the maid to the hands of her mistress, so our eyes look to the LORD our God, until he becomes gracious to us.
+123:3 Be gracious to us, LORD, be gracious to us, for we are very full of contempt.
+123:4 Very full is our soul of the mockery of the proud and the contempt of the haughty.

@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 11
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VND da das jar vmbkam / zur zeit / wenn die Könige pflegen aus zu ziehen / sandte Dauid Joab vnd seine Knechte mit jm / vnd das gantz Jsrael / das sie die kinder Ammon verterbeten / vnd belegten Rabba / Dauid aber bleib zu Jerusalem.
+XREF: 1. Par. 20.
+11:2 VND es begab sich / Das Dauid vmb den abend auffstund von seinem Lager / vnd gieng auff dem dach des Königes hause / vnd sahe vom dach ein Weib sich wasschen / vnd das weib war seer schöner gestalt.
+NOTE: Dauids falle etc.
+11:3 Vnd Dauid sandte hin vnd lies nach dem Weibe fragen / vnd sagen / Jst das nicht BathSeba die tochter Eliam / das weib Vria des Hethiters?
+11:4 Vnd Dauid sandte Boten hin vnd lies sie holen. Vnd da sie zu jm hinein kam / schlieff er bey jr / Sie aber reiniget sich von jrer vnreinigkeit / vnd keret wider zu jrem hause.
+11:5 Vnd das Weib ward schwanger / vnd sandte hin vnd lies Dauid verkündigen / vnd sagen / Jch bin schwanger worden.
+11:6 DAuid aber sandte zu Joab / Sende zu mir Vria den Hethiter. Vnd Joab sandte Vria zu Dauid.
+11:7 Vnd da Vria zu jm kam / fragt Dauid / ob es mit Joab / vnd mit dem Volck / vnd mit dem streit wol zustünde?
+11:8 Vnd Dauid sprach zu Vria / Gehe hinab in dein haus vnd wassch deine füsse. Vnd da Vria zu des Königs haus hinaus gieng / folget jm nach des Königs geschenck.
+11:9 Vnd Vria legt sich schlaffen fur der thür des Königs hause / da alle Knechte seines Herrn lagen / vnd gieng nicht hin ab in sein Haus.
+11:10 DA man aber Dauid ansagt / Vria ist nicht hin ab in sein haus gegangen / sprach Dauid zu jm / Bistu nicht vber feld her komen? Warumb bistu nicht hinab in dein haus gegangen?
+11:11 Vria aber sprach zu Dauid / Die Lade vnd Jsrael vnd Juda bleiben in Zelten / vnd Joab mein Herr / vnd meines Herrn knechte ligen zu felde / vnd ich solt in mein Haus gehen / das ich esse vnd trüncke / vnd bey meinem Weibe lege? So war du lebst vnd deine seele lebt / ich thu solchs nicht.
+11:12 Dauid sprach zu Vria / So bleib heute auch hie / morgen wil ich dich lassen gehen. So bleib Vria zu Jerusalem des tages vnd des andern dazu.
+11:13 Vnd Dauid lud jn / das er fur jm ass vnd tranck / vnd macht jn truncken / Dnd des abends gieng er aus / das er sich schlaffen legt auff sein Lager mit seines Herrn knechten / vnd gieng nicht hin ab in sein haus.
+11:14 DEs morgens schreib Dauid einen brieff zu Joab / vnd sandte jn durch Vria.
+NOTE: Vrias brieue.
+11:15 Er schreibe aber also in den brieff / Stellet Vria an den streit da er am hertesten ist / vnd wendet euch hinder jm abe / das er erschlagen werde vnd sterbe.
+11:16 Als nu Joab vmb die Stad lag / stellet er Vria an den ort / da er wuste das streitbar Menner waren.
+11:17 Vnd da die Menner der Stad eraus fielen vnd stritten wider Joab / fielen etliche des volcks von den knechten Dauid / vnd Vria der Hethiter starb auch.
+11:18 DA sandte Joab hin vnd lies Dauid ansagen allen Handel des streits /
+11:19 Vnd gebot dem Boten / vnd sprach / Wenn du allen Handel des streits hast aus geredt mit dem Könige /
+11:20 vnd sihest / das der König erzürnet / vnd zu dir spricht Warumb habt jr euch so nahe zur Stad gemacht mit dem streit? Wisset jr nicht wie man pflegt von der mauren zu schiessen.
+11:21 Wer schlug AbiMelech den son JerubBeseth? Warff nicht ein Weib ein stück von einer Müllin auff jn von der mauren das er starb zu Thebez? Warumb habt jr euch so nahe zur maure gemacht? So soltu sagen / Dein knecht Vria der Hethiter ist auch tod.
+XREF: Jud. 9.
+11:22 DEr Bote gieng hin / vnd kam vnd saget an Dauid alles / darumb jn Joab gesand hatte.
+11:23 Vnd der Bote sprach zu Dauid / Die Menner namen vber hand wider vns / vnd fielen zu vns er aus auffs feld / Wir aber waren an jnen bis fur die thür des thors.
+11:24 Vnd die Schützen schossen von der mauren auff deine Knechte / vnd tödten etliche von des Königes knechte / Da zu ist Vria dein Knecht der Hethiter auch tod.
+11:25 Dauid sprach zum Boten / So soltu zu Joab sagen / Las dir das nicht vbel gefallen / Denn das Schwert frisset jtzt diesen jtzt jenen / Haltet an mit dem streit wider die Stad / das du sie zubrechest / vnd seid getrost.
+11:26 VND da Vrias weib höret / das jr man Vria tod war / trug sie leide vmb jren Hauswirt.
+11:27 Da sie aber ausgetrawret hatte / sandte Dauid hin / vnd lies sie in sein haus holen / vnd sie ward sein Weib / vnd gebar jm einen Son / Aber die That gefiel dem HERRN vbel / die Dauid thet.
+NOTE: Dauid nimbt Bathseba zum weib.

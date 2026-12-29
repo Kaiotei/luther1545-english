@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 9
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 The people that walks in darkness sees a great light, and over those who dwell in the dark land it shines brightly.
+9:2 You make many of the heathen; with that you do not make much of the joy. But before you one will rejoice as one rejoices in the harvest, as one is glad when one divides spoil.
+9:3 For you have broken the yoke of their burden, and the rod of their shoulder, and the staff of their driver, as in the time of Midian.
+9:4 For all war with tumult and bloody garment will be burned and consumed with fire.
+9:5 For to us a child is born, a son is given to us, whose dominion is on his shoulder; and he is called Wonderful, Counsel, Power, Hero, Everlasting Father, Prince of Peace;
+9:6 so that his dominion becomes great, and of peace no end, on the throne of Dauid and his kingdom, that he may set it in order and strengthen it with judgment and righteousness, from now on into eternity. The zeal of the LORD Zebaoth will do this.
+XREF: 1. Cor. 15; Jud. 7; Luc. 1.
+9:7 The Lord has sent a word into Jacob, and it has fallen in Jsrael,
+9:8 so that all the people of Ephraim and the citizens at Samaria shall become aware of it, who say in haughtiness and proud mind:
+9:9 Bricks have fallen, but we will rebuild with hewn stones; sycamore trees have been cut down, so we will set cedars in their place.
+9:10 For the LORD will raise up the army of ReZin against them, and band their enemies together,
+9:11 the Syrians in front and the Philistines from behind, so that they devour Jsrael with full mouth. In all this his wrath still does not cease; his hand is still stretched out.
+9:12 So the people also does not turn to him who strikes it, and they care nothing for the LORD Zebaoth.
+9:13 Therefore the LORD will cut off from Jsrael both head and tail, both branch and stump, in one day.
+9:14 The old honorable people are the head; but the prophets who teach falsely are the tail.
+9:15 For the leaders of this people are misleaders, and those who let themselves be led are lost.
+9:16 Therefore the Lord cannot rejoice over their young men, nor have mercy on their orphans and widows; for they are all together hypocrites and evil, and every mouth speaks folly. In all this his wrath still does not cease; his hand is still stretched out.
+9:17 For the godless way is kindled like fire, and consumes thorns and hedges, and burns as in the thick forest, and gives off high smoke.
+9:18 For in the wrath of the LORD Zebaoth the land is darkened, so that the people is like food for the fire; none spares another.
+9:19 If they plunder on the right, they suffer hunger; if they eat on the left, they are not satisfied. Each one devours the flesh of his arm,
+9:20 Manasse Ephraim, Ephraim Manasse, and both of them together against Juda. In all this his wrath does not cease; his hand is still stretched out.

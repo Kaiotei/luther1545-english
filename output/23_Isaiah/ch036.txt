@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 36
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 And it came to pass in the fourteenth year of king Hiskia, that the king of Assyria, Sanherib, went up against all the fortified cities of Juda and took them.
+NOTE: Sanherib.
+36:2 And the king of Assyria sent the Rabsake from Lachis to Jerusalem to king Hiskia with a great force. And he stood at the water conduit of the upper pool, on the way by the dyer's field.
+NOTE: Means in German: a chief cupbearer.
+XREF: 4. Reg. 18; 2. Par. 32.
+36:3 And there went out to him Eliakim the son of Hilkia, the steward of the court, and Sebena the chancellor, and Joah the son of Assaph, the recorder.
+36:4 And the chief cupbearer said to them: Say now to Hiskia: Thus says the great king, the king of Assyria: What kind of confidence is this, on which you rely?
+36:5 I think you let yourself be persuaded that you still know counsel and might to fight? On whom then do you rely, that you have fallen away from me?
+36:6 Do you rely on the broken reed staff Egypt? Which, if anyone leans on it, goes into his hand and pierces it. So does Pharao the king of Egypt to all who rely on him.
+36:7 But if you will say to me: We rely on the LORD our God; is it not he whose high places and altars Hiskia has done away with, and said to Juda and Jerusalem: Before this altar you shall worship?
+36:8 Well then, take it up with my lord the king of Assyria: I will give you two thousand horses; let us see whether you could provide on your side those who ride on them.
+36:9 How then will you stand before a captain, one of the least servants of my lord? And you rely on Egypt for the sake of the chariots and horsemen.
+36:10 Moreover, do you think that I have come up into this land without the LORD, to destroy it? Yes, the LORD said to me: Go up into this land and destroy it.
+36:11 But Eliakim and Sebena and Joah said to the chief cupbearer: Dear, speak with your servants in Syrian, for we understand it well, and do not speak in Jewish with us in the ears of the people that is on the wall.
+36:12 Then the chief cupbearer said: Do you think that my lord has sent me to your lord or to you to speak such words, and not much rather to the men who sit on the wall, that they, together with you, eat their own dung and drink their urine?
+36:13 And the chief cupbearer stood and called aloud in Jewish and said: Hear the words of the great king, the king of Assyria.
+36:14 Thus says the king: Do not let Hiskia deceive you, for he cannot rescue you.
+36:15 And do not let Hiskia make you trust in the LORD, in that he says: The LORD will rescue us, and this city will not be given into the hand of the king of Assyria.
+36:16 Do not obey Hiskia, for thus says the king of Assyria: Do me a favor and come out to me; then each of you shall eat from his vine and from his fig tree, and drink from his well,
+36:17 until I come and fetch you into a land like your land, a land in which there is grain and new wine, a land in which there are bread and vineyards.
+36:18 Do not let Hiskia persuade you, in that he says: The LORD will redeem us. Have the gods of the heathen, each one, rescued his land from the hand of the king of Assyria?
+36:19 Where are the gods at Hamath and Arpad? Where are the gods of Sepharuaim? Have they rescued Samaria from my hand?
+36:20 Which among all the gods of these lands has rescued his land from my hand, that the LORD should rescue Jerusalem from my hand?
+XREF: Sup. 10.
+36:21 But they kept silent and answered him nothing, for the king had commanded and said: Answer him nothing.
+36:22 Then Eliakim the son of Hilkia, the steward of the court, and Sebna the chancellor, and Joah the son of Assaph, the recorder, came with torn clothes and reported to him the words of the chief cupbearer.

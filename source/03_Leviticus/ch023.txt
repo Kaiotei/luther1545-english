@@ -1,0 +1,67 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 23
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 VND der HERR redet mit Mose / vnd sprach /
+23:2 Sage den kindern Jsrael / vnd sprich zu jnen. Dis sind die Feste des HERRN / die jr heilig vnd meine Feste heissen solt / da jr zusamen kompt.
+23:3 Sechs tage soltu erbeiten / Der siebende tag aber ist der grosse heilige Sabbath / da jr zusamen kompt / Keine erbeit solt jr drinnen thun / Denn es ist der Sabbath des HERRN / in allen ewren Wonung.
+NOTE: Sabbath.
+XREF: Exo. 23.; Deut. 5.
+23:4 DJS sind aber die Feste des HERRN / die jr heilige Feste heissen solt / da jr zusamen kompt.
+NOTE: Feste der Jüden.
+23:5 Am vierzehenden tage des ersten monden / zwischen abends ist des HERRN Passah /
+NOTE: Passah.
+23:6 Vnd am funffzehenden desselben monden ist das Fest der vngesewrten Brot des HERRN / Da solt jr sieben tage vngesewrt Brot essen.
+23:7 Der erste tag sol heilig vnter euch heissen / da jr zusamen kompt / Da solt jr keine Diensterbeit thun /
+NOTE: Das sind die werck / so man an den werckeltagen thut / narung zu suchen / da man Gesinde vnd Vieh zu braucht. Aber hausgeschefft vnd Gottesdienst ist nicht verboten / als kochen / keren / kleiden etc.
+23:8 vnd dem HERRN opffern sieben tage / Der siebende tag sol auch heilig heissen / da jr zusamen kompt / da solt jr auch kein Diensterbeit thun.
+XREF: Exo. 23.; Num. 28.; Deut. 16.
+23:9 VND der HERR redet mit Mose / vnd sprach /
+23:10 Sage den kindern Jsrael / vnd sprich zu jnen. Wenn jr ins Land kompt / das ich euch geben werde / vnd werdets erndten / So solt jr eine Garben der erstlinge ewr erndten zu dem Priester bringen.
+23:11 Da sol die garbe Gewebd werden fur dem HERRN / das von euch angeneme sey / Solchs sol aber der Priester thun des andern tags nach dem Sabbath.
+23:12 Vnd solt des tages / da ewr garben Gewebd wird / ein Brandopffer dem HERRN thun / von einem lamb / das on wandel vnd jerig sey /
+23:13 sampt dem Speisopffer / zwo zehenden Semelmelh mit öle gemengt / zum opffer dem HERRN eins süssen geruchs / Dazu das Tranckopffer ein vierteil Hin weins.
+23:14 Vnd solt kein new brot noch sangen noch korn zuuor essen / bis auff den tag / da jr ewrem Gott opffer bringet / Das sol ein Recht sein ewren Nachkomen / in allen ewren Wonungen.
+23:15 DARnach solt jr zelen vom andern tage des Sabbaths / da jr die Webegraben brachtet / sieben gantzer Sabbath /
+NOTE: Pfingsten.
+23:16 bis an den andern tag des siebenden Sabbaths / nemlich / funffzig tage solt jr zelen / vnd new Speisopffer dem HERRN opffern /
+23:17 Vnd solts aus allen ewren Wonungen opffern / nemlich / zwey Webebrot von zwo zehenden Semelmelh gesewrt vnd gebacken / zu erstlingen dem HERRN.
+23:18 Vnd solt erzu bringen neben ewrem Brot / sieben jerige lemmer on wandel / vnd einen jungen farren / vnd zween widder / Das sol des HERRN Brandopffer / Speisopffer vnd Tranckopffer sein / Das ist ein Opffer eins süssen geruchs dem HERRN.
+23:19 DAzu solt jr machen einen zigenbock zum Sündopffer / vnd zwey jerige lemmer zum Danckopffer /
+23:20 Vnd der Priester sols Weben sampt dem brot der Erstlinge fur dem HERRN vnd den zweien lemmern / Vnd sol dem HERRN heilig / vnd des Priesters sein.
+23:21 Vnd solt diesen tag ausruffen / denn er sol vnter euch heilig heissen / da jr zusamen komet / Keine diensterbeit solt jr thun / Ein ewigs Recht sol das sein bey ewren Nachkomen in allen ewren Wonungen.
+23:22 WEnn jr aber ewr Land erndtet / solt jrs nicht gar auff dem felde einschneiten / auch nicht alles gnaw aufflesen / Sondern solts den Armen vnd Frembdlingen lassen / Jch bin der HERR ewr Gott.
+XREF: Leui. 19.; Deut. 24.
+23:23 VND der HERR redet mit Mose / vnd sprach /
+23:24 Rede mit den kindern Jsrael / vnd sprich / Am ersten tage des siebenden monden / solt jr den heiligen Sabbath des blasens zum gedechtnis halten / da jr zusamen kompt /
+NOTE: Sabbath des blasens.
+NOTE: Solch blasen mit einem Horn geschach / das man damit Gottes vnd seiner Wunder gedacht / wie er sie erlöset hatte / dauon predigte vnd danckte. Wie bey vns durchs Euangelium / Christi vnd seiner Erlösung gedacht vnd gepredigt wird.
+23:25 Da solt jr keine Diensterbeit thun / vnd solt dem HERRN opffern.
+XREF: Num. 29.
+23:26 VND der HERR redet mit Mose / vnd sprach /
+23:27 Des zehenden tages in diesem siebenden monden / ist der Versünetag / der sol bey euch heilig heissen / das jr zusamen kompt / da solt jr ewren Leib casteien / vnd dem HERRN opffern.
+NOTE: Versünetag.
+23:28 Vnd solt keine Erbeit thun an diesem tag / denn es ist der Versünetag / das jr versünet werdet fur dem HERRN ewrem Gott.
+23:29 Denn wer seinen Leib nicht casteiet an diesem tage / Der sol aus seinem volck gerottet werden.
+23:30 Vnd wer dieses tages jrgent eine erbeit thut / den wil ich vertilgen aus seinem volck /
+23:31 Darumb solt jr keine erbeit thun / Das sol ein ewigs Recht sein ewrn Nachkomen / in allen ewren Wonungen.
+23:32 Es ist ewr grosser Sabbath / das jr ewre Leibe casteiet / Am neunden tage des monden zu abend solt jr diesen Sabbath halten / von abend an bis wider zu abend.
+XREF: Leui. 16.; Num. 29.
+23:33 VND der HERR redet mit Mose / vnd sprach /
+23:34 Rede mit den kindern Jsrael / vnd sprich / Am funffzehenden tage dieses siebenden mondes ist das Fest der Laubhütten sieben tage dem HERRN.
+NOTE: Laubhüttenfeste.
+23:35 Der erste tag sol heilig heissen / das jr zusamen kompt / keine Diensterbeit solt jr thun.
+23:36 Sieben tage solt jr dem HERRN opffern / Der achte tag sol auch heilig heissen / das jr zusamen kompt / vnd solt ewr Opffer dem HERRN thun / denn es ist der Versammlung tag / keine Diensterbeit solt jr thun.
+23:37 DAS sind die Feste des HERRN / die jr solt für heilig halten / das jr zusamen kompt / vnd dem HERRN opffer thut / Brandopffer / Speisopffer / Tranckopffer vnd ander Opffer / ein jglichs nach seinem tage /
+23:38 On was der Sabbath des HERRN / vnd ewre Gaben / vnd Gelübden vnd freywillige Gaben sind / die jr dem HERRN gebt.
+XREF: Num. 29.
+23:39 SO solt jr nu am funffzehenden tage des siebenden mondens / wenn jr das einkomen vom Lande eingebracht habt / das Fest des HERRN halten sieben tage lang. Am ersten tage ist es Sabbath / vnd am achten tage ist es auch Sabbath.
+23:40 Vnd solt am ersten tage Früchte nemen von schönen Bewmen / Palmenzweige / vnd Meyen von dichten Bewmen vnd Bachweiden / vnd sieben tage frölich sein fur dem HERRN ewrem Gott /
+23:41 vnd solt also dem HERRN / des jars das Fest halten sieben tage. Das sol ein ewigs Recht sein bey ewrn Nachkomen / das sie im siebenden monden also feiren.
+23:42 Sieben tage solt jr in Laubhütten wonen / Wer einheimisch ist in Jsrael / der sol in Laubhütten wonen.
+23:43 Das ewre Nachkomen wissen / wie ich die kinder Jsrael hab lassen in Hütten wonen / da ich sie aus Egiptenland füret / Jch bin der HERR ewr Gott.
+23:44 Vnd Mose saget den kindern Jsrael solche Feste des HERRN.

@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 19
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 DV aber mache eine Wehklage vber die Fürsten Jsrael /
+19:2 vnd sprich / Warumb ligt deine Mutter die Lewinne / vnter den Lewinnen / vnd erzeucht jre Jungen / vnter den jungen Lewen?
+19:3 Derselbigen eines zog sie auff / vnd ward ein junger Lew draus / der gewehnete sich die Leute zureissen vnd fressen.
+NOTE: Bedeut Joahas den könig Juda / den der König von Egypten hatte weggefüret.
+19:4 Da das die Heiden von jm höreten / fiengen sie jn / in jren Gruben / vnd füreten jn an Keten in Egyptenland.
+19:5 DA nu die Mutter sahe / das jre hoffnung verloren war / da sie lang gehofft hatte / Nam sie ein anders aus jren Jungen / vnd machet einen jungen Lewen draus.
+NOTE: Bedeut Joiakim / den könig Juda den NebucadNezar gefangen hatte.
+19:6 Da der vnter den Lewinnen wandelt / ward er ein junger Lewe der gewonet auch die Leute zureissen vnd fressen /
+19:7 Er lernete jre Widwe kennen / vnd verwüstet jre Stedte / Das das Land vnd was drinnen ist / fur der stim seines brüllens / sich entsetzet.
+NOTE: Die haben keinen Schutz / Darumb müssen sie sich leiden vnd schinden lassen.
+19:8 Da legten sich die Heiden aus allen Lendern rings vmbher / vnd worffen ein Netz vber jn / vnd fiengen jn in jren Gruben /
+19:9 vnd stiessen jn gebunden in ein Gatter / vnd füreten jn zum Könige zu Babel / Vnd man lies jn verwaren / das seine stim nicht mehr gehöret würde auff den bergen Jsrael.
+19:10 DEJne Mutter war / wie ein Weinstock / gleich wie du / am wasser gepflantzt / vnd jre frucht vnd reben wuchsen von dem grossen wasser /
+19:11 das seine Reben so starck wurden / das sie zu Herrn scepter gut waren / vnd ward hoch vnter den reben. Vnd da man sahe / das er so hoch vnd viel Reben hatte /
+19:12 ward er im grim zuboden gerissen vnd verworffen / Der Ostwind verdorrete seine frucht / vnd seine starcke reben wurden zubrochen / das sie verdorreten / vnd verbrennet wurden.
+19:13 Nu aber ist sie gepflantzt in der wüsten / in einem dürren / durstigen lande.
+19:14 Vnd ist ein Fewr ausgangen von jren starcken reben / das verzehret jre frucht / Das in jr kein starcker Reben mehr ist / zu eines Herrn scepter / Das ist ein kleglich vnd jemerlich ding.

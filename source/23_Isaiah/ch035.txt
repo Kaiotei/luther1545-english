@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 35
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 ABer die Wüsten vnd Einöde wird lustig sein / vnd das Gefilde wird frölich stehen / vnd wird blühen wie die Lilien.
+35:2 Sie wird blühen vnd frölich stehen in aller lust vnd freude. Denn die Herrligkeit des Libanon ist jr gegeben / der schmuck Carmel vnd Saron. Sie sehen die Herrligkeit des HERRN / den schmuck vnsers Gottes.
+35:3 STercket die müden Hende / vnd erquickt die strauchelnden Knie.
+35:4 Saget den verzagten hertzen / Seid getrost / Fürcht euch nicht / Sehet / ewr Gott der kompt zur Rache / Gott der da vergilt / kompt vnd wird euch helffen.
+35:5 Als denn werden der blinden augen auffgethan werden / vnd der Tauben ohren werden geöffnet werden.
+35:6 Als denn werden die Lamen lecken wie ein Hirs / vnd der Stummen zunge wird Lob sagen. Denn es werden Wasser in der wüsten hin vnd wider fliessen / vnd Ströme in den gefilden /
+35:7 Vnd wo es zuuor trocken ist gewesen / sollen Teiche stehen / vnd wo es dürre gewesen ist / sollen Brunnequellen sein. Da zuuor die Schlangen gelegen haben / sol hew vnd rhor vnd schilff stehen.
+XREF: Math. 11; Luc. 7.
+35:8 VND es wird daselbs eine Bane sein vnd ein weg / welcher der heilige Weg heissen wird / das kein Vnreiner drauff gehen wird / Vnd derselbige wird fur sie sein / das man drauff gehe / das auch die Thoren nicht jrren mügen.
+35:9 Es wird da kein Lewe sein / vnd wird kein reissend Thier drauff tretten / noch daselbs funden werden / Sondern man wird frey sicher daselbs gehen.
+35:10 Die Erlöseten des HERRN werden wider komen / vnd gen Zion komen mit jauchtzen / ewige Freude wird vber jrem Heubte sein / freude vnd wonne werden sie ergreiffen / vnd schmertz vnd seufftzen wird weg müssen.

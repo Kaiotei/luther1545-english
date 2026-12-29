@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 22
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 You men, dear brothers and fathers, hear my answer to you.
+22:2 But when they heard that he spoke to them in Hebrew, they became yet stiller. And he said,
+22:3 I am a Jewish man, born at Tarsus in Cilicia, and raised in this city at the feet of Gamaliel, taught with all diligence in the fathers' Law, and was a zealot for God, just as you all are this day.
+22:4 And I have persecuted this way to the death. I bound them, and handed them over into the prison, both man and woman,
+22:5 as also the high priest and the whole heap of the elders give me witness, from whom I took letters to the brothers, and traveled to Damascus, that I might lead those who were there bound to Jerusalem, that they be tormented.
+22:6 But it happened, as I went on and came near Damascus, about midday, a great light from heaven suddenly shone around me.
+22:7 And I fell to the earth-floor, and heard a voice that said to me, Saul, Saul, why do you persecute me?
+22:8 But I answered, Lord, who are you? And he said to me, I am Jhesus of Nazareth, whom you persecute.
+22:9 But those who were with me saw the light, and were frightened. But the voice of him who spoke with me they did not hear.
+22:10 But I said, Lord, what shall I do? But the Lord said to me, Stand up, and go into Damascus. There one will tell you of everything that is ordained for you to do.
+22:11 But when I could not see for the clarity of this light, I was led by the hand by those who were with me, and came to Damascus.
+XREF: Act. 9; Act. 26.
+22:12 But there was a God-fearing man according to the Law, Ananias, who had a good report with all the Jews who dwelt there.
+NOTE: Ananias.
+22:13 He came to me, and stepped to me, and said to me, Saul, dear brother, look up. And I looked at him at that same hour.
+22:14 But he said, The God of our fathers has ordained you, that you should recognize his will, and see the Righteous One, and hear the voice out of his mouth.
+22:15 For you will be his witness to all humans of what you have seen and heard.
+22:16 And now, why do you delay? Stand up, and let yourself be baptized, and wash off your sins, and call on the name of the Lord.
+22:17 But it happened, when I came again to Jerusalem and prayed in the temple, that I was caught up, and saw him.
+22:18 Then he said to me, Hurry, and make yourself quickly out of Jerusalem, for they will not receive your witness of me.
+22:19 And I said, Lord, they themselves know that I laid in prison, and beat, those who believed in you, in the schools here and there.
+22:20 And when the blood of Stephanus, your witness, was poured out, I also stood there beside, and had pleasure in his death, and kept the clothes for those who killed him.
+22:21 And he said to me, Go, for I will send you far off among the Gentiles.
+22:22 But they listened to him until this word, and lifted up their voice, and said, Away with such a one from the earth, for it is not fitting that he should live.
+22:23 But as they cried, and threw off their clothes, and threw the dust into the air,
+22:24 the head-man ordered him led into the camp, and said that one should beat him and question him, that he learn for what cause they cried thus over him.
+22:25 But when he bound him with straps, Paulus said to the under-head-humans who stood by, Is it also right with you to scourge a Roman human, without verdict and right?
+22:26 When the under-head-human heard that, he went to the upper head-human, and announced it to him, and said, What do you want to do? This human is Roman.
+22:27 Then the upper head-man came to him, and said to him, Tell me, are you Roman? But he said, Yes.
+22:28 And the upper head-man answered, I have brought this citizenship about with a great sum. But Paulus said, But I am also born Roman.
+22:29 Then those who were to question him stepped away from him at once. And the uppermost head-man feared when he learned that he was Roman, and he had bound him.
+22:30 The next day he wanted to learn for certain why he was accused by the Jews, and loosed him from the bonds, and ordered the high priests and their whole council to come, and led Paulus forward, and set him among them.

@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 3
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 DA erseufftzet Tobias tieff / Vnd hub an zu weinen vnd zu beten / vnd sprach /
+3:2 HERR du bist gerecht / vnd alle dein Thun ist recht / vnd eitel Güte vnd Trewe.
+3:3 Vnd nu mein HERR sey mir gnedig / vnd reche nicht meine sünde / gedencke nicht meiner oder meiner Veter Missethat.
+3:4 Denn weil wir deine Gebot nicht gehalten haben / so sind wir auch dahin gegeben / vnsern Feinden / das sie vns berauben / gefangen halten vnd tödten / vnd sind zu schanden vnd spot vnd hohn worden den Frembden / dahin du vns zurstrewet hast.
+3:5 Vnd nu HERR / schrecklich sind deine Gerichte / weil wir deine Gebot nicht gehalten / vnd nicht recht gewandelt haben fur dir.
+3:6 Ah HErr / erzeige mir gnade / vnd nim meinen Geist weg im friede / Denn ich wil viel lieber tod sein / denn leben.
+3:7 VND es begab sich des selbigen tages / das Sara eine tochter Raguel in der Meder stad Rages / auch vbel geschmehet vnd gescholten ward / von einer Magd jres Vaters /
+3:8 Der hatte man sieben Menner nach einander gegeben / vnd ein böser geist Asmodi genant / hatte sie alle getödtet / als bald wenn sie beyligen sollen.
+3:9 Darumb schalt sie jres Vaters Magd / vnd sprach /
+3:10 Gott gebe / das wir nimer einen Son / oder Tochter von dir sehen auff erden / du Mennermörderin /
+3:11 Wiltu mich auch tödten / wie du die sieben Menner getödtet hast?
+3:12 Auff solche wort gieng sie in eine Kamern / oben im Haus / vnd ass noch tranck nicht drey tage vnd drey nacht / vnd hielt an mit beten vnd weinen / vnd bat Gott / das er sie von der schmach erlösen wolt.
+3:13 DArnach am dritten tage / da sie jr gebet volendet hatte / lobet sie Gott / vnd sprach /
+3:14 Gelobet sey dein name HERR / ein Gott vnser Veter / Denn wenn du zürnest / erzeigestu gnad vnd güte / vnd in dem trübsal vergibstu sünde / denen die dich anruffen.
+3:15 Zu dir / mein HERR / kere ich mein angesicht / Zu dir hebe ich meine augen auff /
+3:16 vnd bitte dich / Das du mich erlösest aus dieser schweren schmach / oder mich von hinnen nemest.
+3:17 Du weist / HERR / das ich keins Mannes begert habe / vnd meine Seele rein behalten von aller böser lust /
+3:18 vnd habe mich nie zu vnzüchtiger vnd leichtfertiger Gesellschafft gehalten.
+3:19 Einen Man aber zu nemen / habe ich gewilliget / in deiner furcht / vnd nicht aus furwitz.
+3:20 Vnd entweder bin ich jr / oder sie sind meiner nicht werd gewesen / vnd du hast mich vieleicht einem andern Manne behalten /
+3:21 Denn dein Rat stehet nicht in Menschen gewalt.
+3:22 DAS weis ich aber furwar / wer Gott dienet / der wird nach der anfechtung getröst / vnd aus der trübsal erlöset / vnd nach der züchtigung findet er gnade /
+3:23 Denn du hast nicht lust an vnserm verderben. Denn nach dem vngewitter lesst du die Sonnen wider scheinen / vnd nach dem heulen vnd weinen / vberschüttestu vns mit freuden. Deinem Namen sey ewiglich ehre vnd lob / du Gott Jsrael.
+3:24 JN der stunde ward dieser beider Gebet erhöret von dem HERRN im Himel.
+3:25 Vnd der heilige Raphael / der Engel des HERRN / ward gesand / das er jnen beiden hülffe / weil jr Gebet gleich auff eine zeit fur dem HERRN fürgebracht ward.

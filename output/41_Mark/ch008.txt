@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 8
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 At that time, when much people was there, and they had nothing to eat, Jhesus called his disciples to himself, and said to them,
+8:2 I pity the people, for they have now persisted with me three days, and have nothing to eat.
+8:3 And if I let them go home from me unfed, they would languish on the way, for some had come from far.
+XREF: Mat. 15.
+8:4 His disciples answered him, From where shall we take bread here in the wilderness, that we satisfy them?
+8:5 And he asked them, How much bread do you have? They said, Seven.
+8:6 And he commanded the people that they lie down on the earth. And he took the seven breads, and thanked, and broke them, and gave them to his disciples, that they set them before them. And they set them before the people.
+8:7 And they had a few little fish. And he thanked, and told them to set those forth also.
+8:8 But they ate, and were satisfied. And they took up the remaining pieces, seven baskets.
+8:9 And there were about four thousand who had eaten. And he let them go from him.
+8:10 And at once he stepped into a ship with his disciples, and came into the region of Dalmanutha.
+8:11 And the Pharisees went out, and began to question him, tried him, and desired of him a sign from heaven.
+8:12 And he sighed in his spirit, and said, Why does this generation seek a sign? Truly I say to you, no sign will be given to this generation.
+8:13 And he left them, and stepped again into the ship, and crossed over.
+XREF: Mat. 16; Luc. 12.
+8:14 And they had forgotten to take bread with them, and had no more with them in the ship than one bread.
+8:15 And he commanded them, and said, Look to it, and see to yourselves, from the sour-dough of the Pharisees, and from the sour-dough of Herodes.
+8:16 And they thought back and forth, and said among themselves, That is it, that we have no bread.
+8:17 And Jhesus perceived that, and said to them, Why do you trouble yourselves, that you have no bread? Do you still perceive nothing, and are you still not understanding? Do you still have a hardened heart in you?
+8:18 You have eyes and do not see, and have ears and do not hear. And you do not think of it,
+8:19 when I broke five breads among five thousand, how many baskets full of pieces did you take up there? They said, Twelve.
+8:20 But when I broke the seven among the four thousand, how many baskets full of pieces did you take up there? They said, Seven.
+8:21 And he said to them, How then do you perceive nothing?
+XREF: Mat. 16.
+8:22 And he came to Bethsaida, and they brought a blind man to him, and asked him that he touch him.
+8:23 And he took the blind man by the hand, and led him out before the village, and spat in his eyes, and laid his hand on him, and asked him whether he saw anything.
+8:24 And he looked up, and said, I see humans walking, as if I saw trees.
+NOTE: He still sees dimly, as one from a distance looks at humans as trees or stems. Thus also our beginning to know Christ is weak, but becomes ever stronger and more certain.
+8:25 After that he laid his hands again on his eyes, and told him to look again. And he was brought back to right, so that he could see everything sharply.
+NOTE: That is, he said, How do you see now?
+8:26 And he sent him home, and said, Do not go in into the village, and also tell it to no one in it.
+8:27 And Jhesus went out, and his disciples, into the market-towns of the city Cesarea Philippi. And on the way he asked his disciples, and said to them, Who do the people say that I am?
+8:28 They answered, They say you are Johannes the baptizer. Some say you are Elias. Some, you are one of the prophets.
+8:29 And he said to them, But you, who do you say that I am? Then Petrus answered and said to him, You are Christus.
+8:30 And he threatened them, that they should tell no one of him.
+XREF: Mat. 16; Luc. 9.
+8:31 And he began to teach them, The son of man must suffer much, and be rejected by the elders and high priests and Scripture-learned, and be killed, and after three days rise.
+8:32 And he spoke the word freely and openly. And Petrus took him to himself, and began to forbid him.
+8:33 But he turned around, and looked at his disciples, and threatened Petrus, and said, Go behind me, you Satan, for you do not think what is divine, but what is human.
+XREF: Mat. 16; Luc. 9; Joh. 12.
+8:34 And he called the people to himself, together with his disciples, and said to them, Whoever will follow after me, let him deny himself, and take his cross upon himself, and follow after me.
+8:35 For whoever will keep his life will lose it. And whoever loses his life for my sake and the Gospel's sake will keep it.
+8:36 What does it help the human, if he gains the whole world, and takes harm to his soul?
+8:37 Or what can the human give, that he loose his soul?
+8:38 But whoever is ashamed of me and of my words, under this marriage-breaking and sinful generation, of him the son of man will also be ashamed, when he comes in the glory of his Father, with the holy angels.

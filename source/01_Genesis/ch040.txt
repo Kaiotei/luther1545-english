@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 40
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+40:1 VND es begab sich darnach / das sich der Schenck des Königes in Egypten vnd der Becker versündigten an jrem Herrn / dem könige in Egypten.
+40:2 Vnd Pharao ward zornig vber seine beide Kemerer / vber den Amptman vber die Schencken / vnd vber den Amptman vber die Becker /
+40:3 vnd lies sie setzen in des Hofemeisters haus ins Gefengnis / da Joseph gefangen lag.
+40:4 Vnd der Hofemeister setzet Joseph vber sie / das er jnen dienete / Vnd sassen etliche tage im Gefengnis.
+40:5 VND es treumet jnen beiden / dem Schencken vnd Becker des königs zu Egypten / in einer nacht / einem jglichen ein eigen Traum / vnd eines jglichen Traum hatte seine bedeutung.
+40:6 Da nu des morgens Joseph zu jnen hinein kam / vnd sahe / das sie traurig waren /
+40:7 Fraget er sie / vnd sprach / Warumb seid jr heute so traurig?
+40:8 Sie antworten / Es hat vns getreumet / vnd haben niemand / der es vns auslege. Joseph sprach / Auslegen gehöret Gott zu / doch erzelet mirs.
+NOTE: Joseph deutet dem öbersten Schencken vnd Becken des Pharao jre Treume.
+40:9 DA erzelet der öberst Schenck seinen traum Joseph / vnd sprach zu jm / Mir hat getreumet / Das ein Weinstock fur mir were /
+40:10 der hatte drey Reben / vnd er grünete / wuchs vnd blüete / vnd seine Drauben worden reiff /
+40:11 Vnd ich hatte den becher Pharao in meiner hand / vnd nam die Beer vnd zudruckt sie in den Becher / vnd gab den becher Pharao in die hand.
+40:12 JOseph sprach zu jm / Das ist seine deutung. Drey Reben / sind drey tage /
+40:13 Vber drey tage wird Pharao dein Heubt erheben / vnd dich wider an dein Ampt stellen / das du jm den Becher in die hand gebest / nach der vorigen weise / da du sein Schenck warest.
+40:14 Aber gedenck meiner / wenn dirs wol gehet / vnd thu Barmhertzigkeit an mir / das du Pharao erinnerst / das er mich aus diesem hause füre /
+40:15 Denn ich bin aus dem Lande der Ebreer heimlich gestolen / Dazu hab ich auch allhie nichts gethan / das sie mich eingesetzt haben.
+40:16 DA der öberst Becker sahe / das die deutung gut war / sprach er zu Joseph / Mir hat auch getreumet / Jch trüge drey weisse Körbe auff meinem Heubt /
+40:17 vnd im öbersten korbe allerley gebacken Speise dem Pharao / Vnd die Vogel assen aus dem korbe auff meinem Heubt.
+40:18 Joseph antwortet / vnd sprach / Das ist seine deutung. Drey Körbe / sind drey tage /
+40:19 Vnd nach dreien tagen wird dir Pharao dein Heubt erheben / vnd dich an Galgen hengen / vnd die Vogel werden dein Fleisch von dir essen.
+40:20 VND es geschach des dritten tages / da begieng Pharao seinen Jartag / vnd er macht eine Malzeit allen seinen Knechten. Vnd erhub das Heubt des öbersten Schencken / vnd das Heubt des öbersten Beckers vnter seinen Knechten /
+40:21 Vnd setzet den öbersten Schencken wider zu seinem Schenckampt / das er den Becher reichet in Pharao hand /
+40:22 Aber den öbersten Becker lies er hencken / wie jnen Joseph gedeutet hatte.
+40:23 Aber der öberste Schenck gedacht nicht an Joseph / sondern vergas sein.

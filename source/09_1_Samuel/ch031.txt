@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 31
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 DJe Philister aber stritten wider Jsrael / Vnd die Menner Jsrael flohen fur den Philistern / vnd fielen erschlagen auff dem gebirge Gilboa.
+NOTE: Saul kompt vmb mit dreien Sönen etc.
+31:2 Vnd die Philister hiengen sich an Saul vnd seine Söne / vnd schlugen Jonathan / vnd AbiNadab vnd Malchisna / die söne Sauls.
+31:3 Vnd der streit ward hart wider Saul / vnd die Schützen troffen auff jn mit Bogen / vnd ward seer verwund von den Schützen.
+XREF: 1. Par. 10.
+31:4 DA sprach Saul zu seinem Waffentreger / Zeuch dein Schwert aus / vnd erstich mich damit / das nicht diese Vnbeschnittene komen vnd mich erstechen / vnd treiben ein spot aus mir. Aber sein Waffentreger wolt nicht / denn er fürchtet sich seer / Da nam Saul das Schwert vnd fiel drein.
+31:5 Da nu sein Waffentreger sahe / das Saul tod war / fiel er auch in sein Schwert / vnd starb mit jm.
+31:6 Also starb Saul / vnd seine drey Söne vnd sein Waffentreger / vnd alle seine Menner zu gleich auff diesen tag.
+31:7 DA aber die Menner Jsrael / die jenseid dem grunde vnd jenseid dem Jordan waren, sahen / das die Menner Jsrael geflohen waren / vnd das Saul vnd seine Söne tod waren / verliessen sie die Stedte vnd flohen auch / So kamen die Philister vnd woneten drinnen.
+31:8 DES andern tags kamen die Philister die Erschlagene auszuziehen / vnd funden Saul vnd seine drey Söne ligen auff dem gebirge Gilboa.
+31:9 Vnd hieben jm sein Heubt abe / vnd zogen jm seine Waffen ab / vnd sandten sie in der Philister land vmbher / zu verkündigen im hause jrer Götzen / vnd vnter dem Volck.
+31:10 Vnd legten seinen Harnisch in das haus Astaroth / Aber seinen Leichnam hiengen sie auff die maurn zu Bethsan.
+31:11 DA die zu Jabes in Gilead höreten / was die Philister Saul gethan hatten
+31:12 machten sie sich auff was streitbar Menner waren / vnd giengen die gantze nacht / vnd namen die Leichnam Saul vnd seiner Söne von der maur zu Bethsan / vnd brachten sie gen Jabes / vnd bereucherten sie daselbs.
+31:13 Vnd namen jre Gebeine vnd begruben sie vnter den bawm zu Jabes / Vnd fasteten sieben tage. - Ende des Ersten Buchs Samuel.
+XREF: 2. Reg. 21.; 2. Par. 16.

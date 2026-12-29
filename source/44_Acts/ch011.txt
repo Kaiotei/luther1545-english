@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 11
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 ES kam aber fur die Apostel vnd Brüder / die in dem Jüdischenlande waren / das auch die Heiden hetten Gottes wort angenomen.
+11:2 Vnd da Petrus hin auff kam gen Jerusalem / zanckten mit jm / die aus der Beschneitung waren /
+11:3 vnd sprachen / Du bist eingegangen zu den Mennern / die Vorhaut haben / vnd hast mit jnen gessen.
+11:4 PEtrus aber hub an / vnd erzelets jnen nach einander her / vnd sprach /
+11:5 Jch war in der stad Joppe im gebete / vnd war entzückt / Vnd sahe ein Gesichte / nemlich / Ein Gefesse ernider faren / wie ein gros leinen Tuch mit vier zipffel / vnd nidergelassen vom Himel / vnd kam bis zu mir.
+11:6 Darein sahe ich / vnd ward gewar / vnd sahe vierfüssige Thier der erden / vnd wilde Thier / vnd Gewürme / vnd Vogel des Himels.
+11:7 Jch höret aber eine stimme / die sprach zu mir / Stehe auff Petre / schlachte vnd iss.
+11:8 Jch aber sprach / O nein HErr / denn es ist nie kein gemeines noch vnreines in meinen mund gegangen.
+11:9 Aber die stimme antwortet mir zum andern mal vom Himel / Was Gott gereiniget hat / das mache du nicht gemein.
+11:10 Das geschach aber drey mal / vnd ward alles wider hin auff gen Himel gezogen.
+11:11 VND sihe / von stund an stunden drey Menner fur dem Hause / darinnen ich war / gesand von Cesarien zu mir.
+11:12 Der Geist aber sprach zu mir / ich solte mit jnen gehen / vnd nicht zweiueln. Es kamen aber mit mir diese sechs Brüder / vnd wir giengen in des Mannes haus.
+11:13 Vnd er verkündiget vns / wie er gesehen hette einen Engel in seinem hause stehen / der zu jm gesprochen hette / Sende Menner gen Joppen / vnd las foddern den Simon mit dem zunamen Petrum /
+11:14 Der wird dir wort sagen / dadurch du selig werdest / vnd dein gantzes Haus?
+11:15 Jn dem aber ich anfieng zu reden / fiel der heilige Geist auff sie / gleich wie auff vns am ersten anfang.
+NOTE: On vnterscheid der verdienst vnd on Gesetz.
+11:16 Da dachte ich an das wort des HErrn / als er saget / Johannes hat mit wasser getaufft / Jr aber sollet mit dem heiligen Geist getaufft werden.
+11:17 So nu Gott jnen gleiche gaben gegeben hat / wie auch vns / die da gleuben an den HErrn Jhesum Christ / Wer war ich / das ich künd Gotte weren?
+11:18 Da sie das höreten / schwiegen sie stille / vnd lobeten Gott vnd sprachen / So hat Gott auch den Heiden busse gegeben zum Leben?
+11:19 DJE aber zurstrewet waren in dem trübsal / so sich vber Stephano erhub / giengen vmbher / bis gen Phenicen vnd Cypern vnd Antiochia / vnd redten das wort zu niemand / denn allein zu den Jüden.
+11:20 Es waren aber etliche vnter jnen / Menner von Cypern vnd Cyrenen / die kamen gen Antiochia / vnd redeten auch zu den Griechen / vnd predigeten das Euangelium vom HErrn Jhesu.
+11:21 Vnd die Hand des HErrn war mit jnen / vnd ein grosse zal ward gleubig / vnd bekeret sich zu dem HErrn.
+NOTE: On Gesetz komen sie zu Christo.
+11:22 ES kam aber diese rede von jnen / fur die ohren der Gemeine zu Jerusalem / Vnd sie sandten Barnabam / das er hin gienge / bis gen Antiochia.
+NOTE: Barnabas.
+11:23 Welcher da er hin komen war / vnd sahe die gnade Gottes / ward er fro / vnd ermanet sie alle / Das sie mit festem hertzen an dem HErrn bleiben wolten /
+11:24 Denn er war ein fromer Man / vol heiliges Geists vnd glaubens. Vnd es ward ein gros Volck dem HErrn zugethan.
+11:25 Barnabas aber zog aus gen Tarsen / Saulum wider zu suchen /
+11:26 Vnd da er jn fand / füret er jn gen Antiochia. Vnd sie blieben bey der Gemeine ein gantz jar / vnd lereten viel Volcks / Daher die Jünger am ersten zu Antiochia Christen genennet wurden.
+NOTE: Christen.
+11:27 JN den selbigen tagen kamen Propheten von Jerusalem gen Antiochia /
+11:28 Vnd einer vnter jnen / mit namen Agabus / stund auff / vnd deutet durch den Geist eine grosse Thewrung / die da komen solt vber den gantzen / kreis der Erden / welche geschach vnter dem Keiser Claudio.
+NOTE: Agabus. Thewrung zur zeit des Keisers Claudij.
+11:29 Aber vnter den Jüngern beschlos ein jglicher / nach dem er vermochte / zu senden eine Handreichung den Brüdern / die in Judea woneten /
+11:30 Wie sie denn auch theten / vnd schicktens zu den Eltesten / durch die hand Barnabe vnd Sauli.

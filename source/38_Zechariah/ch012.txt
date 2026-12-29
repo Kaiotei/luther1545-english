@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Zechariah (Sacharja) 12
+# German short name: Sach
+# Folder: 38_Zechariah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 DJS ist die Last des worts vom HERRN vber Jsrael / spricht der HERR / Der den Himel ausbreitet / vnd die Erde gründet / vnd den odem des Menschen in jm macht.
+12:2 Sihe / Jch wil Jerusalem zum Daumelbecher zurichten allen Völckern / die vmbher sind / Denn es wird auch Juda gelten / wenn Jerusalem belegert wird.
+12:3 Dennoch zurselbigen zeit / wil ich Jerusalem machen zum Laststein / allen Völckern / Alle die den selbigen weg heben wollen / sollen sich dran zuschneiten / Denn es werden alle sich Heiden auff Erden wider sie versamlen.
+12:4 ZV der zeit / spricht der HERR / Wil ich alle Rosse schew / vnd jren Reutern bang machen / Aber vber Jerusalem wil ich meine Augen offen haben / vnd alle Rosse der Völcker mit blindheit plagen.
+12:5 Vnd die Fürsten in Juda werden sagen in jrem hertzen / Es seien mir nur die bürger Jerusalem getrost / Jn dem HERRN Zebaoth jrem Gott.
+12:6 ZV der zeit wil ich die Fürsten Juda machen zum fewrigen Ofen im holtz vnd zur Fackeln im stro / Das sie verzehren / beide zur rechten vnd zur lincken / alle Völcker vmb vnd vmb / Vnd Jerusalem sol auch forder bleiben / an jrem ort zu Jerusalem.
+12:7 Vnd der HERR wird die hütten Juda erretten / wie vorzeiten / Auff das sich nicht hoch rhüme das haus Dauid / noch die Bürger zu Jerusalem wider Juda.
+12:8 Zu der zeit / wird der HERR beschirmen die bürger zu Jerusalem / vnd wird geschehen / Das / welcher schwach sein wird vnter jnen / zu der zeit / wird sein wie Dauid / Vnd das haus Dauid wird sein / wie Gottes haus / wie des HERRN Engel fur jnen.
+12:9 VND zu der zeit / werde ich gedencken zu vertilgen alle Heiden / die wider Jerusalem gezogen sind.
+12:10 Aber vber das Haus Dauid / vnd vber die Bürger zu Jerusalem wil ich ausgiessen den Geist der Gnaden / vnd des Gebets / Denn sie werden mich ansehen / welchen jene zustochen haben / Vnd werden jn klagen / wie man klagt ein einiges Kind / vnd werden sich vmb jn betrüben / wie man sich betrübt vmb ein erstes Kind.
+XREF: Joh. 19.
+12:11 ZV der zeit / wird grosse Klage sein zu Jerusalem / wie die war bey Hadadrimon im felde Megiddo.
+12:12 Vnd das Land wird klagen / ein jglich Geschlechte besonders / Das geschlechte des hauses Dauid besonders / vnd jre Weiber besonders / Das geschlecht des hauses Nathan besonders / vnd jre Weiber besonders.
+12:13 Das geschlecht des hauses Leui besonders / vnd jre Weiber besonders. Das geschlecht Simei besonders / vnd jre Weiber besonders.
+12:14 Also alle vbrigen Geschlechte / ein jglichs besonders / vnd jre Weiber auch besonders.
+XREF: 4. Re. 23; 2. Par. 35.

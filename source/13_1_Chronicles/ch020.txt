@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 20
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 VND da das jar vmb war / zur zeit wenn die Könige ausziehen / füret Joab die Heermacht vnd verderbt der kinder Ammon land / kam vnd belagert Rabba / Dauid aber bleib zu Jerusalem / Vnd Joab schlug Rabba vnd zubrach sie.
+20:2 Vnd Dauid nam die krone jrs Königs von seinem Heubt / vnd fand dran einen Centner goldes schweer / vnd Eddel gesteine / vnd sie ward Dauid auff sein Heubt gesetzt / Auch füret er aus der Stad seer viel Raubs.
+20:3 Aber das volck drinnen füret er er aus / vnd teilet sie mit Segen / vnd eisern Hacken vnd Keilen / Also thet Dauid allen Stedten der kinder Ammon / Vnd Dauid zoch sampt dem volck wider gen Jerusalem.
+XREF: 2. Reg. 11.; 2. Reg. 12.
+20:4 DArnach erhub sich ein streit zu Gasar mit den Philistern / Dazu mal schlug Sibechai der Husathiter / den Sibai der aus den kindern der Riesen war vnd demütiget jn.
+NOTE: Sibechai.
+NOTE: Sibai.
+20:5 Vnd es erhub sich noch ein streit mit den Philistern / Da schlug Elhanan der son Jair den Lahemi / den bruder Goliath den Gathiter / welcher hatte eine Spiesstangen wie ein Weberbawm.
+NOTE: Elhanan.
+NOTE: Lahemi.
+20:6 Aber mal ward ein streit zu Gath / Da war ein gros Man / der hatte ja sechs finger vnd sechs zeen / die machen vier vnd zwenzig / vnd er war auch von den Riesen geborn /
+NOTE: Grosser Man.
+20:7 vnd hönet Jsrael. Aber Jonathan der son Simea des bruders Dauid schlug jn.
+NOTE: Jonathan.
+20:8 Diese waren geborn von den Riesen zu Gath / vnd fielen durch die hand Dauid / vnd seiner Knechte.
+XREF: 2. Reg. 21.

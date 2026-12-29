@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 111
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+111:1 Halelu ia. I thank the LORD with my whole heart, in the council of the pious and in the congregation.
+111:2 Great are the works of the LORD; whoever regards them has nothing but delight in them.
+111:3 What he ordains is praiseworthy and glorious, and his righteousness remains forever.
+111:4 He has founded a remembrance of his wonders, the gracious and merciful LORD.
+111:5 He gives food to those who fear him; he remembers his covenant forever.
+111:6 He has his mighty deeds proclaimed to his people, that he may give them the inheritance of the heathen.
+111:7 The works of his hands are truth and right; all his commandments are upright.
+111:8 They are upheld forever and ever, and are done faithfully and honestly.
+111:9 He sends a redemption to his people; he promises that his covenant shall remain forever.
+111:10 Holy and sublime is his name. The fear of the LORD is the beginning of wisdom. That is a fine prudence; whoever does accordingly, his praise remains forever.
+XREF: Prouer. 1.; Prouer. 9.; Eccle. 1.

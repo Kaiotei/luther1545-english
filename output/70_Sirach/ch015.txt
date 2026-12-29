@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 15
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 No one does such, except him who fears the LORD. And whoever holds to God's word finds her.
+15:2 And she will meet him like a mother, and will receive him like a young bride.
+15:3 She will feed him with the bread of understanding, and will give him to drink the water of wisdom.
+15:4 Through that he will become strong, so that he can stand firm, and will hold to her, so that he not come to shame.
+15:5 She will exalt him over his neighbors, and will open his mouth for him in the congregation.
+15:6 She will crown him with joy and delight, and endow him with an eternal name.
+15:7 But the fools do not find themselves, and the godless cannot look on her.
+15:8 For she is far from the proud, and the hypocrites know nothing of her.
+15:9 A godless one can teach nothing right; for it does not come from God.
+15:10 For to right teaching belongs wisdom. So God gives grace to it.
+15:11 You need not say, If I have taught wrongly, God has done it; for what he hates, that you should not do.
+NOTE: These are the false teachers, who sell their error under God's name, and swear that it is God's word, or that God must not teach rightly, and so on.
+15:12 You need not say, If I have taught wrongly, he has deceived me; for he needs no godless one.
+15:13 For the LORD hates all idolatry, and whoever fears him shrinks from it.
+15:14 He has created the human from the beginning, and given him the choice.
+15:15 If you will, keep the commandments, and do what pleases him, in right trust.
+15:16 He has set fire and water before you. Take hold of whichever you will.
+15:17 The human has life and death before him. Whichever he will, that will be given him.
+15:18 For the wisdom of God is great, and he is mighty,
+15:19 and sees everything,
+15:20 and his eyes look on those who fear him, and he knows well what is rightly done, or hypocrisy.
+15:21 He tells no one to be godless, and allows no one to sin.

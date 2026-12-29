@@ -1,0 +1,15 @@
+# Luther 1545 (Letzte Hand) — Joel (Joel) 3
+# German short name: Joe
+# Folder: 29_Joel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 And after this I will pour out my Spirit over all flesh; and your sons and daughters shall prophesy, your elders shall have dreams, and your young men shall see visions.
+NOTE: So the Levitical priesthood will be over, when all kinds of estates shall come to the preaching office.
+3:2 I will also at that same time pour out my Spirit over both menservants and maidservants.
+3:3 And I will give signs of wonder in heaven and on earth, namely blood, fire and vapour of smoke.
+3:4 The sun shall be turned into darkness, and the moon into blood, before the great and terrible day of the LORD comes.
+3:5 And it shall happen, whoever will call on the name of the LORD shall be rescued. For on Mount Zion and at Jerusalem there will be a rescue, as the LORD has promised, also among the other remnant whom the LORD will call.
+XREF: Act. 2.

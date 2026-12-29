@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 2
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 JCH bin ein Blumen zu Saron / vnd ein Rose im tal.
+2:2 Wie eine Rose vnter den Dörnen / So ist mein Freundin vnter den Töchtern.
+2:3 Wie ein Apffelbawm vnter den wilden Bewmen / So ist mein Freund vnter den Sönen. Jch sitze vnter dem Schatten des ich begere / vnd seine Frucht ist meiner Kele süsse.
+2:4 ER füret mich in den Weinkeller / vnd die Liebe ist sein Panir vber mir.
+2:5 Er erquicket mich mit Blumen / vnd labet mich mit Epffeln / Denn ich bin kranck fur liebe.
+2:6 Seine Lincke liget vnter meinem Heubte / vnd seine Rechte hertzet mich.
+2:7 JCH beschwere euch / jr töchter Jerusalem / bey den Rehen oder bey den Hinden auff dem felde / Das jr meine Freundin nicht auffweckt noch reget / bis das jr selbst gefellt.
+2:8 DA ist die stimme meins Freunds / Sihe / Er kompt vnd hüpffet auff den Bergen / vnd springet auff den Hügeln.
+2:9 Mein Freund ist gleich einem Rehe oder jungen Hirss. Sihe / Er stehet hinder vnser Wand / vnd sihet durchs fenster / vnd gucket durchs gitter.
+2:10 MEin Freund antwortet / vnd spricht zu mir / Stehe auff meine Freundin / meine schöne / vnd kom her.
+2:11 Denn sihe / der Winter ist vergangen / der Regen ist weg vnd da hin /
+2:12 Die Blumen sind erfür komen im Lande / Der Lentz ist er bey komen / vnd die Dordeltaube lesst sich hören in vnserm Lande.
+2:13 Der Feigenbawm hat knoten gewonnen / die Weinstöcke haben augen gewonnen / vnd geben jren Ruch / Stehe auff meine Freundin vnd kom / meine schöne kom her.
+2:14 Meine Taube in den felslöchern / in den steinritzen / Zeige mir deine gestalt / Las mich hören deine stim / Denn deine stim ist süsse / vnd deine gestalt lieblich.
+2:15 FAhet vns die Füchse / die kleinen Füchse / die die Weinberge verderben / Denn vnser Weinberge haben augen gewonnen.
+2:16 Mein Freund ist mein / vnd ich bin sein / der vnter den Rosen weidet /
+2:17 Bis der tag küle werde / vnd der schatten weiche. Kere vmb / werde wie ein Rehe mein Freund / oder wie ein junger Hirss auff den Scheidebergen.

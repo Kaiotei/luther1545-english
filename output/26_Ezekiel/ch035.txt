@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 35
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 And the word of the LORD came to me, and said,
+35:2 You son of man, set your face against the mountains of Seir, and prophesy against them,
+35:3 and say to them, Thus says the Lord LORD, Behold, I will come at you, you mountain Seir, and stretch out my hand against you, and will make you entirely waste.
+35:4 I will make your cities desolate, so that you shall become a wilderness, and learn that I am the LORD,
+35:5 because you bear everlasting enmity against the children of Jsrael, and drove them into the sword when it went badly with them, and their sin had an end.
+XREF: Jere. 49; Hesek. 25.
+35:6 Therefore, as truly as I live, says the Lord LORD, I will also make you bleed, and you shall not escape the bleeding; since you have a lust for blood, you shall not escape the bleeding.
+35:7 And I will make the mountain Seir waste and desolate, so that no one shall walk or go on it,
+35:8 and will make its mountains, and all hills, valleys and all hollows full of dead, who shall lie there slain by the sword.
+35:9 Yes, I will make you an everlasting wilderness, so that no one shall dwell in your cities; and you shall learn that I am the LORD.
+35:10 And because you say, These two peoples with both lands must become mine, and we will take possession of them, although the LORD dwells there;
+35:11 therefore, as truly as I live, says the Lord LORD, I will deal with you according to your wrath and hatred, as you have dealt with them out of sheer hatred; and I will become known among them when I have punished you.
+35:12 And you shall learn that I the LORD have heard all your blasphemies which you have spoken against the mountains of Jsrael, and said, They are laid waste, and given to us to destroy.
+35:13 And you have boasted against me, and spoken vehemently against me; that I have heard.
+35:14 So now the Lord LORD says, I will make you a wilderness, so that all the land shall rejoice.
+35:15 And as you have rejoiced to take possession of the inheritance of the house of Jsrael because it had become waste, just so I will do with you, so that the mountain Seir must be waste together with all Edom; and they shall learn that I am the LORD.

@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 87
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+87:1 A Psalm-song of the children of Korah. She is firmly founded on the holy mountains.
+87:2 The LORD loves the gates of Zion above all the dwellings of Jacob.
+87:3 Glorious things are preached in you, you city of God. Sela.
+87:4 I will have Rahab and Babel preached to, that they shall know me. See, the Philistines and Tyrians together with the Moor will be born there.
+87:5 They will say at Zion that all kinds of people are born in her, and that he, the Most High, builds her.
+87:6 The LORD will have preaching done in all kinds of languages, so that some of them too are born there. Sela.
+NOTE: At Zion.
+87:7 And the singers, as at the round dance, will all sing in you, one after the other.

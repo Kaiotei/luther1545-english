@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 30
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+30:1 You shall also make an incense altar for burning incense, of fir-wood,
+NOTE: This altar stood outside before the curtain in the Holy, and not behind the curtain in the Most Holy.
+30:2 an ell long and broad, evenly four-cornered, and two ells high, with its horns.
+30:3 And you shall overlay it with fine gold, its roof and its walls round about, and its horns. And you shall make a wreath of gold round about,
+30:4 and two golden rings under the wreath on both sides, that one may put poles in them and carry it with them.
+30:5 The poles you shall also make of fir-wood and overlay with gold.
+30:6 And you shall set it before the curtain that hangs before the ark of the Witness, and before the mercy seat that is on the Witness, from where I will testify to you.
+XREF: Exod. 27.
+30:7 And Aaron shall burn good incense on it every morning when he prepares the lamps.
+NOTE: Daily incense.
+30:8 In the same way, when he lights the lamps between evenings, he shall burn such a smell also. That shall be the daily incense before the LORD among your descendants.
+30:9 You shall put no strange incense on it, also offer no burnt offering nor food offering, and no drink offering on it.
+30:10 And Aaron shall make reconciliation on its horns once in the year with the blood of the sin offering for reconciliation. Such reconciliation shall happen yearly once among your descendants, for that is to the LORD the most holy.
+XREF: Leui. 16.; Ebre. 9.
+30:11 And the LORD spoke with Mose and said,
+30:12 When you count the heads of the children of Jsrael, then each one shall give to the LORD the reconciliation of his soul, so that no plague befall them when they are counted.
+30:13 But each one who is in the number shall give a half shekel, according to the shekel of the sanctuary; one shekel is worth twenty Gera. Such a half shekel shall be the heave-offering of the LORD.
+NOTE: Shekel.
+NOTE: It is worth with us three lion-pennies, or a three-groschen piece.
+30:14 Whoever is in the number, from twenty years and above, shall give such a heave-offering to the LORD.
+30:15 The rich shall not give more, and the poor not less, of the half shekel that one gives to the LORD as a heave, for the reconciliation of their souls.
+30:16 And you shall take such money of reconciliation from the children of Jsrael and lay it on the service of the hut of the foundation, that it be to the children of Jsrael a remembrance before the LORD, that he let himself be reconciled over their souls.
+XREF: Num. 1.; Num. 2.; Leui. 27.; Num. 3.; Ezech. 45.
+30:17 And the LORD spoke with Mose and said,
+30:18 You shall also make a brass hand-basin with a brass foot, for washing. And you shall set it between the hut of the foundation and the altar, and put water in it,
+30:19 that Aaron and his sons wash their hands and feet out of it,
+30:20 when they go into the hut of the foundation or to the altar, that they serve with burning incense, a fire of the LORD,
+30:21 so that they do not die. That shall be an eternal custom for him and his seed among their descendants.
+XREF: Exo. 38.; Exo. 40.
+30:22 And the LORD spoke with Mose and said,
+30:23 Take to yourself the best spices, the noblest myrrh, five hundred (shekels), and cinnamon half as much, two hundred and fifty, and calamus also two hundred and fifty,
+30:24 and cassia five hundred, according to the shekel of the sanctuary, and oil from the olive tree a Hin,
+NOTE: Anointing oil.
+30:25 and make a holy anointing oil according to the apothecary's art.
+30:26 And you shall anoint with it the hut of the foundation and the ark of the Witness,
+30:27 the table with all its vessels, the lampstand with its vessels, the incense altar,
+30:28 the burnt-offering altar with all its vessels, and the hand-basin with its foot.
+30:29 And you shall so consecrate them that they are the most holy; for whoever will touch them shall be consecrated.
+30:30 Aaron and his sons you shall also anoint, and consecrate them to me as priests.
+30:31 And you shall speak with the children of Jsrael and say, This oil shall be to me a holy ointment among your descendants.
+30:32 On a human body it shall not be poured; you shall also not make its like, for it is holy; therefore it shall be holy to you.
+30:33 Whoever makes such, or gives of it to another, shall be rooted out from his people.
+30:34 And the LORD said to Mose, Take to yourself spices, balsam, stacte, galbanum, and pure frankincense, one as much as the other,
+NOTE: Incense.
+30:35 and make incense of it according to the apothecary's art, mixed, that it be pure and holy.
+30:36 And you shall pound it to powder, and put some of it before the Witness in the hut of the foundation, from where I will testify to you. That shall be to you the most holy.
+30:37 And the like of this incense you shall also not make, but it shall be holy to you, to the LORD.
+30:38 Whoever makes such, to burn incense with it, will be rooted out from his people.

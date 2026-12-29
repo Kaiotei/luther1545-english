@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 26
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 In the beginning of the reign of Joiakim, the son of Josia, the king of Juda, this word came from the LORD and said,
+26:2 thus says the LORD, Step into the court of the house of the LORD, and preach to all the cities of Juda that come in to worship in the house of the LORD all the words that I have commanded you to tell them, and leave nothing out.
+26:3 Perhaps they will hear and turn, each one from his evil ways, so that I also might repent of the evil that I think to do to them because of their evil conduct.
+26:4 And say to them, Thus says the LORD, If you will not obey me, to walk in my law, which I have set before you,
+26:5 to hear the words of my servants the prophets, whom I have constantly sent to you, and yet you would not hear,
+NOTE: Early.
+26:6 then I will do with this house as with Silo, and make this city a curse to all the heathen on earth.
+XREF: 1. Reg. 4; Jere. 7.
+26:7 Now when the priests, prophets and all the people heard Jeremia speaking such words in the house of the LORD,
+26:8 and Jeremia had now finished speaking all that the LORD had commanded him to tell all the people, the priests, prophets and the whole people seized him, and said, You must die.
+26:9 Why do you dare to prophesy in the name of the LORD, and say, It will go with this house as with Silo, and this city shall become so waste that no one dwells in it any more? And the whole people gathered in the house of the LORD against Jeremia.
+26:10 When the princes of Juda heard this, they went up from the king's house into the house of the LORD, and sat down before the New Gate of the LORD.
+26:11 And the priests and prophets spoke before the princes and all the people, This man is worthy of death, for he has prophesied against this city, as you have heard with your ears.
+26:12 But Jeremia spoke to all the princes and to all the people, The LORD has sent me to prophesy all this that you have heard against this house and against this city.
+26:13 So amend now your ways and conduct, and obey the voice of the LORD your God; then the LORD will also repent of the evil that he has spoken against you.
+26:14 Behold, I am in your hands; you may do with me as seems right and good to you.
+26:15 But you shall know, if you kill me, then you will lay innocent blood on yourselves, on this city and her inhabitants; for truly, the LORD has sent me to you to speak all this before your ears.
+26:16 Then the princes and the whole people said to the priests and prophets, This man is not worthy of death, for he has spoken to us in the name of the LORD our God.
+26:17 And some of the elders of the land rose up, and spoke to the whole assembly of the people:
+26:18 In the time of Hiskia the king of Juda there was a prophet Micha of Maresa, and he spoke to the whole people of Juda, Thus says the LORD Zebaoth, Zion shall be ploughed like a field, and Jerusalem become a heap of stones, and the mountain of the house (of the LORD) a wild forest.
+26:19 Yet Hiskia the king of Juda and all Juda did not have him killed for that; yes, they rather feared the LORD and prayed before the LORD. Then the LORD also repented of the evil that he had spoken against them. Therefore we do very evil against our souls.
+26:20 So there was also one who prophesied in the name of the LORD, Vria the son of Semaja from Kiriath Jearim; he prophesied against this city and against this land just as Jeremia.
+NOTE: Vria.
+26:21 But when King Joiakim and all his mighty men and the princes heard his words, the king wanted to have him killed. And Vria learned of it, was afraid, and fled, and went into Egypt.
+26:22 But King Joiakim sent men into Egypt, ElNathan the son of Achbor, and others with him;
+26:23 they brought him out of Egypt and brought him to King Joiakim, who had him killed with the sword, and had his corpse buried among the common rabble.
+26:24 So the hand of Ahikam the son of Saphan was with Jeremia, so that he did not come into the hands of the people to kill him.

@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 1
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 There was a man of Ramathaim Zophim, of the mountains of Ephraim, who was called ElKana, a son of Jeroham, the son of Elihu, the son of Thohu, the son of Zuph, who was of Ephrath.
+1:2 And he had two wives; one was called Hanna, the other Peninna. But Peninna had children, and Hanna had no children.
+1:3 And that same man went up from his city at his time to worship and to offer to the LORD Zebaoth at Silo. But there were priests of the LORD there, Hophni and Pinehas, the two sons of Eli.
+NOTE: Hophni. Pinehas.
+1:4 Now when it came one day that ElKana offered, he gave pieces to his wife Peninna and to all her sons and daughters,
+1:5 but to Hanna he gave one piece sorrowfully; for he loved Hanna, but the LORD had shut up her body.
+1:6 And her adversary grieved her and defied her greatly, that the LORD had shut up her body.
+1:7 So it went every year when she went up to the house of the LORD, and she grieved her so; then she wept and ate nothing.
+1:8 But Elkana her husband said to her: Hanna, why do you weep? And why do you eat nothing? And why does your heart fare so badly? Am I not better to you than ten sons?
+1:9 Then Hanna stood up after she had eaten and drunk at Silo (but Eli the priest sat on a chair by the post of the temple of the LORD),
+1:10 and she was grieved from the heart, and prayed to the LORD and wept,
+1:11 and vowed a vow and said: LORD Zebaoth, if you will look upon the misery of your maid and remember me, and not forget your maid, and will give your maid a son, then I will give him to the LORD all his life long, and no razor shall come upon his head.
+NOTE: Hanna's prayer and vow.
+1:12 And as she prayed long before the LORD, Eli paid heed to her mouth.
+1:13 For Hanna spoke in her heart; alone her lips moved, and her voice one did not hear. Then Eli thought she was drunk,
+1:14 and said to her: How long will you be drunk? Let the wine that you have with you go from you.
+1:15 But Hanna answered and said: No, my lord, I am a grieved woman; wine and strong drink I have not drunk, but have poured out my heart before the LORD.
+1:16 Do not regard your maid as a loose woman; for I have spoken until now out of my great grief and sorrow.
+1:17 Eli answered and said: Go in peace; the God of Jsrael will give you your request that you have asked of him.
+1:18 She said: Let your maid find grace before your eyes. So the woman went her way and ate, and did not look so sad.
+1:19 And in the morning early they got up, and when they had worshiped before the LORD, they turned back and came home to Ramath. And ElKana knew his wife Hanna, and the LORD remembered her.
+1:20 And when some days were past, she became pregnant and bore a son, and called him Samuel; for I have asked him of the LORD.
+NOTE: Samuel born.
+1:21 And when the man ElKana went up with his whole house to offer to the LORD the offering at the customary time, and his vow,
+1:22 Hanna did not go up with them, but said to her husband: Until the boy is weaned; then I will bring him, that he may appear before the LORD and stay there forever.
+1:23 ElKana her husband said to her: Then do as it pleases you; stay until you wean him; but may the LORD confirm what he has spoken. So the woman stayed and nursed her son until she weaned him.
+1:24 And she brought him up with her after she had weaned him, with three bulls, with an epha of meal, and a flask of wine, and brought him into the house of the LORD at Silo. But the boy was still young.
+1:25 And they slaughtered a bull, and brought the boy to Eli.
+1:26 And she said: Ah my lord, as truly as your soul lives, my lord, I am the woman who stood here with you and asked the LORD,
+1:27 when I asked for this boy. Now the LORD has given my request that I asked of him.
+1:28 Therefore I give him back to the LORD all his life long, since he is asked from the LORD. And they worshiped the LORD there.

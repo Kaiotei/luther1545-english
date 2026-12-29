@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 16
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 ES kam aber das wort des HERRN zu Jehu dem son Hanani wider Baesa / vnd sprach /
+NOTE: Jehu weissaget wider Baesa.
+16:2 Darumb / das ich dich aus dem staub erhaben habe / vnd zum Fürsten gemacht vber mein volck Jsrael / Vnd du wandelst in dem wege Jerobeam / vnd machest mein volck Jsrael sündigen / das du mich erzürnest durch jre sünde /
+16:3 Sihe / so wil ich die nachkomen Basea / vnd die Nachkomen seines hauses wegnemen / vnd wil dein haus setzen / wie das haus Jerobeam des sons Nebat.
+16:4 Wer von Baesa stirbt in der Stad / den sollen die Hunde fressen / vnd wer von jm stirbt auff dem felde / den sollen die Vogel des Himels fressen.
+XREF: Sup. 14.
+16:5 WAs aber mehr von Baesa zu sagen ist / vnd was er gethan hat / vnd seine macht / Sihe / das ist geschrieben in der Chronica der könige Jsrael.
+16:6 Vnd Baesa entschlieff mit seinen Vetern / vnd ward begraben zu Thirza / vnd sein son Ella ward König an seine stat.
+16:7 Auch das wort des HERRN kam durch den Propheten Jehu / den son Hanani / vber Baesa vnd vber sein Haus / vnd wider alles vbel das er thet fur dem HERRN / jn erzürnen durch die werck seiner hende / das er würde wie das haus Jerobeam / vnd darumb / das er diesen erschlagen hatte.
+16:8 JM sechs vnd zwenzigsten jar Assa des Königs Juda / ward Ella der son Baesa könig vber Jsrael zu Thirza zwey jar.
+NOTE: Ella. II. jar König in Jsrael.
+16:9 Aber sein knecht Simri der öberst vber die helfft der Wagen / macht einen Bund wider jn / Er aber war zu Thirza / tranck vnd war truncken im hause Arza des Vogts zu Thirza.
+16:10 Vnd Simri kam hin ein vnd schlug jn tod / im sieben vnd zwenzigsten jar Assa des königs Juda / vnd ward König an seine stat.
+16:11 VND da er König war / vnd auff seinem Stuel sass / schlug er das gantze haus Baesa / vnd lies nicht vber auch der an die wand pisset / dazu seine Erben vnd seine Freunde.
+16:12 Also vertilget Simri das gantze haus Baesa / nach dem wort des HERRN / das er vber Baesa geredt hatte / durch den Propheten Jehu /
+NOTE: Simri vertilget das hause Baesa.
+16:13 vmb aller sunde willen Baesa vnd seines sons Ella / die sie theten / vnd Jsrael sündigen machten / den HERRN den Gott Jsrael zu erzürnen durch jre Abgötterey.
+16:14 Was aber mehr von Ella zu sagen ist / vnd alles was er gethan hat / Sihe / das ist geschrieben in der Chronica der könige Jsrael. Sup. 15.
+16:15 JM sieben vnd zwenzigsten jar Assa des königs Juda / ward Simri König sieben tage zu Thirza / Denn das volck lag fur Gibbethon der Philister.
+NOTE: Simri ist 7. tage Könige.
+16:16 Da aber das volck im Lager höret sagen / das Simri einen Bund gemacht vnd auch den König erschlagen hette / Da machte gantz Jsrael desselben tags Amri den Feldheubtman zum Könige vber Jsrael im Lager.
+NOTE: Amri.
+16:17 VND Amri zoch er auff vnd das gantze Jsrael mit jm von Gibbethon / vnd belagerten Thirza.
+16:18 Da aber Simri sahe / das die Stad solt gewonnen werden / gieng er in den Pallast im hause des Königs / vnd verbrand sich mit dem hause des Königs / vnd starb
+16:19 vmb seiner sünde willen / die er gethan hatte / das er thet das dem HERRN vbel gefiel / vnd wandelt in dem wege Jerobeam / vnd in seiner sünde / die er thet das er Jsrael sündigen machte.
+16:20 Was aber mehr von Simri zu sagen ist / vnd wie er einen Bund machte / Sihe / das ist geschrieben in der Chronica der könige Jsrael.
+16:21 DAzumal teilet sich das volck Jsrael in zwey teil / Eine helffte hieng an Thibni dem son Ginath / das sie jn zum Könige machten / Die ander helfft aber hieng an Amri.
+16:22 Aber das volck das an Amri hieng / ward stercker denn das volck das an Thibni hieng dem son Ginath / vnd Thibni starb / da ward Amri könig.
+16:23 JM ein vnd dreissigsten jar Assa des königs Juda / ward Amri könig vber Jsrael zwelff jar / vnd regiert zu Thirza sechs jar.
+NOTE: Amri XII. jar König vber Jsrael.
+16:24 Er kaufft den berg Samaria von Semer vmb zween Centner silbers / vnd bawet auff den Berg / vnd hies die Stad / die er bawet nach dem namen Semer / des berges Herrn / Samaria.
+NOTE: Samaria.
+16:25 Vnd Amri thet das dem HERRN vbel gefiel / vnd war erger / denn alle die vor jm gewesen waren /
+16:26 vnd wandelt in allen wegen Jerobeam des sons Nebat / vnd in seinen sünden / damit er Jsrael sündigen machte / das sie den HERRN den Gott Jsrael erzürneten in jrer Abgötterey.
+16:27 WAS aber mehr von Amri zu sagen ist / vnd alles was er gethan hat / vnd seine macht die er geübet hat / sihe / das ist geschrieben in der Chronica der könige Jsrael.
+16:28 Vnd Amri entschlieff mit seinen Vetern / vnd ward begraben zu Samaria / Vnd Ahab sein son ward König an seine stat.
+16:29 JM acht vnd dreissigsten jar Assa des königs Juda / ward Ahab der son Amri könig vber Jsrael / vnd regiert vber Jsrael zu Samaria zwey vnd zwenzig jar.
+NOTE: Ahab XXII. jar König vber Jsrael.
+NOTE: Samaria gebawet.
+16:30 Vnd thet das dem HERRN vbel gefiel / vber alle die vor jm gewesen waren.
+16:31 Vnd war jm ein gerings / das er wandelt in der sünde Jerobeam des sons Nebat / Vnd nam da zu Jsebel die tochter EthBaal des königs zu Zidon zum weibe. Vnd gieng hin vnd dienet Baal vnd betet jn an /
+16:32 Vnd richtet Baal einen Altar auff im hause Baal / das er jm bawete zu Samaria /
+16:33 vnd machet einen Hayn / Das Ahab mehr thet den HERRN den Gott Jsrael zu erzürnen / denn alle könige Jsrael die vor jm gewesen waren.
+16:34 ZVR selben zeit bawet Hiel von BethEl Jeriho / Es kostet jn seinen ersten son Abiram / da er den grund leget / vnd seinen jüngsten son Segub / da er die thüren setzet / Nach dem wort des HERRN / das er geredt hatte durch Josua den son Nun.
+XREF: Josu. 6.

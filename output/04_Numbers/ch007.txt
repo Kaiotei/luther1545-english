@@ -1,0 +1,114 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 7
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 And when Mose had set up the dwelling, and anointed and sanctified it with all its vessels, and also anointed and sanctified the altar with all its vessels,
+NOTE: Offerings of the 12 princes of Jsrael.
+7:2 then the princes of Jsrael offered, who were heads in their fathers' houses; for they were the chiefs among the tribes, and stood at the top among those who were counted.
+7:3 And they brought their offering before the LORD, six covered wagons and twelve cattle, one wagon for each two princes, and one ox for each one, and brought them before the dwelling.
+XREF: Exod. 36.
+7:4 And the LORD said to Mose:
+7:5 Take it from them, that it serve for the service of the hut of the foundation, and give it to the Levites, to each one according to his office.
+7:6 Then Mose took the wagons and cattle and gave them to the Levites.
+7:7 Two wagons and four cattle he gave to the children of Gerson according to their office,
+7:8 and four wagons and eight oxen he gave to the children of Merari according to their office, under the hand of Jthamar, son of Aaron the priest.
+7:9 But to the children of Kahath he gave nothing, because they had a holy office on them and had to carry on their shoulders.
+7:10 And the princes offered for the dedication of the altar on the day when it was consecrated, and offered their gift before the altar.
+7:11 And the LORD said to Mose: Let each prince bring his offering on his day for the dedication of the altar.
+7:12 On the first day Nahesson the son of Amminadab, of the tribe of Juda, offered his gift.
+NOTE: Nahesson.
+7:13 And his gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:14 in addition a golden spoon worth ten shekels of gold, full of incense;
+NOTE: Spoon, or a little cup, or otherwise round inside, like the salt-cellars.
+7:15 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:16 a he-goat as a sin offering;
+7:17 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of Nahesson, the son of Amminadab.
+7:18 On the second day Nethaneel the son of Zuar, the prince of Jsaschar, offered.
+NOTE: Nethaneel.
+7:19 His gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:20 in addition a golden spoon worth ten shekels of gold, full of incense;
+7:21 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:22 a he-goat as a sin offering;
+7:23 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of Nethaneel, the son of Zuar.
+7:24 On the third day the prince of the children of Sebulon, Eliab the son of Helon.
+NOTE: Eliab.
+7:25 His gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:26 a golden spoon worth ten shekels of gold, full of incense;
+7:27 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:28 a he-goat as a sin offering;
+7:29 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of Eliab, the son of Helon.
+7:30 On the fourth day the prince of the children of Ruben, EliZur the son of Sedeur.
+NOTE: Elizur.
+7:31 His gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:32 a golden spoon worth ten shekels of gold, full of incense;
+7:33 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:34 a he-goat as a sin offering;
+7:35 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of EliZur, the son of Sedeur.
+7:36 On the fifth day the prince of the children of Simeon, Selumiel the son of ZuriSadai.
+NOTE: Selumiel.
+7:37 His gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:38 a golden spoon worth ten shekels of gold, full of incense;
+7:39 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:40 a he-goat as a sin offering;
+7:41 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of Selumiel, the son of HuriSadai.
+7:42 On the sixth day the prince of the children of Gad, Eliasaph the son of Deguel.
+NOTE: Eliasaph.
+NOTE: Above 2. Reguel.
+7:43 His gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:44 a golden spoon worth ten shekels of gold, full of incense;
+7:45 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:46 a he-goat as a sin offering;
+7:47 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of Eliasaph, the son of Deguel.
+7:48 On the seventh day the prince of the children of Ephraim, Elisama the son of Emihud.
+NOTE: Elisama.
+7:49 His gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:50 a golden spoon worth ten shekels of gold, full of incense;
+7:51 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:52 a he-goat as a sin offering;
+7:53 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of Elisama, the son of Amihud.
+7:54 On the eighth day the prince of the children of Manasse, Gamliel the son of PedaZur.
+NOTE: Gamliel.
+7:55 His gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:56 a golden spoon worth ten shekels of gold, full of incense;
+7:57 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:58 a he-goat as a sin offering;
+7:59 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of Gamliel, the son of PedaZur.
+7:60 On the ninth day the prince of the children of BenJamin, Abidan the son of Gideoni.
+NOTE: Abidan.
+7:61 His gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:62 a golden spoon worth ten shekels of gold, full of incense;
+7:63 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:64 a he-goat as a sin offering;
+7:65 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of Abidan, the son of Gideoni.
+7:66 On the tenth day the prince of the children of Dan, AhiEser the son of AmmiSadai.
+NOTE: Ahieser.
+7:67 His gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:68 a golden spoon worth ten shekels of gold, full of incense;
+7:69 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:70 a he-goat as a sin offering;
+7:71 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of AhiEser, the son of AmmiSadai.
+7:72 On the eleventh day the prince of the children of Asser, Pagiel the son of Ochran.
+NOTE: Pagiel.
+7:73 His gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:74 a golden spoon worth ten shekels of gold, full of incense;
+7:75 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:76 a he-goat as a sin offering;
+7:77 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of Pagiel, the son of Ochran.
+7:78 On the twelfth day the prince of the children of Naphthali, Ahira the son of Enan.
+NOTE: Ahira.
+7:79 His gift was a silver dish worth a hundred and thirty shekels, a silver bowl worth seventy shekels, according to the shekel of the sanctuary, both full of fine flour mixed with oil as a food offering;
+7:80 a golden spoon worth ten shekels of gold, full of incense;
+7:81 a bull from the cattle, a ram, a yearling lamb as a burnt offering;
+7:82 a he-goat as a sin offering;
+7:83 and as a thank offering two cattle, five rams, five goats, and five yearling lambs. That is the gift of Ahira, the son of Enan.
+7:84 This is the dedication of the altar at the time when it was consecrated, for which the princes of Jsrael offered these twelve silver dishes, twelve silver bowls, twelve golden spoons,
+7:85 so that each dish had a hundred and thirty shekels of silver, and each bowl seventy shekels; so that the sum of all the silver in the vessels came to two thousand four hundred shekels, according to the shekel of the sanctuary.
+7:86 And of the twelve golden spoons full of incense, each one had ten shekels, according to the shekel of the sanctuary; so that the sum of the gold in the spoons came to a hundred and twenty shekels.
+7:87 The sum of the cattle for the burnt offering was twelve bulls, twelve rams, twelve yearling lambs, together with their food offerings, and twelve he-goats as a sin offering.
+7:88 And the sum of the cattle for the thank offering was twenty-four bulls, sixty rams, sixty goats, sixty yearling lambs. That is the dedication of the altar when it was consecrated.
+7:89 And when Mose went into the hut of the foundation, that it be spoken with him, then he heard the voice speaking with him from the mercy seat that was on the ark of the Witness, between the two cherubim; from there it was spoken with him.
+XREF: Exod. 25.

@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 3
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 ES war aber ein Mensch / vnter den Phariseern / mit namen Nicodemus ein Oberster vnter den Jüden.
+3:2 Der kam zu Jhesu bey der nacht / vnd sprach zu jm / Meister / Wir wissen / das du bist ein Lerer von Gott komen / Denn niemand kan die Zeichen thun / die du thust / Es sey denn Gott mit jm.
+NOTE: Vernunfft / natur / freywille etc. weis nichts von Gottes gnaden vnd wercken / ja sie schewet es / schweige / das sie es begeren solt Wie dieser Text klerlich beweiset.
+3:3 JHesus antwortet / vnd sprach zu jm / Warlich / warlich / Jch sage dir / Es sey denn / das jemand von newen geborn werde / kan er das reich Gottes nicht sehen.
+3:4 Nicodemus spricht zu jm / Wie kan ein Mensch geboren werden / wenn er alt ist? Kan er auch widerumb in seiner Mutterleib gehen / vnd geborn werden?
+3:5 Jhesus antwortet / Warlich / warlich / Jch sage dir / Es sey denn / das jemand geboren werde / aus dem Wasser vnd Geist / so kan er nicht in das reich Gottes komen /
+3:6 Was vom Fleisch geborn wird / das ist fleisch / Vnd was vom Geist geboren wird / das ist geist.
+3:7 LAS dichs nicht wundern / das ich dir gesagt habe / Jr müsset von newen geborn werden.
+3:8 Der Wind bleset wo er wil / vnd du horest sein sausen wol / Aber du weist nicht von wannen er kompt / vnd wo hin er feret. Also ist ein jglicher / der aus dem Geist geborn ist.
+NOTE: Die zwey stück hören zusamen / Wort vnd Geist / gleich wie im winde die zwey stück mit einander sind sausen vnd wehen.
+3:9 Nicodemus antwortet / vnd sprach zu jm / Wie mag solchs zugehen?
+3:10 Jhesus antwortet / vnd sprach zu jm / Bistu ein Meister in Jsrael / vnd weissest das nicht?
+3:11 Warlich warlich ich sage dir / Wir reden / das wir wissen / vnd zeugen / das wir gesehen haben / Vnd jr nemet vnser zeugnis nicht an.
+3:12 Gleubt jr nicht / wenn ich euch von jrdischen dingen sage / Wie würdet jr gleuben / wenn ich euch von Himelischen dingen sagen würde.
+3:13 VND niemand feret gen himel / denn der vom Himel ernider komen ist / nemlich / des menschen Son / der im Himel ist.
+3:14 Vnd wie Moses in der Wüsten eine Schlange erhöhet hat / Also mus des menschen Son erhöhet werden /
+3:15 Auff das Alle die an jn gleuben / nicht verloren werden / Sondern das ewige Leben haben.
+XREF: Num. 21.
+3:16 ALso hat Gott die Welt geliebet / das er seinen eingeboren Son gab / Auff das alle die an jn gleuben / nicht verloren werden / sondern das ewige Leben haben.
+3:17 Denn Gott hat seinen Son nicht gesand in die Welt / das er die Welt richte / Sondern das die welt durch jn selig werde.
+3:18 Wer an jn gleubet / der wird nicht gerichtet / Wer aber nicht gleubet / der ist schon gerichtet / Denn er gleubet nicht an den Namen des eingeboren Son Gottes.
+3:19 DAs ist aber das Gerichte / Das das Liecht in die Welt komen ist / Vnd die Menschen liebeten die Finsternis mehr denn das Liecht / Denn jre werck waren böse.
+3:20 Wer arges thut / Der hasset das Liecht / vnd kompt nicht an das liecht / Auff das seine Werck nicht gestraffet werden.
+3:21 Wer aber die warheit thut / der kompt an das Liecht / das seine werck offenbar werden / Denn sie sind in Gott gethan.
+3:22 DARnach kam Jhesus vnd seine Jünger in das Jüdischeland / vnd hatte daselbs sein wesen mit jnen / vnd teuffet.
+3:23 Johannes aber teuffet auch noch zu Enon / nahe bey Salim / denn es war viel wassers daselbs / Vnd sie kamen dahin / vnd liessen sich teuffen /
+3:24 Denn Johannes war noch nicht ins Gefengnis gelegt.
+3:25 DA erhub sich eine Frage vnter den Jüngern Johannis sampt den Jüden / vber die Reinigung.
+3:26 Vnd kamen zu Johannen / vnd sprachen zu jm / Meister / der bey dir war jenseid dem Jordan / von dem du zeugetest / Sihe / der teuffet / vnd jederman kompt zu jm.
+3:27 JOhannes antwortet / vnd sprach / Ein Mensch kan nichts nemen / es werde jm denn gegeben vom Himel.
+3:28 Jr selbs seid meine Zeugen / das ich gesagt habe / Jch sey nicht Christus / sondern fur jm her gesand.
+3:29 Wer die Braut hat / der ist der Breutgam / der Freund aber des Breutgams stehet vnd höret jm zu / vnd frewet sich hoch vber des Breutgams stimme / Die selbige meine Freude ist nu erfüllet /
+3:30 Er mus wachsen / Jch aber mus abnemen.
+XREF: Sup. 1.
+3:31 DEr von Oben her kompt / ist vber alle / Wer von der Erden ist / der ist von der erden / vnd redet von der erden. Der vom Himel kompt der ist vber alle /
+3:32 vnd zeuget was er gesehen vnd gehöret hat / Vnd sein Zeugnis nimpt niemand an.
+3:33 Wer es aber annimpt / der versiegelts / das Gott warhafftig sey.
+NOTE: Das ist / Er empfindet als ein siegel in sein Hertz gedruckt / nemlich / den glauben wie Gott warhafftig sey / vnd bekennets vnd zeugets auch eusserlich. Als er saget cap. vij. Wer des Vaters willen thut / der erkennet ob diese Lere aus Gott sey etc.
+3:34 Denn welchen Gott gesand hat / der redet Gottes wort / Denn Gott gibt den Geist nicht nach dem mass
+NOTE: Ob wol des Geistes gaben vnd werck nach dem mass ausgeteilet werden / Rom. 12 vnd j. Cor. 12 Doch der Geist selbs ist in allen Christen reichlich vnd on mass ausgossen / das er alle sunde vnd tod verschlinget vber die mass. Tit. 3
+3:35 Der Vater hat den Son lieb / vnd hat jm alles in seine Hand gegeben.
+3:36 Wer an den Son gleubet / der hat das ewige Leben / Wer dem Son nicht gleubet / der wird das Leben nicht sehen / Sondern der zorn Gottes bleibt vber jm.

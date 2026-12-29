@@ -1,0 +1,58 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 19
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 DA nam Pilatus Jhesum vnd geisselte jn.
+19:2 Vnd die Kriegsknechte flochten eine Krone von dornen / vnd setzten sie auff sein Heubt / vnd legten jm ein Purpurkleid an /
+19:3 vnd sprachen / Sey gegrüsset lieber Jüden König. Vnd gaben jm Backenstreiche.
+19:4 Da gieng Pilatus wider heraus / vnd sprach zu jnen / Sehet / ich füre jn her aus zu euch / das jr erkennet / das ich keine schuld an jm finde.
+19:5 Also gieng Jhesus heraus / vnd trug eine dörnen Krone vnd Purpurkleid. Vnd er spricht zu jnen / Sehet / welch ein Mensch.
+19:6 Da jn die Hohenpriester vnd die Diener sahen / schrien sie / vnd sprachen / Creutzige / creutzige. Pilatus spricht zu jnen / Nempt jr jn hin / vnd creutziget / Denn ich finde keine schuld an jm.
+19:7 Die Jüden antworten jm / Wir haben ein Gesetze / vnd nach dem Gesetze sol er sterben / Denn er hat sich selbs zu Gottes Son gemacht.
+XREF: Mat. 27; Mar. 15; Luc. 23; Leui. 24; Joh. 5.
+19:8 DA Pilatus das wort höret / furcht er sich noch mehr.
+19:9 Vnd gieng wider hin ein in das Richthaus / vnd spricht zu Jhesu / Von wannen bistu? Aber Jhesus gab jm kein antwort.
+19:10 Da sprach Pilatus zu jm / Redestu nicht mit mir? Weisstu nicht / das ich macht habe dich zu creutzigen / vnd macht habe dich los zu geben?
+19:11 Jhesus antwortet / Du hettest keine macht vber mich / wenn sie dir nicht were von oben erab gegeben. Darumb / der mich dir vberantwortet hat / der hats grösser sünde.
+19:12 Von dem an trachtet Pilatus / wie er jn los liesse. Die Jüden aber schrien / vnd sprachen / Lesstu diesen los / so bistu des Keisers freund nicht / Denn wer sich zum Könige machet / der ist wider den Keiser.
+19:13 DA Pilatus das wort höret / füret er Jhesum heraus / vnd satzte sich auff den Richtstuel / an der Stete / die da heisst Hohpflaster / auff Ebreisch aber Gabbatha.
+19:14 Es war aber der Rüstag in Ostern / vmb die sechste stunde / Vnd er spricht zu den Jüden / Sehet / das ist ewer König.
+19:15 Sie schrien aber / Weg / weg mit dem / Creutzige jn. Spricht Pilatus zu jnen / Sol ich ewern König creutzigen? Die Hohenpriester antworten / Wir haben keinen König / denn den Keiser.
+19:16 Da vberantwortet er jnen / das er gecreutziget würde. Sje namen aber jhesum / vnd füreten jn hin.
+XREF: Mat. 27; Mar. 15; Luc. 23.
+19:17 Vnd er trug sein Creutze / vnd gieng hin aus zur Stete die da heisset Scheddelstet / welche heisset auff Ebreisch Golgatha /
+NOTE: IIII. Jhesus gecreutziget.
+19:18 Alda creutzigeten sie jn / Vnd mit jm Zween ander / zu beiden seiten / Jhesum aber mitten inne.
+19:19 PJlatus aber schreib eine Vberschrifft / vnd setzte sie auff das Creutze / vnd war geschrieben / Jhesus von Nazareth der Jüden König.
+19:20 Diese Vberschrifft lasen viel Jüden / denn die stete war nahe bey der Stad / das Jhesus gecreutziget ist. Vnd es war geschrieben auff Ebreisch / Griechisch / vnd Latinische sprach.
+19:21 Da sprachen die Hohenpriester der Jüden zu Pilato / Schreib nicht der Jüden König / Sondern das er gesaget habe / Jch bin der Jüden König.
+19:22 Pilatus antwortet / Was ich geschrieben hab / das hab ich geschrieben.
+19:23 DJe Kriegsknechte aber / da sie Jhesum gecreutziget hatten / namen sie seine Kleider / vnd machten vier Teil / einem jglichen Kriegsknechte ein teil / da zu auch den Rock. Der Rock aber war vngenehet / von oben an gewircket / durch vnd durch.
+19:24 Da sprachen sie vnternander / Lasset vns den nicht zuteilen / sondern darumb lossen / wes er sein sol. Auff das erfüllet würde die Schrifft / die da saget. Sie haben meine Kleider vnter sich geteilet / vnd haben vber meinen Rock das Los geworffen. Solchs theten die Kriegsknechte.
+XREF: Psal. 22.
+19:25 ES stund aber bey dem creutze Jhesu seine Mutter / vnd seiner mutter schwester / Maria Cleophas weib / vnd Maria Magdalene.
+19:26 Da nu Jhesus seine Mutter sahe / vnd den Jünger da bey stehen / den er lieb hatte / spricht er zu seiner Mutter / Weib / sihe / das ist dein Son.
+19:27 Darnach spricht er zu dem Jünger / Sihe / das ist deine Mutter. Vnd von der stund an / nam sie der Jünger zu sich.
+19:28 DARnach als Jhesus wuste / das schon alles volnbracht war / das die Schrifft erfüllet würde / spricht er / Mich dürstet.
+19:29 Da stund ein Gefesse vol Essiges. Sie aber fülleten einen schwam mit essig / vnd legeten in vmb einen Jsopen / vnd hielten es jm dar zum munde.
+19:30 Da nu Jhesus den Essig genomen hatte / sprach er / Es ist volnbracht. Vnd neiget das Heubt vnd verschied.
+XREF: Psal. 69.
+19:31 DJe Jüden aber / dieweil es der Rüstag war / das nicht die Leichnam am Creutze blieben den Sabbath vber (Denn desselbigen Sabbaths tag war gros) baten sie Pilatum / das jre Gebeine gebrochen vnd sie abgenomen würden.
+19:32 Da kamen die Kriegsknechte vnd brachen dem Ersten die Beine / vnd dem Andern / der mit jm gecreutziget war.
+19:33 Als sie aber zu Jhesu kamen / da sie sahen / das er schon gestorben war / brachen sie jm die Beine nicht /
+19:34 Sondern der Kriegsknechte einer öffenet seine Seite mit einem spehr / Vnd als bald gieng Blut vnd Wasser her aus.
+19:35 Vnd der das gesehen hat / der hat es bezeuget / vnd sein Zeugnis ist war. Vnd derselbige weis / das er die warheit saget / Auff das auch jr gleubet.
+19:36 Denn solchs ist geschehen / das die Schrifft erfüllet würde / Jr solt jm kein Bein zubrechen.
+19:37 Vnd aber mal spricht ein ander Schrifft / Sie werden sehen / in welchen sie gestochen haben.
+XREF: Exod. 12; Zach. 12.
+19:38 Darnach bat pilatum joseph von arimathia / der ein Jünger Jhesu war / doch heimlich / aus furcht fur den Jüden / das er möchte abnemen den leichnam Jhesu. Vnd Pilatus erleubet es.
+NOTE: V. Jhesus begraben.
+19:39 Es kam aber auch Nicodemus / der vormals bey der nacht zu Jhesu komen war / vnd brachte Myrrhen vnd Aloen vnternander / bey hundert pfunden.
+19:40 Da namen sie den leichnam Jhesu / vnd bunden jn in leinen Tücher mit Specereien / wie die Jüden pflegen zu begraben.
+19:41 Es war aber an der Stete / da er gecreutziget ward / ein Garte / vnd im garten ein new Grab / in welches niemand je gelegt war.
+19:42 Da selbs hin legten sie Jhesum / vmb des Rüstages willen der Jüden / die weil das Grab nahe war.
+XREF: Joh. 3.

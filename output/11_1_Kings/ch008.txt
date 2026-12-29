@@ -1,0 +1,89 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 8
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 Then King Salomo gathered to himself the elders in Jsrael, all the heads of the tribes and princes of the fathers among the children of Jsrael, to Jerusalem, to bring up the ark of the covenant of the LORD out of the city of Dauid, that is Zion.
+8:2 And all the men in Jsrael gathered to King Salomo in the month Ethanim at the feast, that is the seventh month.
+XREF: 2. Par. 5.
+8:3 And when all the elders of Jsrael came, the priests lifted up the ark of the LORD
+8:4 and brought it up, besides the hut of the foundation and all the vessels of the sanctuary that were in the hut; that the priests and Levites did.
+8:5 And King Salomo and the whole congregation of Jsrael, which had gathered to him, went with him before the ark, and sacrificed sheep and cattle, so many that one could not count nor reckon them.
+8:6 So the priests brought the ark of the covenant of the LORD to its place in the choir of the house, into the Most Holy, under the wings of the cherubim.
+NOTE: Ark of the covenant brought to its place.
+8:7 For the cherubim spread out the wings at the place where the ark stood, and covered the ark and its poles from above.
+8:8 And the poles were so long that their knobs were seen in the sanctuary before the choir, but outside they were not seen; and they were there until this day.
+8:9 And there was nothing in the ark except only the two stone tablets of Mose, which he left there in Horeb, when the LORD made a covenant with the children of Jsrael, when they had moved out of Egyptenland.
+8:10 But when the priests went out of the sanctuary, a cloud filled the house of the LORD,
+8:11 so that the priests could not stand and tend the office because of the cloud. For the glory of the LORD filled the house of the LORD.
+8:12 Then Salomo said: The LORD has spoken that he would dwell in the dark.
+8:13 I have indeed built a house for you as a dwelling, a seat, that you may dwell there eternally.
+8:14 And the king turned his face and blessed the whole congregation of Jsrael, and the whole congregation of Jsrael stood.
+8:15 And he said: Praised be the LORD, the God of Jsrael, who spoke through his mouth to my father Dauid and has fulfilled it through his hand, and said:
+XREF: 2. Par. 6.
+8:16 From the day that I led my people Jsrael out of Egypten, I have never chosen any city among any tribe of Jsrael, that a house would be built to me, that my name would be there. But Dauid I have chosen, that he should be over my people Jsrael.
+8:17 And my father Dauid indeed had it in mind to build a house to the name of the LORD, the God of Jsrael.
+8:18 But the LORD said to my father Dauid: That you have it in mind to build a house to my name, you have done well that you undertook such.
+8:19 Yet you shall not build the house, but your son, who will come out of your loins, he shall build a house to my name.
+8:20 And the LORD has confirmed his word that he has spoken. For I have risen up in the place of my father Dauid, and sit on the throne of Jsrael, as the LORD has spoken, and have built a house to the name of the LORD, the God of Jsrael.
+8:21 And there I have prepared a place for the ark, in which is the covenant of the LORD, which he made with our fathers when he led them out of Egyptenland.
+XREF: 2. Reg. 7.
+8:22 And Salomo stepped before the altar of the LORD, before the whole congregation of Jsrael, and spread out his hands toward heaven,
+NOTE: Salomo's prayer.
+8:23 and said: LORD God of Jsrael, there is no God, neither above in heaven nor below on earth, like you, who keep the covenant and mercy to your servants who walk before you with whole heart;
+8:24 you who have kept for your servant, my father Dauid, what you spoke to him. With your mouth you spoke it, and with your hand you fulfilled it, as it stands on this day.
+8:25 Now, LORD Jsrael, keep for your servant, my father Dauid, what you have spoken to him and said: You shall not lack a man before me who sits on the throne of Jsrael; so, however, that your children keep their way, that they walk before me as you have walked before me.
+8:26 Now, God of Jsrael, let your words become true, which you have spoken to your servant, my father Dauid.
+XREF: 2. Reg. 7.
+8:27 For do you think also that God dwells on earth? See, the heaven and all heavens' heaven cannot hold you; how then should this house do it, which I have built?
+8:28 But turn to the prayer of your servant and to his supplication, LORD my God, so that you hear the praise and prayer that your servant makes before you today,
+8:29 that your eyes stand open over this house night and day, over the place of which you have said: My name shall be there. You would hear the prayer that your servant makes at this place,
+8:30 and would hear the supplication of your servant and of your people Jsrael, which they will make here at this place of your dwelling in heaven; and when you hear it, be gracious.
+XREF: Deut. 12.
+8:31 If someone sins against his neighbor, and takes an oath of it upon himself with which he binds himself, and the oath comes before your altar in this house,
+8:32 then may you hear in heaven, and create right for your servants, to condemn the godless and bring his way upon his head, and to pronounce the righteous in the right, to give to him according to his righteousness.
+8:33 If your people Jsrael is struck before its enemies because they have sinned against you, and they turn to you and confess your name, and pray and plead to you in this house,
+8:34 then may you hear in heaven, and be gracious to the sin of your people Jsrael, and bring them back into the land that you have given to their fathers.
+8:35 If the heaven is shut so that it does not rain, because they have sinned against you, and they will pray at this place and confess your name, and turn from their sins, because you press them,
+NOTE: Lack of rain.
+8:36 then may you hear in heaven, and be gracious to the sin of your servants and of your people Jsrael, that you show them the good way in which they walk, and let rain fall on the land that you have given to your people as an inheritance.
+8:37 If a dearth, or pestilence, or drought, or blight, or locusts, or caterpillars will be in the land, or its enemy besieges its gates in the land, or any plague or sickness,
+NOTE: When the grain has withered, or is burned by the sun.
+8:38 whoever then prays and pleads, whether it be other people or your people Jsrael, who become aware of their plague, each one in his heart, and spreads out his hands toward this house,
+8:39 then may you hear in heaven, in the seat where you dwell, and be gracious, and bring it about that you give to each one as he has walked, as you know his heart. For you alone know the heart of all the children of humans,
+8:40 so that they fear you always, as long as they live in the land that you have given to our fathers.
+8:41 If also a stranger who is not of your people Jsrael comes from a far land for the sake of your name
+NOTE: This house shall be a house of prayer for all peoples.
+8:42 (for they will hear of your great name, and of your mighty hand, and of your outstretched arm), and comes to pray before this house,
+8:43 then may you hear in heaven, in the seat of your dwelling, and do all for which the stranger calls on you, so that all peoples on earth know your name, that they also fear you as your people Jsrael, and that they become aware how this house that I have built is named after your name.
+XREF: Jesa. 56.; Mat. 21.
+8:44 If your people moves out into battle against its enemies, on the way that you will send them, and they will pray to the LORD toward the way to the city that you have chosen, and to the house that I have built for your name,
+NOTE: Victory in battle.
+8:45 then may you hear their prayer and supplication in heaven and create right.
+8:46 If they will sin against you (for there is no human who does not sin), and you become angry and give them over before their enemies, so that they lead them captive into the enemies' land, far or near,
+NOTE: Jsrael led away captive.
+8:47 and they strike into their heart in the land where they are captive, and turn and plead to you in the land of their captivity, and say: We have sinned and done misdeeds and been godless,
+8:48 and so turn to you with whole heart and with whole soul in the land of their enemies who have led them away, and pray to you toward the way to their land, which you have given to their fathers, to the city that you have chosen, and to the house that I have built to your name,
+XREF: 2. Par. 6.
+8:49 then may you hear their prayer and supplication in heaven, from the seat of your dwelling, and create right,
+8:50 and be gracious to your people who have sinned against you, and to all their transgression with which they have transgressed against you, and give mercy before those who hold them captive, and have pity on them.
+8:51 For they are your people and your inheritance, whom you led out of Egypten, out of the iron furnace.
+8:52 That your eyes be open to the supplication of your servant and of your people Jsrael, that you hear them in all for which they call on you.
+8:53 For you have separated them to yourself as an inheritance out of all peoples on earth, as you have spoken through Mose your servant, when you led our fathers out of Egypten, Lord LORD.
+8:54 And when Salomo had prayed out all this prayer and supplication before the LORD, he stood up from the altar of the LORD and left off from kneeling and spreading out his hands toward heaven,
+8:55 and stepped there and blessed the whole congregation of Jsrael with a loud voice, and said:
+8:56 Praised be the LORD, who has given rest to his people Jsrael, as he has spoken. Not one has fallen away out of all his good words that he has spoken through his servant Mose.
+8:57 The LORD our God be with us as he has been with our fathers. May he not forsake us, and not draw his hand away from us,
+8:58 to incline our heart to him, that we walk in all his ways and keep his commandments, customs, and rights, which he has commanded our fathers.
+8:59 And these words that I have pleaded before the LORD must come near to the LORD our God day and night, that he create right for his servant and for his people Jsrael, each at its time,
+8:60 so that all peoples on earth know that the LORD is God, and no one more.
+8:61 And may your heart be upright with the LORD our God, to walk in his customs and to keep his commandments, as it goes today.
+8:62 And the king, together with all Jsrael, offered sacrifices before the LORD.
+NOTE: Dedication of the temple.
+8:63 And Salomo offered thank offerings (which he offered to the LORD), twenty-two thousand oxen and a hundred and twenty thousand sheep. So they consecrated the house of the LORD, the king and all the children of Jsrael.
+8:64 On the same day the king consecrated the middle court that was before the house of the LORD, so that he performed there burnt offering, food offering, and the fat of the thank offerings. For the brass altar that stood before the LORD was too small for the burnt offering, food offering, and for the fat of the thank offerings.
+8:65 And Salomo held at that time a feast, and all Jsrael with him, a great assembly, from the border of Hemath to the brook of Egypti, before the LORD our God, seven days and again seven days, that was fourteen days,
+8:66 and let the people go on the eighth day. And they blessed the king and went to their huts joyful and of good cheer over all the good that the LORD had done to Dauid his servant and to his people Jsrael.

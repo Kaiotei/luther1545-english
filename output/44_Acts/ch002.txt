@@ -1,0 +1,62 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 2
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 And when the day of Pentecost was fulfilled, they were all of one mind together.
+NOTE: The Holy Spirit sent on Pentecost.
+2:2 And suddenly there came a roaring from heaven, as of a mighty wind, and it filled the whole house where they sat.
+2:3 And one saw on them the tongues parted, as if they were fiery. And it sat upon each one among them,
+2:4 and they were all full of the Holy Spirit, and began to preach with other tongues, as the Spirit gave them to speak out.
+2:5 But there were Jews dwelling at Jerusalem, God-fearing men, from every kind of people that is under heaven.
+2:6 When this voice now came, the multitude came together, and were confounded, for each one heard that they spoke with his speech.
+2:7 But they were all dismayed, wondered, and said among one another, See, are not all these who speak from Galilee?
+2:8 How then do we hear, each one his speech in which we were born?
+2:9 Parthians and Medes and Elamites, and we who dwell in Mesopotamia, and in Judea, and Cappadocia, Pontus, and Asia,
+2:10 Phrygia and Pamphylia, Egypt, and at the ends of Libya by Cyrene, and strangers from Rome,
+2:11 Jews and Jewish companions, Cretans and Arabs, we hear them speak with our tongues the great deeds of God.
+2:12 They were all dismayed, and became confused, and said one to the other, What will this become?
+2:13 But the others had their mockery of it, and said, They are full of sweet wine.
+2:14 Then Petrus stepped up with the eleven, lifted up his voice, and spoke to them, You Jews, dear men, and all you who dwell at Jerusalem, let this be made known to you, and let my words go into your ears.
+NOTE: St. Peter's sermon on Pentecost day, etc.
+2:15 For these are not drunk, as you suppose, since it is the third hour of the day.
+2:16 But this is what was said beforehand through the prophet Joel,
+2:17 And it shall happen in the last days, says God, I will pour out of my Spirit upon all flesh. And your sons and your daughters shall prophesy, and your young men shall see visions, and your elders shall have dreams.
+NOTE: Both in and outside the Law. For in Christo they are all equal, without any works and merit, called to grace.
+2:18 And upon my servants and upon my maidservants I will in those same days pour out of my Spirit, and they shall prophesy.
+2:19 And I will do wonders above in heaven, and signs below on earth, blood and fire and smoke-vapor.
+2:20 The sun shall turn itself into darkness, and the moon into blood, before the great and manifest day of the LORD comes.
+2:21 And it shall happen, whoever will call on the name of the LORD shall be saved.
+2:22 You men of Jsrael, hear these words. Jhesum of Nazareth, the man proved by God among you with deeds and wonders and signs, which God did through him among you (as you yourselves also know),
+2:23 that same one (after he was given over from considered counsel and God's foreseeing) you have taken through the hands of the unrighteous, and fastened him on, and slain him.
+2:24 Him God has raised, and loosed the pains of death, since it was impossible that he should be held by it.
+2:25 For Dauid speaks of him, I have set the LORD always before my face, for he is at my right, so that I not be moved.
+2:26 Therefore my heart is joyful, and my tongue rejoices, for my flesh also will rest in the hope.
+2:27 For you will not leave my soul in hell, nor allow that your Holy One see the decay.
+2:28 You have made known to me the ways of life. You will fill me with joy before your face.
+XREF: Psal. 16.
+2:29 You men, dear brothers, let me speak freely to you of the arch-father Dauid. He has died and is buried, and his grave is with us to this day.
+2:30 As he now was a prophet, and knew that God had promised him with an oath that the fruit of his loins should sit on his seat,
+2:31 he saw it beforehand, and spoke of the resurrection of Christ, that his soul is not left in hell, and his flesh has not seen the decay.
+XREF: 3. Reg. 2; Jnf. 13; Psal. 132.
+2:32 This Jhesum God has raised, of which we are all witnesses.
+2:33 Now that he is lifted up through the right hand of God, and has received the promise of the Holy Spirit from the Father, he has poured out this which you see and hear.
+2:34 For Dauid has not gone to heaven. But he says, The LORD has said to my Lord, Sit at my right,
+2:35 until I lay your enemies as a stool for your feet.
+2:36 So let the whole house of Jsrael know for certain that God has made this Jhesum, whom you have crucified, a Lord and Christ.
+XREF: Psal. 110.
+2:37 But when they heard that, it went through their heart, and they said to Petro and to the other apostles, You men, dear brothers, what shall we do?
+2:38 Petrus said to them, Do repentance, and let each one be baptized in the name of Jhesu Christi, for forgiveness of sin, and you will receive the gift of the Holy Spirit.
+NOTE: See, these become pious through the Word, without works. And there they must repent their former holiness.
+2:39 For this promise is yours and your children's, and all who are far off, whom God our LORD will call to it.
+2:40 Also with many other words he witnessed, and admonished, and said, Let yourselves be helped from these ill-natured people.
+2:41 Those who now gladly received his word let themselves be baptized. And there were added on that day about three thousand souls.
+2:42 But they remained steady in the apostles' teaching, and in the fellowship, and in the bread-breaking, and in the prayer.
+2:43 Fear also came upon all souls. And many wonders and signs happened through the apostles.
+2:44 But all who had become believing were together, and held all things in common.
+2:45 They sold their goods and possessions, and dealt them out among all, as each one had need.
+2:46 And they were daily and steadily together, of one mind, in the temple, and broke the bread here and there in houses,
+2:47 took the food, and praised God with joy and a simple heart, and had grace with the whole people. But the Lord added daily those who were saved, to the congregation.

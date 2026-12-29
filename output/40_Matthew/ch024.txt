@@ -1,0 +1,72 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 24
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 And Jhesus went away from the temple, and his disciples stepped to him, that they might show him the temple's building.
+24:2 But Jhesus said to them, Do you not see all that? Truly I say to you, there will not remain here one stone upon another that will not be broken.
+XREF: Mar. 13; Luc. 21.
+24:3 And when he sat on the oil-mountain, his disciples stepped to him apart, and said, Tell us, when will that happen? And what will be the sign of your coming and of the end of the world?
+24:4 But Jhesus answered and said to them, See to it, that no one lead you astray.
+24:5 For many will come under my name, and say, I am Christus, and will lead many astray.
+24:6 You will hear wars and cries of wars. See to it, and do not be terrified. All that must happen first. But the end is not yet there.
+24:7 For one people will rise up over the other, and one kingdom over the other, and there will be pestilence and dear time, and earthquakes here and there.
+24:8 Then the need will first begin.
+XREF: Luc. 19.
+24:9 Then they will hand you over into trouble, and will kill you. And you must be hated, for my name's sake, by all peoples.
+24:10 Then many will be offended, and will betray one another, and will hate one another.
+24:11 And many false prophets will rise up, and will lead many astray.
+24:12 And because unrighteousness will take the upper hand, love will grow cold in many.
+24:13 But whoever endures to the end will be saved.
+24:14 And the Gospel of the kingdom will be preached in the whole world, for a witness over all peoples. And then the end will come.
+24:15 When you now see the abomination of desolation, of which it is said through the prophet Daniel, that he stands in the holy place, whoever reads that, let him mark it.
+NOTE: This abomination before God must have a fine outward appearance of holiness before the world, by which the right holiness is laid waste, as the pope's government, and in former times the idolatry of the Jews and heathen.
+24:16 Then let whoever is in the Jewish land flee to the mountains.
+24:17 And whoever is on the roof, let him not climb down to fetch something out of his house.
+24:18 And whoever is on the field, let him not turn back to fetch his clothes.
+24:19 But woe to those who are pregnant and those who suckle at that time.
+24:20 But ask, that your flight not happen in winter, or on the Sabbath.
+NOTE: That is spoken in the manner of a proverb, as much as to say, See that you flee at the right time. For in winter it is not good to wander. And on the Sabbath it was forbidden to the Jews.
+24:21 For there will then be a great trouble, such as has not been from the beginning of the world until now, and such as also will not be.
+24:22 And if these days were not shortened, no human would be saved. But for the sake of the chosen-out ones, the days will be shortened.
+XREF: Dani. 9.
+24:23 If then someone says to you, See, here is Christus, or there, you shall not believe it.
+NOTE: Those are the sects and orders that seek a good life in outward things or with works. Especially now the chambers are all the spiritual cloisters. But the wildernesses are the wanderings and field-foundations.
+24:24 For false Christs and false prophets will arise, and do great signs and wonders, so that even the chosen-out ones are led astray into error, if it were possible.
+24:25 See, I have told you beforehand.
+24:26 Therefore, when they say to you, See, he is in the wilderness, do not go out. See, he is in the chamber, do not believe it.
+24:27 For just as the lightning goes out from the rising and shines to the going-down, so also will be the coming of the son of man.
+24:28 But where a carcass is, there the eagles gather.
+NOTE: That is a proverb, and means to say this much: we will well find one another. Where I am, you will also be. Just as carcass and eagles well find one another, and one need not specially point out a place.
+XREF: Mar. 13; Luc. 17.
+24:29 But soon after the trouble of that time, sun and moon will lose their shine, and the stars will fall from heaven, and the powers of the heavens will move.
+24:30 And then the sign of the son of man will appear in heaven. And then all lineages on earth will howl, and will see the son of man come in the clouds of heaven, with great power and glory.
+24:31 And he will send his angels with bright trumpets, and they will gather his chosen-out ones from the four winds, from one end of heaven to the other.
+XREF: Luc. 21.
+24:32 From the fig-tree learn a parable. When its branch now becomes sappy, and gains leaves, then you know that the summer is near.
+24:33 So also, when you see all this, know that it is near, before the door.
+24:34 Truly I say to you, this generation will not pass away until all this happens.
+NOTE: That is, all such will begin to happen still in this time, while you live.
+24:35 Heaven and earth will pass away, but my words will not pass away.
+XREF: Mar. 13; Luc. 21.
+24:36 But of the day and of the hour no one knows, not even the angels in heaven, but my Father alone.
+24:37 But just as it was in the time of Noah, so also will be the coming of the son of man.
+24:38 For just as they were in the days before the sin-flood, they ate, they drank, they married, and let themselves be given in marriage, until the day when Noah went into the ark,
+24:39 and they did not regard it, until the sin-flood came and took them all away. So also will be the coming of the son of man.
+24:40 Then two will be on the field. One will be taken, and the other will be left.
+24:41 Two will grind at the mill. One will be taken, and the other will be left.
+XREF: Luc. 17.
+24:42 Therefore watch, for you do not know at which hour your Lord will come.
+24:43 But this you shall know: if a house-father knew at which hour the thief would come, he would indeed watch, and not let his house be broken into.
+24:44 Therefore you also be ready, for the son of man will come at an hour when you do not think.
+XREF: Mar. 13; Luc. 12.
+24:45 But who then is a faithful and clever servant, whom the lord has set over his household, that he give them food at the right time?
+24:46 Blessed is the servant, when his lord comes and finds him doing thus.
+24:47 Truly I say to you, he will set him over all his goods.
+24:48 But if that one, the evil servant, says in his heart, My lord is still a long time in coming,
+24:49 and begins to strike his fellow-servants, eats and drinks with the drunk,
+24:50 then the lord of that servant will come on the day when he does not expect it, and at the hour when he does not think,
+24:51 and will shatter him, and will give him his reward with the hypocrites. There will be howling and teeth-clattering.

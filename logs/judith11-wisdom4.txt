@@ -1,0 +1,15 @@
+JUDITH 11-16 AND WISDOM 1-4
+2026-12-01. Checker passed: py check.py --book Judith --range 11-16 and --book Wisdom --range 1-4. No warn lines.
+
+RENDERINGS
+allein = alone: Judith 11:5, 12:11, 13:2.
+Gnade = grace: Judith 12:18, 16:19; Wisdom 3:9, 4:15.
+HERR = the LORD. Herr of Holofernes = lord.
+Kirche only in Wisdom 3:12 note = churches.
+Ausserweleten / Auserweleten = elect. heiliger Geist = Holy Spirit.
+Holoferni / Holofernis, Bethulien, Manasse, Manasses kept as printed.
+Latin note in Wisdom 2:7 put into English. Ende des Buchs Judith translated.
+
+FOR REVIEW
+Wisdom 1:16 "jn" kept as "him"; the note names Death.
+Wisdom 3:12 note kept as a prophetic reading of women, children, bed, churches, and altar.

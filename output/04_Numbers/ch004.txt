@@ -1,0 +1,64 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 4
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 And the LORD spoke with Mose and Aaron and said:
+4:2 Take the sum of the children of Kahath from among the children of Leui, according to their family and fathers' houses,
+4:3 from thirty years on and over, up to the fiftieth year, all who are fit for the army, that they do the works in the hut of the foundation.
+4:4 But this shall be the office of the children of Kahath in the hut of the foundation, which is the most holy.
+4:5 When the army breaks up, then Aaron and his sons shall go in and take down the curtain, and wrap the ark of the Witness in it,
+NOTE: Aaron and his sons, etc.
+4:6 and put on it the covering of badger-skins, and spread on top of it an entirely yellow covering, and lay its poles to it.
+NOTE: From this it appears that the innermost tapestries are not motley, but each one has had its own color alone; whichever is yellow has been entirely yellow, and whichever white, entirely white, etc.
+4:7 And over the show-table also spread a yellow covering, and lay on it the dishes, spoons, bowls, and jugs for pouring out and in; and the daily bread shall lie with them.
+4:8 And they shall spread over it a rose-red covering, and cover that same with a covering of badger-skins, and lay its poles to it.
+4:9 And they shall take a yellow covering and wrap in it the lampstand of the light, and its lamps with its snuffers and little bowls, and all oil vessels that belong to the office,
+4:10 and they shall put around all of it a covering of badger-skins, and shall lay them on poles.
+4:11 So they shall also spread over the golden altar a yellow covering, and cover that same with the covering of badger-skins, and put its poles to it.
+4:12 All the vessels with which they work in the sanctuary they shall take, and put a yellow covering over them, and cover them with a covering of badger-skins, and lay them on poles.
+4:13 They shall also sweep the ashes from the altar, and spread a scarlet covering over it,
+4:14 and lay all its vessels to it with which they work on it, coal-pans, forks, shovels, basins, with all the vessels of the altar; and they shall spread over it a covering of badger-skins, and put its poles to it.
+4:15 Now when Aaron and his sons have carried out such and covered the sanctuary and all its vessels, when the army breaks up, after that the children of Kahath shall go in to carry it; and they shall not touch the sanctuary, so that they do not die. These are the burdens of the children of Kahath at the hut of the foundation.
+NOTE: Kahathites.
+4:16 And Eleaser, son of Aaron the priest, shall have the office of arranging the oil for the light, and the spices for the incense, and the daily food offering, and the anointing oil, that he see to the whole dwelling and all that is in it, in the sanctuary and its vessels.
+4:17 And the LORD spoke with Mose and with Aaron and said:
+4:18 You shall not let the tribe of the family of the Kohathites destroy itself among the Levites,
+4:19 but this you shall do with them, that they live and do not die if they would touch the most holy: Aaron and his sons shall go in and set each one to his office and burden.
+4:20 But they shall not go in to look at the sanctuary uncovered, so that they do not die.
+4:21 And the LORD spoke with Mose and said:
+4:22 Take the sum of the children of Gerson also, according to their fathers' house and families,
+4:23 from thirty years on and over, up to the fiftieth year, and appoint all of them who are fit for the army, that they have an office in the hut of the foundation.
+4:24 But this shall be the office of the family of the Gershonites, that they work and carry.
+4:25 They shall carry the tapestries of the dwelling and of the hut of the foundation, and its covering, and the covering of badger-skins that is on top over it, and the cloth in the door of the hut of the foundation,
+4:26 and the hangings of the forecourt, and the cloth in the door of the gate at the forecourt, which goes round about the dwelling and altar, and their ropes and all the vessels of their office, and all that belongs to their office.
+4:27 According to the word of Aaron and his sons all the office of the children of Gerson shall go, all that they shall carry and work; and you shall see to it that they tend all their burden.
+4:28 That shall be the office of the family of the children of the Gershonites in the hut of the foundation; and their watch shall be under the hand of Jthamar, the son of Aaron the priest.
+4:29 The children of Merari, according to their family and father's house, you shall also appoint,
+4:30 from thirty years on and over, up to the fiftieth year, all who are fit for the army, that they have an office in the hut of the foundation.
+4:31 But this burden they shall tend according to all their office in the hut of the foundation, that they carry the boards of the dwelling, and bars and pillars and feet,
+4:32 in addition the pillars of the forecourt round about, and feet and nails and ropes with all their vessels, according to all their office. To each one you shall appoint his part of the burden of the vessels to tend.
+4:33 That be the office of the families of the children of Merari, all that they shall work in the hut of the foundation, under the hand of Jthamar, son of Aaron the priest.
+4:34 And Mose and Aaron, together with the captains of the congregation, counted the children of the Kohathites according to their families and fathers' houses,
+NOTE: Sum of the Kahathites.
+4:35 from thirty years and over up to the fiftieth, all who were fit for the army, that they had office in the hut of the foundation,
+4:36 and the sum was two thousand seven hundred and fifty.
+4:37 That is the sum of the families of the Kohathites, who all had work in the hut of the foundation, whom Mose and Aaron counted according to the word of the LORD through Mose.
+4:38 The children of Gerson were also counted in their families and fathers' houses,
+NOTE: Of the Gersonites.
+4:39 from thirty years and over up to the fiftieth, all who were fit for the army, that they had office in the hut of the foundation,
+4:40 and the sum was two thousand six hundred and thirty.
+4:41 That is the sum of the families of the children of Gerson, who all had work in the hut of the foundation, whom Mose and Aaron counted according to the word of the LORD.
+4:42 The children of Merari were also counted according to their families and fathers' houses,
+NOTE: Of the Merarites.
+4:43 from thirty years and over up to the fiftieth, all who were fit for the army, that they had office in the hut of the foundation,
+4:44 and the sum was three thousand and two hundred.
+4:45 That is the sum of the families of the children of Merari, whom Mose and Aaron counted according to the word of the LORD through Mose.
+4:46 The sum of all the Levites whom Mose and Aaron, together with the captains of Jsrael, counted according to their families and fathers' houses,
+NOTE: Sum of all the Leuites.
+4:47 from thirty years and over up to the fiftieth, of all who went in to work, each one his office, to carry the burden in the hut of the foundation,
+4:48 was eight thousand, five hundred and eighty,
+4:49 who were counted according to the word of the LORD through Mose, each one to his office and burden, as the LORD had commanded Mose.

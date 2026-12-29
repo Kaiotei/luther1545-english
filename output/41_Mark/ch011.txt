@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 11
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And when they came near Jerusalem, to Bethphage and Bethanien at the oil-mountain, he sent two of his disciples,
+11:2 and said to them, Go into the village that lies before you. And as soon as you come in, you will find a foal bound, on which no human has ever sat. Loose it, and lead it here.
+11:3 And if anyone says to you, Why do you do that? then say, The Lord needs it. Then he will soon send it here.
+11:4 They went, and found the foal bound at the door, outside at the parting of the ways, and loosed it.
+11:5 And some who stood there said to them, What are you doing, that you loose the foal?
+11:6 But they told them as Jhesus had commanded them, and they allowed it.
+XREF: Matt. 21; Luc. 19.
+11:7 And they led the foal to Jhesu, and laid their clothes on it, and he sat himself on it.
+11:8 But many spread their clothes on the way. Some cut May-branches from the trees, and strewed them on the way.
+11:9 And those who went before, and those who followed after, cried and said, Hosianna. Praised be he who comes in the name of the LORD.
+11:10 Praised be the kingdom of our father Dauid, which comes in the name of the LORD. Hosianna in the height.
+11:11 And the Lord went in to Jerusalem, and into the temple, and he looked at everything. And in the evening he went out to Bethanien with the twelve.
+XREF: Joh. 12.
+11:12 And the next day, when they went from Bethanien, he hungered.
+11:13 And he saw a fig-tree from a distance, which had leaves. Then he stepped to it, whether he might find something on it. And when he came to it, he found nothing except only leaves. For it was not yet time that figs should be.
+11:14 And Jhesus answered and said to it, Now let no one ever eat fruit from you. And his disciples heard that.
+XREF: Mat. 21.
+11:15 And they came to Jerusalem, and Jhesus went into the temple, began, and drove out the sellers and buyers in the temple, and overturned the tables of the changers, and the seats of the dove-sellers,
+11:16 and did not allow anyone to carry anything through the temple.
+11:17 And he taught, and said to them, Does it not stand written, My house shall be called a house of prayer for all peoples? But you have made a murderers' pit out of it.
+11:18 And it came before the Scripture-learned and high priests. And they strove how they might do away with him. But they feared him, for all the people wondered at his teaching.
+11:19 And in the evening he went out before the city.
+XREF: Matt. 21; Luc. 19; Jesa. 56.
+11:20 And in the morning they went past, and saw the fig-tree, that it was withered down to the root.
+11:21 And Petrus remembered it, and said to him, Rabbi, see, the fig-tree that you cursed is withered.
+11:22 Jhesus answered and said to them, Have faith in God.
+11:23 Truly I say to you, whoever says to this mountain, Lift yourself, and throw yourself into the sea, and does not doubt in his heart, but believes that what he says will happen, it will happen to him, what he says.
+11:24 Therefore I say to you, everything that you ask in your prayer, only believe that you will receive it, and it will become yours.
+11:25 And when you stand and pray, forgive, if you have something against someone,
+11:26 so that your Father in heaven also forgive you your failings.
+XREF: Matt. 21; Matt. 6.
+11:27 And they came again to Jerusalem. And when he went into the temple, the high priests and Scripture-learned and the elders came to him,
+11:28 and said to him, Out of what power do you do this? And who has given you the power to do such a thing?
+11:29 But Jhesus answered and said to them, I will also ask you one word. Answer me, then I will tell you out of what power I do this.
+11:30 The baptism of Johannes, was it from heaven, or from humans? Answer me.
+11:31 And they thought among themselves, and said,
+11:32 If we say it was from heaven, then he will say, Why then did you not believe him? But if we say it was from humans, then we fear the people. For they all held that Johannes was a right prophet.
+11:33 And they answered and said to Jhesu, We do not know it. And Jhesus answered and said to them, Then I also will not tell you out of what power I do this.
+XREF: Matt. 21; Luc. 20.

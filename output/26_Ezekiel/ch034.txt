@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 34
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+34:1 And the word of the LORD came to me, and said,
+34:2 You son of man, prophesy against the shepherds of Jsrael; prophesy, and say to them, Thus says the Lord LORD, Woe to the shepherds of Jsrael who feed themselves! Should not the shepherds feed the flock?
+34:3 But you eat the fat, and clothe yourselves with the wool, and slaughter the fatlings; but the sheep you will not feed.
+34:4 The weak you do not tend, and the sick you do not heal; the wounded you do not bind up; the strayed you do not fetch back, and the lost you do not seek; but you rule over them sternly and harshly.
+34:5 And my sheep are scattered, as those who have no shepherd, and have become food for all wild beasts, and entirely scattered,
+34:6 and go astray to and fro on the mountains and on the high hills, and are scattered over the whole land; and there is no one who asks after them or heeds them.
+34:7 Therefore, you shepherds, hear the word of the LORD.
+34:8 As truly as I live, says the Lord LORD, because you let my sheep become a prey, and my flock food for all wild beasts, since they have no shepherd, and my shepherds do not ask after my flock, but are such shepherds as feed themselves, but my sheep they will not feed;
+34:9 therefore, you shepherds, hear the word of the LORD.
+34:10 Thus says the Lord LORD, Behold, I will come at the shepherds, and will require my flock from their hands, and will make an end with them, so that they shall no longer be shepherds, and shall no longer feed themselves. I will rescue my sheep out of their mouth, so that they shall henceforth no longer devour them.
+34:11 For thus says the Lord LORD, Behold, I will take care of my flock myself, and seek them,
+34:12 as a shepherd seeks his sheep when they have strayed from his flock. So I will seek my sheep, and will rescue them from all places where they were scattered at the time when it was cloudy and dark.
+34:13 I will lead them out of all peoples, and gather them out of all lands, and will lead them into their land, and will feed them on the mountains of Jsrael, and in all meadows, and on all pastures of the land.
+34:14 I will lead them to the best pasture, and their folds will stand on the high mountains in Jsrael; there they will lie in gentle folds, and have fat pasture on the mountains of Jsrael.
+34:15 I will feed my sheep myself, and I will make them lie down, says the Lord LORD.
+34:16 I will seek again the lost, and bring back the strayed, and bind up the wounded, and tend the weak; and what is fat and strong I will guard, and will tend them as is right.
+34:17 But to you, my flock, the Lord LORD says thus, Behold, I will judge between sheep and sheep, and between rams and goats.
+34:18 Is it not enough that you have such good pasture, and so abundant, that you tread it with your feet; and such beautiful springs to drink, so abundant, that you tread into them and make them muddy?
+34:19 So that my sheep must eat what you have trampled with your feet, and drink what you have made muddy with your feet.
+34:20 Therefore thus says the Lord LORD to them, Behold, I will judge between the fat and lean sheep,
+34:21 because you kick with your feet, and thrust the weak away from you with your horns, until you scatter them all away from you.
+34:22 And I will help my flock, so that they shall no longer become a prey, and will judge between sheep and sheep.
+34:23 And I will raise up for them one single shepherd who shall feed them, namely my servant Dauid; he will feed them, and shall be their shepherd.
+34:24 And I the LORD will be their God, but my servant Dauid shall be the prince among them. This I the LORD say.
+34:25 And I will make a covenant of peace with them, and root out all evil beasts from the land, so that they shall dwell securely in the wilderness, and sleep in the forests.
+34:26 I will bless them and all my hills round about, and let it rain on them at the right time; those shall be gracious rains.
+34:27 So that the trees on the field will bring their fruits, and the land will give its produce, and they shall dwell securely on the land. And they shall learn that I am the LORD, when I have broken their yoke and rescued them from the hand of those whom they had to serve.
+34:28 And they shall no longer become a prey to the heathen, and no beast on earth shall devour them any more; but they shall dwell securely without any fear.
+34:29 And I will raise up for them a renowned planting, so that they shall no longer suffer hunger in the land, and shall no longer bear their reproach among the heathen.
+34:30 And they shall learn that I the LORD their God am with them, and that they of the house of Jsrael are my people, says the Lord LORD.
+34:31 Yes, you humans shall be the flock of my pasture, and I will be your God, says the Lord LORD.

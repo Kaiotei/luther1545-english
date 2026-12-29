@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 48
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+48:1 A Psalm-song of the children of Korah.
+48:2 Great is the LORD and highly renowned, in the city of our God, on his holy mountain.
+48:3 Mount Zion is like a beautiful little branch, in which the whole land takes comfort; on the side toward midnight lies the city of the great King.
+48:4 God is known in her palaces, that he is the protection.
+48:5 For see, kings are gathered, and have passed by together.
+NOTE: That is, kings have had to be terrified before this city, and often draw off with shame.
+48:6 They marveled when they saw such things; they were appalled and were overthrown.
+48:7 Trembling came upon them there, anguish like a woman in labor.
+48:8 You break ships in the sea through the east wind.
+48:9 As we have heard, so we see it in the city of the LORD Zebaoth, in the city of our God; God upholds the same forever. Sela.
+48:10 God, we wait for your goodness in your Temple.
+48:11 God, as your name is, so also is your fame, to the end of the world; your right hand is full of righteousness.
+48:12 Let Mount Zion rejoice, and let the daughters of Juda be joyful, for the sake of your judgments.
+48:13 Go around Zion and encircle her; count her towers.
+48:14 Give diligence to her walls, and raise up her palaces, so that one may proclaim it among those who come after,
+NOTE: That is, may preach God's Word.
+48:15 that this God is our God forever and ever. He leads us like youth.
+NOTE: That is, graciously and gently through the word of grace, as father and mother bring up a child, not as hangmen and jailers drive and slay through Law and force.

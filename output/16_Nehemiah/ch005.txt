@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 5
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 And a great outcry arose from the people and their wives against their brothers the Jews.
+5:2 And there were some who said: Our sons and daughters are many; let us take grain and eat, that we may live.
+NOTE: Namely, for them: in exchange for them.
+5:3 But some said: Let us pledge our fields, vineyards, and houses, and take grain in the famine.
+5:4 But some said: Let us borrow money at interest for the king, on our fields and vineyards.
+5:5 For our brothers' body is like our body, and their children like our children; otherwise we would subject our sons and daughters to service. And some of our daughters are already subjected, and there is no means in our hands; also our fields and vineyards would become the others'.
+5:6 But when I heard their crying and such words, I became very angry.
+5:7 And my heart took counsel with me, so that I rebuked the councillors and the chiefs and said to them: Will you practice usury one upon another? And I brought a great congregation against them,
+5:8 and said to them: We have bought back our brothers the Jews, who were sold to the heathen, according to our means; and will you also sell your brothers, whom we have bought to ourselves? Then they were silent and found nothing to answer.
+5:9 And I said: It is not good, what you are doing. Should you not walk in the fear of God, for the sake of the reproach of the heathen, our enemies?
+5:10 I and my brothers and my servants have also lent them money and grain; but the usury we have let go.
+5:11 So give back to them this very day their fields, vineyards, olive gardens, and houses, and the hundredth of the money, of the grain, of the new wine, and of the oil, which you have taken as usury from them.
+5:12 Then they said: We will give it back and will demand nothing from them, and will do as you have said. And I called the priests and took an oath from them that they should do so.
+5:13 I also shook out my lap and said: So may God shake out everyone from his house and from his labor who does not uphold this word, that he be shaken out and empty. And the whole congregation said: Amen, and praised the LORD. And the people did so.
+5:14 Also from the time that I was commanded to be governor in the land of Juda, namely from the twentieth year to the thirty-second year of King Arthahsastha, that is twelve years, I and my brothers did not feed ourselves from the governor's provision.
+5:15 For the former governors who had been before me had burdened the people, and had taken from them bread and wine, besides forty shekels of silver; also their servants had ridden with force over the people. But I did not do so, for the sake of the fear of God.
+5:16 I also worked at the work of the wall, and bought no field; and all my servants had to come together there to the work.
+5:17 Besides, there were of the Jews and chiefs a hundred and fifty at my table, who had come to me from the heathen who are around us.
+5:18 And there was prepared for me each day one ox and six choice sheep and birds, and within ten days all kinds of wine in abundance. Yet I did not demand the governor's provision; for the service was heavy on the people.
+5:19 Remember me, my God, for the best, all that I have done for this people.

@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 120
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+120:1 Ein Lied im höhern Chor. Jch ruffe zu dem HERRN in meiner Not / Vnd er erhöret mich.
+120:2 HERR errette meine Seele von den Lügenmeulern / Vnd von den falschen Zungen.
+120:3 WAs kan dir die falsche Zunge thun? Vnd was kan sie ausrichten.
+120:4 Sie ist wie scharffe Pfeile eines Starcken / Wie fewr in Wacholdern.
+NOTE: loddert vnd brennet seer / Denn es ist fett vnd brennet gerne. Also gehet die Ketzerische lere auch mit grosser gewalt an / vnd brennet seer gerne.
+120:5 Weh mir / das ich ein Frembdling bin vnter Mesech / Jch mus wonen vnter den hütten Kedar.
+120:6 Es wird meiner Seelen lang zu wonen / Bey denen die den frieden hassen.
+120:7 Jch halte Friede / Aber wenn ich rede / so fahen sie krieg an.

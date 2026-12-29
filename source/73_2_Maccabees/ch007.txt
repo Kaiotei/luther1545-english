@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — 2 Maccabees (2 Makkabäer) 7
+# German short name: 2Makk
+# Folder: 73_2_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 ES wurden auch sieben Brüder sampt jrer Mutter gefangen / vnd mit Geisseln vnd Riemen gesteupt / vnd gedrungen vom Könige / Das sie solten schweinen Fleisch essen / das jnen im Gesetz verboten war
+7:2 da sagt der eltest vnter jnen also / was wiltu viel fragen / vnd von vns wissen / Wir wollen ehe sterben / denn etwas wider vnser veterlich Gesetz handeln.
+7:3 Da ergrimmet der König vnd gebot / Man solt eilends Pfannen vnd Kessel vber das fewr setzen.
+7:4 Da man das gethan hatte / gebot er / Man solt dem Eltesten die Zunge ausschneiten / vnd Hende vnd Füsse abhawen / Das die andern Brüder vnd die Mutter solten zusehen.
+7:5 Als er nu so zustümpelt war / lies er jn zum Fewr füren / vnd in der Pfannen braten. Vnd da die lohe allenthalben in die Pfannen schlug / ermaneten sie sich vnternander / sampt der Mutter / Das sie vnuerzagt stürben / vnd sprachen /
+7:6 Gott der HERR wird das Recht ansehen vnd vns gnedig sein / wie Moses zeuget in seinem Gesang / Vnd er ist seinen Knechten gnedig.
+7:7 Als der erste so verschieden war / füret man den Andern auch hin / das sie jren mutwillen mit jm trieben / Vnd zogen jm haut vnd har ab / Vnd frageten jn / Ob er Sewfleisch essen wolt / oder den gantzen Leib mit allen Gliedern martern lassen?
+7:8 Er aber antwortet auff seine sprach / vnd sagte / Jch wils nicht thun.
+7:9 Da namen sie jn vnd marterten jn / wie den ersten. Als er nu jtzt in den letzten Zügen lag / sprach er / Du verfluchter Mensch / du nimpst mir wol das zeitliche Leben / Aber der HERR aller Welt / wird vns / die wir vmb seines Gesetz willen sterben / aufferwecken zu einem ewigen Leben.
+7:10 Darnach namen sie den dritten / vnd trieben auch jren mutwillen mit jm. Vnd da sie es von jm fodderten / recket er die Zunge frey heraus / vnd strecket die Hende dar / vnd sprach getrost /
+7:11 Diese Gliedmassen hat mir Gott von Himel geben / Darumb wil ich sie gerne faren lassen / vmb seines Gesetzes willen / Denn ich hoffe / er werde mirs wol widergeben.
+7:12 Der König aber vnd seine Diener verwunderten sich das der Jüngling so freidig war / vnd die Mutter so gar nichts achtet.
+7:13 Da dieser auch tod war / peinigeten sie den Vierden auch / vnd geisselten jn.
+7:14 Da er aber jtzt sterben wolt / sprach er / Das ist ein grosser Trost / das wir hoffen / wenn vns die Menschen erwürgen / das vns Gott wird wider aufferwecken / Du aber wirst nicht aufferwecket werden zum Leben.
+7:15 Darnach namen sie den fünfften / vnd geisselten jn auch. Der sahe Antiochum an / vnd sprach zu jm /
+7:16 Du bist ein Mensch vnd must sterben / Weil du aber gewaltig auff Erden bist / so thustu was du wilt. Das soltu aber nicht in sinn nemen / das vns Gott gar verlassen habe /
+7:17 Verzeuch eine kleine weile / So soltu erfaren / wie mechtig Gott ist / der dich vnd dein Geschlecht plagen wird.
+7:18 Nach diesem füreten sie den sechsten auch erzu / Derselbige saget auch da er jtzt sterben solt / Du wirst mich nicht so betriegen / Denn wir haben dis leiden wol verdienet / Darumb das wir vns an vnserm Gott versündiget haben / vnd er handlet schrecklich mit vns /
+7:19 Aber es wird dir nicht so hingehen / das du also wider Gott tobest.
+7:20 ES war aber ein grosses Wunder an der Mutter / vnd ist ein Exempel / das wol werd ist / das mans von jr schreibe / Denn sie sahe jre Söne alle sieben auff einen tag nach einander martern / vnd leide es mit grosser gedult / vmb der Hoffnung willen / die sie zu Gott hatte.
+7:21 Da durch ward sie so mutig / das sie einen Son nach dem andern auff jre sprach tröstet / vnd fasset ein menlich Hertz / vnd sprach zu jnen /
+7:22 Jch bin ja ewre Mutter / vnd habe euch geborn / Aber den odem vnd das Leben habe ich euch nicht gegeben / noch ewre Gliedmas also gemacht.
+7:23 Darumb so wird der / der die Welt vnd alle Menschen geschaffen hat / euch den Odem vnd das Leben gnediglich widergeben / wie jrs jtzt vmb seines Gesetz willen waget vnd faren lasset.
+7:24 Da antiochus dis höret / meinet er / sie verachtet vnd schmehet jn auff jre sprach / Vnd nam den jüngsten Son fur sich / der noch vbrig war / vnd vermanet jn mit guten worten / vnd geredet jm mit einem Eide / wenn er von seinem veterlichen Gesetze abtretten wolt / So solt er einen gnedigen Herrn an jm haben / vnd wolt jn Reich vnd einen Herrn aus jm machen.
+7:25 DA er sich aber nicht bereden wolt lassen / lies der König die Mutter fur sich komen / vnd vermanet sie / Sie wolte doch den Son da hin bereden / das er bey dem Leben erhalten würde.
+7:26 Da er sie mit viel worten gebeten hatte / sagt sie jm zu sie wolt es thun /
+7:27 Aber sie spottet nur des Tyrannen / Denn sie gieng zum Sone / vnd redet heimlich auff jre Sprache mit jm / vnd sprach.
+7:28 Du mein liebes Kind / das ich neun Monden vnter meinem Hertzen getragen / vnd bey drey jaren geseuget / vnd mit grosser mühe aufferzogen habe / Erbarme dich doch vber mich. Sihe an Himel vnd Erden / vnd alles was darin ist / Dis hat Gott alles aus nichts gemacht / vnd wir Menschen sind auch so gemacht.
+7:29 Darumb fürchte dich nicht fur dem Hencker / Sondern stirb gerne / wie deine Brüder / das dich der gnedige Gott / sampt deinen Brüdern / wider lebendig mache / vnd mir widergebe.
+7:30 DA die Mutter noch mit dem Son also redet / sprach der Jüngling / Worauff harret jr? Gedenckt nur nicht / das ich dem Tyrannen hierin gehorsam sein wil / Sondern ich wil das Gesetze halten / das vnsern Vetern durch Mosen gegeben ist.
+7:31 Du aber / der du den Jüden alles leid anlegest / solt vnserm HERRN Gott nicht entlauffen.
+7:32 Wir leiden vmb vnser Sünde willen / das ist war /
+7:33 Vnd ob wol der lebendige Gott / eine weil vber vns zornig ist / vnd vns straffet vnd züchtiget / So wird er doch seinen Knechten widerumb gnedig werden.
+7:34 Aber du gottloser verfluchter Mensch / vberhebe dich deiner Gewalt nicht zu seer / vnd trotze nicht auff die eitel hoffnung / das du die kinder Gottes verfolgest /
+7:35 Denn du bist dem Gericht des allmechtigen Gottes / der alle ding sihet / noch nicht entlauffen.
+7:36 MEine Brüder / die eine kleine zeit sich haben martern lassen / die warten jtzt des ewigen Lebens / nach der verheissung Gottes. Du aber solt nach dem vrteil Gottes gestrafft werden / wie du mit deinem hohmut verdienet hast.
+7:37 Jch wil mein Leib vnd Leben / vmb meiner veter Gesetz willen / dahin geben / wie meine Brüder / vnd zu Gott schreien / das er balde seinem Volck gnedig werde. Du aber wirst noch selbs bekennen müssen / durch grosse marter vnd qual / Das er allein der rechte Gott sey.
+7:38 Aber Gottes zorn wird an mir vnd meinen Brüdern wenden / welcher billich vber vnser gantzes Volck gangen ist.
+7:39 DA dis der König höret / ward er tol vnd töricht / vnd lies jn noch herter martern / denn die andern / Denn es verdros jn / das sie sein noch dazu spotteten.
+7:40 Also ist dieser auch fein dahin gestorben / vnd hat allen seinen Trost auff Gott gestellet.
+7:41 Zum letzten ward die Mutter auch hin gerichtet.
+7:42 Dis sey gnug von dem heidnischen Opffer / vnd der grausamen Marter.

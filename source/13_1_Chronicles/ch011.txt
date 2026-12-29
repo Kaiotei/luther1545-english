@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 11
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VND gantz Jsrael samlet sich zu Dauid gen Hebron / vnd sprach / Sihe / Wir sind dein bein vnd dein fleisch /
+NOTE: Dauid zum König gesalbet vber Jsrael.
+11:2 Auch vor hin / da Saul könig war / fürestu Jsrael aus vnd ein. So hat der HERR dein Gott dir geredt / Du solt mein volck Jsrael weiden / vnd du solt Fürst sein vber mein volck Jsrael.
+11:3 Auch kamen alle eltesten Jsrael zum Könige gen Hebron / Vnd Dauid macht einen Bund mit jnen zu Hebron fur dem HERRN / Vnd sie salbeten Dauid zum Könige vber Jsrael / Nach dem wort des HERRN durch Samuel.
+XREF: 2. Reg. 5.; 1. Reg. 16.
+11:4 VND Dauid zoch hin vnd das gantze Jsrael gen Jerusalem (das ist Jebus) Denn die Jebusiter woneten im Lande.
+11:5 Vnd die Bürger zu Jebus sprachen zu Dauid / Du solt nicht er ein komen. Dauid aber gewan die burg Zion / das ist Dauids stad.
+11:6 Vnd Dauid sprach / Wer die Jebusiter am ersten schleget / der sol ein Heubt vnd Oberster sein. Da ersteig sie am ersten Joab der son Zeruja / vnd ward Heubtman.
+11:7 Dauid aber wonet auff der Burg / Da her heisst man sie Dauids stad.
+NOTE: Dauids Stad.
+11:8 Vnd er bawet die Stad vmb her von Millo an bis gar vmb her / Joab aber lies leben die vbrigen in der Stad.
+11:9 Vnd Dauid fur fort vnd nam zu / vnd der HERR Zebaoth war mit jm.
+XREF: 2. Reg. 5.
+11:10 DJS sind die Obersten vnter den Helden Dauid / die sich redlich mit jm hielten in seinem Königreiche bey gantzem Jsrael / das man jn zum Könige machet / nach dem wort des HERRN vber Jsrael.
+NOTE: Die Helden Dauids.
+11:11 Vnd dis ist die zal der Helden Dauid / Jasabeam der son Hachmoni / der fürnemest vnter dreissigen / Er hub seinen spies auff / vnd schlug Dreyhundert auff ein mal.
+NOTE: Jasabeam.
+NOTE: 2. Reg. 23.stehen acht hundert / wer einen Hauf fen von achthundert angreifft vnd schlegt dreyhundert tod / vnd die funff hundert in die flucht / der hat sie alle acht hundert geschlagen. Also da hie (vnter dreissigen) stehet hat droben. 2. Reg. 23.der Text vnter dreien. Denn welcher vnter den besten dreien der furnemest ist / der ist auch vnter den dreissigen allen der furnemest.
+XREF: 2. Reg. 23.
+11:12 NAch jm war Eleasar der son Dodo der Ahohiter / vnd er war vnter den dreien Helden.
+NOTE: Eleasar.
+11:13 Dieser war mit Dauid da sie hohnsprachen / vnd die Philister sich daselbs versamlet hatten zum streit. Vnd war ein Stück ackers vol Gersten / vnd das volck flohe fur den Philistern /
+11:14 Vnd sie tratten mitten auffs stück / vnd erretten es / vnd schlugen die Philister / Vnd der HERR gab ein gros Heil.
+11:15 VND die drey aus den dreissigen Fürnemesten zohen hin ab zum felsen zu Dauid in die höle Adullam / Aber der Philister lager lag im grunde Rephaim.
+11:16 Dauid aber war in der Burg / Vnd der Philister volck war dazumal zu Bethlehem.
+11:17 Vnd Dauid ward lüstern / vnd sprach / Wer wil mir zu trincken geben des wassers aus dem Brun zu Bethlehem vnter dem Thor?
+11:18 Da rissen die drey in der Philister lager / vnd schepfften des wassers aus dem Brun zu Bethlehem vnter dem Thor / vnd trugens vnd brachtens zu Dauid / Er aber wolts nicht trincken / sondern gos dem HERRN
+NOTE: Das ist / Er opffert es Gott zum Tranckopffer.
+11:19 vnd sprach / Das las Gott fern von mir sein / das ich solchs thu / vnd trincke das blut dieser Menner in jres lebens fahr / Denn sie habens mit jres lebens far herbracht / Darumb wolt ers nicht trincken / Das theten die drey Helden.
+11:20 ABisai der bruder Joab / der war der fürnemest vnter dreien / Vnd er hub seinen spies auff vnd schlug drey hundert. Vnd er war vnter dreien berümbt /
+11:21 vnd er der dritte / herrlicher denn die zweene / vnd war jr Oberster / Aber bis an die drey kam er nicht.
+11:22 BEnaia der son Joiada des sons Jshail von grossen thatten von Kabzeel / Er schlug zween Lewen der Moabiter / vnd gieng hin ab vnd schlug einen Lewen mitten im brun zur schneezeit.
+11:23 Er schlug auch einen Egyptischen man / der war fünff ellen gros / vnd hatte einen Spies in der hand / wie ein Weberbawm / Aber er gieng zu jm hin ab mit eim Stecken / vnd nam jm den Spies aus der hand / vnd erwürget jn mit seim eigen Spies.
+11:24 Das thet Benaia der son Joiada / vnd ward berümbt vnter dreien Helden /
+11:25 vnd war der herrlichst vnter dreissigen / Aber an die drey kam er nicht / Dauid aber macht jn zum heimlichen Rat.
+11:26 DJe streitbaren Helden sind diese / Asahel der bruder Joab. Elhanan der son Dodo von Bethlehem.
+11:27 Samoth der Haroriter. Helez der Peloniter.
+11:28 Jra der son Ekes der Thekoiter. Abieser der Anthothiter.
+11:29 Sibechai der Husathiter. Jlai der Ahohiter.
+11:30 Maherai der Netophatiter. Heled der son Baena der Nethophatiter.
+11:31 Jthai der son Ribai von Gibea der kinder BenJamin. Benaia der Pirgathoniter.
+11:32 Hurai von den bechen Gaas. Abiel der Arbathiter.
+11:33 Asmaueth der Baherumiter. Eliahba der Saalboniter.
+11:34 Die kinder Hasem des Gisoniters. Jonathan der son Sage / des Harariter.
+11:35 Ahiam der son Sachar des Harariter. Eliphal der son Vr.
+11:36 Hepher der Macherathiter. Ahia der Peloniter.
+11:37 Hezro der Carmeliter. Naerai der son Asbai.
+11:38 Joel der bruder Nathan. Mibehar der son Hagri.
+11:39 Zeleg der Ammoniter. Naherai der Berothiter / Waffentreger Joabs / des sons Zeruja.
+11:40 Jra der Jethriter. Gareb der Jethriter.
+11:41 Vria der Hethiter. Sabad der son Ahelai.
+11:42 Adina der son Sisa der Rubeniter / ein Heubtman der Rubeniter / vnd dreissig waren vnter jm.
+11:43 Hanan der son Maecha. Josaphat der Mathoniter.
+11:44 Vsia der Asthrathiter. Sama vnd Jaiel / die söne Hotham des Aroeriters.
+11:45 Jediael der son Simri. Joha sein bruder der Thiziter.
+11:46 Eliel der Maheuiter. Jeribai vnd Josawia die söne Elnaam. Jethma der Moabiter.
+11:47 Eliel / Obed / Jaesiel von Mezobaia.

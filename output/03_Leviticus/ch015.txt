@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 15
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 And the LORD spoke with Mose and Aaron and said,
+15:2 Speak with the children of Jsrael and say to them: When a man has a flow from his flesh, that same one is unclean.
+NOTE: Flow from the flesh, etc.
+15:3 But then he is unclean from this flow when his flesh runs with pus from the flow or is stopped up.
+15:4 Every bed on which he lies, and everything on which he sits, will become unclean.
+15:5 And whoever touches his bed shall wash his garments and bathe himself with water, and be unclean until the evening.
+15:6 And whoever sits where he has sat shall wash his garments and bathe himself with water, and be unclean until the evening.
+15:7 Whoever touches his flesh shall wash his garments and bathe himself with water, and be unclean until the evening.
+15:8 When he throws his spittle on one who is clean, that one shall wash his garments and bathe himself with water, and be unclean until the evening.
+15:9 And the saddle on which he rides will become unclean.
+15:10 And whoever touches anything that he has had under him will be unclean until the evening. And whoever carries such shall wash his garments and bathe himself with water, and be unclean until the evening.
+15:11 And whomever he touches before he washes his hands shall wash his garments and bathe himself with water, and be unclean until the evening.
+15:12 If he touches an earthen vessel, one shall break it; but the wooden vessel one shall rinse with water.
+15:13 And when he becomes clean from his flow, then he shall count seven days after he has become clean, and wash his garments, and bathe his flesh with flowing water; so he is clean.
+15:14 And on the eighth day he shall take two turtledoves or two young doves, and bring them before the LORD before the door of the hut of the foundation, and give them to the priest.
+15:15 And the priest shall make of one a sin offering, of the other a burnt offering, and reconcile him before the LORD because of his flow.
+15:16 When a man's seed escapes in sleep, he shall bathe his whole flesh with water and be unclean until the evening.
+15:17 And every garment and every hide that is stained with such seed he shall wash with water, and it be unclean until the evening.
+15:18 A woman with whom such a one lies, they shall bathe themselves with water and be unclean until the evening.
+15:19 When a woman has the blood-flow of her body, she shall be put aside seven days. Whoever touches her will be unclean until the evening.
+NOTE: Blood-flow.
+15:20 And everything on which she lies as long as she has her time will be unclean, and on what she sits will be unclean.
+15:21 And whoever touches her bed shall wash his garments and bathe himself with water, and be unclean until the evening.
+15:22 And whoever touches anything on which she has sat shall wash his garments and bathe himself with water, and be unclean until the evening.
+15:23 And whoever touches what is on her bed, or where she has sat, lain, or stood, shall be unclean until the evening.
+15:24 And when a man lies with her, and her time comes on her while with him, he will be unclean seven days.
+15:25 But when a woman has her blood-flow a long time, not alone at the usual time but also beyond the usual time, then she will be unclean as long as she flows. As at the time of her separation, so she shall also be unclean here.
+15:26 Every bed on which she lies the whole time of her flow shall be like the bed of her separation. And everything on which she sits will be unclean, like the uncleanness of her separation.
+15:27 Whoever touches any of it will be unclean, and shall wash his garments and bathe himself with water, and be unclean until the evening.
+15:28 But if she becomes clean from her flow, then she shall count seven days; after that she shall be clean.
+15:29 And on the eighth day she shall take two turtledoves or two young doves, and bring them to the priest, before the door of the hut of the foundation.
+15:30 And the priest shall make of one a sin offering, of the other a burnt offering, and reconcile her before the LORD over the flow of her uncleanness.
+15:31 So you shall warn the children of Jsrael of their uncleanness, so that they do not die in their uncleanness when they defile my dwelling that is among you.
+15:32 That is the law concerning him who has a flow, and him whose seed escapes in sleep, so that he becomes unclean from it,
+15:33 and concerning her who has her blood-flow; and whoever has a flow, whether it be man or woman; and when a man lies with an unclean woman.

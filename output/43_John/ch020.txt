@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 20
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 On one of the Sabbaths, Maria Magdalena comes early, while it was still dark, to the grave, and sees that the stone was taken away from the grave.
+20:2 Then she runs, and comes to Simon Petro, and to the other disciple whom Jhesus had dear, and says to them, They have taken the Lord away out of the grave, and we do not know where they have laid him.
+XREF: Mat. 28; Mar. 16; Luc. 24.
+20:3 Then Petrus and the other disciple went out, and came to the grave.
+20:4 But the two ran together, and the other disciple ran ahead, faster than Petrus, and came first to the grave.
+20:5 He peeks in, and sees the linens laid. But he did not go in.
+20:6 Then Simon Petrus came after him, and went into the grave, and sees the linens laid,
+20:7 and the sweat-cloth that was bound about Jhesu's head, not laid by the linens, but wrapped aside in a separate place.
+20:8 Then the other disciple also went in, who came first to the grave, and saw, and believed it.
+NOTE: That he had been taken away, as Magdalena had said to them.
+20:9 For they did not yet know the Scripture, that he must rise from the dead.
+20:10 Then the disciples went together again.
+20:11 But Maria stood before the grave, and wept outside. As she now wept, she peeks into the grave,
+20:12 and sees two angels in white clothes sitting, one at the head, and the other at the feet, where they had laid the corpse of Jhesu.
+20:13 And those same ones said to her, Woman, why do you weep? She says to them, They have taken away my Lord, and I do not know where they have laid him.
+20:14 And when she said that, she turned back, and sees Jhesum standing, and does not know that it is Jhesus.
+20:15 Jhesus says to her, Woman, why do you weep? Whom do you seek? She meant it was the gardener, and says to him, Lord, have you carried him away? Then tell me where you have laid him, and I will fetch him.
+20:16 Jhesus says to her, Maria. Then she turned around, and says to him, Rabuni, which means Master.
+20:17 Jhesus says to her, Do not touch me, for I have not yet gone up to my Father. But go to my brothers, and tell them, I go up to my Father and to your Father, to my God and to your God.
+NOTE: Because she did not yet believe that he was God, he would not let himself be touched, for touching means believing. And S. Johannes especially, before other evangelists, takes note of the spiritual interpretations, although S. Matthew in chapter 28 writes that he let the women touch him.
+20:18 Maria Magdalena comes, and announces to the disciples, I have seen the Lord, and such he has said to me.
+20:19 But in the evening of that same Sabbath, when the disciples were gathered, and the doors were shut, for fear of the Jews, Jhesus came, and stepped into the midst, and says to them, Peace be with you.
+20:20 And when he said that, he showed them the hands, and his side. Then the disciples became glad that they saw the Lord.
+20:21 Then Jhesus said again to them, Peace be with you. Just as the Father has sent me, so I send you.
+20:22 And when he said that, he blew on them, and says to them, Take the Holy Spirit.
+20:23 Whom you release the sins, to them they are released. And whom you retain them, to them they are retained.
+XREF: Luc. 24.
+20:24 But Thomas, one of the twelve, who is called Twin, was not with them when Jhesus came.
+20:25 Then the other disciples said to him, We have seen the Lord. But he said to them, Unless it be that I see in his hands the nail-marks, and lay my finger in the nail-marks, and lay my hand in his side, I will not believe it.
+20:26 And after eight days his disciples were inside again, and Thomas with them. Jhesus comes, when the doors were shut, and steps into the midst, and says, Peace be with you.
+20:27 After that he says to Thoma, Reach your finger here, and see my hands, and reach your hand here, and lay it in my side, and be not unbelieving, but believing.
+20:28 Thomas answered and said to him, My Lord and my God.
+20:29 Jhesus says to him, Because you have seen me, Thoma, you believe. Blessed are those who do not see, and yet believe.
+20:30 Jhesus also did many other signs before his disciples, which are not written in this book.
+20:31 But these are written, that you believe Jhesus is Christ, the Son of God, and that through faith you have the life in his name.

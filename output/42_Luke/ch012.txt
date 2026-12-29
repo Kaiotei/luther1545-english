@@ -1,0 +1,80 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 12
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 The people ran up, and several many thousands came together, so that they trod on one another. Then he began and said to his disciples, first, Guard yourselves from the leaven of the Pharisees, which is the hypocrisy.
+12:2 But there is nothing hidden that will not become manifest, nor secret that one will not know.
+12:3 Therefore what you say in the darkness, that one will hear in the light. What you speak into the ear, in the chambers, that one will preach on the roofs.
+XREF: Mat. 16; Mar. 8; Matt. 10; Mar. 4.
+12:4 But I say to you, my friends, Do not fear those who kill the body, and after that can do nothing more.
+12:5 But I will show you whom you should fear. Fear the One who, after he has killed, also has power to throw into hell. Yes, I say to you, fear that one.
+12:6 Does one not sell five sparrows for two pennies? Yet before God not one of them is forgotten.
+12:7 Also the hairs on your head are all counted. Therefore do not fear. For you are better than many sparrows.
+12:8 But I say to you, Whoever confesses me before the humans, him the son of man will also confess before the angels of God.
+12:9 But whoever denies me before the humans, of him it will be denied before the angels of God.
+12:10 And whoever speaks a word against the son of man, it shall be forgiven him. But whoever blasphemes the Holy Spirit, it shall not be forgiven him.
+XREF: Matt. 10; Mat. 12; Mar. 3.
+12:11 But when they will lead you into their schools, and before the authority and before the mighty, then do not worry how or what you shall answer, or what you shall say.
+12:12 For the Holy Spirit will teach you at that same hour what you shall say.
+XREF: Mat. 10; Mar. 13.
+12:13 But one out of the people said to him, Master, tell my brother that he divide the inheritance with me.
+12:14 But he said to him, Human, who has set me as a judge or inheritance-divider over you?
+12:15 And he said to them, See to it, and guard yourselves from the greed. For no one lives from this, that he has many goods.
+12:16 And he told them a parable, and said, There was a rich human, whose field had borne well.
+12:17 And he thought by himself, and said, What shall I do? I have not where I may gather my fruits.
+12:18 And he said, This I will do. I will tear my barns down, and build greater ones, and will gather into them everything that has grown for me, and my goods.
+12:19 And I will say to my soul, Dear soul, you have a great store for many years. Have rest now, eat, drink, and have good courage.
+12:20 But God said to him, You fool, this night one will demand your soul from you. And whose will it be, what you have prepared?
+12:21 Thus it goes, whoever gathers treasures for himself, and is not rich in God.
+XREF: Eccl. 11.
+12:22 But he said to his disciples, Therefore I say to you, Do not worry for your life, what you shall eat, nor for your body, what you shall put on.
+12:23 The life is more than the food, and the body more than the clothing.
+12:24 Take note of the ravens, which do not sow, they also do not harvest, they also have no cellar nor barns, and God still feeds them. But how much better are you than the birds?
+XREF: Mat. 6.
+12:25 Who is among you, even if he already worries about it, who could add one ell to his length?
+12:26 If then you cannot manage the least, why do you worry for the other?
+12:27 Take note of the lilies on the field, how they grow. They do not work, nor do they spin. But I say to you, that even Salomon, in all his glory, has not been clothed as one of these.
+12:28 If then God so clothes the grass that stands today on the field, and tomorrow is thrown into the oven, how much more will he clothe you, you of little faith?
+12:29 Therefore you also, do not ask after it, what you shall eat, or what you shall drink. And do not fare high.
+12:30 After all such the Gentiles in the world strive. But your Father knows well that you need it.
+12:31 Yet strive after the kingdom of God, and all that will fall to you.
+12:32 Do not fear, you little flock. For it is your Father's good pleasure to give you the kingdom.
+12:33 Sell what you have, and give alms. Make yourselves purses that do not grow old, a treasure that never decreases in heaven, where no thief comes, and which no moths eat.
+NOTE: Selling, leaving, renouncing, hating, not possessing, not gathering treasures, having nothing, and so on. It is all said with this meaning, that one shall not love it nor seek it above God and his word, but as St. Paul says, 1 Cor. 7, Tanquam non habentes.
+12:34 For where your treasure is, there your heart will also be.
+12:35 Let your loins be girded, and your lights burn,
+12:36 and be like the humans who wait for their lord, when he will set out from the wedding, so that when he comes and knocks, they open to him at once.
+12:37 Blessed are the servants whom the lord, when he comes, finds waking. Truly I say to you, he will gird himself up, and will set them at table, and go before them, and serve them.
+12:38 And if he comes in the second watch, and in the third watch, and finds it so, blessed are these servants.
+12:39 But this you shall know. If a house-lord knew at which hour the thief would come, he would watch, and would not let his house be broken into.
+12:40 Therefore you also be ready. For the son of man will come at the hour when you do not think it.
+XREF: Mat. 24.
+12:41 But Petrus said to him, Lord, do you say this parable to us, or also to all?
+12:42 But the Lord said, What a great thing it is about a faithful and clever steward, whom his lord sets over his household, that he give them their due at the right time?
+12:43 Blessed is the servant whom his lord finds doing thus when he comes.
+12:44 Truly I say to you, he will set him over all his goods.
+12:45 But if that same servant will say in his heart, My lord delays to come, and begins to strike servants and maids, also to eat and to drink, and to drink himself full,
+12:46 then that servant's lord will come on the day when he does not expect it, and at the hour that he does not know, and will shatter him, and will give him his wage with the unbelievers.
+XREF: Mat. 24.
+12:47 But the servant who knows his lord's will, and has not prepared himself, also has not done according to his will, he will have to suffer many strokes.
+12:48 But he who does not know it, yet has done what is worth the strokes, will suffer few strokes. For to whom much is given, with him one will seek much. And from whom much is commanded, from him one will demand much.
+12:49 I have come that I light a fire on earth. What would I rather, than that it already burned?
+NOTE: He speaks according to the proverb, I will light a fire, that is, I will set up an unrest through the Gospel, and so on. And he would that it were already done. But I must first set my life on it, and I long for it.
+12:50 But I must first let myself be baptized with a baptism. And how anxious I am, until it is completed.
+12:51 Do you think that I have come here to bring peace on earth? I say no, but discord.
+12:52 For from now on, five in one house will be at odds, three against two, and two against three.
+12:53 It will be the father against the son, and the son against the father, the mother against the daughter, and the daughter against the mother, the mother-in-law against the daughter-in-law, and the daughter-in-law against the mother-in-law.
+XREF: Matt. 10.
+12:54 But he said to the people, When you see a cloud go up from the evening, you soon say, A rain is coming, and it happens so.
+12:55 And when you see the south wind blow, you say, It will become hot, and it happens so.
+12:56 You hypocrites, the shape of the earth and of heaven you can test. But how do you not test this time?
+12:57 But why do you not judge by yourselves what is right?
+NOTE: If you can see how it goes with the creatures, why do you not also see where it fails you?
+XREF: Matt. 16.
+12:58 But if you go with your adversary before the prince, then do diligence on the way, that you become free of him, so that he not at some time draw you before the judge, and the judge hand you over to the stock-master, and the stock-master throw you into the prison.
+12:59 I say to you, you will not come out from there until you pay the very last heller.
+XREF: Mat. 5.

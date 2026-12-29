@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 4
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 And on the third day she laid off her daily clothes, and put on her royal adornment,
+NOTE: This piece may be a gloss of the beginning in the 5th chapter.
+4:2 and was very beautiful, and called on God the Savior, who sees everything. And she took two maids with her, and leaned herself neatly on the one. But the other followed her, and carried the train on her dress for her.
+4:3 And her face was very beautiful, lovely, and gladly formed. But her heart was full of fear and care.
+4:4 And when she came in through all the doors, she stepped toward the king, where he sat on his royal seat, in his royal clothes, which were of gold and precious stones, and was terrible to look at.
+4:5 Now when he lifted the eyes up, and looked at her angrily, the queen grew pale, and sank into a faint, and laid the head on the maid.
+4:6 Then God changed the king's heart to goodness, and he became afraid for her, and sprang from his seat, and embraced her with his arms, until she came to herself again, and spoke to her kindly, What is it with you, Esther? I am your brother. Do not fear. You shall not die; for this prohibition hits all others, but not you.
+4:7 Step up.
+4:8 And he lifted the golden scepter up, and laid it on her shoulders, and kissed her, and said, Say it here.
+4:9 And she answered, When I looked at you, it seemed to me I saw an angel of God. Therefore I was terrified before your great majesty;
+4:10 for you are very terrible, and your form is entirely glorious.
+4:11 And as she so spoke, she sank again into a faint, and fell down.
+4:12 But the king was terrified, together with his servants, and they comforted her.
+4:13 In the fourth year of king Ptolemei and Cleopatra, Dositheus, who gave himself out for a priest of the tribe of Leui, and Ptolemeus his son, brought this letter of the Purim, and said that Lysimachus, a son of Ptolemei, had translated that same at Jerusalem.
+NOTE: This piece one may read after the end of the 8th chapter, before the 9th chapter, the letter of the Purim.

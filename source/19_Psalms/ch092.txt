@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 92
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+92:1 Ein Psalmlied auff den Sabbath tag.
+92:2 DAs ist ein köstlich ding / dem HERRN dancken / Vnd lobsingen deinem Namen du Höhester.
+92:3 Des morgens deine Gnade / Vnd des nachts deine Warheit verkündigen.
+92:4 Auff den zehen Seiten vnd Psalter / Mit spielen auff der Harffen.
+92:5 DEnn HERR du lessest mich frölich singen von deinen Wercken / Vnd ich rhüme die gescheffte deiner Hende.
+92:6 HERR / wie sind deine Werck so gros? Deine gedancken sind so seer tieff.
+NOTE: Wünderlich / da mit er vns so hilffet / das kein mensch begreiffen / noch erdencken künde.
+92:7 Ein Törichter gleubt das nicht / Vnd ein Narr achtet solchs nicht.
+92:8 DJe Gottlosen grünen wie das gras / Vnd die Vbelthetter blühen alle / Bis sie vertilget werden jmer vnd ewiglich.
+92:9 ABer du HERR bist der Höhest / Vnd bleibest ewiglich.
+92:10 Denn sihe / deine Feinde / HERR / sihe / deine Feinde werden vmbkomen / Vnd alle Vbelthetter müssen zustrewet werden.
+92:11 ABer mein Horn wird erhöhet werden / wie eines Einhorns / Vnd werde gesalbet mit frischem Ole.
+NOTE: Das ich werde erfrewet.
+92:12 Vnd meine auge wird sein lust sehen an meinen Feinden / Vnd mein ohre wird seine lust hören an den Boshafftigen / die sich wider mich setzen.
+92:13 DEr Gerechte wird grunen wie ein Palmbawm / Er wird wachssen wie ein Ceder auff Libanon.
+92:14 Die gepflantzt sind in dem Hause des HERRN / Werden in den Vorhöfen vnsers Gottes grünen.
+92:15 Vnd wenn sie gleich alt werden / Werden sie dennoch blühen / fruchtbar vnd frisch sein.
+92:16 Das sie verkündigen das der HERR so from ist / Mein Hort / vnd ist kein vnrecht an jm.
+NOTE: Er sihet keine Person an / vnd hilfft der Gottlosen sache nicht / wie sie doch meinen.

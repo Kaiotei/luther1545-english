@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 2
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 VND Mardocheus betet zum HERRN / vnd erzelet seine Wunderwerck / vnd sprach / HERR Gott / du bist der allmechtige König / Es stehet alles in deiner macht / vnd deinem willen kan niemand widerstehen / wenn du Jsrael helffen wilt.
+NOTE: Dis stück mag man lesen nach dem ende des 4. Cap. vor dem 5. Cap.
+2:2 Du hast Himel vnd Erden gemacht / vnd alles was drinnen ist /
+2:3 Du bist aller HERR / vnd niemand kan dir widerstehen.
+2:4 Du weissest alle ding / vnd hasts gesehen / Das ich aus keinem trotz noch hoffart den stoltzen Haman nicht habe anbeten wöllen / Denn ich were bereit / Jsrael zu gut / auch seine füsse williglich zu küssen / Sondern habs gethan aus furcht / das ich nicht die Ehre / so meinem Gotte gebüret / einem Menschen gebe / vnd niemand anders anbetete / denn meinen Gott.
+2:5 VND nu HERR / Du König vnd Gott Abraham / erbarm dich vber dein Volck / Denn vnsere Feinde wöllen vns vertilgen / vnd dein Erbe / das du von anfang gehabt hast / ausrotten.
+2:6 Verachte dein Heufflin nicht / das du aus Egypten erlöset hast.
+2:7 Erhöre mein Gebet vnd sey gnedig deinem Volck / vnd wende vnser trawren in freude / Auff das wir leben / vnd deinen Namen preisen / Vnd las den mund nicht vertilgen / dere / so dich loben.
+2:8 Vnd das gantz Jsrael rieff aus allen krefften zum HERRN / Denn sie waren in todes nöten.

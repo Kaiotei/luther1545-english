@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 5
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 And it was told to Holoferni, the field-captain of Assyria, that the children of Jsrael were arming themselves, and would defend themselves, and how they had taken in the cliffs on the mountain. Then Holofernes became furious, and summoned all the chiefs and captains of the Moabites and Ammonites, and said to them,
+5:2 Tell me, what people is this that dwells in the mountain? What great cities do they have? What can they do? And what war-people and kings do they have, that they alone, before all others in the morning-land, despise us, and have not come to meet us, that they receive us with peace?
+5:3 Then Achior, the chief of all the children of Ammon, answered and said,
+5:4 My lord, if you will gladly hear it, I will tell you the truth, what people this is that dwells in the mountain, and not lie to you.
+5:5 This people has come here out of Chaldea,
+5:6 and first dwelt in Mesopotamia; for they would not follow the gods of their fathers in Chaldea.
+5:7 Therefore they left the customs of their fathers, who had many gods, so that they might serve the one God of heaven, who also commanded them to go from there and dwell in Haram.
+XREF: Jnf. 10; Gen. 12.
+5:8 When now there was a dear time in all those lands, they traveled down into the land of Egypt. There in four hundred years they became so many that one could not count them.
+5:9 But when the king in Egypt burdened them with carrying earth and making bricks, to build his cities, they cried to their LORD. He struck all Egypt with many kinds of plague.
+5:10 When the Egyptians had then thrust them out from themselves, and the plague left off from them, and they wanted to fetch them back and lead them into the land for service, the God of heaven opened the sea for them, so that the water stood firm on both sides like a wall, and they went with dry feet on the bottom of the sea, and got away.
+5:11 But when the Egyptians hurried after them with their whole army, they were all drowned in the sea, so that there was not even one left who could have told it afterward.
+XREF: Gen. 16; Exo. 14.
+5:12 And when this people came out of the Red Sea, it camped in the wilderness of the mountain Sina, where before no human could dwell or sustain himself.
+5:13 Then the bitter water became sweet, so that they could drink it, and they got bread from heaven for forty years.
+5:14 And wherever they went, without bow, arrow, shield, and sword, there God fought for them and was victorious.
+5:15 And no one could do this people harm, except alone when it turned away from the commandments of the LORD its God.
+5:16 For as often as they worshiped another besides their God, they were struck down, and led away with all shame.
+5:17 But as often as it repented them that they had turned away from the commandments of their God, the God of heaven gave them victory again against their enemies.
+XREF: Exod. 16.
+5:18 Therefore they destroyed the kings of the Canaanites, the Jebusites, the Perizzites, the Hittites, the Hivites, the Amorites, and all the mighty at Hesebon, and took in their land and cities.
+5:19 And it went well with them, so long as they did not sin against their God; for their God hates the wrong.
+5:20 They have also, before these times, often been driven out by many peoples, and led away into foreign lands, because they had turned away from the commandment that God had given them, that they should walk in it.
+5:21 But they have lately come back out of the misery in which they were, after they have turned again to the LORD their God, and have set themselves again in this mountain, and dwell again at Jerusalem, where their sanctuary is.
+5:22 Therefore, my lord, let inquiry be made whether this people has sinned against their God. Then we will go up, and their God will surely give them into your hands, so that you subdue them.
+5:23 But if they have not sinned against their God, then we accomplish nothing against them; for their God will shield them, and we will become a mockery to the whole land.
+5:24 When Achior had said this, all the captains of Holofernis became angry, and thought to kill him, and said among one another,
+5:25 Who is this, who dares to say such, that the children of Jsrael should defend themselves against king NebucadNezar and his war-people? They are sheer naked people, and no warriors.
+5:26 But that Achior may see that he has lied, let us go up. And when we catch their best people, we will have Achior stabbed with them, so that all peoples learn that NebucadNezar is a god of the land, and no other.

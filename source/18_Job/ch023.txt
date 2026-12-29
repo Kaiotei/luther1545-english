@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 23
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 HJob antwortet / vnd sprach /
+NOTE: Hiob.
+23:2 Meine rede bleibt noch betrübt / meine macht ist schwach vber meinem seuffzen.
+23:3 Ah das ich wüste / wie ich jn finden / vnd zu seinem Stuel komen möcht.
+23:4 Vnd das recht fur jm solt furlegen / vnd den mund vol straffe fassen.
+23:5 Vnd erfaren die Rede die er mir antworten / vnd vernemen / was er mir sagen würde.
+23:6 Wil er mit grosser macht mit mir rechten? Er stelle sich nicht so gegen mir.
+23:7 Sondern lege mirs gleich fur / so wil ich mein Recht wol gewinnen.
+23:8 Aber gehe ich nu stracks fur mich / so ist er nicht da / Gehe ich zu rück / so spür ich jn nicht.
+23:9 Jst er zur lincken / so ergreiff ich jn nicht / Verbirget er sich zur rechten / so sehe ich jn nicht.
+23:10 ER aber kennet meinen weg wol / Er versuche mich / so wil ich erfunden werden / wie das gold.
+23:11 Denn ich setze meinen fuss auff seiner ban / vnd halte seinen weg vnd weiche nicht ab.
+23:12 Vnd trette nicht von dem Gebot seiner Lippen / vnd beware die rede seines mundes mehr denn ich schüldig bin.
+23:13 Er ist einig / wer wil jm antworten? vnd er machts wie er wil.
+NOTE: Also Gal. 3. Gott ist einig / Des einigen aber ist kein Mittler.
+23:14 Vnd wenn er mir gleich vergilt / was ich verdienet habe / so ist sein noch mehr da hinden.
+23:15 Darumb erschreck ich fur jm / vnd wenn ichs mercke / so fürcht ich mich fur jm.
+23:16 Gott hat mein hertz blöde gemacht / vnd der Allmechtige hat mich erschreckt.
+23:17 Denn die finsternis machts kein ende mit mir / vnd das tunckel wil fur mir nicht verdeckt werden.

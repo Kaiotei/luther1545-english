@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 9
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 DEnn von solcher Stewre / die den Heiligen geschicht / ist mir nicht not euch zu schreiben.
+9:2 Denn ich weis ewren guten willen / dauon ich rhüme bey den aus Macedonia (vnd sage) Achaia ist vor dem jar bereit gewesen / Vnd ewer Exempel hat viel gereitzet.
+9:3 Jch hab aber diese Brüder darumb gesand / das nicht vnser Rhum von euch zu nichte würde / in dem stücke / Vnd das jr bereitet seid / gleich wie ich von euch gesagt habe.
+9:4 Auff das nicht / so die aus Macedonia mit mir kemen / vnd euch vnbereit fünden / wir (wil nicht sagen jr) zu schanden würden / mit solchem rhümen.
+9:5 JCh habe es aber fur nötig angesehen / die Brüder zu ermanen / das sie zu vor anzögen zu euch / zuuerfertigen diesen zuuor verheissenen Segen / das er bereitet sey / Also / das es sey ein Segen / vnd nicht ein Geitz.
+NOTE: Das ist / kargheit vnd wenig geben.
+9:6 Jch meine aber das / Wer da kerglich seet / der wird auch kerglich erndten / vnd wer da seet im Segen / der wird auch erndten im Segen.
+9:7 Ein jglicher nach seinem wilkör / nicht mit vnwillen oder aus zwang / Denn einen frölichen Geber hat Gott lieb.
+9:8 GOtt aber kan machen / das allerley gnade vnter euch reichlich sey / das jr in allen dingen volle genüge habt / vnd reich seid zu allerley guten wercken /
+9:9 Wie geschrieben stehet / Er hat ausgestrewet vnd gegeben den Armen / Seine Gerechtigkeit bleibet in ewigkeit
+9:10 (Der aber samen reichet dem Seeman / Der wird je auch das Brot reichen zur speise / vnd wird vermehren ewren Samen / vnd wachsen lassen / das gewechse ewer gerechtigkeit)
+9:11 das jr reich seid in allen dingen / mit aller einfeltigkeit / welche wircket durch vns dancksagung Gotte.
+NOTE: Das die wolthat nicht vmb geniesses / lohns oder ehre willen / sondern aus blosser freier liebe vnd lust geschicht.
+XREF: Psal. 112.
+9:12 DEnn die handreichung dieser Stewre erfüllet nicht allein den mangel der Heiligen / Sondern ist auch vberschwenglich darinne / das viele Gotte dancken / fur diesen vnsern trewen Dienst /
+9:13 vnd preisen Gott / vber ewrem vnterthenigen bekentnis des Euangelij Christi / vnd vber ewer einfeltigen Stewre an sie vnd an alle /
+9:14 vnd vber jrem Gebet fur euch / Welche verlanget nach euch / vmb der vberschwenglichen gnade Gottes willen in euch.
+9:15 Gott aber sey danck / fur seine vnaussprechliche Gabe.

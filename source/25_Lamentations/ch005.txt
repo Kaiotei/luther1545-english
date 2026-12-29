@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Lamentations (Klagelieder) 5
+# German short name: Kla
+# Folder: 25_Lamentations
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 GEdenck HERR / wie es vns gehet / Schaw vnd sihe an vnser schmach.
+NOTE: Jeremie Gebet.
+5:2 Vnser Erbe ist den Frembden zu teil worden / vnd vnser Heuser den Auslendern.
+5:3 Wir sind Waisen / vnd haben keinen Vater / vnser Mütter sind wie Widwen.
+5:4 Vnser eigen wasser müssen wir vmb Gelt trincken / vnser Holtz mus man bezalet bringen lassen.
+5:5 Man treibt vns vber hals / vnd wenn wir schon müde sind / lesst man vns doch keine ruge.
+5:6 Wir haben vns müssen Egypten vnd Assur ergeben / auff das wir doch Brot sat zu essen haben.
+5:7 Vnser Veter haben gesündigt / vnd sind nicht mehr furhanden / vnd wir müssen jrer missethat entgelten.
+5:8 Knechte herrschen vber vns / vnd ist niemand / der vns von jrer hand errette.
+5:9 Wir müssen vnser brot mit fahr vnsers lebens holen / fur dem Schwert in der Wüsten.
+5:10 Vnser Haut ist verbrant / wie in eim ofen / fur dem grewlichen Hunger.
+5:11 Sie haben die Weiber zu Zion geschwecht / vnd die Jungfrawen in den stedten Juda.
+5:12 Die Fürsten sind von jnen gehenckt / vnd die person der Alten hat man nicht geehret.
+5:13 Die Jünglinge haben Mülstein müssen tragen / vnd die Knaben vber dem Holtz tragen straucheln.
+5:14 Es sitzen die Alten nicht mehr vnter dem Thor / vnd die Jünglinge treiben kein Seitenspiel mehr.
+5:15 Vnsers hertzen freude hat ein ende / Vnser reigen ist in Wehklagen verkeret.
+5:16 Die Kron vnsers Heubts / ist abgefallen / O weh / das wir so gesündigt haben.
+5:17 Darumb ist auch vnser hertz betrübt / vnd vnser Augen sind finster worden.
+NOTE: Das Gesicht vergehet vns / vnd ist alles schwartz fur den augen / fur grossem jamer vnd leid.
+5:18 Vmb des berges Zion willen / das er so wüst ligt / das die Füchse drüber lauffen.
+5:19 ABer du HERR / der du ewiglich bleibest / vnd dein Thron fur vnd fur /
+5:20 Warumb wiltu vnser so gar vergessen / vnd vns die lenge so gar verlassen?
+5:21 Bringe vns HERR wider zu dir / das wir wider heim komen / Vernewe vnser tage / wie vor alters.
+5:22 Denn du hast vns verworffen / vnd bis allzu seer vber vns erzürnet. - Ende der Klagelieder Jeremia.

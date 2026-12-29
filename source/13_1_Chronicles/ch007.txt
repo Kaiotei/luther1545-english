@@ -1,0 +1,55 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 7
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 DJE kinder Jsaschar waren / Thola / Pua / Jasub vnd Simron / die viere.
+NOTE: Kinder Jsaschar.
+7:2 Die kinder aber Thola waren / Vsi / Rephaia / Jeriel / Jahemai / Jebsam vnd Samuel / Heubter im hause jrer Veter von Thola / vnd gewaltige Leute in jrem Geschlecht an der zal zu Dauids zeiten / zwey vnd zwenzig tausent vnd sechs hundert.
+7:3 Die kinder Vsi waren / Jesraja. Aber die kinder Jesraja waren Michael / Obadja / Joel vnd Jesia / die fünffe vnd waren alle Heubter.
+7:4 Vnd mit jnen vnter jrem Geschlecht im hause jrer Veter waren gerüst Heeruolck zum streit sechs vnd dreissig tausent / Denn sie hatten viel Weiber vnd kinder.
+7:5 Vnd jre Brüder in allen geschlechten Jsaschar gewaltiger Leute / waren sieben vnd achzig tausent / vnd wurden alle gerechnet.
+XREF: Gen. 46.
+7:6 DJE kinder BenJamin waren / Bela / Becher / vnd Jediael / die drey.
+NOTE: Kinder BenJamin.
+7:7 Aber die kinder Bela waren / Ezbon / Vsi / Vsiel / Jerimoth / vnd Jri die fünffe / Heubter im hause der Veter gewaltige Leute. Vnd wurden gerechnet zwey vnd zwenzig tausent vnd vier vnd dreissig.
+7:8 Die kinder Becher waren / Semira / Joas / Elieser / Elioenai / Amri / Jeremoth / Abia / Anathoth / vnd Alameth die waren alle kinder des Becher.
+7:9 Vnd wurden gerechnet in jren Geschlechten nach den Heubtern im haus jrer Veter gewaltige Leute / zwenzig tausent vnd zwey hundert.
+7:10 Die kinder aber Jediael waren / Bilhan. Bilhan kinder aber waren / Jeus / BenJamin / Ehud / Cnaena / Sethan / Tharsis vnd Ahisahar /
+7:11 Die waren alle kinder Jediael / heubter der Veter / gewaltige Leute / siebenzehen tausent / zwey hundert / die ins Heer auszogen zu streiten.
+7:12 Vnd Supim / vnd Hupim waren kinder Jr / Husim aber waren kinder Aher.
+7:13 DJE kinder Naphthali waren / Jahziel / Guni / Jezer vnd Sallum / kinder von Bilha.
+NOTE: Kinder Naphthalim.
+7:14 DJE kinder Manasse sind diese / Esriel / welchen gebar Aramja sein kebsweib / Er zeuget aber Machir den vater Gilead.
+NOTE: Kinder Manasse.
+7:15 Vnd machir gab Hupim vnd Supim weiber / vnd seine Schwester hies Maecha. Sein ander son hies Zelaphehad / vnd Zelaphehad hatte töchter.
+7:16 Vnd Maecha das weib Machir gebar einen Son / den hies sie Peres / vnd sein bruder hies Sares / vnd desselben Söne waren Vlam vnd Rakem.
+7:17 Vlams son aber war Bedam. Das sind die kinder Gilead des sons Machir / des sons Manasse.
+7:18 Vnd seine Schwester Molecheth gebar Jshud / Abieser vnd Mahela.
+7:19 Vnd Semida hatte diese kinder / Ahean / Sichem / Likhi / vnd Aniam.
+7:20 DJE kinder Ephraim waren diese / Suthelah / des son war Bered / des son war Thahath / des son war Eleada / des son war Thahath /
+7:21 des son war Sabad / des son war Suthelah / des son war Eser vnd Elead. Vnd die Menner zu Gath die einheimischen im Lande / erwürgeten sie / darumb / das sie hin ab gezogen waren / jr Vieh zu nemen.
+7:22 Vnd jr vater Ephraim trug lange zeit leide / vnd seine Brüder kamen jn zu trösten.
+7:23 Vnd er beschlieff sein Weib / die ward schwanger / vnd gebar einen Son / den hies er Bria / darumb / das in seinem Haus vbel zugieng.
+7:24 Seine Tochter aber war Seera / die bawet das nidern vnd obern Bethhoron / vnd Vsen Seera.
+7:25 Des son war Rephath vnd Reseph / des son war Thelah / des son war Thalan /
+7:26 des son war Laedan / des son war Ammihud / des son war Elisama /
+7:27 des son war Nun / des son war Josua.
+7:28 VND jr Habe vnd wonung war / Bethel vnd jre töchter / vnd gegen dem auffgang Naeran / vnd gegen abend Geser vnd jre töchter / Sechem vnd jre töchter bis gen Zia vnd jre töchter.
+7:29 Vnd an den kindern Manasse / BethSean vnd jre töchter / Thaenach vnd jre töchter / Megiddo vnd jre töchter. Dor vnd jre töchter. Jn diesen woneten die kinder Joseph des sons Jsrael.
+7:30 DJE kinder Asser waren diese / Jemna / Jeswa / Jeswai / Bria / vnd Serah jre schwester.
+NOTE: Kinder Asser.
+7:31 Die kinder Bria waren / Heber vnd Malchiel / das ist der vater Birsawith.
+7:32 Heber aber zeuget Japhlet / Somer / Hotham vnd Sua jre schwester.
+7:33 Die kinder Japhlet waren Passah / Bimehal vnd Aswath / das waren die kinder Japhlet.
+7:34 Die kinder Somer waren / Ahi / Rahga / Jehuba vnd Aram.
+7:35 Vnd die kinder seins bruders Helem waren / Zophah / Jemna / Seles vnd Amal.
+7:36 Die kinder Zopha waren / Suah / Harnepher / Sual / Beri / Jemra /
+7:37 Bezer / Hod / Sama / Silsa / Jethran / vnd Beera.
+7:38 Die kinder Jether waren / Jephunne / Phispa vnd Ara.
+7:39 Die kinder Vlla waren / Arah / Haniel / vnd Rizja.
+7:40 Diese waren alle kinder Asser / Heubter im hause jrer Veter ausserlesen / gewaltige Leute / vnd Heubter vber Fürsten. Vnd wurden gerechnet ins Heer zum streit an jrer zal / sechs vnd zwenzig tausent Menner.
+XREF: Gen. 46.

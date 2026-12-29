@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 1 Thessalonians (1 Thessalonicher) 2
+# German short name: 1Thes
+# Folder: 52_1_Thessalonians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 DEnn auch jr wisset / lieben Brüder / von vnserm Eingange zu euch / das er nicht vergeblich gewesen ist /
+2:2 Sondern als wir zuuor gelidden hatten / vnd geschmecht gewesen waren zu Philippen / (wie jr wisset) waren wir dennoch freidig in vnserm Gott / bey euch zusagen das Euangelium Gottes / mit grossen kempffen.
+2:3 Denn vnser Ermanung ist nicht gewesen zu jrthum / noch zu vnreinigkeit / noch mit list /
+2:4 Sondern wie wir von Gott bewerd sind / das vns das Euangelium vertrawet ist zu predigen / Also reden wir / Nicht als wolten wir den Menschen gefallen / sondern Gotte / der vnser hertz prüfet.
+XREF: Act. 16.
+2:5 DEnn wir nie mit Schmeichelworten sind vmbgangen (wie jr wisset) noch dem Geitz gestellet / Gott ist des zeuge /
+2:6 Haben auch nicht Ehre gesucht von den Leuten / weder von euch / noch von andern /
+2:7 Hetten euch auch mögen schweer sein / als Christi Apostel. Sondern wir sind mütterlich gewesen / bey euch / Gleich wie eine amme jrer Kinder pfleget /
+2:8 Also hatten wir Hertzenlust an euch / vnd waren willig euch mit zuteilen / nicht allein das Euangelium Gottes / sondern auch vnser Leben / darumb / das wir euch lieb haben gewonnen.
+2:9 JR seid wol eindechtig / lieben Brüder / vnser erbeit vnd vnser mühe / Denn tag vnd nacht erbeiten wir / das wir niemand vnter euch beschwerlich weren / vnd predigeten vnter euch das Euangelium Gottes.
+2:10 Des seid jr Zeuge vnd Gott / wie heilig vnd gerecht vnd vnstrefflich wir bey euch (die jr gleubig waret) gewesen sind.
+2:11 Wie jr denn wisset / das wir / als ein Vater seine Kinder / einen jglichen vnter euch ermanet vnd getröstet /
+2:12 vnd bezeuget haben / Das jr wandeln soltet wirdiglich fur Gott / der euch beruffen hat zu seinem Reich vnd zu seiner Herrligkeit.
+XREF: 2. Thes. 3 Act. 20.
+2:13 DArumb auch wir on vnterlas Gotte dancken / das jr / da jr empfienget von vns das Wort göttlicher predigt / namet jrs auff / nicht als Menschenwort / sondern (wie es denn warhafftig ist) als Gottes wort / welcher auch wircket in euch / die jr gleubet.
+2:14 Denn jr seid Nachfolger worden / lieben Brüder / der gemeine Gottes in Judea / in Christo Jhesu / Das jr eben das selbige erlidden habt von ewern Blutfreunden / das jene von den Jüden /
+2:15 Welche auch den HErrn Jhesum getödtet haben / vnd jre eigen Propheten / vnd haben vns verfolget / vnd gefallen Gotte nicht / vnd sind allen Menschen wider /
+2:16 wehren vns zu sagen den Heiden / damit sie selig würden / Auff das sie jre sünde erfüllen allwege / Denn der Zorn ist schon endlich vber sie komen.
+2:17 WJR aber / lieben Brüder / nach dem wir ewer eine weil beraubet gewesen sind / nach dem angesichte / nicht nach dem hertzen / haben wir deste mehr geeilet / ewer angesicht zu sehen / mit grossem verlangen.
+2:18 Darumb haben wir wollen zu euch komen (Jch Paulus) zwey mal / vnd Satanas hat vns verhindert.
+2:19 Denn wer ist vnser Hoffnung oder Freude / oder Kron des rhums? Seid nicht auch jrs fur vnserm HErrn Jhesu Christo / zu seiner zukunfft?
+2:20 Jr seid ja vnser ehre vnd freude.

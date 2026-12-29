@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Wisdom (Weisheit) 4
+# German short name: Weish
+# Folder: 68_Wisdom
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 It is better to have no children, if one is pious; for that same brings eternal praise. For it is praised both by God and by humans.
+4:2 Where it is, there one takes it for an example. But whoever does not have it, he yet wishes it, and shows off in an eternal wreath, and keeps the victory of the chaste fight.
+4:3 But the fruitful multitude of the godless is no use, and what is planted out of fornication will not root deep, nor set a sure ground.
+4:4 And though they green for a time on the branches, because they stand quite loose, they will be moved by the wind, and rooted out by the strong wind.
+4:5 And the untimely boughs will be broken, and their fruit is no use, unripe to eat, and fit for nothing.
+4:6 For the children who are born out of unlawful lying-together must witness of the wickedness against the parents, when one asks them.
+4:7 But the righteous, even if he dies too early, is yet in rest
+4:8 (for age is honorable, not that one lives long, or has many years.
+4:9 Cleverness among humans is the right gray hair, and an undefiled life is the right age),
+4:10 for he pleases God well, and is dear to him, and is taken away out of the life among the sinners,
+4:11 and is snatched away, so that wickedness not turn his understanding, nor false teaching deceive his soul.
+4:12 For the evil examples seduce, and ruin one's good, and the enticing pleasure turns innocent hearts.
+4:13 He has soon become perfect, and has fulfilled many years;
+4:14 for his soul pleases God, therefore he hurries with him out of the evil life.
+XREF: Jsa. 57.
+4:15 But the people who see it do not regard it, and do not take it to heart, namely, that the saints of God are in grace and mercy, and that he has a regard for his elect.
+4:16 For the dead righteous condemns the living godless, and a young one who soon becomes perfect, the long life of the unrighteous.
+4:17 They do see the end of the wise, but they do not mark what the LORD thinks over him, and why he guards him.
+4:18 They do see it, and regard it nothing; for the LORD laughs at them, and they will afterward fall shamefully, and be a disgrace among the dead forever.
+4:19 And he will hurl them down unexpectedly, and will tear them out of the ground, so that they go entirely to the bottom.
+4:20 And they will be in distress, and their memory will be lost. But they will come faint, with the conscience of their sins, and their own sins will scold them to the face.

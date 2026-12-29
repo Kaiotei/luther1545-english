@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 49
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+49:1 Ein Psalm der kinder Koarah / vor zu singen.
+49:2 HOret zu alle Völcker / Mercket auff alle / die in dieser zeit leben.
+49:3 Beide gemein Man vnd Herrn / Beide Reich vnd Arm mit einander.
+49:4 MEin mund sol von Weisheit reden / Vnd mein hertz von Verstand sagen.
+49:5 Wir wöllen einen guten Spruch hören / Vnd ein fein Geticht auff der Harffen spielen.
+49:6 WARumb solt ich mich fürchten in bösen tagen / Wenn mich die missethat meiner Vntertretter vmbgibt?
+49:7 Die sich verlassen auff jr Gut / Vnd trotzen auff jren grossen Reichthum.
+49:8 KAn doch ein Bruder niemand erlösen / Noch Gotte jemand versünen.
+49:9 Denn es kostet zuuiel jre Seele zu erlösen / Das ers mus lassen anstehen ewiglich.
+49:10 Ob er auch gleich lange lebet / Vnd die Grube nicht sihet.
+NOTE: Hat guten mut / denckt nimer an Tod.
+49:11 Denn man wird sehen / das solche Weisen doch sterben / So wol als die Thoren vnd Narren vmbkomen / Vnd müssen jr Gut andern lassen.
+49:12 DAs ist jr hertz / Das jre Heuser weren jmerdar / Jre Wonunge bleiben fur vnd fur / Vnd haben grosse ehre auff Erden.
+NOTE: Das ist / jr geschlecht / kinder / gesind etc.
+49:13 Dennoch können sie nicht bleiben in solcher wirde / Sondern müssen da von / wie ein Vieh.
+NOTE: Das ist / gut vnd ehre.
+49:14 Dis jr Thun ist eitel thorheit / Noch lobens jre Nachkomen mit jrem munde / Sela.
+49:15 Sie ligen in der Helle wie schafe / der Tod naget sie / Aber die Fromen werden gar bald vber sie herrschen / vnd jr Trotz mus vergehen / Jn der Helle müssen sie bleiben.
+49:16 ABer Gott wird meine Seele erlösen aus der Hellen gewalt / Denn er hat mich angenomen / Sela.
+49:17 LAs dichs nicht jrren / ob einer Reich wird / Ob die herrligkeit seines Hauses gros wird.
+49:18 Denn er wird nichts in seinem sterben mit nemen / Vnd seine Herrligkeit wird jm nicht nach faren.
+49:19 Sondern er tröstet sich dieses guten Lebens / Vnd preisets / wenn einer nach guten Tagen trachtet.
+NOTE: Das ist / Er helt dauon / das man hie gnug habe vnd prange.
+49:20 So faren sie jren Vetern nach / Vnd sehen das Liecht nimer mehr.
+49:21 KVrtz / Wenn ein Mensch in der wirde ist / vnd hat keinen verstand / So feret er dauon wie ein Vieh.

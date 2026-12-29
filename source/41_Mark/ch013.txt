@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 13
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 VND da er aus dem Tempel gieng / sprach zu jm seiner Jünger einer / Meister / sihe / welche steine / vnd welch ein Baw ist das?
+13:2 Vnd Jhesus antwortet / vnd sprach zu jm / Sihestu wol allen diesen grossen baw? Nicht ein Stein wird auff dem andern bleiben / der nicht zubrochen werde.
+XREF: Mat. 24; Luc. 21; Luc. 19.
+13:3 VND da er auff dem Oleberge sass gegen dem Tempel / fragten jn besonders Petrus vnd Jacobus vnd Johannes vnd Andreas /
+13:4 Sage vns / Wenn wird das alles geschehen? Vnd was wird das Zeichen sein / wenn das alles sol volendet werden?
+13:5 Jhesus antwortet jnen / vnd fieng an zu sagen / Sehet zu / das euch nicht jemand verfüre /
+13:6 Denn es werden viel komen vnter meinem Namen / vnd sagen / Jch bin Christus / Vnd werden viel verfüren.
+13:7 WEnn jr aber hören werdet von Kriegen / vnd kriegs geschrey / So fürchtet euch nicht / denn es mus also geschehen / Aber das ende ist noch nicht da.
+13:8 Es wird sich ein Volck vber das ander empören / vnd ein Königreich vber das ander. Vnd werden geschehen Erdbeben hin vnd wider / vnd wird sein Thewrezeit vnd schrecken / Das ist der Not anfang.
+13:9 JR aber sehet euch fur / Denn sie werden euch vberantworten fur die Ratheuser vnd Schulen / Vnd jr müsset gesteupet werden / vnd fur Fürsten vnd Könige müsset jr gefüret werden / vmb meinen willen / zu einem zeugnis vber sie.
+13:10 Vnd das Euangelium mus zuuor geprediget werden / vnter alle Völcker.
+XREF: Matt. 10; Luc. 21; Mat. 24.
+13:11 WEnn sie euch nu füren vnd vberantworten werden / So sorget nicht was jr reden solt / vnd bedencket auch nicht zuuor / Sondern was euch zu derselbigen stunde gegeben wird / das redet / Denn jr seids nicht die da reden / sondern der heilige Geist.
+13:12 Es wird aber vberantworten ein Bruder den andern zum tode / vnd der Vater den Son / vnd die Kinder werden sich empören wider die Eltern / vnd werden sie helffen tödten.
+13:13 Vnd werdet gehasset sein von jederman / vmb meines Namens willen. Wer aber beharret bis an das ende / der wird selig.
+13:14 WEnn jr aber sehen werdet den Grewel der verwüstung / von dem der Prophet Daniel gesagt hat / das er stehet / da er nicht sol (Wer es lieset / der verneme es) Als denn wer in Judea ist / der fliehe auff die Berge.
+13:15 Vnd wer auff dem Dache ist / der steige nicht ernider ins Haus / vnd kome nicht drein etwas zu holen aus seinem hause.
+13:16 Vnd wer auff dem Felde ist / der wende sich nicht vmb / seine Kleider zu holen.
+13:17 Weh aber den Schwangern vnd Seugern zu der zeit.
+13:18 Bittet aber / das ewre Flucht nicht geschehe im winter.
+13:19 Denn in diesen tagen werden solche Trübsal sein / als sie nie gewesen sind bis her / vom anfang der Creaturen / die Gott geschaffen hat / vnd als auch nicht werden wird.
+13:20 Vnd so der HERR diese tage nicht verkürtzt hette / würde kein Mensch selig / Aber vmb der Ausserweleten willen / die er ausserwelet hat / hat er diese tage verkürtzt.
+XREF: Mat. 24; Luc. 21; Dan. 9.
+13:21 WEnn nu jemand zu der zeit wird zu euch sagen / Sihe / Hie ist Christus / sihe / da ist er / So gleubet nicht.
+13:22 Denn es werden sich erheben falsche Christi / vnd falsche Propheten / die Zeichen vnd Wunder thun / Das sie auch die Ausserweleten verfüren / so es müglich were.
+13:23 Jr aber sehet euch für / Sihe / Jch habs euch alles zuuor gesagt.
+XREF: Mat. 24; Luc. 17.
+13:24 ABer zu der zeit / nach diesem trübsal / werden Sonne vnd Mond jren schein verlieren /
+13:25 vnd die Sterne werden vom Himel fallen / vnd die Kreffte der Himel werden sich bewegen.
+13:26 Vnd denn werden sie sehen des menschen Son komen in den wolcken / mit grosser Krafft vnd Herrligkeit.
+13:27 Vnd denn wird er seine Engel senden / vnd wird versamlen seine Ausserweleten / von den vier Winden / von dem ende der Erden / bis zum ende der Himel.
+XREF: Mat. 24; Luc. 21.
+13:28 AN dem Feigenbawm lernet ein Gleichnis / Wenn jtzt seine Zweige safftig werden / vnd Bletter gewinnet / So wisset jr / das der Sommer nahe ist.
+13:29 Also auch / wenn jr sehet / das solchs geschicht / So wisset / das es nahe fur der thür ist.
+13:30 Warlich / Jch sage euch / Dis geschlecht wird nicht vergehen / bis das dis alles geschehe.
+13:31 Himel vnd Erden werden vergehen / Meine wort aber werden nicht vergehen.
+13:32 Von dem Tage aber vnd der stunde weis niemand / auch die Engel nicht im Himel / auch der Son nicht / sondern allein der Vater.
+13:33 SEhet zu / wachet vnd betet / Denn jr wisset nicht / wenn es zeit ist.
+13:34 Gleich als ein Mensch / der vber Land zoch / vnd lies sein Haus / vnd gab seinen Knechten macht / einem jglichen sein werck / vnd gebot dem Thurhüter / er solt wachen.
+13:35 So wachet nu / Denn jr wisset nicht / wenn der Herr des hauses kompt / Ob er kompt am Abend / oder zu Mitternacht oder vmb den Hanenschrey / oder des Morgens /
+13:36 Auff das er nicht schnelle kome / vnd finde euch schlaffend.
+13:37 Was ich aber euch sage / das sage ich allen / Wachet.
+XREF: Mat. 25; Luc. 19.

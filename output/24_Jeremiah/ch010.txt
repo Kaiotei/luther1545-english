@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 10
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 Hear what the LORD speaks to you of the house of Jsrael.
+10:2 Thus says the LORD, You shall not learn the way of the heathen, and shall not be afraid of the signs of heaven, as the heathen are afraid,
+NOTE: The heathen's idols.
+10:3 for the gods of the heathen are mere nothing. They cut a tree in the forest, and the craftsman makes them with the axe,
+10:4 and adorns them with silver and gold, and fastens them with nails and hammers, so that they do not fall over.
+10:5 They are indeed nothing but overlaid pillars. They cannot speak; so one must also carry them, for they cannot walk. Therefore you shall not be afraid of them, for they can neither help nor do harm.
+10:6 But there is none like you, LORD. You are great, and your name is great, and you can prove it with the deed.
+10:7 Who should not fear you, you King of the heathen? You indeed should be obeyed. For among all the wise of the heathen, and in all kingdoms, there is none like you.
+10:8 They are all together fools and dullards; for a wood must indeed be a vain worship.
+10:9 Silver plate is brought from over the sea, gold from Vphas, prepared by the craftsman and goldsmith; yellow silk and purple are put on it, and it is all the work of the wise.
+10:10 But the LORD is a true God, a living God, an everlasting King. Before his wrath the earth quakes, and the heathen cannot bear his threatening.
+10:11 So speak now to them thus, The gods that have not made the heavens and the earth must be destroyed from the earth and from under the heavens.
+10:12 But he has made the earth by his power, and prepared the world by his wisdom, and spread out the heavens by his understanding.
+10:13 When he thunders, there is a multitude of waters under the heavens, and he draws up the mists from the end of the earth; he makes the lightnings in the rain, and lets the wind come out of secret places.
+10:14 All humans are fools with their art, and all goldsmiths stand in shame with their images; for their idols are deceit and have no life.
+10:15 It is mere nothing and a deceiving work; they must perish when they are visited.
+10:16 But he who is Jacob's treasure is not so; but he is the one who has created all things, and Jsrael is his inheritance; his name is LORD Zebaoth.
+10:17 Put your merchandise away out of the land, you who dwell in the fortified (city).
+10:18 For thus says the LORD, Behold, I will sling out the inhabitants of the land this time, and will distress them, so that they shall feel it.
+10:19 Ah, my misery and heartache! But I think, It is my plague; I must suffer it.
+10:20 My tent is destroyed, and all my cords are torn; my children are gone, and no longer there. No one sets up my tent again, and no one pitches my tent cloths again.
+10:21 For the shepherds have become fools, and do not ask after the LORD; therefore they can teach nothing right either, but all the flocks are scattered.
+10:22 Behold, a cry comes on, and a great quaking from the land of the north, that the cities of Juda shall be laid waste, and become a dwelling of dragons.
+10:23 I know, LORD, that man's doing does not stand in his power, and it stands in no one's might how he shall walk or direct his step.
+10:24 Chasten me, LORD, but with measure, and not in your fury, lest you wear me away.
+10:25 But pour out your wrath on the heathen who do not know you, and on the families that do not call on your name. For they have devoured and swallowed up Jacob; they have cleared him away, and laid waste his dwelling.
+XREF: Psal. 79.

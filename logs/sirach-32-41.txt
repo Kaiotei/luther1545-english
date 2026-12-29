@@ -1,0 +1,16 @@
+SIRACH 32-41
+2026-12-02. Checker passed: py check.py --book Sirach --range 32-41. No warn lines.
+
+RENDERINGS
+allein = alone: 36:12, 37:1, 38:13.
+Gnade = grace: 32:18, 37:13, 37:19 note, 37:24, 39:10.
+HERR = the LORD. Herrn / Herr of humans = lords / lord.
+Gemeine / Gemein = congregation, not church. No Kirche, so no church.
+Christus in 33:6 note kept. Dauid in 38:21 note kept, not David.
+auserwelet in 33:9 = elected. versünen = reconciled.
+Rotenmeer in 39:22 note = the Red Sea. Pfaffen = clerics. Bauchpfaffen = belly-clerics.
+Anfechtung in 38:20 = spiritual trial.
+
+FOR REVIEW
+Sirach 37:1 prints "allein mir dem namen." Read as "alone with the name."
+Sirach 32:14 "gunst" is favor, not gnade, so it is not rendered grace.

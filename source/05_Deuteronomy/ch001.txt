@@ -1,0 +1,64 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 1
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DAs sind die wort: die Mose redet zum gantzen Jsrael jenseid dem Jordan / in der Wüsten auff dem gefilde / gegen dem Schilffmeer / zwisschen Paran vnd Thophel / Laban / Hazeroth / vnd Disahab /
+1:2 Eilff tagereise von Horeb / durch den weg des gebirges Seir / bis gen Kades Barnea.
+1:3 Vnd es geschach im vierzigsten jar am ersten tage / des eilfften monden / da redet Mose mit den kindern Jsrael / alles wie jm der HERR an sie geboten hatte /
+1:4 Nach dem er Sihon den könig der Amoriter geschlagen hatte / der zu Hesbon wonete / Dazu Og den könig zu Basan / der zu Astharoth zu Edrei wonete /
+NOTE: Sihon. Og.
+1:5 Jenseid des Jordans im lande der Moabiter fieng an Mose auszulegen dis Gesetz / vnd sprach.
+XREF: Num. 21.
+1:6 DER HERR vnser Gott redet mit vns am berge Horeb / vnd sprach / Jr seid lang gnug an diesem Berge gewesen /
+1:7 wendet euch vnd ziehet hin / das jr zu dem gebirge der Amoriter kompt / vnd zu allen jren Nachbarn im / gefilde / auff bergen / vnd in gründen / gegen Mittag vnd gegen den anfurt des Meers / im lande Canaan / vnd zum berge Libanon / bis an das grosse wasser Phrath.
+1:8 Sihe da / Jch habe euch das Land / das da fur euch ligt gegeben / Gehet hin ein vnd nempts ein / das der HERR ewrn vetern Abraham / Jsaac vnd Jacob geschworen hat / das ers jnen vnd jrem Samen nach jnen geben wolt.
+XREF: Gen. 15.; Gen. 17.
+1:9 DA sprach ich zu derselben zeit zu euch / Jch kan euch nicht allein ertragen /
+1:10 Denn der HERR ewr Gott hat euch gemehret / das jr heuts tages seid wie die menge der stern am Himel
+1:11 (Der HERR ewr veter Gott mache ewr noch viel tausent mehr / vnd segene euch / wie er euch geredt hat)
+1:12 Wie kan ich allein solche mühe vnd last vnd hadder von euch ertragen?
+1:13 Schaffet her / weise / verstendige vnd erfarene Leute / vnter ewren Stemmen / die wil ich vber euch zu Heubter setzen.
+NOTE: Welche man zu Regenten erwelen sol.
+XREF: Exod. 18.
+1:14 DA antwortet jr mir / vnd spracht / Das ist ein gut ding / dauon du sagest / das du es thun wilt.
+1:15 Da nam ich die Heubter ewr stemme / weise vnd erfarene Menner / vnd satzt sie vber euch zu Heubter / vber tausent / vber hundert / vber funffzig / vnd vber zehen / vnd Amptleute vnter ewren stemmen.
+1:16 Vnd gebot ewrn Richtern zur selben zeit / vnd sprach / Verhöret ewre Brüder / vnd richtet recht zwisschen jederman vnd seinem Bruder vnd dem Frembdlinge.
+1:17 Keine Person solt jr im Gericht ansehen / Sondern solt den Kleinen hören wie den Grossen / vnd fur niemands Person euch schewen / Denn das Gerichtampt ist Gottes. Wird aber euch eine Sache zu hart sein / die lasset an mich gelangen / das ich sie höre.
+1:18 Also gebot ich euch zu der zeit alles was jr thun solt.
+XREF: Exod. 18.; 2. Par. 19.; Exod. 18.; Leui. 19.; Deut. 16.
+1:19 DA zogen wir aus von Horeb vnd wandelten durch die gantze wüsten / (die gros vnd grausam ist / wie jr gesehen habt) auff der strasse zum gebirge der Amoriter / wie vns der HERR vnser Gott geboten hatte / vnd kamen bis gen KadesBarnea.
+1:20 Da sprach ich zu euch / Jr seid an das gebirge der Amoriter komen / das vns der HERR vnser Gott geben wird /
+1:21 Sihe da das Land fur dir / das der HERR dein Gott dir gegeben hat / Zeuch hin auff vnd nims ein / wie der HERR deiner veter Gott dir geredt hat / Fürchte dich nicht / vnd las dir nicht grawen.
+1:22 DA kamet jr zu mir alle / vnd spracht / Lasst vns Menner fur vns hin senden die vns das Land erkunden / vnd vns wider sagen / durch welchen weg wir hin ein ziehen sollen / vnd die Stedte / da wir ein komen sollen.
+1:23 Das gefiel mir wol / vnd nam aus euch zwelff Menner / von jglichem Stam einen.
+1:24 Da dieselbigen weg giengen vnd hinauff zogen auff das Gebirge / vnd an den bach Escol kamen / da besahen sie es.
+1:25 Vnd namen der Früchte des Lands mit sich / vnd brachten sie erab zu vns vnd sagten vns wider / vnd sprachen / Das Land ist gut / das der HERR vnser Gott vns gegeben hat.
+XREF: Num. 13.
+1:26 ABer jr woltet nicht hin auff ziehen / vnd wordet vngehorsam dem munde des HERRN ewrs Gottes /
+1:27 vnd murretet in ewren Hütten / vnd spracht / Der HERR ist vns gram / Darumb hat er vns aus Egyptenland gefüret / das er vns in der Amoriter hende gebe zuuertilgen.
+1:28 Wo sollen wir hin auff? Vnser Brüder haben vnser hertz verzagt gemacht / vnd gesagt / Das Volck sey grösser vnd höher denn wir / die Stedte seien gros / vnd bis an den Himel vermauret / Da zu haben wir die kinder Enakim daselbs gesehen.
+1:29 JCH sprach aber zu euch / Entsetzet euch nicht / vnd fürchtet euch nicht für jnen.
+1:30 Der HERR ewr Gott zeucht fur euch hin / vnd wird fur euch streiten / wie er mit euch gethan hat in Egypten fur ewren augen /
+1:31 vnd in der Wüsten / Da du gesehen hast / wie dich der HERR dein Gott getragen hat / wie ein Man seinen Son tregt / durch allen weg / daher jr gewandelt habt / bis jr an diesen Ort komen seid.
+1:32 Aber das galt nichts bey euch / das jr an den HERRN ewren Gott hettet gegleubt /
+1:33 der fur euch her gieng / euch die Stet zu weisen / wo jr euch lagern soltet / Des nachts in Fewr / das er euch den weg zeigete / darinnen jr gehen soltet / vnd des tags in der Wolcken.
+XREF: Exo. 13.
+1:34 ALS aber der HERR ewr geschrey höret / ward er zornig / vnd schwur vnd sprach /
+1:35 Es sol keiner dieses bösen Geschlechts / das gute Land sehen / das ich jren Vetern zu geben geschworen habe.
+1:36 On Caleb der son Jephunne der sol es sehen / Vnd jm wil ich geben das Land darauff er getretten hat / vnd seinen Kindern / darumb / das er trewlich dem HERRN gefolget hat.
+1:37 Auch ward der HERR vber mich zornig vmb ewr willen / vnd sprach / Du solt auch nicht hin ein komen.
+1:38 Aber Josua der son Nun / der dein Diener ist / der sol hin ein komen / Denselben stercke / denn er sol Jsrael das Erbe austeilen.
+1:39 Vnd ewre Kinder / dauon jr sagetet / Sie würden ein Raub werden / vnd ewre Söne die heuts tags weder guts noch böses verstehen / die sollen hin ein komen / denselben wil ichs geben / vnd sie sollens einnemen.
+1:40 Jr aber wendet euch vnd ziehet nach der wüsten den weg zum Schilffmeer.
+XREF: Num. 14.; Num. 26.; Deut. 2.; Josu. 14.; Deut. 3.; Deut. 34.; Num. 20.; Num. 27.; Num. 34.; Num. 14.
+1:41 DA antwortet jr / vnd spracht zu mir / Wir haben an dem HERRN gesündiget / Wir wöllen hin auff / vnd streiten / wie vns der HERR vnser Gott geboten hat. Da jr euch nu rüstet ein jglicher mit seinem Harnisch / vnd ward an dem / das jr hin auff zöget auffs gebirge /
+1:42 sprach der HERR zu mir / Sage jnen / das sie nicht hin auff ziehen / auch nicht streiten / Denn ich bin nicht vnter euch / Auff das jr nicht geschlagen werdet fur ewren Feinden.
+1:43 Da ich euch das sagete / Gehorchtet jr nicht / vnd wordet vngehorsam dem munde des HERRN / vnd ward vermessen / vnd zoget hin auffs gebirge.
+1:44 Da zogen die Amoriter aus / die auff dem gebirge woneten / euch entgegen / vnd jagten euch / wie die Bienen thun / vnd schlugen euch zu Seir / bis gen Harma.
+1:45 Da jr nu wider kamet vnd weinetet fur dem HERRN / wolt der HERR ewr stim nicht hören / vnd neiget seine ohren nicht zu euch.
+1:46 Also bliebet jr in Kades eine lange zeit.
+XREF: Num. 14.; Num. 20.

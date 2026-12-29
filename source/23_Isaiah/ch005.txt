@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 5
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 WOlan / Jch wil meinem Lieben ein Lied meines Vettern singen / von seinem Weinberge.
+5:2 MEin Lieber hat einen Weinberg / an einem fetten Ort.
+5:3 Vnd er hat jn verzeunet / vnd mit Steinhauffen verwaret / vnd edle Reben drein gesenckt. Er bawete auch einen Thurm drinnen / vnd grub eine Kelter drein. Vnd wartet das er Drauben brechte / Aber er brachte Heerlinge.
+5:4 Nu richtet jr bürger zu Jerusalem / vnd jr menner Juda / zwischen mir vnd meinem Weinberge.
+5:5 Was solt man doch mehr thun / an meinem Weinberge / das ich nicht gethan habe an jm? Warumb hat er denn Heerlinge gebracht / da ich wartet das er Drauben brechte.
+XREF: Psal. 80; Jere. 2; Math. 21.
+5:6 WOlan / ich wil euch zeigen / was ich meinem Weinberge thun wil. Seine Wand sol weggenomen werden / das er verwüstet werde / vnd sein Zaun sol zurissen werden / das er zutretten werde.
+5:7 Jch wil jn wüste ligen lassen / das er nicht geschnitten noch gehackt werde / Sondern Disteln vnd Dornen drauff wachsen / Vnd wil den Wolcken gebieten / das sie nicht drauff regenen.
+5:8 Des HERRN Zebaoth Weinberg aber ist das haus Jsrael / vnd die menner Juda seine zarte Feser. Er wartet auff Recht / Sihe / so ists schinderey / Auff Gerechtigkeit / Sihe / so ists Klage.
+5:9 WEh denen die ein Haus an das ander zihen / vnd einen Acker zum andern bringen / bis das kein Raum mehr da sey / das sie alleine das Land besitzen.
+5:10 Es ist fur den Ohren des HERRN Zebaoth / Was gilts / wo nicht die viel Heuser sollen wüste werden / vnd die grossen vnd feinen öde stehen?
+5:11 Denn zehen acker Weinberges sollen nur einen Eimer geben / vnd ein Malder samens sol nur einen Scheffel geben.
+5:12 WEh denen die des morgens früe auff sind / des Sauffens sich zu vleissigen / vnd sitzen bis in die nacht / das sie der Wein erhitzt.
+NOTE: Hie deutet der Prophet was die Heerlinge sind schier bis ans ende des Cap.
+5:13 Vnd haben Harffen / Psalter / Paucken / Pfeiffen vnd wein in jrem Wolleben / Vnd sehen nicht auff das werck des HERRN / vnd schawen nicht auff das geschefft seiner Hende.
+NOTE: Das ist / was Gott gebeut vnd haben wil.
+5:14 Darumb wird mein Volck müssen weggefürt werden vnuersehens / vnd werden seine Herrlichen hunger leiden / vnd sein Pöbel durst leiden.
+5:15 Daher hat die Helle die Seele weit auffgesperret / vnd den Rachen auffgethan on alle masse. Das hin vnter faren beide jre Herrlichen vnd Pöbel / beide jre reichen vnd frölichen /
+5:16 Das jederman sich bücken müsse / vnd jederman gedemütiget werde / vnd die augen der Hoffertigen gedemütiget werden.
+5:17 Aber der HERR Zebaoth erhöhet werde im recht / vnd Gott der Heilige geheiliget werde in gerechtigkeit.
+5:18 Da werden denn die Lemmer sich weiden an jener stat / vnd Frembdlinge werden sich neeren in der wüsten der fetten.
+NOTE: Das ist / Der grossen vnd reichen / die vertrieben sind / vnd jr Gut müssen hindersich wüste lassen.
+5:19 WEh denen die sich zusamen koppeln mit losen Stricken / vnrecht zu thun / vnd mit Wagenseilen / zu sündigen /
+5:20 vnd sprechen / Las eilend vnd bald komen sein werck / das wirs sehen / Las her faren vnd komen den anschlag des Heiligen in Jsrael / das wirs inne werden.
+5:21 WEh denen / die Böses gut / vnd Gutes böse heissen. Die aus Finsternis liecht / vnd aus Liecht finsternis machen. Die aus Sawr süsse / vnd aus Süsse sawr machen.
+5:22 WEh denen / die bey sich selbs Weise sind / vnd halten sich selbs fur Klug.
+XREF: Rom. 12.
+5:23 WEh denen / so Helden sind wein zu sauffen / vnd Krieger in fullerey.
+5:24 Die den Gottlosen recht sprechen / vmb Geschenck willen / vnd das Recht der Gerechten von jnen wenden.
+5:25 DArumb wie des fewrs flamme stroh verzeret / vnd die lohe stoppeln hin nimpt / Also wird jre Wurtzel verfaulen / vnd jre Sprossen auffaren wie staub. Denn sie verachten das gesetz des HERRN Zebaoth / vnd lestern die rede des Heiligen in Jsrael.
+5:26 Darumb ist der Zorn des HERRN ergrimmet vber sein Volck / vnd recket seine Hand vber sie / vnd schlegt sie / das die Berge beben / vnd jr Leichnam ist wie Kot auff den gassen / Vnd in dem allen lesset sein zorn nicht abe / sondern seine Hand ist noch ausgerecket.
+5:27 DEnn er wird ein Panir auffwerffen ferne vnter den Heiden / vnd die selbigen locken vom ende der Erden. Vnd sihe / eilend vnd schnell komen sie daher /
+NOTE: Das sind die Chaldeer.
+5:28 vnd ist keiner vnter jnen müde oder schwach / keiner schlummert noch schlefft / keinem gehet der gürtel auff von seinen Lenden / vnd keinem zureisset ein schuchrime.
+5:29 Jre Pfeile sind scharff / vnd alle jre Bogen gespannen. Seiner Rossen hüffe sind wie felsen geacht / vnd jre Wagenrad / wie ein sturmwind.
+5:30 Sie brüllen wie Lewen / vnd brüllen wie Jungelewen / Sie werden brausen vnd den Raub erhaschen vnd dauon bringen / das niemand erretten wird / (5:31) Vnd wird vber sie brausen zu der zeit / wie das Meer. Wenn man denn das Land ansehen wird / Sihe / so ists finster fur angst / vnd das Liecht scheinet nicht mehr oben vber jnen.

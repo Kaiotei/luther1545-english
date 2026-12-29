@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 26
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 DJE aber von Siph kamen zu Saul gen Gibea / vnd sprachen / Jst nicht Dauid verborgen auff dem hügel Hachila fur der wüsten?
+NOTE: Die von Siph sagen Saul an / wo er Dauid finden sol etc.
+26:2 Da macht sich Saul auff / vnd zoch er ab zur wüsten Siph / vnd mit jm drey tausent junger Manschafft in Jsrael / das er Dauid suchte in der wüsten Siph.
+26:3 Vnd lagert sich auff dem hügel Hachila / die fur der wüsten ligt am wege / Dauid aber bleib in der wüsten. Vnd da er sahe / das Saul kam jm nach in die wüsten /
+26:4 sandte er Kundschaffer aus / vnd erfur das Saul gewislich komen were.
+XREF: Sup. 23.; Psal. 54.
+26:5 VND Dauid macht sich auff / vnd kam an den ort da Saul sein Lager hielt / vnd sahe die stete / da Saul lag mit seinem Feldheubtman Abner / dem son Ner / Denn Saul lag in der Wagenburg / vnd das Heeruolck vmb jn her.
+26:6 Da antwortet Dauid / vnd sprach zu Ahimelech dem Hethiter / vnd zu Abisai dem son ZeruJa / dem bruder Joab / Wer wil mit mir hinab zu Saul ins Lager? Abisai sprach / Jch wil mit dir hinab.
+26:7 Also kam Dauid vnd Abisai zum volck des nachts / Vnd sihe / Saul lag vnd schlieff in der Wagenburg / vnd sein Spies steckt in der erden zu seinen heubten / Abner aber vnd das volck lag vmb jn her.
+26:8 DA sprach Abisai zu Dauid / Gott hat deinen Feind heute in deine hand beschlossen / So wil ich jn nu mit dem Spies stechen in die erden ein mal / das ers nicht mehr bedarff.
+26:9 Dauid aber sprach zu Abisai / Verderbe jn nicht / Denn wer wil die hand an den gesalbeten des HERRN legen / vnd vngestrafft bleiben?
+26:10 Weiter sprach Dauid / So war der HERR lebt / wo der HERR nicht jn schlegt / oder seine zeit komet das er sterbe / oder in einen streit ziehe vnd kom vmb /
+26:11 So las der HERR ferne von mir sein / das ich meine hand solt an den Gesalbeten des HERRN legen. So nim nu den Spies zu seinen heubten / vnd den Wasserbecher / vnd las vns gehen.
+26:12 Also nam Dauid den Spies vnd den Wasserbecher / zun heubten Saul / vnd gieng hin / vnd war niemand der es sahe / noch mercket / noch erwachet / sondern sie schlieffen alle / Denn es war ein tieffer schlaff vom HERRN auff sie gefallen.
+26:13 DA nu Dauid hin über auff jenseid komen war / trat er auff des Berges spitzen von ferne / das ein weiter raum war zwisschen jnen /
+26:14 vnd schrey das Volck an / vnd Abner den son Ner / vnd sprach / Hörestu nicht Abner? Vnd Abner antwortet / vnd sprach / Wer bistu / das du so schreiest gegen dem Könige?
+26:15 Vnd Dauid sprach zu Abner / Bistu nicht ein Man? Vnd wer ist dein gleich in Jsrael? Warumb hastu denn nicht behütet deinen Herrn den König? Denn es ist des Volcks einer hinein komen / deinen Herrn den König zuuerterben.
+26:16 Es ist aber nicht fein / das du gethan hast / So war der HERR lebt / jr seid Kinder des tods / das jr ewrn Herrn / den gesalbeten des HERRN nicht behütet habt / Nu sihe / hie ist der Spies des Königs / vnd der Wasserbecher / die zu seinen heubten waren.
+26:17 DA erkennet Saul die stimme Dauids / vnd sprach / Jst das nicht dein stimme / mein son Dauid? Dauid sprach / Es ist meine stim mein Herr könig.
+26:18 Vnd sprach weiter / Warumb verfolget mein Herr also seinen Knecht? Was hab ich gethan? Vnd was vbels ist in meiner hand?
+26:19 So höre doch nu mein Herr der König die wort seines Knechts. Reitzet dich der HERR wider mich / so las man ein Speisopffer riechen / Thuns aber Menschenkinder / So seien sie verflucht fur dem HERRN / das sie mich heute verstossen / das ich nicht haffte in des HERRN Erbteil / vnd sprechen / Gehe hin / diene andern Göttern.
+26:20 So verfalle nu mein Blut nicht auff erden / vnd dem Angesichte des HERRN / Denn der König Jsrael ist ausgezogen zu suchen einen Floch / wie man ein Rephun jagt auff den bergen.
+26:21 VND Saul sprach / Jch hab gesündigt / Kom wider mein son Dauid / ich wil dir kein leid fürder thun / darumb / das meine Seele heutes tags thewr gewesen ist in deinen augen / Sihe / ich hab thörlich vnd seer vnweislich gethan.
+26:22 Dauid antwortet / vnd sprach / Sihe / hie ist der Spies des Königs / Es gehe der Jüngling einer herüber vnd hole jn.
+26:23 Der HERR aber wird einem jglichen vergelten nach seiner gerechtigkeit vnd glauben / Denn der HERR hat dich heute in meine hand gegeben / Jch aber wolt meine hand nicht an den gesalbten des HERRN legen.
+26:24 Vnd wie heute deine Seele in meinen augen ist gros geacht gewesen / So werde meine Seele gros geachtet werden fur den Augen des HERRN / vnd errette mich von allem trübsal.
+26:25 Saul sprach zu Dauid / Gesegenet seistu mein son Dauid / du wirsts thun vnd hin aus füren. Dauid aber gieng seine stras / Vnd Saul keret wider an seinen Ort.
+XREF: Sup. 24.

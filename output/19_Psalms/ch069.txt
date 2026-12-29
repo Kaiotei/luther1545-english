@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 69
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+69:1 A Psalm of Dauid, of the roses, to sing before.
+69:2 God, help me, for the water goes up to my soul.
+69:3 I sink in deep mud where there is no ground; I am in deep water, and the flood would drown me.
+69:4 I have cried myself weary, my throat is hoarse; my sight passes away, that I must wait so long for my God.
+69:5 Those who hate me without cause are more than the hairs I have on my head. Those who are my enemies unfairly and destroy me are mighty; I must pay back what I did not rob.
+69:6 God, you know my folly, and my guilt is not hidden from you.
+69:7 Let those who wait for you not come to shame through me, Lord LORD Zebaoth; let those who seek you not turn red with shame through me, God of Jsrael.
+69:8 For for your sake I bear reproach; my face is full of shame.
+69:9 I have become a stranger to my brothers, and unknown to my mother's children.
+69:10 For I am zealous almost to death for your house, and the reproaches of those who revile you fall on me.
+XREF: Johan. 2.; Rom. 15.
+69:11 And I weep and fast bitterly, and they mock me for it besides.
+69:12 I have put on a sack, but they make a mockery of it.
+69:13 Those who sit in the gate gossip about me, and in the drinking-bouts they sing of me.
+69:14 But I pray, LORD, to you at the acceptable time; God, through your great goodness, hear me with your faithful help.
+69:15 Rescue me out of the mire, that I not sink, that I be rescued from my haters and out of the deep water,
+69:16 that the water-flood not drown me, and the depth not swallow me, and the hole of the pit not close over me.
+69:17 Hear me, LORD, for your goodness is comforting; turn to me according to your great mercy,
+69:18 and do not hide your face from your servant, for I am in anguish; hear me speedily.
+69:19 Draw near to my soul and redeem it; redeem me for the sake of my enemies.
+69:20 You know my reproach, shame, and disgrace; my adversaries are all before you.
+69:21 The reproach breaks my heart and grieves me; I wait whether anyone would pity me, but there is no one, and for comforters, but I find none.
+69:22 And they give me gall to eat, and vinegar to drink in my great thirst.
+XREF: Johan. 19.
+69:23 Let their table become a snare before them, for repayment and for a trap.
+NOTE: That is, their preaching and teaching, with which they think to feed themselves.
+XREF: Rom. 11.
+69:24 Let their eyes become dark, so that they do not see, and let their loins always totter.
+69:25 Pour your disfavor on them, and let your fierce wrath seize them.
+69:26 Let their dwelling become desolate, and let there be no one who dwells in their huts.
+69:27 For they persecute him whom you have struck, and boast that you strike your own badly.
+69:28 Let them fall into one sin after another, so that they do not come to your righteousness.
+NOTE: That is, let nothing be good or right to them.
+69:29 Blot them out of the book of the living, so that they are not written down with the righteous.
+69:30 But I am miserable, and woe is me; God, let your help protect me.
+69:31 I will praise the name of God with a song, and honor him highly with thanks.
+69:32 That will please the LORD better than a bull that has horns and hooves.
+69:33 The miserable see it and rejoice; and those who seek God, their heart will live.
+69:34 For the LORD hears the poor, and does not despise his captives.
+69:35 Let heaven, earth, and sea praise him, and all that moves in them.
+69:36 For God will help Zion and build the cities of Juda, that people may dwell there and possess them.
+69:37 And the seed of his servants will inherit them, and those who love his name will remain in them.

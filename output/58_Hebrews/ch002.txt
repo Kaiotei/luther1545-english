@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 2
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 Therefore we ought to take all the more heed of the word that we hear, that we do not drift away.
+NOTE: As a ship shoots away past the landing into ruin.
+2:2 For if the word that was spoken through the angels became firm, and every transgression and disobedience received its right wage,
+2:3 How will we escape if we do not regard such a salvation? which, after it was first preached through the Lord, has come to us through those who heard it,
+2:4 And God has given it witness with signs, wonders, and various powers, and with distribution of the Holy Spirit according to his will.
+XREF: Exo. 20.
+2:5 For he has not made subject to the angels the coming world of which we speak.
+2:6 But one testifies in a place and says, What is the human, that you remember him? And the son of man, that you visit him?
+2:7 You have let him lack the angels for a little time; with praise and honor you have crowned him, and have set him over the works of your hands.
+NOTE: In Hebrew this verse reads thus: You have let him lack God for a little time. That is, you have forsaken him for the three days of his suffering, as if there were no God with him. But where God is not, there is also no angel, nor any divine help, as before when he did great wonder-works.
+2:8 Everything you have made subject at his feet. In that he has made everything subject to him, he has left nothing that is not subject to him. But now we do not yet see that everything is subject to him.
+2:9 But him who lacked the angels for a little time, we see that it is Jhesus, crowned with praise and honor through the suffering of death, so that by God's grace he might taste death for all.
+XREF: Psal. 8.
+2:10 For it befits him for whose sake all things are and through whom all things are, who has led many children to glory, that he should make the duke of their salvation perfect through suffering.
+2:11 Since they all come from one, both he who sanctifies and those who are sanctified. Therefore he is also not ashamed to call them brothers,
+2:12 And says, I will proclaim your name to my brothers, and in the midst of the congregation sing praise to you.
+2:13 And again, I will set my trust on him. And again, See there, I and the children whom God has given me.
+XREF: Psal. 22; Psal. 18; Jesa. 8.
+2:14 Now since the children have flesh and blood, he has become partaker of it in like measure, so that through death he might take the power from him who had the power of death, that is, from the devil,
+2:15 And redeem those who through fear of death had to be servants their whole life.
+2:16 For nowhere does he take the angels on himself, but the seed of Abrahe he takes on himself.
+2:17 Hence he had to become like his brothers in all things, so that he might become merciful, and a faithful high priest before God, to reconcile the sins of the people.
+2:18 For in that he has suffered and been tempted, he can help those who are tempted.

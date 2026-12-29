@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 11
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VND da sie nahe zu Jerusalem kamen / gen Bethphage vnd Bethanien an den öleberg / Sandte er seiner Jünger zween /
+11:2 vnd sprach zu jnen / Gehet hin in den Flecken / der fur euch ligt / Vnd als bald wenn jr hin ein kompt / werdet jr finden ein Füllen angebunden / auff welchem nie kein Mensch gesessen ist / Löset es ab / vnd füret es her.
+11:3 Vnd so jemand zu euch sagen wird / Warumb thut jr das? So sprechet Der HErr darff sein / so wird ers bald her senden.
+11:4 Sie giengen hin / vnd funden das Füllen gebunden an der thür / aussen auff dem Wegscheid / vnd lösetens ab.
+11:5 Vnd etliche die da stunden / sprachen zu jnen / Was machet jr / das jr das Füllen ablöset?
+11:6 Sie sagten aber zu jnen / wie jnen Jhesus gebotten hatte / vnd die liessens zu.
+XREF: Matt. 21; Luc. 19.
+11:7 VND sie füreten das Füllen zu Jhesu / vnd legten jre Kleider drauff / Vnd er satzte sich drauff.
+11:8 Viel aber breiteten jre Kleider auff den weg. Etliche hieben meien von den Bewmen / vnd streweten sie auff den weg.
+11:9 Vnd die forne vor giengen / vnd die hernach folgeten / schrien vnd sprachen / Hosianna / Gelobet sey der da kompt in dem Namen des HERRN /
+11:10 Gelobet sey das Reich vnsers vaters Dauid / das da kompt in dem Namen des HERRN / Hosianna in der höhe.
+11:11 Vnd der HErr gieng ein zu Jerusalem / vnd in den Tempel / vnd er besahe alles / Vnd am abend gieng er hin aus gen Bethanien mit den Zwelffen.
+XREF: Joh. 12.
+11:12 VND des andern tages / da sie von Bethanien giengen / hungerte jn.
+11:13 Vnd sahe einen Feigenbawm von ferne / der bletter hatte / Da trat er hinzu / Ob er etwas drauff fünde. Vnd da er hinzu kam / fand er nichts denn nur Bletter / Denn es war noch nicht zeit / das Feigen sein solten.
+11:14 Vnd Jhesus antwortet vnd sprach zu jm / Nu esse von dir niemand keine Frucht ewiglich. Vnd seine Jünger höreten das.
+XREF: Mat. 21.
+11:15 VND sie kamen gen Jerusalem / vnd Jhesus gieng in den Tempel / fieng an vnd treib aus die Verkeuffer vnd Keuffer in dem Tempel / vnd die tische der Wechsler / vnd die stüle der Taubenkremer sties er vmb /
+11:16 vnd lies nicht zu / das jemand etwas durch den Tempel trüge /
+11:17 Vnd er leret / vnd sprach zu jnen / Stehet nicht geschrieben. Mein Haus sol heissen ein Bethaus allen Völckern / Jr aber habt eine Mördergruben daraus gemacht.
+11:18 Vnd es kam fur die Schrifftgelerten vnd Hohenpriester / Vnd sie trachten wie sie jn vmbbrechten / Sie furchten sich aber fur jm / Denn alles Volck verwundert sich seiner lere.
+11:19 Vnd des abends gieng er hin aus fur die Stad.
+XREF: Matt. 21; Luc. 19; Jesa. 56.
+11:20 VND am morgen giengen sie fur vber / vnd sahen den Feigenbawm / das er verdorret war / bis auf die wurtzel.
+11:21 Vnd Petrus gedachte dran vnd sprach zu jm / Rabbi / Sihe der Feigenbawm / den du verflucht hast / ist verdorret.
+11:22 Jhesus antwortet vnd sprach zu jnen / Habt glauben an Gott /
+11:23 Warlich / Jch sage euch / Wer zu diesem Berge spreche / Heb dich vnd wirff dich ins Meer / vnd zweiuelte nicht in seinem hertzen / Sondern gleubte / das es geschehen würde / was er saget / So wirds jm geschehen / was er saget.
+11:24 Darumb sage ich euch / Alles was jr bittet in ewrem Gebet / gleubet nur / das jrs empfahen werdet / so wirds euch werden.
+11:25 Vnd wenn jr stehet vnd betet / so vergebet / wo jr etwas wider jemand habt /
+11:26 Auff das auch ewer Vater im Himel euch vergebe ewre Feile.
+XREF: Matt. 21; Matt. 6.
+11:27 VND sie kamen abermal gen Jerusalem / Vnd da er in den Tempel gieng / kamen zu jm die Hohenpriester vnd Schrifftgelerten vnd die Eltesten /
+11:28 vnd sprachen zu jm / Aus waser macht thustu das? vnd wer hat dir die macht gegeben / das du solchs thust?
+11:29 Jhesus aber antwortet / vnd sprach zu jnen / Jch wil euch auch ein wort fragen / Antwortet mir / so wil ich euch sagen / Aus waser macht ich das thu.
+11:30 Die tauffe Johannis / war sie vom Himel / oder von Menschen? Antwortet mir.
+11:31 Vnd sie gedachten bey sich selbs / vnd sprachen /
+11:32 Sagen wir / sie war vom Himel / So wird er sagen / Warumb habt jr denn jm nicht gegleubet? Sagen wir aber / sie war von Menschen / so fürchten wir vns fur dem volck / Denn sie hielten alle / das Johannes ein rechter Prophet were.
+11:33 Vnd sie antworten / vnd sprachen zu Jhesu / Wir wissens nicht. Vnd Jhesus antwortet / vnd sprach zu jnen / So sage ich euch auch nicht / aus waser macht ich solchs thue.
+XREF: Matt. 21; Luc. 20.

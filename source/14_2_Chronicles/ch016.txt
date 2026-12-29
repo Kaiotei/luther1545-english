@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 16
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 JM sechs vnd dreissigsten jar des Königreichs Assa / zoch er auff Baesa der könig Jsrael wider Juda / vnd bawet Rama / das er Assa dem könig Juda weret aus vnd ein zu ziehen.
+16:2 Aber Assa nam aus dem schatz im Hause des HERRN / vnd im hause des Königs / silber vnd gold / vnd sandte zu Benhadad dem könige zu Syrien / der zu Damascon wonet / vnd lies jm sagen /
+16:3 Es ist ein Bund zwischen mir vnd dir / zwischen meinem vnd deinem vater / Darumb hab ich dir silber vnd gold gesand / das du den Bund mit Baesa dem könige Jsrael faren lassest / das er von mir abziehe.
+XREF: 3. Reg. 15.
+16:4 BEnhadad gehorchet dem könige Assa / vnd sandte seine Heerfürsten wider die stedte Jsrael / Die schlugen Eion / Dan vnd AbelMaim / vnd alle Kornstedte Naphthali.
+16:5 Da Baesa das höret / lies er ab Rama zu bawen / vnd höret auff von seinem werck.
+16:6 Aber der könig Assa nam zu sich das gantze Juda / vnd sie trugen die Steine vnd das Holtz von Rama / da mit Baesa bawete / vnd er bawete da mit Geba vnd Mizpa. Zv der zeit kam
+16:7 Hanani der Seher zu Assa dem könige Juda / vnd sprach zu jm / Das du dich auff den könig zu Syrien verlassen hast / vnd hast dich nicht auff den HERRN deinen Gott verlassen / Darumb ist die macht des königs zu Syrien deiner hand entrunnen.
+NOTE: Hanani der Seher.
+16:8 Waren nicht die Moren vnd Libier eine grosse menge mit seer viel Wagen vnd Reutern? Noch gab sie der HERR in deine hand / da du dich auff jn verliessest.
+16:9 Denn des HERRN augen schawen alle Land / das er stercke die / so von gantzem hertzen an jm sind. Du hast thörlich gethan / Darumb wirstu auch von nu an krieg haben.
+16:10 Aber Assa ward zornig vber den Seher / vnd legt jn ins Gefengnis / Denn er murret mit jm vber diesem stück / Vnd Assa vnterdrückt etliche des volcks zu der zeit.
+XREF: Jnfr. 19.
+16:11 DJe Geschicht aber Assa / beide die ersten vnd letzten / Sihe / die sind geschrieben im Buch von den königen Juda vnd Jsrael.
+16:12 Vnd Assa ward kranck an seinen Füssen im neun vnd dreissigsten jar seines Königreichs / vnd seine kranckheit nam seer zu / Vnd sucht auch in seiner kranckheit den HERRN nicht / sondern die Ertzte.
+16:13 Also entschlieff Assa mit seinen Vetern / vnd starb im ein vnd vierzigsten jar seines Königreichs.
+16:14 Vnd man begrub jn in seinem Grabe / das er jm hat lassen graben in der stad Dauid / Vnd sie legten jn auff sein Lager / Welchs man gefüllet hatte mit gutem Reuchwerg / vnd allerley Specerey nach Apoteker kunst gemacht / vnd machten ein seer gros brennen.

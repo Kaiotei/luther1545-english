@@ -1,0 +1,61 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 26
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 You shall make yourselves no idol nor image, and you shall set up for yourselves no pillars, nor set any marker-stone in your land to worship before it; for I am the LORD your God.
+26:2 Keep my Sabbaths, and fear before my sanctuary. I am the LORD.
+XREF: Exod. 20.; Deut. 5.; Psal. 96.
+26:3 If you will walk in my statutes, and keep and do my commandments,
+26:4 then I will give you rain in its time, and the land shall give its growth, and the trees in the field bring their fruits.
+26:5 And the threshing-time shall reach to the grape-harvest, and the grape-harvest shall reach to the time of sowing; and you shall have bread in fullness, and shall dwell safely in your land.
+26:6 I will give peace in your land, so that you sleep and no one frightens you. I will put the evil animals out of your land, and no sword shall go through your land.
+XREF: Deut. 28.
+26:7 You shall chase your enemies, and they shall fall before you by the sword.
+26:8 Five of you shall chase a hundred, and a hundred of you shall chase ten thousand; for your enemies shall fall before you by the sword.
+26:9 And I will turn to you, and will let you grow and multiply, and will keep my covenant with you.
+26:10 And you shall eat of the old store, and when the new comes, put away the old store.
+26:11 I will have my dwelling among you, and my soul shall not reject you.
+26:12 And I will walk among you, and will be your God; so you shall be my people.
+26:13 For I am the LORD your God, who has led you out of Egypt-land, so that you were not their servants; and I have broken your yoke and have let you walk upright.
+XREF: 2. Cor. 6.
+26:14 But if you will not obey me, and not do all these commandments,
+26:15 and will despise my statutes, and your soul reject my rights, so that you do not do all my commandments, and will let my covenant lapse,
+26:16 then I will also do this to you: I will visit you with terror, swelling, and fever, so that your faces fall in and the body wastes away. You shall sow your seed in vain, and your enemies shall devour it.
+NOTE: Terror, etc.
+26:17 And I will set my face against you, and you shall be struck before your enemies, and those who hate you shall rule over you; and you shall flee when no one chases you.
+XREF: Deut. 28.; 1. Thre. 2.; Mal. 2.
+26:18 But if beyond this you still do not obey me, then I will make it seven times more, to punish you for your sins,
+26:19 that I break your pride and stiff-neckedness. And I will make your heaven like iron and your earth like ore,
+26:20 and your toil and work shall be lost, so that your land does not give its growth and the trees in the land do not bring their fruits.
+26:21 And if you walk against me and will not hear me, then I will make it seven times more, to strike upon you for your sins' sake.
+26:22 And I will send wild animals among you; they shall devour your children and tear your livestock and make you fewer, and your roads shall become desolate.
+26:23 But if you will still not let yourselves be disciplined by me with this, and walk against me,
+26:24 then I will also walk against you, and will strike you seven times more for your sins' sake,
+26:25 and will bring a sword of vengeance over you, which shall avenge my covenant. And if you gather yourselves into your cities, I will yet send the pestilence among you, and will give you into your enemies' hands.
+26:26 Then I will ruin for you the store of bread, so that ten women shall bake your bread in one oven, and one shall weigh out your bread by weight; and when you eat, you shall not become full.
+26:27 But if through this you will still not obey me, and walk against me,
+26:28 then I will also walk against you in fury, and will punish you seven times more for your sins,
+26:29 so that you shall devour the flesh of your sons and daughters.
+26:30 And I will destroy your heights, and root out your images, and will throw your corpses on your idols, and my soul will have loathing of you.
+26:31 And I will make your cities desolate, and tear down the churches of your sanctuary, and will not smell your sweet smell.
+26:32 So I will make the land desolate, so that your enemies who dwell in it will be appalled at it.
+26:33 But you I will scatter among the heathen, and draw out the sword behind you, so that your land shall be desolate and your cities destroyed.
+26:34 Then the land will let its rest please it, as long as it lies desolate and you are in the enemies' land; yes, then the land will rest and let its rest please it,
+26:35 as long as it lies desolate, because it could not rest when you should have let it rest, when you dwelt in it.
+26:36 And to those of you who remain over I will make a cowardly heart in their enemies' land, so that a rustling leaf shall chase them, and they shall flee from it as if a sword chased them, and fall when no one chases them.
+26:37 And one shall fall over the other, just as before the sword, and yet no one chases them. And you shall not dare to rise up against your enemies,
+NOTE: As happens in flight, fear, and terror.
+26:38 and you shall perish among the heathen, and your enemies' land shall devour you.
+26:39 But those of you who remain over shall waste away in their misdeed in the enemies' land; also in their fathers' misdeed they shall waste away.
+26:40 Then they will confess their misdeed and their fathers' misdeed, with which they have sinned against me and walked against me.
+26:41 Therefore I will also walk against them, and will drive them away into their enemies' land. Then indeed their uncircumcised heart will humble itself, and then they will let the punishment of their misdeed please them.
+NOTE: That is, just as they had pleasure in their sins and loathing at my rights, so in turn they will have pleasure and liking in the punishment, and say, Ah, how rightly it has happened to us; thanks to our cursed sin, that is what we now have from it; O right, dear God, O right. And those are thoughts and words of an earnest remorse and repentance, which teaches one to hate and spit upon oneself from the ground of the heart: Fie on you, what have I done. That then pleases God, so that he becomes gracious again. Therefore we have Germanized the word (misdeed) as 'the punishment of the misdeed', to give such an understanding; otherwise it sounds as if they should have pleasure in the misdeed. Just so it is also to be understood: The land is pleased with its rest; that is, it says, God is right in the punishment, that it must lie desolate for the people's sake, after which it longs. In such a way Jesa. 40 also speaks: The iniquity is remitted, that is, the punishment for its iniquity is pleasing and accepted, that is, through Christ satisfaction has been made for it.
+26:42 And I will remember my covenant with Jacob, and my covenant with Jsaac, and my covenant with Abraham, and will remember the land,
+26:43 which is forsaken by them and lets its rest please it while it lies desolate from them, and they let the punishment of their misdeed please them, because they have despised my rights and their soul has had loathing at my statutes.
+26:44 Even when they are already in the enemies' land, I have nevertheless not rejected them, and I do not loathe them so that it should be over with them and my covenant with them should no longer hold; for I am the LORD their God.
+26:45 And for their sake I will remember my first covenant, when I led them out of Egypt-land before the eyes of the heathen, that I be their God, I the LORD.
+26:46 These are the statutes and rights and laws that the LORD has set between himself and the children of Jsrael on the mount Sinai through the hand of Mose.

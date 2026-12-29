@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 65
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+65:1 Ein Psalm Dauids zum Lied / vor zu singen.
+NOTE: Dieser Psalm lobet Gott vmb gute friedlich zeit.
+65:2 GOtt man lobet dich in der stille zu Zion / Vnd dir bezalt man Gelübde.
+NOTE: Jn der gedult / das man sich leidet / stille ist etc.
+65:3 DV erhörest Gebet / Darumb kompt alles Fleisch zu dir.
+65:4 Vnser Missethat drücket vns hart / Du woltest vnser Sünde vergeben.
+65:5 Wol dem / den du erwelest vnd zu dir lessest / das er wone in deinen Höfen / Der hat reichen Trost von deinem Hause deinem heiligen Tempel.
+65:6 ERhöre vns nach der wünderlichen gerechtigkeit / Gott vnser Heil / Der du bist Zuuersicht aller auff Erden vnd ferne am Meer.
+65:7 Der die Berge fest setzt in seiner krafft / Vnd gerüstet ist mit Macht.
+NOTE: Jmer fort vnd mehr guts zuthun.
+65:8 Der du stillest das brausen des Meers / das brausen seiner Wellen / Vnd das toben der Völcker.
+65:9 Das sich entsetzen die an den selben Enden wonen fur deinem Zeichen / Du machst frölich was da webert beide des morgens vnd abends.
+NOTE: Es sind eitel grosse Wunder / wenn Gott Friede helt / vnd steuret den vnfriedsamen / So gehet denn vnd webert beide Menschen vnd Vihe / welches im Kriege nicht sein kan.
+65:10 DV suchest das Land heim vnd wesserst es / vnd machest es seer reich / Gottes Brünlin hat Wassers die fülle / Du lessest jr Getreide wol geraten / denn also bawestu das Land.
+NOTE: Jst sein Land vnd volck Psalm. 46.
+65:11 Du trenckest seine furchen / vnd feuchtest sein gepflügtes / Mit Regen machstu es weich / vnd segenest sein Gewechse.
+65:12 Du krönest das Jar mit deinem Gut / Vnd deine Fusstapffen trieffen von fett.
+NOTE: Wo er gehet / da wechsts wol.
+65:13 Die Wonunge in der Wüsten sind auch fett / das sie trieffen / Vnd die Hühel sind vmbher lüstig.
+65:14 Die anger sind vol Schafen / vnd die awen stehen dick mit Korn / Das man jauchzet vnd singet.

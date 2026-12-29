@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Wisdom (Weisheit) 2
+# German short name: Weish
+# Folder: 68_Wisdom
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 For they are crude people, and say, Our life is a short and toilsome thing, and when a human is gone, it is entirely over with him. So one knows no one who has come back out of hell.
+2:2 By chance we are born, and go off again, as if we had never been. For the snorting in our nose is a smoke, and our speech is a little spark that stirs out of our heart.
+NOTE: That is, we are born without God's providence or counsel.
+2:3 When that same is quenched, the body is gone like a tinder-ash, and the spirit flutters away like a thin air.
+2:4 And our name will be forgotten with time, so that surely no one will remember our doings. Our life goes away as if a cloud had been there, and dissolves like a mist, driven by the gleam of the sun, and consumed by its heat.
+2:5 Our time is like a shadow that goes away, and when we are gone there is no coming back; for it is firmly sealed, so that no one comes back.
+2:6 Come now, and let us live well while it is here, and use our body while it is young.
+2:7 We will fill ourselves with the best wine and ointments. Let us not miss the May-flowers.
+NOTE: That is, our beautiful fresh youth, before we become old and unfit. One must use one's age, and so on.
+2:8 Let us wear wreaths of young roses, before they wilt.
+2:9 Let none of us fail to show off, so that one may trace everywhere where we have been glad. We have no more from it than that.
+NOTE: Living in luxury.
+2:10 Let us overpower the poor righteous, and spare no widow nor old man. Let us not regard the rebuke of the old gray ones.
+2:11 Whatever we only can do, that shall be right; for whoever cannot do what he desires, he counts for nothing.
+2:12 So let us lie in wait for the righteous; for he makes us much displeasure, and sets himself against our doings, and scolds us, that we sin against the Law, and cries out our ways for sin.
+2:13 He gives out that he knows God, and boasts himself God's child.
+2:14 He reproves what we have in the heart.
+2:15 He is not bearable to us, even to look at; for his life rhymes nothing with the other, and his ways are quite another thing.
+2:16 He holds us for unfit, and avoids our doings as a filth, and gives out how the righteous will have it good at last, and boasts that God is his father.
+2:17 So let us yet see whether his word is true, and try how it will become an end with him.
+2:18 If the righteous is God's son, he will help him, and rescue him from the hand of the adversaries.
+2:19 With insult and torment we will put him in the stocks, that we see how pious he is, and learn how patient he is.
+2:20 We will condemn him to a shameful death. Then one will know him by his words.
+2:21 Such things they plot, and fail. Their wickedness has blinded them,
+2:22 so that they do not recognize God's secret judgment. For they have no hope that a holy life will be rewarded, and regard nothing of the honor that blameless souls will have.
+2:23 For God has created the human for eternal life, and has made him as an image, that he shall be like as he is.
+2:24 But through the devil's envy death has come into the world,
+2:25 and those who are of his portion also help to it.

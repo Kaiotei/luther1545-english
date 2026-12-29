@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 8
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 VND nach zwenzig jaren / in welchen Salomo des HERRN Haus vnd sein haus bawete /
+8:2 bawete er auch die stedte / die Huram Salomo gab / vnd lies die kinder Jsrael drinnen wonen.
+8:3 Vnd Salomo zoch gen HemathZoba vnd befestiget sie /
+8:4 vnd bawete Thadmor in der wüsten / vnd alle Kornstedte / die er bawete in Hemath.
+8:5 Er bawet auch obern vnd nidern BethHoron / das feste Stedte waren mit mauren / thüren vnd rigeln.
+8:6 Auch Baelath / vnd alle Kornstedte / die Salomo hatte / vnd alle Wagenstedte / vnd Reuter / vnd alles wo zu Salomo lust hatte zu bawen / beide zu Jerusalem vnd auff dem Libanon / vnd im gantzen Lande seiner Herrschafft.
+XREF: 3. Reg. 9.
+8:7 ALles vbrige volck von den Hethitern / Amoritern / Pheresitern / Heuitern vnd Jebusitern / die nicht von den kindern Jsrael waren /
+8:8 vnd jre Kinder / die sie hinder sich gelassen hatten im Lande / die die kinder Jsrael nicht vertilget hatten / machte Salomo zinsbar / bis auff diesen tag.
+8:9 Aber von den kindern Jsrael machte Salomo nicht Knechte zu seiner erbeit / Sondern sie waren Kriegsleute / vnd vber seine Fürsten vnd vber seine Wagen vnd Reuter.
+8:10 Vnd der öbersten Amptleute des königs Salomo / waren zwey hundert vnd funffzig / die vber das Volck herrscheten.
+NOTE: Obersten Amptleute Salomos 250.
+8:11 VND die tochter Pharao lies Salomo er auff holen aus der stad Dauids / ins Haus / das er fur sie gebawet hatte / Denn er sprach / Mein Weib sol mir nicht wonen im hause Dauid des königs Jsrael / Denn es ist geheiliget / weil die Lade des HERRN drein komen ist.
+8:12 VON dem an opfferte Salomo dem HERRN Brandopffer auff dem Altar des HERRN / den er gebawete hatte fur der Halle /
+8:13 ein jglichs auff seinen tag zu opffern nach dem gebot Mose / auff die Sabbath / Newmonden / vnd bestimpten zeiten des jars drey mal / nemlich / Auffs fest der vngesewrten Brot / auffs fest der Wochen / vnd auffs fest der Laubhütten.
+8:14 VND er stellet die Priester in jrer ordenung zu jrem Ampt / wie es Dauid sein Vater gesetzt hatte / vnd die Leuiten auff jre Hut zu loben vnd zu dienen fur den Priestern / jgliche auff jren tag / vnd die Thorhüter in jrer ordenung / jgliche auff jr thor / Denn also hatte es Dauid der man Gottes befolhen.
+8:15 Vnd es ward nicht gewichen vom gebot des Königes vber die Priester vnd Leuiten / an allerley sachen vnd an den schetzen.
+8:16 Also ward bereit alles gescheffte Salomo vom tage an / da des HERRN Haus gegründet ward bis ers volendet / das des HERRN Haus gantz bereit ward.
+8:17 DA zoch Salomo gen EzeonGeber vnd gen Eloth an dem vfer des meeres im lande Edomea.
+8:18 Vnd Huram sandte jm Schiffe durch seine Knechte / die des Meers kündig waren / vnd furen mit den knechten Salomo in Ophir / vnd holeten von dannen vier hundert vnd funffzig Centner goldes / vnd brachtens dem könige Salomo.

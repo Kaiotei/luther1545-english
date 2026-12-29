@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 3
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 WAS haben denn die Jüden vorteils? Oder was nützet die Beschneitung?
+3:2 Zwar fast viel. Zum ersten / Jnen ist vertrawet / was Gott geredt hat.
+3:3 Das aber etliche nicht gleuben an dasselbige / was ligt daran? Solt jrer vnglaube Gottes glaube auffheben?
+3:4 Das sey ferne. Es bleibe viel mehr also / Das Gott sey warhafftig / Vnd alle Menschen falsch. Wie geschrieben stehet / Auff das du gerecht seiest in deinen worten / vnd vberwindest / wenn du gerichtet wirst.
+NOTE: Gott helt gewis / Wer aber auff Menschen trawet / der feilet.
+XREF: Psal. 116; Psal. 51.
+3:5 JSts aber also / das vnser vngerechtigkeit Gottes gerechtigkeit preiset / was wollen wir sagen? Jst denn Gott auch vngerecht / das er darüber zürnet? (Jch rede also auff Menschen weise)
+3:6 Das sey ferne. Wie köndte sonst Gott die welt richten?
+3:7 Denn so die warheit Gottes durch meine Lügen / herrlicher wird zu seinem preis / Warumb solt ich denn noch als ein Sünder gerichtet werden?
+NOTE: Dauid spricht Dir allein habe ich gesündigt vnd vbel fur dir gethan / Auff das du gerecht seiest / in deinen worten / vnd vberwindest wenn du gerichtet wirst etc. Das lautet / als solte man sünde thun / auff das Gott gerecht sey / wie hie S. Paulus auch anzeiget / Vnd ist doch nicht also. Sondern wir sollen die sünde erkennen / die vns Gott schuld gibt / auff das er also in seinem Gesetze warhafftig vnd gerecht bekennet werde. Aber vber diesem erkentnis zancken die Werckheiligen mit Gott vnd wollen jre werck nicht sünde sein lassen / vnd mus also Gott jr Lügener vnd in seinen worten gerichtet sein. So wil nu S. Paulus / Das nicht die sünde Gott preisen (Sonst were es besser sündigen denn gutes thun) sondern der sünden bekenntnis preiset Gott vnd seine gnade. Also bleibt Gott warhafftig / vnd alle Menschen lügenhafftig / die solches nicht bekennen wollen / vnd jr vnglaube macht Gottes glaube nicht zu nicht / Denn er gewinnet doch / vnd bleibet warhafftig.
+3:8 Vnd nicht viel mehr also thun (wie wir gelestert werden / vnd wie etliche sprechen / das wir sagen sollen) Lasset vns vbel thun / auff das gutes daraus kome? Welcher verdamnis ist gantz recht.
+3:9 WAs sagen wir denn nu? Haben wir einen vorteil? Gar keinen. Denn wir haben droben beweiset / das beide Jüden vnd Griechen alle vnter der sünde sind /
+3:10 Wie denn geschrieben stehet / Da ist nicht der gerecht sey / auch nicht einer /
+3:11 da ist nicht der verstendig sey / da ist nicht / der nach Gott frage.
+3:12 Sie sind alle abgewichen / vnd alle sampt vntüchtig worden / Da ist nicht der gutes thu / auch nicht einer.
+3:13 Jr Schlund ist ein offen grab / mit jren Zungen handeln sie trüglich / Otterngifft ist vnter jren Lippen.
+3:14 Jr mund ist vol fluchens vnd bitterkeit /
+3:15 Jr füsse sind eilend blut zuuergiessen.
+3:16 Jn jren wegen ist eitel vnfal vnd hertzleid /
+3:17 vnd den weg des Friedes wissen sie nicht /
+3:18 Es ist keine furcht Gottes fur jren augen. Psal. 14; Psal. 5; Psal. 140; Psal. 10; Prou. 1; Jesa. 59; Psal. 36.
+3:19 WJr wissen aber das / was das Gesetz saget / das saget es denen / die vnter dem Gesetz sind / Auff das aller Mund verstopffet werde / vnd alle welt Gott schüldig sey /
+3:20 Darumb / das kein Fleisch durch des Gesetzes werck fur jm gerecht sein mag. Denn durch das Gesetze kompt erkentnis der Sünde.
+3:21 NV aber ist on zuthun des gesetzes / die Gerechtigkeit / die fur Gott gilt / offenbaret vnd bezeuget / durch das Gesetz vnd die Propheten.
+3:22 Jch sage aber von solcher gerechtigkeit fur Gott / die da kompt durch den glauben an Jhesum Christ / zu allen vnd auff alle / die da gleuben.
+3:23 DEnn es ist hie kein vnterscheid / Sie sind allzumal Sünder / vnd mangeln des Rhumes / den sie an Gott haben sollen /
+NOTE: Merck dis / da er saget (Sie sind alle sünder etc.) Jst das Heubtstück vnd der Mittelplatz dieser Epist. vnd der gantzen Schrifft / nemlich / Das alles sünde ist / was nicht durch das blut Christi erlöset / im glauben gerecht wird. Darumb fasse diesen Text wol / denn hie ligt darnider aller werck verdienst vnd rhum / wie er selbst hie saget / vnd bleibet al lein lauter Gottes gnade vnd ehre.
+3:24 Vnd werden on verdienst gerecht aus seiner Gnade / durch die Erlösung / so durch Christo Jhesu geschehen ist /
+3:25 Welchen Gott hat furgestellet zu einem Gnadenstuel / durch den glauben in seinem Blut / Da mit er die Gerechtigkeit / die fur jm gilt / darbiete / in dem / das er SVNDE VERGJBT / welche bis an her blieben war / vnter göttlicher gedult /
+NOTE: Die sünde kundte weder Gesetz noch kein gut werck wegnemen / Es muste Christus vnd die Vergebung thun.
+3:26 Auff das er zu diesen zeiten darböte die Gerechtigkeit / die fur jm gilt / Auff das er allein Gerecht sey / vnd gerecht mache den / der da ist des glaubens an Jhesu.
+3:27 Wo bleibt nu der Rhum? Er ist aus / Durch welch Gesetz? durch der werck gesetz? Nicht also / Sondern durch des glaubens gesetz.
+3:28 So halten wir es nu / Das der Mensch gerecht werde / on des Gesetzes werck / alleine durch den Glauben.
+3:29 Oder ist Gott alleine der Jüden Gott? Jst er nicht auch der Heiden Gott? Ja freilich auch der Heiden Gott.
+3:30 Sintemal es ist ein einiger Gott / der da gerecht machet die Beschneitung aus dem glauben / vnd die Vorhaut durch den glauben.
+3:31 Wie? Heben wir denn das Gesetz auff / durch den glauben? Das sey ferne / sondern wir richten das Gesetz auff.
+NOTE: Der Glaube erfüllet alle Gesetze / die werck erfüllen kein titel des Gesetzes.

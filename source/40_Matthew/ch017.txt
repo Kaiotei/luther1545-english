@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 17
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 VND nach sechs tagen / nam Jhesus zu sich Petrum vnd Jacobum vnd Johannem seinen Bruder / vnd füret sie beiseits auff einen hohen Berg /
+17:2 vnd ward verkleret fur jnen. Vnd sein Angesichte leuchtet wie die Sonne / vnd seine Kleider wurden weis als ein Liecht.
+17:3 Vnd sihe / da erschienen jnen Moses vnd Elias / die redten mit jm.
+17:4 Petrus aber antwortet / vnd sprach zu Jhesu / HErr / Hie ist gut sein / Wiltu / so wöllen wir drey Hütten machen / Dir eine / Mosi eine / vnd Elias eine.
+17:5 Da er noch also redete / sihe / da vberschattet sie eine liechte Wolcken. Vnd sihe / eine stimme aus der wolcken sprach / Dis ist mein lieber Son / an welchem ich wolgefallen habe / Den solt jr hören.
+XREF: Mar. 9; Luc. 9.
+17:6 DA das die Jünger höreten / fielen sie auff jr Angesichte / vnd erschracken seer.
+17:7 Jhesus aber trat zu jnen / rüret sie an / vnd sprach / Stehet auff / vnd fürchtet euch nicht.
+17:8 Da sie aber jre augen auffhuben / sahen sie niemand / denn Jhesum alleine.
+17:9 Vnd da sie vom Berge herab giengen / gebot jnen Jhesus / vnd sprach / Jr solt dis Gesicht niemand sagen / Bis des menschen Son von den Todten aufferstanden ist.
+17:10 VNd seine Jünger fragten jn / vnd sprachen / Was sagen denn die Schrifftgelerten / Elias müsse zuuor komen?
+17:11 Jhesus antwortet / vnd sprach zu jnen / Elias sol ja zuuor komen / vnd alles zu recht bringen.
+17:12 Doch ich sage euch / Es ist Elias schon komen / Vnd sie haben jn nicht erkand / sondern haben an jm gethan / was sie wolten. Also wird auch des menschen Son leiden müssen von jnen.
+17:13 Da verstunden die Jünger / das er von Johanne dem Teuffer zu jnen geredt hatte.
+17:14 VND da sie zu dem Volck kamen / trat zu jm ein Mensch / vnd fiel jm zu füssen /
+17:15 vnd sprach / HErr / erbarm dich vber meinen Son / Denn er ist Monsüchtig / vnd hat ein schweres leiden / Er fellt offt ins fewr / vnd offt ins wasser /
+17:16 Vnd ich hab jn zu deinen Jüngern bracht / vnd sie kundten jm nicht helffen.
+17:17 Jhesus aber antwortet / vnd sprach / O du vngleubige vnd verkerte Art / Wie lange sol ich bey euch sein? wie lange sol ich euch dulden? Bringet mir jn hieher.
+17:18 Vnd Jhesus bedrawete jn / Vnd der Teufel fur aus von jm / vnd der Knabe ward gesund zu der selbigen stunde.
+XREF: Mar. 9; Luc. 9.
+17:19 DA traten zu jm seine Jünger besonders / vnd sprachen / Warumb kundten wir jn nicht austreiben?
+17:20 Jhesus aber antwortet / vnd sprach zu jnen / Vmb ewers vnglaubens willen. Denn ich sage euch warlich / So jr glauben habt / als ein Senffkorn / so müget jr sagen zu diesem Berge / Heb dich von hinnen dort hin / So wird er sich heben / Vnd euch wird nichts vnmüglich sein.
+17:21 Aber diese Art feret nicht aus / denn durch beten vnd fasten.
+XREF: Luc. 17.
+17:22 DA sie aber jr wesen hatten in Galilea / sprach Jhesus zu jnen / Es ist zukünfftig / Das des menschen Son vberantwortet werde in der Menschen hende /
+17:23 vnd sie werden jn tödten / Vnd am dritten tage wird er aufferstehen. Vnd sie wurden seer betrübt.
+XREF: Mar. 9; Luc. 9.
+17:24 DA sie nu gen Capernaum kamen / giengen zu Petro die den Zinsgrosschen einamen / vnd sprachen / Pflegt ewer Meister nicht den Zinsgrosschen zu geben?
+17:25 Er sprach / Ja. Vnd als er heim kam / kam jm Jhesus zuuor / vnd sprach / Was dünckt dich Simon? Von wem nemen die Könige auff erden den zol oder zinse? von jren Kindern / oder von Frembden?
+17:26 Da sprach zu jm Petrus / von den frembden. Jhesus sprach zu jm / So sind die Kinder frey.
+NOTE: Wiewol Christus Frey war / gab er doch den zins seinem Nehesten zu willen. Also ist ein Christen seiner halben alles dings frey / vnd gibt sich doch seinem Nehesten willig zu dienst.
+17:27 Auff das aber wir sie nicht ergern / so gehe hin an das Meer / vnd wirff den angel / Vnd den ersten Fisch der auffer feret / den nim / vnd wenn du seinen Mund auffthust / wirstu einen Stater finden / Den selbigen nim vnd gib jn fur mich vnd dich.
+NOTE: Jst ein Lot / wenn es silber ist / so macht es ein halben gülden.

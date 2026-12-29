@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Nahum (Nahum) 1
+# German short name: Na
+# Folder: 34_Nahum
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJs ist die Last vber Nineue / vnd das Buch der Weissagung Nahum / von Elkos.
+1:2 DEr HERR ist ein eiueriger Gott / vnd ein Recher / Ja ein Recher ist der HERR / vnd zornig / Der HERR ist ein Recher wider seine Widersacher / vnd der es seinen Feinden nicht vergessen wird.
+1:3 Der HERR ist Gedültig vnd von grosser Krafft / fur welchem niemand vnschuldig ist / Er ist der HERR / des wege in Wetter vnd Sturm sind / vnd vnter seinen füssen dicker staube.
+NOTE: Wie im Rottenmeer / Exod. 14
+1:4 Der das Meer schilt vnd treuge macht / vnd alle Wasser vertrockent. Basan vnd Carmel verschmachten / vnd was auff dem berge Libanon blühet / verschmacht.
+1:5 Die Berge zittern fur jm / vnd die Hügel zergehen / das Erdreich bebet fur jm / Da zu der Weltkreis / vnd alle die drinnen wonen.
+1:6 Wer kan fur seinem zorn stehen? vnd wer kan fur seinem grim bleiben? Sein zorn brennet wie Fewr / vnd die Felsen zerspringen fur jm.
+1:7 DEr HERR ist gütig / vnd eine Feste zur zeit der not / Vnd kennet die / so auff jn trawen.
+1:8 Wenn die Flut vber her leufft / so macht ers mit der selbigen ein ende / Aber seine Feinde verfolget er mit finsternis.
+1:9 WAs gedenckt jr wider den HERRN? Er wirds doch ein ende machen / Es wird das Vnglück nicht zwey mal komen.
+1:10 Denn gleich als wenn die Dornen / so noch in einander wachsen / vnd im besten safft sind / verbrennet werden / wie gantz dürr stro /
+1:11 Also wird sein der Schalcksrat / der von dir kompt / vnd böses wider den HERRN gedencket.
+NOTE: Das ist / Der böse anschlag vnd fürnemen aus Nineue / wider das volck Juda / sie zu verderben / muste zunicht werden / da der am höchsten pochet. Wie Sanherib vnd RabSace geschach fur Jerusalem.
+XREF: Psal. 58.
+1:12 SO spricht der HERR / Sie komen so gerüst vnd mechtig / als sie wollen / Sollen sie doch vmbgehawen werden vnd da hin faren / Jch habe dich gedemütiget / Aber ich wil dich nicht widerumb demütigen.
+1:13 Als denn wil ich sein Joch / das du tregest / zubrechen / vnd deine Bande zureissen.
+1:14 Aber wider dich hat der HERR geboten / das deines namens same keiner mehr sol bleiben / vom Hause deines Gottes wil ich dich ausrotten / die Götzen vnd Bilder wil ich dir zum Grab machen / Denn du bist zu nicht worden.

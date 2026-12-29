@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 35
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 And Josia kept Passah to the LORD at Jerusalem, and slaughtered the Passah on the fourteenth day of the first month.
+NOTE: Passah kept in Josia's times.
+35:2 And he set the priests in their watch and strengthened them for their office in the house of the LORD.
+35:3 And he said to the Levites, who taught all Jsrael and were sanctified to the LORD: Put the holy ark in the house that Salomo the son of Dauid, the king of Jsrael, has built. You shall not carry it on the shoulders. So now serve the LORD your God and his people Jsrael.
+35:4 And arrange the houses of your fathers in your orders, as it is written down by Dauid the king of Jsrael and his son Salomo.
+35:5 And stand in the sanctuary according to the order of the fathers' houses among your brothers born of the people, also the order of the fathers' houses among the Levites.
+35:6 And slaughter the Passah, and sanctify yourselves, and arrange your brothers, that they do according to the word of the LORD through Mose.
+XREF: 4. Reg. 23.
+35:7 And Josia gave as a heave offering for the common man lambs and young goats (all for the Passah, for all who were present) in number thirty thousand, and three thousand cattle; and all of it from the goods of the king.
+35:8 But his princes gave as a heave offering willingly for the people and for the priests and Levites (namely Hilkia, Sacharja, and Jehiel, the princes in the house of God among the priests) for the Passah two thousand six hundred (lambs and goats), besides three hundred cattle.
+35:9 But Chananja, Semaja, Nethaneel, and his brothers Hasabja, Jeiel, and Josabad, the chiefs of the Levites, gave as a heave offering to the Levites for the Passah five thousand (lambs and goats), and besides five hundred cattle.
+35:10 So the service of God was arranged, and the priests stood in their place, and the Levites in their order according to the commandment of the king.
+35:11 And they slaughtered the Passah, and the priests took from their hands and sprinkled, and the Levites skinned them.
+35:12 And they took the burnt offerings from it, that they might give them among the portions of the fathers' houses in their common heap, to offer to the LORD, as it stands written in the book of Mose. So they did with the cattle also.
+35:13 And they cooked the Passah at the fire, as is fitting; but what was sanctified they cooked in pots, kettles, and pans, and they made it quickly for the common heap.
+35:14 But after that they also prepared for themselves and for the priests; for the priests, the children of Aaron, were busy with the burnt offering and fat until the night. Therefore the Levites had to prepare for themselves and for the priests, the children of Aaron.
+XREF: Sup. 29.
+35:15 And the singers, the children of Assaph, stood in their place according to the commandment of Dauid, and Assaph, and Heman, and Jedithun the beholder of the king; and the gatekeepers at all the gates. And they did not depart from their office, for the Levites their brothers prepared for them.
+35:16 So all the service of God of the LORD was arranged that day, that one kept Passah and made burnt offerings on the altar of the LORD according to the commandment of King Josia.
+35:17 So the children of Jsrael who were present kept Passah at that time, and the feast of the unleavened bread seven days.
+35:18 No Passah had been kept in Jsrael like this one from the time of Samuel the prophet, and no king of Jsrael had kept such a Passah as Josia kept, and the priests, Levites, all Juda, and what was present of Jsrael, and the inhabitants of Jerusalem.
+35:19 In the eighteenth year of the kingdom of Josia this Passah was kept.
+35:20 After this, when Josia had prepared the house, Necho the king in Egypt moved up to fight against Charchemis on the Phrath. And Josia went out to meet him.
+35:21 But he sent messengers to him and had him told: What have I to do with you, king of Juda? I do not come against you now, but I fight against a house, and God has said I should hurry. Leave off from God, who is with me, that he not destroy you. 4. Reg. 23.
+35:22 But Josia did not turn his face from him, but set himself to fight with him, and did not obey the words of Necho from the mouth of God, and came to fight with him on the plain by Megiddo.
+35:23 But the archers shot King Josia, and the king said to his servants: Lead me over, for I am badly wounded.
+NOTE: Josia mortally wounded, of which he also dies.
+35:24 And his servants took him from the chariot and drove him on his other chariot and brought him to Jerusalem. And he died and was buried among the graves of his fathers. And all Juda and Jerusalem mourned for Josia.
+35:25 And Jeremia lamented Josia, and all singers and singing-women spoke their laments over Josia until this day. And they made a custom of it in Jsrael. See, it is written among the laments.
+NOTE: Jeremia laments Josia.
+35:26 But what more is to be said of Josia, and his mercy according to the writing in the Law of the LORD,
+35:27 and his history, both the first and the last, see, that is written in the book of the kings of Jsrael and Juda.

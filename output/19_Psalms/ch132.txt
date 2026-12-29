@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 132
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+132:1 A song in the higher choir. Remember, LORD, Dauid and all his suffering,
+132:2 who swore to the LORD and vowed to the Mighty One of Jacob:
+XREF: 2. Reg. 7.
+132:3 I will not go into the hut of my house, nor lie down on the couch of my bed;
+132:4 I will not let my eyes sleep, nor my eyelids slumber,
+132:5 until I find a place for the LORD, a dwelling for the Mighty One of Jacob.
+132:6 See, we hear of it in Ephrata; we have found it in the field of the forest.
+NOTE: That is, of the same place.
+132:7 We will go into his dwelling, and worship before his footstool.
+132:8 LORD, rise up to your rest, you and the Ark of your might.
+NOTE: That is, of your dominion.
+XREF: 2. Par. 6.
+132:9 Let your priests clothe themselves with righteousness, and your saints rejoice.
+132:10 Do not take away the rule of your Anointed, for the sake of your servant Dauid.
+132:11 The LORD has sworn to Dauid a true oath, from which he will not turn: I will set the fruit of your body on your throne.
+XREF: Psal. 89.; Psal. 110.
+132:12 If your children keep my covenant and my testimony that I will teach them, then their children too shall sit on your throne forever.
+132:13 For the LORD has chosen Zion, and has delight to dwell there.
+132:14 This is my rest forever; here I will dwell, for it pleases me well.
+132:15 I will bless her food, and give her poor enough bread.
+132:16 Her priests I will clothe with salvation, and her saints shall be joyful.
+132:17 There the horn of Dauid shall rise; I have prepared a lamp for my Anointed.
+XREF: Luc. 1.
+132:18 His enemies I will clothe with shame, but over him his crown shall bloom.
+NOTE: That is, the kingdom.

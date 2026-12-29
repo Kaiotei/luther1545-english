@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 1
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Auch fielen die Moabiter abe von Jsrael da Ahab tod war.
+1:2 VND Ahasia fiel durchs gitter in seinem Saal zu Samaria / vnd ward kranck / Vnd sandte Boten / vnd sprach zu jnen / Gehet hin vnd fragt BaalSebub den Gott zu Ekron / Ob ich von dieser kranckheit genesen werde?
+NOTE: Baal Sebub.
+1:3 Aber der Engel des HERRN redet mit Elia dem Thisbiten / Auff vnd begegene den Boten des königs zu Samaria / vnd sprich zu jnen / Jst denn nu kein Gott in Jsrael / das jr hin gehet zu fragen BaalSebub / den Gott Ekron?
+1:4 Darumb / so spricht der HERR / Du solt nicht von dem Bette komen darauff du dich gelegt hast / sondern solt des tods sterben. Vnd Elia gieng weg.
+1:5 VND da die Boten wider zu jm kamen / sprach er zu jnen / Warumb kompt jr wider?
+1:6 Sie sprachen zu jm / Es kam vns ein Man er auff entgegen / vnd sprach zu vns / Gehet widerumb hin zu dem Könige / der euch gesand hat / vnd sprecht zu jm / So spricht der HERR / Jst denn kein Gott in Jsrael / das du hin sendest zu fragen BaalSebub / den Gott Ekron? Darumb soltu nicht komen von dem bette / darauff du dich gelegt hast / sondern solt des tods sterben.
+1:7 Er sprach zu jnen / Wie war der Man gestalt der euch begegenet / vnd solchs zu euch saget?
+1:8 Sie sprachen zu jm / Er hatte eine rauche Haut an / vnd einen leddern Gürtel vmb seine lenden. Er aber sprach / Es ist Elia der Thisbiter.
+1:9 VND er sandte hin zu jm einen Heubtman vber funffzig / sampt denselbigen funffzigen. Vnd da der zu jm hin auff kam / Sihe / da sas er oben auff dem berge / Er aber sprach zu jm / Du man Gottes / der König sagt / du solt er abe komen.
+1:10 Elia antwortet dem Heubtman vber funffzig / vnd sprach zu jm / Bin ich ein man Gottes / So falle fewr vom Himel vnd fresse dich vnd deine funffzige / Da fiel fewr vom Himel / vnd fras jn vnd seine funffzige.
+NOTE: Elia gebeut das fewr vom Himel fallen etc.
+XREF: Luc. 9.
+1:11 VND er sandte widerumb einen andern Heubtman vber funffzig zu jm / sampt seinen funffzigen. Der antwortet / vnd sprach zu jm / Du man Gottes / so spricht der König / Kom eilends er ab.
+1:12 Elia antwortet / vnd sprach / Bin ich ein man Gottes / So falle fewr vom Himel / vnd fresse dich vnd deine funffzige. Da fiel das fewr Gottes vom Himel / vnd frass jn vnd seine funffzige.
+1:13 DA sandte er widerumb den dritten Heubtman vber funffzig / sampt seinen funffzigen. Da der zu jm hin auff kam / beuget er seine knie gegen Elia vnd flehet jm / vnd sprach zu jm / Du man Gottes / Las meine seele vnd die seele deiner Knechte dieser funffzigen fur dir etwas gelten.
+1:14 Sihe / das Fewr ist vom Himel gefallen / vnd hat die ersten zween Heubtmenner vber funffzig mit jren funffzigen gefressen / Nu aber las meine seele etwas gelten fur dir.
+1:15 Da sprach der Engel des HERRN zu Elia / Gehe mit jm hin ab / vnd furchte dich nicht fur jm. Vnd er macht sich auff / vnd gieng mit jm hin ab zum Könige /
+1:16 vnd er sprach zu jm / So spricht der HERR / Darumb / das du hast Boten hin gesand vnd lassen fragen BaalSebub den Gott zu Ekron / als were kein Gott in Jsrael / des wort man fragen möchte / So soltu von dem Bette nicht komen / darauff du dich gelegt hast / sondern solt des todtes sterben.
+1:17 Also starb er nach dem wort des HERRN / das Elia geredt hatte. Vnd Joram ward König an seine stat / im andern jar Joram des sons Josaphat des königs Juda / Denn er hatte keinen Son.
+1:18 Was aber mehr von Ahasia zu sagen ist / das er gethan hat / Sihe / das ist geschrieben in der Chronica der könige Jsrael.
+XREF: Jnfr. 3.

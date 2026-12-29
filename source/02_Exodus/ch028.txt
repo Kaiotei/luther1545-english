@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 28
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 VND solt Aaron deinen Bruder vnd seine Söne zu dir nemen / aus den kindern Jsrael / das er mein Priester sey / nemlich / Aaron vnd seine söne / Nadab / Abihu / Eleasar / vnd Jthamar.
+28:2 Vnd solt Aaron deinem Bruder heilige Kleider machen / die herrlich vnd schön seien.
+28:3 Vnd solt reden mit allen die eins weisen hertzen sind / die ich mit dem Geist der weisheit erfüllet habe / das sie Aaron kleider machen zu seiner Weihe / das er mein Priester sey.
+XREF: Exod. 39.
+28:4 DAS sind aber die Kleider die sie machen sollen / Das Schiltlin / Leibrock / Seidenrock / Engenrock / Hut vnd Gürtel. Also sollen sie heilige Kleider machen deinen bruder Aaron / vnd seinen Sönen / das er mein Priester sey.
+28:5 Dazu sollen sie nemen gold / gele seiden / scharlacken / rosinrot / vnd weisse seiden.
+XREF: Exod. 39.
+28:6 DEN Leibrock sollen sie machen von gold / geler seiden / scharlacken / rosinrot / vnd gezwirnter weisser seiden / künstlich /
+NOTE: Leibrock.
+28:7 Das er auff beiden achseln zusamen gefügt / vnd an beiden seiten zusamen gebunden werde.
+28:8 Vnd seine Gurt drauff / sol derselben kunst vnd wercks sein / von gold / geler seiden / scharlacken / rosinrot / vnd gezwirnter weisser seiden. Exod. 39.
+28:9 VND solt zween Onicherstein nemen / vnd drauff graben die Namen der kinder Jsrael /
+28:10 auff jglichen sechs namen / nach dem orden jrs Alters.
+28:11 Das soltu thun durch die Steinschneiter / die da Siegel graben / also / das sie mit gold vmbher gefasset werden.
+28:12 Vnd solt sie auff die schultern des Leibrocks hefften / das es Steine seien zum Gedechtnis fur die kinder Jsrael / Das Aaron jre namen auff seinen beiden schultern trage fur dem HERRN zum Gedechtnis.
+28:13 VND solt güldene Spangen machen /
+28:14 vnd zwo Keten von feinem golde mit zwey enden / aber die gelied in einander hengend / vnd solt sie an die Spangen thun.
+28:15 DAS Amptschiltlin soltu machen nach der kunst / wie den Leibrock / von gold / geler seiden / scharlacken / rosinrot vnd gezwirnter weisser seiden.
+NOTE: Ampt schiltlin.
+28:16 Vier ecket sol es sein vnd zwifach / eine hand breit sol seine lenge sein / vnd eine hand breit seine breite.
+28:17 Vnd solts füllen mit vier rigen vol Stein / Die erste rige sey / ein Sarder / Topaser / Smaragd.
+28:18 Die ander / ein Rubin / Saphir / Demand.
+28:19 Die dritte / ein Lyncurer / Achat / Amethist.
+28:20 Die vierde / ein Türkis / Onich / Japis. Jn gold sollen sie gefasset sein in allen rigen /
+28:21 vnd sollen nach den zwelff Namen der kinder Jsrael stehen / gegraben vom Steinschneiter / ein jglicher seines namens nach den zwelff Stemmen.
+XREF: Exod. 39.
+28:22 VND solt Keten zu dem Schiltlin machen / mit zwey enden / Aber die gelied in einander hengend / von feinem golde /
+28:23 vnd zween gülden Ringe an das Schiltlin / Also / das du die selben zween ringe hefftest an zwo ecken des Schiltlins /
+28:24 vnd die zwo gülden Keten / in die selben zween ringe an den beiden ecken des Schiltlins thust.
+28:25 Aber die zwey ende der zwo keten / soltu in zwo Spangen thun / vnd sie hefften auff die schultern am Leibrock gegenander vber.
+28:26 VND solt zween ander gülden Ringe machen / vnd an die zwo ander ecken des Schiltlins hefften an seinem ort / inwendig gegen dem Leibrock.
+28:27 Vnd solt aber zween gülden Ringe machen / vnd an die zwo ecken vnten am Leibrock gegen ander hefften / da der Leibrock zusamen gehet oben an den Leibrock künstlich.
+28:28 Vnd man sol das Schiltlin mit seinen Ringen / mit einer gelen Schnur an die ringe des Leibrocks knüpffen / das es auff dem künstlich gemachtem Leibrock hart anlige / vnd das Schiltlin sich nicht von dem Leibrock los mache.
+28:29 ALso sol Aaron die Namen der kinder Jsrael tragen in dem Amptschiltlin / auff seinem hertzen / wenn er in das Heilige gehet / zum gedechtnis fur dem HERRN allezeit.
+28:30 Vnd solt in das Amptschiltlin thun Liecht vnd Recht / das sie auff dem hertzen Aarons seien / wenn er eingehet fur den HERRN / vnd trage das Ampt der kinder Jsrael auff seinem hertzen / fur dem HERRN alle wege.
+NOTE: Vrim. Thumim.
+NOTE: Was das gewesen sey / weis man jtzt nicht mehr / Ebreisch heisst / Vrim vnd Thumim.
+XREF: Num. 27.
+28:31 DV solt auch den Seidenrock vnter den Leibrock machen / gantz von geler seiden.
+NOTE: Seiden rock.
+28:32 Vnd oben mitten in / sol ein Loch sein / vnd ein borte vmb das loch her zusamen gefalten / das nicht zureisse.
+28:33 Vnd vnten an seinem Saum / soltu Granatepffel machen von geler seiden / scharlacken / rosinrot / vmb vnd vmb / Vnd zwisschen die selben / güldene Schellen / auch vmb vnd vmb /
+28:34 das ein gülden Schelle sey / darnach ein Granatapffel / vnd aber ein gülden schelle / vnd wider ein Granatapffel / vmb vnd vmb / an dem saum desselben Seidenrocks.
+28:35 Vnd Aaron sol jn anhaben wenn er dient / das man seinen klang höre / wenn er aus vnd ein gehet in das Heilige fur dem HERRN / auff das er nicht sterbe.
+XREF: Eccl. 45.
+28:36 DV solt auch ein Stirnblat machen von feinem golde / vnd ausgraben / wie man die Siegel ausgrebt / die Heiligkeit des HERRN.
+NOTE: Stirnblat.
+28:37 Vnd solts hefften an eine gele Schnur / fornen an den Hut
+28:38 auff der stirn Aaron / Das also Aaron trage die missethat des Heiligen / das die kinder Jsrael heiligen in allen Gaben jrer heiligung / Vnd es sol alle weg an seiner Stirn sein / das er sie versüne fur dem HERRN.
+28:39 DV solt auch den Engenrock machen von weisser seiden / vnd einen Hut von weisser seiden machen / vnd einen gestickten Gürtel.
+NOTE: Engerock.
+28:40 VND den Sönen Aaron soltu Röcke / Gürtel vnd Hauben machen / die herrlich vnd schön seien.
+28:41 Vnd solt sie deinem bruder Aaron sampt seinen Sönen anziehen / Vnd solt sie salben / vnd jre hende füllen / vnd sie weihen / das sie meine Priester seien.
+NOTE: Dis füllen ist ein Ebreische sprach / der man mus gewonen. Vnd war das / wie im folgenden Capitel stehet / Das in der weihe den Priestern die hende mit Opffer gefüllet wurden fur dem HERRN.
+28:42 Vnd solt jnen leinen Niderkleid machen / zu bedecken das fleisch der scham / von den lenden bis an die hüfften.
+28:43 Vnd Aaron vnd seine Söne sollen sie anhaben / wenn sie in die Hütten des Stiffts gehen / oder hin zu tretten zum Altar / das sie dienen in dem Heiligthum / das sie nicht jre missethat tragen / vnd sterben müssen / Das sol jm vnd seinem Samen nach jm ein ewige Weise sein.
+XREF: Leui. 8.

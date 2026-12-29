@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 7
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 THu nicht böses / So widerferet dir nicht böses /
+7:2 Halt dich vom vnrechten / So trifft dich nicht vnglück.
+7:3 See nicht auff den Acker der vngerechtigkeit / So wirstu sie nicht erndten siebenfeltig.
+7:4 DRinge dich nicht in Empter fur Gott / vnd ringe nicht nach gewalt beim Könige.
+7:5 Las dichs nicht düncken fur Gott / du seiest tüchtig gnug dazu / vnd las dich nicht düncken beim Könige / du seiest weise gnug dazu.
+7:6 Las dich nicht verlangen Richter zu sein / Denn durch dein vermügen / wirstu nicht alles vnrecht zu recht bringen / Du möchtest dich entsetzen fur einem Gewaltigen / vnd das Recht mit schanden fallen lassen.
+7:7 RJcht nicht Auffruhr an in der Stad / vnd henge dich nicht an den Pöbel /
+NOTE: Wer gern empor were / der henget Leute an sich vnd machet auffrhur / wil alle sache bessern / vnd alles vnrecht zu recht bringen / Vnd meinet / Gott solle sein gebet vnd gute meinungen ansehen.
+7:8 Auff das du nicht tragen müssest zweifeltige schuld / Denn es wird keine vngestrafft bleiben.
+7:9 Dencke auch nicht / Gott wird dafur / mein gros Opffer ansehen / vnd wenn ich dafur dem allerhöhesten Gott opffere / so wird ers annemen.
+7:10 WEnn du betest / so zweiuel nicht /
+7:11 Vnd sey nicht lass / Almosen zu geben.
+7:12 SPotte des Betrübten nicht / Denn es ist einer / der kan beide nidrigen vnd erhöhen.
+7:13 STiffte nicht Lügen wider deinen Bruder / noch wider deinen Freund /
+7:14 Gewehne dich nicht an die lügen / Denn das ist eine schedliche gewonheit.
+7:15 SEy nicht Wesschafftig bey den Alten / Vnd wenn du betest / so mache nicht viel wort.
+XREF: Matt. 6.
+7:16 OB dirs sawr wird mit deiner Narung vnd Ackerwerck / das las dich nicht verdriessen / Denn Gott hats so geschaffen.
+NOTE: Virg. Faelices agricolas, bona si sua norint, Sed non sunt digni nosse.
+XREF: Gen. 3.
+7:17 VErlas dich nicht drauff / das der Hauffe gros ist / mit denen du vbel thust /
+7:18 Sondern gedencke / das dir die straffe nicht ferne ist.
+7:19 Darumb demütige dich von hertzen / Denn Fewr vnd Würme ist rache vber die Gottlosen.
+7:20 VBergib deinen Freund vmb keines Guts willen / Noch deinen trewen Bruder vmb des besten Golds willen.
+7:21 SCheide dich nicht von einer vernünfftigen vnd fromen Frawen / Denn sie ist edler weder kein Gold.
+7:22 EJnen trewen Knecht vnd vleissigen Erbeiter / halt nicht vbel /
+7:23 Einen fromen Knecht habe lieb / Vnd hindere jn nicht / wo er frey werden kan.
+XREF: Jnfr. 33.
+7:24 HAstu Viehe / so warte sein / Vnd treget dirs nutz / so behalt sie.
+7:25 HAstu Kinder / so zeuch sie / Vnd beuge jren Hals von jugent auff.
+7:26 HAstu Töchter / so beware jren Leib / Vnd verwehne sie nicht.
+7:27 BErate deine Tochter / so hastu ein gros werck gethan / Vnd gib sie einem vernünfftig Man.
+7:28 HAstu ein Weib / das dir liebet / So las dich nicht von jr wenden / sie zuuerstossen / Vnd vertraw der Feindseligen nicht.
+NOTE: Das ist auff Jüdisch geredt / da ein Eheweib das ander ausbeis. Aber bey vns / heissts so viel / als gleube nicht / was dir furgeblewet wird / wider dein Weib von bösen meulern / die dir heucheln / vnd jr gram sind.
+7:29 EHre deinen Vater von gantzem hertzen / vnd vergiss nicht / wie sawr du deiner Mutter worden bist /
+7:30 Vnd dencke / das du von jnen geborn bist / Vnd was kanstu jnen dafur thun / das sie an dir gethan haben?
+XREF: Sup. 3.
+7:31 FVRchte den HERRN von gantzem hertzen / Vnd halt seine Priester in allen ehren. LJebe den der dich gemacht hat von allen krefften / Vnd seine Diener verlas nicht. Summa.
+7:32 FVrchte den HERRN / vnd ehre den Priester /
+7:33 Vnd gib jnen jr Teil / wie dir geboten ist /
+7:34 von den Erstlingen vnd Schuldopffern
+7:35 vnd Hebopffern / vnd was mehr geheiliget wird zum Opffer / vnd allerley heilige Erstlinge.
+7:36 REiche dem Armen deine hand / Auff das du reichlich gesegnet werdest /
+7:37 Vnd deine wolthat dich angeneme mache / fur allen lebendigen Menschen / Ja beweise auch an den Todten deine wolthat.
+NOTE: Sie zuuerhüllen vnd ehrlich zu begraben / vmb Gottes vnd der Aufferstehung willen.
+7:38 LAs die Weinenden nicht on trost / Sondern trawre mit den Trawrigen.
+XREF: Rom. 12.
+7:39 BEschwere dich nicht die Krancken zu besuchen / Denn vmb des willen wirstu geliebet werden.
+7:40 WAs du thust / so bedencke das ende / So wirstu immer mehr vbels thun.

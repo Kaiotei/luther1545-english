@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Galatians (Galater) 5
+# German short name: Gal
+# Folder: 48_Galatians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 So now stand in the freedom with which Christus has freed us, and do not let yourselves be caught again in the servile yoke.
+5:2 See, I, Paulus, say to you: if you let yourselves be circumcised, then Christus is of no use to you.
+5:3 I testify again to everyone who lets himself be circumcised, that he is still bound to do the whole Law.
+NOTE: For without faith no heart is pure; without purity of heart no work is right and pure.
+5:4 You have lost Christum, you who want to become righteous through the Law, and are fallen from grace.
+5:5 But we wait in the Spirit, through faith, for the righteousness for which one must hope.
+5:6 For in Christo Jhesu neither circumcision nor foreskin counts for anything, but faith that is active through love.
+5:7 You were running finely. Who has held you up, not to obey the truth?
+5:8 Such persuading is not from him who has called you.
+5:9 A little sourdough sours the whole dough.
+5:10 I am confident of you in the Lord that you will be minded nothing otherwise. But whoever confuses you will bear his verdict, be he who he will.
+5:11 But I, dear brothers, if I still preach circumcision, why then do I suffer persecution? Then the offense of the cross would have ceased.
+5:12 Would God that they also were rooted out who destroy you.
+5:13 But you, dear brothers, are called to freedom. Alone see to it that you do not give room to the flesh through the freedom, but through love serve one another.
+NOTE: Those do that who say, since faith does everything, we will do nothing good, and rely on faith.
+5:14 For all laws are fulfilled in one word, in this: Love your neighbor as yourself.
+5:15 But if you bite and devour one another, then see to it that you are not consumed by one another.
+5:16 But I say, walk in the Spirit, so you will not accomplish the lusts of the flesh.
+5:17 For the flesh lusts against the Spirit, and the Spirit against the flesh. These same are against one another, so that you do not do what you will.
+5:18 But if the Spirit governs you, then you are not under the Law.
+5:19 But manifest are the works of the flesh, such as are adultery, fornication, uncleanness, lewdness,
+5:20 idolatry, sorcery, enmity, quarreling, envy, anger, strife, discord, factions, hatred, murder,
+5:21 drunkenness, gluttony, and the like. Of which I have told you before, and tell you still before, that those who do such things will not inherit the kingdom of God.
+5:22 But the fruit of the Spirit is love, joy, peace, patience, friendliness, kindness, faith, gentleness, chastity.
+5:23 Against such the Law is not.
+5:24 But those who belong to Christum crucify their flesh together with the lusts and desires.
+5:25 If we live in the Spirit, then let us also walk in the Spirit.
+5:26 Let us not be greedy for vain honor, to provoke and to hate one another.

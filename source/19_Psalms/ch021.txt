@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 21
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 Ein Psalm Dauids / vor zu singen.
+21:2 HERR / Der König frewet sich in deiner Krafft / Vnd wie seer frölich ist er vber deiner Hülffe.
+21:3 Du gibst jm seines hertzen wundsch / Vnd wegerst nicht was sein mund bittet / Sela.
+21:4 Denn du vberschüttest jn mit guten Segen / Du setzest eine güldene Krone auff sein Heubt.
+21:5 Er bittet dich vmbs Leben / So gibstu jm langs Leben jmer vnd ewiglich.
+21:6 Er hat grosse Ehre an deiner Hülffe / Du legest Lob vnd Schmuck auff jn.
+21:7 Denn du setzest jn zum Segen ewiglich / Du erfrewest jn mit freuden deines Andlitzs.
+21:8 Denn der König hoffet auff den HERRN / Vnd wird durch die Güte des Höhesten fest bleiben.
+21:9 DEine Hand wird finden alle deine Feinde / Deine Rechte wird finden / die dich hassen.
+21:10 Du wirst sie machen wie einen Fewrofen / wenn du drein sehen wirst / Der HERR wird sie verschlingen in seinem zorn / Fewr wird sie fressen.
+21:11 Jre frucht wirstu vmbbringen vom Erdboden / Vnd jren Samen von den Menschen kindern.
+21:12 Denn sie gedachten dir vbels zu thun / Vnd machten anschlege / die sie nicht kundten ausfüren.
+21:13 Denn du wirst sie zur Schuldern machen / Mit deiner Sehnen wirstu gegen jr Andlitz zielen.
+NOTE: Das sie jmer tragen vnd vnglück leiden müssen.
+21:14 HERR erhebe dich in deiner Krafft / So wöllen wir singen vnd loben deine Macht.

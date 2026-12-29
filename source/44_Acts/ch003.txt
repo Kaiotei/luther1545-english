@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 3
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 PEetrus aber vnd Johannes giengen mit einander hin auff in den Tempel vmb die neunde stunde / da man pflegt zu beten.
+3:2 Vnd es war ein Man / Lam von Mutterleibe / der lies sich tragen / Vnd sie satzten jn teglich fur des Tempels thür / die da heisset die Schöne / das er bettelte das Almosen von denen / die in den Tempel giengen.
+3:3 Da er nu sahe Petrum vnd Johannem / das sie wolten zum Tempel hin ein gehen / bat er vmb ein Almosen.
+3:4 Petrus aber sahe jn an mit Johanne / vnd sprach / Sihe vns an.
+3:5 Vnd er sahe sie an / wartet / das er etwas von jnen empfienge.
+3:6 Petrus aber sprach / Silber vnd gold habe ich nicht / was ich aber habe / das gebe ich dir. Jm namen Jhesu Christi von Nazareth / stehe auff / vnd wandele.
+3:7 Vnd greiff jn bey der rechten Hand / vnd richtet jn auff. Also balde stunden seine Schenckel vnd Knöchel feste /
+3:8 sprang auff / kund gehen vnd stehen / vnd gieng mit jnen in den Tempel / wandelte vnd sprang / vnd lobete Gott.
+3:9 VND es sahe jn alles Volck wandeln vnd Gott loben.
+3:10 Sie kandten jn auch / das ers war / der vmb das Almosen gesessen hatte fur der schönen thür des Tempels. Vnd sie wurden vol wunderns vnd entsetzens / vber dem / das jm widerfaren war.
+3:11 Als aber dieser Lamer / der nu gesund war / sich zu Petro vnd Johanne hielt / lieff alles Volck zu jnen in die Halle / die da heisset Salomonis / vnd wunderten sich.
+3:12 ALs Petrus das sahe / antwortet er dem Volck / Jr Menner von Jsrael / was wundert jr euch darüber? Oder was sehet jr auff vns / als hetten wir diesen wandeln gemacht / durch vnser eigen krafft oder verdienst?
+NOTE: S. Peters predigt.
+NOTE: Heiligkeit oder wirdigkeit.
+3:13 Der Gott Abraham vnd Jsaac vnd Jacob / der Gott vnser Veter / hat sein Kind Jhesum verkleret / Welchen jr vberantwortet vnd verleugnet habt fur Pilato / Da derselbige vrteilet jn los zu lassen.
+3:14 Jr aber verleugnetet den Heiligen vnd Gerechten / vnd batet / das man euch den Mörder schencket /
+3:15 Aber den Fürsten des Lebens habt jr getödtet. Den hat Gott aufferwecket von den todten / Des sind wir Zeugen.
+NOTE: Der das Heubt vnd der Erst ist / so von Todten aufferweckt / vnd durch den wir alle lebendig werden.
+3:16 Vnd durch den glauben an seinen Namen / hat er an Diesem / den jr sehet vnd kennet / bestetiget seinen Namen / vnd der glaube durch jn / hat diesem gegeben diese gesundheit fur ewren augen.
+NOTE: Denn durch Christum gleuben wir an Gott.
+3:17 NV lieben Brüder / Jch weis / das jrs durch vnwissenheit gethan habt / wie auch ewer Obersten.
+3:18 GOTT aber / was er durch den Mund aller seiner Propheten zuuor verkündiget hat / wie Christus leiden solt / hats also erfüllet.
+3:19 So thut nu Busse vnd bekeret euch / das ewer sünde vertilget werden /
+3:20 Auff das da kome die zeit der erquickung / fur dem Angesichte des HERRN / wenn er senden wird / Den / der euch itzt zuuor geprediget wird / Jhesum Christ /
+NOTE: / vnd nicht zum schrecken / oder schande.
+3:21 welcher mus den Himel einnemen / bis auff die zeit / da er wider bracht werde / alles / was Gott geredt hat / durch den mund aller seiner heiligen Propheten / von der Welt an.
+XREF: 1. Cor. 2.
+3:22 DEnn Moses hat gesagt zu den Vetern / Einen Propheten wird euch der HERR ewer Gott erwecken / aus ewren Brüdern / gleich wie mich / Den solt jr hören in allem / das er zu euch sagen wird.
+3:23 Vnd es wird geschehen / welche Seele den selbigen Propheten nicht hören wird / Die sol vertilget werden aus dem Volck.
+3:24 Vnd alle Propheten von Samuel an vnd hernach / wie viel jr geredt haben / die haben von diesen Tagen verkündiget.
+XREF: Deut. 18.
+3:25 JR seid der Propheten vnd des Bunds kinder / welchen Gott gemacht hat mit ewren Vetern / da er sprach zu Abraham / Durch deinen Samen sollen gesegenet werden alle Völcker auff Erden.
+NOTE: Er schweiget / des Bunds Mosi / vnd des Gesetzs / Vnd nennet den Bund Abrahe / welcher war ein Bund der gnaden vnd nicht der werck.
+3:26 Euch zu fodderst hat Gott aufferweckt sein Kind Jhesum / vnd hat jn zu euch gesand / euch zu segenen / Das ein jglicher sich bekere von seiner bosheit.
+NOTE: Ausser dem glauben heisset er alle Heiligkeit / eitel bosheit / Denn er redet zu allen Jüden / beide fromen vnd bösen. petrus vnd Johannes eingesetzt etc.
+XREF: Gen. 12; Gen. 22.

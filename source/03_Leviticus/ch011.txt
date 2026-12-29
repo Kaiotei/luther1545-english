@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 11
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VND der HERR redet mit Mose vnd Aaron / vnd sprach zu jnen /
+11:2 Redet mit den kindern Jsrael / vnd sprecht / Das sind die Thier die jr essen solt vnter allen thieren auff Erden.
+11:3 Alles was die klawen spaltet / vnd wider kewet vnter den Thieren / das solt jr essen.
+11:4 Was aber widerkewet / vnd hat klawen / vnd spaltet sie doch nicht / als das Kamel / Das ist euch vnrein / vnd solts nicht essen.
+11:5 Die Caninichen widerkewen wol / aber sie spalten die Klawen nicht / Darumb sind sie vnrein.
+11:6 Der Hase widerkewet auch / aber er spaltet die klawen nicht / Darumb ist er euch vnrein.
+11:7 Vnd ein Schwein spaltet wol die klawen / aber es widerkewet nicht / Darumb sols euch vnrein sein.
+11:8 Von dieser fleisch solt jr nicht essen / noch jr Ass anrüren / Denn sie sind euch vnrein.
+XREF: Deut. 14.
+11:9 DJS solt jr essen vnter dem das in wassern ist. Alles was Flosfeddern vnd Schuppen hat in wassern / im meer vnd bechen / solt jr essen.
+NOTE: Reine vnd vnreine Fisch.
+11:10 Alles aber was nicht Flosfeddern vnd Schuppen hat / im meer vnd bechen / vnter allem das sich reget in wassern / vnd allem was lebt im wasser / sol euch eine Schew sein /
+11:11 das jr von jrem fleisch nicht esset / vnd fur jrem Ass euch schewet.
+11:12 Denn alles was nicht flosfeddern vnd schupen hat in Wassern / solt jr schewen.
+11:13 VND dis solt jr schewen vnter den Vogeln / das jrs nicht esset / Den Adeler / den Habicht / den Fischar /
+11:14 den Geyer / den Weihe / vnd was seiner art ist.
+11:15 Vnd alle Raben mit jrer art /
+11:16 den Straus / die Nachteule / den Kuckuc / den Sperber mit seiner art.
+11:17 Das Kützlin / den Schwan / den Huhu /
+11:18 die Fleddermaus / die Rordomel /
+11:19 den Storck / den Reiger / den Heher mit seiner art / die Widhop / vnd die Schwalbe.
+11:20 Alles auch was sich reget vnter den Vogeln / vnd gehet auff vier füssen / das sol euch eine Schew sein.
+11:21 DOch das solt jr essen von Vogeln / das sich reget vnd gehet auff vier Füssen / vnd nicht mit zweien Beinen auff erden hüpffet /
+NOTE: Reine Vogel.
+NOTE: Diese vier Thier sind in vnsern landen nicht / wie wol gemeiniglich Arbe vnd Hagab fur Hewschrecken gehalten werden / die auch vierfüssig vogel sind. Aber es ist gewisser diese Ebreische namen zu brauchen / wie wir mit Haleluia vnd andern frembder sprach namen thun.
+11:22 von den selben müget jr essen / als da ist / Arbe mit seiner art / vnd Selaam mit seiner art / vnd Hargol mit seiner art / vnd Hagab mit jrer art.
+11:23 Alles aber was sonst vier füsse hat vnter den Vogeln / sol euch eine schew sein /
+11:24 vnd solt sie vnrein achten. Wer solcher Ass anrüret / der wird vnrein sein / bis auff den abend.
+11:25 Vnd wer dieser Ass eines tragen wird / sol seine kleider wasschen / vnd wird vnrein sein / bis auff den abend.
+11:26 DArumb alles Thier das klawen hat / vnd spaltet sie nicht / vnd widerkewet nicht / das sol euch vnrein sein / Wer es anrüret wird vnrein sein.
+11:27 Vnd alles was auff tappen gehet / vnter den Thieren die auff vier füssen gehen / sol euch vnrein sein / Wer jr Ass anrüret / wird vnrein sein bis auff den abend.
+11:28 Vnd wer jr Ass tregt / sol seine kleider wasschen / vnd vnrein sein / bis auff den abend / Denn solche sind euch vnrein.
+11:29 DJese sollen euch auch vnrein sein vnter den Thieren / die auff erden kriechen / Die Wisel / die Maus / die Kröte / ein jglichs mit seiner art.
+11:30 Der Jgel / der Molch / die Aydex / der Blindschleich / vnd der Maulworff.
+11:31 Die sind euch vnrein vnter allem das da kreucht / Wer jr Ass anrüret / der wird vnrein sein / bis an den abend.
+11:32 Vnd alles worauff ein solch tod Ass fellet / das wird vnrein / es sey allerley hültzen gefess / oder kleider / oder fell / oder sack / vnd alles gerete / da mit man etwas schaffet / sol man ins wasser thun / vnd ist vnrein / bis auff den abend / als denn wirds rein.
+11:33 ALlerley erden gefess / wo solcher Ass eines drein fellet / wird alles vnrein was drinnen ist / vnd solts zubrechen.
+11:34 Alle speise die man isset / so solch wasser drein kompt / ist vnrein. Vnd aller tranck den man trinckt / in allerley solchem gefess / ist vnrein.
+11:35 Vnd alles worauff ein solch Ass fellet / wird vnrein / es sey ofen oder kessel / so sol mans zubrechen / denn es ist vnrein / vnd sol euch vnrein sein.
+11:36 Doch die Brünne vnd kolke / vnd teiche sind rein. Wer aber jr Ass anrüret ist vnrein.
+11:37 VND ob ein solch Ass fiel auff Samen den man geseet hat / so ist er doch rein.
+11:38 Wenn man aber wasser vber den Samen gösse / vnd fiele darnach ein solch Ass drauff / so würde er euch vnrein.
+11:39 WEnn ein Thier stirbt / das jr essen müget / wer das Ass anrüret / der ist vnrein bis an den abend.
+11:40 Wer von solchem Ass isset / der sol sein kleid wasschen / vnd wird vnrein sein bis an den abend. Also / wer auch tregt ein solch Ass / sol sein kleid wasschen / vnd wird vnrein sein bis an den abend.
+11:41 WAs auff erden schleicht / das sol euch eine Schew sein / vnd man sols nicht essen.
+11:42 Vnd alles was auff dem Bauch kreucht / vnd alles was auff vier oder mehr füssen gehet / vnter allem das auff erden schleicht / solt jr nicht essen / Denn es sol euch eine schew sein.
+11:43 Macht ewre Seelen nicht zum schewsal / vnd verunreiniget euch nicht an jnen / das jr euch besuddelt.
+11:44 DEnn ich bin der HERR ewr Gott / Darumb solt jr euch heiligen / das jr heilig seid / denn ich bin Heilig. Vnd solt nicht ewer Seelen verunreinigen an jrgent einem kriechenden Thier / das auff erden schleicht /
+11:45 Denn ich bin der HERR / der euch aus Egyptenland gefüret hat / das ich ewr Gott sey / Darumb solt jr heilig sein / denn ich bin Heilig.
+XREF: Leui. 19.; 1. Pet. 1.
+11:46 DJs ist das Gesetz von den Thieren vnd Vogeln / vnd allerley kriechenden Thieren im wasser / vnd allerley thieren die auff Erden schleichen /
+11:47 Das jr vnterscheiden kündet / was vnrein vnd rein ist / Vnd welchs Thier man essen / vnd welchs man nicht essen sol.

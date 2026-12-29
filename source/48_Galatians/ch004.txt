@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Galatians (Galater) 4
+# German short name: Gal
+# Folder: 48_Galatians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 JCH sage aber / So lange der Erbe ein Kind ist / so ist vnter jm vnd einem Knechte kein vnterscheid / ob er wol ein Herr ist aller güter /
+4:2 Sondern er ist vnter den Furmünden vnd Pflegern / bis auff die bestimpte zeit vom Vater.
+4:3 Also auch wir / da wir Kinder waren / waren wir gefangen vnter den eusserlichen Satzungen.
+4:4 Da aber die zeit erfüllet ward / sandte Gott seinen Son / geborn von einem Weibe / vnd vnter das Gesetz gethan /
+4:5 Auff das er die / so vnter dem Gesetz waren / erlöset / Das wir die Kindschafft empfiengen.
+4:6 Weil jr denn Kinder seid / hat Gott gesand den geist seines Sons in ewre hertzen / der schreiet / Abba / lieber Vater.
+4:7 Also ist nu hie kein Knecht mehr / sondern eitel Kinder / Sinds aber Kinder / so sinds auch Erben Gottes / durch Christum.
+XREF: Rom. 8.
+4:8 ABer zu der zeit / da jr Gott nicht erkandtet / dienet jr denen / die von natur nicht Götter sind.
+4:9 Nu jr aber Gott erkand habt (Ja viel mehr von Gott erkand seid) Wie wendet jr euch denn vmb / wider zu den schwachen vnd dürfftigen Satzungen / welchen jr von newes an dienen wolt?
+4:10 Jr haltet Tage vnd Monden / vnd Feste vnd Jarzeit /
+4:11 Jch fürchte ewer / das ich nicht vieleicht vmb sonst habe an euch geerbeitet.
+4:12 Seid doch wie ich / denn ich bin wie jr. Lieben Brüder (Jch bitte euch) Jr habt mir kein Leid gethan.
+4:13 Denn jr wisset / das ich euch in schwacheit nach dem fleisch / das Euangelium geprediget habe / zum ersten mal /
+4:14 vnd meine anfechtungen / die ich leide nach dem fleisch / habt jr nicht verachtet noch verschmecht / Sondern als einen Engel Gottes namet jr mich auff / ja als Christum Jhesum.
+4:15 Wie waret jr dazu mal so selig? Jch bin ewer Zeuge / das / wenn es müglich gewesen were / jr hettet ewer Augen ausgerissen / vnd mir gegeben.
+4:16 Bin ich denn also ewer Feind worden / das ich euch die warheit furhalte?
+4:17 SJe eiuern vmb euch nicht fein / Sondern sie wollen euch von mir abfellig machen / das jr vmb sie solt eiuern.
+4:18 Eiuern ist gut / wens jmerdar geschicht vmb das Gute / vnd nicht allein wenn ich gegenwertig bey euch bin.
+4:19 Meine lieben Kinder / welche ich abermal mit engsten gebere / bis das Christus in euch eine gestalt gewinne.
+4:20 Jch wolt aber / das ich jtzt bey euch were / vnd meine stimme wandeln kündte / Denn ich bin jrre an euch.
+4:21 SAget mir / die jr vnter dem Gesetz sein wolt / Habt jr das Gesetz nicht gehöret?
+4:22 Denn es stehet geschrieben / Das Abraham zwene Söne hatte / Einen von der Magd / Den andern von der Freien.
+4:23 Aber der von der Magd war / ist nach dem Fleisch geboren / Der aber von der Freien / ist durch die Verheissung geboren /
+4:24 Die wort bedeuten etwas. Denn das sind die zwey Testament / Eins von dem berge Sina / das zur Knechtschafft gebirt / welches ist die Agar /
+4:25 Denn Agar heisset in Arabia der berg Sina / vnd langet bis gen Jerusalem / das zu dieser zeit ist / vnd ist dienstbar mit seinen Kindern.
+XREF: Gen. 16; Gen. 21.
+4:26 ABer das Jerusalem / das droben ist / das ist die Freie / die ist vnser aller Mutter.
+4:27 Denn es stehet geschrieben / Sey frölich du Vnfruchtbare / die du nicht gebierest / vnd brich er für vnd ruffe / die du nicht schwanger bist / Denn die Einsame hat viel mehr Kinder / Denn die den Man hat.
+4:28 Wir aber / lieben Brüder / sind Jsaac nach / der verheissunge Kinder.
+4:29 Aber gleich wie zu der zeit / der nach dem Fleisch geboren war / verfolgete denen / der nach dem Geist geborn war / Also gehet es jtzt auch.
+4:30 Aber was spricht die Schrifft. Stos die Magd hin aus mit jrem Son / Denn der magd Son sol nicht erben mit dem Son der Freien.
+4:31 So sind wir nu / lieben Brüder / nicht der magd Kinder / Sondern der Freien.
+XREF: Jesa. 54; Rom. 9; Gen. 21.

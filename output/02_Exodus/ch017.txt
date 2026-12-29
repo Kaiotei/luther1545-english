@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 17
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 And the whole congregation of the children of Jsrael moved out of the wilderness Sin, by their day's journeys, as the LORD commanded them, and camped in Raphidim. There the people had no water to drink.
+NOTE: Raphidim.
+17:2 And they quarreled with Mose and said, Give us water, that we may drink. Mose said to them, Why do you quarrel with me? Why do you tempt the LORD?
+NOTE: Jsrael murmurs that it has no water, etc.
+17:3 But when the people thirsted there for water, they murmured against Mose and said, Why have you let us go out of Egypten, that you let us, our children, and cattle die of thirst?
+XREF: Num. 20.
+17:4 Mose cried to the LORD and said, What shall I do with this people? It is not far off; they will yet stone me.
+17:5 The LORD said to him, Go ahead before the people, and take some elders of Jsrael with you, and take your staff in your hand, with which you struck the water, and go.
+17:6 See, I will stand there before you on a rock in Horeb; there you shall strike the rock, so water will run out of it, that the people may drink. Mose did so before the elders of Jsrael.
+17:7 Then one called the place Massa and Meriba, for the sake of the quarreling of the children of Jsrael, and because they had tempted the LORD and said, Is the LORD among us or not?
+NOTE: It means temptation.
+NOTE: It means quarrel.
+XREF: Num. 20.; Psal. 78.; Psal. 95.; 1. Cor. 10.
+17:8 Then Amalek came and fought against Jsrael in Raphidim.
+NOTE: Amalek fights against Jsrael and is beaten, etc.
+17:9 And Mose said to Josua, Choose us men; go out and fight against Amalek. Tomorrow I will stand on the top of the hill and have the staff of God in my hand.
+17:10 And Josua did as Mose told him, that he fought against Amalek. But Mose and Aaron and Hur went up on the top of the hill.
+17:11 And as long as Mose held his hands up, Jsrael won; but when he let his hands down, Amalek won.
+17:12 But the hands of Mose were heavy; therefore they took a stone and laid it under him, that he sat on it. But Aaron and Hur held up his hands, one on each side; so his hands remained stiff until the sun went down.
+NOTE: Mose's hands heavy.
+17:13 And Josua damped down Amalek and his people through the edge of the sword.
+17:14 And the LORD said to Mose, Write this for a remembrance in a book, and commend it into the ears of Josua; for I will wipe out Amalek under heaven, so that one remembers him no more.
+17:15 And Mose built an altar and called it, The LORD Nissi.
+NOTE: That means, my banner.
+17:16 For he said, It is a brand-mark by the throne of the LORD, that the LORD will fight against Amalek from child to child's child.
+XREF: Num. 24.; 3. Reg. 15.

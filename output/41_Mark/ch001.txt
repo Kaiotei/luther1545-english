@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 1
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 This is the beginning of the Gospel of Jhesu Christo, the Son of God,
+1:2 as it stands written in the prophets, See, I send my angel before you, who shall prepare your way before you.
+1:3 It is a voice of a preacher in the wilderness, Prepare the way of the LORD, make his paths right.
+XREF: Mal. 3; Jesa. 40; Joh. 1.
+1:4 Johannes was in the wilderness, baptized, and preached of the baptism of repentance, for the forgiveness of sin.
+1:5 And the whole Jewish land went out to him, and those from Jerusalem, and they all let themselves be baptized by him in the Jordan, and confessed their sin.
+XREF: Mat. 3; Luc. 3.
+1:6 But Johannes was clothed with camel's hair, and with a leather belt around his loins, and ate locusts and wild honey.
+1:7 And he preached, and said, One comes after me who is stronger than I, before whom I am not sufficient to bend down and loose the straps of his shoes.
+1:8 I baptize you with water. But he will baptize you with the Holy Spirit.
+XREF: Joh. 1.
+1:9 And it happened at that same time that Jhesus came out of Galilee from Nazareth, and let himself be baptized by Johannes in the Jordan.
+1:10 And at once he climbed out of the water, and saw that the heaven opened. And the Spirit, just like a dove, came down upon him.
+1:11 And there happened a voice from heaven, You are my dear Son, in whom I am well pleased.
+XREF: Mat. 3; Luc. 3; Joh. 1.
+1:12 And at once the Spirit drove him into the wilderness.
+1:13 And he was there in the wilderness forty days, and was tried by Satan, and was with the animals, and the angels served him.
+XREF: Mat. 4; Luc. 4.
+1:14 But after Johannes was handed over, Jhesus came into Galilee, and preached the Gospel of the kingdom of God,
+1:15 and said, The time is fulfilled, and the kingdom of God has come near. Do repentance, and believe in the Gospel.
+XREF: Matt. 4; Luc. 4.
+1:16 But when he walked at the Galilean sea, he saw Simon and Andreas his brother, that they threw their nets into the sea, for they were fishers.
+1:17 And Jhesus said to them, Follow after me. I will make you fishers of humans.
+1:18 Thus at once they left their nets, and followed after him.
+1:19 And when he went a little on from there, he saw Jacobus the son of Zebedeus, and Johannes his brother, that they were mending the nets in the ship. And at once he called them.
+1:20 And they left their father Zebedeus in the ship with the day-laborers, and followed after him.
+XREF: Matt. 4; Luc. 5.
+1:21 And they went to Capernaum, and soon on the Sabbaths he went into the schools, and taught.
+1:22 And they were dismayed at his teaching, for he taught powerfully, and not like the Scripture-learned.
+NOTE: That is, his preaching was as of one who means it in earnest. And what he said had a power, and lived, as if it had hands and feet. Not like the rag-preachers, who spew and yawn, so that one gains disgust and abomination over it.
+XREF: Luc. 4; Matt. 7.
+1:23 And there was in their school a human, possessed with an unclean spirit, who cried,
+1:24 and said, Hold. What have we to do with you, Jhesu of Nazareth? Have you come to ruin us? I know who you are, the holy one of God.
+1:25 And Jhesus threatened him, and said, Be mute, and go out from him.
+1:26 And the unclean spirit tore him, and cried aloud, and went out from him.
+1:27 And they were all dismayed, so that they asked one another, and said, What is this? What kind of new teaching is this? He commands the unclean spirits with power, and they obey him.
+1:28 And his report soon sounded round about, into the border of Galilee.
+1:29 And they soon went out of the school, and came into the house of Simon and Andreas, with Jacobus and Johannes.
+1:30 And Simon's mother-in-law lay and had the fever, and at once they told him of her.
+1:31 And he stepped to her, and raised her up, and held her by the hand, and the fever soon left her. And she served them.
+XREF: Matt. 8; Luc. 4.
+1:32 But in the evening, when the sun had gone down, they brought to him every kind of sick person and possessed,
+1:33 and the whole city gathered before the door.
+1:34 And he helped many sick persons who were burdened with various plagues, and drove out many devils, and did not let the devils speak, for they knew him.
+1:35 And in the morning, before day, he stood up and went out. And Jhesus went into a waste place, and prayed there.
+1:36 And Petrus, with those who were with him, hurried after him.
+1:37 And when they found him, they said to him, Everyone seeks you.
+1:38 And he said to them, Let us go into the nearest cities, that I preach there also. For for that I have come.
+1:39 And he preached in their schools, in all Galilee, and drove out the devils.
+XREF: Luc. 4.
+1:40 And a set-out one came to him, who asked him, knelt before him, and said to him, If you will, you can well cleanse me.
+1:41 And Jhesus pitied him, and stretched out his hand, touched him, and said, I will do it. Be cleansed.
+1:42 And when he spoke thus, the setting-out went from him at once, and he became clean.
+1:43 And Jhesus threatened him, and drove him at once from himself,
+1:44 and said to him, See to it, that you tell no one anything. Rather, go, and show yourself to the priest, and offer for your cleansing what Moses has commanded, for a witness over them.
+1:45 But he, when he came out, began and told much of it, and made the event known, so that from then on he could no longer go openly in the city, but he was outside in the waste places. And they came to him from all ends.
+XREF: Matt. 8; Luc. 5; Leui. 14.

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 31
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 VND der HERR redet mit Mose vnd sprach /
+31:2 Sihe / Jch hab mit namen beruffen Bezaleel / den son Vri / des sons Hur / vom stam Juda /
+NOTE: Bezaleel.
+31:3 vnd hab jn erfüllet mit dem geist Gottes / mit weisheit vnd verstand vnd erkentnis / vnd mit allerley werck
+31:4 künstlich zu erbeiten am gold / silber / ertz /
+31:5 künstlich stein zu schneiten / vnd einzusetzen / vnd künstlich zimmern am holtz / zu machen allerley werck.
+31:6 Vnd sihe / Jch hab jm zugegeben Ahaliab den son Ahisamach / vom stam Dan / Vnd hab allerley Weisen die weisheit ins hertz gegeben / das sie machen sollen alles was ich dir geboten habe.
+31:7 Die Hütte des Stiffts / die Lade des Zeugnis / den Gnadenstuel drauff / vnd alle gerete der Hütten.
+31:8 Den Tisch vnd seine gerete / den feinen Leuchter vnd alle sein gerete. Den Reuchaltar /
+31:9 den Brandopffersaltar / mit alle seinem gerete / das Handfas mit seinem fus.
+31:10 Die Amptskleider / vnd die heiligen Kleider des Priesters Aarons / vnd die kleider seiner Söne zum Priesterthum.
+31:11 Das Salböle / vnd das Reuchwerg von specerey zum Heilthum. Alles was ich dir geboten habe / werden sie machen.
+XREF: Exo. 35.; Exo. 39.
+31:12 VND der HERR redet mit Mose / vnd sprach /
+31:13 Sage den kindern Jsrael / vnd sprich / Haltet meinen Sabbath / Denn derselb ist ein Zeichen zwisschen mir vnd euch / auff ewre Nachkomen / das jr wisset / das ich der HERR bin / der euch heiliget.
+31:14 Darumb so haltet meinen Sabbath / denn er sol euch heilig sein. Wer jn entheiliget / Der sol des tods sterben / Denn wer ein erbeit drinnen thut / des Seel sol ausgerottet werden von seinem Volck.
+31:15 Sechs tage sol man erbeiten / Aber am siebenden tag ist Sabbath / die heilige Ruge des HERRN / Wer ein erbeit thut am Sabbath tage / Sol des tods sterben.
+31:16 Darumb sollen die kinder Jsrael den Sabbath halten / das sie jn auch bey jren Nachkomen halten zum ewigen Bund.
+31:17 Er ist ein ewig Zeichen zwisschen mir vnd den kindern Jsrael. Denn sechs tage machte der HERR Himel vnd Erden / Aber am siebenden tage ruget er / vnd erquicket sich.
+XREF: Exod. 20.; Exo. 20.; Gen. 2.
+31:18 VND da der HERR ausgeredt hatte mit Mose auff dem berge Sinai / Gab er jm zwo Tafeln des Zeugnis / die waren steinern / vnd geschrieben mit dem finger Gottes.
+XREF: Deut. 9.

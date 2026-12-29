@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 53
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+53:1 But who believes our preaching? And to whom is the arm of the LORD revealed?
+53:2 For he shoots up before him like a sprig, and like a root out of dry ground. He has no form nor beauty; we saw him, but there was no form that would have pleased us.
+53:3 He was the most despised of all and most worthless, full of pains and sickness. He was so despised that one hid the face from him; therefore we esteemed him as nothing.
+XREF: Joh. 12; Rom. 10.
+53:4 Truly he bore our sickness and loaded our pains on himself. But we held him for one who was plagued and struck by God and tormented.
+53:5 But he is wounded for the sake of our misdeed, and smitten for the sake of our sin. The punishment lies on him, so that we might have peace, and through his wounds we are healed.
+53:6 We all went astray like sheep; each one looked to his own way. But the LORD cast the sin of us all on him.
+XREF: Math. 8; 1. Pet. 2.
+53:7 When he was punished and tormented, he did not open his mouth, like a lamb that is led to the slaughter bench, and like a sheep that falls dumb before its shearer and does not open its mouth.
+XREF: Mat. 27; Joh. 1; Act. 8; 1. Cor. 5.
+53:8 But he is taken out of anguish and judgment; who will tell out the length of his life? For he is torn away out of the land of the living, since he was plagued for the misdeed of my people.
+53:9 And he is buried like the godless, and died like a rich man, although he has done no one wrong, nor has deceit been in his mouth?
+NOTE: Whoever sets his doing on riches, that is a godless one.
+53:10 But the LORD would so smite him with sickness. When he has given his life as a guilt offering, he will have seed and live long, and the purpose of the LORD will go forward through his hand.
+NOTE: That is, his will and work which he has in mind, namely the redemption of humans.
+XREF: 1. Pet. 2.
+53:11 Because his soul has labored, he will see his delight and have the fullness. And through his knowledge he, my servant, the Righteous One, will make many righteous; for he bears their sin.
+53:12 Therefore I will give him a great multitude as spoil, and he shall have the strong as prey, because he has given his life into death, and is reckoned equal with the evildoers, and he has borne the sin of many, and prayed for the evildoers.
+XREF: Mar. 15; Luc. 22.

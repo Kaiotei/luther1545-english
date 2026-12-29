@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 82
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+82:1 Ein Psalm Assaph. GOtt stehet in der gemeine Gottes / Vnd ist Richter vnter den Göttern.
+82:2 Wie lange wolt jr vnrecht richten / Vnd die Person der Gottlosen furziehen? Sela.
+82:3 SChaffet Recht dem Armen vnd dem Waisen / Vnd helffet dem Elenden vnd Dürfftigen zum Recht.
+82:4 Errettet den Geringen vnd Armen / Vnd erlöset jn aus der Gottlosen gewalt.
+82:5 Aber sie lassen jnen nicht sagen / vnd achtens nicht / Sie gehen jmer hin im finstern / Darumb müssen alle Grundfeste des Landes fallen.
+82:6 JCh hab wol gesagt / Jr seid Götter / vnd all zumal Kinder des Höhesten.
+XREF: Joh. 10.
+82:7 Aber jr werdet sterben wie Menschen / Vnd wie ein Tyran / zu grund gehen.
+82:8 GOtt mache dich auff / vnd richte das Land / Denn du bist Erbherr vber alle Heiden.

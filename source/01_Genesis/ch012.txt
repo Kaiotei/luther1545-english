@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 12
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 VND der HERR sprach zu Abram / Gehe aus deinem Vaterland / vnd von deiner Freundschafft / vnd aus deines Vatershause / Jn ein Land / das ich dir zeigen wil.
+12:2 Vnd ich wil dich zum grossen Volck machen / vnd wil dich segenen / vnd dir einen grossen Namen machen / vnd solt ein Segen sein /
+12:3 Jch wil segenen die dich segenen / Vnd verfluchen die dich verfluchen. Vnd in dir sollen gesegenet werden alle Geschlecht auff Erden.
+XREF: Acto. 7.; Ebre. 11.; Gal. 3.
+12:4 DA zoch Abram aus / wie der HERR zu jm gesagt hatte / vnd Lot zoch mit jm / Abram aber war funff vnd siebenzig jar alt / da er aus Haran zoch.
+12:5 Also nam Abram sein weib Sarai / vnd Lot seines Bruders son / mit aller jrer Habe / die sie gewonnen hatten / vnd Seelen die sie gezeuget hatten in Haran / vnd zogen aus zu reisen in das land Canaan. Vnd als sie komen waren in dasselbige Land /
+12:6 zog Abram durch / bis an die stet Sichem / vnd an den hayn More / Denn es woneten zu der zeit die Cananiter im Lande.
+NOTE: Cananiter.
+12:7 DA erschein der HERR Abram / vnd sprach / Deinem Samen wil ich dis Land geben. Vnd er bawet daselbs dem HERRN einen Altar / der jm erschienen war.
+NOTE: Abram wird das Land Canaan hie erstlich verheissen.
+12:8 Darnach brach er auff von dannen an einen Berg / der lag gegen dem Morgen der stad BethEl / vnd richtet seine Hütten auff / das er BethEl gegen abend / vnd Ai gegen dem morgen hatte. Vnd bawet daselbs dem HERRN einen Altar / vnd predigte von dem Namen des HERRN.
+12:9 Darnach weich Abram ferner / vnd zoch aus gegen dem mittag.
+12:10 ES kam aber eine Thewrung in das Land. Da zoch Abram hin ab in Egypten / das er sich daselbs / als ein Frembdling / enthielte / Denn die Thewrung war gros im Lande.
+NOTE: Thewrung zu Abrams zeiten.
+12:11 Vnd da er nahe bey Egypten kam / sprach er zu seinem weibe Sarai / Sihe / Jch weis / das du ein schön Weib von angesicht bist /
+12:12 Wenn dich nu die Egypter sehen werden / so werden sie sagen / Das ist sein Weib / Vnd werden mich erwürgen vnd dich behalten.
+12:13 Lieber so sage doch / Du seist meine Schwester / Auff das mirs deste bas gehe vmb deinen willen / vnd meine Seele bey dem Leben bleibe vmb deinen willen.
+12:14 ALs nu Abram in Egypten kam / sahen die Egypter das Weib / das sie fast schön war.
+12:15 Vnd die Fürsten des Pharao sahen sie / vnd preiseten sie fur jm. Da ward sie in des Pharao haus bracht /
+12:16 Vnd er thet Abram guts / vmb jren willen / vnd er hatte schafe / rinder / esel / Knecht vnd Megde / eselin vnd kameel.
+12:17 Aber der HERR plaget den Pharao mit grossen Plagen vnd sein Haus / vmb Sarai Abrams weibs willen.
+12:18 DA rieff Pharao Abram zu sich / vnd sprach zu jm / Warumb hastu mir das gethan? Warumb sagestu mirs nicht / das dein Weib were?
+12:19 Warumb sprachstu denn / sie were deine Schwester? Derhalben ich sie mir zum Weibe nemen wolt. Vnd nu sihe / Da hastu dein weib / nim sie vnd zeuch hin.
+12:20 Vnd Pharao befalh seinen Leuten vber jm / das sie jn geleiten vnd sein Weib vnd alles was er hatte.

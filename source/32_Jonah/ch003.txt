@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Jonah (Jona) 3
+# German short name: Jon
+# Folder: 32_Jonah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 VNd es geschach das wort des HERRN zum andern mal zu Jona / vnd sprach /
+3:2 Mach dich auff / gehe in die grosse stad Nineue / vnd predige jr die Predigt / die ich dir sage.
+3:3 Da macht sich Jona auff / vnd gieng hin gen Nineue / wie der HERR gesagt hatte / Nineue aber war ein stad Gottes / drey Tagereise gros.
+3:4 Vnd da Jona anfieng hin ein zugehen eine Tagereise in die Stad / predigt er / vnd sprach / Es sind noch vierzig tage / So wird Nineue vntergehen.
+3:5 Da gleubten die Leute zu Nineue an Gott / vnd liessen predigen / Man solte fasten / Vnd zogen Secke an / beide gros vnd klein.
+XREF: Mat. 12; Luc. 11.
+3:6 VND da das fur den König zu Nineue kam / stund er auff von seinem Thron vnd legt seine Purpur abe / vnd hüllet einen Sack vmb sich / vnd setzt sich in die Asschen.
+3:7 Vnd lies aus schreien vnd sagen zu Nineue / aus befelh des Königes vnd seiner Gewaltigen also / Es sol weder mensch noch Thier / weder Ochsen noch Schafe etwas kosten / vnd man sol sie nicht weiden / noch wasser trincken lassen.
+3:8 Vnd sollen Seck vmb sich hüllen / beide Menschen vnd Thier / vnd zu Gott ruffen hefftig / Vnd ein jglicher bekere sich von seinem bösen wege vnd vom freuel seiner hende.
+3:9 Wer weis? Gott möcht sich bekeren vnd rewen / vnd sich wenden von seinem grimmigen zorn / das wir nicht verderben.
+XREF: Joel. 2.
+3:10 DA aber Gott sahe jre Werck das sie sich bekereten von jrem bösen wege / Rewete jn des Vbels / das er geredt hatte jnen zu thun / vnd thets nicht.

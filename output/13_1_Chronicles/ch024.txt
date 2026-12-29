@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 24
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 But this was the order of the children of Aaron. The children of Aaron were Nadab, Abihu, Eleasar, and Jthamar.
+NOTE: Order of the priests.
+24:2 But Nadab and Abihu died before their fathers and had no children; and Eleasar and Jthamar became priests.
+24:3 And Dauid ordered them thus: Zadok of the children of Eleasar, and Ahimelech of the children of Jthamar, according to their number and office.
+24:4 And more of the children of Eleasar were found to be foremost strong men than of the children of Jthamar. And he ordered them thus, namely sixteen of the children of Eleasar as chiefs among their fathers' house, and eight of the children of Jthamar among their fathers' house.
+24:5 But he ordered them by lot, because both of the children of Eleasar and of Jthamar there were chiefs in the sanctuary and chiefs before God.
+24:6 And the scribe Semaia the son of Nethaneel, of the Levites, wrote them down before the king and before the chiefs, and before Zadok the priest, and before Ahimelech the son of AbJathar, and before the chief fathers among the priests and Levites, namely one father's house for Eleasar, and the other for Jthamar.
+XREF: Luc. 1.
+24:7 And the first lot fell on Joiarib, the second on Jedaia,
+24:8 the third on Harim, the fourth on Seorim,
+24:9 the fifth on Malchia, the sixth on Meiamin,
+24:10 the seventh on Hakoz, the eighth on Abia,
+24:11 the ninth on Jesua, the tenth on Sechania,
+24:12 the eleventh on Eliassib, the twelfth on Jakim,
+24:13 the thirteenth on Hupa, the fourteenth on Jesebeab,
+24:14 the fifteenth on Bilga, the sixteenth on Jmmer,
+24:15 the seventeenth on Hesir, the eighteenth on Hapizez,
+24:16 the nineteenth on Pethahja, the twentieth on Jeheskel,
+24:17 the twenty-first on Jachin, the twenty-second on Gamul,
+24:18 the twenty-third on Delaja, the twenty-fourth on Maasia.
+24:19 That is their order according to their office, to go into the house of the LORD after their manner under their father Aaron, as the LORD the God of Jsrael has commanded them.
+XREF: Luc. 1.
+24:20 But among the other children of Leui, among the children of Amram, was Subael. Among the children of Subael was Jehdea.
+24:21 Among the children of Rehabja the first was Jesia.
+24:22 But among the Jezehariter was Slomoth. Among the children of Slomoth was Jahath.
+24:23 The children of Hebron were: Jeria the first, Amarja the second, Jahesiel the third, Jakmeam the fourth.
+24:24 The children of Vsiel were Micha. Among the children of Micha was Samir.
+24:25 The brother of Micha was Jesia. Among the children of Jesia was Sacharja.
+24:26 The children of Merari were: Maheli and Musi; his son was Jaesia.
+24:27 The children of Merari from Jaesia his son were: Soham, Sacur, and Jbri.
+24:28 But Maheli had Eleasar; for he had no sons.
+24:29 Of Kis: the children of Kis were Jerahmeel.
+24:30 The children of Musi were Maheli, Eder, and Jeremoth. Those are the children of the Levites among their fathers' house.
+24:31 And one also cast the lot for them beside their brothers, the children of Aaron, before King Dauid and Zadok and Ahimelech, and before the chief fathers among the priests and Levites, for the smallest brother just as well as for the chief among the fathers.

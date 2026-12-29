@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 26
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 A Psalm of Dauid. LORD, create right for me, for I am innocent. I hope in the LORD; therefore I will not fall.
+26:2 Test me, LORD, and try me; refine my kidneys and my heart.
+26:3 For your goodness is before my eyes, and I walk in your truth.
+26:4 I do not sit with the vain people, and have no fellowship with the false.
+26:5 I hate the gathering of the wicked, and do not sit with the godless.
+26:6 I wash my hands in innocence, and keep myself, LORD, to your altar,
+XREF: Psal. 122.
+26:7 where one hears the voice of thanksgiving, and where one preaches all your wonders.
+26:8 LORD, I love the place of your house, and the place where your glory dwells.
+NOTE: God's house and gathering is where God's word goes forth, and nowhere else; for there God dwells. Therefore he praises God's house so joyfully for the sake of the word.
+26:9 Do not snatch my soul away with the sinners, nor my life with the bloodthirsty,
+26:10 who go about with evil tricks and gladly take gifts.
+26:11 But I walk innocently; redeem me and be gracious to me.
+26:12 My foot goes straight; I will praise you, LORD, in the assemblies.

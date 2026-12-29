@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Zechariah (Sacharja) 7
+# German short name: Sach
+# Folder: 38_Zechariah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 And it happened in the fourth year of king Darij, that the word of the LORD happened to SacharJa, on the fourth day of the ninth month, which is called Chisleu,
+7:2 when SarEzer and RegemMelech, together with their people, sent to Bethel to pray before the LORD,
+7:3 and had the priests told, who were about the house of the LORD Zebaoth, and the prophets, Must I also still weep in the fifth month, and abstain, as I have done such now for several years?
+NOTE: As the Nazir, Num. 6.
+7:4 And the word of the LORD Zebaoth happened to me, and said,
+7:5 Say to all the people in the land, and to the priests, and say, When you fasted and bore suffering in the fifth and seventh month, these seventy years long, have you fasted thus for me?
+7:6 Or when you ate and drank, did you not eat and drink for yourselves?
+7:7 Is it not that which the LORD had preached through the former prophets, when Jerusalem was inhabited and had fullness, together with her cities round about, and people dwelt both toward midday and in the valleys?
+7:8 And the word of the LORD happened to SacharJa, and said,
+7:9 Thus says the LORD Zebaoth, Judge rightly, and let each one show to his brother goodness and mercy.
+7:10 And do no wrong to the widows, orphans, strangers, and poor, and let none think anything evil in his heart against his brother.
+7:11 But they would not take note, and turned the back to me, and hardened their ears, so that they did not hear.
+7:12 And they set their hearts like a diamond, so that they did not hear the Law and the word which the LORD Zebaoth sent in his Spirit through the former prophets. From that so great a wrath has come from the LORD Zebaoth.
+XREF: Exod. 22; Jesa. 1.
+7:13 And it has gone thus: just as it was preached, and they did not hear, so I also would not hear when they cried, says the LORD Zebaoth.
+7:14 So I have scattered them among all heathen whom they do not know, and the land behind them has remained waste, so that no one walks or dwells in it, and the noble land is made into a desolation.

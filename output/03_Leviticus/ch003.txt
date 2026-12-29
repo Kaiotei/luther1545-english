@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 3
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 But if his offering is a thank offering, from cattle, whether it be an ox or cow, he shall offer it before the LORD, that it be without blemish.
+NOTE: Thank offering from cattle.
+3:2 And he shall lay his hand on its head, and slaughter it before the door of the hut of the foundation. And the priests, Aaron's sons, shall sprinkle the blood round about on the altar.
+3:3 And he shall offer from the thank offering to the LORD, namely all the fat on the entrails,
+3:4 and the two kidneys with the fat that is on them at the loins, and the net around the liver, torn off at the kidneys.
+3:5 And Aaron's sons shall burn it on the altar as a burnt offering, on the wood that lies on the fire. That is a fire for a sweet smell to the LORD.
+3:6 But if he will make a thank offering to the LORD from small livestock, whether it be a wether or a sheep, then it shall be without blemish.
+NOTE: From small livestock.
+3:7 If it is a little lamb, he shall bring it before the LORD,
+3:8 and shall lay his hand on its head and slaughter it before the hut of the foundation. And the sons of Aaron shall sprinkle its blood round about on the altar.
+3:9 And he shall so offer from the thank offering to the LORD as a fire, namely its fat, the whole tail, torn off from the back, and all the fat on the entrails,
+3:10 the two kidneys with the fat that is on them at the loins, and the net around the liver, torn off at the kidneys.
+3:11 And the priest shall burn it on the altar, as food of the fire to the LORD.
+NOTE: That which is consumed by the fire.
+3:12 But if his offering is a goat, and he brings it before the LORD,
+3:13 he shall lay his hand on its head and slaughter it before the hut of the foundation. And the sons of Aaron shall sprinkle the blood round about on the altar.
+3:14 And he shall offer of it an offering to the LORD, namely the fat on the entrails,
+3:15 the two kidneys with the fat that is on them at the loins, and the net over the liver, torn off at the kidneys.
+3:16 And the priest shall burn it on the altar as food of the fire, for a sweet smell. All fat is the LORD's.
+3:17 That be an eternal custom among your descendants, in all your dwellings, that you eat no fat nor blood.
+NOTE: Fat and blood forbidden to eat.
+XREF: Leui. 7.; Gen. 9.; Le. 17.; Le. 19.

@@ -1,0 +1,69 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 17
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 The Philistines gathered their armies for battle and came together at Socho in Juda, and camped between Socho and Aseka, at the end of Damim.
+17:2 But Saul and the men of Jsrael came together and camped in the oak-valley, and armed themselves for battle against the Philistines.
+17:3 And the Philistines stood on a mountain on that side, and the Jsraelites on a mountain on this side, so that there was a valley between them.
+17:4 Then there stepped forth out of the camps of the Philistines a giant named Goliath of Gath, six ells and a hand's breadth high.
+17:5 And he had a bronze helmet on his head, and had on a scaled coat of mail, and the weight of his coat of mail was five thousand shekels of bronze,
+17:6 and he had bronze leg-armor on his shanks, and a bronze shield on his shoulders.
+17:7 And the shaft of his spear was like a weaver's beam, and the iron of his spear had six hundred shekels of iron. And his shield-bearer went before him.
+17:8 And he stood and cried to the host of Jsrael and said to them: Why have you come out to arm yourselves for a battle? Am I not a Philistine, and you Saul's servants? Choose one among you who may come down to me.
+17:9 If he is able to fight against me and strikes me, then we will be your servants; but if I am able against him and strike him, then you shall be our servants, that you serve us.
+17:10 And the Philistine said: I have spoken scorn to the host of Jsrael this very day; give me one, and let us fight with each other.
+17:11 When Saul and all Jsrael heard these words of the Philistine, they were alarmed and very afraid.
+17:12 But Dauid was the son of an Ephratite man of Bethlehem Juda, who was called Jsai, who had eight sons, and was an old man in Saul's times, and was advanced in days among the men.
+17:13 And the three oldest sons of Jsai had gone with Saul into battle, and were called by name: Eliab the firstborn, Abinadab the second, and Samma the third.
+17:14 But Dauid was the youngest. But when the three eldest went with Saul into war,
+17:15 Dauid went back from Saul to keep his father's sheep at Bethlehem.
+17:16 But the Philistine stepped forth early in the morning and in the evening, and presented himself forty days.
+17:17 But Jsai said to his son Dauid: Take for your brothers this epha of roasted ears and these ten loaves, and run into the army to your brothers,
+17:18 and these ten fresh cheeses, and bring them to the headman, and visit your brothers, whether it goes well with them, and take what they entrust to you.
+17:19 But Saul and they and all the men of Jsrael were in the oak-valley and fought against the Philistines.
+17:20 Then Dauid got up early in the morning and left the sheep to the keeper, and carried and went as Jsai had commanded him, and came to the wagon-fort. And the army had gone out and armed itself, and they shouted in the battle.
+17:21 For Jsrael had armed itself; so the Philistines were also armed against their host.
+17:22 Then Dauid left the vessels that he carried under the keeper of the vessels, and ran to the host, and went in and greeted his brothers.
+17:23 And while he was still speaking with them, see, the giant named Goliath, the Philistine of Gath, stepped up out of the host of the Philistines and spoke as before; and Dauid heard it.
+17:24 But everyone in Jsrael, when he saw the man, fled before him and was very afraid.
+17:25 And everyone in Jsrael said: Have you seen the man step up? For he has stepped up to speak scorn to Jsrael. And whoever strikes him, him the king will make very rich, and give him his daughter, and will make his father's house free in Jsrael.
+17:26 Then Dauid said to the men who stood with him: What will one do for him who strikes this Philistine and turns the shame away from Jsrael? For who is the Philistine, this uncircumcised one, who scorns the host of the living God?
+17:27 Then the people told him as before: So one will do for him who strikes him.
+17:28 And Eliab his eldest brother heard him speak with the men, and grew fierce with wrath against Dauid and said: Why have you come down? And why have you left the few sheep there in the wilderness? I know your presumption well, and the wickedness of your heart; for you have come down to see the battle.
+17:29 Dauid answered: What have I now done? Was it not commanded me?
+17:30 And he turned from him toward another, and spoke as he had said before. Then the people answered him as before.
+17:31 And when they heard the words that Dauid said, they proclaimed them before Saul, and he had him fetched.
+17:32 And Dauid said to Saul: Let no human's heart fail on account of him; your servant shall go and fight with the Philistine.
+17:33 But Saul said to Dauid: You cannot go against this Philistine to fight with him; for you are a boy, but this one is a man of war from his youth on.
+17:34 But Dauid said to Saul: Your servant kept his father's sheep, and there came a lion and a bear and carried a sheep away from the herd.
+17:35 And I ran after it and struck it, and rescued it out of its mouth. And when it set upon me, I seized it by its beard and struck it and killed it.
+17:36 So your servant has struck both the lion and the bear; so now this Philistine, the uncircumcised one, shall be just as one of them; for he has reviled the host of the living God.
+17:37 And Dauid said: The LORD who has rescued me from the lion and bear, he will also rescue me from this Philistine.
+17:38 And Saul said to Dauid: Go, the LORD be with you. And Saul put his clothes on Dauid, and set a bronze helmet on his head, and put a coat of mail on him.
+17:39 And Dauid girded his sword over his clothes and began to walk, for he had never tried it. Then Dauid said to Saul: I cannot walk so, for I am not used to it. And he laid it off from himself.
+17:40 And he took his staff in his hand, and chose five smooth stones out of the brook, and put them in the shepherd's bag that he had, and in the sack, and took the sling in his hand and made toward the Philistine.
+17:41 And the Philistine also came along and made toward Dauid, and his shield-bearer before him.
+17:42 Now when the Philistine looked and beheld Dauid, he despised him; for he was a boy, brownish and fair.
+17:43 And the Philistine said to Dauid: Am I then a dog, that you come to me with sticks? And he cursed Dauid by his god,
+17:44 and said to Dauid: Come here to me; I will give your flesh to the birds under heaven and to the beasts on the field.
+17:45 But Dauid said to the Philistine: You come to me with sword, spear, and shield; but I come to you in the name of the LORD Zebaoth, the God of the host of Jsrael, which you have scorned.
+17:46 This very day the LORD will deliver you into my hand, that I may strike you and take your head from you, and give the corpse of the army of the Philistines today to the birds under heaven and to the wild beasts on earth, that all the land may become aware that Jsrael has a God,
+17:47 and that all this congregation may become aware that the LORD does not help by sword nor spear; for the battle is the LORD's, and he will give you into our hands.
+XREF: Psal. 20.
+17:48 Now when the Philistine got up, came along, and drew near toward Dauid, Dauid hurried and ran from the host toward the Philistine.
+17:49 And Dauid put his hand into the bag and took a stone out of it, and slung it, and hit the Philistine on his forehead, so that the stone went into his forehead and he fell to the earth on his face.
+17:50 So Dauid overcame the Philistine with the sling and with the stone, and struck him and killed him. And since Dauid had no sword in his hand,
+NOTE: Goliath overcome and killed by Dauid.
+17:51 he ran and stepped to the Philistine, and took his sword and drew it out of the sheath, and killed him, and cut off his head with it. But when the Philistines saw that their strongest was dead, they fled.
+XREF: Eccl. 47.
+17:52 And the men of Jsrael and Juda got up, and shouted and chased after the Philistines until one comes into the valley, and as far as the gates of Ekron. And the Philistines fell slain on the way to the gates, as far as Gath and Ekron.
+17:53 And the children of Jsrael turned back from chasing the Philistines and plundered their camp.
+17:54 But Dauid took the Philistine's head and brought it to Jerusalem; but his weapons he laid in his hut.
+17:55 But when Saul saw Dauid go out against the Philistine, he said to Abner his field-headman: Whose son is the boy? But Abner said: As truly as your soul lives, king, I do not know. The king said:
+17:56 Then ask whose son the young man is.
+17:57 Now when Dauid came back from the slaughter of the Philistine, Abner took him and brought him before Saul, and he had the Philistine's head in his hand.
+17:58 And Saul said to him: Whose son are you, boy? Dauid said: I am a son of your servant Jsai the Bethlehemite.

@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 1
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Arphaxad, the king of the Medes, had brought much land and people under himself, and built a great mighty city, which he named Ecbatana.
+1:2 He made its walls of sheer hewn work-stones, seventy ells high and thirty ells thick.
+1:3 But its towers he made a hundred ells high,
+1:4 and twenty ells thick in the square.
+1:5 And he made the city gates as high as the towers. And he swaggered on his might and great army-strength.
+1:6 But NebucadNezar, the king of Assyria, ruled in the great city Nineue, and in the twelfth year of his kingdom fought against Arphaxad. And the peoples who dwelt at the water Euphrates, Tygris, and Hydaspes helped him, and he struck him in the great field called Ragau, which in former times had been Arioch's, the king at Elassar.
+1:7 Then the kingdom of NebucadNezar became mighty, and his heart proud. And he sent messages to all who dwelt in Cilicien, Damasken, on Libanon,
+1:8 Carmel, and in Kedar, also to those in Galilea, and on the great field Esdrelom,
+1:9 and to all who were in Samaria, and beyond the Jordan, as far as Jerusalem, also into the whole land of Gesem, as far as the mountain of the land of the Moors.
+1:10 To all these NebucadNezar, the king of Assyria, sent messages. But they all refused him, and let the messengers go home again with shame.
+1:11 Then king NebucadNezar became greatly angry against all these lands, and swore by his king's seat and kingdom that he would avenge himself on all these lands.

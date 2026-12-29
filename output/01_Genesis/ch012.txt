@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 12
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 And the LORD said to Abram, Go out of your fatherland, and from your kinship, and out of your father's house, into a land that I will show you.
+12:2 And I will make you into a great people, and will bless you, and make you a great name, and you shall be a blessing.
+12:3 I will bless those who bless you, and curse those who curse you. And in you all lineages upon the earth shall be blessed.
+XREF: Acto. 7.; Ebre. 11.; Gal. 3.
+12:4 Then Abram moved out, as the LORD had said to him, and Lot moved with him. But Abram was five and seventy years old when he moved out of Haran.
+12:5 Thus Abram took his wife Sarai, and Lot his brother's son, with all their goods that they had gained, and souls that they had begotten in Haran, and they moved out to travel into the land Canaan. And when they had come into that same land,
+12:6 Abram moved through, as far as the place Sichem, and to the grove More. For at that time the Canaanites lived in the land.
+NOTE: Canaanites.
+12:7 Then the LORD appeared to Abram, and said, To your seed I will give this land. And he builds there an altar to the LORD who had appeared to him.
+NOTE: Here the land of Canaan is first promised to Abram.
+12:8 After that he broke up from there to a mountain that lay toward the morning of the city BethEl, and set his huts up, so that he had BethEl toward evening and Ai toward the morning. And he builds there an altar to the LORD, and preached of the name of the LORD.
+12:9 After that Abram departed further, and moved out toward the midday.
+12:10 But a dearth came into the land. Then Abram went down into Egypten, that he might maintain himself there as a stranger. For the dearth was great in the land.
+NOTE: Famine in Abram's times.
+12:11 And when he came near Egypten, he said to his wife Sarai, See, I know that you are a beautiful woman of face.
+12:12 When the Egyptians now see you, they will say, That is his wife, and will slay me and keep you.
+12:13 Dear one, so say, You are my sister, so that it go the better with me for your sake, and my soul remain with life for your sake.
+12:14 When Abram came into Egypten, the Egyptians saw the woman, that she was very beautiful.
+12:15 And the princes of Pharao saw her, and praised her before him. Then she was brought into Pharao's house.
+12:16 And he did Abram good for her sake. And he had sheep, cattle, donkeys, servants and maidservants, she-donkeys and camels.
+12:17 But the LORD plagued Pharao with great plagues, and his house, for the sake of Sarai, Abram's wife.
+12:18 Then Pharao called Abram to him, and said to him, Why have you done this to me? Why did you not tell me that she was your wife?
+12:19 Why did you say, then, that she was your sister? Therefore I wanted to take her as a wife for myself. And now see, there you have your wife. Take her and move on.
+12:20 And Pharao commanded his people over him, that they escort him, and his wife, and everything that he had.

@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 80
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+80:1 Ein Psalm Assaph / von den Spanrosen / vor zu singen.
+NOTE: Ein kleinod wie eine Rose. Vnd heisst hie das Königreich Jsrael.
+80:2 DV Hirte Jsrael höre / der du Joseph hüttest wie der Schafe / Erscheine / der du sitzest vber Cherubim.
+NOTE: Das ist / Das Königreich Jsrael.
+80:3 Erwecke deine Gewalt / der du fur Ephraim / BenJamin vnd Manasse bist / Vnd kome vns zu hülffe.
+NOTE: Das ist / Auff dem Gnaden stuel / hinder welchem diese Stemme Jsrael lagen / Num. 2.
+80:4 GOtt tröste vns / vnd las leuchten dein Andlitz / So genesen wir.
+80:5 HERR Gott Zebaoth / Wie lange wiltu zürnen vber dem Gebet deines Volcks?
+80:6 Du speisest sie mit Threnen brot / Vnd trenckest sie mit grossem mas vol threnen.
+80:7 Du setzest vns vnsern Nachbarn zum zanck / Vnd vnser Feinde spotten vnser.
+NOTE: Das jederman zu vns vrsache sucht / vns zwackt vnd fewr bey vns holet.
+80:8 Gott Zebaoth tröste vns / Las leuchten dein Andlitz / so genesen wir.
+80:9 DV hast einen Weinstock aus Egypten geholet / vnd hast vertrieben die Heiden / vnd denselben gepflantzet.
+XREF: Jesa. 5.; Matth. 21.
+80:10 Du hast fur jm die ban gemacht / Vnd hast jn lassen einwurtzeln / das er das Land erfüllet hat.
+80:11 Berge sind mit seinem Schatten bedeckt / Vnd mit seinen Reben die cedern Gottes.
+NOTE: Jd est / Regnum dilatatum vsque ad Libanum.
+80:12 Du hast sein Gewechs ausgebreitet bis ans Meer / Vnd seine Zweige bis ans Wasser.
+NOTE: Das ist das wasser Phrath.
+80:13 Warumb hastu denn seinen Zaun zubrochen / Das jn zureisset alles das fur vber gehet?
+80:14 Es haben jn zuwület die wilden Sewen / Vnd die wilden Thier haben jn verderbet.
+80:15 GOtt Zebaoth wende dich doch / Schaw vom Himel / vnd sihe an vnd suche heim diesen Weinstock.
+80:16 Vnd halt jn im baw / den deine Rechte gepflantzt hat / Vnd den du dir festiglich erwelet hast.
+80:17 Sihe drein vnd schilt / Das des brennens vnd reissens ein ende werde.
+80:18 Deine Hand schütze das Volck deiner Rechten / Vnd die Leute die du dir festiglich erwelet hast.
+80:19 SO wöllen wir nicht von dir weichen / Las vns leben / so wöllen wir deinen Namen anruffen.
+80:20 HERR Gott Zebaoth tröste vns / Las dein Andlitz leuchten / so genesen wir.

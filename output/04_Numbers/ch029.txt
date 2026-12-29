@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 29
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 And the first day of the seventh month shall be called holy among you, that you come together; no service-work shall you do on it. It is your day of trumpeting.
+NOTE: Feast of the 7th month, etc.
+29:2 And you shall make burnt offerings for a sweet smell to the LORD: one young bull, one ram, seven yearling lambs without blemish;
+29:3 in addition their food offering, three tenths of fine flour mixed with oil for the bull, two tenths for the ram,
+29:4 and one tenth for each lamb of the seven lambs;
+29:5 also a he-goat as a sin offering, to reconcile you,
+29:6 over the burnt offering of the month and its food offering, and over the daily burnt offering with its food offering, and with their drink offering, according to their right, for a sweet smell. That is an offering to the LORD.
+29:7 The tenth day of this seventh month shall also be called holy among you, that you come together; and you shall chastise your bodies and do no work on it,
+29:8 but offer burnt offerings to the LORD for a sweet smell: one young bull, one ram, seven yearling lambs without blemish,
+29:9 with their food offerings, three tenths of fine flour mixed with oil for the bull, two tenths for the ram,
+29:10 and one tenth for each one of the seven lambs;
+29:11 in addition a he-goat as a sin offering, over the sin offering of the reconciliation and the daily burnt offering with its food offering and with their drink offering.
+29:12 The fifteenth day of the seventh month shall be called holy among you, that you come together; no service-work shall you do on it, and you shall celebrate to the LORD seven days.
+29:13 And you shall make burnt offerings to the LORD, as an offering of sweet smell to the LORD: thirteen young bulls, two rams, fourteen yearling lambs without blemish,
+29:14 together with their food offering, three tenths of fine flour mixed with oil for each one of the thirteen bulls, two tenths for each one of the two rams,
+29:15 and one tenth for each one of the fourteen lambs;
+29:16 in addition a he-goat as a sin offering, over the daily burnt offering with its food offering and its drink offering.
+XREF: Leui. 3.
+29:17 On the second day twelve young bulls, two rams, fourteen yearling lambs without blemish,
+29:18 with their food offering and drink offering for the bulls, for the rams, and for the lambs, in their number according to the right;
+29:19 in addition a he-goat as a sin offering, over the daily burnt offering with its food offering and with their drink offering.
+29:20 On the third day eleven bulls, two rams, fourteen yearling lambs without blemish,
+29:21 with their food offerings and drink offerings for the bulls, for the rams, and for the lambs, in their number according to the right;
+29:22 in addition a goat as a sin offering, over the daily burnt offering with its food offering and its drink offering.
+29:23 On the fourth day ten bulls, two rams, fourteen yearling lambs without blemish,
+29:24 together with their food offerings and drink offerings for the bulls, for the rams, and for the lambs, in their number according to the right;
+29:25 in addition a he-goat as a sin offering, over the daily burnt offering with its food offering and its drink offering.
+29:26 On the fifth day nine bulls, two rams, fourteen yearling lambs without blemish,
+29:27 together with their food offerings and drink offerings for the bulls, for the rams, and for the lambs, in their number according to the right;
+29:28 in addition a he-goat as a sin offering, over the daily burnt offering with its food offering and its drink offering.
+29:29 On the sixth day eight bulls, two rams, fourteen yearling lambs without blemish,
+29:30 together with their food offerings and drink offerings for the bulls, for the rams, and for the lambs, in their number according to the right;
+29:31 in addition a goat as a sin offering, over the daily burnt offering with its food offering and its drink offering.
+29:32 On the seventh day seven bulls, two rams, fourteen yearling lambs without blemish,
+29:33 together with their food offerings and drink offerings for the bulls, for the rams, and for the lambs, in their number according to the right;
+29:34 in addition a goat as a sin offering, over the daily burnt offering with its food offering and its drink offering.
+29:35 On the eighth shall be the day of assembly; no service-work shall you do on it.
+NOTE: (Ezereth) Assembly, as gathered and shut in on the churchyard, so that one may hear the curses, etc. Deut. 28.
+29:36 And you shall offer burnt offerings as an offering of sweet smell to the LORD: one bull, one ram, seven yearling lambs without blemish,
+29:37 together with their food offerings and drink offerings for the bulls, for the rams, and for the lambs, in their number, according to the right;
+29:38 in addition a goat as a sin offering, over the daily burnt offering with its food offering and its drink offering.
+29:39 Such you shall do to the LORD at your feast, except what you vow and give freely as burnt offerings, food offerings, drink offerings, and thank offerings.

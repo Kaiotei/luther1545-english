@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 7
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 NAch diesen Geschichten im Königreich Arthahsastha des königes in Persen / zoch er auff von Babel Esra der son Seraja / des sons Asarja / des sons Hilkia /
+NOTE: Esra zihet erauff von Babel in Judeam.
+7:2 des sons Sallum / des sons Zadok / des sons Ahitob /
+7:3 des sons Amarja / des sons Asarja / des sons Meraioth /
+7:4 des sons Serah / des sons Vsi / des sons Buki /
+7:5 des sons Abisua / des sons Pinehas / des sons Eleasar / des sons Aaron des öbersten Priesters /
+7:6 welcher war ein geschickter Schrifftgelerter im gesetz Mose / das der HERR der Gott Jsrael gegeben hatte / Vnd der König gab jm alles was er foddert / nach der Hand des HERRN seines Gottes vber jm.
+7:7 VND es zogen er auff etliche der kinder Jsrael / vnd der Priester vnd der Leuiten / der Senger / der Thorhüter / vnd der Nethinim gen Jerusalem / im siebenden jar Arthahsastha des königes.
+7:8 Vnd sie kamen gen Jerusalem im fünfften monden / das ist das siebende jar des Königes
+7:9 (Denn am ersten tage des ersten monden ward er rats er auff zu ziehen von Babel) vnd am ersten tage des fünfften monden kam er gen Jerusalem / nach der guten hand Gottes vber jm.
+7:10 Denn Esra schickt sein hertz zu suchen das Gesetz des HERRN vnd zu thun / vnd zu leren in Jsrael Gebot vnd Rechte.
+7:11 VND dis ist der inhalt des Brieues / den der könig Arthahsastha gab Esra dem Priester dem Schrifftgelerten / der ein Lerer war in den worten des HERRN vnd seiner Gebot vber Jsrael.
+NOTE: Inhalts des Brieues / den Arthahsastha Esra gabe etc.
+7:12 Arthahsastha König aller könige. Esra dem Priester vnd Schrifftgelerten im gesetz des Gottes von Himel. Fried vnd Grus.
+7:13 Von mir ist befolhen / das alle die da freiwillig sind in meinem Reich / des volcks Jsrael / vnd der Priester vnd Leuiten / gen Jerusalem zu ziehen / das die mit dir ziehen /
+7:14 Vom Könige vnd den sieben Ratherrn gesand / zu besuchen Juda vnd Jerusalem / nach dem gesetz Gottes / das vnter deiner hand ist.
+7:15 Vnd mit nemest silber vnd gold / das der König vnd seine Ratherrn freiwillig geben dem Gott Jsrael / des Wonunge zu Jerusalem ist.
+7:16 Vnd allerley silber vnd gold / das du finden kanst in der gantzen Landschafft zu Babel / mit dem / das das volck vnd die Priester freiwillig geben zum hause Gottes zu Jerusalem.
+7:17 ALle dasselb nim vnd keuff mit vleis von demselben gelde / Kelber / Lemmer / Böcke / vnd Speisopffer vnd Tranckopffer / das man opffer auff dem Altar beim hause ewrs Gottes zu Jerusalem.
+7:18 Dazu was dir vnd deinen Brüdern mit dem vbrigen Gelde zu thun gefelt / das thut nach dem willen ewrs Gottes.
+7:19 Vnd die Gefesse die dir gegeben sind zum Ampt im Hause deines Gottes / vberantworte fur Gott zu Jerusalem.
+7:20 Auch was mehr not sein wird zum Hause deines Gottes / das dir furfelt aus zugeben / das las geben aus der kamer des Königes.
+7:21 Jch könig Arthahsastha habe dis befolhen den Schatzmeistern jenseid des wassers / das / was Esra von euch foddern wird der Priester vnd Schrifftgelerter im gesetz Gottes vom Himel / das jr das vleissig thut.
+7:22 Bis auff hundert Centner silbers / vnd auff hundert Cor weitzen / vnd auff hundert Bath weins / vnd auff hundert Bath öles / vnd saltzes on mas.
+7:23 Alles was gehöret zum gesetz Gottes vom Himel / das man dasselb vleissig thu zum hause Gottes vom Himel / Das nicht ein zorn kome vber des Königes königreich vnd seine kinder.
+7:24 VND euch sey kund / Das jr nicht macht habt / Zins / Zol / vnd jerliche Rente zu legen auff jrgent einen Priester / Leuiten / Senger / Thorhüter / Nethinim vnd Diener im hause dieses Gottes.
+7:25 Du aber Esra nach der weisheit deines Gottes / die vnter deiner hand ist / setze Richter vnd Pfleger / die alles volck richten das jenseid des wassers ist / alle die das Gesetz deines Gottes wissen / vnd welche es nicht wissen / die leret es.
+7:26 Vnd alle die nicht mit vleis thun werden das gesetz deines Gottes / vnd das gesetz des Königs / Der sol sein vrteil vmb der that willen haben / es sey zum Tod oder in die Acht / oder zur Busse am gut / oder ins Gefengnis.
+7:27 GElobet sey der HERR vnser veter Gott / der solchs hat dem Könige ein gegeben / das er das haus Gottes zu Jerusalem zieret.
+7:28 Vnd hat zu mir barmhertzigkeit geneiget fur dem Könige vnd seinen Ratherrn / vnd allen Gewaltigen des Königes / Vnd ich ward getrost nach der hand des HERRN meines Gottes vber mir / vnd versamlet die Heubter aus Jsrael / das sie mit mir hin auff zögen.

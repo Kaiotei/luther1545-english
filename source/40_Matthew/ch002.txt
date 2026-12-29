@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 2
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 DA Jhesus geborn war zu Bethlehem / im Jüdischenlande zur zeit des königes Herodis / Sihe / da kamen die Weisen vom Morgenland gen Jerusalem / vnd sprachen /
+NOTE: Die S. Mattheus Magos nennet / sind Naturkündige vnd Priester gewesen.
+2:2 Wo ist der newgeborne König der Jüden? Wir haben seinen Sternen gesehen im Morgenland / vnd sind komen jn an zu beten.
+2:3 DA das der könig Herodes hörete / erschrack er / vnd mit jm das gantze Jerusalem /
+2:4 Vnd lies versamlen alle Hohepriester vnd Schrifftgelerten vnter dem Volck / vnd erforschete von jnen / Wo Christus solt geborn werden?
+2:5 Vnd sie sagten jm / Zu Bethlehem im Jüdischenlande / Denn also stehet geschrieben durch den Propheten.
+2:6 Vnd du Bethlehem im Jüdischenlande / bist mit nichte die kleinest vnter den Fürsten Juda. Denn aus dir sol mir komen / der Hertzog / der vber mein volck Jsrael ein Herr sey.
+NOTE: Bethlehem war klein an zu sehen / Darumb auch Micheas sie klein nennet. Aber der Euangelist hat (mit nichte) hinzu gethan / darumb / das sie jtzund erhöhet war / da Christus geborn ward.
+XREF: Mich. 5; Joh. 7.
+2:7 Da berieff Herodes die Weisen heimlich / vnd erlernet mit vleis von jnen / Wenn der Stern erschienen were?
+2:8 Vnd weisete sie gen Bethlehem / vnd sprach / Ziehet hin / vnd forschet vleissig nach dem Kindlin / Vnd wenn jrs findet / saget mirs wider / Das ich auch kome / vnd es anbete.
+2:9 ALS sie nu den König gehört hatten / zogen sie hin. Vnd sihe / der Stern den sie im Morgenland gesehen hatten / gieng fur jnen hin / Bis das er kam / vnd stund oben vber / da das Kindlin war.
+2:10 Da sie den Stern sahen / wurden sie hoch erfrewet /
+2:11 Vnd giengen in das Haus / vnd funden das Kindlin mit Maria seiner mutter / vnd fielen nider / vnd betten es an / Vnd theten jre Schetze auff / vnd schenckten jm Gold / Weyrauch vnd Myrrhen.
+2:12 Vnd Gott befalh jnen im trawm das sie sich nicht solten wider zu Herodes lencken / Vnd zogen durch einen andern weg wider in jr Land.
+2:13 DA sie aber hin weg gezogen waren / Sihe / da erschein der Engel des HERRN dem Joseph im trawm / vnd sprach / Stehe auff / vnd nim das Kindlin vnd seine Mutter zu dir / vnd fleuch in Egyptenland / vnd bleib alda / bis ich dir sage. Denn es ist fur handen / das Herodes das Kindlin süche / das selb vmb zu bringen.
+2:14 Vnd er stund auff / vnd nam das Kindlin vnd seine Mutter zu sich / bey der nacht / vnd entweich in Egyptenland /
+2:15 vnd bleib alda / bis nach dem tod Herodis. Auff das erfüllet würde / das der HERR durch den Propheten gesagt hat / der da spricht / Aus Egypten hab ich meinen Son geruffen.
+XREF: Osee. 11; Num. 23.
+2:16 DA Herodes nu sahe / Das er von den Weisen betrogen war / ward er seer zornig / Vnd schicket aus / vnd lies alle Kinder zu Bethlehem tödten / vnd an jren gantzen Grentzen / die da zwey jerig vnd drunter waren / Nach der zeit / die er mit vleis von den Weisen erlernet hatte.
+2:17 Da ist erfüllet das gesagt ist von dem Propheten Jeremia / der da spricht /
+2:18 Auff dem Gebirge hat man ein geschrey gehöret / viel klagens / weinens vnd heulens. Rahel beweinet jre Kinder / vnd wolt sich nicht trösten lassen / Denn es war aus mit jnen.
+NOTE: Diesen Spruch hat S. Mattheus sonderlich angezogen / Das er durch jn anzeige / wie es sich alle zeit vmb die Christenheit helt / Denn es lesst sich alle weg fur der Welt ansehen / als sey es aus mit der Christenheit. Doch werden sie wider alle macht der Helle / wünderlich durch Gott erhalten. Vnd man sihet hie in diesen Kindern / wie ein recht Christlich wesen im leiden stehe.
+XREF: Jere. 31.
+2:19 DA aber Herodes gestorben war / sihe / da erschein der Engel des HERRN Joseph im trawm / in Egyptenland /
+2:20 vnd sprach / Stehe auff / vnd nim das Kindlin vnd seine Mutter zu dir / vnd zeuch hin / in das land Jsrael / Sie sind gestorben / die dem Kinde nach dem leben stunden.
+2:21 Vnd er stund auff / vnd nam das Kindlin vnd seine Mutter zu sich / vnd kam in das land Jsrael.
+2:22 Da er aber hörete / das Archelaus im Jüdischen lande König war / an stat seines vaters Herodis / furcht er sich da hin zu komen / Vnd im Trawm empfieng er befelh von Gott / vnd zoch in die örter des Galileischen lands /
+2:23 vnd kam / vnd wonet in der Stad / die da heisst Nazareth. Auff das erfüllet würde / das da gesagt ist durch die Propheten / Er sol Nazarenus heissen.
+XREF: Jesa. 11; Jud. 13.

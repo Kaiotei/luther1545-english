@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 4
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 So now let us fear that we not neglect the promise to come into his rest, and that none of us remain behind.
+4:2 For it is proclaimed to us also, just as to those. But the word of the preachers helped those nothing, since those who heard it did not believe.
+4:3 For we who believe go into the rest, as he says, So that I swore in my wrath, They should not come to my rest. And indeed, when the works were made from the beginning of the world,
+4:4 he spoke in a place of the seventh day thus: And God rested on the seventh day from all his works.
+4:5 And here in this place again: They shall not come to my rest.
+XREF: Gen. 2.
+4:6 Now since it is still at hand that some shall come to that same, and those to whom it was first proclaimed have not come to it for the sake of unbelief,
+4:7 He appoints again a day after such a long time, and says through Dauid, Today, as is said, Today, if you will hear his voice, then do not harden your hearts.
+4:8 For if Josue had brought them to rest, he would not afterward have spoken of another day.
+4:9 Therefore a rest is still at hand for the people of God.
+4:10 For whoever has come to his rest also rests from his works, just as God from his.
+XREF: Psal. 95.
+4:11 So now let us be diligent to come into this rest, so that no one falls into that same example of unbelief.
+4:12 For the word of God is living and powerful, and sharper than any two-edged sword, and pierces through until it divides soul and spirit, also marrow and bone, and is a judge of the thoughts and intents of the heart,
+4:13 and no creature is invisible before him, but everything is bare and uncovered before his eyes. Of him we speak.
+4:14 Since then we have a great high priest, Jhesum the Son of God, who has gone up to heaven, let us hold to the confession.
+4:15 For we do not have a high priest who could not have compassion with our weakness, but who is tempted in every way just as we, yet without sin.
+4:16 Therefore let us step forward with boldness to the throne of grace, so that we may receive mercy and find grace at the time when help will be needful to us.

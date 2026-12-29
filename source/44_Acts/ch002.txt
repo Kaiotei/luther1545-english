@@ -1,0 +1,62 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 2
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 VND als der tag der Pfingsten erfüllet war / waren sie alle einmütig bey einander.
+NOTE: H. Geist gesand am Pfingstag.
+2:2 Vnd es geschach schnelle ein Brausen vom Himel / als eines gewaltigen Windes / vnd erfüllet das gantze Haus / da sie sassen.
+2:3 Vnd man sahe an jnen die Zungen zerteilet / als weren sie fewrig / Vnd er satzte sich auff einen jglichen vnter jnen /
+2:4 vnd wurden alle vol des heiligen Geists / Vnd fiengen an zu predigen mit andern Zungen / nach dem der Geist jnen gab aus zusprechen.
+2:5 ES waren aber Jüden zu Jerusalem wonend / die waren gottfürchtige Menner / aus allerley Volck / das vnter dem Himel ist.
+2:6 Da nu diese stimme geschach / kam die Menge zusamen / vnd wurden verstörtzt / Denn es höret ein jglicher / das sie mit seiner Sprache redten.
+2:7 Sie entsatzten sich aber alle / verwunderten sich / vnd sprachen vnternander / Sihe / sind nicht diese alle / die da reden / aus Galilea?
+2:8 Wie hören wir denn / ein jglicher seine Sprache / darinnen wir geboren sind?
+2:9 Parther vnd Meder / vnd Elamiter / vnd die wir wonen in Mesopotamia / vnd in Judea / vnd Cappadocia / Ponto vnd Asia /
+2:10 Phrygia vnd Pamphylia / Egypten / vnd an den enden der Lybien bey Kyrenen / vnd Auslender von Rom /
+2:11 Jüden vnd Jüdegenossen / Kreter vnd Araber / Wir hören sie mit vnsern Zungen / die grossen Thaten Gottes reden.
+2:12 Sie entsatzten sich alle / vnd wurden jrre / vnd sprachen einer zu dem andern / Was wil das werden?
+2:13 Die andern aber hattens jren spot / vnd sprachen / Sie sind vol süsses Weins.
+2:14 DA trat Petrus auff mit den Eilffen / hub auff seine stimme / vnd redte zu jnen / Jr Jüden / lieben Menner / vnd alle die jr zu Jerusalem wonet / Das sey euch kund gethan / vnd lasset meine wort zu ewren ohren eingehen.
+NOTE: S. Peters predigt am Pfingstag etc.
+2:15 Denn diese sind nicht truncken / wie jr wehnet / sintemal es ist die dritte stund am tage.
+2:16 Sondern das ists / das durch den Propheten Joel zuuor gesagt ist /
+2:17 Vnd es sol geschehen in den letzten tagen / spricht Gott / Jch wil ausgiessen von meinem Geist auff alles Fleisch / Vnd ewre Söne vnd ewre Töchter sollen weissagen / vnd ewre Jünglinge sollen Gesichte sehen / vnd ewre Eltesten sollen Trewme haben.
+NOTE: Beide in vnd ausser dem Gesetz / Denn in Christo sind sie alle gleich on alle werck vnd verdienst / zur gnaden beruffen.
+2:18 Vnd auff meine Knechte vnd auff meine Megde wil ich in den selbigen tagen von meinem Geist ausgiessen / vnd sie sollen weissagen.
+2:19 Vnd ich wil Wunder thun oben im Himel / vnd Zeichen vnten auff Erden / Blut und Fewr / vnd Rauchdampff.
+2:20 Die Sonne sol sich verkeren in Finsternis / vnd der Mond in Blut / ehe denn der grosse vnd offenberliche Tag des HERRN kompt.
+2:21 Vnd sol geschehen / Wer den Namen des HERRN anruffen wird / sol selig werden.
+2:22 JR Menner von Jsrael höret diese wort / Jhesum von Nazareth / den Man von Gott vnter euch mit Thaten vnd Wunder vnd Zeichen beweiset / welche Gott durch jn that vnter euch (wie denn auch jr selbs wisset)
+2:23 Denselbigen (nach dem er aus bedachtem rat vnd versehung Gottes ergeben war) habt jr genomen durch die hende der Vngerechten / vnd jn angehefftet vnd erwürget.
+2:24 Den hat Gott aufferwecket / vnd auffgelöset die schmertzen des Todes / nach dem es vmmüglich war / das er solt von jm gehalten werden.
+2:25 Denn Dauid spricht von jm / Jch habe den HERRN allezeit furgesetzt fur mein angesichte / Denn er ist an meiner Rechten / auff das ich nicht bewegt werde.
+2:26 Darumb ist mein Hertz frölich / vnd meine Zunge frewet sich / denn auch mein Fleisch wird rugen in der hoffnung.
+2:27 Denn du wirst meine Seele nicht in der Helle lassen / Auch nicht zugeben / das dein Heiliger die Verwesung sehe.
+2:28 Du hast mir kund gethan die wege des Lebens / Du wirst mich erfüllen mit Freuden fur deinem Angesichte.
+XREF: Psal. 16.
+2:29 JR Menner / lieben Brüder / Lasset mich frey reden zu euch von dem Ertzvater Dauid / Er ist gestorben vnd begraben / vnd sein Grab ist bey vns / bis auff diesen tag.
+2:30 Als er nu ein Prophet war / vnd wuste / das jm Gott verheissen hatte mit einem Eide / das die Frucht seiner lenden solte auff seinem Stuel sitzen /
+2:31 Hat ers zuuor gesehen / vnd geredt von der aufferstehung Christi / Das seine Seele nicht in der Hellen gelassen ist / vnd sein Fleisch die verwesung nicht gesehen hat.
+XREF: 3. Reg. 2; Jnf. 13; Psal. 132.
+2:32 DJesen Jhesum hat Gott aufferweckt / Des sind wir alle Zeugen.
+2:33 Nu er durch die rechten Gottes erhöhet ist / vnd empfangen hat die Verheissung des heiligen Geists vom Vater / hat er ausgegossen / dis / das jr sehet vnd höret.
+2:34 Denn Dauid ist nicht gen Himel gefaren / Er spricht aber / Der HERR hat gesagt zu meinem Herrn / Setze dich zu meiner Rechten.
+2:35 Bis das ich deine Feinde lege zum schemel deiner Füsse.
+2:36 So wisse nu das gantze haus Jsrael gewis / Das Gott diesen Jhesum / den jr gecreutziget habt / zu einem HErrn vnd Christ gemacht hat.
+XREF: Psal. 110.
+2:37 DA sie aber das höreten giengs jnen durchs hertze / vnd sprachen zu Petro vnd zu den andern Aposteln / Jr Menner / lieben Brüder / Was sollen wir thun?
+2:38 Petrus sprach zu jnen / Thut busse / vnd lasse sich ein jglicher teuffen auff den namen Jhesu Christi / zur vergebung der sünde / So werdet jr empfahen die Gabe des heiligen Geists.
+NOTE: Sihe / diese werden durchs Wort on werck from / Vnd müssen da jr vorige heiligkeit büssen.
+2:39 Denn ewer vnd ewer Kinder ist diese Verheissung / vnd aller die ferne sind / welche Gott vnser HERR erzu ruffen wird.
+2:40 Auch mit viel andern worten bezeuget er / vnd ermanet / vnd sprach / Lasset euch helffen von diesen vnartigen Leuten.
+2:41 Die nu sein Wort gerne annamen / liessen sich teuffen / Vnd wurden hin zu gethan an dem tage / bey drey tausent Seelen.
+2:42 SJe blieben aber bestendig in der Aposteln lere / vnd in der Gemeinschafft vnd im Brotbrechen / vnd im Gebet.
+2:43 Es kam auch alle Seelen furcht an. Vnd geschahen viel Wunder vnd Zeichen durch die Apostel.
+2:44 Alle aber die gleubig waren worden / waren bey einander / vnd hielten alle ding gemein.
+2:45 Jre Güter vnd Habe verkaufften sie / vnd teileten sie aus vnter alle / nach dem jederman not war.
+2:46 Vnd sie waren teglich vnd stets bey einander einmütig im Tempel / vnd brachen das brot hin vnd her in Heusern /
+2:47 namen die Speise / vnd lobeten Gott / mit freuden vnd einfeltigem hertzen / vnd hatten genade bey dem gantzen Volck. Der HErr aber that hin zu teglich / die da selig wurden / zu der Gemeine.

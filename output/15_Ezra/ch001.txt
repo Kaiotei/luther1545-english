@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 1
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 In the first year of Cores the king in Persia, that the word of the LORD spoken through the mouth of Jeremia might be fulfilled, the LORD stirred up the spirit of Cores the king in Persia, so that he had it proclaimed through his whole kingdom, also by writing, and said:
+NOTE: Cores, after the end of the 70 years, lets the people go into Judea to build the temple and the city of Jerusalem again.
+1:2 Thus says Cores the king in Persia: The LORD the God of heaven has given me all the kingdoms in the lands, and he has commanded me to build him a house at Jerusalem in Juda.
+1:3 Whoever now among you is of his people, with him be his God, and let him go up to Jerusalem in Juda and build the house of the LORD the God of Jsrael. He is the God who is at Jerusalem.
+1:4 And whoever is still left, in all places where he is a stranger, let the people of his place help him with silver and gold, goods and cattle, of free will, for the house of God at Jerusalem.
+XREF: Jere. 25.; Jere. 29.; 2. Par. 36.
+1:5 Then the chief fathers of Juda and BenJamin got up, and the priests and Levites, all whose spirit God stirred up, to go up and build the house of the LORD at Jerusalem.
+1:6 And all who were around them strengthened their hand with silver and golden implements, with goods and cattle, and jewels, besides what they gave willingly.
+1:7 And King Cores brought out the vessels of the house of the LORD that NebucadNezar had taken out of Jerusalem and put in the house of his god.
+1:8 But Cores the king in Persia brought them out through Mithredath the treasurer, and counted them out to Sesbazar the prince of Juda.
+NOTE: Sesbazar.
+1:9 And this is their number: thirty golden basins, and a thousand silver basins, twenty-nine knives,
+1:10 thirty golden cups, and of the other silver cups four hundred and ten, and other vessels a thousand,
+1:11 so that all the vessels, both golden and silver, were five thousand four hundred. All of them Sesbazar brought up with those who went up out of the captivity from Babel to Jerusalem.
+XREF: Jnf. 5.

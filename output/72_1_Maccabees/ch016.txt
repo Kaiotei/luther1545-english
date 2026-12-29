@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 16
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 Therefore John went up from Gaza to his father Simon, and showed him that Cendebeus had fallen into the land, and had done harm.
+16:2 Then Simon summoned his two eldest sons before him, Judam and Johannem, and said to them, I and my brothers, and my father's house, have made wars from youth up until this time, against the enemies of the people of Jsrael, and God has given us good luck, so that Jsrael has often been rescued through our hands.
+16:3 But since I am now old and weak, you shall step into my place and my brothers' place, and shall go out, and fight for your people. God would help you from heaven, and be with you.
+16:4 And he had twenty thousand men chosen in the land, and some horsemen. With this heap John and Judas went against Cendebeus, and lay overnight at Modin.
+16:5 But in the morning, when they came from Modin into the plain field, a great army on horse and foot came along against them. Now there was a brook between both armies.
+16:6 Then John went to the brook, and turned against the enemies. But when he saw that the people had a shrinking to give themselves into the water, he wagered himself in first, and came over the water. When the heap saw this, they followed him.
+16:7 After that John made his order for battle, and ordered the horsemen beside the foot-people. But the enemies had a much mightier horsemen's gear.
+16:8 But when John had the trombones blown, with the priests' trumpets, and attacked the enemies, Cendebeus took flight, together with his army, and many were wounded and stabbed. But the rest fled into a fortified village.
+16:9 In this battle Judas, John's brother, was also wounded. But John chased after the enemies, as far as the fortress Cedron,
+16:10 and the enemies fled onto the fortresses in the land by Azod. Then John burned those same fortresses, so that about two thousand men of the enemies perished. After that John went home again into the land of Juda.
+16:11 But there was a captain over the land of Jeriho, named Ptolemeus, the son of Abobi, who was very rich,
+16:12 and the high priest Simon had given him a daughter.
+16:13 Therefore he was proud, and strove after this, that he might become lord in the land, and undertook to kill Simon and his sons with tricks.
+16:14 Now when Simon went about in the land of Juda, to see to the governments and set them in order, and came to Jericho with two sons, Matathias and Juda, in the hundred and seventy-seventh year, in the eleventh month, which is called Sabat,
+NOTE: It is the month of January.
+16:15 the son of Abobi received them into his castle, which is called Doch, and set them a glorious meal. But it was sheer deceit; for he secretly hid war-people in it.
+16:16 And when Simon and his sons were glad, and had drunk well, Ptolemeus made himself up with his servants, and took their weapons, and fell in on Simon at the meal, and struck him dead, together with the two sons and the servants.
+16:17 This shameful unfaithfulness Ptolemeus did in Jsrael, and did him such wickedness for his good deed.
+16:18 After that he wrote such to king Antiocho, and asked that he would send him war-people for help, to take in the land and the cities, with all the profit.
+16:19 He also sent a heap to Gaza, to kill John, and wrote to the captains that they should come to him, so he would give them great pay and gifts.
+16:20 He also sent war-people, to take in Jerusalem and the sanctuary.
+16:21 But a messenger came beforehand to Gaza, who told John that his father and his brothers had perished, and that it was arranged that one should also kill him.
+16:22 When John heard such, he was greatly dismayed, and had the people caught who had been sent to kill him. And when he found that they would have murdered him, he had them killed.
+16:23 But what John has done further afterward, and the wars that he has made, and how he has ruled and built,
+16:24 that is all written in a book of its own, of the time of his government, so long as he has been high priest after his father. - End of the first book of the Maccabees.

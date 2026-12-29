@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 15
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 VND des HERRN wort geschach zu mir / vnd sprach /
+15:2 Du Menschenkind / Was ist das Holtz vom weinstock fur anderm holtz / Oder ein Reben fur anderm holtz im walde?
+15:3 Nimpt man es auch vnd macht etwas draus? Oder macht man auch einen Nagel draus / dar an man etwas müge hengen?
+15:4 Sihe / man wirffts ins fewr / das verzehret wird / das seine beide ort das fewr verzehret / vnd sein mittels verbrennet / Wozu solt es nu tügen? Taugs denn auch zu etwas?
+15:5 Sihe / da es noch gantz war / kundte man nichts draus machen / Wie viel weniger kan nu fort mehr etwas draus gemacht werden / so es das Fewr verzehret vnd verbrand hat?
+15:6 DARumb spricht der HErr HERR / Gleich / wie ich das Holtz vom Weinstock fur anderm holtz im walde / dem fewr zu verzehren gebe / Also wil ich mit den Einwonern zu Jerusalem auch vmbgehen.
+15:7 Vnd wil mein Angesicht wider sie setzen / das sie dem Fewr nicht entgehen sollen / sondern das fewr sol sie fressen. Vnd jr solts erfaren / das ich der HERR bin / wenn ich mein Angesicht wider sie setze /
+15:8 vnd das Land wüste mache / darumb / das sie Mich verschmehen / spricht der HErr HERR.

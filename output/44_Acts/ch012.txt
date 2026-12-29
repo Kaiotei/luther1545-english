@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 12
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 About that same time King Herodes laid hands on some of the congregation, to torment them.
+12:2 But he killed Jacobus, Johannes's brother, with the sword.
+NOTE: Herodes kills Jacobus and seizes Petrus.
+12:3 And when he saw that it pleased the Jews, he went on, and seized Petrus also. But it was just the days of the sweet-bread.
+12:4 When he had now seized him, he laid him in the prison, and handed him over to four groups of four war-servants, to guard him, and thought to set him before the people after the Passover.
+NOTE: A heap of servants was divided into four parts, so that one part had to watch the fourth part of the night, one after the other.
+12:5 And Petrus was indeed held in the prison. But the congregation prayed without ceasing for him to God.
+NOTE: Held to the prayer, did not leave off, as a right prayer should be.
+12:6 And when Herodes wanted to set him before them, in that same night Petrus slept between two war-servants, bound with two chains, and the keepers before the door watched the prison.
+12:7 And see, the angel of the Lord came along, and a light shone in the chamber, and struck Petrus on the side, and woke him up, and said, Stand up quickly. And the chains fell from his hands.
+12:8 And the angel said to him, Gird yourself, and put your shoes on. And he did so. And he said to him, Throw your cloak about you, and follow after me.
+12:9 And he went out, and followed him, and did not know that such truly happened to him through the angel, but it seemed to him that he saw a vision.
+12:10 But they went through the first and second watch, and came to the iron door that leads to the city, which opened to them of itself. And they stepped out, and went on a street's length, and at once the angel departed from him.
+12:11 And when Petrus came to himself, he said, Now I know truly that the Lord has sent his angel, and rescued me out of the hand of Herodes, from all the waiting of the Jewish people.
+12:12 And as he considered, he came before the house of Maria, the mother of Johannes, who was called by the surname Marcus, where many were together and prayed.
+12:13 But when Petrus knocked at the door of the gate, a maidservant stepped out to listen, named Rhoda.
+12:14 And when she recognized Petrus's voice, she did not open the gate for joy, but ran in, and announced to them, Petrus stands before the gate.
+12:15 But they said to her, You are senseless. But she stood on it, that it was so. They said, It is his angel.
+NOTE: These believe that angels are ministers of humans.
+12:16 But Petrus knocked further. But when they opened, they saw him, and were dismayed.
+12:17 But he beckoned to them with the hand to be silent, and told them how the Lord had led him out of the prison, and said, Announce this to Jacobus and the brothers. And he went out, and went to another place.
+12:18 But when it became day, there was no small trouble among the war-servants, how it had gone with Petrus.
+12:19 But Herodes, when he had him fetched and did not find him, had the keepers justified, and ordered them led away. And he went down from Judea to Cesarea, and had his being there.
+12:20 For he thought to make war against those of Tyre and Sidon. But they came of one mind to him, and persuaded the king's chamberlain Blastus, and asked for peace, because their lands had to feed themselves from the king's land.
+12:21 But on an appointed day Herodes put on the royal coat, sat himself on the judgment-seat, and made a speech to them.
+12:22 But the people cried to him, That is God's voice, and not a human's.
+12:23 At once the angel of the Lord struck him, because he did not give the honor to God. And he was eaten by the worms, and gave up the spirit.
+12:24 But the word of God grew, and increased.
+12:25 But Barnabas and Saulus came again to Jerusalem, and handed over the handing-out, and took with them Johannes, with the surname Marcus.

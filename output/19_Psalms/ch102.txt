@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 102
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+102:1 A prayer of the miserable, when he is troubled and pours out his lament before the LORD.
+102:2 LORD, hear my prayer, and let my crying come to you.
+102:3 Do not hide your face from me; in distress incline your ears to me; when I call on you, hear me soon.
+102:4 For my days have passed away like a smoke, and my bones are burnt like a brand.
+102:5 My heart is struck and withered like grass, so that I even forget to eat my bread.
+102:6 My bones cling to my flesh for howling and sighing.
+102:7 I am just like a bittern in the wilderness; I am just like a little owl in the destroyed cities.
+102:8 I keep watch, and am like a lonely bird on the roof.
+102:9 Daily my enemies revile me, and those who mock me swear by me.
+102:10 For I eat ashes like bread, and mix my drink with weeping,
+102:11 for your threatening and wrath, that you have lifted me up and thrown me to the ground.
+102:12 My days are gone like a shadow, and I wither like grass.
+102:13 But you, LORD, remain forever, and your remembrance on and on.
+102:14 Would you rise up and have mercy on Zion, for it is time that you be gracious to her, and the hour has come.
+102:15 For your servants would gladly have her built, and would gladly see her stones and lime made ready,
+102:16 that the heathen may fear the name of the LORD, and all kings on earth your honor,
+102:17 that the LORD builds Zion and appears in his honor.
+102:18 He turns to the prayer of the forsaken, and does not despise their prayer.
+102:19 Let this be written for those who come after, and the people that is to be created will praise the LORD.
+NOTE: So that it may be preached. Psal. 87.
+XREF: Psal. 87.
+102:20 For he looks down from his holy height, and the LORD sees from heaven to earth,
+102:21 that he may hear the sighing of the captive, and set loose the children of death,
+102:22 so that they may preach the name of the LORD at Zion, and his praise at Jerusalem,
+102:23 when the peoples come together, and the kingdoms, to serve the LORD.
+102:24 He humbles my strength on the way; he shortens my days.
+102:25 I say: My God, do not take me away in the half of my days. Your years last on and on.
+NOTE: Before I am aware of it.
+XREF: Ebre. 1.
+102:26 You founded the earth beforehand, and the heavens are the work of your hands.
+102:27 They will pass away, but you remain; they will all grow old like a garment; they will be changed like a robe when you change them.
+102:28 But you remain as you are, and your years take no end.
+102:29 The children of your servants will remain, and their seed will thrive before you.

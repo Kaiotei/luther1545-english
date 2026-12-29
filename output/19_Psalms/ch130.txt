@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 130
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+130:1 A song in the higher choir. Out of the depths I call, LORD, to you.
+130:2 Lord, hear my voice; let your ears attend to the voice of my pleading.
+130:3 If you will reckon sins, Lord, Lord, who will stand?
+130:4 For with you is forgiveness, that you may be feared.
+130:5 I wait for the LORD; my soul waits, and I hope in his Word.
+130:6 My soul waits for the Lord from one morning-watch to the next.
+130:7 Let Jsrael hope in the LORD; for with the LORD is grace, and much redemption with him.
+130:8 And he will redeem Jsrael from all its sins.

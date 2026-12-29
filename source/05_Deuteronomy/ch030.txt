@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 30
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+30:1 WEnn nu vber dich komet dis alles / es sey der Segen / oder der fluch / die ich dir furgelegt habe / vnd in dein hertz gehest / wo du vnter den Heiden bist / da dich der HERR dein Gott hin verstossen hat /
+30:2 Vnd bekerest dich zu dem HERRN deinem Gott / das du seiner stim gehorchest / du vnd deine Kinder von gantzem Hertzen / vnd von gantzer Seele / in allem das ich dir heute gebiete /
+30:3 So wird der HERR dein Gott deine Gefengnis wenden / vnd sich deiner erbarmen / vnd wird dich wider versamlen aus allen Völckern / da hin dich der HERR dein Gott verstrewet hat.
+XREF: Psal. 106.
+30:4 WEnn du bis an der Himel ende verstossen werest / So wird dich doch der HERR dein Gott von dannen samlen / vnd dich von dannen holen.
+30:5 Vnd wird dich in das Land bringen / das deine Veter besessen haben / vnd wirst es einnemen / vnd wird dir guts thun / vnd dich mehren vber deine Veter.
+30:6 Vnd der HERR dein Gott wird dein Hertz beschneiten / vnd das hertz deines Samens / Das du den HERRN deinen Gott liebest von gantzem Hertzen / vnd von gantzer Seelen / auff das du leben mügest.
+30:7 Aber diese flüche wird der HERR dein Gott alle auff deine Feinde legen / vnd auff die dich hassen vnd verfolgen.
+XREF: Rom. 2.; Jere. 4.
+30:8 DV aber wirst dich bekeren vnd der stim des HERRN gehorchen / das du thust alle seine Gebot / die ich dir heute gebiete /
+30:9 Vnd der HERR dein Gott wird dir glück geben in allen wercken deiner hende / An der Frucht deines Leibs / an der frucht deines Viehs / an der frucht deines Lands / das dirs zu gut kome. Denn der HERR wird sich wenden / das er sich vber dir frewe / dir zu gut / wie er sich vber deinen Vetern gefrewet hat /
+NOTE: Denn die Gottlosen haben auch wol ehre vnd gut / offt mehr denn die Heiligen / Aber zu jrem vnd andern verderben etc.
+30:10 Darumb / das du der stim des HERRN deines Gottes gehochest / zu halten seine Gebot vnd Rechte / die geschrieben stehen im Buch dieses Gesetzes / So du dich wirst bekeren zu dem HERRN deinem Gott / von gantzem Hertzen / vnd von gantzer Seele.
+30:11 Denn das gebot das ich dir heute gebiete / ist dir nicht verborgen / noch zu ferne /
+30:12 noch im Himel / Das du möchtest sagen / Wer wil vns in den Himel faren / vnd vns holen / das wirs hören vnd thun?
+30:13 Es ist auch nicht jenseid des Meers / Das du möchtest sagen / Wer wil vns vber das Meer faren / vnd vns holen / das wirs hören vnd thun?
+30:14 Denn es ist das wort fast nahe bey dir / in deinem Munde / vnd in deinem Hertzen / das du es thust.
+XREF: Rom. 10.
+30:15 SJhe / Jch hab dir heute furgelegt / das Leben vnd das Gute / den Tod vnd das Böse /
+30:16 der ich dir heute gebiete / das du den HERRN deinen Gott liebest / vnd wandelst in seinen Wegen / vnd seine Gebot / Gesetz vnd Rechte haltest / vnd leben mügest / vnd gemehret werdest / vnd dich der HERR dein Gott segene im Lande / da du einzeuchst / dasselb einzunemen.
+30:17 WEndestu aber dein hertz / vnd gehorchest nicht / sondern lessest dich verfüren / das du andere Götter anbetest vnd jnen dienest /
+30:18 So verkündige ich euch heute / Das jr vmbkomen werdet / vnd nicht lange in dem Lande bleiben / da du hin einzeuchst vber den Jordan / dasselbe einzunemen.
+30:19 JCH neme Himel vnd Erden heute vber euch zu Zeugen / Jch habe euch Leben vnd Tod / Segen vnd Fluch furgelegt / Das du das Leben erwelest / vnd du vnd dein Samen leben mügest.
+30:20 Das jr den HERRN ewern Gott liebet vnd seiner stimme gehorchet vnd jm anhanget / Denn das ist dein Leben vnd dein langs Alter / das du im Lande wonest / das der HERR deinen vetern Abraham / Jsaac vnd Jacob geschworen hat jnen zu geben.

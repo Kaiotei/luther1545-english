@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 135
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+135:1 Halelu ia. Lobet den Namen des HERRN / Lobet jr Knechte des HERRN.
+135:2 Die jr stehet im Hause des HERRN / Jn den Höfen des Hauses vnsers Gottes.
+135:3 Lobet den HERRN / Denn der HERR ist freundlich / Lobsinget seinem Namen / Denn er ist lieblich.
+135:4 Denn der HERR hat jm Jacob erwelet / Jsrael zu seinem Eigenthum.
+135:5 DEnn ich weis / das der HERR gros ist / Vnd vnser Herr fur allen Göttern.
+135:6 Alles was er wil / das thut er / Jm Himel / auff Erden / im Meer / vnd in allen Tieffen.
+135:7 Der die Wolcken lesst auffgehen / vom ende der Erden / Der die Blitzen sampt dem Regen machet / Der den Wind aus heimlichen örtern komen lesst.
+XREF: Jere. 10.
+135:8 DEr die Erstengeburt schlug in Egypten / Beide der Menschen vnd des Vihes.
+XREF: Exo. 12.
+135:9 Vnd lies seine Zeichen vnd Wunder komen vber dich Egyptenland / Vber Pharao vnd alle seine Knechte.
+135:10 Der viel Völcker schlug / Vnd tödtet mechtige Könige.
+135:11 Sihon der Amoriter könig / vnd Og den könig zu Basan / Vnd alle Königreich in Canaan.
+XREF: Num. 21.
+135:12 Vnd gab jr Land zum Erbe / Zum erbe seinem volck Jsrael.
+XREF: Josu. 12.
+135:13 HERR dein Name weret ewiglich / Dein Gedechtnis HERR weret fur vnd fur.
+135:14 Denn der HERR wird sein Volck richten / Vnd seinen Knechten gnedig sein.
+135:15 DEr Heiden Götzen sind siber vnd gold / Von Menschen henden gemacht.
+XREF: Psal. 115.
+135:16 Sie haben Meuler vnd reden nicht / Sie haben Augen vnd sehen nicht.
+135:17 Sie haben Ohren vnd hören nicht / Auch ist kein Odem in jrem munde.
+135:18 Die solche machen / sind gleich also / Alle die auff solche hoffen.
+135:19 DAS haus Jsrael lobe den HERRN / Lobet den HERRN jr vom hause Aaron.
+135:20 Jr vom hause Leui lobet den HERRN / Die jr den HERRN fürchtet / lobet den HERRN.
+135:21 GElobet sey der HERR aus Zion / Der zu Jerusalem wonet / Halelu ia.

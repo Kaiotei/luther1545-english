@@ -1,0 +1,55 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 1
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Paulus, a servant of Jhesu Christi, called to be an apostle, set apart to preach the Gospel of God,
+NOTE: Signature.
+1:2 Which he promised beforehand through his prophets in the Holy Scripture,
+1:3 concerning his Son, who is born of the seed of Dauid according to the flesh,
+1:4 and powerfully shown a Son of God according to the Spirit who sanctifies, since the time he is risen from the dead, namely, Jhesus Christ our Lord,
+NOTE: The Spirit of God is given after Christus's ascension. From then on he sanctifies the Christians and transfigures Christum in all the world, that he is God's Son with all power, in words, wonders, and signs.
+1:5 Through whom we have received grace and apostle-office among all Gentiles, to set up the obedience of faith, under his name,
+1:6 Of whom you in part also are, who are called by Jhesu Christo.
+1:7 To all who are at Rome, the dearest of God, and called saints. Grace be with you and peace, from God our Father, and the Lord Jhesu Christo.
+NOTE: Address. Greeting.
+1:8 First of all, I thank my God through Jhesum Christ on behalf of you all, that one speaks of your faith in all the world.
+NOTE: Expression of respect.
+1:9 For God is my witness (whom I serve in my spirit in the Gospel of his Son) that I remember you without ceasing,
+1:10 and at all times beseech in my prayer whether it might once come about that I came to you, through God's will.
+1:11 For I long to see you, so that I may share with you some spiritual gift, to strengthen you
+1:12 (that is) that I together with you might be comforted, through your and my faith, which we have among one another.
+1:13 But I will not keep from you, dear brothers, that I have often purposed to come to you, but have been hindered until now, that I might also create fruit among you, just as among other Gentiles.
+1:14 I am a debtor, both of the Greeks and of the un-Greeks, both of the wise and of the unwise.
+1:15 Therefore, as much as is in me, I am inclined to preach the Gospel also to you at Rome.
+1:16 For I am not ashamed of the Gospel of Christo. For it is a power of God that saves all who believe in it, the Jews chiefly and also the Greeks.
+1:17 Since in it is revealed the righteousness that avails before God, which comes from faith into faith, as it is written, The righteous one shall live by his faith.
+NOTE: From the begun weak faith, onward into the strong. For faith does not rest idle.
+XREF: Aba. 2.
+1:18 For God's wrath from heaven is revealed over all godless being and unrighteousness of humans, who hold up the truth in unrighteousness.
+NOTE: It is revealed from heaven (otherwise all the world would know nothing of it) that no human is pious before God, but all together godless, sinners, unrighteous, that is, children of wrath, as below in chapter 3, There is none righteous, and so on. And even if they know or hear something of God, they are still so evil that they neither thank him nor serve him. Hence they must also, as punishment, fall into all kinds of vice, and so on.
+1:19 For that one knows that God is, is manifest to them. For God has revealed it to them,
+1:20 in that God's invisible being, that is, his eternal power and Godhead, is perceived, when one takes notice of it, in the works, namely, in the creation of the world. So that they have no excuse,
+1:21 Since they knew that there is a God, and have not praised him as a God, nor thanked him, but have become vain in their imagining, and their uncomprehending heart is darkened.
+NOTE: Where there is no faith, there reason falls from one thing onto the other, until it is wholly blinded in its imagining, as indeed happens to all wise and sharp heads.
+1:22 When they held themselves to be wise, they have become fools,
+1:23 And have changed the glory of the incorruptible God into an image like the corruptible human, and of the birds, and of the four-footed and of the creeping animals.
+1:24 Therefore God has also given them over in their hearts' lusts, into uncleanness, to dishonor their own bodies among themselves.
+1:25 Who have changed God's truth into the lie, and have honored and served the creature more than the Creator, who is praised in eternity, Amen.
+NOTE: That is, out of the right God they have made idols.
+1:26 Therefore God has also given them over into shameful lusts. For their women have changed the natural use into the unnatural.
+1:27 In the same way also the men have left the natural use of the woman, and are heated toward one another in their lusts, and have worked shame, man with man, and have received in themselves the wage of their error (as it then had to be).
+1:28 And just as they have not regarded it that they should know God, God has also given them over into a perverted mind, to do what is not fit,
+1:29 Full of everything unrighteous, fornication, roguery, greed, wickedness, full of hatred, murder, quarreling, cunning, poisonous, ear-blowers,
+1:30 Slanderers, despisers of God, outrageous, haughty, boastful, harmful, disobedient to parents,
+NOTE: They are the right Epicureans, who live as if there were no God.
+NOTE: Who boast much, and want to be boasted of, as if they were something special, and yet they are not.
+NOTE: Who day and night strive to do harm and grief to other people, and are also skilled and quick to find such practices.
+1:31 Unreasonable, faithless, stubborn, unreconcilable, unmerciful.
+NOTE: What one calls a coarse man, Hans Unreason, head straight through, and so on.
+NOTE: Unbrotherly, wolfish, doggish, who have neither desire nor love toward wives, children, brothers, sisters, yes, parents.
+NOTE: Who cannot forgive, are not to be reconciled.
+1:32 Who know God's righteousness (that those who do such things are worthy of death), they not alone do it, but also have pleasure in those who do it.

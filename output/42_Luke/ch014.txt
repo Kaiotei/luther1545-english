@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 14
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 And it happened that he came into a house of a chief of the Pharisees, on a Sabbath, to eat the bread. And they watched him.
+14:2 And see, there was a human before him who was water-sick.
+14:3 And Jhesus answered, and said to the Scripture-learned and Pharisees, and said, Is it also right to heal on the Sabbath?
+14:4 But they kept silent. And he took hold of him, and healed him, and let him go.
+14:5 And he answered and said to them, Which is among you, whose ox or ass falls into the well, and he does not at once pull it out on the Sabbath day?
+14:6 And they could not give him an answer back to that.
+14:7 But he told a parable to the guests, when he noticed how they chose to sit at the top, and said to them,
+14:8 When you are invited by someone to the wedding, do not set yourself at the top, so that not perhaps one more honorable than you has been invited by him,
+14:9 and then he comes who has invited you and him, and says to you, Yield to this one, and you must then sit at the bottom with shame.
+14:10 But when you are invited, go, and set yourself at the bottom, so that when he comes who has invited you, he says to you, Friend, move up. Then you will have honor before those who sit at table with you.
+14:11 For whoever lifts himself up shall be lowered. And whoever lowers himself shall be lifted up.
+14:12 He also said to the one who had invited him, When you make a midday or evening meal, do not invite your friends, nor your brothers, nor your kin, nor your neighbors who are rich, so that they not perhaps invite you back, and it be repaid to you.
+14:13 But when you make a meal, invite the poor, the cripples, the lame, the blind,
+14:14 then you are blessed. For they do not have it to repay you. But it will be repaid to you in the resurrection of the righteous.
+14:15 But when one who sat with them at table heard this, he said to him, Blessed is he who eats the bread in the kingdom of God.
+14:16 But he said to him, There was a human who made a great evening-meal, and invited many to it.
+14:17 And he sent his servant out, at the hour of the evening-meal, to say to the invited, Come, for it is all ready.
+14:18 And they all began, one after another, to excuse themselves. The first said to him, I have bought a field, and must go out and look at it. I ask you, excuse me.
+14:19 And the other said, I have bought five yoke of oxen, and I am going now to look at them. I ask you, excuse me.
+14:20 And the third said, I have taken a wife. Therefore I cannot come.
+14:21 And the servant came, and told that back to his lord. Then the house-lord became angry, and said to his servant, Go out at once onto the streets and lanes of the city, and lead the poor and cripples and lame and blind in here.
+14:22 And the servant said, Lord, it is done, what you have commanded. But there is still room there.
+14:23 And the lord said to the servant, Go out onto the country-roads, and to the fences, and compel them to come in here, so that my house become full.
+14:24 But I say to you, that none of the men who are invited will taste my evening-meal.
+14:25 But much people went with him. And he turned, and said to them,
+14:26 If someone comes to me and does not hate his father, mother, wife, child, brothers, sister, and also his own life, he cannot be my disciple.
+14:27 And whoever does not carry his cross, and follow after me, he cannot be my disciple.
+XREF: Mat. 10.
+14:28 But who is among you who wants to build a tower, and does not first sit, and reckon the cost, whether he has it to carry it out?
+14:29 so that not, where he has laid the foundation, and cannot carry it out, all who see it begin to mock him,
+14:30 and say, This human began to build, and cannot carry it out.
+14:31 Or which king wants to give himself into a fight against another king, and does not first sit and take counsel, whether he could meet, with ten thousand, the one who comes over him with twenty thousand?
+14:32 If not, he sends a message, while that one is still far, and asks for peace.
+14:33 So also each one among you who does not renounce all that he has cannot be my disciple.
+NOTE: Before the divine judgment no one can stand, unless he despairs of all his ability, and seeks grace, and asks for help in Christ.
+14:34 The salt is a good thing. But if the salt becomes foolish, with what will one season?
+14:35 It is useful neither on the land nor in the dung. But one will throw it away. Whoever has ears to hear, let him hear.

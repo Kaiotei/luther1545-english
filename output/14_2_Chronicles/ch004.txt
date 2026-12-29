@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 4
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 He also made a brass altar, twenty ells long and broad, and ten ells high.
+NOTE: Bronze altar.
+XREF: 3. Reg. 7.
+4:2 And he made a cast sea, ten ells wide from one rim to the other, round about, and five ells high; and a measure of thirty ells could encompass it round about.
+NOTE: Cast sea.
+4:3 And images of oxen were under it round about; and there were two rows of knots around the sea (which was ten ells wide), which were cast on with it.
+4:4 But it stood thus on the twelve oxen, that three were turned toward midnight, three toward evening, three toward midday, and three toward morning; and the sea on top of them, and all their hinder parts were inward.
+4:5 Its thickness was a handbreadth, and its rim was like the rim of a cup, and an opened rose; and it held three thousand bath.
+XREF: 3. Reg. 7.
+4:6 And he made ten kettles; of them he set five at the right and five at the left, to wash in them what belonged to the burnt offering, that they might thrust it in; but the sea was for the priests to wash themselves in.
+4:7 He also made ten golden lampstands, as they should be, and set them in the temple, five at the right and five at the left.
+NOTE: Ten golden lampstands.
+4:8 And he made ten tables and put them in the temple, five at the right and five at the left. And he made a hundred golden basins.
+4:9 He also made a court for the priests, and a great enclosure, and doors into the enclosure, and overlaid the doors with ore.
+4:10 And he set the sea on the right corner toward morning, toward midday.
+4:11 And Huram made pots, shovels, and basins. So Huram finished the work that he did for King Salomo on the house of God,
+4:12 namely the two pillars with the bellies and knobs on top of both pillars, and both twisted hoops to cover both bellies of the knobs on top of the pillars,
+4:13 and the four hundred pomegranates on the two twisted hoops, two rows of pomegranates on each hoop, to cover both bellies of the knobs that were on top of the pillars.
+4:14 He also made the stands, and the kettles on the stands,
+4:15 and one sea, and twelve oxen under it.
+4:16 Besides, pots, shovels, forks, and all their vessels Huram Abif made for King Salomo for the house of the LORD out of pure ore.
+4:17 In the region of the Jordan the king had them cast in thick earth, between Succoth and Zaredatha.
+4:18 And Salomo made very many of all these vessels, so that the weight of the ore could not be searched out.
+4:19 And Salomo made all the implements for the house of God, namely the golden altar, the table and the showbread on it,
+4:20 the lampstands with their lamps of pure gold, that they might burn before the choir, as is fitting,
+4:21 and the flowers on the lamps, and the spouts were golden; that was all solid gold.
+4:22 Besides, the knives, basins, spoons, and bowls were pure gold. And the entrance and its doors inside to the Most Holy, and the doors of the house of the temple, were golden.

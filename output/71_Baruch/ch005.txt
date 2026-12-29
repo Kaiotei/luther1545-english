@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Baruch (Baruch) 5
+# German short name: Bar
+# Folder: 71_Baruch
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 Take off, Jerusalem, your mourning-clothes, and put on the glorious adornment from God forever.
+5:2 Put on the robe of the righteousness of God, and set the crown of the glory of the Eternal on your head.
+5:3 God will reveal your glory under all heaven.
+5:4 For your name will be named by God forever: peace, righteousness, praise, and godliness.
+5:5 Get up, Jerusalem, and step onto the height, and look about toward morning, and see your children, who are gathered both from evening and from morning, through the word of the Holy One, and rejoice that God has remembered them again.
+5:6 They are led away from you on foot by the enemies, but God brings them to you, exalted with honor, as children of the kingdom.
+5:7 For God will bring low all high mountains, and fill the long shores and valleys even with the land, so that Jsrael may walk securely, and praise God.
+5:8 But the forests, and all sweet-smelling trees, will give shade to Jsrael, from God's command.
+5:9 For God will bring Jsrael back with joy, through his glorious comfort, with mercy and his righteousness.

@@ -1,0 +1,70 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 11
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And it happened that he was at a place, and prayed. And when he had ceased, one of his disciples said to him, Lord, teach us to pray, as Johannes also taught his disciples.
+11:2 But he said to them, When you pray, say, Our Father in heaven. Your name be sanctified. Your kingdom come. Your will be done, on earth as in heaven.
+11:3 Give us our daily bread ever on.
+11:4 And forgive us our sin, for we also forgive all who are in debt to us. And lead us not into temptation. But redeem us from the evil.
+11:5 And he said to them, Which of you, who has a friend, would go to him at midnight, and say to him, Dear friend, lend me three breads,
+11:6 for my friend has come to me from the street, and I have nothing to set before him,
+11:7 and he inside would answer and say, Do not make unrest for me. The door is already shut, and my little children are with me in the chamber. I cannot stand up and give it to you.
+11:8 I say to you, even if he does not stand up and give it to him because he is his friend, yet for the sake of his shameless pressing he will stand up, and give him as much as he needs.
+11:9 And I also say to you, Ask, and it will be given to you. Seek, and you will find. Knock, and it will be opened to you.
+11:10 For whoever asks receives, and whoever seeks finds, and to whoever knocks it is opened.
+11:11 Which of you, if a son asks the father for bread, would offer him a stone for it? And if he asks for a fish, would offer him a serpent for the fish?
+11:12 Or if he asks for an egg, would offer him a scorpion for it?
+11:13 If then you, who are indeed bad, can give your children good gifts, how much more will the Father in heaven give the Holy Spirit to those who ask him.
+XREF: Matt. 7; Joh. 16.
+11:14 And he drove out a devil who was mute. And it happened, when the devil went out, the mute one spoke. And the people wondered.
+11:15 But some among them said, He drives the devils out through Beelzebub, the chief of the devils.
+11:16 But the others tried him, and desired a sign from him, from heaven.
+11:17 But he perceived their thoughts, and said to them, Every kingdom, if it becomes at odds with itself, becomes waste. And a house falls over the other.
+11:18 If then Satan also is at odds with himself, how will his kingdom stand? Since you say, I drive the devils out through Beelzebub.
+11:19 But if I drive the devils out through Beelzebub, through whom do your children drive them out? Therefore they will be your judges.
+11:20 But if I drive the devils out through God's finger, then the kingdom of God has indeed come to you.
+XREF: Matt. 12; Mar. 3.
+11:21 When a strong armed man guards his palace, what is his remains with peace.
+11:22 But when a stronger one comes over him, and overcomes him, he takes from him his armor on which he relied, and divides out the spoil.
+11:23 Whoever is not with me is against me. And whoever does not gather with me scatters.
+11:24 When the unclean spirit goes out from the human, he wanders through dry places, seeks rest, and does not find it. Then he says, I will turn back into my house, out of which I have gone.
+11:25 And when he comes, he finds it swept with a broom, and adorned.
+11:26 Then he goes, and takes to himself seven spirits who are worse than he himself. And when they come in, they live there. And afterward it becomes worse with that human than before.
+11:27 And it happened, while he spoke this, a woman in the people lifted her voice, and said to him, Blessed is the body that has carried you, and the breasts that you have sucked.
+11:28 But he said, Yes, blessed are those who hear the word of God, and keep it.
+11:29 But the people pressed up. Then he began and said, This is a bad kind. It desires a sign, and no sign will be given to it except only the sign of the prophet Jonas.
+11:30 For as Jonas was a sign to the Ninevites, so the son of man will be to this generation.
+11:31 The queen of the midday will step up before the judgment, with the people of this generation, and will condemn them. For she came from the end of the world to hear the wisdom of Salomon. And see, here is more than Salomon.
+11:32 The people of Nineve will step up before the judgment, with this generation, and will condemn it. For they did repentance after the preaching of Jonas. And see, here is more than Jonas.
+XREF: Jon. 1; Jon. 2; 3. Reg. 10; Jon. 3.
+11:33 No one lights a light, and sets it in a hidden place, also not under a measure, but on the lamp-stand, so that whoever goes in sees the light.
+11:34 The eye is the body's light. If your eye is single, then your whole body is light. But if your eye is a rogue, then your body also is dark.
+11:35 So look to it, that the light in you not be darkness.
+11:36 If then your body is wholly light, so that it has no piece of darkness, then it will be wholly light, and will lighten you like a bright lightning.
+XREF: Mat. 5; Mar. 4; Mat. 6.
+11:37 But while he was in the speech, a Pharisee asked him that he eat the midday meal with him. And he went in, and sat at table.
+11:38 When the Pharisee saw that, he wondered that he had not washed himself before the meal.
+11:39 But the Lord said to him, You Pharisees keep the cups and bowls clean on the outside, but your inside is full of robbery and wickedness.
+11:40 You fools, do you think that the inside is clean if the outside is clean?
+11:41 Yet give alms of what is there. See, then it is all clean for you.
+11:42 But woe to you Pharisees, that you tithe the mint and rue, and every kind of herb, and go past the judgment, and past the love of God. This one should do, and not leave that.
+XREF: Matt. 23.
+11:43 Woe to you Pharisees, that you like to sit at the top in the schools, and want to be greeted at the market.
+11:44 Woe to you, Scripture-learned and Pharisees, you hypocrites, that you are like covered graves of the dead, over which the people walk, and do not know them.
+11:45 Then one of the Scripture-learned answered, and said to him, Master, with these words you revile us also.
+11:46 But he said, And woe also to you, Scripture-learned, for you burden the humans with unbearable loads, and you do not touch them with one finger.
+11:47 Woe to you, for you build the prophets' graves. But your fathers killed them.
+11:48 Thus you indeed witness, and consent to your fathers' work. For they kill them, and you build their graves.
+XREF: Mat. 23.
+11:49 Therefore the wisdom of God says, I will send prophets and apostles to them, and of those they will kill some, and persecute them,
+11:50 so that there be demanded of this generation all the prophets' blood that is poured out since the foundation of the world was laid,
+11:51 from Abel's blood on, to the blood of Zacharias, who perished between the altar and the temple. Yes, I say to you, it will be demanded of this generation.
+XREF: 2. Par. 24.
+11:52 Woe to you, Scripture-learned, for you have the key of knowledge. You do not come in, and you hinder those who want to come in.
+XREF: Mat. 23.
+11:53 But when he said this to them, the Scripture-learned and Pharisees began to press hard upon him, and to stop his mouth with various questions,
+11:54 and they lay in wait for him, and sought whether they might hunt something out of his mouth, so that they might have a case against him.

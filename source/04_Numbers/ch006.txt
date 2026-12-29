@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 6
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 VND der HERR redet mit Mose / vnd sprach /
+6:2 Sage den kindern Jsrael / vnd sprich zu jnen / Wenn ein Man oder Weib ein sonderlich gelübd thut dem HERRN sich zu enthalten /
+6:3 Der sol sich Weins vnd starcks Getrencks enthalten / weinessig oder starcks getrancks essig sol er auch nicht trincken / auch nichts das aus Weinbeeren gemacht wird / Er sol weder frissche noch dürre weinbeer essen /
+6:4 so lange solch sein gelübd weret / Auch sol er nichts essen / das man vom Weinstock macht / weder weinkern noch hülsen.
+NOTE: Auff Ebreisch heisset dis Neser / vnd wer sie helt / heisst Nasir / Welchem nach / auch vnser HERR Jhesus Christus Nazarenus heisset / Vnd er der recht Nasir ist.
+6:5 SO lange die zeit solchs seines gelübds weret / sol kein Schermesser vber sein Heubt faren / bis das die zeit aus sey / die er dem HERRN gelobt hat / Denn er ist heilig / vnd sol das har auff seinem Heubt lassen frey wachsen.
+6:6 Die gantze zeit vber / die er dem HERRN gelobt hat / sol er zu keinem Todten gehen.
+6:7 Er sol sich auch nicht verunreinigen an dem tod seines Vaters / seiner Mutter / seines Bruders oder seiner Schwester / Denn das gelübd seines Gottes ist auff seinem Heubt /
+6:8 vnd die gantze zeit vber seines gelübds / sol er dem HERRN heilig sein.
+6:9 VNd wo jemand fur jm vnuersehens plötzlich stirbt / Da wird das Heubt seines gelübds verunreiniget / Darumb sol er sein Heubt bescheren am tage seiner reinigung / das ist am siebenden tage.
+6:10 Vnd am achten tage sol er zwo Dordeltauben bringen oder zwo Jungetauben zum Priester für die thür der Hütten des Stiffts.
+6:11 Vnd der Priester sol eine zum Sündopffer / vnd die ander zum Brandopffer machen / vnd jn versünen / das er sich an einem Todten versündiget hat / vnd also sein Heubt desselben tages heiligen
+6:12 das er dem HERRN die zeit seines gelübds aushalte / Vnd sol ein jerig Lamb bringen zum Schuldopfer. Aber die vorigen tage sollen vmb sonst sein / Darumb das sein gelübd verunreiniget ist.
+XREF: Act. 18.; Act. 21.
+6:13 DJS ist das gesetz des Verlobten / Wenn die zeit seines gelübds aus ist / So sol man jn bringen für die thür der Hütten des Stiffts.
+6:14 Vnd er sol bringen sein Opffer dem HERRN / ein jerig lamb on wandel zum Brandopffer / vnd ein jerig schaf on wandel zum Sündopffer / vnd ein widder on wandel zum Danckopffer /
+6:15 vnd einen korb mit vngesewrten Kuchen von semelmelh mit öle gemenget / vnd vngesewrte Fladen mit öle bestrichen / vnd jr Speisopffer vnd Tranckopffer.
+6:16 VNd der Priester sols für den HERRN bringen / vnd sol sein Sündopffer vnd sein Brandopffer machen.
+6:17 Vnd den widder sol er zum Danckopffer machen dem HERRN / sampt dem korbe mit dem vngesewrten Brot / Vnd sol auch sein Speisopffer vnd sein Tranckopffer machen.
+6:18 Vnd sol dem Verlobten das heubt seines gelübds bescheren fur der thür der Hütten des Stiffts vnd sol das Heubthar seines gelübds nemen vnd auffs fewr werffen / das vnter dem Danckopffer ist.
+6:19 Vnd sol den gekochten bug nemen von dem widder / vnd einen vngesewrten Kuchen aus dem korbe / vnd einen vngesewrten Fladen / vnd sols dem Verlobten auff seine hende legen / nach dem er sein gelübd abgeschoren hat /
+6:20 vnd sols fur dem HERRN Weben / Das ist heilig dem Priester / sampt zu der Webebrust vnd der Hebeschuldern / Darnach mag der Verlobter wein trincken.
+6:21 Das ist das gesetz des Verlobten / der sein Opffer dem HERRN gelobt / von wegen seines gelübds / ausser dem / was er sonst vermag / Wie er gelobet hat / sol er thun nach dem Gesetz seins gelübds.
+XREF: Act. 18.; Act. 21.
+6:22 VND der HERR redet mit Mose / vnd sprach /
+6:23 Sage Aaron vnd seinen Sönen / vnd sprich / Also solt jr sagen zu den kindern Jsrael / wenn jr sie segenet.
+XREF: Eccle. 36.
+6:24 DER HERR segene dich / vnd behüte dich.
+6:25 Der HERR lasse sein Angesicht leuchten vber dir / Vnd sey dir gnedig.
+6:26 Der HERR hebe sein Angesicht vber dich / Vnd gebe dir Friede.
+6:27 Denn jr solt meinen Namen auff die kinder Jsrael legen / das ich sie segene.

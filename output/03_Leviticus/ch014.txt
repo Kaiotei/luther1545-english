@@ -1,0 +1,69 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 14
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 And the LORD spoke with Mose and said,
+14:2 This is the law concerning the leper, when he shall be cleansed. He shall come to the priest,
+NOTE: Cleansing of the leper.
+14:3 and the priest shall go out of the camp and look at how the mark of leprosy on the leper has become healed.
+14:4 And he shall command him who is to be cleansed that he take two living birds that are clean, and cedar-wood, and rose-red wool, and hyssop.
+14:5 And he shall command that the one bird be slaughtered in an earthen vessel at flowing water.
+14:6 And he shall take the living bird with the cedar-wood, rose-red wool, and hyssop, and dip them in the blood of the slaughtered bird at the flowing water,
+14:7 and sprinkle him who is to be cleansed from the leprosy seven times. And let him so cleanse him, and let the living bird fly into the open field.
+XREF: Math. 8.; Mar. 1.; Luc. 5.; Luc. 17.
+14:8 But the cleansed one shall wash his garments, and shave off all his hair, and bathe himself with water; so he is clean. After that let him go into the camp; yet he shall stay outside his hut seven days.
+14:9 And on the seventh day he shall shave off all his hair on the head, on the beard, on the eyebrows, so that all hair is shaved off. And he shall wash his garments and bathe his flesh in water; so he is clean.
+14:10 And on the eighth day he shall take two lambs without blemish, and a yearling sheep without blemish, and three tenths of fine flour as a food offering, mixed with oil, and a Log of oil.
+NOTE: Log is a small little measure, so named in Hebrew; but it is still uncertain how large it is.
+14:11 Then the priest shall set that same cleansed one, and these things, before the LORD, before the door of the hut of the foundation.
+14:12 And he shall take the one lamb and offer it as a guilt offering, with the Log of oil, and shall wave such before the LORD,
+14:13 and afterward slaughter the lamb where one slaughters the sin offering and burnt offering, namely at a holy place. For as the sin offering, so also the guilt offering is the priest's; for it is the most holy.
+14:14 And the priest shall take of the blood of the guilt offering and put it on the cleansed one's right ear-cartilage, and on the thumb of his right hand, and on the great toe of his right foot.
+14:15 After that he shall take of the oil from the Log and pour it into his (the priest's) left hand,
+14:16 and dip with his right finger into the oil that is in his left hand, and sprinkle the oil with his finger seven times before the LORD.
+14:17 But the rest of the oil in his hand he shall put on the cleansed one's right ear-cartilage, and on the right thumb, and on the great toe of his right foot, on top of the blood of the guilt offering.
+14:18 But the rest of the oil in his hand he shall put on the cleansed one's head, and reconcile him before the LORD.
+14:19 And he shall make the sin offering and reconcile the cleansed one because of his uncleanness. And afterward he shall slaughter the burnt offering,
+14:20 and shall offer it on the altar together with the food offering, and reconcile him; so he is clean.
+14:21 But if he is poor, and does not acquire so much with his hand, then let him take one lamb as a guilt offering for waving, to reconcile him, and a tenth of fine flour mixed with oil as a food offering, and a Log of oil,
+14:22 and two turtledoves or two young doves, which he can acquire with his hand; the one be a sin offering, the other a burnt offering.
+14:23 And let him bring them on the eighth day of his cleansing to the priest, before the door of the hut of the foundation, before the LORD.
+14:24 Then the priest shall take the lamb for the guilt offering, and the Log of oil, and shall wave it all before the LORD,
+14:25 and slaughter the lamb of the guilt offering, and take of the blood of that same guilt offering, and put it on the cleansed one's right ear-cartilage, and on the thumb of his right hand, and on the great toe of his right foot,
+14:26 and pour of the oil into his (the priest's) left hand,
+14:27 and with his right finger sprinkle the oil that is in his left hand seven times before the LORD.
+14:28 But of the rest in his hand he shall put on the cleansed one's right ear-cartilage, and on the thumb of his right hand, and on the great toe of his right foot, on top of the blood of the guilt offering.
+14:29 But the rest of the oil in his hand he shall put on the cleansed one's head, to reconcile him before the LORD.
+14:30 And after that, of the one turtledove or young dove, as his hand has been able to acquire,
+14:31 he shall make a sin offering, of the other a burnt offering, together with the food offering. And so the priest shall reconcile the cleansed one before the LORD.
+14:32 That be the law for the leper who cannot acquire with his hand what belongs to his cleansing.
+14:33 And the LORD spoke with Mose and Aaron and said,
+14:34 When you come into the land Canaan, which I give you as a possession, and I give a mark of leprosy in any house of your possession,
+NOTE: Leprosy of houses.
+14:35 then he whose house it is shall come, announce it to the priest, and say, It looks to me as if there is a leprous mark on my house.
+14:36 Then the priest shall order that they clear out the house before the priest goes in to look at the mark, so that everything that is in the house does not become unclean. After that the priest shall go in to look at the house.
+14:37 Now when he looks at the mark and finds that on the wall of the house there are yellow or reddish little hollows, and their look is deeper than the wall otherwise is,
+14:38 then he shall go out of the house to the door, and shut up the house seven days.
+14:39 And when he comes back on the seventh day and sees that the mark has eaten further on the wall of the house,
+14:40 then he shall order the stones broken out in which the mark is, and thrown out outside the city to an unclean place.
+14:41 And the house one shall scrape inside round about, and they shall pour the scraped-off clay out outside the city to an unclean place,
+14:42 and take other stones and put them in that place, and take other clay and plaster the house.
+14:43 If then the mark comes back and breaks out on the house, after one has torn out the stones and plastered the house anew,
+14:44 then the priest shall go in. And when he sees that the mark has eaten further on the house, then it is certainly an eating leprosy on the house, and it is unclean.
+14:45 Therefore one shall break down the house, stone and wood and all the clay on the house, and shall carry it out outside the city to an unclean place.
+14:46 And whoever goes into the house as long as it is shut up is unclean until the evening.
+14:47 And whoever lies in it or eats in it shall wash his garments.
+14:48 But if the priest, when he goes in, sees that this mark has not eaten further on the house after the house is plastered, then he shall pronounce it clean, for the mark has become healed.
+14:49 And as a sin offering for the house he shall take two birds, cedar-wood, and rose-red wool, and hyssop,
+14:50 and slaughter the one bird in an earthen vessel at a flowing water.
+14:51 And he shall take the cedar-wood, the rose-red wool, the hyssop, and the living bird, and dip them in the blood of the slaughtered bird at the flowing water, and sprinkle the house seven times.
+14:52 And so he shall un-sin the house with the blood of the bird, and with flowing water, with the living bird, with the cedar-wood, with hyssop, and with rose-red wool.
+14:53 And he shall let the living bird fly out outside the city into the open field, and reconcile the house; so it is clean.
+14:54 That is the law concerning every kind of mark of leprosy and scurf,
+14:55 concerning the leprosy of garments and of houses,
+14:56 concerning swellings, scabs, and pus-white,
+14:57 so that one may know when something is unclean or clean. That is the law of leprosy.

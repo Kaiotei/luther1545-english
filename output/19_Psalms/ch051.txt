@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 51
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+51:1 A Psalm of Dauid, to sing before,
+51:2 when the prophet Nathan came to him, after he had gone in to BathSaba.
+51:3 God, be gracious to me according to your goodness, and blot out my sin according to your great mercy.
+51:4 Wash me well from my misdeed, and cleanse me from my sin.
+51:5 For I acknowledge my misdeed, and my sin is always before me.
+51:6 Against you alone have I sinned, and done evil before you, so that you keep the right in your words and remain pure when you are judged.
+XREF: Rom. 3.
+51:7 See, I was begotten of sinful seed, and my mother conceived me in sins.
+51:8 See, you have delight in truth that lies in hiddenness; you let me know the secret wisdom.
+51:9 Unsin me with hyssop, that I become pure; wash me, that I become snow-white.
+NOTE: That is, absolve me and pronounce me free, as in former times in the Law was signified by sprinkling with hyssop.
+51:10 Let me hear joy and delight, that the bones you have smashed may become joyful.
+51:11 Hide your face from my sins, and blot out all my misdeed.
+51:12 Create in me, God, a pure heart, and give me a new, certain spirit.
+NOTE: That is, a spirit that in faith is without doubt and certain of the matter, and does not let itself be led astray or moved by all kinds of deluded thoughts, teachings, etc., as the conceited and the doubters are.
+51:13 Do not cast me away from your face, and do not take your Holy Spirit from me.
+51:14 Comfort me again with your help, and let the bold spirit uphold me.
+51:15 For I will teach the transgressors your ways, so that the sinners turn to you.
+51:16 Rescue me from blood-guilt, God, you who are my God and Savior, that my tongue may boast of your righteousness.
+NOTE: That is, from the guilt by which I have earned death, as we all are before God.
+51:17 LORD, open my lips, that my mouth may proclaim your praise.
+51:18 For you have no delight in offering, otherwise I would gladly give it to you; and burnt offerings do not please you.
+51:19 The offerings that please God are an anguished spirit; an anguished and smashed heart, God, you will not despise.
+51:20 Do good to Zion according to your grace; build the walls of Jerusalem.
+51:21 Then the offerings of righteousness will please you, the burnt offerings and whole offerings; then they will offer bulls on your altar.

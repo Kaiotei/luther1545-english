@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 14
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 Well for him who does not give evil counsel, and does not have an evil conscience from it.
+14:2 Well for him who has no evil conscience, and whose confidence has not fallen from him.
+14:3 It does not stand well on a louse that he is rich. And what shall money and goods be to a stingy dog?
+14:4 Whoever gathers much, and does himself no good, gathers it for others, and others will guzzle it away.
+XREF: Prou. 22.
+14:5 Whoever does himself no good, what good should he do to others? He will never be glad of his goods.
+14:6 There is no more shameful thing than that one grants himself no good, and that is the right plague for his wickedness.
+14:7 If he does something good, he surely knows nothing of it, and at last he becomes impatient over it.
+14:8 That is an evil human, who does not dare to see that one does good to the people, but turns his face away, and has mercy on no one.
+14:9 A trickster never lets himself be satisfied with his portion, and cannot thrive for greed.
+14:10 An envious one does not gladly see eating, and it hurts him when he shall give food.
+14:11 My child, do yourself good of what is yours, and give the LORD the offerings that are due him.
+XREF: Sup. 4; Tob. 4.
+14:12 Remember that death does not delay, and you know well what covenant you have with death.
+14:13 Do good to the friend before your end, and reach the poor according to your ability.
+14:14 Do not forget the poor when you have the glad day. So joy will also befall you, which you desire.
+14:15 You must yet leave your sour sweat to others, and hand your labor over to the heirs.
+14:16 Give gladly, so you will receive again, and hallow your soul.
+NOTE: Give the priests their due offerings, as the Law commands.
+14:17 For when you are dead, you have consumed it out.
+14:18 All flesh wears out like a garment; for it is the old covenant. You must die.
+XREF: Esa. 40; Jacob. 1; 1. Pet. 1.
+14:19 Just as the green leaves on a beautiful tree, some fall off, some grow again, so it also goes with the people. Some die, some are born.
+14:20 All passing things must take an end,
+14:21 and those who go about with them go away with them.
+14:22 Well for him who always goes about with God's word, and expounds and teaches that same,
+14:23 who considers it from the heart, and learns to understand it thoroughly, and always searches further after wisdom, and creeps after her wherever she goes,
+14:24 and looks in at her window, and listens at the door,
+14:25 seeks lodging near her house, and sets up his huts on her wall, and it is a good lodging to him.
+14:26 He brings his children also under her little roof, and remains under her arbor.
+14:27 Under that he is shielded from the heat, and it is a glorious dwelling to him.

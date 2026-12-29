@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 7
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 MEin kind / Behalt meine rede / vnd verbirge mein Gebot bey dir.
+7:2 Behalt mein Gebot / so wirstu leben / vnd mein Gesetz wie deinen augapffel.
+7:3 Binde sie an deine Finger / schreibe sie auff die tafel deines Hertzen.
+7:4 Sprich zur Weisheit / Du bist meine Schwester / vnd nenne die Klugheit deine Freundin.
+7:5 Das du behüt werdest / fur dem frembden Weibe / fur einer Andern die glatte wort gibt.
+7:6 DEnn am fenster meins hauses / kucket ich durchs gegitter /
+7:7 vnd sahe vnter den Albern. Vnd ward gewar vnter den Kindern eins nerrischen Jünglings /
+7:8 Der gieng auff der gassen an einer ecken / vnd trat da her auff dem wege an jrem Hause /
+7:9 in der demmerung am abend des tages / da es nacht ward vnd tunckel war.
+7:10 Vnd sihe / da begegent jm ein Weib im Hurnschmuck / listig /
+7:11 wild vnd vnbendig / das jre füsse in jrem Hause nicht bleiben können /
+7:12 Jtzt ist sie haussen / jtzt auff der gassen / vnd lauret an allen ecken.
+7:13 Vnd erwisscht jn / vnd küsset jn vnuerschampt / vnd sprach zu jm /
+7:14 Jch habe Danckopffer fur mich heute bezalet fur meine Gelübde /
+7:15 Darumb bin ich er ausgegangen / dir zu begegen / dein angesicht früe zu suchen / vnd hab dich funden.
+7:16 JCh habe mein Bette schön geschmückt / mit bundten Teppichen aus Egypten.
+7:17 Jch habe mein Lager mit Myrren / Aloes / vnd Cinnamen besprengt.
+7:18 Kom / las vns gnug bulen / bis an den morgen / vnd las vns der liebe pflegen.
+7:19 Denn der Man ist nicht da heime / er ist einen fernen weg gezogen.
+7:20 Er hat den Geldsack mit sich genomen / Er wird erst auffs Fest wider heim komen.
+7:21 Sie vberredet jn mit vielen worten / vnd gewan jn ein mit jrem glatten munde.
+7:22 Er folget jr balde nach / wie ein Ochse zur fleischbanck gefürt wird / vnd wie zum fessel da man die Narren züchtiget.
+7:23 Bis sie jm mit dem pfeil die Lebbern spaltet / Wie ein Vogel zum strick eilet / vnd weis nicht das jm das leben gilt.
+7:24 SO gehorchet mir nu / meine Kinder / vnd mercket auff die Rede meins mundes.
+7:25 Las dein hertz nicht weichen auff jren weg / vnd las dich nicht verfüren auff jrer bahn.
+7:26 Denn sie hat viel verwund vnd gefellet / vnd sind allerley Mechtigen von jr erwürget.
+7:27 Jr Haus sind wege zur Helle / da man hinunter feret in des Todes kamer.

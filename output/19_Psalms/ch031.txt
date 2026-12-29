@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 31
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 A Psalm of Dauid, to sing before.
+31:2 LORD, in you I trust; let me never come to shame; rescue me through your righteousness.
+31:3 Incline your ears to me; help me quickly; be a strong rock and a fortress for me, that you may help me.
+31:4 For you are my rock and my fortress, and for the sake of your name you would lead and guide me.
+31:5 You would draw me out of the net that they have set for me; for you are my strength.
+31:6 Into your hands I commit my spirit; you have redeemed me, LORD, you faithful God.
+XREF: Luce. 23.
+31:7 I hate those who hold to loose teaching; but I hope in the LORD.
+31:8 I rejoice and am joyful over your goodness, that you look at my misery and know my soul in distress,
+31:9 and do not hand me over into the hands of the enemy; you set my feet in a wide room.
+31:10 LORD, be gracious to me, for I am in anguish; my form has fallen in from mourning, and my soul and my belly too.
+31:11 For my life has decreased from grief, and my time from sighing; my strength has fallen in because of my misdeed, and my bones have languished.
+31:12 It goes so ill with me that I have become a great reproach to my neighbors, and a horror to my relatives; those who see me in the street flee from me.
+31:13 I am forgotten in the heart like one dead; I have become like a broken vessel.
+31:14 For many revile me badly, so that everyone shuns me; they take counsel together against me and think to take my life.
+31:15 But I, LORD, hope in you, and say: You are my God.
+31:16 My time stands in your hands; rescue me from the hand of my enemies and from those who persecute me.
+31:17 Let your face shine over your servant; help me through your goodness.
+31:18 LORD, let me not come to shame, for I call on you; the godless must come to shame and be silenced in hell.
+31:19 False mouths must become mute, which speak against the righteous, stiff, proud, and scornful.
+31:20 How great is your goodness, which you have hidden for those who fear you, and show to those who trust in you before the people.
+31:21 You hide them secretly with you from everyone's defiance; you cover them in the hut from the quarrelsome tongues.
+31:22 Praised be the LORD, that he has shown me a wondrous goodness in a fortified city.
+NOTE: Fortified city means every kind of security.
+31:23 For I said in my faintheartedness: I am cast out from your eyes. Yet you heard the voice of my pleading when I cried to you.
+31:24 Love the LORD, all his saints; the LORD guards the faithful, and repays richly the one who practices arrogance.
+31:25 Be confident and undismayed, all you who wait for the LORD.

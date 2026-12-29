@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 11
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 A false balance is an abomination to the LORD, but a full weight is his good pleasure.
+XREF: Jnfr. 16.; Jnfr. 20.
+11:2 Where pride is, there is also disgrace; but wisdom is with the humble.
+11:3 Innocence will lead the pious, but wickedness will destroy the despisers.
+11:4 Goods do not help on the day of wrath, but righteousness rescues from death.
+XREF: Sup. 10.
+11:5 The righteousness of the pious makes his way level, but the godless will fall through his godless conduct.
+11:6 The righteousness of the pious will rescue them, but the despisers will be caught in their wickedness.
+11:7 When the godless human dies, hope is lost, and the waiting of the unrighteous comes to nothing.
+11:8 The righteous is redeemed out of distress, and the godless comes in his place.
+11:9 Through the mouth of the hypocrite his neighbor is ruined, but the righteous notice it and are redeemed.
+11:10 A city rejoices when it goes well with the righteous, and when the godless perish, people are glad.
+11:11 Through the blessing of the pious a city is exalted, but through the mouth of the godless it is broken down.
+11:12 Whoever disgraces his neighbor is a fool, but an understanding man keeps it quiet.
+NOTE: He gladly reveals the other's failings. But a wise man covers them up and excuses them.
+11:13 A slanderer betrays what he knows in secret, but whoever is of a faithful heart hides it.
+11:14 Where there is no counsel, the people go under; but where there are many counselors, it goes well.
+11:15 Whoever becomes surety for another will have harm, but whoever guards himself against pledging is safe.
+XREF: Sup. 6.
+11:16 A gracious woman maintains honor, but the tyrants maintain riches.
+NOTE: A pious woman keeps her husband in honor, even if she is not rich. Tyrants strive after goods, and care nothing for honor.
+11:17 A merciful man does good to his own body, but an unmerciful man troubles even his own flesh and blood.
+11:18 The labor of the godless will fail, but whoever sows righteousness, that is sure gain.
+11:19 For righteousness furthers to life, but chasing after evil furthers to death.
+11:20 The LORD abhors the perverse hearts, and has good pleasure in the pious.
+11:21 Nothing helps the evil, even if they all joined hands together; but the seed of the righteous will be rescued.
+11:22 A beautiful woman without modesty is like a sow with a golden hair-band.
+11:23 The wish of the righteous must surely prosper, and the hoping of the godless will become misfortune.
+11:24 One gives out, and always has more; another is stingy where he should not be, and yet becomes poorer.
+11:25 The soul that blesses richly will become fat, and whoever gives drink will also be given drink.
+NOTE: That is, whoever gives richly, to him it will be given back richly.
+11:26 Whoever holds back grain, the people curse him; but blessing comes on him who sells it.
+11:27 Whoever seeks good, good befalls him; but whoever strives after misfortune, it will meet him.
+11:28 Whoever relies on his riches will go under, but the righteous will flourish like a leaf.
+11:29 Whoever troubles his own house will have wind as his inheritance, and a fool must be the servant of the wise.
+NOTE: Peace nourishes; discord consumes.
+11:30 The fruit of the righteous is a tree of life, and a wise man takes up the cause of people heartily.
+NOTE: What the righteous do comes to the good of everyone.
+11:31 If the righteous must suffer on earth, how much more the godless and sinner?
+NOTE: If the pious, who do all good to others and please God, are nevertheless much plagued, how will it go with the godless?
+XREF: 1. Pet. 4.

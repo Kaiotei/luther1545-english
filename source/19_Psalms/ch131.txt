@@ -1,0 +1,11 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 131
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+131:1 Ein Lied Dauids im höhern Chor. HERR / mein hertz ist nicht hoffertig / vnd meine augen sind nicht stoltz / Vnd wandele nicht in grossen dingen / die mir zu hoch sind.
+131:2 Wenn ich meine Seele nicht setzet vnd stillet / So ward meine seele entwenet / wie einer von seiner Mutter entwenet wird.
+131:3 Jsrael hoffe auff den HERRN / Von nu an bis in ewigkeit.

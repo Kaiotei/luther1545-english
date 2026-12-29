@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 4
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 ECH wandte mich / vnd sahe an alle die vnrecht leiden vnter der Sonnen / Vnd sihe / da waren Threnen dere so vnrecht lidden / vnd hatten keinen Tröster / Vnd die jnen vnrecht thetten / waren zu mechtig / das sie keinen Tröster haben kundten.
+4:2 Da lobet ich die Todten die schon gestorben waren / mehr denn die Lebendigen / die noch das Leben hatten /
+4:3 Vnd der noch nicht ist / besser denn alle beide / vnd des bösen nicht inne wird / das vnter der Sonnen geschicht.
+NOTE: Der noch nicht in solchen vnglück lebet.
+4:4 JCH sahe an Erbeit vnd Geschickligkeit in allen sachen / Da neidet einer den andern / Das ist je auch eitel vnd mühe.
+4:5 Denn ein Narr schlegt die finger in einander / vnd frisset sein fleisch.
+NOTE: Kan jemand etwas / so ist man jm feind / vnd der Feind ist doch selbs ein Narr der nichts kan / denn das er fur hass sich selbs martert / Darumb ists je elend wesen auff Erden.
+4:6 Es ist besser eine Hand vol mit ruge / Denn beide feuste vol mit mühe vnd jamer.
+4:7 JCH wandte mich vnd sahe die Eitelkeit vnter der Sonnen.
+4:8 Es ist ein Einzeler vnd nicht selb ander / vnd hat weder Kind noch Brüder / Noch ist seines erbeitens kein ende / vnd seine augen werden Reichthums nicht sat / Wem erbeite ich doch / vnd breche meiner Seelen ab? Das ist je auch eitel vnd ein böse mühe.
+4:9 So ists je besser / zwey denn eins / Denn sie geniessen doch jrer Erbeit wol /
+4:10 Fellet jr einer / so hilfft jm sein Gesell auff / Weh dem der alleine ist / wenn er felt / So ist kein ander da / der jm auffhelffe.
+4:11 Auch wenn zwey bey einander ligen / wermen sie sich / Wie kan ein Eintzeler warm werden?
+4:12 Einer mag vberweldiget werden / Aber zween mügen widerstehen / Denn ein dreifeltige Schnur reisset nicht leicht entzwey.
+4:13 EJn arm Kind das weise ist / ist besser denn ein alter König / der ein Narr ist / vnd weis sich nicht zu hüten.
+4:14 Es kompt einer aus dem Gefengnis zum Königreiche / Vnd einer der in seinem Königreiche geborn ist / verarmet.
+4:15 Vnd ich sahe das alle Lebendige vnter der Sonnen wandeln / bey eim andern Kinde / der an jenes stat sol auffkomen.
+NOTE: Heisst Salomo / die herrlich leben auff Erden / Als zu Hofe vnd sonst in prangen / Als were das Leben vnd die Welt jr eigen.
+4:16 Vnd des Volcks das fur jm gieng / war kein ende / vnd des das jm nachgieng / Vnd worden sein doch nicht fro / Das ist je auch eitel vnd ein jamer.
+4:17 BEware deinen Fus / wenn du zum hause Gottes gehest / vnd kom das du hörest. Das ist besser / denn der Narren opffer / Denn sie wissen nicht was sie böses thun.
+NOTE: Hie leret er Gott fürchten vnd trawen / vnd from sein / in solchem elenden Leben.
+NOTE: Erstlich sey du from.
+XREF: 1. Reg. 15.; Osee. 6.

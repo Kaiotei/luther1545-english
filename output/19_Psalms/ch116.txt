@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 116
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+116:1 This is dear to me, that the LORD hears my voice and my pleading,
+116:2 that he inclines his ear to me; therefore I will call on him my life long.
+116:3 Snares of death had surrounded me, and anguish of hell had struck me; I came into misery and distress.
+116:4 But I called on the name of the LORD: O LORD, rescue my soul.
+116:5 The LORD is gracious and righteous, and our God is merciful.
+116:6 The LORD guards the simple; when I am overcome, he helps me.
+116:7 Be at peace again, my soul, for the LORD does you good.
+116:8 For you have torn my soul from death, my eye from tears, my foot from slipping.
+116:9 I will walk before the LORD in the land of the living.
+116:10 I believe, therefore I speak; but I am greatly plagued.
+XREF: 2. Cor. 4.
+116:11 I said in my despair: All humans are liars.
+NOTE: That is, one cannot build on any human; he cannot help in the end after all, and must fail.
+XREF: Rom. 3.
+116:12 How shall I repay the LORD all his benefits that he does me?
+116:13 I will take the cup of salvation and preach the LORD's name.
+116:14 I will pay my vows to the LORD before all his people.
+116:15 The death of his saints is held precious before the LORD.
+116:16 O LORD, I am your servant; I am your servant, your maid's son; you have torn apart my bonds.
+116:17 To you I will offer thanks, and preach the LORD's name.
+116:18 I will pay my vows to the LORD before all his people,
+116:19 in the courts at the house of the LORD, in you, Jerusalem. Halelu ia.

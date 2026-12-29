@@ -1,0 +1,95 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 1
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 SJntemal sichs viel vnterwunden haben / zu stellen die Rede von den Geschichten / so vnter vns ergangen sind /
+1:2 Wie vns das gegeben haben / die es von anfang selbs gesehen / vnd Diener des Worts gewesen sind /
+1:3 Habe ichs auch fur gut angesehen / nach dem ichs alles von anbeginne erkundet habe / Das ichs zu dir / mein guter Theophile / mit vleis ordentlichen schriebe /
+1:4 Auff das du gewissen grund erfarest der Lere / welcher du vnterrichtet bist.
+1:5 ZV der zeit Herodis des Königes Jüdee / war ein Priester von der ordnung Abia / mit namen Zacharias / vnd sein Weib von den töchtern Aaron / welche hies Elisabeth.
+1:6 Sie waren aber alle beide from fur Gott / vnd giengen in allen Geboten vnd Satzungen des HERRN vntaddelich /
+1:7 vnd sie hatten kein Kind / Denn Elisabeth war vnfruchtbar / vnd waren beide wol betaget.
+XREF: 1. Par. 24.
+1:8 VND es begab sich / da er Priestersampt pfleget fur Gote / zur zeit seiner Ordnung /
+1:9 nach gewonheit des Priesterthums / vnd an jm war / das er reuchern solt / gieng er in den Tempel des HERRN /
+1:10 Vnd die gantze menge des Volcks war haussen vnd betet / vnter der stunde des Reuchens.
+1:11 ES erschein jm aber der Engel des HERRN / vnd stund zur rechtenhand am Reuchaltar.
+1:12 Vnd als Zacharias jn sahe erschrack er / vnd es kam jn eine furcht an.
+1:13 Aber der Engel sprach zu jm / Fürchte dich nicht Zacharia / Denn dein gebet ist erhöret. Vnd dein weib Elisabeth wird dir einen Son geberen / des namen soltu Johannes heissen /
+1:14 vnd du wirst des freude vnd wonne haben / Vnd viel werden sich seiner Geburt frewen.
+1:15 Denn er wird gros sein fur dem HERRN / Wein vnd starck Getrencke wird er nicht trincken. Vnd wird noch in mutterleibe erfüllet werden mit dem heiligen Geist /
+1:16 Vnd er wird der Kinder von Jsrael viel zu Gott jrem HERRN bekeren.
+1:17 Vnd er wird fur Jm her gehen / im geist vnd krafft Elias / zu bekeren die hertzen der Veter zu den Kindern / vnd die Vngleubigen zu der klugheit der Gerechten / zu zurichten dem HERRN ein bereit Volck.
+XREF: Mal. 3.
+1:18 VND Zacharias sprach zu dem Engel / Wo bey sol ich das erkennen? Denn ich bin alt / vnd mein Weib ist betaget.
+1:19 Der Engel antwortet / vnd sprach zu jm / Jch bin Gabriel / der fur Gott stehet / vnd bin gesand mit dir zu reden / das ich dir solchs verkündigte.
+1:20 Vnd sihe / Du wirst erstummen vnd nicht reden können / bis auff den tag / da dis geschehen wird / Darumb das du meinen worten nicht gegleubet hast / welche sollen erfüllet werden zu jrer zeit.
+1:21 VND das Volck wartet auff Zacharias / vnd verwunderte sich / das er so lange im Tempel verzog.
+1:22 Vnd da er eraus gieng / kundte er nicht mit jnen reden. Vnd sie merckten das er ein Gesichte gesehen hatte im Tempel. Vnd er wincket jnen / vnd bleib stumme.
+1:23 Vnd es begab sich / da die zeit seines Ampts aus war / gieng er heim in sein Haus.
+1:24 Vnd nach den tagen ward sein weib Elisabeth schwanger / vnd verbarg sich fünff monden / vnd sprach /
+1:25 Also hat mir der HERR gethan / in den tagen / da er mich angesehen hat / Das er meine schmach vnter den Menschen von mir neme.
+1:26 VND im sechsten mond / ward der engel Gabriel gesand von Gott / in eine stad in Galilea / die heisst Nazareth /
+1:27 Zu einer Jungfrawen / die vertrawet war einem Manne / mit namen Joseph / vom hause Dauid / vnd die Jungfraw hies Maria.
+1:28 Vnd der Engel kam zu jr hin ein / vnd sprach / Gegrüsset seistu holdselige / der HERR ist mit dir / du Gebenedeiete vnter den Weibern.
+NOTE: Das ist auff deudsch / Du Hochgelobte.
+1:29 DA sie aber jn sahe / erschrack sie vber seiner rede / vnd gedachte / welch ein grus ist das?
+1:30 Vnd der Engel sprach zu jr / Fürchte dich nicht Maria / Du hast gnade bey Gott funden.
+NOTE: Das ist / du hast einen gnedigen Gott.
+1:31 Sihe / du wirst schwanger werden im Leibe / vnd einen Son geberen / des Namen soltu Jhesus heissen.
+1:32 Der wird gros / vnd ein Son des Höhesten genennet werden. Vnd Gott der HERR wird jm den stuel seines vaters Dauid geben /
+1:33 vnd er wird ein König sein vber das haus Jacob ewiglich / vnd seines Königreichs wird kein ende sein.
+1:34 Da sprach Maria zu dem Engel / Wie sol das zugehen? sintemal ich von keinem Manne weis.
+1:35 Der Engel antwortet / vnd sprach zu jr / Der heilige Geist wird vber dich komen / vnd die krafft des Höhesten wird dich vberschatten. Darumb auch das Heilige / das von dir geboren wird / wird Gottes Son genennet werden.
+1:36 Vnd sihe / Elisabet deine gefreundete / ist auch schwanger mit einem Son / in jrem alter / vnd gehet itzt im sechsten mond / die im geschrey ist / das sie vnfruchtbar sey /
+1:37 Denn bey Gott ist kein ding vmmüglich.
+1:38 Maria aber sprach Sihe / Jch bin des HERRN magd / mir geschehe wie du gesagt hast. Vnd der Engel schied von jr.
+1:39 MAria aber stund auff in den tagen / vnd gieng auff das Gebirge endelich / zu der stad Jude /
+1:40 vnd kam in das haus Zacharias / vnd grüsset Elisabeth.
+1:41 Vnd es begab sich / als Elisabeth den grus Maria höret / hüpffet das Kind in jrem leibe. Vnd Elisabeth ward des heiligen Geists vol /
+1:42 vnd rieff laut / vnd sprach / Gebenedeiet bistu vnter den Weibern / vnd gebenedeiet ist die Frucht deines Leibes.
+NOTE: Auff Deudsch also / Gelobet bistu etc.
+1:43 Vnd wo her kompt mir das / das die Mutter meines HErrn zu mir kompt?
+1:44 Sihe / da ich die stimme deines Grusses hörete / hüpffet mit freuden das Kind in meinem Leibe.
+1:45 Vnd o selig bistu / die du gegleubt hast / Denn es wird volendet werden / was dir gesagt ist von dem HERRN.
+1:46 Vnd Maria sprach. Meine Seele erhebt den HERRN.
+1:47 Vnd mein Geist frewet sich Gottes meines Heilandes.
+1:48 Denn er hat seine elende Magd angesehen / Sihe / von nu an werden mich selig preisen alle Kinds kind.
+1:49 Denn er hat grosse Ding an mir gethan / der da Mechtig ist / vnd des Namen heilig ist.
+1:50 Vnd seine Barmhertzigkeit weret jmer für vnd für / Bey denen die jn fürchten.
+1:51 Er vbet gewalt mit seinem Arm / Vnd zurstrewet die Hoffertig sind in jres hertzen sinn.
+1:52 Er stösset die Gewaltigen vom stuel / Vnd erhebt die Elenden.
+1:53 Die Hungerigen füllet er mit Güttern / Vnd lesst die Reichen leer.
+1:54 Er dencket der Barmhertzigkeit / Vnd hilfft seinem diener Jsrael auff.
+1:55 Wie er geredt hat vnsern Vetern / Abraham vnd seinem Samen ewiglich.
+1:56 VND Maria bleib bey jr bey dreien monden / Darnach keret sie widerumb heim.
+1:57 VND Elisabeth kam jre zeit / das sie geberen solt / Vnd sie gebar einen Son.
+1:58 Vnd jre Nachbarn vnd Gefreundeten höreten / das der HERR grosse barmhertzigkeit an jr gethan hatte / vnd freweten sich mit jr.
+1:59 Vnd es begab sich am achten tage / kamen sie zu beschneiten das Kindlin / vnd hiessen jn nach seinem vater / Zacharias.
+1:60 Aber seine Mutter antwortet / vnd sprach / Mit nichten / sondern er sol Johannes heissen.
+1:61 Vnd sie sprachen zu jr / Jst doch niemand in deiner Freundschafft / der also heisse.
+1:62 VND sie wincketen seinem Vater / wie er jn wolt heissen lassen.
+1:63 Vnd er fodderte ein Teffelin / schreib vnd sprach / Er heisst Johannes. Vnd sie verwunderten sich alle.
+1:64 Vnd als bald ward sein Mund vnd seine Zunge auffgethan / vnd redete / vnd lobete Gott.
+1:65 Vnd es kam eine furcht vber alle Nachbarn / Vnd dis Geschicht ward alles rüchtbar auff dem gantzen Jüdischen gebirge /
+1:66 Vnd alle die es höreten / namens zu hertzen / vnd sprachen / Was meinestu / wil aus dem Kindlin werden? Denn die Hand des HERRN war mit jm.
+1:67 VND sein vater Zacharias ward des heiligen Geistes vol / weissaget / vnd sprach.
+1:68 GElobet sey der HERR der Gott Jsrael / Denn er hat besucht vnd erlöset sein Volck.
+1:69 Vnd hat vns auffgericht ein Horn des Heils / Jn dem hause seines dieners Dauid.
+1:70 Als er vorzeiten geredt hat / Durch den Mund seiner heiligen Propheten.
+1:71 Das er Vns errettet von vnsern Feinden / Vnd von der Hand aller die vns hassen.
+1:72 Vnd die Barmhertzigkeit erzeigete vnsern Vetern / Vnd gedechte an seinen heiligen Bund.
+1:73 Vnd an den Eid / den er geschworen hat vnserm vater Abraham / Vns zu geben.
+1:74 Das wir erlöset aus der hand vnser Feinde / jm dieneten on furcht vnser lebelang.
+1:75 Jn Heiligkeit vnd Gerechtigkeit / Die jm gefellig ist.
+1:76 VND du Kindlin wirst ein Prophet des Höhesten heissen / Du wirst fur dem HErrn her gehen / das du seinen weg bereitest.
+1:77 Vnd erkenntnis des Heils gebest seinem Volck / Die da ist in vergebung jrer Sünde.
+NOTE: Das sie wissen sollen / wie sie selig werden müssen. Nicht durch die werck des Gesetzes / sondern durch vergebung der sünden etc.
+1:78 Durch die hertzliche Barmhertzigkeit vnsers Gottes / Durch welche vns besucht hat der Auffgang aus der Höhe.
+NOTE: Christus nach der Gottheit / ist der Auffgang in der höhe vom Vater.
+1:79 Auff das er erscheine / denen / die da sitzen im finsternis vnd schatten des Todes / Vnd richte vnsere füsse auff den weg des Friedes.
+1:80 VND das Kindlin wuchs vnd war starck im geist / Vnd war in der Wüsten / bis das er solt erfür tretten fur das volck Jsrael.

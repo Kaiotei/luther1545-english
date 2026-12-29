@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 39
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+39:1 At that time Merodach BalAdan, the son of BalAdan, king of Babel, sent letters and gifts to Hiskia, for he had heard that he had been sick and had become strong again.
+39:2 Hiskia was glad of it, and showed them the treasure house, silver and gold, and spices, costly ointments, and all his armories, and all the treasure that he had. There was nothing that Hiskia did not show them in his house and in his dominion.
+XREF: 4. Reg. 20.
+39:3 Then the prophet Jesaia came to king Hiskia and said to him: What do these men say? And from where do they come to you? Hiskia said: They come to me from far away, namely from Babel.
+39:4 But he said: What have they seen in your house? Hiskia said: All that is in my house they have seen, and there is nothing in my treasures that I have not shown them.
+39:5 And Jesaia said to Hiskia: Hear the word of the LORD Zebaoth:
+39:6 Behold, the time comes that all that is in your house, and what your fathers have gathered until this day, will be brought to Babel, so that nothing will remain, says the LORD.
+39:7 Moreover they will take your children who will come from you and whom you will beget, and they must be chamberlains in the court of the king at Babel.
+39:8 And Hiskia said to Jesaia: The word of the LORD that you speak is good; and said: Let there only be peace and faithfulness while I live.

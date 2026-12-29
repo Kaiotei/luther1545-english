@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 35
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 But the wilderness and wasteland will be pleasant, and the plain will stand joyful and will bloom like the lilies.
+35:2 It will bloom and stand joyful in all delight and joy. For the glory of Libanon is given to it, the adornment of Carmel and Saron. They see the glory of the LORD, the adornment of our God.
+35:3 Strengthen the weary hands, and refresh the stumbling knees.
+35:4 Say to the despondent hearts: Take courage, do not fear. See, your God comes for vengeance; God who repays comes and will help you.
+35:5 Then the eyes of the blind will be opened, and the ears of the deaf will be unstopped.
+35:6 Then the lame will leap like a hart, and the tongue of the dumb will speak praise. For waters will flow here and there in the wilderness, and streams in the plains;
+35:7 and where it was dry before, ponds shall stand, and where it was parched, there shall be springs of water. Where the serpents lay before, there shall stand hay and reed and rush.
+XREF: Math. 11; Luc. 7.
+35:8 And there will be a highway there and a way, which will be called the holy way, so that no unclean one will go on it; and it will be for them, that one may go on it, so that even the fools may not go astray.
+35:9 There will be no lion there, and no ravenous beast will tread on it nor be found there; but one will go there freely and securely.
+35:10 The redeemed of the LORD will come again, and come to Zion with shouting; everlasting joy will be upon their heads; joy and delight will seize them, and pain and sighing will have to go away.

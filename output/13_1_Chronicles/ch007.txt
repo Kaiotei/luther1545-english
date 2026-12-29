@@ -1,0 +1,55 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 7
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 The children of Jsaschar were: Thola, Pua, Jasub, and Simron, the four.
+NOTE: Children of Jsaschar.
+7:2 But the children of Thola were: Vsi, Rephaia, Jeriel, Jahemai, Jebsam, and Samuel, heads in the house of their fathers from Thola, and mighty people in their lineage, in number in Dauid's times twenty-two thousand six hundred.
+7:3 The children of Vsi were: Jesraja. But the children of Jesraja were Michael, Obadja, Joel, and Jesia, the five, and they were all heads.
+7:4 And with them, among their lineage in the house of their fathers, there were equipped army-folk for battle, thirty-six thousand; for they had many wives and children.
+7:5 And their brothers in all the lineages of Jsaschar, mighty people, were eighty-seven thousand, and they were all reckoned.
+XREF: Gen. 46.
+7:6 The children of BenJamin were: Bela, Becher, and Jediael, the three.
+NOTE: Children of BenJamin.
+7:7 But the children of Bela were: Ezbon, Vsi, Vsiel, Jerimoth, and Jri, the five, heads in the house of the fathers, mighty people. And they were reckoned at twenty-two thousand and thirty-four.
+7:8 The children of Becher were: Semira, Joas, Elieser, Elioenai, Amri, Jeremoth, Abia, Anathoth, and Alameth; these were all children of Becher.
+7:9 And they were reckoned in their lineages according to the heads in the house of their fathers, mighty people, twenty thousand two hundred.
+7:10 But the children of Jediael were: Bilhan. But Bilhan's children were: Jeus, BenJamin, Ehud, Cnaena, Sethan, Tharsis, and Ahisahar.
+7:11 These were all children of Jediael, heads of the fathers, mighty people, seventeen thousand two hundred, who went out into the army to fight.
+7:12 And Supim and Hupim were children of Jr; but Husim were children of Aher.
+7:13 The children of Naphthali were: Jahziel, Guni, Jezer, and Sallum, children of Bilha.
+NOTE: Children of Naphthalim.
+7:14 The children of Manasse are these: Esriel, whom Aramja his concubine bore. But he begot Machir the father of Gilead.
+NOTE: Children of Manasse.
+7:15 And Machir gave wives to Hupim and Supim, and his sister was called Maecha. His second son was called Zelaphehad, and Zelaphehad had daughters.
+7:16 And Maecha the wife of Machir bore a son, whom she called Peres, and his brother was called Sares, and his sons were Vlam and Rakem.
+7:17 But Vlam's son was Bedam. Those are the children of Gilead, the son of Machir, the son of Manasse.
+7:18 And his sister Molecheth bore Jshud, Abieser, and Mahela.
+7:19 And Semida had these children: Ahean, Sichem, Likhi, and Aniam.
+7:20 The children of Ephraim were these: Suthelah; his son was Bered; his son was Thahath; his son was Eleada; his son was Thahath;
+7:21 his son was Sabad; his son was Suthelah; his son was Eser and Elead. And the men at Gath, the natives in the land, slew them, because they had gone down to take their cattle.
+7:22 And their father Ephraim mourned a long time, and his brothers came to comfort him.
+7:23 And he lay with his wife; she became pregnant and bore a son, whom he called Bria, because it went ill in his house.
+7:24 But his daughter was Seera; she built the lower and upper Bethhoron, and Vsen Seera.
+7:25 His son was Rephath and Reseph; his son was Thelah; his son was Thalan;
+7:26 his son was Laedan; his son was Ammihud; his son was Elisama;
+7:27 his son was Nun; his son was Josua.
+7:28 And their possession and dwelling was Bethel and its daughters, and toward the rising Naeran, and toward evening Geser and its daughters, Sechem and its daughters, as far as Zia and its daughters,
+7:29 and alongside the children of Manasse, BethSean and its daughters, Thaenach and its daughters, Megiddo and its daughters, Dor and its daughters. In these dwelt the children of Joseph, the son of Jsrael.
+7:30 The children of Asser were these: Jemna, Jeswa, Jeswai, Bria, and Serah their sister.
+NOTE: Children of Asser.
+7:31 The children of Bria were: Heber and Malchiel; that is the father of Birsawith.
+7:32 But Heber begot Japhlet, Somer, Hotham, and Sua their sister.
+7:33 The children of Japhlet were Passah, Bimehal, and Aswath; those were the children of Japhlet.
+7:34 The children of Somer were: Ahi, Rahga, Jehuba, and Aram.
+7:35 And the children of his brother Helem were: Zophah, Jemna, Seles, and Amal.
+7:36 The children of Zopha were: Suah, Harnepher, Sual, Beri, Jemra,
+7:37 Bezer, Hod, Sama, Silsa, Jethran, and Beera.
+7:38 The children of Jether were: Jephunne, Phispa, and Ara.
+7:39 The children of Vlla were: Arah, Haniel, and Rizja.
+7:40 These were all children of Asser, heads in the house of their fathers, chosen, mighty people, and heads over princes. And they were reckoned for the army, for battle, in their number twenty-six thousand men.
+XREF: Gen. 46.

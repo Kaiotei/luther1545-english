@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 148
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+148:1 Halelu ia. Praise the LORD, you heavens; praise him on high.
+148:2 Praise him, all his angels; praise him, all his host.
+148:3 Praise him, sun and moon; praise him, all shining stars.
+148:4 Praise him, you heavens everywhere, and the waters that are above the heaven.
+148:5 They shall praise the name of the LORD, for he commands, and it is created.
+148:6 He keeps them forever and ever; he orders them so that they must not go otherwise.
+148:7 Praise the LORD on earth, you whales and all depths,
+148:8 fire, hail, snow, and vapor, storm-wind, which carry out his word,
+NOTE: What he wills.
+148:9 mountains and all hills, fruitful trees and all cedars,
+148:10 animals and all cattle, creeping things and birds,
+148:11 you kings on earth and all peoples, princes and all judges on earth,
+148:12 young men and virgins, the old with the young:
+148:13 they shall praise the name of the LORD, for his name alone is high; his praise goes as far as heaven and earth are.
+148:14 And he exalts the horn of his people. All his saints shall praise, the children of Jsrael, the people that serves him. Halelu ia.

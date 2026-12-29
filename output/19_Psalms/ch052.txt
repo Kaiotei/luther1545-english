@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 52
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+52:1 An instruction of Dauid, to sing before,
+52:2 when Doeg the Edomite came and reported to Saul and said: Dauid has come into Ahimelech's house.
+XREF: 1. Reg. 21.
+52:3 Why then are you defiant, you tyrant, that you can do harm? When yet God's goodness still lasts daily.
+52:4 Your tongue strives after harm, and cuts with lies like a sharp razor.
+NOTE: That you stir up misfortune for others and do harm.
+52:5 You would rather speak evil than good, and falsehood than right. Sela.
+52:6 You gladly speak everything that serves to destroy, with a false tongue.
+52:7 Therefore God will also destroy you utterly and smash you, and tear you out of the hut, and root you out of the land of the living. Sela.
+NOTE: He tells of four plagues: that he shall keep no house, no goods, and besides remain in no city, in no land.
+52:8 And the righteous will see it and fear, and will laugh at him:
+52:9 See, this is the man who did not hold God for his comfort, but trusted in his great riches, and was mighty to do harm.
+52:10 But I will remain like a green olive tree in the house of God; I trust in God's goodness forever and ever.
+52:11 I thank you forever, for you can make it well; and I will wait on your name, for your saints have joy in it.

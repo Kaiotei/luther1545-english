@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Galatians (Galater) 1
+# German short name: Gal
+# Folder: 48_Galatians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 PAulus ein Apostel: Nicht von Menschen / auch nicht durch Menschen / Sondern durch Jhesum Christ / vnd Gott den Vater / Der jn aufferwecket hat von den Todten /
+NOTE: Sihe / wie er alle wort richtet wider die eigen Gerechtigkeit.
+1:2 Vnd alle Brüder / die bey mir sind. Den Gemeinen in Galatia.
+1:3 GNade sey mit euch / vnd Friede von Gott dem Vater / vnd vnserm HErrn Jhesu Christ /
+1:4 Der sich selbs fur Vnser sünde gegeben hat / Das er Vns errettet von dieser gegenwertigen argen Welt / Nach dem willen Gottes / vnd vnsers Vaters /
+NOTE: Sihe / wie er alle wort richtet wider die eigen Gerechtigkeit.
+1:5 Welchem sey Ehre von ewigkeit zu ewigkeit / Amen.
+1:6 MJch wundert / Das jr euch so bald abwenden lasset / von dem der euch beruffen hat in die gnade Christi / auff ein ander Euangelium.
+1:7 So doch kein anders ist / On das etliche sind / die euch verwirren / vnd wollen das Euangelium Christi verkeren.
+1:8 Aber so auch wir / oder ein Engel vom Himel euch würde Euangelium predigen / anders denn das wir euch geprediget haben / Der sey verflucht.
+1:9 Wie wir jtzt gesagt haben / so sagen wir auch aber mal / So jemand euch Euangelium prediget / anders denn das jr empfangen habt / Der sey verfluchet.
+1:10 Predige ich denn jtzt Menschen oder Gott zu dienst? Oder gedenck ich Menschen gefellig zu sein? Wenn ich den Menschen noch gefellig were / So were ich Christus Knecht nicht.
+1:11 JCH thu euch aber kund / lieben Brüder / das das Euangelium / das von mir geprediget ist / nicht menschlich ist /
+1:12 Denn ich hab es von keinem Menschen empfangen / noch gelernet / Sondern durch die offenbarung Jhesu Christi.
+1:13 Denn jr habt je wol gehöret meinen wandel weiland im Jüdenthum / Wie ich vber die masse die gemeine Gottes verfolgete vnd verstörete sie /
+1:14 vnd nam zu im Jüdenthum / vber viel meines Gleichen / in meinem Geschlecht / vnd eiuert vber die masse vmb das veterliche Gesetz.
+1:15 DA es aber Gotte wolgefiel / der mich von meiner Mutterleibe hat ausgesondert / vnd beruffen durch seine gnade /
+1:16 Das er seinen Son offenbaret in mir / das ich jn durchs Euangelium verkündigen solte vnter den Heiden. Also bald fur ich zu / vnd besprach mich nicht darüber mit Fleisch vnd Blut /
+1:17 Kam auch nicht gen Jerusalem / zu denen / die vor mir Apostel waren / Sondern zoch hin in Arabiam / vnd kam widerumb gen Damascon.
+1:18 Darnach vber drey jar / kam ich gen Jerusalem / Petrum zu schawen / vnd bleib funffzehen tage bey jm.
+1:19 Der andern Apostel aber sahe ich keinen / on Jacobum des HErrn bruder.
+1:20 Was ich euch aber schreibe / Sihe / Gott weis / ich liege nicht.
+1:21 DArnach kam ich in die lender Syria vnd Cilicia.
+1:22 Jch war aber vnbekand von angesichte / den Christlichen gemeinen in Judea.
+1:23 Sie hatten aber alleine gehöret / Das / der vns weiland verfolgete / der prediget jtzt den glauben / welchen er weiland verstörete /
+1:24 Vnd preiseten Gott vber mir.

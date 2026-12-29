@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 41
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+41:1 VND er füret mich hinein in den Tempel / vnd mas die Ercker an den wenden / die waren zu jeder seiten sechs Ellen weit / so weit das Haus war.
+41:2 Vnd die Thür war zehen ellen weit / aber die wende zu beiden seiten an der thür / war jede fünff ellen breit. Vnd er mas den raum im Tempel / der hatte vierzig ellen in die lenge / vnd zwenzig ellen in die breite.
+41:3 VND er gieng inwendig hinein / vnd mas die Thür / zwo ellen / vnd die thür hatte sechs ellen / vnd die weite der thür sieben ellen.
+41:4 Vnd er mas zwenzig ellen in die lenge / vnd zwenzig ellen in die breite am Tempel. Vnd er sprach zu mir / Dis ist das Allerheiligste.
+41:5 VND er mas die wand des Hauses / sechs ellen hoch / Darauff waren Genge allenthalben herumb / geteilet in Gemach / die waren allenthalben vier ellen weit.
+41:6 Vnd der selben Gemach waren auff jeder seiten drey vnd dreissig / je eines an dem andern / vnd stunden Pfeiler vnten bey den wenden am Hause / allenthalben herumb / die sie trugen.
+41:7 VND vber diesen waren noch mehr Genge vmbher / vnd oben waren die Genge weiter / das man aus den vntern in die mitlern / vnd aus den mitlern in die öbersten gieng /
+41:8 vnd stund je einer sechs ellen vber den andern.
+41:9 Vnd die weite der öbern Genge / war fünff ellen / vnd die Pfeiler trugen die genge am Hause /
+41:10 Vnd es war je von einer wand am Hause / zu der andern / zwenzig ellen.
+41:11 VND es waren zwo Thür an der Schnecken hin auff / Eine gegen Mitternacht / die ander / gegen mittag / Vnd die Schnecke war fünff ellen weit.
+41:12 VND die Maur gegen abend / war fünff vnd siebenzig ellen breit / vnd neunzig ellen lang.
+41:13 VND er mas die lenge des Hauses / die hatte durch aus hundert ellen / die maur vnd was dran war /
+41:14 Vnd die weite forne am Hause / gegen Morgen mit dem das dran hieng / war auch hundert ellen.
+41:15 VND er mas die lenge des Gebews / mit allem was dran hieng / von einer ecken bis zur andern / das war auff jeder seiten hundert ellen mit dem innern Tempel vnd Hallen im Vorhofe /
+41:16 sampt den Thüren / Fenstern / Ecken vnd den dreien Gengen / vnd Tafelwerck allenthalben herumb.
+41:17 ER mas auch wie hoch von der erden bis zun Fenstern war / vnd wie breit die fenster sein solten. Vnd mas vom Thor bis zum Allerheiligsten / auswendig vnd inwendig herumb.
+41:18 VND am gantzen Hause herumb / von vnten an / bis oben hinauff / an der thür vnd an den wenden / waren Cherubim / vnd Palmlaubwerck vnter die Cherub gemacht.
+41:19 Vnd ein jeder Cherub hatte zween Köpffe / auff einer seiten wie ein Menschenkopff /
+41:20 auff der andern seiten / wie ein Lewenkopff.
+41:21 VND die thür im Tempel war vierecket / vnd war alles artig in einander gefügt.
+41:22 VND der hültzen Altar / war dreier ellen hoch / vnd zwo ellen lang vnd breit / Vnd seine Ecken vnd alle seine Seiten waren hültzen / Vnd er sprach zu mir / Das ist der Tissch / der fur dem HERRN stehen sol.
+41:23 VND die thür / beide am Tempel vnd dem Allerheiligsten /
+41:24 hatte zwey Bletter / die man auff vnd zuthat /
+41:25 vnd waren auch Cherubim vnd Palmlaubwerck dran / wie an den wenden. Vnd dauor waren starcke Rigel / gegen der Halle /
+41:26 vnd waren enge Fenster / vnd viel Palmlaubwercks herumb / an der Halle vnd an den wenden.

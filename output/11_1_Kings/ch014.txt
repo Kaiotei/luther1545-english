@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 14
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 At that time Abia the son of Jerobeam was sick.
+NOTE: Abia.
+14:2 And Jerobeam said to his wife: Get up and disguise yourself, so that no one notices that you are Jerobeam's wife, and go to Silo. See, there is the prophet Ahia, who spoke to me that I should be king over this people.
+NOTE: Abia the prophet.
+14:3 And take with you ten loaves and cakes, and a jug of honey, and come to him, that he may tell you how it will go with the boy.
+14:4 And the wife of Jerobeam did so, and set out and went to Silo and came into the house of Ahia. But Ahia could not see, for his eyes were stiff with age.
+XREF: Sup. 11.
+14:5 But the LORD said to Ahia: See, the wife of Jerobeam is coming to ask a matter of you about her son, for he is sick. So speak with her thus and thus. Now when she came in, she made herself a stranger.
+14:6 But when Ahia heard the rustling of her feet going in at the door, he said: Come in, you wife of Jerobeam. Why do you make yourself such a stranger? I am sent to you as a hard messenger.
+14:7 Go and say to Jerobeam: Thus says the LORD the God of Jsrael: I have raised you out of the people and set you as prince over my people Jsrael,
+14:8 and have torn the kingdom from the house of Dauid and given it to you. But you have not been like my servant Dauid, who kept my commandments and walked after me with whole heart, so that he did only what pleased me.
+14:9 And you have done evil above all who have been before you. You have gone and made yourself other gods and cast images, to provoke me to wrath, and have thrown me behind your back.
+14:10 Therefore see, I will bring misfortune upon the house of Jerobeam, and root out from Jerobeam even the one who pisses against the wall, the shut-up and the forsaken in Jsrael. And I will sweep out the descendants of the house of Jerobeam as one sweeps out dung, until it is entirely over with him.
+14:11 Whoever of Jerobeam dies in the city, him the dogs shall eat; but whoever dies in the field, him the birds of heaven shall eat; for the LORD has spoken it.
+14:12 So get up and go home; and when your foot steps into the city, the child will die.
+14:13 And all Jsrael will lament him, and they will bury him. For this one alone of Jerobeam will come to a grave, because something good has been found in him before the LORD the God of Jsrael, in the house of Jerobeam.
+14:14 But the LORD will raise up for himself a king over Jsrael, who will root out the house of Jerobeam on that day. And what is now made?
+NOTE: Imitation. In the future it will be said, when these things are fulfilled: What has Jerobeam now made?
+14:15 And the LORD will strike Jsrael, just as the reed is moved in the water, and will tear Jsrael out of this good land that he has given to their fathers, and will scatter them over the water, because they have made their groves to anger the LORD.
+14:16 And he will give Jsrael over for the sake of the sin of Jerobeam, who has sinned and has made Jsrael sin.
+XREF: 4. Reg. 17.
+14:17 And the wife of Jerobeam set out, went away, and came to Thirza. And when she came onto the threshold of the house, the boy died.
+14:18 And they buried him, and all Jsrael lamented him, according to the word of the LORD that he had spoken through his servant Ahia the prophet.
+14:19 What more is to be said of Jerobeam, how he fought and reigned, see, that is written in the Chronicle of the kings of Jsrael.
+14:20 But the time that Jerobeam reigned is twenty-two years, and he fell asleep with his fathers. And his son Nadab became king in his place.
+14:21 So Rehabeam the son of Salomo was king in Juda. Rehabeam was forty years old when he became king, and reigned seventeen years at Jerusalem, in the city that the LORD had chosen out of all the tribes of Jsrael, that he might set his name there. His mother was called Naema, an Ammonitess.
+NOTE: Rehabeam king in Juda 17 years.
+14:22 And Juda did what displeased the LORD, and they provoked him to zeal more than all that their fathers had done with their sins that they did.
+14:23 For they also built for themselves high places, pillars, and groves on all high hills and under all green trees.
+14:24 There were also whoremongers in the land, and they did all the abominations of the heathen whom the LORD had driven out before the children of Jsrael.
+14:25 But in the fifth year of King Rehabeam, Sisak the king in Egypten moved up against Jerusalem,
+14:26 and took the treasures out of the house of the LORD and out of the king's house, and all that was to be taken, and took all the golden shields that Salomo had had made.
+14:27 In their place King Rehabeam had brass shields made, and entrusted them into the hand of the chief guards who guarded the door at the king's house.
+14:28 And as often as the king went into the house of the LORD, the guards carried them and brought them back into the guards' chamber.
+14:29 But what more is to be said of Rehabeam, and all that he has done, see, that is written in the Chronicle of the kings of Juda.
+14:30 But there was war between Rehabeam and Jerobeam their life long.
+14:31 And Rehabeam fell asleep with his fathers and was buried with his fathers in the city of Dauid. And his mother was called Naema, an Ammonitess. And his son Abiam became king in his place.
+XREF: 2. Par. 12.

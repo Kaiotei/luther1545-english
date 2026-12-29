@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 25
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 VND Samuel starb / vnd das gantze Jsrael versamlet sich / trugen leide vmb jn / vnd begruben jn in seinem hause zu Rama. DAuid aber machte sich auff / vnd zoch hin ab in die wüsten Paran.
+NOTE: Samuel stirbt.
+XREF: Jnfr. 28.
+25:2 Vnd es war ein man zu Maon / vnd sein wesen zu Carmel / vnd der Man war fast gros vermügens / vnd hatte drey tausent Schafe vnd tausent Zigen / Vnd begab sich eben das er seine Schaf beschur zu Carmel /
+NOTE: Nabal.
+25:3 Vnd er hies Nabal / Sein weib aber hies Abigail / vnd war ein Weib guter vernunfft / vnd schön von angesicht / Der Man aber war hart vnd boshafftig in seinem thun / vnd war einer von Caleb.
+25:4 DA nu Dauid in der wüsten höret / das Nabel seine schafe beschur /
+25:5 sandte er aus zehen Jüngling / vnd sprach zu jnen / Gehet hin auff gen Carmel / vnd wenn jr zu Nabal kompt / so grüsset jn von meinet wegen freundlich /
+25:6 Vnd sprecht / Glück zu / Fried sey mit dir vnd deinem Hause / vnd mit allem das du hast.
+25:7 Jch hab gehöret / das du Schafscherer hast / Nu / deine Hirten die du hast / sind mit vns gewesen / Wir haben sie nicht verhönet / vnd hat jnen nichts gefeilet an der zal / so lange sie zu Carmel gewesen sind /
+25:8 Frage deine Jünglinge darumb / die werdens dir sagen / Vnd las die Jünglinge gnad finden fur deinen augen / Denn wir sind auff einen guten tag komen / Gib deinen Knechten vnd deinem son Dauid / was deine hand findet.
+25:9 VND da die Jüngling Dauid hin kamen / vnd von Dauids wegen alle diese wort mit Nabal geredt hatten / höreten sie auff.
+25:10 Aber Nabal antwortet den knechten Dauids / vnd sprach / Wer ist der Dauid? vnd wer ist der son Jsai? Es werden jtzt der Knechte viel / die sich von jren Herrn reissen.
+25:11 Solt ich mein brot / wasser vnd fleisch nemen / das ich fur meine Scherer geschlachtet habe / vnd den Leuten geben / die ich nicht kenne / wo sie her sind?
+25:12 DA kereten sich die Jünglinge Dauids wider auff jren weg / Vnd da sie wider zu jm kamen / sagten sie jm solchs alles.
+25:13 Da sprach Dauid zu seinen Mennern / Gürte ein jglicher sein schwert vmb sich. Vnd ein jglicher gürtet sein schwert vmb sich / vnd Dauid gürtet sein schwert auch vmb sich / vnd zogen jm nach hinauff bey vier hundert Man / Aber zwey hundert blieben bey dem gerete.
+25:14 Aber der abigail / nabals weib / saget an der Jünglinge einer / vnd sprach / Sihe / Dauid hat Boten gesand aus der wüsten vnsern Herrn zu segenen / Er aber schnaubet sie an.
+25:15 Vnd sie sind vns doch seer nütze Leute gewesen / vnd haben vns nicht verhönet / vnd hat vns nichts gefeilet an der zal so lange wir bey jnen gewandelt haben / wenn wir auff dem felde waren /
+25:16 Sondern sind vnser mauren gewesen tag vnd nacht / so lange wir der Schafe bey jnen gehütet haben.
+25:17 So mercke nu vnd sihe / was du thust / Denn es ist gewis ein Vnglück fur handen vber vnsern Herrn / vnd vber sein gantzes haus / Vnd er ist ein heiloser Man / dem niemand etwas sagen thar.
+25:18 DA eilet Abigail / vnd nam zwey hundert Brot / vnd zwey Legel weins / vnd fünff gekochte Schafe / vnd fünff Scheffel melh / vnd hundert stück Rosin / vnd zwey hundert stück Feigen / vnd luds auff Esel.
+25:19 Vnd sprach zu jren Jünglingen / Gehet vor mir hin / Sihe ich wil komen hernach / Vnd sie sagt jrem man Nabal nichts dauon.
+25:20 Vnd als sie auff dem Esel reit / vnd hinab zoch im tunckel des berges / Sihe / da begegenet jr Dauid vnd seine Menner hinab / das sie auff sie sties.
+25:21 Dauid aber hatte geredt / Wolan / ich hab vmb sonst behütet alles das dieser hat in der Wüsten / das nichts gefeilet hat an allem was er hat / vnd er bezalt mir guts mit bösem.
+25:22 Gott thu dis vnd noch mehr den Feinden Dauid / wo ich diesem bis liecht morgen / vberlasse einen der an die wand pisset / aus allem das er hat.
+25:23 DA nu Abigail Dauid sahe / Steig sie eilend vom Esel / vnd fiel fur Dauid auff jr andlitz / vnd bettet an zur erden /
+NOTE: Abigail.
+25:24 vnd fiel zu seinen füssen / vnd sprach / Ah mein Herr / mein sey diese missethat / vnd las deine Magd reden fur deinen ohren / vnd höre die wort deiner magd.
+25:25 Mein Herr setze nicht sein hertz wider diesen Nabal den heilosen Man / Denn er ist ein Narr / wie sein name heisst / vnd narrheit ist bey jm / Jch aber deine Magd / habe die Jünglinge meines Herrn nicht gesehen / die du gesand hast.
+25:26 NV aber mein Herr / So war der HERR lebt / vnd so war deine seele lebt / Der HERR hat dich verhindert / das du nicht kemest widers Blut / vnd hat dir deine hand erlöset / So müssen nu werden wie Nabal deine Feinde / vnd die meinem Herrn vbel wöllen.
+25:27 Hie ist der Segen / den deine Magd / meinem Herrn her gebracht hat / Den gib den Jünglingen die vnter meinem Herrn wandeln.
+25:28 Vergib deiner Magd die vbertrettung / Denn der HERR wird meinem Herrn ein bestendig Haus machen / Denn du fürest des HERRN kriege / vnd las kein böses an dir gefunden werden / dein leben lang.
+25:29 VND wenn sich ein Mensch erheben wird dich zu verfolgen / vnd nach deiner seelen stehet / So wird die seele meins Herrn eingebunden sein im bündlin der Lebendigen / bey dem HERRN deinem Gott / Aber die seele deiner Feinde wird geschleudert werden mit der schleuder.
+25:30 Wenn denn der HERR alle das Gut meinem Herrn thun wird / das er dir geredt hat / vnd gebieten / das du ein Hertzog seiest vber Jsrael /
+25:31 So wirds dem hertzen meins Herrn nicht ein stos noch ergernis sein / das du nicht blut vergossen hast on vrsach / vnd dir selber geholffen / So wird der HERR meinem Herrn wolthun / vnd wirst an deine Magd gedencken.
+25:32 DA sprach Dauid zu Abigail / Gelobt sey der HERR der Gott Jsrael / der dich heuts tages hat mir entgegen gesand.
+25:33 Vnd gesegenet sey dein Rede / vnd gesegenet seiestu / das du mir heute erweret hast / das ich nicht wider Blut komen bin / vnd mich mit eigener hand erlöset habe.
+25:34 Warlich / so war der HERR der Gott Jsrael lebt / der mich verhindert hat / das ich nicht vbel an dir thet / Werestu nicht eilend mir begegenet / So were dem Nabal nicht vberblieben auff diesen liechten morgen / einer der an die wand pisset.
+25:35 Also nam Dauid von jrer hand / was sie jm gebracht hatte / vnd sprach zu jr / Zeuch mit frieden hin auff in dein haus / Sihe / ich habe deiner stimme gehorchet / vnd deine Person angesehen.
+25:36 DA aber Abigail zu Nabal kam / sihe / Da hatte er ein Mal zugericht / in seinem hause / wie eines Königs mal / vnd sein hertz war guter dinge bey jm selbs / denn er war seer truncken. Sie aber sagt jm nichts / weder klein noch gros / bis an den liechten morgen.
+NOTE: Neminem inuitauit / nec Pauperes curauit.
+25:37 Da es aber morgen ward / vnd der wein von Nabal komen war / sagt jm sein Weib solchs / Da erstarb sein Hertz in seinem Leibe / das er ward wie ein stein.
+25:38 Vnd vber zehen tage schlug jn der HERR das er starb.
+25:39 Da das Dauid höret / das Nabal tod war / sprach er / Gelobt sey der HERR der meine schmach gerochen hat an dem Nabal / vnd seinen Knecht enthalten hat fur dem vbel / Vnd der HERR hat dem Nabal das vbel auff seinen Kopff vergolten. VND Dauid sandte hin / vnd lies mit Abigail reden / das er sie zum Weibe neme.
+25:40 Vnd da die knecht Dauid zu Abigail kamen gen Carmel / redten sie mit jr / vnd sprachen / Dauid hat vns zu dir gesand / das er dich zum weibe neme.
+25:41 Sie stund auff vnd bettet an auff jr angesicht zur erden / vnd sprach / Sihe / Hie ist deine Magd / das sie diene den Knechten meines Herrn / vnd jre füsse wassche.
+25:42 Vnd Abigail eilet vnd macht sich auff / vnd reit auffm Esel / vnd fünff Dirnen die vnter jr waren / vnd zoch den boten Dauid nach / vnd ward sein Weib.
+NOTE: Abigail.
+25:43 AVch nam Dauid Ahinoam von Jesreel / vnd waren beide seine weiber.
+NOTE: Ahinoam Dauids weiber.
+25:44 Saul aber gab Michal seine tochter / Dauids weib / Phalti / dem son Lais von Gallim.
+NOTE: Michal.

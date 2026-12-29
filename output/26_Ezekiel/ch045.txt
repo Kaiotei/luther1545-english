@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 45
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+45:1 Now when you divide the land by lot, you shall set apart a heave offering from the land, which shall be holy to the LORD, five and twenty thousand (rods) long and ten thousand wide; the space shall be holy as far as it reaches.
+NOTE: As stands above in the 42nd chapter at the end.
+45:2 And of this there shall come to the sanctuary five hundred (rods) each way in a square, and besides a free space round about of fifty cubits.
+45:3 And on that same space, which is five and twenty thousand rods long and ten thousand wide, the sanctuary shall stand, and the Most Holy.
+45:4 But the rest of the hallowed land shall belong to the priests who serve in the sanctuary, and come before the LORD to serve him, so that they have room for houses; and it shall also be holy.
+45:5 But the Leuites who serve before the house shall also have five and twenty thousand rods long and ten thousand rods wide for their portion, for twenty chambers.
+45:6 And for the city you shall also leave a space for the whole house of Jsrael, five thousand rods wide and five and twenty thousand long, beside the set-apart space of the sanctuary.
+45:7 But to the prince you shall also give a space on both sides, between the space of the priests and the space of the city, toward the west and toward the east; and both shall be of equal length toward the east and toward the west.
+45:8 That shall be his own portion in Jsrael, so that my princes no longer take from my people what is theirs, but shall leave the land to the house of Jsrael for their tribes.
+45:9 For thus says the Lord LORD, You have made it long enough, you princes of Jsrael; leave off outrage and violence, and do what is right and good, and put away your driving out from my people, says the Lord LORD.
+45:10 You shall have right weights, and right bushels, and right measure.
+45:11 Epha and bath shall be equal, so that a bath has the tenth part of the homer, and the epha also the tenth part of the homer; for by the homer one shall measure them both.
+NOTE: Is a grain measure.
+NOTE: Is a wine measure and oil measure.
+45:12 But a shekel shall have twenty gerahs; and a mina makes twenty shekels, five and twenty shekels, and fifteen shekels.
+NOTE: A mina here has sixty shekels; therefore one must add these numbers together; and a shekel holds two drachmas, that is with us a quarter florin.
+45:13 This now shall be the heave offering that you shall lift up, namely the sixth part of an epha from a homer of wheat, and the sixth part of an epha from a homer of barley.
+45:14 And of the oil you shall give a bath, namely the tenth bath from each cor, and the tenth from the homer; for ten baths make a homer.
+45:15 And one lamb from each two hundred sheep, from the flock in the pasture of Jsrael, for meal offering and burnt offering and thank offering, for atonement for them, says the Lord LORD.
+45:16 All the people in the land shall bring such heave offering to the prince in Jsrael.
+45:17 And the prince shall offer his burnt offering, meal offering and drink offering at the feasts, new moons and sabbaths, and at all the high feasts of the house of Jsrael; besides that, make sin offering and meal offering, burnt offering and thank offering, for atonement for the house of Jsrael.
+45:18 Thus says the Lord LORD, On the first day of the first month you shall take a young bullock that is without blemish, and cleanse the sanctuary of sin.
+45:19 And the priest shall take of the blood of the sin offering, and sprinkle the doorposts of the house with it, and the four corners of the ledge of the altar, together with the doorposts of the gate of the inner court.
+45:20 So you shall also do on the seventh day of the month, where anyone has erred or been led astray, so that you cleanse the house of sin.
+45:21 On the fourteenth day of the first month you shall keep the Passah, and celebrate seven days, and eat unleavened bread.
+45:22 And on that same day the prince shall offer for himself and for all the people in the land a bullock as a sin offering.
+45:23 But the seven days of the feast he shall make a burnt offering to the LORD daily, namely seven bullocks and seven rams that are without blemish, and each day a he-goat as a sin offering.
+45:24 But for the meal offering he shall offer an epha to each bullock and an epha to each ram, and a hin of oil to each epha.
+45:25 On the fifteenth day of the seventh month he shall celebrate seven days in succession, just like those seven days, and keep them just so, with sin offering, burnt offering, meal offering, together with the oil.

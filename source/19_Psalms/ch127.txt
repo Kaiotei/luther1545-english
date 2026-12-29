@@ -1,0 +1,14 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 127
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+127:1 Ein Lied Salomo / Jm höhern Chor. Wo der HERR nicht das Haus bawet / So erbeiten vmb sonst / die dran bawen. Wo der HERR nicht die Stad behütet / So wachet der Wechter vmb sonst.
+127:2 Es ist vmb sonst / das jr früe auffstehet / vnd hernach lang sitzet / vnd esset ewer Brot mit sorgen / Denn seinen Freunden gibt ers schlaffend.
+127:3 Sihe / Kinder sind eine Gabe des HERRN / Vnd Leibes frucht ist ein geschenck.
+NOTE: Das ist / Vmb sonst ists / das jrs mit ewer erbeit wöllet ausrichten. Sind doch die Kinder selbs / fur die jr erbeitet / nicht in ewer gewalt / sondern Gott gibt sie.
+127:4 Wie die Pfeile in der hand eines Starcken / Also geraten die jungen Knaben.
+127:5 Wol dem / der seine Köcher derselben vol hat / Die werden nicht zu schanden / wenn sie mit jren Feinden handeln im Thor.

@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 46
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+46:1 Ein Lied der kinder Korah / von der Jugent / vor zu singen.
+46:2 GOtt ist vnser Zuuersicht vnd Stercke / Eine Hülffe in den grossen Nöten / die vns troffen haben.
+XREF: Psal. 48.
+46:3 Darumb fürchten wir vns nicht / wenn gleich die Welt vntergienge / Vnd die Berge mitten ins Meer süncken.
+46:4 Wenn gleich das Meer wütet vnd wallet / Vnd von seinem vngestüm die Berge einfielen / Sela.
+46:5 DEnnoch sol die stad Gottes fein lüstig bleiben / mit jren Brünlin / Da die heiligen Wonungen des Höhesten sind.
+46:6 Gott ist bey jr drinnen / darumb wird sie wol bleiben / Gott hilfft jr früe.
+46:7 DJe Heiden müssen verzagen / vnd die Königreiche fallen / Das Erdreich mus vergehen / wenn er sich hören lesst.
+NOTE: Das ist / Wenn er donnert.
+46:8 Der HERR Zebaoth ist mit vns / Der Gott Jacob ist vnser Schutz / Sela.
+46:9 KOmpt her / vnd schawet die werck des HERRN / Der auff Erden solch zerstören anrichtet.
+46:10 Der den Kriegen steuret in aller welt / Der Bogen zubricht / Spies zuschlegt / vnd Wagen mit fewr verbrend.
+46:11 SEid stille / vnd erkennet / das ich Gott bin / Jch wil Ehre einlegen vnter den Heiden / Jch wil ehre einlegen auff Erden.
+46:12 DEr HERR Zebaoth ist mit vns / Der Gott Jacob ist vnser Schutz / Sela.

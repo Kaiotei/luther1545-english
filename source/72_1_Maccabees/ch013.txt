@@ -1,0 +1,64 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 13
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 DA nu Simon höret / das Tryphon ein gros Heer bey einander hatte / das land Juda zu vberziehen vnd zu verderben /
+13:2 vnd sahe / das dem Volck seer bang vnd angst war / Kam er gen Jerusalem
+13:3 vnd tröstet das Volck / vnd sprach / Jr wisset / welche schwere Kriege ich vnd meine Brüder vnd mein Vater fur das Gesetz vnd Heiligthum gefüret haben / vnd habt die Not gesehen / dar in gantz Jsrael gewesen ist /
+13:4 in welcher / vmb Jsrael willen / alle meine Brüder vmbkomen sind / vnd lebet keiner mehr / denn ich.
+13:5 Nu begere ich meins Lebens nicht zu schonen / in dieser trübsal / Denn ich bin nicht besser denn meine Brüder / vnd begere es nicht besser zuhaben / denn sie /
+13:6 Sondern wil mein Volck / vnser Heiligthum / vnd vnser Weiber vnd Kinder / rechen / Denn alle Heiden vmbher sind auff vns ergrimmet / vnd rotten sich zusamen / vns zuuertilgen.
+13:7 VON diesem trost kriegt das Volck wider ein hertz / vnd fasset einen mut /
+13:8 Vnd antworten darauff / vnd schrien / Du solt vnser Heubtman sein / an Judas vnd Jonathas deiner Brüder stat / vnsern Krieg zu füren /
+13:9 Vnd wir wollen dir gehorsam sein in allem das du vns heissest.
+13:10 Da foddert Simon das Kriegsvolck zusamen / Auch schaffet er / Das man eilend die mauren zu Jerusalem aus bawen must / das die Stad gantz vmbher wol beweret vnd fest were.
+13:11 Vnd schickt Jonathan den son Absalomi mit einem Heer gen Joppen. Vnd Jonathas treib die Feinde aus Joppe / vnd behielt die Stad inne.
+13:12 DA zog Tryphon von Ptolemais aus mit grosser Macht / ein zufallen ins land Juda / vnd füret Jonathan gefangen mit sich.
+13:13 Aber Simon zog gegen jm / vnd lagert sich forn am blachfeld / bey Addus.
+13:14 Da aber Tryphon vernam / das Simon an seines bruders Jonathas stat Heubtman worden war / vnd gedecht sich mit jm zu schlahen / Da sendet er Boten zu Simon / vnd lies jm sagen /
+13:15 Jch hab Jonathan von wegen einer summa gelds / die er dem König schüldig blieben ist aus den Emptern / behalten.
+13:16 Wiltu mir nu hundert Centner schicken / vnd seine zween Söne zu Geisel geben / das er nicht von vns abfalle / vnd sich darnach wider vns setze / wenn er los worden ist / So wil ich dir jn ledig geben.
+13:17 WJewol aber Simon wol mercket / das eitel betrug war / schaffet er dennoch / das dem Tryphon das Gelt vnd die Kinder geschickt wurden / das das Volck nicht vber jn klagte /
+13:18 Jonathas hette derhalben müssen vmbkomen / das er jn nicht hette lösen wollen /
+13:19 Drumb schicket er dem Tryphon die kinder sampt den hundert Centnern. Aber Tryphon hielt nicht glauben / vnd wolt Jonathan nicht ledig geben.
+NOTE: Hundert talenta / machen sechzig tausent Kronen.
+13:20 Darüber zog auch Tryphon fort / das er ins Land keme / vnd möcht einen schaden thun / vnd zog neben dem Lande daher auff der strassen die gen Ador gehet. Aber Simon war jm mit seinem Heer stets auff der seiten / vnd wo er erein fallen wolt / da wehret jm Simon.
+13:21 ES schickten auch die auff der Burg einen Boten zu Tryphon / Das er durch die wüste zu jnen zihen solt / ehe sichs Simon versehe / vnd solt jnen Speise zufüren lassen.
+13:22 Darumb wolt Tryphon mit seinem gantzen reisigen Zeug eilend auff sein / vnd zu jnen komen. Aber in der selbigen nacht fiel ein seer tieffer Schnee / der verhindert jn / das er nicht kam. Darnach zog er in Galaad /
+13:23 vnd bey Baschama lies er Jonathan mit seinen Sönen tödten / die worden da begraben
+13:24 Darnach zog Tryphon widerumb in sein Land weg.
+13:25 DA schicket Simon dahin / vnd lies seines bruders Leichnam holen / vnd leget jn in seines Vaters grabe zu Modin.
+13:26 Vnd gantz Jsrael trawret kleglich vmb Jonatha lange zeit.
+13:27 Vnd Simon lies ein hohes Grab von gehawen Steinen machen seinem Vater vnd seinen Brüdern /
+13:28 vnd darauff setzen sieben Seulen / eine neben der andern / dem Vater / der Mutter / vnd den vier Brüdern /
+13:29 vnd lies grosse Pfeiler vmbher bawen / daran er jren Harnisch henget zum ewigen Gedechtnis / Vnd vber dem Harnisch lies er gehawene Schiff setzen / die man auff dem Meer sehen kundte.
+13:30 Dis Grab zu Modin / stehet noch auff diesen tag.
+13:31 ABER Tryphon füret den jungen Antiochum betrieglich hin vnd her im Lande / bis das er jn heimlich tödtet.
+13:32 Darnach setzet er selbs die Kron auff / vnd ward König in Asia / vnd plaget das land Juda hart.
+13:33 ABer Simon bawet vnd befestiget viel Stedte im lande Juda / mit dicken Mauren vnd hohen Thürnen / vnd starcken Thoren / vnd schaffet speise in die feste Stedte.
+13:34 Vnd schicket Boten zu dem könige Demetrio / vnd bat vmb erlassung der Last die jm Tryphon auffgelegt hatte / Denn Tryphon treib eitel raub vnd mord im Lande.
+13:35 Darauff antwort Demetrius / vnd sprach / also.
+13:36 DER könig Demetrius / Entbeut dem Hohenpriester Simon / vnd den Eltesten / vnd dem Jüdischen volck / seinen Grus.
+13:37 DJe gülden Kron sampt den Palmen / die jr mir geschickt habt / haben wir empfangen / Vnd sind bereit einen guten Frieden mit euch zu machen / vnd den Amptleuten zu schreiben / Das sie euch erlassen alle Last / die wir euch zuuor zu erlassen zugesagt haben.
+13:38 Vnd was wir euch verheissen haben / das sol trewlich / stet vnd fest gehalten werden. Alle Festung / die jr gebawet habt / solt jr behalten vnd inne haben /
+13:39 Vnd vergeben euch / was jr mitler zeit wider vns gethan habt. Die Cronstewr / vnd andere Schoss / so Jerusalem hat geben müssen / erlassen wir euch /
+13:40 Vnd welche vns dienen wollen / die wollen wir annemen / Vnd sol zwisschen vns guter Friede vnd einigkeit sein.
+13:41 JM hundert vnd siebenzigsten jar / ward Jsrael erst wider frey von den Heiden /
+13:42 vnd fieng an zu schreiben in jren Brieuen vnd Geschichten / also / Jm ersten jar Simonis / des Hohenpriesters vnd Fürsten der Jüden.
+13:43 ZV dieser zeit belagert Simon die stad Gaza vnd richtet auff da vor Bollwerg vnd Geschütz / vnd stürmet die Stad / vnd eröbert einen Thurn /
+13:44 Vnd dieselbigen so auff den thurn kamen / sprungen in die Stad. Da erschrack das Volck in der Stad vnd verzaget gantz /
+13:45 vnd lieffen mit Weib vnd Kinder auff die mauren / vnd / zerrissen jre Kleider / vnd schrien laut / vnd baten gnade / vnd sprachen /
+13:46 Straffe vns nicht nach vnser bosheit / sondern sey vns gnedig / So wollen wir gerne gehorsam sein.
+13:47 Dieses jamert Simon / das er sie nicht tödtet. Aber er gebot jnen weg zuziehen aus der Stad / vnd lies die Heuser wider reinigen / darinn sie Götzen gestellet hatten.
+13:48 Darnach zog er hinein in die Stad / vnd lies alle Grewel wegthun vnd ausrotten / vnd setzet Leute hinein die Gottes gesetz hielten. Vnd machet die Stad fest / vnd bawet jm selbs ein Haus darein.
+13:49 VND die auff der Burg zu Jerusalem waren belagert / das niemand aus oder einkomen / vnd da weder keuffen noch verkeuffen kundte / vnd lidden so grossen Hunger / das viel hungers sterben musten /
+13:50 Darumb rufften sie zu Simon / vnd baten vmb Frieden / vnd ergaben sich. Da that jnen Simon gnade / vnd lies sie leben / Aber sie musten aus der Burg weg. Vnd Simon lies die Burg wider reinigen von allen Greweln /
+13:51 vnd nam sie ein am drey vnd zwenzigsten tag des andern monden / im hundert vnd ein vnd siebenzigsten jar. Vnd zog drein mit Lobgesang / vnd Palmenzweigen vnd allerley Seitenspiel / vnd danckten Gott / Das sie dieser grossen tyranney aus Jsrael waren los worden.
+NOTE: Antiochus nam die Burg ein / im hundert fünff vnd vierzigsten jar. Also haben sie die Heiden inne ge habt bey fünff vnd zwenzig jar / bis auffs hundert vnd ein vnd siebenzigst jar.
+13:52 Vnd gebot / das man diesen tag jerlich mit freuden begehen solt.
+13:53 Vnd auff dem Berge bawet er mauren / vmb den Tempel vmbher vnter der Burg / vnd machet jn noch fester / vnd wonet droben / er vnd die so er bey sich hatte.
+13:54 Vnd dieweil er sahe / das sein son Johannes / ein tüchtiger Man war / macht er jn zum Heubtman vber alles Kriegsuolck / vnd lies jn zu Gaza wonen.

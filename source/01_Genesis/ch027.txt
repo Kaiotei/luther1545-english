@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 27
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 VND es begab sich / da Jsaac alt war worden / das seine augen tunckel worden zu sehen / rieff er Esau seinem grössern Son / vnd sprach zu jm / Mein son / Er aber antwortet jm / Hie bin ich.
+27:2 Vnd er sprach / Sihe / Jch bin alt worden / vnd weis nicht wenn ich sterben sol.
+27:3 So nim nu deinen zeug / köcher vnd bogen / vnd gehe auffs feld / vnd fahe mir ein Wildbret /
+27:4 vnd mach mir ein essen / wie ichs gern habe / vnd bring mirs erein das ich esse / Das dich meine Seele segene / ehe ich sterbe.
+27:5 Rebeca aber höret solche wort / die Jsaac zu seinem son Esau sagt / Vnd Esau gieng hin auffs feld / das er ein Wildbret jaget vnd heim brechte.
+27:6 DA sprach Rebeca zu Jacob jrem son / Sihe / Jch hab gehöret deinen Vater reden mit Esau deinem Bruder / vnd sagen /
+27:7 Bringe mir ein Wildbret / vnd mach mir essen / das ich esse / vnd dich segene fur dem HERRN ehe ich sterbe /
+27:8 So höre nu mein Son meine stimme / was ich dich heisse.
+27:9 Gehe hin zu der Herd / vnd hole mir zwey gute Böcklin / das ich deinem Vater ein essen dauon mache / wie ers gerne hat /
+27:10 das soltu deinem Vater hin ein tragen / das er esse / Auff das er dich segene fur seinem tod.
+27:11 JAcob aber sprach zu seiner mutter Rebeca / Sihe / Mein bruder Esau ist rauch / vnd ich glat /
+27:12 So möchte vieleicht mein Vater mich begreiffen / vnd würde fur jm geacht / als ich jn betriegen wolt / vnd brechte vber mich einen Fluch / vnd nicht einen Segen.
+27:13 Da sprach seine Mutter zu jm / Der Fluch sey auff mir / mein Son / Gehorche nur meiner Stimme / gehe vnd hole mir.
+27:14 DA gieng er hin vnd holet / vnd bracht seiner Mutter / Da machet seine Mutter ein essen / wie sein Vater gerne hatte.
+27:15 Vnd nam Esaus jres grössern Sons köstliche Kleider / die sie bey sich im Hause hatte / vnd zoch sie Jacob an / jrem kleinern Son.
+27:16 Aber die fell von den Böcklin thet sie jm vmb seine Hende / vnd wo er glat war am halse /
+27:17 Vnd gab also das essen mit brot / wie sie es gemacht hatte / in Jacobs hand jres Sons.
+27:18 VND er gieng hinein zu seinem Vater / vnd sprach / Mein vater / Er antwortet / Hie bin ich. Wer bistu mein son?
+27:19 Jacob sprach zu seinem vater / Jch bin Esau dein erstgeborner Son / Jch hab gethan / wie du mir gesagt hast / Stehe auff / setze dich / vnd iss von meinem Wildbret / auff das mich deine seele segene.
+27:20 Jsaac aber sprach zu seinem Son / Mein son / wie hastu so bald funden? Er antwortet / Der HERR dein Gott bescheret mirs.
+27:21 Da sprach Jsaac zu Jacob / Trit er zu / mein Son / das ich dich begreiffe / ob du seiest mein son Esau oder nicht.
+27:22 Also trat Jacob zu seinem vater Jsaac / vnd da er jn begriffen hatte / sprach er / Die stim ist Jacobs stim / Aber die hende sind Esaus hende.
+27:23 Vnd erkand jn nicht / denn seine hende waren rauch / wie Esaus seins Bruders hende / Vnd segenet jn.
+NOTE: Isaac segenet Jacob an Esaus stat etc.
+27:24 VND sprach zu jm / Bistu mein son Esau? Er antwortet / Ja ich bins.
+27:25 Da sprach er / So bringe mir her / mein son / zu essen von deinem Wildbret / das dich meine seele segene / Da bracht ers jm / vnd er ass / Vnd trug jm auch Wein hin ein / vnd er tranck.
+27:26 Vnd Jsaac sein Vater sprach zu jm / Kom her vnd küsse mich / mein Son.
+27:27 Er trat hin zu vnd küsset jn / Da roch er den geruch seiner Kleider / Vnd segnet jn / vnd sprach. SJhe / der geruch meins Sons ist wie ein geruch des Feldes / das der HERR gesegnet hat.
+27:28 Gott gebe dir vom taw des Himels / vnd von der fettigkeit der Erden / vnd Korn vnd Weins die fülle.
+27:29 Völcker müssen dir dienen / vnd Leute müssen dir zu fusse fallen. Sey ein Herr vber deine Brüder / vnd deiner Mutterkinder müssen dir zu fusse fallen. Verflucht sey / wer dir flucht / Gesegnet sey / wer dich segnet.
+XREF: Ebre. 11.
+27:30 ALS nu Jsaac volendet hatte den Segen vber Jacob / vnd Jacob kaum hin aus gegangen war von seinem vater Jsaac / Da kam Esau sein Bruder von seiner jaget /
+27:31 vnd macht auch ein essen / vnd trugs hin ein zu seinem vater / vnd sprach zu jm / Stehe auff mein Vater / vnd iss von dem Wildbret deines Sons / das mich deine Seele segene.
+27:32 Da antwortet jm Jsaac sein vater / Wer bistu? Er sprach / Jch bin Esau dein Erstgeborner Son.
+27:33 Da entsatzt sich Jsaac vber die mas seer / vnd sprach / Wer? Wo ist denn der Jeger / der mir bracht hat / vnd ich hab von allem gessen / ehe du kamest / vnd hab jn gesegnet? Er wird auch gesegnet bleiben.
+27:34 ALS Esau diese Rede seines Vaters höret / schrey er laut / vnd ward vber die mas seer betrübt / vnd sprach zu seinem vater / Segene mich auch mein vater.
+27:35 Er aber sprach / Dein Bruder ist komen mit list / vnd hat deinen Segen hinweg.
+27:36 Da sprach er / Er heisst wol Jacob / denn er hat mich nu zwey mal vntertretten / Meine Erstgeburt hat er da hin / Vnd sihe / nu nimpt er auch meinen Segen. Vnd sprach / Hastu mir denn keinen Segen vorbehalten?
+NOTE: Ekeb heisst ein Fussol / daher komet Jakob oder Jacob / ein vntertretter / oder der mit Füssen tritt. Vnd bedeut alle Gleubigen / die durch das Euangelium die Welt / das Fleisch / vnd den Teufel mit sünde vnd Tod vnter sich treten / durch Christum etc.
+27:37 JSaac antwortet / vnd sprach zu jm / Jch habe jn zum Herrn vber dich gesetzt / vnd alle seine Brüder hab ich jm zu Knechte gemacht / Mit korn vnd wein hab ich jn versehen / Was sol ich doch dir nu thun / mein Son?
+27:38 Esau sprach zu seinem vater / Hastu denn nur einen Segen mein vater? Segene mich auch / mein vater / Vnd hub auff seine stimme / vnd weinet.
+27:39 Da antwortet Jsaac sein vater / vnd sprach zu jm. Sihe da / Du wirst eine fette Wonung haben auff Erden / vnd vom taw des Himels von oben her.
+27:40 Deins Schwerts wirstu du dich neeren / vnd deinem Bruder dienen. Vnd es wird geschehen / das du auch ein Herr / vnd sein Joch von deinem halse reissen wirst.
+27:41 VND Esau war Jacob gram vmb des Segens willen / da mit jn sein Vater gesegnet hatte / Vnd sprach in seinem hertzen / Es wird die zeit bald komen / das mein Vater leide tragen mus / Denn ich wil meinen bruder Jacob erwürgen.
+27:42 Da wurden Rebeca angesagt diese wort jres grössern sons Esau / Vnd schickt hin / vnd lies Jacob jrem kleinern Son ruffen / vnd sprach zu jm / Sihe / Dein bruder Esau drewet dir / das er dich erwürgen wil.
+27:43 VND nu höre meine stim / mein Son / Mach dich auff vnd fleuch zu meinem bruder Laban in Haran /
+27:44 vnd bleib eine weile bey jm / Bis sich der grim deines Bruders wende /
+27:45 vnd bis sich sein zorn wider dich von dir wende / vnd vergesse was du an jm gethan hast / So wil ich darnach schicken / vnd dich von dannen holen lassen / Warumb solt ich ewr beider beraubt werden einen tag?
+27:46 VND Rebeca sprach zu Jsaac / Mich verdreusst zu leben fur den Töchtern Heth / Wo Jacob ein Weib nimpt von den töchtern Heth / die da sind wie die Töchter dieses Lands / was sol mir das leben?

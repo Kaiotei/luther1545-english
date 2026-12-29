@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 9
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 For I have taken all this to heart, to search out all this: that the righteous and wise and their subjects are in God's hand; yet no human knows either the love or the hatred of anyone whom he has before him.
+9:2 It befalls one as the other: the righteous as the godless, the good and pure as the unclean, him who sacrifices as him who does not sacrifice. As it goes with the good, so it goes also with the sinner. As it goes with the perjurer, so it goes also with him who fears the oath.
+9:3 That is an evil thing among all that happens under the sun, that it goes with one as with the other; from this also the heart of humans becomes full of evil, and folly is in their heart while they live; afterward they must die.
+9:4 For with all the living there is what one wishes for, namely hope; for a living dog is better than a dead lion.
+9:5 For the living know that they will die, but the dead know nothing; they also earn nothing more, for their memory is forgotten,
+NOTE: That is, they may be improved, and be terrified before death; but the dead feel nothing.
+9:6 so that they are no longer loved, nor hated, nor envied; and they have no more portion in the world, in all that happens under the sun.
+XREF: Jsa. 64.
+9:7 So go and eat your bread with joy, drink your wine with good courage; for your work pleases God.
+9:8 Let your clothes always be white, and let your head not lack ointment.
+9:9 Enjoy life with your wife whom you love, as long as you have the vain life that God has given you under the sun, as long as your vain life lasts. For that is your portion in life and in your labor that you do under the sun.
+9:10 All that comes to your hand to do, do it briskly; for in hell, where you are going, there is neither work, skill, reason, nor wisdom.
+9:11 I turned and saw how it goes under the sun: that being swift does not help to run; being strong does not help in battle; being skillful does not help to a living; being prudent does not help to riches; for one to be pleasing, it does not help that he can do a thing well; but it all depends on time and fortune.
+NOTE: It means: May it turn out well! Yet one should not leave off for that reason, but always work, and commit the prospering to God.
+9:12 Also human does not know his time; but as the fish are caught with a harmful net, and as the birds are caught with a snare, so too humans are ensnared at the evil time, when it falls on them suddenly.
+9:13 I have also seen this wisdom under the sun, which seemed great to me:
+9:14 that there was a small city, and few people in it; and a great king came and besieged it, and built great bulwarks around it.
+9:15 And there was found in it a poor wise man, who could rescue that city through his wisdom; and no man remembered that poor man.
+9:16 Then I said: Wisdom is indeed better than strength; yet the poor man's wisdom was despised, and his words were not obeyed.
+9:17 This is why: the words of the wise count more with the quiet than the crying of the lords among fools.
+9:18 For wisdom is better than armor, but a single knave ruins much good.
+NOTE: A knave at times ruins a whole land with his evil counsel.

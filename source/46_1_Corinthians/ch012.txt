@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — 1 Corinthians (1 Korinther) 12
+# German short name: 1Kor
+# Folder: 46_1_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 VON den geistlichen Gaben aber / wil ich euch / lieben Brüder / nicht verhalten.
+12:2 Jr wisset das jr Heiden seid gewesen / vnd hin gegangen / zu den stummen Götzen / wie jr gefürt wurdet.
+NOTE: Das ist / da jr Heiden waret / wustet jr nichts / weder von Christo / noch von dem heiligen Geist. Nun aber soltet jr des Geistes gaben wissen / on welchen niemand Christum erkennet / sondern viel mehr verflucht.
+12:3 Darumb thu ich euch kund / Das niemand Jhesum verfluchet / der durch den geist Gottes redet. Vnd niemand kan Jhesum einen HErrn heissen / on durch den heiligen Geist.
+12:4 ES sind mancherley Gaben / aber es ist ein Geist.
+NOTE: Es ist in allen Christen ein Geist / weisheit / erkentnis / glaube / krafft etc. Aber solches gegen ander vben vnd beweisen / ist nicht jedermans / Sondern / von weisheit reden / die da leren Gott erkennen. Von erkentnis reden / die da leren eusserlich wesen vnd Christliche Feiheit. Glaube beweisen die jn öffentlich bekennen mit worten vnd wercken / als die Marterer. Geister vnterscheiden die da prüfen die Propheceien vnd Leren.
+12:5 Vnd es sind mancherley Empter / aber es ist ein HErr.
+12:6 Vnd es sind mancherley Krefften / aber es ist ein Gott / der da wircket alles in allen.
+12:7 Jn einem jglichen erzeigen sich die gaben des Geists / zum gemeinen nutz.
+12:8 Einem wird gegeben durch den Geist zu reden von der Weisheit / Dem andern wird gegeben zu reden von der Erkentnis / nach dem selbigen Geist.
+12:9 Einem andern der Glaube / in dem selbigen Geist. Einem andern die Gabe gesund zu machen / in dem selbigen Geist.
+12:10 Einem andern Wunder zu thun. Einem andern Weissagung. Einem andern Geister zu vnterscheiden. Einem andern mancherley sprachen. Einem andern die sprachen auszulegen.
+12:11 Dis aber alles wircket derselbige einige Geist / vnd teilet einem jglichen seines zu / nach dem er wil.
+12:12 DEnn gleich wie ein Leib ist / vnd hat doch viel Glieder / alle glieder aber eines Leibes / wiewol jr viel sind / sind sie doch ein leib / Also auch Christus.
+12:13 Denn wir sind durch einen Geist alle zu einem Leibe getaufft / wir seien Jüden oder Griechen / Knechte oder Freien / Vnd sind alle zu einem Geist getrencket.
+NOTE: Wir trinken einerley Sacrament das wir auch einerley Geist empfahen / gleich wie wir einerley Tauffe empfahen / das wir ein Leib seien.
+12:14 Denn auch der Leib ist nicht ein glied / sondern viele.
+12:15 So aber der Fus spreche / Jch bin kein Hand / darumb bin ich des leibes glied nicht / Solt er vmb des willen nicht des leibes glied sein?
+12:16 Vnd so das Ohre sprech / Jch bin kein Auge / darumb bin ich nicht des leibes glied / Solt es vmb des willen nicht des leibes glied sein?
+12:17 Wenn der gantze leib Auge were / Wo bliebe das gehöre? So er gantz das gehöre were / Wo bliebe der geruch?
+12:18 Nu aber hat Gott die glieder gesetzt / ein jgliches sonderlich am Leibe / wie er gewolt hat.
+12:19 So aber alle glieder ein glied weren / wo bliebe der Leib?
+12:20 Nu aber sind der glieder viel / aber der Leib ist einer.
+12:21 ES kan das Auge nicht sagen zu der Hand / Jch darff dein nicht. Oder widerumb das Heubt zu den Füssen / Jch darff ewer nicht.
+12:22 Sondern viel mehr / die glieder des Leibes / die vns düncken die schwechsten sein / sind die nötigsten /
+12:23 vnd die vns düncken die vnehrlichsten sein / denselbigen legen wir am meisten Ehre an. Vnd die vns vbel anstehen / die schmücket man am meisten /
+12:24 Denn die vns wol anstehen / die bedürffens nicht. Aber Gott hat den Leib also vermenget / vnd dem dürfftigen Glied am meisten Ehre gegeben /
+12:25 Auff das nicht eine spaltung im Leibe sey / sondern die glieder fur einander gleich sorgen.
+12:26 Vnd so ein glied leidet / So leiden alle glieder mit / Vnd so ein glied wird herrlich gehalten / So frewen sich alle glieder mit.
+12:27 JR seid aber der Leib Christi vnd Glieder / ein jglicher nach seinem teil.
+12:28 Vnd Gott hat gesetzet in der Gemeine / auffs erst die Apostel / auffs ander die Propheten / auffs dritte die Lerer / darnach die Wundertheter / darnach die Gaben gesund zu machen / Helffer / Regierer / mancherley Sprachen.
+12:29 Sind sie alle Apostel? Sind sie alle Propheten? Sind sie alle Lerer? Sind sie alle Wundertheter?
+12:30 Haben sie alle Gaben gesund zu machen? Reden sie alle mit mancherley Sprachen? Können sie alle auslegen?
+12:31 Strebt aber nach den besten Gaben / Vnd ich wil euch noch einen köstlichern weg zeigen.
+XREF: Ephe. 5.

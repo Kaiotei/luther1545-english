@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 6
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 VND des HERRN wort geschach zu mir / vnd sprach /
+6:2 Du Menschenkind / Kere dein angesicht wider die berge Jsrael / vnd weissage wider sie /
+6:3 vnd sprich / Jr berge Jsrael / höret das wort des HErrn HERRN / So spricht der HErr HERR / beide zu den Bergen vnd Hügeln / beide zu den Bechen vnd Talen / Sihe / Jch wil das Schwert vber euch bringen / vnd ewer Höhen vmbbringen /
+6:4 das ewer Altar verwüstet / vnd ewer Götzen zubrochen sollen werden. Vnd wil ewer Leichnam fur den Bilden todschlahen lassen /
+6:5 Ja ich wil die Leichnam der kinder Jsrael fur ewern Bilden fellen / vnd wil ewr Gebeine vmb ewre Altar her zerstrewen.
+6:6 Wo jr wonet / da sollen die Stedte wüste / vnd die Höhe zur einöde werden / Denn man wird ewer Altar wüste vnd zur Einöde machen / vnd ewer Götzen zubrechen / vnd zu nicht machen / vnd ewer Bilder zuschlagen / vnd ewr Stiffte vertilgen /
+6:7 Vnd sollen Erschlagene vnter euch da ligen / Das jr erfaret / Jch sey der HERR.
+6:8 JCH wil aber etliche von euch vberbleiben lassen / die dem Schwert entgehen vnter den Heiden / wenn ich euch in die Lender zerstrewet habe.
+6:9 Die selbigen ewr vbrigen / werden denn an Mich gedencken vnter den Heiden da sie gefangen sein müssen / Wenn ich jr hürisch hertz / so von mir gewichen / vnd jre hürische augen / so nach jren Götzen gesehen / zurschlagen habe / Vnd wird sie gerewen die Bosheit / die sie durch allerley jre Grewel begangen haben /
+6:10 Vnd sollen erfaren / das ich der HERR sey / vnd nicht vmb sonst geredt habe solchs vnglück jnen zu thun.
+6:11 SO spricht der HErr HERR / Schlage deine Hende zusamen / vnd strampel mit deinen füssen / vnd sprich / Weh vber alle Grewel der bosheit im hause Jsrael / darumb sie durch Schwert / Hunger vnd Pestilentz fallen müssen.
+6:12 Wer ferne ist / wird an der Pestilentz sterben / vnd wer nahe ist / wird durchs Schwert fallen / Wer aber vberbleibt vnd dafur behüt ist / wird Hungers sterben / Also wil ich meinen grim vnter jnen volenden.
+6:13 Das jr erfaren sollet / Jch sey der HERR / wenn jr Erschlagene vnter jren Götzen ligen werden vmb jre Altar her / oben auff allen Hügeln / vnd oben auff allen Bergen / vnd vnter allen grünen Bewmen / vnd vnter allen dicken Eichen / an welchen orten sie allerley Götzen süsses Reuchopffer theten.
+6:14 Jch wil mein Hand wider sie ausstrecken / vnd das Land wüst vnd öde machen / von der Wüsten an / bis gen Diblah / wo sie wonen / Vnd sollen erfaren / das ich der HERR sey.

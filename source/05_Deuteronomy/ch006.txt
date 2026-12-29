@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 6
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 DJS sind aber die Gesetz vnd Gebot vnd Rechte / die der HERR ewr Gott geboten hat / das jr sie lernen vnd thun solt im Lande / da hin jr ziehet dasselb ein zunemen.
+6:2 Das du den HERRN deinen Gott fürchtest / vnd haltest alle seine Rechte vnd Gebot / die ich dir gebiete / Du vnd deine Kinder vnd deine Kindskinder / alle ewr lebtage / Auff das jr lange lebet.
+6:3 Jsrael du solt hören vnd behalten / das du es thust / Das dirs wolgehe vnd seer vermehret werdest / Wie der HERR deiner veter Gott dir geredt hat / ein Land da milch vnd honig innen fleusst.
+6:4 HOre Jsrael / der HERR vnser Gott ist ein einiger HERR.
+6:5 Vnd solt den HERRN deinen Gott / liebhaben / von gantzem Hertzen / von gantzer Seele / von allem Vermügen.
+6:6 Vnd diese wort / die ich dir heute gebiete / soltu zu hertzen nemen /
+6:7 vnd solt sie deinen Kindern scherffen / vnd dauon reden / Wenn du in deinem Hause sitzest / oder auff dem wege gehest / Wenn du dich niderlegest oder auffstehest.
+NOTE: Jmer treiben vnd üben / das sie nicht verrosten noch vertunckeln / sondern stets in gedechtnis vnd wort / als new vnd helle bleiben. Denn je mehr man Gottes wort handelt / je heller vnd newer es wird / vnd heisst billich / je lenger je lieber. Wo mans aber nicht treibt / so wirds bald vergessen vnd vnkrefftig etc.
+6:8 Vnd solt sie binden zum Zeichen auff deine hand / vnd sollen dir ein Denckmal fur deinen augen sein /
+6:9 Vnd solt sie vber deins Hauses pfosten schreiben vnd an die thore.
+XREF: Matt. 4.; Matt. 22.; Deut. 11.
+6:10 WEnn dich nu der HERR dein Gott in das Land bringen wird / das er deinen vetern Abraham / Jsaac vnd Jacob geschworen hat dir zu geben / grosse vnd feine Stedte / die du nicht gebawet hast /
+6:11 vnd Heuser alles Guts vol / die du nicht gefüllet hast / vnd ausgehawene Brünnen / die du nicht ausgehawen hast / vnd Weinberge vnd Oleberge / die du nicht gepflantzt hast / das du essest vnd sat wirst /
+6:12 So hüte dich / das du nicht des HERRN vergessest / der dich aus Egyptenland aus dem Diensthaus gefüret hat.
+6:13 Sondern solt den HERRN deinen Gott fürchten vnd jm dienen / vnd bey seinem Namen schweren.
+6:14 Vnd solt nicht andern Göttern nachfolgen der Völcker / die vmb euch her sind.
+6:15 Denn der HERR dein Gott ist ein eiueriger Gott vnter dir / Das nicht der zorn des HERRN deines Gottes vber dich ergrimme / vnd vertilge dich von der Erden.
+XREF: Josu. 24.; Matt. 4.
+6:16 Jr solt den HERRN ewrn Gott nicht versuchen / wie jr jn versuchtet zu Massa.
+6:17 Sondern solt halten die Gebot des HERRN ewrs Gottes / vnd seine Zeugnis vnd seine Rechte / die er geboten hat /
+6:18 Das du thust was recht vnd gut ist fur den augen des HERRN / Auff das dirs wolgehe / vnd eingehest vnd einnemest das gute Land / das der HERR geschworen hat deinen Vetern /
+6:19 Das er veriage alle deine Feinde fur dir / wie der HERR geredt hat.
+6:20 WEnn nu dich dein Son heute oder morgen fragen wird / vnd sagen / Was sind das fur Zeugnis / Gebot vnd Rechte / die euch der HERR vnser Gott geboten hat?
+6:21 So soltu deinem son sagen / Wir waren knechte des Pharao in Egypten / vnd der HERR füret vns aus Egypten mit mechtiger Hand /
+6:22 Vnd der HERR thet grosse vnd böse Zeichen vnd Wunder vber Egypten vnd Pharao / vnd alle seinem Hause fur vnsern augen.
+6:23 Vnd füret vns von dannen / Auff das er vns einfüret vnd gebe vns das Land / das er vnsern Vetern geschworen hatte.
+6:24 Vnd hat vns geboten der HERR zu thun nach allen diesen Rechten / das wir den HERRN vnsern Gott fürchten / Auff das vns wolgehe alle vnser lebtage / wie es gehet heuts tages.
+6:25 Vnd es wird vnser gerechtigkeit sein fur dem HERRN vnserm Gott / So wir halten vnd thun alle diese Gebot / wie er vns geboten hat.

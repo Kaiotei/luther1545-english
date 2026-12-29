@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 6
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 WO ist denn dein Freund hin gegangen / O du schönest vnter den Weibern? Wo hat sich dein Freund hin gewand? So wöllen wir mit dir jn suchen.
+6:2 Mein Freund ist hin ab gegangen in seinen Garten / zu den Wurtzgertlin / das er sich weide vnter den Garten vnd Rosen breche.
+6:3 Mein Freund ist mein / vnd ich bin sein / der vnter den Rosen sich weidet.
+6:4 DV bist schön / meine Freundin / wie Thirza / lieblich wie Jerusalem / schrecklich wie Heerspitzen
+6:5 (Wende deine Augen von mir / Denn sie machen mich brünstig) Deine Har sind wie ein herd Ziegen / die auff dem berge Gilead geschoren sind.
+6:6 Deine Zeene sind wie ein herd Schaf / die aus der schwemme komen / die allzu mal Zwilling tragen / vnd ist keine vnfruchtbar vnter jnen.
+6:7 Deine Wangen sind wie ein Ritz am Granatapffel / zwisschen deinen zöpffen.
+6:8 SEchzig ist der Königinnen / vnd achzig der Kebsweiber / vnd der Jungfrawen ist kein zal.
+6:9 Aber eine ist meine Taube / mein Frome / eine ist jrer Mutter die liebste / vnd die ausserwelete jrer Mutter. Da sie die Töchter sahen / preiseten sie dieselbige selig / die Königinnen vnd Kebsweiber lobeten sie.
+6:10 Wer ist die erfür bricht / wie die Morgenröte / schön wie der Mond / ausserwelet wie die Sonne / schrecklich wie die Heerspitzen.
+6:11 JCH bin hin ab in den Nussgarten gegangen / zu schawen die Streuchlin am Bach / zu schawen ob der Weinstock blühet / ob die Granatepffel grüneten.
+6:12 Meine Seele wusts nicht / das er mich zum wagen AmiNadib gesetzt hette.

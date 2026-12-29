@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 29
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 These are the words in the letter which the prophet Jeremia sent from Jerusalem to the remaining elders who had been carried away, and to the priests and prophets, and to the whole people whom NebucadNezar had carried away from Jerusalem to Babel
+29:2 (after King Jechania and the queen, with the chamberlains and princes in Juda and Jerusalem, together with the carpenters and smiths at Jerusalem, were gone),
+29:3 by Eleasa the son of Saphan, and Gemaria the son of Hilkia, whom Zedekia the king of Juda sent to Babel to NebucadNezar the king of Babel, and said,
+29:4 thus says the LORD Zebaoth, the God of Jsrael, to all the captives whom I have let be carried away from Jerusalem to Babel:
+NOTE: Jeremia's letter to the captives at Babel.
+29:5 Build houses that you may dwell in; plant gardens, that you may eat the fruits from them.
+29:6 Take wives, and beget sons and daughters; take wives for your sons, and give husbands to your daughters, that they may beget sons and daughters; multiply there, that you be not few.
+29:7 Seek the best of the city to which I have let you be carried away, and pray to the LORD for it; for when it goes well with it, it goes well with you too.
+29:8 For thus says the LORD Zebaoth, the God of Jsrael, Do not let the prophets who are among you and the soothsayers deceive you, and do not obey your dreams which you dream;
+29:9 for they prophesy falsely to you in my name. I have not sent them, says the LORD.
+29:10 For thus says the LORD, When seventy years are over at Babel, then I will visit you, and will raise up my gracious word over you, that I bring you back to this place.
+NOTE: 70 years.
+NOTE: This is the chief saying that sustained the people at that time, and is praised in Daniel 9.
+29:11 For I know well what thoughts I have concerning you, says the LORD, namely, thoughts of peace and not of harm, that I give you the end for which you wait.
+29:12 And you will call on me, and go and pray to me, and I will hear you.
+29:13 You will seek me and find me; for if you seek me with your whole heart,
+29:14 then I will let myself be found by you, says the LORD; and I will turn your captivity, and gather you from all peoples and from all places to which I have driven you, says the LORD; and will bring you back again to this place, from which I let you be carried away.
+29:15 For you think the LORD has raised up prophets for you at Babel.
+NOTE: That is, you shall not believe your prophets at Babel; I have not raised them up, as you think.
+XREF: Jere. 25.
+29:16 For thus says the LORD concerning the king who sits on Dauid's throne, and concerning all the people who dwell in this city, namely, concerning your brothers who have not gone out with you into captivity;
+29:17 yes, thus says the LORD Zebaoth, Behold, I will send sword, hunger and pestilence among them, and will deal with them as with the bad figs, which one loathes to eat.
+29:18 And I will be behind them with sword, hunger and pestilence, and will let them remain in no kingdom on earth, so that they shall become a curse, a wonder, a scorn and a mockery among all the peoples to which I will drive them,
+29:19 because they do not obey my words, says the LORD, I who have constantly sent my servants the prophets to you; but you would not hear, says the LORD.
+NOTE: Early.
+29:20 But all of you who have been carried away captive, whom I have let go from Jerusalem to Babel, hear the word of the LORD.
+29:21 Thus says the LORD Zebaoth, the God of Jsrael, against Ahab the son of Kolaia, and against Zedekia the son of Maseja, who prophesy falsely to you in my name: Behold, I will give them into the hands of NebucadNezar the king of Babel; he shall have them struck down before your eyes,
+NOTE: Ahab. Zedekia.
+29:22 so that a curse will be made from them among all the captives of Juda who are at Babel, and they will say, The LORD do to you as to Zedekia and Ahab, whom the king of Babel had roasted in the fire.
+29:23 Because they committed folly in Jsrael, and committed adultery with other men's wives, and preached falsely in my name, which I had not commanded them. This I know and testify, says the LORD.
+29:24 And against Semaja of Nehalam you shall say,
+29:25 thus says the LORD Zebaoth, the God of Jsrael, Because you have sent letters under your name to all the people who are at Jerusalem, and to the priest Zephanja the son of Maseja, and to all the priests, and said,
+29:26 The LORD has set you as priest in place of the priest Jehojada, that you should be overseers in the house of the LORD over all madmen and prophesiers, that you put them in prison and stocks.
+29:27 Now why then do you not punish Jeremiam of Anathoth, who prophesies to you?
+29:28 Because he has sent to us at Babel and had us told, It will last long yet; build houses that you may dwell in, and plant gardens, that you may eat their fruits.
+29:29 For Zephanja the priest had read that same letter, and let the prophet Jeremia hear it.
+XREF: 4. Reg. 25.
+29:30 Therefore the word of the LORD came to Jeremia, and said,
+29:31 Send to all the captives, and have them told, Thus says the LORD against Semaja of Nehalam: Because Semaja prophesies to you, and yet I have not sent him, and makes you trust in lies,
+29:32 therefore the LORD says thus, Behold, I will visit Semaja of Nehalam together with his seed, so that none of his shall remain among this people, and he shall not see the good that I will do to my people, says the LORD. For he has turned them away from the LORD with his speech.

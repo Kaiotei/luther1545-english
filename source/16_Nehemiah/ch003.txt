@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 3
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 VND Eliasib der Hohepriester macht sich auff mit seinen brüdern den Priestern / vnd baweten das Schaffthor / Sie heiligeten es vnd setzten seine thür ein / sie heiligeten es aber bis an den thurm Mea / nemlich / bis an den thurm Hananeel.
+3:2 Neben jm baweten die menner von Jeriho / Auch bawet neben jm Sachur / der son Jmri.
+3:3 Aber das Fischthor baweten die kinder Senaa / sie decketen es vnd setzeten seine thür ein / schlösser vnd rigel.
+3:4 Neben sie bawete Meremoth / der son Vria / des sons Hakoz. Neben sie bawete Mesullam der son Berechja / des sons Mesesabeel. Neben sie bawete Zadok der son Baena.
+3:5 Neben sie baweten die von Thekoa / Aber jre Gewaltigen brachten jren hals nicht zum dienst jrer Herrn.
+NOTE: Die armen müssen das Creutz tragen. Die Reichen geben nichts. Taus Ess hat nicht / Sees Zing gibt nicht / Quater Drey die helffen frey.
+3:6 DAS Altethor bawete Joiada der son Passeah / vnd Mesullam der son Besodja / Sie decketen es vnd setzeten ein seine thür / vnd schlösser vnd rigel.
+3:7 Neben sie baweten Melathja von Gibeon / vnd Jadon von Merono / menner von Gibeon vnd von Mizpa / am stuel des Landpflegers disseid des wassers.
+3:8 Neben jm bawete Vsiel / der son Harhaja der Goldschmid. Neben jm bawete Hananja der son der Apoteker / vnd sie baweten aus zu Jerusalem bis an die breite mauren.
+3:9 Neben jm bawete Rephaja / der son Hur / der Oberst des halben vierteils zu Jerusalem.
+3:10 Neben jm bawete Jedaia / der son Harumaph / gegen seinem hause vber. Neben jm bawete Hattus / der son Hasabenja.
+3:11 Aber Malchia der son Harim / vnd Hasub der son PahathMoab / baweten zwey stücke / vnd den Thurn bey den ofen.
+3:12 Neben jm bawete Sallum / der son Halohes / der Oberst des halben vierteils zu Jerusalem / er vnd seine Töchter.
+3:13 DAs Thalthor bawet Hanun / vnd die bürger von Sanoah / Sie bawetens vnd setzten ein seine thür / schlösser vnd rigel / vnd tausent ellen an der mauren / bis an das Mistthor.
+3:14 Das Mistthor aber bawet Malchia der son Rechab der Oberst des vierteils der Weingertner / Er bawet es / vnd setzet ein seine thür / schlösser vnd rigel.
+3:15 Aber das Brunthor bawete Sallum der son ChalHose / der Oberst des vierteils zu Mizpa / Er bawets vnd deckets / vnd setzet ein seine thür / schlösser vnd rigel. Dazu die mauren am teich Seloah bey dem garten des Königs / bis an die stuffen / die von der stad Dauid erab gehen.
+3:16 Nach jm bawet Nehemja / der son Asbuk / der Oberst des halben vierteils zu Bethzur / bis gegen die greber Dauid vber / vnd bis an den teich Asuja / vnd bis an das haus der Helden.
+3:17 NAch jm baweten die Leuiten / Rehum der son Bani. Neben jm bawete Hasabja der Oberst des halben vierteils zu Regila in seinem vierteil.
+3:18 Nach jm baweten jre brüder Bauai der son Henadad / der Oberst des halben vierteils zu Regila.
+3:19 Neben jm bawete Eser / der son Jesua / der Oberst zu Mizpa / zwey stück den winckel hin an / gegen dem Harnischhaus.
+3:20 Nach jm auff dem berge bawete Baruch / der son Sabai / zwey stücke im winckel / bis an die Hausthür Eliasib des Hohenpriesters.
+3:21 Nach jm bawete Meremoth der son Vria / des sons Hakoz / zwey stück / von der hausthür Eliasib / bis ans ende des hauses Eliasib.
+3:22 NAch jm baweten die Priester / die menner aus den gegenten.
+3:23 Nach dem bawete BenJamin vnd Hasub gegen jrem hause vber. Nach dem bawete Asarja der son Maeseja / des sons Ananja neben seinem hause.
+3:24 Nach jm bawete Benui der son Henadad / zwey stücke vom hause Asarja bis an den winckel / vnd bis an die ecken.
+3:25 Palal der son Vsai / gegen dem winckel vnd dem Hohenthurn der vom Königshause er aus sihet / bey dem Kerckerhofe. Nach jm Pedaia / der son Pareos.
+3:26 Die Nethinim aber woneten an Ophel / bis an das Wasserthor / gegen morgen / da der thurm er aus sihet.
+3:27 Nach dem baweten die von Thekoa zwey stück gegen dem Grossenthurn / der er aus sihet / vnd bis an die mauren Ophel.
+3:28 ABer von dem Rosthor an baweten die Priester / ein jglicher gegen seinem hause.
+3:29 Nach dem bawete Zadok der son Jmmer / gegen seinem hause. Nach jm bawete Semaja / der son Sachanja der Thorhüter gegen morgen.
+3:30 Nach jm bawete Hananja / der son Selemja / vnd Hanun der son Zalaph der sechste / zwey srück. Nach jm bawete Mesullam der son Berechja gegen seinen kasten.
+3:31 Nach jm bawete Malchia / der son des Goldschmids / bis an das haus der Nethinim vnd der Kremer / gegen dem Ratsthor / vnd bis an den Saal an der ecken.
+3:32 Vnd zwisschen dem Saal an der ecke zum Schafthor / baweten die Goldschmide vnd die Kremer.
+3:33 DA aber Saneballat höret / das wir die mauren baweten / ward er zornig vnd seer entrüstet / vnd spottet der Jüden /
+3:34 vnd sprach fur seinen brüdern vnd den Mechtigen zu Samaria. Was machen die ammechtigen Jüden? Wird man sie so lassen? Werden sie opffern? Werden sie es einen tag volenden? Werden sie die steine lebendig machen / die staubhauffen vnd verband sind?
+3:35 Aber Tobia der Ammoniter neben jm sprach / Las sie nur bawen wenn Füchse hin auff zögen / die zurissen wol jre steinerne mauren.
+3:36 HOre vnser Gott / wie veracht sind wir / Kere jre schmach auff jren Kopf / das du sie gebest in verachtung im Lande jres gefengnis.
+NOTE: Nehemia Gebet.
+3:37 Decke jre missethat nicht zu / vnd jre sünde vertilge nicht fur dir / Denn sie haben die Bawleute gereitzet.
+3:38 Aber wir baweten die mauren / vnd fügeten sie gantz an einander / bis an die halbe höhe / Vnd das Volck gewan ein hertz zu erbeiten.

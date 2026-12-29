@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 6
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 DES jars da der könig Vsia starb / sahe ich den HERRN sitzen auff eim hohen vnd erhaben Stuel / vnd sein Saum füllet den Tempel.
+6:2 Seraphim stunden vber jm / ein jglicher hatte sechs flügel / Mit zween deckten sie jr Andlitz / mit zween deckten sie jre Füsse / vnd mit zween flogen sie.
+6:3 Vnd einer rieff zum andern / vnd sprach Heilig / heilig / heilig ist der HERR Zebaoth / Alle land sind seiner Ehren vol /
+6:4 Das die vberschwellen bebeten / von der stim jres ruffens / vnd das Haus ward vol rauchs.
+XREF: Apo. 4.
+6:5 DA sprach ich / Weh mir / ich vergehe / Denn ich bin vnreiner Lippen / vnd wone vnter einem Volck von vnreinen lippen / Denn ich habe den König den HERRN Zebaoth gesehen mit meinen augen.
+6:6 Da flog der Seraphim einer zu mir / vnd hatte eine glüende Kole in der hand / die er mit der zangen vom Altar nam /
+6:7 vnd rüret meinen Mund / vnd sprach / Sihe / hie mit sind deine Lippen gerüret / das deine missethat von dir genomen werde / vnd deine sunde versünet sey.
+6:8 VND ich höret die stimme des HErrn / das er sprach / Wen sol ich senden? Wer wil vnser Bote sein? Jch aber sprach / Hie bin ich / sende mich.
+6:9 Vnd er sprach / Gehe hin / vnd sprich zu diesem Volck / Hörets / vnd verstehets nicht / Sehets / vnd merckts nicht.
+6:10 Verstocke das hertz dieses Volcks / vnd las jre Ohren dicke sein / vnd blende jre augen / Das sie nicht sehen mit jren Augen / noch hören mit jren Ohren / noch verstehen mit jrem Hertzen / vnd sich bekeren vnd genesen.
+6:11 Jch aber sprach / HErr / wie lange? Er sprach / Bis das die Stedte wüste werden on Einwoner / vnd Heuser on Leute / vnd das feld gantz wüste lige.
+6:12 Denn der HERR wird die Leute ferne wegthun / das das Land seer verlassen wird.
+6:13 Doch sol noch das zehend Teil drinnen bleiben / Denn es wird weggefüret vnd verheeret werden / wie ein Eiche vnd Linde / welche den Stam haben / ob wol jre Bletter abgestossen werden / Ein heiliger Same wird solcher stam sein.
+XREF: Math. 13; Mar. 4; Luc. 8; Joh. 12; Act. 28; Rom. 11.

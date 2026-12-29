@@ -1,0 +1,61 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 12
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 And he began to speak to them through parables. A human planted a vineyard, and put a fence around it, and dug a winepress, and built a tower, and let it out to the vine-gardeners, and went over land.
+12:2 And he sent a servant, when the time came, to the vine-gardeners, that he take from the vine-gardeners of the fruit of the vineyard.
+12:3 But they took him, and beat him, and let him go empty from them.
+12:4 Again he sent another servant to them. That one they threw at the head with stones, and let him go from them shamed.
+12:5 Again he sent another. That one they killed. And many others, some they beat, some they killed.
+XREF: Matt. 21; Luc. 20; Jsai. 5; Jere. 2.
+12:6 Then he still had one only son, who was dear to him. Him he sent last also to them, and said, They will be shy before my son.
+12:7 But those vine-gardeners said among themselves, This is the heir. Come, let us kill him, then the inheritance will be ours.
+12:8 And they took him, and killed him, and threw him out before the vineyard.
+12:9 What then will the lord of the vineyard do? He will come, and do away with the vine-gardeners, and give the vineyard to others.
+12:10 Have you not also read this Scripture? The stone that the builders have rejected has become a corner-stone.
+12:11 From the LORD this has happened, and it is wonderful before our eyes.
+12:12 And they strove after how they might seize him, and yet feared the people. For they perceived that he had spoken these parables against them. And they left him, and went away.
+XREF: Psal. 118; Jesa. 28; Act. 4; Rom. 9; 1. Pet. 2.
+12:13 And they sent to him some of the Pharisees and of Herodes's servants, that they might catch him in words.
+12:14 And they came and said to him, Master, we know that you are truthful, and ask after no one, for you do not regard the appearance of humans, but you teach the way of God rightly. Is it right that one give tax to the emperor, or not? Shall we give it, or not give it?
+12:15 But he marked their hypocrisy, and said to them, Why do you try me? Bring me a groschen, that I may see it.
+12:16 And they brought it to him. Then he said, Whose is this image and the superscription? They said to him, The emperor's.
+12:17 Then Jhesus answered and said to them, So give to the emperor what is the emperor's, and to God what is God's. And they wondered at him.
+XREF: Mat. 22; Luc. 20; Rom. 13.
+12:18 Then the Sadducees stepped to him, who hold that there is no resurrection. They asked him, and said,
+12:19 Master, Moses has written for us, If someone's brother dies, and leaves a wife, and leaves no children, then his brother shall take that one's wife, and raise up seed for his brother.
+12:20 Now there have been seven brothers. The first took a wife, died, and left no seed.
+12:21 And the second took her, and died, and also left no seed. The third the same,
+12:22 and all seven took her, and left no seed. At last, after all of them, the wife also died.
+12:23 Now in the resurrection, when they rise, whose wife will she be among them? For seven have had her as a wife.
+XREF: Mat. 22; Luc. 20; Deut. 25.
+12:24 Then Jhesus answered and said to them, Is it not so? You err, because you know nothing of the Scripture, nor of the power of God.
+12:25 When they rise from the dead, they will not marry, nor be given in marriage, but they are like the angels in heaven.
+12:26 But of the dead, that they will rise, have you not read in the book of Moses, at the bush, how God said to him, and spoke, I am the God of Abraham, and the God of Jsaac, and the God of Jacob?
+12:27 But God is not the God of the dead, but the God of the living. Therefore you err greatly.
+XREF: Exod. 3.
+12:28 And one of the Scripture-learned stepped to him, who had listened to them as they questioned one another, and saw that he had answered them finely, and asked him, Which is the foremost commandment before all?
+12:29 But Jhesus answered him, The foremost commandment before all commandments is this: Hear, Israel, the LORD our God is one only God.
+12:30 And you shall love God your LORD, from the whole heart, from the whole soul, from the whole mind, and from all your powers. That is the foremost commandment.
+12:31 And the second is like it: You shall love your neighbor as yourself. There is no other greater commandment than these.
+XREF: Matt. 22; Luc. 10; Deut. 6; Luc. 10; Luc. 19; Rom. 13; Gal. 5.
+12:32 And the Scripture-learned one said to him, Master, you have truly spoken right. For there is one God, and there is no other besides him.
+12:33 And to love that same one from the whole heart, from the whole mind, from the whole soul, and from all powers, and to love one's neighbor as oneself, that is more than burn-offerings and all offerings.
+12:34 But when Jhesus saw that he answered with understanding, he said to him, You are not far from the kingdom of God. And no one dared to ask him further.
+XREF: Mat. 22.
+12:35 And Jhesus answered and spoke, while he taught in the temple, How do the Scripture-learned say that Christus is Dauid's son?
+12:36 But he, Dauid, speaks through the Holy Spirit, The LORD has said to my lord, Sit at my right, until I lay your enemies as a stool for your feet.
+12:37 Then Dauid indeed calls him his lord. From where then is he his son? And much people heard him gladly.
+XREF: Luc. 20; Psal. 110; Matt. 23.
+12:38 And he taught them, and said to them, See to yourselves, from the Scripture-learned who go in long clothes, and like to be greeted at the market,
+12:39 and like to sit at the top in the schools, and over the table at the evening meal.
+12:40 They devour the widows' houses, and put forward long prayer. Those same ones will receive the more damnation.
+XREF: Luc. 11; Luc. 20; Luc. 21.
+12:41 And Jhesus sat himself opposite God's chest, and looked how the people put money into God's chest. And many rich put in much.
+12:42 And a poor widow came, and put in two little mites, which make a heller.
+12:43 And he called his disciples to himself, and said to them, Truly I say to you, this poor widow has put more into God's chest than all who have put in.
+12:44 For they have all put in of their surplus. But this one, of her poverty, has put in everything that she has, her whole nourishment.

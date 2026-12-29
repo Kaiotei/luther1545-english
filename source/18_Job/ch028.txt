@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 28
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 ES hat das Silber seine genge / vnd das Gold seinen ort da mans schmeltzt.
+28:2 Eisen bringet man aus der erden / Vnd aus den steinen schmeltzt man ertz.
+28:3 Es wird je des finstern etwa ein ende / vnd jemand findet ja zu letzt den Schifer tieff verborgen.
+NOTE: Das ist / man grebet zu letzt so tieff / Das man findet das verborgen ligt im finsternis der erden.
+28:4 Es bricht ein solcher Bach erfür / das die drumb wonen / den weg daselbs verlieren / Vnd fellt wider / vnd scheusst da hin von den Leuten.
+28:5 Man bringet auch fewr vnten aus der Erden / da doch oben speise auffwechst.
+28:6 Man findet Saphir an etlichen örtern / vnd Erdenklösse da gold ist.
+28:7 Den steig kein Vogel erkand hat / vnd kein Geiers auge gesehen.
+28:8 Es haben die stoltzen Kinder nicht drauff getretten / vnd ist kein Lewe drauff gegangen.
+NOTE: Das sind junge Lewen.
+28:9 Auch legt man die hand an die fels / vnd grebt die Berge vmb.
+28:10 Man reisset Beche aus den felsen / vnd alles was köstlich ist / sihet das auge.
+28:11 Man wehret dem Strome des wassers / vnd bringet das verborgen drinnen ist / ans liecht.
+28:12 WO wil man aber Weisheit finden? Vnd wo ist die stete des verstands?
+NOTE: Gottes weisheit.
+28:13 Niemand weis wo sie ligt / vnd wird nicht funden im Lande der lebendigen.
+28:14 Der abgrund spricht / Sie ist in mir nicht / vnd das Meer spricht / sie ist nicht bey mir.
+28:15 Man kan nicht Gold vmb sie geben / noch Silber darwegen / sie zu bezalen.
+28:16 Es gilt jr nicht gleich Ophirisch gold / oder köstlicher Onich vnd Saphir.
+28:17 Gold vnd Demant mag jr nicht gleichen / noch vmb sie gülden Kleinot wechseln.
+28:18 Ramoth vnd Gabis acht man nicht / die Weisheit ist höher zu wegen denn Berlen.
+28:19 Topasius aus Morenland wird jr nicht gleich geschetzt / Vnd das reineste Gold gild jr nicht gleich.
+28:20 WO her kompt denn die Weisheit? vnd wo ist die stete des Verstands?
+28:21 Sie ist verholen fur den augen aller Lebendigen / auch verborgen den vogeln vnter dem Himel.
+28:22 Das verdamnis vnd der tod sprechen / Wir haben mit vnsern ohren jr gerücht gehöret.
+28:23 Gott weis den weg dazu / vnd kennet jre stete.
+28:24 Denn er sihet die ende der Erden / vnd schawet alles was vnter dem Himel ist.
+28:25 Da er dem Winde sein gewicht machete / vnd setzete dem Wasser seine gewisse masse.
+28:26 Da er dem Regen ein ziel machete / vnd dem Blitzen vnd Donner den weg.
+28:27 Da sahe er sie / vnd erzelet sie / bereitet sie vnd er fand sie.
+28:28 Vnd sprach zum Menschen / Sihe / die furcht des HERRN / das ist die Weisheit / vnd meiden das böse / das ist Verstand.

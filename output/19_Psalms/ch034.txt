@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 34
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+34:1 A Psalm of Dauid, when he disguised his bearing before Abimelech, who drove him away from himself, and he went away.
+XREF: 1. Samu. 21.
+34:2 I will praise the LORD at all times; his praise shall be in my mouth continually.
+34:3 My soul shall boast of the LORD, that the miserable may hear and rejoice.
+34:4 Praise the LORD with me, and let us exalt his name together.
+34:5 When I sought the LORD, he answered me and rescued me out of all my fear.
+34:6 Those who look to him and run to him, their faces do not come to shame.
+NOTE: Those who press toward him and fall upon him, as the pestering woman did the judge, Luc. 18; or as waters come flowing in heaps and storms. For he likes it that one seeks, knocks, and clatters with praying without ceasing.
+34:7 When this miserable one called, the LORD heard and helped him out of all his distresses.
+34:8 The angel of the LORD encamps around those who fear him, and helps them out.
+XREF: Gen. 32.; 4. Reg. 6.
+34:9 Taste and see how friendly the LORD is; well for him who trusts in him.
+XREF: 1. Pet. 2.
+34:10 Fear the LORD, you his saints; for those who fear him have no lack.
+XREF: Psal. 37.
+34:11 The rich must want and hunger; but those who seek the LORD have no lack of any good.
+XREF: Psal. 33.
+34:12 Come here, children, listen to me; I will teach you the fear of the LORD.
+34:13 Who is it who desires good life, and would gladly have good days?
+XREF: 1. Pet. 3.
+34:14 Guard your tongue from evil, and your lips, that they not speak falsely.
+NOTE: That is, flee false teaching, and do good, and suffer.
+34:15 Leave off evil and do good; seek peace and chase after it.
+34:16 The eyes of the LORD look on the righteous, and his ears on their crying.
+34:17 But the face of the LORD stands over those who do evil, to root out their remembrance from the earth.
+NOTE: So that one no longer thinks anything of them.
+34:18 When the (righteous) cry, the LORD hears and rescues them out of all their distress.
+34:19 The LORD is near to those who are of broken heart, and helps those who have a crushed spirit.
+34:20 The righteous must suffer much, but the LORD helps him out of it all.
+34:21 He guards all his bones for him, so that not one of them is broken.
+XREF: Matth. 10.
+34:22 Misfortune will kill the godless, and those who hate the righteous will have guilt.
+NOTE: That is, they will perish as guilty ones.
+34:23 The LORD redeems the soul of his servants, and all who trust in him will have no guilt.

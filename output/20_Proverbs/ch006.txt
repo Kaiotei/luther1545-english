@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 6
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 My child, if you become surety for your neighbor, and have struck your hand with a stranger,
+6:2 then you are bound by the speech of your mouth, and caught by the words of your mouth.
+6:3 So do this, my child, and rescue yourself; for you have come into your neighbor's hands. Hurry, press and urge your neighbor.
+6:4 Do not let your eyes sleep, nor your eyelids slumber.
+6:5 Rescue yourself like a roe from the hand, and like a bird from the hand of the fowler.
+XREF: Jnfr. 11.
+6:6 Go to the ant, you sluggard; look at her ways, and learn.
+6:7 Although she has no prince, nor captain, nor lord,
+6:8 yet she prepares her bread in the summer, and gathers her food in the harvest.
+6:9 How long will you lie there, sluggard? When will you get up from your sleep?
+6:10 Yes, sleep a little more, slumber a little, fold the hands together a little, that you may sleep;
+6:11 so poverty will overtake you like a traveler on foot, and want like an armed man.
+XREF: Jnfr. 24.
+6:12 A loose person, a harmful man, goes about with a perverse mouth,
+NOTE: He carries on no steady speech, and looks at no one rightly.
+6:13 winks with the eyes, signals with the feet, points with the fingers,
+6:14 always devises evil and perverse things in his heart, and stirs up quarrels.
+6:15 Therefore his misfortune will come on him suddenly, and he will quickly be broken, so that there will be no help.
+6:16 These six things the LORD hates, and the seventh he abhors:
+6:17 high eyes, false tongues, hands that shed innocent blood,
+6:18 a heart that goes about with evil tricks, feet that are quick to do harm,
+6:19 a false witness who boldly speaks lies, and one who stirs up quarrels between brothers.
+6:20 My child, keep the commandments of your father, and do not let go of the law of your mother.
+6:21 Bind them together on your heart always, and hang them on your neck,
+6:22 so that when you walk, they guide you; when you lie down, they keep you; when you wake up, they are your conversation.
+6:23 For the commandment is a lamp, and the law a light, and the rebuke of discipline is a way of life,
+6:24 so that you are kept from the evil woman, from the smooth tongue of the strange woman.
+6:25 Do not let her beauty arouse lust in your heart, and do not get caught by her eyelids.
+6:26 For a harlot brings a man down to bread, but a married wife catches the noble life.
+NOTE: Whoever feeds himself with harlots, and drives with carts, for him misfortune is in store.
+NOTE: For adultery is a capital crime.
+6:27 Can anyone keep a fire in his bosom, so that his clothes do not burn?
+6:28 How should anyone walk on coals, so that his feet are not burned?
+6:29 So it goes with whoever goes in to his neighbor's wife; no one who touches her remains unpunished.
+6:30 It is not so great a shame to a thief if he steals to satisfy his soul because he is hungry;
+6:31 and if he is caught, he gives it back sevenfold, and lays down all the goods in his house.
+6:32 But whoever commits adultery with a woman is a fool; he brings his life to ruin.
+6:33 Besides, plague and shame strike him, and his shame will not be blotted out.
+6:34 For the fury of the husband is jealous, and does not spare in the time of vengeance,
+6:35 and does not regard any person who would make atonement, and does not accept it, even if you would give many gifts.

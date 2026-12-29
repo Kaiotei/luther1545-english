@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 104
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+104:1 LObe den HERRN meine Seele / HERR mein Gott / du bist seer herrlich / Du bist schön vnd prechtig geschmückt.
+104:2 LJecht ist dein Kleid / das du an hast / Du breitest aus den Himel / wie einen Teppich.
+NOTE: Himel.
+104:3 Du welbest es oben mit Wasser / Du ferest auff den Wolcken / wie auff eim Wagen / Vnd gehest auff den fittichen des Windes.
+104:4 Der du machest deine Engel zu winden / Vnd deine Diener zu Fewrflammen.
+XREF: Ebre. 1.
+104:5 DER du das Erdreich gründest auff seinen Boden / Das es bleibt jmer vnd ewiglich.
+NOTE: Erdreich.
+104:6 Mit der Tieffe deckestu es / wie mit einem Kleid / Vnd Wasser stehen vber den Bergen.
+104:7 Aber von deinem Schelten fliehen sie / Von deinem Donner fahren sie dahin.
+104:8 DJe Berge gehen hoch erfür / vnd die Breiten setzen sich herunter / Zum Ort den du jnen gegründet hast.
+104:9 Du hast eine Grentze gesetzt / darüber komen sie nicht / Vnd müssen nicht widerumb das Erdreich bedecken.
+104:10 DV lessest Brünnen quellen in den gründen / Das die Wasser zwisschen den Bergen hin fliessen.
+104:11 Das alle Thier auff dem felde trincken / Vnd das Wild seinen durst lessche.
+104:12 An den selben sitzen die Vögel des Himels / Vnd singen vnter den Zweigen.
+104:13 DV feuchtest die Berge von oben her / Du machest das Land vol früchte die du schaffest.
+104:14 DV lessest gras wachsen fur das Vieh / vnd saat zu nutz den Menschen / Das du Brot aus der erden bringest.
+104:15 VND das der Wein erfrewe des Menschen hertz / vnd seine gestalt schön werde von Ole / Vnd das Brot des Menschen hertz stercke.
+104:16 DAs die Bewme des HERRN vol saffts stehen / Die cedern Libanon die er gepflantzt hat.
+NOTE: Bewme des HERRN / heisst er die im wald stehen / die nicht durch Menschen gepflantzet sind.
+104:17 Da selbs nisten die Vogel / Vnd die Reiger wonen auff den Tannen.
+104:18 Die hohen Berge sind der Gemsen zuflucht / Vnd die Steinklufft der Kaninichen.
+104:19 DV machest den Monden / das Jar darnach zu teilen / Die Sonne weis jren Nidergang.
+104:20 DV machst finsternis / das Nacht wird / Da regen sich alle wilde Thier.
+104:21 Die jungen Lewen / die da brüllen nach dem Raub / Vnd jre Speise suchen von Gott.
+104:22 WEnn aber die Sonne auffgehet / heben sie sich dauon / Vnd legen sich in jre Löcher.
+104:23 So gehet denn der Mensch aus an seine erbeit / Vnd an sein Ackerwerck / bis an den abend.
+104:24 HERR wie sind deine Werck so gros vnd viel? Du hast sie alle weislich geordnet / Vnd die Erde ist vol deiner Güter.
+104:25 DAS Meer das so gros vnd weit ist / da wimmelts on zal / Beide gros vnd kleine Thier.
+104:26 Daselbs gehen die Schiffe / Da sind Walfische / die du gemacht hast / das sie drinnen schertzen.
+104:27 Es wartet alles auff dich / Das du jnen Speise gebest zu seiner zeit.
+XREF: Psal. 145.; Matth. 6.
+104:28 Wenn du jnen gibst / so samlen sie / Wenn du deine Hand auffthuest so werden sie mit Gut gesettiget.
+NOTE: Das ist / frölich.
+104:29 Verbirgestu dein Angesicht / So erschrecken sie / Du nimpst weg jren odem / So vergehen sie / vnd werden wider zu Staub.
+104:30 Du lessest aus deinen Odem / so werden sie geschaffen / Vnd vernewest die gestalt der Erden.
+104:31 DJE Ehre des HERRN ist ewig / Der HERR hat wolgefallen an seinen Wercken.
+104:32 Er schawet die Erden an / so bebet sie / Er rüret die Berge an / so rauchen sie.
+104:33 JCh wil dem HERRN singen mein leben lang / Vnd meinen Gott loben / so lange ich bin.
+104:34 Meine Rede müsse jm wolgefallen / Jch frewe mich des HERRN.
+104:35 Der Sünder müsse ein ende werden auff Erden / Vnd die Gottlosen nicht mehr sein. Lobe den HERRN meine Seele / Halelu ia.

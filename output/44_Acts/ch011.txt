@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 11
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 But it came before the apostles and brothers who were in the Jewish land, that the Gentiles also had received God's word.
+11:2 And when Petrus came up to Jerusalem, those who were of the circumcision quarreled with him,
+11:3 and said, You have gone in to the men who have a foreskin, and have eaten with them.
+11:4 But Petrus began, and told it to them one after another, and said,
+11:5 I was in the city Joppa in prayer, and was caught up, and saw a vision, namely, a vessel coming down, like a great linen cloth with four corners, let down from heaven, and it came as far as me.
+11:6 I looked into it, and became aware, and saw four-footed animals of the earth, and wild animals, and creeping things, and birds of heaven.
+11:7 But I heard a voice that said to me, Stand up, Petrus, slaughter, and eat.
+11:8 But I said, O no, Lord, for never has anything common or unclean gone into my mouth.
+11:9 But the voice answered me the second time from heaven, What God has cleansed, that do not make common.
+11:10 But that happened three times, and everything was drawn up again to heaven.
+11:11 And see, at once three men stood before the house in which I was, sent from Cesarea to me.
+11:12 But the Spirit said to me that I should go with them, and not doubt. But these six brothers came with me, and we went into the man's house.
+11:13 And he announced to us how he had seen an angel standing in his house, who had said to him, Send men to Joppa, and have Simon fetched, with the surname Petrus.
+11:14 He will tell you words through which you will be saved, and your whole house.
+11:15 But while I began to speak, the Holy Spirit fell on them, just as on us at the first beginning.
+NOTE: Without distinction of merits, and without the Law.
+11:16 Then I thought of the word of the Lord, when he said, Johannes has baptized with water, but you shall be baptized with the Holy Spirit.
+11:17 If God now has given them equal gifts, as also to us who believe in the Lord Jhesum Christ, who was I, that I could refuse God?
+11:18 When they heard that, they kept silent, and praised God, and said, So God has also given the Gentiles repentance to life.
+11:19 But those who were scattered in the trouble that arose over Stephanus went about as far as Phenicia and Cyprus and Antioch, and spoke the word to no one except to the Jews alone.
+11:20 But there were some among them, men of Cyprus and Cyrene, who came to Antioch, and also spoke to the Greeks, and preached the Gospel of the Lord Jhesu.
+11:21 And the hand of the Lord was with them, and a great number became believing, and converted themselves to the Lord.
+NOTE: Without the Law they come to Christ.
+11:22 But this speech about them came before the ears of the congregation at Jerusalem. And they sent Barnabas, that he go as far as Antioch.
+NOTE: Barnabas.
+11:23 Who, when he had come there and saw the grace of God, became glad, and urged them all that they remain with a firm heart in the Lord.
+11:24 For he was a pious man, full of the Holy Spirit and of faith. And a great people was added to the Lord.
+11:25 But Barnabas went out to Tarsus, to seek Saulus again,
+11:26 and when he found him, he led him to Antioch. And they stayed with the congregation a whole year, and taught much people. Therefore the disciples were first named Christians at Antioch.
+NOTE: Christians.
+11:27 In those same days prophets came from Jerusalem to Antioch.
+11:28 And one among them, named Agabus, stood up, and indicated through the Spirit a great dearth that was to come over the whole circle of the earth, which happened under the emperor Claudius.
+NOTE: Agabus. Famine in the time of the emperor Claudius.
+11:29 But among the disciples each one decided, according as he was able, to send a handing-out to the brothers who dwelt in Judea,
+11:30 as they also did, and sent it to the elders through the hand of Barnabas and Saulus.

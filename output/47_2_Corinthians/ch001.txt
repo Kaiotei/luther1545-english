@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 1
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Paulus, an apostle of Jhesu Christi through the will of God, and brother Timotheus. To the congregation of God at Corinth, together with all saints in all Achaia.
+1:2 Grace be with you, and peace, from God our Father, and the Lord Jhesu Christo.
+1:3 Praised be God and the Father of our Lord Jhesu Christi, the Father of mercy, and God of all comfort,
+1:4 who comforts us in all our tribulation, that we also can comfort those who are in all kinds of tribulation with the comfort with which we are comforted by God.
+1:5 For just as we have much of the suffering of Christi, so we are also richly comforted through Christum.
+1:6 But whether we have tribulation or comfort, it happens for your good. If it is tribulation, it happens for your comfort and salvation (which salvation shows itself when you suffer with patience in the measure that we suffer). If it is comfort, it also happens for your comfort and salvation.
+1:7 And our hope stands firm for you, since we know that as you are partakers of the suffering, so you will also be partakers of the comfort.
+XREF: Psal. 94.
+1:8 For we will not keep from you, dear brothers, our tribulation, which befell us in Asia, when we were burdened beyond measure and beyond strength, so that we also gave up on life,
+1:9 and had resolved within ourselves that we must die. But that happened for this reason, that we not set our trust on ourselves, but on God, who raises the dead,
+1:10 Who has redeemed us from such death, and still redeems daily, and we hope in him that he will also redeem us from now on,
+1:11 through the help of your intercession for us, so that over us, for the gift that is given to us through many persons, much thanks may happen.
+1:12 For our boasting is this, namely the witness of our conscience, that we have walked in the world in simplicity and divine purity, not in fleshly wisdom, but in the grace of God, but most of all with you.
+1:13 For we write you nothing other than what you read and also find. But I hope you will also find us so until the end, just as you have found us in part.
+1:14 For we are your boasting, just as you also are our boasting, on the day of the Lord Jhesu.
+1:15 And upon such trust I thought at that time to come to you, so that you might receive a good deed once again,
+1:16 and that I might travel through you into Macedonia, and come again out of Macedonia to you, and be escorted by you into Judea.
+1:17 But have I used a lightness when I thought this? Or are my schemes fleshly? Not so, but with me yes is Yes, and no is No.
+1:18 But O a faithful God, that our word to you has not been yes and no.
+1:19 For the Son of God, Jhesus Christus, who is preached among you through us, through me and Siluanum and Timotheum, he was not yes and no, but it was yes in him.
+NOTE: Siluanus. Timotheus.
+1:20 For all God's promises are Yes in him, and are Amen in him, to God's praise through us.
+NOTE: That is, certain and truthful.
+1:21 But it is God who makes us firm, together with you, into Christum, and has anointed us
+1:22 and sealed, and given the pledge, the Spirit, into our hearts.
+1:23 But I call upon God as witness on my soul, that I have spared you in this, that I have not come again to Corinth.
+1:24 Not that we are lords over your faith, but we are helpers of your joy, for you stand in faith.

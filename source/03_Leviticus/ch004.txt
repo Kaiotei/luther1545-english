@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 4
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 VND der HERR redet mit Mose / vnd sprach /
+4:2 Rede mit den kindern Jsrael / vnd sprich. Wenn eine Seele sündigen würde aus versehen / an jrgent einem Gebot des HERRN / das sie nicht thun solt.
+4:3 Nemlich / so ein Priester der gesalbet ist / sündigen würde / das er das Volck ergert / Der sol fur seine sünde / die er gethan hat einen jungen Farren bringen der on wandel sey / dem HERRN zum Sündopffer.
+NOTE: Sündopffer.
+NOTE: Das ist / mit leren oder leben ongefehr zur sünd vnd schuld vrsache gebe.
+4:4 Vnd sol den Farren fur die thür der Hütten des Stiffts bringen fur den HERRN / vnd seine hand auff des selben heubt legen / vnd schlachten fur dem HERRN.
+4:5 Vnd der Priester der gesalbet ist / sol des Farren bluts nemen / vnd in die Hütten des Stiffts bringen /
+4:6 Vnd sol seinen finger in das Blut tuncken / vnd da mit sieben mal sprengen fur dem HERRN / fur dem Furhang im Heiligen.
+4:7 Vnd sol des selben bluts thun auff die hörner des Reuchaltars / der fur dem HERRN in der Hütten des Stiffts stehet / vnd alles Blut giessen an den boden des Brandopffersaltars / der fur der hütten thür des Stiffts stehet.
+4:8 Vnd alles fett des Sündopffers sol er Heben / nemlich / das fett am eingeweide /
+4:9 die zwo nieren / mit dem fett das dran ist an den lenden / vnd das netz vber der lebber / an den nieren abgerissen /
+4:10 Gleich wie ers Hebt vom ochsen im Danckopffer / vnd sols anzünden auff dem Brandopffersaltar.
+4:11 Aber das fell des Farren / mit allem fleisch sampt dem kopff / vnd schenckeln / vnd das eingeweide / vnd den mist /
+4:12 das sol er alles hin aus füren ausser dem Lager / an eine reine stete / da man die Asschen hin schüttet / vnd sols verbrennen auff dem holtz mit fewr.
+XREF: Leui. 9.; Num. 15.
+4:13 WEns eine gantze Gemeine in Jsrael versehen würde / vnd die that fur jren augen verborgen were / das sie jrgent wider ein Gebot des HERRN gethan hetten / das sie nicht thun solten / vnd sich also verschuldeten /
+4:14 Vnd darnach jrer sunde innen würden / die sie gethan hetten / Sollen sie einen jungen Farren dar bringen zum Südopffer / vnd fur die thür der Hütten des Stiffts stellen.
+4:15 Vnd die Eltesten von der Gemeine sollen jre hende auff sein heubt legen fur dem HERRN / vnd den Farren schlachten fur dem HERRN.
+4:16 Vnd der Priester der gesalbet ist / sol des bluts vom Farren in die hütten des Stiffts bringen /
+4:17 vnd mit seinem finger drein tuncken / vnd sieben mal sprengen fur dem HERRN / fur dem Furhang.
+4:18 Vnd sol des bluts auff die hörner des Altars thun / der fur dem HERRN stehet in der Hütten des Stiffts. Vnd alles ander blut an den boden des Brandopffersaltar giessen / der fur der thür der Hütten des Stiffts stehet.
+4:19 Alles sein fett aber sol er Heben / vnd auff dem Altar anzünden.
+4:20 Vnd sol mit dem Farren thun / wie er mit dem farren des Sündopffers gethan hat / Vnd sol also der Priester sie versünen / so wirds jnen vergeben.
+4:21 Vnd sol den Farren ausser dem Lager füren vnd verbrennen / wie er den vorigen Farren verbrand hat / das sol das Sündopffer der Gemeine sein.
+4:22 WEnn aber ein Fürst sundiget / vnd jrgent wider des HERRN / seins Gottes gebot thut / das er nicht thun solt / vnd versihets / das er sich verschuldet /
+4:23 vnd wird seiner sünde innen die er gethan hat. Der sol zum Opffer bringen / einen Zigenbock on wandel /
+4:24 vnd seine hand auff des Bocks heubt legen / vnd jn schlachten an der stat / da man die Brandopffer schlachtet fur dem HERRN Das sey sein Sündopffer.
+4:25 Da sol denn der Priester des bluts von dem Sündopffer nemen mit seinem finger / vnd auff die hörner des Brandopffersaltar thun / vnd das ander blut an den boden des Brandopffersaltar giessen.
+4:26 Aber alles sein fett sol er auff dem Altar anzünden / gleich wie das fett des Danckopffers / Vnd sol also der Priester seine Sunde versünen / so wirds jm vergeben.
+4:27 WEns aber eine Seele vom gemeinen Volck versihet vnd sündiget / das sie jrgent wider der Gebot des HERRN eines thut / das sie nicht thun solt / vnd sich also verschuldet /
+4:28 vnd jrer sünde innen wird / die sie gethan hat / Die sol zum Opffer eine Zigen bringen on wandel / fur die sünde die sie gethan hat /
+4:29 Vnd sol jre hand auff des Sündopffers heubt legen / vnd schlachten an der stete des Brandopffers.
+4:30 Vnd der Priester sol des bluts mit seinem finger nemen / vnd auff die hörner des Altars des Brandopffers thun / vnd alles blut an des Altars boden giessen.
+4:31 Alle sein fett aber sol er abreissen / wie er das fett des Danckopffers abgerissen hat / vnd sols anzünden auff dem Altar zum süssen geruch dem HERRN / Vnd sol also der Priester sie versünen / so wirds jr vergeben.
+4:32 WJrd er aber ein schaf zum Sündopffer bringen / so bringe er das eine Sie ist / on wandel /
+4:33 Vnd lege seine hand auff des Sündopffers heubt vnd schlacht es zum Sündopffer / an der stete / da man die Brandopffer schlachtet.
+4:34 Vnd der Priester sol des bluts mit seinem finger nemen / vnd auff die hörner des Brandopffersaltar thun / vnd alles blut an den boden des Altars giessen.
+4:35 Aber alle sein fett sol er abreissen / wie er das fett vom Schaf des Danckopffers abgerissen hat / vnd sols auff dem Altar anzünden / zum Fewr dem HERRN / vnd sol also der Priester versünen seine Sünde die er gethan hat / so wirds jm vergeben.

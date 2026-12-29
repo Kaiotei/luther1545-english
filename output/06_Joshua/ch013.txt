@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 13
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 Now when Josua was old and well advanced in days, the LORD said to him: You have become old and well advanced in days, and of the land very much still remains to be taken,
+13:2 namely the whole Galilea of the Philistines, and all Gessuri,
+13:3 from Sihor on, which flows before Egypten, as far as the border of Ekron toward midnight, which is reckoned to the Canaanites: five lords of the Philistines, namely the Gasites, the Asdodites, the Asklonites, the Gethites, the Ekronites, and the Auites.
+13:4 But from midday on is the whole land of the Canaanites, and Meara of the Sidonians, as far as Aphek, as far as the border of the Amorites;
+13:5 in addition the land of the Giblites, and the whole Libanon toward the sunrise, from BaalGad on below the mountain Hermon until one comes to Hamath.
+13:6 All who dwell on the mountains from Libanon on to the Warm-waters, and all Sidonians, I will drive out before the children of Jsrael. Now cast lots for it, to divide it out among Jsrael, as I have commanded you.
+13:7 So now divide this land as an inheritance among the nine tribes and among the half tribe of Manasse.
+13:8 For the Reubenites and Gadites, with the other half of Manasse, have received their inheritance, which Mose gave them beyond the Jordan toward the sunrise, as Mose the servant of the LORD has given it to them:
+13:9 from Aroer on, which lies on the bank of the water at Arnon, and from the city in the middle of the water, and all the region of Medba as far as Dibon,
+13:10 and all the cities of Sihon the king of the Amorites, who sat at Hesbon, as far as the border of the children of Ammon;
+13:11 in addition Gilead, and the border at Gessuri and Maachathi, and the whole mountain Hermon, and all Basan as far as Salcha,
+13:12 the whole kingdom of Og of Basan, who sat at Astharoth and Edrej, who was still one remaining of the giants; but Mose struck them and drove them out.
+XREF: Num. 32.; Deut. 3.; Josu. 1.; Josu. 18.
+13:13 But the children of Jsrael did not drive out those at Gessur and at Maachath; but both Gessur and Maachath dwell among the children of Jsrael until this day.
+13:14 But to the tribe of the Levites he gave no inheritance; for the offering of the LORD, the God of Jsrael, is their inheritance, as he has spoken to them. Num. 18.
+13:15 So Mose gave to the tribe of the children of Ruben according to their families,
+NOTE: Inheritance of the children of Ruben.
+13:16 that their borders were from Aroet, which lies on the bank of the water at Arnon, and the city in the middle of the water, with all the level field, as far as Medba;
+13:17 Hesbon and all its cities that lie in the level field, Dibon, BamothBaal, and BethBaalMeon,
+13:18 Jahza, Kedemoth, Mephaath,
+13:19 Kiriathaim, Sibma, Zereth-Sahar on the mountain in the valley,
+13:20 BethPeor, the brooks at Pisga, and Beth Jesimoth,
+13:21 and all the cities on the plain; and the whole kingdom of Sihon the king of the Amorites, who sat at Hesbon, whom Mose struck, together with the princes of Midian, Eui, Rekem, Zur, Hur, and Reba, the mighty ones of the king Sihon, who dwelt in the land.
+13:22 In addition Bileam the son of Beor, the fortune-teller, the children of Jsrael slain with the sword, together with the slain.
+NOTE: Bileam.
+13:23 And the border of the children of Ruben was the Jordan. That is the inheritance of the children of Ruben among their families, cities, and villages.
+XREF: Num. 31.
+13:24 To the tribe of the children of Gad, among their families, Mose gave,
+13:25 that their borders were Jaeser and all the cities in Gilead, and half the land of the children of Ammon, as far as Aroer, which lies before Rabbah,
+13:26 and from Hesbon as far as RamathMizpe and Betonim, and from Mahanaim as far as the border of Debir;
+13:27 but in the valley Betharam, Beth-Nimra, Sucoth, and Zaphon, which remained of the kingdom of Sihon the king of Hesbon, so that the Jordan was the border, as far as the end of the sea Cinnereth, on this side of the Jordan toward the sunrise.
+13:28 That is the inheritance of the children of Gad in their families, cities, and villages.
+13:29 To the half tribe of the children of Manasse according to their families Mose gave,
+NOTE: Manasse.
+13:30 that their borders were from Mahanaim on, all Basan, the whole kingdom of Og the king of Basan, and all the market towns of Jair that lie in Basan, namely sixty cities.
+13:31 And half of Gilead, Astharoth, Edrei, the cities of the kingdom of Og of Basan, he gave to the children of Machir, the son of Manasse, that is, to the half of the children of Machir according to their families.
+13:32 That is what Mose divided out in the plain of Moab beyond the Jordan before Jeriho, toward the sunrise.
+13:33 But to the tribe of Leui Mose gave no inheritance; for the LORD, the God of Jsrael, is their inheritance, as he has spoken to them.

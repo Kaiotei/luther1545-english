@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 149
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+149:1 Halelu ia. SJNget dem HERRN ein newes Lied / Die gemeine der Heiligen sol jn loben.
+149:2 Jsrael frewe sich des / der jn gemacht hat / Die kinder Zion seien frölich vber jrem Könige.
+149:3 Sie sollen loben seinen Namen im Reigen / Mit Paucken vnd Harffen sollen sie jm spielen.
+149:4 Denn der HERR hat wolgefallen an seinem Volck / Er hilfft den Elenden herrlich.
+149:5 Die Heiligen sollen frölich sein vnd preisen / Vnd rhümen auff jren Lagern.
+149:6 JR mund sol Gott erhöhen Vnd sollen scharffe Schwerter in jren Henden haben.
+149:7 Das sie Rache vben vnter den Heiden / Straffe vnter den Völckern.
+149:8 Jr Könige zu binden mit ketten / Vnd jre Edlen mit eisern fesseln.
+149:9 Das sie jnen thun das Recht dauon geschrieben ist / Solche Ehre werden alle seine Heiligen haben / Halelu ia.

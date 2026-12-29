@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 67
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+67:1 A Psalm-song, to sing before, on stringed instruments.
+67:2 God be gracious to us and bless us; may he let his face shine on us. Sela.
+NOTE: That is, to look on joyfully and graciously, to show oneself friendly.
+67:3 That we may know his way on earth, his salvation among all heathen.
+67:4 Let the peoples thank you, God; let all peoples thank you.
+67:5 Let the peoples rejoice and shout for joy, that you judge the people rightly and rule the people on earth. Sela.
+NOTE: Defend and rule.
+67:6 Let the peoples thank you, God; let all peoples thank you.
+67:7 The land gives its growth; may God, our God, bless us.
+67:8 May God bless us, and all the world fear him.

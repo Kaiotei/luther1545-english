@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 25
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 And Dauid, together with the field-captains, set apart for offices among the children of Assaph, Heman, and Jedithun the prophets, with harps, psalters, and cymbals; and they were counted for the work according to their office.
+25:2 Among the children of Assaph were Sacur, Joseph, Nethanja, Asarela, children of Assaph, under Assaph, who prophesied by the king.
+25:3 Of Jedithun: the children of Jedithun were Gedalja, Zori, Jesaja, Hasabja, Mathithja, the six, under their father Jedithun, with harps, who prophesied to thank and to praise the LORD.
+25:4 Of Heman: the children of Heman were Bukia, Mathanja, Vsiel, Sebuel, Jerimoth, Hananja, Hanani, Eliatha, Gidalthi, RomamthiEser, Jasbekasa, Mallothi, Hothir, and Mahesioth.
+25:5 These were all children of Heman, the beholder of the king in the words of God, to lift up the horn; for God had given Heman fourteen sons and three daughters.
+NOTE: I reckon that this Heman was Dauid's prophet in royal affairs that concerned the kingdom, how he should fight and govern. For horn always means government and kingdom.
+25:6 These were all under their fathers, Assaph, Jedithun, and Heman, to sing in the house of the LORD with cymbals, psalters, and harps, according to the office in the house of God by the king.
+25:7 And their number, together with their brothers who were taught in the song of the LORD, all masters, was two hundred and eighty-eight.
+25:8 And they cast lots over their offices alike, for the smallest as for the greatest, for the teacher as for the pupil.
+25:9 And the first lot fell, among Assaph, on Joseph; the second on Gedalja, together with his brothers and sons, of whom there were twelve;
+25:10 the third on Sacur, together with his sons and brothers, of whom there were twelve;
+25:11 the fourth on Jezri, together with his sons and brothers, of whom there were twelve;
+25:12 the fifth on Nethanja, together with his sons and brothers, of whom there were twelve;
+25:13 the sixth on Bukia, together with his sons and brothers, of whom there were twelve;
+25:14 the seventh on Jsreela, together with his sons and brothers, of whom there were twelve;
+25:15 the eighth on Jesaja, together with his sons and brothers, of whom there were twelve;
+25:16 the ninth on Mathanja, together with his sons and brothers, of whom there were twelve;
+25:17 the tenth on Simei, together with his sons and brothers, of whom there were twelve;
+25:18 the eleventh on Asareel, together with his sons and brothers, of whom there were twelve;
+25:19 the twelfth on Hasabja, together with his sons and brothers, of whom there were twelve;
+25:20 the thirteenth on Subael, together with his sons and brothers, of whom there were twelve;
+25:21 the fourteenth on Mathithja, together with his sons and brothers, of whom there were twelve;
+25:22 the fifteenth on Jeremoth, together with his sons and brothers, of whom there were twelve;
+25:23 the sixteenth on Ananja, together with his sons and brothers, of whom there were twelve;
+25:24 the seventeenth on Jasbekasa, together with his sons and brothers, of whom there were twelve;
+25:25 the eighteenth on Hanani, together with his sons and brothers, of whom there were twelve;
+25:26 the nineteenth on Mallothi, together with his sons and brothers, of whom there were twelve;
+25:27 the twentieth on Eliatha, together with his sons and brothers, of whom there were twelve;
+25:28 the twenty-first on Hothir, together with his sons and brothers, of whom there were twelve;
+25:29 the twenty-second on Gidalthi, together with his sons and brothers, of whom there were twelve;
+25:30 the twenty-third on Mahesioth, together with his sons and brothers, of whom there were twelve;
+25:31 the twenty-fourth on RomamthiEser, together with his sons and brothers, of whom there were twelve.

@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 12
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 These are the commandments and rights that you shall keep, that you do according to them in the land that the LORD, the God of your fathers, has given you to take, as long as you live on earth.
+12:2 Destroy all places where the heathen (whom you will take) have served their gods, whether on high mountains, on hills, or under green trees.
+12:3 And tear down their altars, and break their pillars, and burn their groves with fire, and put away the idols of their gods, and wipe out their name from that same place.
+XREF: Deut. 7.
+12:4 You shall not do so to the LORD your God,
+12:5 but at the place that the LORD your God will choose out of all your tribes, that he let his name dwell there, you shall inquire and come there.
+12:6 And your burnt offerings, and your other offerings, and your tithes, and the heave of your hands, and your vows, and your free-will offerings, and the firstborn of your cattle and sheep, you shall bring there.
+12:7 And there before the LORD your God you shall eat and be joyful over all that you and your house bring, in which the LORD your God has blessed you.
+XREF: 3. Reg. 8.; 2. Par. 7.
+12:8 You shall do none of what we do here today, each one what seems right to him.
+12:9 For you have not yet come to rest, nor to the inheritance that the LORD your God will give you.
+12:10 But you will go over the Jordan and dwell in the land that the LORD your God will divide to you as an inheritance, and he will give you rest from all your enemies round about you, and you will dwell safely.
+12:11 Now when the LORD your God chooses a place, that his name dwell there, you shall bring there all that I command you: your burnt offerings, your other offerings, your tithes, the heave of your hands, and all your free vows that you will vow to the LORD.
+12:12 And you shall be joyful before the LORD your God, you and your sons and your daughters and your servants and your maids, and the Levites who are within your gates; for they have no part nor inheritance with you.
+XREF: Deut. 10.
+12:13 Guard yourself, that you do not offer your burnt offerings in all places that you see,
+12:14 but at the place that the LORD chooses in any one of your tribes, there you shall offer your burnt offering and do all that I command you.
+12:15 Yet you may slaughter and eat flesh within all your gates, according to all the desire of your soul, according to the blessing of the LORD your God that he has given you. Both the clean and the unclean may eat it, like a roe or deer.
+12:16 Only the blood you shall not eat, but pour it on the earth like water.
+XREF: Leuit. 3.; Leuit. 7.; Leuit. 19.
+12:17 But you may not eat within your gates of the tithe of your grain, your must, your oil, nor of the firstborn of your cattle, your sheep, or of any one of your vows that you have vowed, or of your free-will offering, or of the heave of your hand,
+12:18 but before the LORD your God you shall eat such, at the place that the LORD your God chooses, you and your sons, your daughters, your servants, your maids, and the Levite who is within your gate; and you shall be joyful before the LORD your God over all that you bring.
+12:19 And guard yourself, that you do not forsake the Levite as long as you live on earth.
+XREF: Deut. 16.; Deut. 14.
+12:20 But when the LORD your God will widen your border, as he has spoken to you, and you say, I will eat flesh, because your soul desires to eat flesh, then eat flesh according to all the desire of your soul.
+12:21 But if the place is far from you that the LORD your God has chosen to let his name dwell there, then slaughter of your cattle or sheep that the LORD has given you, as I have commanded you, and eat it within your gates according to all the desire of your soul.
+12:22 As one eats roe or deer, so you may eat it; both the clean and the unclean may eat it alike.
+12:23 Alone mark well that you do not eat the blood; for the blood is the soul. Therefore you shall not eat the soul with the flesh,
+12:24 but you shall pour it on the earth like water.
+12:25 And you shall not eat it, so that it go well with you and your children after you, because you have done what is right before the LORD.
+12:26 But when you will sanctify something of yours, or vow it, then you shall load it up and bring it to the place that the LORD has chosen,
+12:27 and put your burnt offering with flesh and blood on the altar of the LORD your God. The blood of your offering you shall pour on the altar of the LORD your God, and eat the flesh.
+12:28 See to it and hear all these words that I command you, so that it go well with you and your children after you forever, because you have done what is right and pleasing before the LORD your God.
+12:29 When the LORD your God roots out the heathen before you, that you come there to take them, and you have taken them and dwell in their land,
+12:30 then guard yourself, that you do not fall into the snare after them, after they are destroyed before you, and do not ask after their gods and say: As these peoples have served their gods, so I will also do.
+12:31 You shall not do so to the LORD your God. For they have done to their gods all that is an abomination to the LORD and that he hates; for they have also burned their sons and daughters with fire to their gods.
+XREF: Deut. 18.; Josu. 23.
+12:32 All that I command you, that you shall keep, that you do according to it. You shall not add to it nor take from it.

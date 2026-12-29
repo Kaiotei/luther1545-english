@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 8
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 DA aber Samuel alt ward / satzt er seine Söne zu Richter vber Jsrael.
+NOTE: Samuels Söne. Joel. Abia.
+8:2 Sein Erstgeborner son hies Joel / vnd der ander Abia / vnd waren Richter zu Bersaba.
+8:3 Aber seine Söne wandelten nicht in seinem wege / Sondern neigeten sich zum Geitz / vnd namen geschenck / vnd beugeten das Recht.
+XREF: 1. Par. 2.
+8:4 DA versamleten sich alle Eltesten in Jsrael / vnd kamen gen Ramath zu Samuel /
+8:5 vnd sprachen zu jm / Sihe / Du bist alt worden / Vnd deine Söne wandeln nicht in deinen wegen / So setze nu einen König vber vns / der vns richte / wie alle Heiden haben.
+NOTE: Jsrael foddert einen König etc.
+8:6 Das gefiel Samuel vbel / das sie sagten / Gib vns einen König der vns richte / vnd Samuel bettet fur dem HERRN.
+8:7 Der HERR sprach aber zu Samuel / Gehorche der stim des volcks in allem das sie zu dir gesagt haben / Denn sie haben nicht dich / sondern mich verworffen / das ich nicht sol König vber sie sein.
+8:8 Sie thun dir / wie sie jmer gethan haben / von dem tage an / da ich sie aus Egypten füret / bis auff diesen tag / Vnd haben mich verlassen / vnd andern Göttern gedienet.
+8:9 So gehorche nu jrer stim. Doch bezeuge jnen vnd verkündige jnen das Recht des Königs / der vber sie herrschen wird.
+XREF: Act. 13.
+8:10 VND Samuel sagt alle wort des HERRN dem volck / das von jm einen König foddert.
+8:11 Das wird des Königs Recht sein / der vber euch herrschen wird / Ewre Söne wird er nemen zu seinem wagen / vnd Reutern / die fur seinem wagen her draben /
+NOTE: Recht des Königs.
+8:12 Vnd zu Heubtleuten vber tausent / vnd vber funffzig / vnd zu Ackerleuten / die jm seinen Acker bawen / vnd zu Schnittern in seiner Erndte / vnd das sie seinen Harnisch / vnd was zu seinen Wagen gehört / machen.
+8:13 Ewre Töchter aber wird er nemen das sie Apotekerin / Köchin vnd Beckerin seien.
+XREF: Act. 13.
+8:14 Ewre beste Ecker vnd Weinberge vnd Olegarten wird er nemen / vnd seinen Knechten geben.
+8:15 Dazu von ewr saat vnd Weiberge wird er den Zehenden nemen / vnd seinen Kemerern vnd Knechten geben.
+8:16 Vnd ewre Knechte vnd Megde / vnd ewre feineste Jünglinge / vnd ewre Esel / wird er nemen / vnd sein geschefft damit ausrichten.
+8:17 Von ewren Herden wird er den Zehenden nemen / vnd jr müsset seine Knechte sein.
+8:18 Wenn jr denn schreien werdet zu der zeit vber ewrn König / den jr euch erwelet habt / So wird euch der HERR zu derseelben zeit nicht erhören.
+8:19 ABer das Volck wegert sich zu gehorchen der stimme Samuel / vnd sprachen / Mit nichte / Sondern es sol ein König vber vns sein /
+8:20 das wir seien auch wie alle ander Heiden / das vns vnser König richte / vnd fur vns er ausziehe / wenn wir vnsere Kriege füren.
+8:21 Da gehorcht Samuel alle dem das das volck saget / vnd sagets fur den ohren des HERRN.
+8:22 Der HERR aber sprach zu Samuel / Gehorche jrer stim / vnd mache jnen einen König. Vnd Samuel sprach zu den Mennern Jsrael / Gehet hin ein jglicher in seine Stad.

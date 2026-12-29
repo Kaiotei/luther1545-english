@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 6
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 There is a misfortune that I saw under the sun, and it is common among humans:
+6:2 one to whom God has given riches, goods, and honor, and he lacks nothing that his heart desires; and yet God does not give him power to enjoy it, but another consumes it. That is vain and an evil plague.
+6:3 Even if he begot a hundred children, and had so long a life that he outlived many years, and his soul is not satisfied with the good, and he remained without a grave, of him I would say that an untimely birth is better than he.
+NOTE: Of whom people are glad to be rid, and whose burial they do not honor.
+6:4 For he comes in vanity and goes away in darkness, and his name remains covered in darkness;
+6:5 he is not glad of the sun, and knows no rest, neither here nor there.
+6:6 Even if he lived two thousand years, he still never has good courage. Does not everything come to one place?
+6:7 Labor is laid on every human according to his measure, but the heart cannot stay with it.
+6:8 For what does a wise man accomplish more than a fool? What does the poor man undertake, that he wants to be among the living?
+NOTE: They are both fools, the wise and the poor. The wise man wants to accomplish it with his care. So the poor man thinks: Oh, were I in this or that estate, how finely it should go! Yes, backward.
+NOTE: Those who live well and spend.
+6:9 It is better to use the present goods than to think after others. That too is vanity and misery.
+6:10 What is it, even if one is highly renowned? Still one knows that he is a human, and cannot quarrel with what is too mighty for him.
+6:11 For there is too much of the vain thing; what more does a human have from it?
+6:12 For who knows what is useful to a man in life, as long as he lives in his vanity, which passes away like a shadow? Or who will tell a man what will come after him under the sun?
+NOTE: How his doing will turn out and come to an end.

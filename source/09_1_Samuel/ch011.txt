@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 11
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 ES zoch aber er auff Nahas der Ammoniter / vnd belagerte Jabes in Gilead. Vnd alle Menner zu Jabes sprachen zu Nahas / Mache einen Bund mit vns / so wollen wir dir dienen.
+11:2 Aber Nahas der Ammoniter antwortet jnen / Darin wil ich mit euch einen Bund machen, das ich euch allen das rechte Auge aussteche / vnd mache euch zuschanden vnter gantzem Jsrael.
+11:3 Da sprachen zu jm die Eltesten zu Jabes / Gib vns sieben tage / das wir Boten senden in alle grentze Jsrael / Jst denn niemand der vns rette / so wollen wir zu dir hin ausgehen.
+11:4 DA kamen die Boten gen Gibea zu Saul / vnd redten solchs fur den ohren des volcks / Da hub alles volck seine stimme auff / vnd weinet.
+11:5 Vnd sihe / da kam Saul vom felde hinder den Rindern her / vnd sprach / Was ist dem volck das es weinet? Da erzeleten sie jm die sache der Menner von Jabes.
+11:6 Da geriet der geist Gottes vber jn / als er solche wort höret / vnd sein zorn ergrimmet seer.
+11:7 Vnd nam ein par Ochsen vnd zustückt sie / vnd sandte in alle grentze Jsrael / durch die Boten / vnd lies sagen / Wer nicht auszeugt Saul vnd Samuel nach / des Rindern sol man also thun. DA fiel die furcht des HERRN auff das volck / das sie auszogen / gleich als ein einiger Man.
+11:8 Vnd macht die ordnung zu Basek / vnd der kinder Jsrael waren drey hundert mal tausent Man / vnd der kinder Juda dreissig tausent.
+11:9 Vnd sie sagten den Boten die komen waren / Also sagt den mennern zu Jabes Gilead / Morgen sol euch hülffe geschehen wenn die Sonne beginnet heis zu scheinen. Da die Boten kamen vnd verkündigeten das den Mennern zu Jabes wurden sie fro.
+11:10 Vnd die menner Jabes sprachen / Morgen wollen wir zu euch hinaus gehen / das jr vns thut alles was euch gefellet.
+11:11 VND des andern morgens stellet Saul das volck in drey Hauffen / vnd kamen ins Lager vmb die Morgenwache / vnd schlugen die Ammoniter / bis der tag heis ward / Welche aber vberblieben / wurden also zustrewet / das jr nicht zween mit einander blieben.
+11:12 Da sprach das Volck zu Samuel / Wer sind sie / die da sagten / Solt Saul vber vns herrschen? Gebt sie her die Menner das wir sie tödten.
+11:13 Saul aber sprach / Es sol auff diesen tag niemand sterben / Denn der HERR hat heute Heil gegeben in Jsrael.
+XREF: Sup. 10.
+11:14 SAmuel sprach zum volck / Kompt / lasst vns gen Gilgal gehen / vnd das Königreich daselbs ernewen.
+11:15 Da gieng alles Volck gen Gilgal / vnd machten daselbst Saul zum Könige fur dem HERRN zu Gilgal / vnd opfferten Danckopffer fur dem HERRN. Vnd Saul sampt allen mennern Jsrael freweten sich daselbst fast seer.

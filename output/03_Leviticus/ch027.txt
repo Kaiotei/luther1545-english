@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 27
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 And the LORD spoke with Mose and said,
+27:2 Speak with the children of Jsrael and say to them: When anyone makes a special vow to the LORD, so that he assesses his own body,
+NOTE: Vows.
+27:3 then this shall be the assessment: a male person twenty years old up to the sixtieth year you shall assess at fifty silver shekels, according to the shekel of the sanctuary;
+27:4 a female person at thirty shekels.
+27:5 From five years up to twenty years you shall assess him at twenty shekels if it is a male person, but a female person at ten shekels.
+27:6 From one month on up to five years you shall assess him at five silver shekels if it is a male person, but a female person at three silver shekels.
+27:7 But if he is sixty years old and over, then you shall assess him at fifteen shekels if it is a male person, but a female person at ten shekels.
+27:8 But if he is too poor for such an assessment, then he shall set himself before the priest, and the priest shall assess him; but he shall assess him according to what the hand of him who has vowed can acquire.
+27:9 But if it is a head of livestock that one can offer to the LORD, everything of it that one gives to the LORD is holy.
+27:10 One shall not exchange nor change it, a good one for a bad one, or a bad one for a good one. But if anyone will exchange it, one animal for the other, then they shall both be holy to the LORD.
+27:11 But if the animal is unclean, so that one may not offer it to the LORD, then one shall set it before the priest,
+27:12 and the priest shall assess it, whether it be good or bad, and it shall remain at the priest's assessing.
+27:13 But if anyone will redeem it, he shall give the fifth over the assessment.
+27:14 When anyone sanctifies his house, that it be holy to the LORD, the priest shall assess it, whether it be good or bad; and as the priest assesses it, so it shall remain.
+27:15 But if he who has sanctified it will redeem it, then he shall give the fifth part of the money over what it is assessed at on top of it; so it shall become his.
+27:16 When anyone sanctifies to the LORD a piece of field from his inherited property, then it shall be assessed according to what it bears. If it bears a Homor of barley, then it shall be worth fifty shekels of silver.
+27:17 But if he sanctifies his field from the sounding-year on, then it shall be worth according to its value.
+27:18 But if he has sanctified it after the sounding-year, then the priest shall reckon it according to the remaining years to the sounding-year, and assess it lower accordingly.
+27:19 But if he who has sanctified it will redeem the field, then he shall give the fifth part of the money over what it is assessed at on top of it; so it shall become his.
+27:20 But if he will not redeem it, but sells it to another, then he shall no longer redeem it,
+27:21 but that same field, when it goes out free in the sounding-year, shall be holy to the LORD like a banned field, and shall be the priest's inherited property.
+27:22 But when anyone sanctifies to the LORD a field that he has bought, and which is not his inherited property,
+27:23 then the priest shall reckon for him what it is worth until the sounding-year, and he shall give such assessment on that same day, that it be holy to the LORD.
+27:24 But in the sounding-year it shall come back to that same one from whom he bought it, that it be his inherited property in the land.
+27:25 All valuing shall happen according to the shekel of the sanctuary; but one shekel makes twenty Gera.
+27:26 The firstborn among the livestock, which otherwise belongs to the LORD, no one shall sanctify to the LORD, whether it be an ox or sheep; for it is the LORD's.
+27:27 But if there is something unclean in the animal, then one shall redeem it according to its value and give the fifth over it. If he will not redeem it, then let it be sold according to its value.
+27:28 One shall sell nothing banned, nor redeem it, that anyone bans to the LORD of all that is his, whether it be humans, livestock, or inherited field; for everything banned is the most holy to the LORD.
+27:29 One shall also redeem no banned human, but he shall die the death.
+27:30 All tithes in the land, both of the seed of the land and of the fruits of the trees, are the LORD's and shall be holy to the LORD.
+27:31 But if anyone will redeem his tithe, he shall give the fifth over it.
+27:32 And all tithes of cattle and sheep, and whatever passes under the rod, that is a holy tithe to the LORD.
+27:33 One shall not ask whether it be good or bad; one shall also not exchange it. But if anyone will exchange it, then both shall be holy and not be redeemed.
+27:34 These are the commandments that the LORD commanded Mose for the children of Jsrael on the mount Sinai. - End of the third book of Mose.

@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 10
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 ZV der selben zeit sprach der HERR zu mir / Hawe dir zwo steinern Tafeln / wie die ersten / vnd kom zu mir auff den Berg / vnd mache dir eine hültzen Laden /
+NOTE: Zwo steinern Tafele.
+10:2 So wil ich auff die Tafeln schreiben die wort / die auff den ersten waren / die du zubrochen hast / vnd solt sie in die Laden legen.
+10:3 Also macht ich eine Laden von foern holtz / vnd hieb zwo steinern Tafeln / wie die erstern waren / vnd gieng auff den Berg vnd hatte die zwo Tafeln in meinen henden.
+XREF: Exod. 34.; Exod. 32.; Deut. 9.
+10:4 DA schreib er auff die Tafeln / wie die erste schrifft war / die zehen Wort / die der HERR zu euch redet aus dem fewr auff dem Berge / zur zeit der versamlung / vnd der HERR gab sie mir.
+10:5 Vnd ich wand mich vnd gieng vom Berge / vnd legt die Tafeln in die Lade / die ich gemacht hatte / das die daselbs weren / wie mir der HERR geboten hatte.
+XREF: Exo. 34.
+10:6 VND die kinder Jsrael zogen aus von Beroth BneJakan gen Moser (Daselbs starb Aaron / vnd ist daselbs begraben / Vnd sein son Eleasar ward fur jn Priester)
+10:7 Von dannen zogen sie aus gen Gudegoda. Von Gudegoda gen Jathbath ein land da Beche sind.
+10:8 Zur selben zeit sondert der HERR den stam Leui aus / die Lade des Bunds des HERRN zutragen / vnd zustehen fur dem HERRN / jm zu dienen vnd seinen Namen zu loben / bis auff diesen tag.
+10:9 Darumb sollen die Leuiten kein teil noch erbe haben mit jren Brüdern / Denn der HERR ist jr erbe / wie der HERR dein Gott jnen geredt hat.
+XREF: Nu. 20.; Nu. 33.; Num. 3.; Num. 4.; Num. 18.; Josu. 18.
+10:10 JCH aber stund auff dem Berge / wie vor hin / vierzig tage vnd vierzig nacht / vnd der HERR erhöret mich auch das mal / vnd wolt dich nicht verderben.
+10:11 Er sprach aber zu mir / Mach dich auff / vnd gehe hin / das du fur dem Volck her ziehest / das sie einkomen / vnd das Land einnemen / das ich jren Vetern geschworen hab jnen zu geben.
+XREF: Deut. 9.
+10:12 NV Jsrael / was foddert der HERR dein Gott von dir? Denn das du den HERRN deinen Gott fürchtest / das du in alle seinen wegen wandelst / vnd liebest jn / vnd dienest dem HERRN deinem Gott / von gantzem hertzen / vnd von gantzer Seelen /
+NOTE: Erklerung des ersten Gebots.
+10:13 Das du die Gebot des HERRN haltest vnd seine Rechte / die ich dir heute gebiete / Auff das dirs wol gehe.
+10:14 Sihe / Himel vnd aller himel himel vnd Erden / vnd alles was drinnen ist / das ist des HERRN deines Gottes /
+10:15 Noch hat er allein zu deinen Vetern lust gehabt / das er sie liebet / vnd hat jren Samen erwelet nach jnen / Euch / vber alle Völcker / wie es heuts tags stehet.
+10:16 SO beschneitet nu ewrs Hertzen vorhaut / vnd seid forder nicht halsstarrig /
+10:17 Denn der HERR ewr Gott ist ein Gott aller Götter / vnd Herr vber alle Herrn / ein grosser Gott / mechtig vnd schrecklich / der keine Person achtet / vnd kein geschenck nimpt /
+10:18 vnd schafft Recht dem Waisen vnd Widwen / vnd hat die Frembdlingen lieb / das er jnen speis vnd kleider gebe /
+10:19 Darumb solt jr auch die Frembdlingen lieben / Denn jr seid auch Frembdlinge gewesen in Egyptenland.
+XREF: Deut. 30.
+10:20 DEn HERRN deinen Gott soltu fürchten / jm soltu dienen / jm soltu anhangen / vnd bey seinem Namen schweren.
+10:21 Er ist dein Rhum vnd dein Gott / der bey dir solche grosse vnd schreckliche ding gethan hat / die deine Augen gesehen haben.
+10:22 Deine Veter zogen hinab in Egypten mit siebenzig Seelen / Aber nu hat dich der HERR dein Gott gemehret / wie die stern am Himel.
+XREF: Gen. 46.

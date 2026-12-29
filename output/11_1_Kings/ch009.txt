@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 9
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 And when Salomo had built out the house of the LORD and the king's house, and all that he desired and had pleasure to make,
+9:2 the LORD appeared to him the second time, as he had appeared to him at Gibeon.
+NOTE: God appears to Salomo the second time.
+9:3 And the LORD said to him: I have heard your prayer and supplication that you have pleaded before me, and have sanctified this house that you have built, that I set my name there eternally; and my eyes and my heart shall be there always.
+9:4 And you, if you walk before me as your father Dauid walked, with upright heart and sincerely, that you do all that I have commanded you, and keep my commandments and my rights,
+9:5 then I will confirm the throne of your kingdom over Jsrael eternally, as I have spoken to your father Dauid and said: You shall not lack a man of the throne of Jsrael.
+XREF: 2. Par. 7.; Sup. 3.; 2. Reg. 7.
+9:6 But if you will turn yourselves away from me behind, you and your children, and not keep my commandments and rights that I have laid before you, and go and serve other gods and worship them,
+9:7 then I will root out Jsrael from the land that I have given them. And the house that I have sanctified to my name I will forsake from my face. And Jsrael will be a proverb and fable among all peoples.
+9:8 And the house will be torn down, so that all who pass by will be appalled and blow, and say: Why has the LORD done thus to this land and to this house?
+9:9 Then one will answer: Because they have forsaken the LORD their God, who led their fathers out of Egyptenland, and have accepted other gods, and worshiped them and served them; therefore the LORD has brought all this evil upon them.
+XREF: Deut. 29.; Jere. 22.
+9:10 Now when the twenty years were over in which Salomo built the two houses, the house of the LORD and the king's house,
+9:11 besides, Hiram the king of Tyro brought Salomo cedar trees and fir trees, and gold according to all his desire, then King Salomo gave Hiram twenty cities in the land of Galilea.
+9:12 And Hiram moved out from Tyro to look at the cities that Salomo had given him, and they did not please him,
+9:13 and he said: What kind of cities are these, my brother, that you have given me? And he called them the land Cabul until this day.
+XREF: 2. Par. 8.
+9:14 And Hiram had sent the king a hundred and twenty hundredweight of gold.
+9:15 And that same is the sum of the taxes that King Salomo raised to build the house of the LORD, and his house, and Millo, and the walls of Jerusalem, and Hazor and Megiddo and Gaser.
+9:16 For Pharao the king in Egypten had come up and had won Gaser and burned it with fire, and slain the Canaanites who dwelt in the city, and had given it as a gift to his daughter, Salomo's wife.
+9:17 So Salomo built Gaser, and the lower BethHoron,
+9:18 and Baleath and Thamar in the wilderness in the land,
+9:19 and all the cities of the granaries that Salomo had, and all the cities of the chariots, and the cities of the horsemen, and whatever he had pleasure to build at Jerusalem, in the Libanon, and in the whole land of his dominion.
+9:20 And all the remaining people of the Amorites, Hittites, Perizzites, Hivites, and Jebusites, who were not of the children of Jsrael,
+9:21 their children whom they left remaining behind them in the land, whom the children of Jsrael could not ban, those Salomo made tributary until this day.
+9:22 But of the children of Jsrael he made no servants, but let them be war-people, and his servants, and princes and knights, and over his chariots and horsemen.
+9:23 And of the officers who were over Salomo's business there were five hundred and fifty, who ruled over the people and carried out the business.
+9:24 And the daughter of Pharao moved up from the city of Dauid into her house, which he had built for her. Then he also built Millo.
+9:25 And Salomo offered three times a year burnt offerings and thank offerings on the altar that he had built to the LORD, and burned incense on it before the LORD; and so the house was finished.
+9:26 And Salomo also made ships at EzeonGeber, which lies near Eloth on the shore of the Reed Sea in the land of the Edomites.
+9:27 And Hiram sent his servants in the ship, who were good shipmen and experienced on the sea, with the servants of Salomo,
+9:28 and they came to Ophir and fetched there four hundred and twenty hundredweight of gold and brought it to King Salomo.
+NOTE: Gold from Ophir.

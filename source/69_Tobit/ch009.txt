@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 9
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 Da rieff Tobias den Engel zu sich / Denn er meinet / es were ein Mensch / vnd sprach zu jm / Asaria mein bruder / ich bitte dich / höre mein wort.
+9:2 Wenn ich mich dir gleich selb zu einem eigene knecht gebe / So were es noch nichts gegen deiner wolthat.
+9:3 Doch bitte ich dich / nim diese Knechte vnd Kamel / vnd zeuch zu Gabel gen Rages in Meden / vnd gib jm diese Handschrifft / vnd nim von jm das Geld / vnd bitte jn / das er wölle zu meiner Hochzeit komen.
+9:4 Denn du weissest / mein Vater zelet stunde vnd tag / vnd wenn ich einen tag zu lang aussen bliebe / so würde seine Seele betrübt.
+9:5 Vnd du weist wie seer mich Raguel gebeten hat / das ichs jm nicht kan abschlahen.
+XREF: Sup. 4.
+9:6 DA nam der Engel Raphael vier der Knechte Raguelis / vnd zwey Kamel / vnd zoch gen Rages / vnd fand den Gabel / vnd gab jm die Handschrifft / vnd empfieng das Geld von jm.
+9:7 Vnd zeigt jm an / alles was geschehen war vom son Tobie / vnd bat jn zur Hochzeit.
+9:8 VND da sie mit einander kamen in das haus Raguelis / funden sie Tobiam vber tisch / Vnd sihe / er stund gegen jnen auff / vnd küsseten einander. Vnd Gabel weinete / vnd lobet Gott vnd sprach /
+9:9 Es segene dich der Gott Jsrael / denn du bist eins fromen / gerechten vnd gottfürchtigen Mannes son / der den Armen viel gutes gethan hat /
+9:10 Gesegnet sey dein Weib vnd deine Eltern /
+9:11 vnd Gott gebe / das jr sehet / ewer Kinder / vnd ewer Kindskinder / bis ins dritte vnd vierde Geschlecht / Vnd gesegnet sey dein Same von dem Gott Jsrael / der da herrschet vnd regieret ewiglich.
+9:12 Vnd als sie alle Amen gesprochen / satzten sie sich zu tische / Aber das Mahl vnd freude hielten sie in Gottes furcht.

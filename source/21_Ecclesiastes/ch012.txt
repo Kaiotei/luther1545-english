@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 12
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 GEdenck an deinen Schepffer in deiner Jugent / ehe denn die bösen Tage komen / vnd die jar erzutretten / Da du wirst sagen / Sie gefallen mir nicht.
+NOTE: Mit diesen verbrochen worten beschreibt er das Alter eins Menschen / wenn die Hende zittern / die Beine sich krümmen / die Augen tunckel werden / die Zeene nicht wol malen / die Har graw / vnd die Schuldern sich bücken / die Ohren hangen vnd taub werden etc.
+12:2 Ehe denn die Sonne vnd das Liecht / Mond vnd Sterne finster werden / vnd Wolcken wider komen nach dem Regen.
+12:3 Zur zeit wenn die Hüter im Hause zittern / vnd sich krümmen die Starcken / vnd müssig stehen die Müller / das jr so wenig worden ist / vnd finster werden die Gesicht durch die Fenster.
+12:4 Vnd die Thür auff der gassen geschlossen werden / das die stim der Müllerin leise wird / vnd erwacht wenn der Vogel singet / vnd sich bücken alle Töchter des gesangs.
+12:5 Das sich auch die Höhen fürchten vnd schewen auff dem wege / Wenn der Mandelbawm blühet / vnd die Hewschrecken beladen wird / vnd alle Lust vergehet (Denn der Mensch feret hin da er ewig bleibt / vnd die Kleger gehen vmbher auff der Gassen)
+12:6 Ehe denn der Silbernstrick wegkome / vnd die Güldenquelle verlauffe / vnd der Eimer zuleche am Born / vnd das Rad zubreche am Born.
+12:7 Denn der Staub mus wider zu der Erden komen / wie er gewesen ist / Vnd der Geist wider zu Gott / der jn gegeben hat.
+12:8 ES ist alles gantz eitel / sprach der Prediger / gantz eitel.
+12:9 Der selb Prediger war nicht allein Weise / sondern leret auch das Volck gute Lere / vnd merckt vnd forschet vnd stellet viel Sprüche.
+12:10 Er sucht / das er fünde angeneme wort / vnd schreib recht die wort der Warheit.
+12:11 DJese wort der Weisen sind Spiesse vnd Negel / geschrieben durch die Meister der versamlunge / vnd von einem Hirten gegeben.
+12:12 Hüt dich mein Son / fur andern mehr / Denn viel Bücher machens ist kein ende / Vnd viel predigen macht den Leib müde.
+12:13 LAS vns die Heubtsumma aller Lere hören. Fürcht Gott / vnd halte seine Gebot / Denn das gehört allen Menschen zu.
+12:14 Denn Gott wird alle Werck fur Gericht bringen / das verborgen ist / es sey gut oder böse. - Ende des Predigers Salomo.

@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Revelation (Offenbarung) 12
+# German short name: Offb
+# Folder: 66_Revelation
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 And there appeared a great sign in heaven: a woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars.
+12:2 And she was pregnant, and cried, and was in childbirth pains, and had great torment to give birth.
+12:3 And there appeared another sign in heaven, and see, a great red dragon, which had seven heads and ten horns, and on its heads seven crowns,
+12:4 and its tail drew the third part of the stars and threw them on the earth. And the dragon stepped before the woman who was to give birth, so that, when she had given birth, he might devour her child.
+12:5 And she bore a son, a little boy, who was to tend all Gentiles with the iron rod; and her child was caught away to God and his throne,
+12:6 And the woman fled into the wilderness, where she has a place prepared by God, that she might be nourished there a thousand two hundred and sixty days.
+12:7 And a battle arose in heaven: Michael and his angels fought with the dragon, and the dragon fought and his angels,
+12:8 and did not win; nor was their place found any more in heaven.
+12:9 And the great dragon was thrown out, the old serpent, which is called the devil and Satanas, who leads the whole world astray, and was thrown onto the earth, and his angels were thrown there too.
+12:10 And I heard a great voice which said in heaven, Now the salvation and the power and the kingdom and the might has become our God's, his Christus', since he is cast down who accused them day and night before God.
+12:11 And they have overcome him through the lamb's blood and through the word of their witness, and have not loved their life unto death.
+12:12 Therefore rejoice, you heavens, and those who dwell in them. Woe to those who dwell on earth and on the sea! For the devil comes down to you, and has a great wrath, and knows that he has little time.
+12:13 And when the dragon saw that he was cast down onto the earth, he persecuted the woman who had borne the little boy.
+12:14 And two wings were given to the woman, as of a great eagle, that she might fly into the wilderness to her place, where she would be nourished a time and two times and a half time, before the face of the serpent.
+12:15 And the serpent shot out of its mouth after the woman a water like a stream, that it might drown her.
+12:16 But the earth helped the woman, and opened its mouth and swallowed the stream that the dragon shot out of his mouth.
+12:17 And the dragon became angry over the woman, and went off to fight with the remnant of her seed, who keep God's commandments and have the witness of Jhesu Christi.

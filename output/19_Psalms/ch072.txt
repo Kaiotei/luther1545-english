@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 72
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+72:1 Of Salomo. God, give your judgment to the King, and your righteousness to the King's son,
+72:2 that he may bring your people to righteousness and rescue your miserable ones.
+72:3 Let the mountains bring peace among the people, and the hills righteousness.
+72:4 He will keep the miserable people in their right, and help the poor, and smash the blasphemers.
+72:5 They will fear you as long as the sun and the moon last, from child to children's children.
+72:6 He will come down like the rain on the fleece, like the drops that moisten the land.
+NOTE: As happened to Gideon.
+XREF: Jud. 6.
+72:7 In his times the righteous will flourish, and great peace, until the moon is no more.
+72:8 He will rule from one sea to the other, and from the water to the end of the world.
+NOTE: That is, from the Jordan.
+72:9 Before him those in the wilderness will bow, and his enemies will lick dust.
+72:10 The kings by the sea and in the islands will bring gifts; the kings out of Rich-Arabia and Seba will bring offerings.
+72:11 All kings will worship him; all heathen will serve him.
+72:12 For he will rescue the poor who cries, and the miserable who has no helper.
+NOTE: A King of the poor who cry.
+72:13 He will be gracious to the lowly and poor, and he will help the souls of the poor.
+72:14 He will redeem their soul from deceit and outrage, and their blood will be counted precious before him.
+72:15 He will live, and they will give him of the gold out of Rich-Arabia; and they will pray for him always; daily they will praise him.
+72:16 On earth, up on the mountains, the grain will stand thick; its fruit will quake like Libanon, and will grow green in the cities like grass on the earth.
+NOTE: That is, Mount Libanon stands thick with trees and quakes when the wind blows. So thick will the Gospel also stand and quake in the cities; that is, the Gospel and the Christians will grow and increase richly.
+72:17 His name will remain forever; as long as the sun lasts his name will reach to those who come after, and they will be blessed through the same; all heathen will praise him.
+NOTE: That is, they will always preach his name on and on; even if the old ones die, those who come after will do it.
+72:18 Praised be God the LORD, the God of Jsrael, who alone does wonders.
+72:19 And praised be his glorious name forever, and let all lands become full of his honor. Amen, Amen.
+72:20 The prayers of Dauid, the son of Jsai, have an end.

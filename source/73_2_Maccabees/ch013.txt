@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — 2 Maccabees (2 Makkabäer) 13
+# German short name: 2Makk
+# Folder: 73_2_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 JM hundert vnd neun vnd vierzigsten jar / kam es fur Juda vnd die seinen / Das Antiochus Eupator mit einer grossen macht wider Judeam zöge /
+13:2 vnd Lysias sein Vormünd vnd öberster Rat mit jm / vnd hetten hundert vnd zehen tausent Griechischer Fusknecht / vnd fünff tausent vnd drey hundert zu Ross / vnd zwey vnd zwenzig Elephanten / vnd drey hundert Wagen mit eisern zacken.
+13:3 Darüber schlug sich Menelaus auch zu jnen / vnd vermanet Antiochum mit grosser heucheley / zum verderben seines Vaterlands / das er dadurch das Hohepriesterampt erlangete.
+13:4 ABer der König aller könige / erweckt des Antiochi mut / das er den abtrünnigen Schalck straffet / Denn Lysias zeiget jm an / wie er ein vrsach were aller dieser vnruge / Darumb lies er jn gen Berea füren / vnd nach jrer Landsweise / am selben Ort tödten.
+13:5 Denn es war ein Thurn da / fünffzig ellen hoch / vol asschen / vnd auff der asschen stund ein vmblauffend vnd schuckeld Rad /
+13:6 darauff redert man die Gottslesterer vnd grossen Vbelthetter.
+13:7 Eins solchen tods muste der abtrünnige Menelaus auch sterben / vnd nicht begraben werden /
+13:8 vnd geschach jm recht / Denn weil er sich so offt an des HERRN Altar / da das heilige Fewr vnd asschen war / versündigt hatte / hat er auch auff der asschen müssen getödtet werden.
+13:9 DEr König aber war seer ergrimmet auff die Jüden / vnd gedachts ja so grewlich zu machen mit jnen / als sein Vater gemacht hatte.
+13:10 Solchs erfure Judas / vnd gebot dem gantzen Volck / Sie solten tag vnd nacht den HERRN anruffen / Das er jnen jtzt / wie offtmals vor / wider die helffen wolte / die sie des Gesetzs / des Vaterlands vnd des heiligen Tempels berauben wolten /
+13:11 Vnd das er das Volck / das sich kaum ein wenig erholet hatte / nicht wolte in der verfluchten Heiden hende geben.
+13:12 Da sie nu solchs einhellig miteinander theten / vnd baten den barmhertzigen Gott mit weinen vnd fasten vnd lagen drey gantze tage auff der erden / Tröstete sie Judas / vnd hies sie zu jm komen.
+13:13 Vnd da er vnd die Eltesten bey samen waren / beratschlagt er mit jnen / Er wolte / ehe der König mit seinem Heer in Judeam keme / vnd die Stad einneme / jm entgegen ziehen / vnd die Sache mit Gottes hülffe enden.
+13:14 Vnd befalh sich also Gott / vnd vermanet sein Volck / Das sie wolten getrost bis in tod streiten / zu erhalten das Gesetz / den Tempel / die Stad / das Vaterland / vnd Regiment.
+13:15 VNd er lagert sich bey Modin / vnd gab diese wort jnen zur Losung / Gott gibt Sieg. Darnach macht er sich bey nacht auff mit den besten Kriegsknechten / vnd fiel dem Könige in sein Lager / vnd erschlug bey vier tausent Man / vnd den fördersten Elephanten / sampt allen die im Thürmlin waren /
+13:16 Da mit brachten sie ein gros schrecken vnd furcht in das gantze Lager / Vnd zogen ehrlich vnd glücklich dauon /
+13:17 am morgen da der tag anbrach / Denn Gott war jr helffer gewest.
+13:18 DEr König aber als er versucht hatte / das die Jüden so freidig weren / wendet sich / vnd zoch durch vnwegsame Ort /
+13:19 vnd füret sein Volck fur die festung Bethzura der Jüden / die nicht besetzt war. Aber er ward da auch in die flucht geschlagen / vnd richtet nichts aus / vnd nam schaden /
+13:20 Denn Judas schicket alle notdurfft in die Festunge.
+13:21 ES war aber einer vnter den Jüden Rodocus / der verriet den Feinden alle heimligkeit / Aber man verkundschafft jn / vnd fieng jn / vnd jagten jn dauon.
+13:22 DArnach ward der König anders zu rat / vnd machet frieden mit den zu Bethzura / vnd zoch dauon / vnd schlug sich mit Juda / vnd verlor die Schlacht.
+13:23 Vnd weil er erfaren hatte / das Philippus abgefallen war / den er hinder sich zu Antiochia zum Stadhalter gelassen hatte / erschrack er seer. Vnd lies mit den Jüden handeln / vnd vertrug sich mit jnen / vnd schwur den Vertrag zu halten / vnd war also jr Freund. Vnd opffert vnd ehret den Tempel / vnd hielt sich freundlich gegen die Stad /
+13:24 vnd nam Maccabeum an zum Freund / vnd machet jn zum Heubtman von Ptolemaide an bis an die Gerrener.
+13:25 ALs aber der König gen Ptolemais kam / sahen die Ptolemaier den Vertrag nicht gerne / Denn sie besorgten sich / man würde jnen nicht glauben halten gleich wie sie nicht hatten glauben gehalten.
+13:26 Da trat Lysias öffentlich auff / vnd entschüldigt den König / vnd beredet sie / das sie zu frieden waren / vnd stillet sie / das sie sich alles guts zu jnen versehen solten / Darnach reiset er wider zurück gen Antiochia. So ists mit dieses Königs reise / vnd wider heimzuge / gangen.

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 11
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 DA antwortet Zophar von Naema / vnd sprach /
+NOTE: Zophar.
+11:2 Wenn einer lang geredt / mus er nicht auch hören? Mus denn ein Wesscher jmer recht haben?
+11:3 Müssen die Leute deinem grossen schwetzen schweigen / das du spottest / vnd niemand dich bescheme?
+11:4 Du sprichst / Meine rede ist rein / vnd lauter bin ich fur deinen augen.
+11:5 Ah das Gott mit dir redet / vnd thet seine lippen auff.
+11:6 Vnd zeigete die heimliche weisheit / Denn er hette noch wol mehr an dir zu thun / auff das du wissest / das er deiner sünde nicht aller gedenckt.
+11:7 Meinstu / das du so viel wissest / als Gott weis / vnd wöllest alles so volkömlich treffen / als der Allmechtige?
+11:8 Er ist höher denn der Himel / was wiltu thun? Tieffer denn die Helle / was kanstu wissen?
+11:9 Lenger denn die Erde / vnd breiter denn das Meer.
+11:10 So er sie vmbkeret oder verbürge / oder in einen Hauffen würffe / wer wils jm wehren?
+11:11 Denn er kennet die losen Leute / Er sihet die vntugent / vnd solts nicht mercken?
+11:12 Ein vnnützer Man blehet sich / vnd ein geborn Mensch wil sein wie ein junges Wild.
+NOTE: Das ist / Frey vnd seins willens.
+11:13 WEnn du dein hertz hettest gericht / vnd deine hende zu jm ausgebreitet.
+11:14 Wenn du die vntugent / die in deiner hand ist / hettest ferne von dir gethan / das in deiner Hütten kein vnrecht bliebe.
+11:15 So möchtestu dein andlitz auffheben on taddel / vnd würdest fest sein vnd dich nicht fürchten.
+11:16 Denn würdestu der mühe vergessen / vnd so wenig gedencken / als des wassers das fur vbergehet.
+11:17 Vnd die zeit deines Lebens würde auffgehen / wie der mittag / vnd das finster würde ein liechter morgen werden.
+11:18 Vnd dürfftest dich des trösten / das hoffnung da sey / vnd würdest mit ruge ins Grab komen.
+11:19 Vnd würdest dich legen / vnd niemand würde dich auffschrecken / vnd viel würden fur dir flehen.
+11:20 Aber die augen der Gottlosen werden verschmachten / vnd werden nicht entrinnen mügen / Denn jre hoffnung wird jrer Seelen feilen.

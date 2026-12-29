@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 19
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 VND er zoch hin ein / vnd gieng durch Jericho.
+19:2 Vnd sihe / da war ein Man / genant Zacheus / der war ein öberster der Zölner / vnd war reich /
+19:3 Vnd begerte Jhesum zusehen / wer er were / vnd kundte nicht fur dem Volck / Denn er war klein von person.
+19:4 Vnd er lieff fur hin / vnd steig auff einen Maulberbaum / auff das er jn sehe / Denn alda solt er durch komen.
+NOTE: συκάμινος morus est / supra cap. 17. συκομορέα ficus Aegyptia / non caprificus / a ficu et moro. Vide Atheneum lib. 2.
+19:5 Vnd als Jhesus kam an dieselbige stete / sahe er auff / vnd ward sein gewar / vnd sprach zu jm / Zachee / steig eilend ernider / Denn ich mus heute zu deinem Hause einkeren.
+19:6 Vnd er steig eilend ernider / vnd nam jn auff mit freuden.
+19:7 Da sie das sahen / murreten sie alle / das er bey einem Sünder einkeret.
+19:8 ZAcheus aber trat dar / vnd sprach zu dem HErrn / Sihe HErr / die helffte meiner Güter gebe ich den Armen / Vnd so ich jemand betrogen hab / das gebe ich vierfeltig wider.
+19:9 Jhesus aber sprach zu jm / Heute ist diesem hause Heil widerfaren / Sintemal er auch Abrahams son ist.
+19:10 Denn des menschen Son ist komen zu suchen vnd selig zu machen / das verloren ist.
+19:11 DA sie nu zuhöreten / saget er weiter eine Gleichnis / darumb / das er nahe bey Jerusalem war / vnd sie meineten / Das reich Gottes solt also balde offenbart werden.
+19:12 Vnd sprach / Ein Edeler zoch von ferne in ein Land / das er ein Reich einneme / vnd denn widerkeme.
+19:13 Dieser foddert zehen seiner Knechte / vnd gab jnen zehen Pfund / vnd sprach zu jnen / Handelt / bis das ich widerkome.
+19:14 Seine Bürger aber waren jm feind / vnd schicketen Botschafft nach jm / vnd liessen jm sagen / Wir wolen nicht / das dieser vber vns herrsche.
+XREF: Mat. 25.
+19:15 VND es begab sich / da er widerkam / nach dem er das Reich eingenomen hatte / hies er dieselbigen Knechte foddern / welchen er das Geld gegeben hatte / Das er wüsste / was ein jglicher gehandelt hette.
+19:16 Da trat erzu der Erste vnd sprach / Herr / dein Pfund hat zehen Pfund erworben.
+19:17 Vnd er sprach zu jm / Ey du fromer Knecht / dieweil du bist im geringsten trew gewesen / soltu macht haben vber zehen Stedte.
+19:18 Der ander kam auch / vnd sprach / Herr / dein Pfund hat fünff Pfund getragen.
+19:19 Zu dem sprach er auch / Vnd du solt sein vber fünff Stedte.
+19:20 VND der dritte kam / vnd sprach / Herr / sihe da / hie ist dein Pfund / welchs ich habe im Schweistuch behalten /
+19:21 Jch furchte mich fur dir / Denn du bist ein harter Man / Du nimpst / das du nicht gelegt hast / vnd erndtest / das du nicht geseet hast.
+19:22 Er sprach zu jm / Aus deinem munde richte ich dich / du Schalck / Wustestu / das ich ein harter Man bin / neme das ich nicht gelegt habe / vnd erndte / das ich nicht geseet habe /
+19:23 Warumb hastu denn mein Geld nicht in die Wechselbanck gegeben? Vnd wenn ich komen were / hette ichs mit wucher erfoddert.
+19:24 VND er sprach zu denen / die da bey stunden / Nemet das Pfund von jm / vnd gebets dem / der zehen pfund hat.
+19:25 Vnd sie sprachen zu jm / Herr / hat er doch zehen pfund.
+19:26 Jch sage euch aber / Wer da hat / dem wird gegeben werden / Von dem aber / der nicht hat / wird auch das genomen werden das er hat.
+19:27 Doch jene meine Feinde / die nicht wolten / das ich vber sie herrschen solte / bringet her / vnd erwürget sie fur mir.
+19:28 Vnd als er solchs saget / zoch er fort / vnd reisete hinauff gen Jerusalem.
+19:29 VND es begab sich / als er nahet gen bethphage vnd Bethanien / vnd kam an den Oleberg / sandte er seiner Jünger zween /
+19:30 vnd sprach / Gehet hin in den Marckt / der gegen euch ligt / Vnd wenn jr hin ein kompt / werdet jr ein Füllen angebunden finden / auff welchem noch nie kein Mensch gesessen ist / Löset es ab / vnd bringets.
+19:31 Vnd so euch jemand fraget / Warumb jrs ablöset? So saget also zu jm / Der HErr darff sein.
+19:32 Vnd die gesandten giengen hin / vnd funden wie er jnen gesagt hatte.
+19:33 Da sie aber das Füllen ablöseten / sprachen seine Herrn zu jnen / warumb löset jr das Füllen ab?
+19:34 Sie aber sprachen / Der HErr darff sein.
+19:35 Vnd sie brachtens zu Jhesu / vnd worffen jre Kleider auff das Füllen / vnd satzten Jhesum drauff.
+19:36 Da er nu hin zoch / breiteten sic jre Kleider nuff den weg.
+XREF: Math. 21; Mar. 11; Joh. 12.
+19:37 VND da er nahe hin zu kam / vnd zoch den Oleberg erab / fieng an der gantze Hauffe seiner Jünger / mit freuden Gott zu loben mit lauter stimme / vber alle Thaten / die sie gesehen hatten /
+19:38 vnd sprachen / Gelobet sey der da kompt ein König in dem Namen des HERRN / Friede sey im Himel / vnd Ehre in der Höhe.
+19:39 Vnd etliche Phariseer im Volck sprachen zu jm / Meister straffe doch deine Jünger.
+19:40 Er antwortet / vnd sprach zu jnen / Jch sage euch / Wo diese werden schweigen / so werden die Steine schreien.
+19:41 VND als er nahe hinzu kam / sahe er die Stad an / vnd weinet vber sie /
+19:42 vnd sprach / Wenn du es wüstest / So würdestu auch bedencken / zu dieser deiner zeit / was zu deinem Friede dienet. Aber nu ists fur deinen augen verborgen.
+19:43 Denn es wird die zeit vber dich komen / das deine Feinde werden vmb dich / vnd deine Kinder mit dir / eine Wagenburg schlahen / dich belegern / vnd an allen örten engsten /
+19:44 Vnd werden dich schleiffen vnd keinen Stein auff dem andern lassen / Darumb / das du nicht erkennet hast die zeit darinnen du heimgesucht bist.
+19:45 VND er gieng in den Tempel / vnd fieng an auszutreiben die darinnen verkaufften vnd kaufften /
+19:46 vnd sprach zu jnen / Es stehet geschrieben / Mein Haus ist ein Bethaus / Jr aber habts gemacht zur Mördergruben.
+19:47 Vnd leret teglich im Tempel. Aber die Hohenpriester vnd Schrifftgelerten / vnd die Furnemesten im Volck / trachten jm nach / das sie jn vmbbrechten /
+19:48 Vnd funden nicht / wie sie jm thun solten / Denn alles Volck hieng jm an / vnd höret jn.
+XREF: Matt. 21; Mar. 11; Jesa. 56.

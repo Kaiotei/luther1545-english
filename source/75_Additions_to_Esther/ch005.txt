@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 5
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 ARtaxerxes der grosse König / von Jndia bis in Morenland / Embeut den hundert vnd sieben vnd zwenzig Fürsten / sampt den Vnterthanen seinen Grus.
+5:2 WJr befinden / das viel sind / welche der Fürsten gnade misbrauchen / vnd von den ehren / so jnen widerferet / stoltz vnd böse werden. Also das sie nicht allein die Vnterthanen pochen / sondern auch gedencken die Herrn selbs / von denen sie erhöret sind / vnter die füsse zu tretten.
+NOTE: Also hat ein Marggraue zu Meissen gesagt / Ein Fürst dürfft sich nicht so seer fürchten fur denen / so fern von jm weren / als fur denen / so jm auff dem fuss nachgehen. Denn die selben wolten jm gerne auff den kopff tretten.
+5:3 Vnd thun nicht allein wider natürliche billigkeit / durch vndanckbarkeit / Sondern sind durch hoffart so verblendet / das sie auch meinen / Gott (der auff die Fromen sihet) straffe solche vntrewe nicht.
+5:4 Sie betriegen auch frome Fürsten / auff das sie vnschüldig blut vergiessen / Vnd die jnen / so trewlich vnd redlich dienen in alles vnglück bringen möchten.
+5:5 Welcher Exempel man findet / nicht allein in den alten Geschichten / Sondern auch noch teglich erferet / wie viel solch vntrewe Rete vnglück stifften.
+5:6 WEil vns denn gebürt darauff zusehen / Das hinfurt friede im Reich bleibe /
+5:7 Müssen wir nach gelegenheit der sachen / zu weilen / die Gebot endern / wo wirs anders finden / denn wir bericht waren / vnd nicht zugeschwinde faren.
+5:8 NAch dem nu Haman / der son Hamadathi aus Macedonia / vnd nicht der Persen geblüt / auch nicht vnser gütigen art / sondern bey vns ein Gast ist / Dem wir (wie wir pflegen gegen alle Nation) alle gnade erzeigt / vnd also erhöhet haben / Das wir jn vnsern Vater nenneten / vnd von jederman / als der Nehest nach dem Könige / geehret ward / Jst er so stoltz worden / Das er sich vnterstanden hat / vns vmb vnser Königreich vnd Leben zu bringen.
+5:9 Denn er hat Mardocheum (der durch seine trew vnd wolthat vnser leben errettet hat) vnd vnser vnschüldige Gemalh die königin Esther / sampt jrem gantzen Volck / felschlich vnd böslich verklaget / das sie alle solten vmbbracht werden. Vnd als denn / wenn die hinweg weren / die vns bewaren / hat er gedacht / vns auch zu erwürgen / vnd der Persen reich an die Macedonier zu bringen.
+5:10 WJr befinden aber / Das die Jüden / welche der veriagte Bube / wolt tödten lassen / vnschüldig sind / gute Gesetz haben / vnd Kinder des höhesten / grössesten vnd ewigen Gottes sind / der vnsern Vorfaren vnd vns dis Reich gegeben hat / vnd noch erhelt.
+5:11 Darumb solt jr euch nicht halten nach dem Brieffe / welchen Haman ausbracht hat /
+5:12 Denn vmb solcher That willen ist er mit alle seinem Geschlecht fur dem thor zu Susan an den Galgen gehengt / Vnd hat jm also Gott bald vergolten / wie ers verdienet hat.
+5:13 ABer dis Gebot / das wir euch jtzt zuschicken / solt jr in allen Stedten verkündigen / Das die Jüden mögen / jr Gesetze frey halten.
+5:14 Vnd wo man jnen gewalt thun wolt / am dreizehenden tage des zwelfften monden / der da heisset Adar / Da solt jr sie schützen / das sie sich an jenen rechen mögen / Denn den selbigen tag / hat jnen der allmechtige Gott zur freuden gemacht / daran sie / das ausserwelete Volck / solten vmbkomen sein.
+5:15 DArumb solt auch jr / neben andern Feiertagen / diesen tag feiren / in allen freuden / Auff das es vns wolgehe / vnd allen / so den Persen trew sind / Vnd ein Exempel sey / wie vntrew gestrafft werde.
+5:16 Welchs Land aber oder Stad / dis Gebot nicht halten wird / die sol mit schwert vnd fewr vertilget werden / also / das weder Mensch noch Thier / noch Vogel hinfort drinnen wonen könne.

@@ -1,0 +1,73 @@
+# Luther 1545 (Letzte Hand) — Additions to Daniel (xDaniel) 1
+# German short name: xDan
+# Folder: 74_Additions_to_Daniel
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 There was a man at Babylon, named Joiakim,
+1:2 who had a wife who was called Susanna, a daughter of Helkia. She was very beautiful, and besides God-fearing;
+1:3 for she had pious parents, who had instructed her according to the Law of Mose.
+1:4 And her husband Joiakim was very rich, and had a beautiful garden at his house. And the Jews always came together with him, because he was the foremost man among them all.
+1:5 But in that same year two elders out of the people were set as judges. Those were such people of whom the LORD had said, Their judges practise all wickedness at Babylon.
+1:6 Those same came daily to Joiakim, and whoever had a matter had to come there before them.
+1:7 And when the people was gone away, about midday, Susanna was wont to go into her husband's garden.
+1:8 And when the elders saw her go in daily, they were inflamed toward her with evil pleasure,
+1:9 and became fools over it, and threw their eyes so entirely on her that they could not look to heaven, and thought neither of God's word nor of punishment.
+1:10 But they were both alike inflamed toward her,
+1:11 and were ashamed to reveal it to one another, and each one would gladly have played the lover with her.
+1:12 And they waited daily with diligence for her, so that they might only see her. But one said to the other,
+1:13 Well, let us go home; for it is now time to eat.
+1:14 And when they had gone from one another, each one afterward turned again, and they came together again at the same time. Now when one asked the other, they both confessed their evil pleasure. After that they became one with one another, to wait for this, when they might find the woman alone.
+1:15 And when they had appointed a convenient day, to lurk for her, Susanna came with the two maids, as her custom was, into the garden, to wash herself; for it was very hot.
+1:16 And there was no human in the garden, except these two elders, who had hidden themselves secretly, and lurked for her.
+1:17 And she said to her maids, Fetch me balsam and soap, and shut the garden, so that I wash myself.
+1:18 And the maids did as she had commanded them, and shut the garden, and went out at the back door, so that they brought her what she would have. And they did not become aware of the men; for they had hidden themselves.
+1:19 Now when the maids were out, the two elders came forth, and ran to her, and said,
+1:20 See, the garden is shut, and no one sees us, and we are inflamed in your love. Therefore do our will.
+1:21 But if you will not, we will confess against you, that we have found a young fellow alone with you, and that you have therefore sent your maids out.
+1:22 Then Susanna sighed, and said, Ah, how I am in so great a distress. For if I do such, I am of death. But if I do it not, I do not come out of your hands.
+1:23 Yet I will rather come innocently into the hands of humans than sin against the LORD.
+1:24 And she began to cry aloud. But the elders also cried over her,
+1:25 and the one ran to the door of the garden, and opened it.
+1:26 Now when the household heard such a cry, they ran out into the garden at the back door, to see what had befallen her.
+1:27 And the elders began to say of her, so that the servants were ashamed on their account; for the like had never before been heard of Susanna.
+1:28 And the other day, when the people came together in the house of Joiakim her husband, the two elders also came, full of false trick against Susanna, so that they helped her to death,
+1:29 and said to all the people, Send, and let Susanna, the daughter of Helkia, Joiakim's wife, be fetched here.
+1:30 And when she had been summoned, she came with her parents and children, and her whole kinship.
+1:31 But she was very tender and beautiful.
+1:32 Therefore these villains told her veil to be torn away, with which she was covered, so that they delighted themselves in her beauty.
+1:33 And all who stood by her, and those who knew her, wept for her.
+1:34 And the two elders stepped up in the middle among the people, and laid the hands on her head.
+1:35 But she wept, and lifted the eyes up to heaven; for her heart had a trust in the LORD.
+1:36 And the elders began and said, When we both went about alone in the garden, she came in with two maids, and shut the garden, and sent the maids from her.
+1:37 Then a young fellow came to her, who had hidden himself, and lay down with her.
+1:38 But when we, in a corner in the garden, saw such shame, we ran hurrying to them, and found them with one another.
+1:39 But we could not overpower the fellow; for he was too strong for us, and thrust the door open, and sprang away.
+1:40 But we seized her, and asked who the young fellow was. But she would not tell it to us. Such we witness.
+1:41 And the people believed the two, as judges and chiefs in the people, and sentenced Susanna to death.
+1:42 But she cried with a loud voice, and said, LORD, eternal God, you who know all secrets, and know all things beforehand, before they happen,
+1:43 you know that these have given false witness against me. And now see, I must die, though I am innocent of such, that they have wickedly lied over me.
+1:44 And God heard her calling.
+1:45 And when one led her to death, God stirred up the spirit of a young boy, who was called Daniel. He began to call aloud,
+1:46 I will be innocent of this blood.
+1:47 And all the people turned around to him, and asked him what he meant with such words.
+1:48 But he stepped among them, and said, Are you of Jsrael such fools, that you condemn a daughter of Jsrael before you search the matter out, and become sure?
+1:49 Turn back again before the judgment; for these have spoken false witness against her.
+1:50 And all the people turned hurrying back again. And the elders said to Daniel, Sit down here with us, and report to us, because God summons you to such a judge's office.
+1:51 And Daniel said to them, Put them apart from one another. So I will hear each one specially.
+1:52 And when they had been put apart from one another, he summoned the one, and said to him, You evil old knave, now your sins hit you, which you have practised before,
+1:53 when you spoke an unrighteous verdict, and condemned the innocent, but spoke the guilty free, though the LORD has commanded, You shall not kill the pious and innocent.
+1:54 If you have now seen this one, say, Under what tree have you found them with one another? But he answered, Under a linden.
+NOTE: In the Greek it stands, under a schinos, which is called in Latin lentiscus, and is the tree from which the gum flows that one names mastic. But because the tree is not known to us Germans, one has had to take another for it.
+1:55 Then Daniel said, O right. The angel of the LORD will find you, and smash you; for with your lie you bring yourself about your life.
+1:56 And when this one was away, he told the other also to come before him, and said to him, You of Canaan's kind, and not of Juda, the beauty has befooled you, and the evil pleasure has turned your heart.
+1:57 So you have dealt with the daughters of Jsrael, and they have had to do your will out of fear. But this daughter of Juda has not consented to your wickedness.
+1:58 Now say, Under what tree have you seized them with one another? But he answered, Under an oak.
+1:59 Then Daniel said, O right. The angel of the LORD will mark you, and will hew you to pieces; for with your lie you bring yourself about your life.
+1:60 Then all the people began to call with a loud voice, and praised God, who helps those who hope and trust in him.
+1:61 And they stepped up against the two elders, because Daniel had convicted them out of their own words, that they were false witnesses,
+1:62 and did to them according to the Law of Mose, as they had incurred guilt against their neighbor, and killed them. So that same day the innocent blood was rescued.
+1:63 But Helkia, together with his wife, praised God for Susanna their daughter, with Joiakim her husband and the whole kinship, that nothing dishonorable was found in her.
+1:64 And Daniel became great before the people, from that day on, and afterward on and on.

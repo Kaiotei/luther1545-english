@@ -1,0 +1,62 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 7
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 JM hundert vnd ein vnd funffzigsten jar / kam Demetrius Seleuci son von Rom widerumb in sein Königreich / vnd nam eine Stad ein am Meer mit wenig Volcks / vnd regiert da als ein König.
+7:2 Vnd da er in die Heubtstad Antiochia kam / fieng das Kriegsuolck Antiochum vnd Lysiam / die selben Demetrio zu vberantworten.
+7:3 Da aber solchs Demetrio angezeigt ward / gebot er / man solt sie nicht fur seine augen komen lassen /
+7:4 Darumb tödtet sie das Kriegsuolck. DA nu Demetrius das Reich innen hatte /
+7:5 kamen zu jm viel Gottlose vnd abtrünnige Leute aus Jsrael / vnd war der furnemeste vnter jnen Alcimus / der were gerne Hoherpriester worden.
+7:6 Diese verklagten Judam vnd jr eigen Volck / vnd sprachen / Judas vnd seine Brüder haben alle / so dir wolten gehorsam sein / vmbbracht / oder aus vnserm Lande veriaget.
+7:7 Darumb sende jemand dahin / dem du vertrawest / vnd las besehen / wie sie vns / vnd des Königs land verderbet haben / vnd las sie vnd allen jren Anhang straffen.
+7:8 DArumb macht der König Bacchiden seinen freund / der im Reich gewaltig war / vnd dem der König viel vertrawet / zum Heubtman vber das gantze land disseid des Euphratis /
+7:9 vnd schickte mit jm den abtrünnigen Alcimum den er zum Hohenpriester gemacht hatte / vnd befalh jm das volck Jsrael zu straffen.
+7:10 Vnd sie zogen ins land Juda mit einem grossen Heer / vnd schickten Botschafft zu Juda vnd seinen Brüdern / vom Frieden zu handeln / Vnd stelleten sich / als wolten sie frieden mit jnen halten /
+7:11 Aber es war eitel betrug. Darumb gleubet jnen Judas nicht / Denn er sahe / das sie wol gerüstet waren vnd ein gros Heer mit sich füreten.
+7:12 ABer viel Priester kamen zu Alcimo vnd Bacchide / vnd viel von den Fromen in Jsrael /
+7:13 die versahen sich guts zu Alcimo / vnd begereten frieden /
+7:14 vnd sprachen / Alcimus ist ein Priester aus dem geschlechte Aaron / er wird vns kein vntrew beweisen.
+7:15 Vnd Alcimus saget jnen Frieden zu / vnd that einen Eid / vnd sprach / Wir wolten euch vnd ewre Freunde nicht beleidigen.
+7:16 Da sie jm also gleubten / Lies er sechzig aus jnen fahen / vnd tödtet sie alle auff einen tag / wie die Schrifft spricht /
+7:17 Das fleisch deiner Heiligen haben sie den Thieren gegeben / Sie haben Blut vergossen vmb Jerusalem vmbher / wie wasser / Vnd war niemand der sie begrub.
+7:18 Darumb kam eine seer grosse furcht vnd schrecken in das Volck / welches klaget / das weder glaube noch trewe in Alcimo were / Denn er hielt seinen Eid nicht.
+XREF: Psal. 79.
+7:19 VND Bacchides zog weg von Jerusalem / vnd belegert Bethzecha / Vnd sendet aus vnd lies viel fahen / so zuuor sich an jn ergeben / vnd von wegen der vntrew wider von jm flohen / vnd lies jr viel tödten / die warff er in eine grosse Gruben.
+7:20 Darnach befalh Bacchides das land Alcimo / vnd lies Kriegsvolck bey jm / vnd er zog wider zum König.
+7:21 Vnd Alcimus vnterstund sich mit gewalt Hoherpriester zu werden /
+7:22 vnd henget an sich alle Abtrünnigen in Jsrael / vnd bracht das land Juda mit gewalt vnter sich / vnd plaget das volck Jsrael seer hart.
+7:23 DA nu Judas sahe / das Alcimus vnd die Abtrünnigen aus Jsrael viel grosser schaden in Jsrael thaten /
+7:24 zog er abermal vmbher durch das gantze land Juda / vnd straffet die Abtrünnigen / vnd wehrete jnen das sie nicht mehr also im Lande hin vnd her ziehen thursten.
+7:25 DA aber Alcimus sahe / das Judas vnd sein Volck wider gewaltig war / vnd das er jnen nicht widerstehen kund / zog er wider zum König / vnd verklagte sie hart.
+7:26 Darumb sendet der König einen grossen fürsten Nicanor dahin der dem volck Jsrael seer gram war / vnd gebot jm / das volck Jsrael gantz zuuertilgen.
+7:27 VND Nicanor zog mit einem grossen Heer gen Jerusalem / vnd schickte Boten zu Juda vnd seinen Brüdern betrieglich / die sich stellen solten / als wolt er Frieden mit jnen halten / vnd sprechen /
+7:28 Wir wollen frieden mit einander halten / ich vnd jr / vnd wil mit wenig Volck komen friedlich / das ich dich anspreche.
+7:29 Also kam Nicanor zu Juda / vnd sie empfiengen vnd sprachen einander friedlich an / Aber es war bestellet / das man den Judam da fahen solt.
+7:30 Dis ward Juda verkundschafft / das Nicanor darumb zu jm komen were / jn mit diesem betrug zu fahen / Darumb hütet er sich fur jm / vnd wolt nicht mehr zu jm komen.
+7:31 VND da Nicanor merckt / das sein furnemen war offenbar worden / zog er wider Juda / vnd that eine Schlacht mit jm bey Caphar Salama.
+7:32 Da verlor Nicanor fünff tausent Man / vnd sein Heer muste fliehen auff Dauids burg.
+7:33 Darnach kam Nicanor auch zum Heiligthum auff den berg Sion / vnd die Priester vnd die Eltesten giengen eraus / jn friedlich zu empfahen / vnd jm zuzeigen / das sie fur den König grosse Opffer theten.
+7:34 Aber Nicanor verspottet sie mit jrem Gottesdienst / vnd lestert vnd entheiliget die Opffer /
+7:35 Vnd schwur einen Eid / vnd sprach / Werdet jr mir Judam vnd sein Heer nicht vberantworten in meine hand / So wil ich dieses Haus verbrennen / so bald ich glücklich widerumb herkome / Vnd zog weg mit grossem grimme.
+7:36 ABer die Priester giengen hinein / vnd tratten fur den Altar im Tempel vnd weineten / vnd sprachen /
+7:37 Ah HERR / dieweil du dieses Haus erwelet hast / das man dich da anruffen / vnd von dir predigen sol /
+7:38 So bitten wir / du wollest an diesem Nicanor vnd seinem Heer rach vben / Vnd daran gedencken / das sie dein Heiligthum vnd dich gelestert haben / vnd wollest sie aus dem Lande veriagen vnd vertilgen.
+7:39 VND Nicanor zog von Jerusalem weg / vnd lagert sich bey Bethoron / Da kam noch ein Heer aus Syria zu jm / jm zu helffen.
+7:40 Aber Judas lagert sich gegen jm bey Adasar mit drey tausent Man / vnd betet zu Gott / vnd sprach also.
+7:41 HERR Gott / Da dich die Boten des königes Sennaherib lesterten / schicktest du einen Engel / der schlug tod / hundert vnd fünff vnd achzig tausent man.
+7:42 Also schlag diese vnser Feinde heute vor vnsern augen / vnd richt diesen Nicanor nach seiner grossen missethat / Das ander Leute erkennen / Das du jn darumb gestrafft hast / das er dein Heiligthum gelestert hat.
+XREF: 4. Reg. 19.
+7:43 VND am dreizehenden tag des monats Adar / thaten sie eine Schlacht mit einander / vnd Nicanor kam zum aller ersten vmb.
+NOTE: Jst der monat Februarius / nach dem Mond gerechnet.
+7:44 Vnd da sein Heer solchs sahe / worffen sie die Woffen von sich vnd flohen.
+7:45 Aber Judas jaget jnen nach eine Tagreise von Adasar bis gen Gaza / vnd lies drometen /
+7:46 das das Volck aus allen Flecken vmbher auff dem Lande eraus zu jm lieffe / vnd hülffe die Feinde schlagen / vnd kamen zu Juda vnd hielten sich wider zu jm. Also ward das Heer Nicanoris geschlagen / vnd kam niemand dauon.
+7:47 Vnd Judas plündert sie / vnd füret den Raub mit sich weg. DEm Nicanor aber lies er den Kopff abhawen / vnd die rechte Hand / die er zum Eid ausgereckt hatte / da er lestert / vnd dem Heiligthum drewet / vnd lies beide Kopff vnd Hand mit füren / vnd zu Jerusalem auffhengen.
+7:48 Da ward das Volck wider seer frölich / vnd feireten diesen Tag mit grossen freuden.
+7:49 Vnd verordneten / das man jerlich diesen tag / nemlich / den dreizehenden tag des monden Adar feiren solte.
+7:50 Also ward wider Friede im lande Juda eine kleine zeit.
+XREF: 2. Mac. 15.

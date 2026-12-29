@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 22
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 EJn fauler Mensch / ist gleich wie ein Stein / der im kot ligt /
+22:2 Wer jn auff hebt / der mus die Hende wider wisschen.
+22:3 EJn vngezogen Son / ist seinem Vater eine vnehre.
+22:4 Ein vernünfftige Tochter / kriegt wol einen Man / Aber ein vngeratene Tochter / lesst man sitzen / vnd sie bekümmert jren Vater.
+22:5 Vnd welche wilde ist / die ist beide dem Vater vnd Man eine vnehre / Vnd wird von beiden gehasset.
+22:6 EJn rede / so zur vnzeit geschicht / reimet sich eben / wie ein Seitenspiel / wenn einer trawrig ist / Straff vnd lere / sol man zu rechter zeit vben.
+22:7 WEr einen Narren leret / der flicket Scherben zusamen / vnd thut eben / als wenn man einen / aus einem tieffen Schlaff weckt.
+22:8 Wer mit einem Narren redet / der redet mit einem Schlaffenden /
+22:9 Wens aus ist / so spricht er / Was ists?
+22:10 VBer einen Todten pfleget man zu trawren / denn er hat das Liecht nicht mehr / Aber vber einen Narren solt man trawren / das er keinen verstand hat.
+22:11 Man sol nicht zu seer trawren vber den Todten / Denn er ist zu Ruge komen /
+22:12 Aber des Narren leben ist erger / denn der tod.
+22:13 Sieben tage trawret man vber einen Todten / Aber vber einen Naren vnd Gottlosen / jr lebenlang.
+22:14 REde nicht viel mit einem Narren / vnd gehe nicht viel vmb mit einem Vnuerstendigen.
+22:15 Halte dich von jm / Das du nicht in einen schweis gefürt / vnd von seinem vnflat bekleckt werdest /
+NOTE: Gut Gesellen vnd Freunde / füren manchen in ein Bad etc.
+22:16 Weiche nur von jm / so bleibestu mit frieden / vnd komest nicht in angst vnd not vber seiner Torheit.
+22:17 Was ist schwerer denn bley? Vnd wie wil man einen Narren anders heissen den Bley?
+22:18 Es ist leichter / sand / saltz vnd eisen tragen / denn einen vnuerstendigen Menschen.
+22:19 GLeich wie ein Haus / das fest in einander verbunden ist / nicht zufellt / vom Sturmwind / Also auch ein hertz das seiner Sachen gewis ist / das fürcht sich fur keinem schrecken.
+22:20 GLeich wie der schöne Tünch / an der schlechten Wand / wider den Regen /
+22:21 vnd ein Zaun auff hohem Berge / wider den Wind / nicht kan bestehen.
+22:22 Also stehet das blöde hertz des Narren in seinem fürnemen / wider kein erschrecken.
+22:23 WEnn man das auge drückt / so gehen threnen heraus /
+22:24 Vnd wenn man einem das Hertz trifft / so lesst er sich mercken.
+22:25 WEr vnter die Vogel wirfft / der scheucht sie weg / Vnd wer seinen Freund schmehet / der zertrennet die Freundschafft.
+22:26 WEnn du gleich ein Schwert zückest / vber deinen Freund / so machstu es nicht so böse (als mit schmehen) Denn jr könnet wol wider Freunde werden /
+22:27 wenn du jn nicht meidest / vnd redest mit jm. Denn man kan alles versünen / Ausgenomen die schmach / verachtung / offenbarung der heimligkeit / vnd böse tück / Solche stücke veriagen den Freund.
+22:28 BLeib trew deinem Freund / in seiner Armut / Das du dich mit jm frewen mügest / wens jm wolgehet.
+22:29 HAlt feste bey jm / wens jm vbel gehet / Auff das du seines Glücks auch geniessen mügest.
+22:30 DEr Rauch vnd dampff gehet vorher / wenn ein Fewr brennen wil / Also kompts vom schmehen / zum blutuergiessen.
+22:31 SCheme dich nicht deinen Freund zuschützen / Vnd meide jn nicht /
+22:32 Widerferet dir etwas Böses von jm / So wird sich fur jm hüten wers höret.
+22:33 ODas ich künde ein schlos an meinen Mund legen / vnd ein fest siegel auff mein Maul drücken / Das ich da durch nicht zu fal keme / vnd meine Zunge mich nicht verderbet.

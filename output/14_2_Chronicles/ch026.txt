@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 26
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 Then all the people of Juda took Vsia, who was sixteen years old, and made him king in place of his father Amazja.
+26:2 He built Eloth and brought it back to Juda, after the king had fallen asleep with his fathers.
+26:3 Vsia was sixteen years old when he became king, and reigned fifty-two years at Jerusalem. His mother was called Jechalja, of Jerusalem.
+26:4 And he did what pleased the LORD, as his father Amazja had done.
+26:5 And he sought God as long as Sacharja lived, the teacher in the visions of God; and as long as he sought the LORD, God let him succeed.
+NOTE: Visions are prophecies. He means to say that Sacharja was learned in Mose and the prophets, Samuel, Dauid, Gad, and the like.
+XREF: 4. Reg. 15.
+26:6 For he went out and fought against the Philistines, and tore down the walls of Gath and the walls of Jabne and the walls of Asdod, and built cities around Asdod and among the Philistines.
+26:7 For God helped him against the Philistines, against the Arabs, against those at GurBaal, and against the Meunites.
+26:8 And the Ammonites gave Vsia gifts, and he became famous as far as one comes into Egypt; for he became ever stronger and stronger.
+26:9 And Vsia built towers at Jerusalem at the Corner Gate and at the Valley Gate and at other corners, and fortified them.
+26:10 He also built castles in the wilderness and dug many wells; for he had many cattle, both in the meadows and on the plains, also farmers and vinedressers on the mountains and at Charmel; for he had a desire for farming.
+26:11 And Vsia had a force for battle that went into the army, of war-servants counted in number under the hand of Jeiel the scribe and of Maeseia the officer, under the hand of Hananja, of the chiefs of the king.
+26:12 And the number of the foremost fathers among the strong warriors was two thousand six hundred.
+26:13 And under their hand the army-might, three hundred thousand and seven thousand five hundred, fit for battle, in army-strength to help the king against the enemies.
+26:14 And Vsia provided for them, for the whole army, shields, spears, helmets, coats of mail, bows, and sling-stones.
+26:15 And he made at Jerusalem breastworks artfully, which should be on the towers and corners, to shoot with arrows and great stones. And his fame went far out, because he was helped in a special way, until he became mighty.
+26:16 And when he had become mighty, his heart exalted itself to his destruction; for he laid hands on the LORD his God, and went into the temple of the LORD to burn incense on the incense altar.
+26:17 But Asarja the priest went after him, and eighty priests of the LORD with him, honest people,
+26:18 and stood against Vsia the king and said to him: It does not belong to you, Vsia, to burn incense to the LORD, but to the priests, Aaron's children, who are sanctified to burn incense. Go out of the sanctuary; for you are laying hands where you should not, and it will be no honor to you before God the LORD.
+26:19 But Vsia became angry and had a censer in his hand. And when he grumbled with the priests, the leprosy broke out on his forehead before the priests in the house of the LORD, before the incense altar.
+26:20 And Asarja the chief priest turned his head toward him, and all the priests, and see, there he was leprous on his forehead; and they thrust him away from there. He also hurried himself to go out, for his plague was from the LORD.
+26:21 So Vsia the king was leprous until his death, and dwelt in a separate house, leprous; for he was cast out from the house of the LORD. But Jotham his son stood over the king's house and judged the people in the land.
+XREF: 4. Reg. 15.
+26:22 But what more is to be said of Vsia, both the first and the last, the prophet Jesaja the son of Amoz has written.
+26:23 And Vsia fell asleep with his fathers, and they buried him beside his fathers in the field by the burial place of the kings; for they said: He is leprous. And Jotham his son became king in his place.

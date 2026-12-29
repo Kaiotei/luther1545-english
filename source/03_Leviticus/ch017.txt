@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 17
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 VND der HERR redet mit Mose / vnd sprach /
+17:2 Sage Aaron vnd seinen Sönen / vnd allen kindern Jsrael / vnd sprich zu jnen / Das ists / das der HERR geboten hat.
+17:3 Welcher aus dem haus Jsrael ein ochsen oder lamb / oder zigen schlacht in dem Lager oder aussen fur dem Lager /
+17:4 vnd nicht fur die thür der Hütten des Stiffts bringet / das dem HERRN zum Opffer gebracht werde fur der Wonunge des HERRN / Der sol des bluts schüldig sein / als der blut vergossen hat / Vnd solcher Mensch sol ausgerottet werden aus seinem Volck.
+NOTE: Da sihestu / das er nicht wil eigen vnd selb erweleten Gottesdienst haben / ausser seinem geordenten Gottesdienst. Darumb nennet er einen solchen Opfferer / einen Mörder wie Jesa. 66. auch thut.
+17:5 DArumb sollen die kinder Jsrael jre Opffer / die sie auff dem freien feld opffern wollen / fur den HERRN bringen / fur die thür der Hütten des Stiffts / zum Priester / vnd alda jre Danckopffer dem HERRN opffern.
+17:6 Vnd der Priester sol das blut auff den Altar des HERRN sprengen / fur der thür der Hütten des Stiffts / vnd das fett anzünden zum süssen geruch dem HERRN.
+NOTE: Nicht sie selbs aus eigener walh vnd andacht.
+17:7 Vnd mit nicht jre Opffer hinfort den Feldteufeln opffern / mit den sie huren / Das sol jnen ein ewiges Recht sein bey jren Nachkommen.
+17:8 Darumb soltu zu jnen sagen / Welcher Mensch aus dem hause Jsrael / oder auch ein Frembdlinger der vnter euch ist / der ein Opffer oder Brandopffer thut /
+17:9 vnd bringts nicht fur die thür der Hütten des Stiffts / das ers dem HERR thue Der sol ausgerottet werden von seinem Volck.
+17:10 VND welcher Mensch / er sey vom haus Jsrael oder ein Frembdlinger vnter euch / jrgent Blut isset / wider den wil ich mein Andlitz setzen / vnd wil jn mitten aus seinem volck rotten.
+17:11 Denn des Leibs leben ist im blut / vnd ich habs euch zum Altar gegeben / das ewre Seelen damit versünet werden / Denn das blut ist die versünung furs leben.
+17:12 Darumb hab ich gesagt den kindern Jsrael / Keine Seele vnter euch sol blut essen / auch kein Frembdlinger der vnter euch wonet.
+XREF: Act. 15.; Leui. 3.; Deut. 12.
+17:13 VND welcher Mensch / er sey vom haus Jsrael oder ein Frembdlinger vnter euch / der ein Thier oder Vogel fehet auff der jaget / das man isset / der sol desselben blut vergiessen vnd mit erden zuscharren.
+17:14 Denn des Leibs leben ist in seinem blut / so lang es lebet / Vnd ich hab den kindern Jsrael gesagt / Jr solt keins leibs blut essen / Denn des leibs leben ist in seinem blut / Wer es isset / Der sol ausgerottet werden.
+17:15 Vnd welche Seele ein Ass oder was vom Wild zürissen ist / isset / er sey ein Einheimischer oder Frembdlinger / der sol sein kleid wasschen / vnd sich mit wasser baden / vnd vnrein sein bis auff den abend / so wird er rein.
+17:16 Wo er seine kleider nicht wasschen noch sich baden wird / So sol er seiner missethat schüldig sein.

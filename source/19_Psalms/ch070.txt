@@ -1,0 +1,14 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 70
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+70:1 Ein Psalm Dauids / vor zu singen / zum Gedechtnis.
+70:2 EJle Gott mich zu erretten / HERR mir zu helffen. Es müssen sich schemen vnd zu schanden werden / Die nach meiner Seelen stehen.
+70:3 Sie müssen zu rück keren vnd gehönet werden / Die mir vbels wündschen.
+70:4 Das sie müssen widerumb zuschanden werden / Die da vber mich schreien / Da / da.
+70:5 FRewen vnd frölich müssen sein an dir / die nach dir fragen / Vnd die dein Heil lieben / jmer sagen / Hoch gelobt sey Gott.
+70:6 Jch aber bin elend vnd arm / Gott eile zu mir / Denn du bist mein Helffer vnd Erretter / mein Gott verzeuch nicht.

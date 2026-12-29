@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 141
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+141:1 Ein Psalm Dauids. HERR ich ruffe zu dir / eile zu mir / Vernim meine stimme / wenn ich dich anruffe.
+141:2 Mein Gebet müsse fur dir tügen / wie ein Reuchopffer / Meine hende auffheben / wie ein Abendopffer.
+141:3 HERR behüte meinen mund / Vnd beware meine Lippen.
+141:4 Neige mein hertz nicht auff etwas böses / Ein gottlos wesen zu füren mit den Vbelthettern / Das ich nicht esse von dem das jnen geliebt.
+141:5 Der Gerechte schlahe mich freundlich vnd straff mich / Das wird mir so wol thun / als ein Balsam auff meinem heubt / Denn ich bete stets / das sie mir nicht schaden thun.
+141:6 Jre Lerer müssen gestürtzt werden vber einen Fels / So wird man denn meine Lere hören / das sie lieblich sey.
+141:7 VNser gebeine sind zustrewet bis zur Helle / Wie einer das Land zureisst vnd zuwület.
+141:8 Denn auff dich HERR HErr sehen meine augen / Jch traw auff dich / verstosse meine Seele nicht.
+141:9 Beware mich fur dem Stricke / den sie mir gelegt haben / Vnd fur der falle der Vbelthetter.
+141:10 Die Gottlosen müssen in jr eigen Netze fallen mit einander / Jch aber jmer fur vber gehen.

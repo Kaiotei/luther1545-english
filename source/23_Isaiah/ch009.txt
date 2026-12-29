@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 9
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 DAS Volck so im Finstern wandelt / sihet ein grosses liecht / vnd vber die da wonen im finstern Lande / scheinet es helle.
+9:2 Du machest der Heiden viel / Damit machestu der Freuden nicht viel. Fur dir aber wird man sich frewen / wie man sich frewet in der Erndte / Wie man frölich ist / wenn man Beute austeilet.
+9:3 Denn du hast das Joch jrer Last / vnd die Rute jrer Schulter / vnd den Stecken jres Treibers zubrochen / Wie zur zeit Midian.
+9:4 Denn aller Krieg mit vngestüm vnd blutig Kleid / wird verbrand vnd mit fewr verzeret werden.
+9:5 Denn Vns ist ein Kind geboren / ein son ist vns gegeben / welchs Herrschafft ist auff seiner Schulder / Vnd er heisst / Wunderbar / Rat / Krafft / Helt / ewig Vater / Friedfürst.
+9:6 Auff das seine Herrschafft gros werde / vnd des Friedes kein ende / Auff dem Stuel Dauid vnd seinem Königreiche / das ers zurichte vnd stercke / mit Gericht vnd Gerechtigkeit / von nu an bis in ewigkeit. Solchs wird thun der Eiuer des HERRN Zebaoth.
+XREF: 1. Cor. 15; Jud. 7; Luc. 1.
+9:7 DEr HErr hat ein wort gesand in Jacob / vnd ist in Jsrael gefallen /
+9:8 Das es sollen inne werden alles volck Ephraim / vnd die bürger zu Samaria / Die da sagen in hohmut vnd stoltzem sinn /
+9:9 Zigelsteine sind gefallen / Aber wir wollens mit Werckstücken widerbawen / Man hat Maulberbeume abgehawen / So wollen wir Cedern an die stat setzen.
+9:10 Denn der HERR wird des ReZins Kriegsvolck wider sie erhöhen / vnd jre Feinde zu hauff rotten /
+9:11 die Syrer fornen her / vnd die Philister von hinden zu / das sie Jsrael fressen mit vollem maul. Jn dem allen lesset sein zorn noch nicht abe / seine hand ist noch ausgereckt.
+9:12 So keret sich das volck auch nicht zu dem der es schleget / vnd fragen nichts nach dem HERRN Zebaoth.
+9:13 DARumb wird der HERR abhawen von Jsrael beide Kopff vnd Schwantz / beide Ast vnd Strumpff / auff einen tag.
+9:14 Die alten ehrlichen Leute sind der kopff / Die Propheten aber so falsch leren / sind der schwantz /
+9:15 Denn die Leiter dieses Volcks sind Verfürer / vnd die sich leiten lassen / sind verloren.
+9:16 Darumb kan sich der HErr vber jre junge Manschafft nicht frewen / noch jrer Waisen vnd Widwen erbarmen / Denn sie sind allzumal Heuchler vnd böse / vnd aller mund redet torheit. Jn dem allen lesset sein Zorn noch nicht abe / seine Hand ist noch ausgereckt.
+9:17 DEnn das Gottlose wesen ist angezündet wie Fewr / vnd verzeret Dornen vnd Hecken / vnd brennet wie im dicken Walde / vnd gibt hohen Rauch.
+9:18 Denn im zorn des HERRN Zebaoth ist das Land verfinstert / das das volck ist wie speise des fewrs / Keiner schonet des andern.
+9:19 Rauben sie zur Rechten / so leiden sie hunger / Essen sie zur Lincken / so werden sie nicht sat. Ein jglicher frisset das Fleisch seines arms /
+9:20 Manasse den Ephraim / Ephraim den Manasse / vnd sie beide mit einander wider Juda. Jn dem allen lesset sein Zorn nicht abe / seine Hand ist noch ausgereckt.

@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 12
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 And the LORD spoke with Mose and said,
+12:2 Speak with the children of Jsrael and say: When a woman receives seed and bears a little boy, then she shall be unclean seven days, as long as she suffers her sickness.
+NOTE: Law for her who bears a little boy or little girl.
+12:3 And on the eighth day one shall circumcise the flesh of his foreskin.
+12:4 And she shall stay at home thirty-three days in the blood of her cleansing. She shall touch nothing holy, and she shall not come to the sanctuary, until the days of her cleansing are over.
+12:5 But if she bears a little girl, then she shall be unclean two weeks, as long as she suffers her sickness, and she shall stay at home sixty-six days in the blood of her cleansing.
+XREF: Luc. 2.
+12:6 And when the days of her cleansing are over, for the son or for the daughter, she shall bring a yearling lamb as a burnt offering, and a young dove or turtledoves as a sin offering, to the priest before the door of the hut of the foundation.
+12:7 He shall offer it before the LORD and reconcile her; so she becomes clean from her flow of blood. That is the law for her who bears a little boy or little girl.
+12:8 But if her hand is not able for a sheep, then let her take two turtledoves or two young doves, one as a burnt offering, the other as a sin offering. So the priest shall reconcile her, that she become clean.
+XREF: Luc. 2.

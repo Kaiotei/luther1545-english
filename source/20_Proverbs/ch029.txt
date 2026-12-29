@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 29
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 WEr wider die straffe hals starrig ist / Der wird plötzlich verderben on alle Hülffe.
+29:2 Wenn der Gerechten viel ist / frewet sich das Volck / Wenn aber der Gottlose herrschet / seufftzet das volck.
+29:3 Wer Weisheit liebt / erfrewet seinen Vater / Wer aber mit Huren sich neeret / kompt vmb sein Gut.
+XREF: Luc. 15.
+29:4 EJn König richt das Land auff durchs Recht / Ein Geitziger aber verderbet es.
+NOTE: Der das Land schetzet.
+29:5 Wer mit seinem Nehesten heuchelt / Der breit ein Netz zu seinen fustappen.
+29:6 Wenn ein Böser sündiget / verstrickt er sich selbs / Aber ein Gerechter frewet sich vnd hat wonne.
+29:7 Der Gerechte erkennet die sache der Armen / Der Gottlos achtet kein Vernunfft.
+29:8 Die Spötter bringen frechlich eine Stad in vnglück / Aber die Weisen stillen den zorn.
+NOTE: Es faren offt die Rete frey hinein / fragen nichts darnach das sie eine Stad oder Fürsten in ein vnglück bringen / daraus sie in viel jaren nicht komen.
+29:9 Wenn ein Weiser mit eim Narren zu handeln kompt / Er zürne oder lache / So hat er nicht ruge.
+29:10 Die Blutgirigen hassen den Fromen / Aber die Gerechten süchen seine Seele.
+29:11 Ein Narr schütt seinen Geist gar aus / Aber ein Weiser helt an sich.
+29:12 Ein Herr der zu lügen lust hat / Des Diener sind alle gottlos.
+29:13 Arme vnd Reichen begegen einander / Aber beider augen erleuchtet der HERR.
+NOTE: Heisst hie einen reichen der wuchern kan / wie sie denn gemeiniglich alle wuchern / Wie Jsa. 53. den reichen auch Gottlos nennet.
+NOTE: Tröstet vnd gibt gnug.
+29:14 Ein König der die Armen trewlich richtet / Des thron wird ewiglich bestehen.
+29:15 Rute vnd straffe gibt Weisheit / Aber ein Knabe jm selbs gelassen schendet seine Mutter.
+29:16 Wo viel Gottlosen sind / da sind viel sünde / Aber die Gerechten werden jren fal erleben.
+29:17 Züchtige deinen son / so wird er dich ergetzen / Vnd wird deiner Seelen sanfft thun.
+NOTE: Kinder straffe.
+29:18 Wenn die Weissagung aus ist / wird das Volck wild vnd wüst / Wol aber dem der das Gesetze handhabet.
+NOTE: On Gottes wort kan der Mensch nichts anders thun / denn Abgötterey vnd seinen willen treiben.
+29:19 Ein Knecht lesst sich mit worten nicht züchtigen / Denn ob ers gleich verstehet / nimpt er sichs doch nicht an.
+29:20 Sihestu einen schnell zu reden / Da ist am Narren mehr hoffnung / denn an jm.
+29:21 Wenn ein Knecht von jugent auff zertlich gehalten wird / So wil er darnach ein jungkherr sein.
+29:22 Ein zornig Man richtet hadder an / Vnd ein Grimmiger thut viel sünde.
+29:23 Die hoffart des Menschen wird jn stürtzen / Aber den Demütigen wird Ehre empfahen.
+XREF: Hiob. 22.
+29:24 Wer mit Dieben teil hat / höret fluchen / vnd sagets nicht an / Der hasset sein Leben.
+29:25 Fur Menschen sich schewen bringet zu fall / Wer sich aber auff den HERRN verlesset / wird beschützt.
+29:26 Viel suchen das angesicht eins Fürsten / Aber eins jglichen Gericht kompt vom HERRN.
+NOTE: Auff Fürsten gnade sich verlassen / on Gott / das ist vmb sonst.
+29:27 Ein vngerechter Man ist dem Gerechten ein grewel / Vnd wer rechts wegs ist / der ist des Gottlosen grewel.

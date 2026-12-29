@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 32
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+32:1 Behold, a king will reign to establish righteousness, and princes will rule to administer justice,
+32:2 so that everyone will be as one who is protected from the wind, and as one who is hidden from the downpour, like the streams of water in a dry place, like the shadow of a great rock in a dry land.
+32:3 And the eyes of the seeing will not let themselves be blinded, and the ears of the hearers will take heed,
+32:4 and the heedless will learn prudence, and the tongue of the stammerers will speak readily and clearly.
+32:5 A fool will no longer be called prince, nor a covetous man be named lord.
+32:6 For a fool speaks of folly, and his heart deals with mischief, to bring about hypocrisy and preach error about the LORD, by which he starves the hungry souls and withholds drink from the thirsty.
+32:7 For the covetous man's ruling is pure harm; for he devises tricks to ruin the wretched with false words, when he should speak the right of the poor.
+32:8 But the princes will have princely thoughts and hold to them.
+32:9 Rise up, you proud women, hear my voice; you who are so secure, give ear to my speech.
+32:10 It is a matter of a year and a day, then you secure ones will tremble; for there will be no grape harvest, so there will also be no gathering.
+32:11 Be terrified, you proud women; tremble, you secure ones.
+32:12 It is at hand: to strip, to bare, and to gird about the loins.
+32:13 One will lament for the fields, yes, for the lovely fields, for the fruitful vines. For thorns and hedges will grow on the field of my people, moreover over all the houses of joy in the joyful city.
+32:14 For the palaces will be forsaken, and the multitude in the city be lonely, so that the towers and fortresses become everlasting caves, a joy to the wild animals, a pasture for the flocks,
+32:15 until the spirit from on high is poured out over us. Then the wilderness will become a field, and the field be reckoned as a forest.
+NOTE: He calls Jerusalem a forest because it is built out of the forest Libanon.
+32:16 And justice will dwell in the wilderness, and righteousness abide on the field.
+32:17 And the fruit of righteousness will be peace, and the benefit of righteousness will be everlasting stillness and security,
+32:18 so that my people will dwell in houses of peace, in secure dwellings and in proud rest.
+32:19 But hail will be down upon the forest, and the city down below will be low.
+32:20 Well for you who sow everywhere by the waters, for there you may let the feet of the oxen and donkeys go on it.
+XREF: Joel. 3.

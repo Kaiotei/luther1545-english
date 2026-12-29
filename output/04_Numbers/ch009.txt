@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 9
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 And the LORD spoke with Mose in the wilderness of Sinai, in the second year after they had gone out of Egypt-land, in the first month, and said:
+9:2 Let the children of Jsrael keep Passah at its time,
+9:3 on the fourteenth day of this month between evenings. At its time they shall keep it, according to all its statute and right.
+9:4 And Mose spoke with the children of Jsrael, that they keep the Passah.
+9:5 And they kept Passah on the fourteenth day of the first month between evenings in the wilderness of Sinai. All as the LORD had commanded Mose, so the children of Jsrael did.
+XREF: Num. 28.; Exod. 12.; Leui. 23.; Deut. 16.
+9:6 There were some men unclean over a dead human, so that they could not keep Passah on that day; they stepped before Mose and Aaron on that same day,
+9:7 and said to him: We are unclean over a dead human. Why should we be lesser, that we may not bring our gift to the LORD at its time among the children of Jsrael?
+9:8 Mose said to them: Wait, I will hear what the LORD commands you.
+9:9 And the LORD spoke with Mose and said:
+9:10 Say to the children of Jsrael and speak: When anyone is unclean over a dead person, or is far from you across country, or among your kinsfolk, he shall nevertheless keep Passah to the LORD,
+9:11 but yet in the second month, on the fourteenth day between evenings, and shall eat it with unleavened bread and sauces,
+9:12 and they shall leave nothing of it over until morning, also break no bone of it, and shall keep it according to every manner of the Passah.
+XREF: Exod. 12.
+9:13 But whoever is clean and not across country, and neglects to keep the Passah, his soul shall be rooted out from his people, because he has not brought his gift to the LORD at its time; he shall carry his sin.
+9:14 And when a stranger dwells with you, he shall also keep Passah to the LORD, and shall keep it according to the statute and right of the Passah. This statute shall be the same for you, for the stranger as for the native of the land.
+XREF: Joha. 19.
+9:15 And on the day when the dwelling was set up, the cloud covered it on the hut of the Witness; and from evening until morning there was over the dwelling a form of fire.
+9:16 So it happened always, that the cloud covered it, and by night the form of fire.
+9:17 And after the cloud lifted itself from the hut, then the children of Jsrael moved; and at whatever place the cloud remained, there the children of Jsrael camped.
+9:18 According to the word of the LORD the children of Jsrael moved, and according to his word they camped. As long as the cloud remained on the dwelling, so long they lay still.
+9:19 And when the cloud lingered many days on the dwelling, then the children of Jsrael kept the watch of the LORD and did not move.
+XREF: Exo. 40.
+9:20 And when it was that the cloud was on the dwelling some number of days, then they camped according to the word of the LORD, and moved according to the word of the LORD.
+9:21 When the cloud was there from evening until the morning and then lifted itself, they moved; or when it lifted itself by day or by night, they also moved.
+9:22 But when it remained on the dwelling two days, or a month, or somewhat long, then the children of Jsrael lay and did not move; and when it then lifted itself, they moved.
+9:23 For according to the LORD's mouth they lay, and according to the LORD's mouth they moved, so that they kept the LORD's watch according to the LORD's word through Mose.

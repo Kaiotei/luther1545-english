@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 110
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+110:1 A Psalm of Dauid. The LORD said to my Lord: Sit at my right hand, until I lay your enemies as the footstool of your feet.
+NOTE: See Matth. 22.; Act. 2.; 1. Cor. 15.
+110:2 The LORD will send the scepter of your kingdom out of Zion; rule among your enemies.
+110:3 After your victory your people will willingly offer to you in holy adornment; your children will be born to you like the dew out of the dawn.
+XREF: Ebre. 5.; Ebre. 7.
+110:4 The LORD has sworn, and it will not rue him: You are a priest forever after the manner of Melkisedek.
+110:5 The Lord at your right hand will smash the kings in the time of his wrath.
+110:6 He will judge among the heathen; he will do great slaughter; he will smash the head over great lands.
+110:7 He will drink from the brook on the way; therefore he will lift up the head.
+NOTE: He will suffer and rise again.

@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 2
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 MEin Kind / wiltu mein Rede annemen / vnd mein Gebot bey dir behalten /
+2:2 So las dein ohre auff Weisheit acht haben / vnd neige dein hertz mit vleis dazu.
+NOTE: Must acht drauff geben / vnd von hertzen vleissig sein.
+2:3 Denn so du mit vleis darnach ruffest / vnd darumb bettest /
+2:4 So du sie suchest wie silber / vnd forschest sie / wie die schetze /
+2:5 Als denn wirstu die Furcht des HERRN vernemen / vnd Gottes erkentnis finden.
+2:6 DEnn der HERR gibt Weisheit / vnd aus seinem Munde kompt erkentnis vnd verstand.
+2:7 Er lesst den Auffrichtigen gelingen / vnd beschirmet die Fromen /
+2:8 vnd behütet die so recht thun / vnd bewaret den weg seiner Heiligen.
+2:9 Denn wirstu verstehen / gerechtigkeit vnd recht / vnd fromkeit vnd allen guten weg.
+2:10 WO die Weisheit dir zu hertzen gehet / das du gerne lernest /
+2:11 So wird dich guter Rat bewaren / vnd verstand wird dich behüten /
+2:12 Das du nicht geratest auff den weg der Bösen / noch vnter die verkereten Schwetzer.
+2:13 Die da verlassen die rechte Bahn / vnd gehen finstere wege.
+2:14 Die sich frewen Böses zu thun / vnd sind frölich in jrem bösen verkertem wesen /
+2:15 Welche jren weg verkeren / Vnd folgen jrem abwege.
+2:16 DAs du nicht geratest an eines andern Weib / vnd die nicht dein ist / die glate wort gibt /
+2:17 Vnd verlesst den Herrn jrer Jugent / vnd vergisset den Bund jres Gottes.
+NOTE: Jren Eheman / den sie jung genomen hat.
+2:18 Denn jr Haus neiget sich zum tod / vnd jre genge zu den Verlornen.
+2:19 Alle die zu jr eingehen / komen nicht wider / vnd ergreiffen den weg des Lebens nicht.
+2:20 AVff das du wandelst auff gutem wege / vnd bleibest auff der rechten bahn.
+2:21 Denn die Gerechten werden im Lande wonen / vnd die Fromen werden drinnen bleiben.
+2:22 Aber die Gottlosen werden aus dem Lande gerottet / vnd die Verechter werden draus vertilget.
+XREF: Psal. 37.; Matt. 5.

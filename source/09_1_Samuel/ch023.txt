@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 23
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 VND es ward Dauid angesagt / Sihe / die Philister streitten wider Kegila / vnd berauben die Tennen.
+23:2 Da fragt Dauid den HERRN / vnd sprach / Sol ich hin gehen vnd diese Philister schlagen? Vnd der HERR sprach zu Dauid / Gehe hin / du wirst die Philister schlahen / vnd Kegila erretten.
+23:3 Aber die Menner bey Dauid sprachen zu jm / Sihe / wir fürchten vns hie in Juda / vnd wöllen hin gehen gen Kegila zu der Philister zeug?
+23:4 Da fragt Dauid wider den HERRN / Vnd der HERR antwortet jm / vnd sprach / Auff / zeuch hin ab gen Kegila / denn ich wil die Philister in deine hende geben.
+23:5 Also zoch Dauid sampt seinen Mennern gen Kegila / vnd streit wider die Philister / vnd treib jnen jr Vieh weg / vnd thet eine grosse Schlacht an jnen / Also errettet Dauid die zu Kegila.
+23:6 Denn da AbJathar der son Ahimelech floh zu Dauid gen Kegila / trug er den Leibrock mit sich hinab.
+23:7 Da ward saul angesagt / das dauid gen Kegila komen were / vnd sprach / Gott hat jn in meine hende vbergeben / das er verschlossen ist / nu er in eine Stad komen jst / mit thuren vnd rigeln verwaret.
+23:8 Vnd Saul lies allem volck ruffen zum streit / hin nider gen Kegila / das sie Dauid vnd seine Menner belegten.
+23:9 Da aber Dauid mercket / das Saul böses vber jn gedacht / sprach er zu dem Priester AbJathar / Lange den Leibrock her.
+23:10 Vnd Dauid sprach / HERR Gott Jsrael / dein Knecht hat gehöret / das Saul darnach trachte / das er gen Kegila kome / die Stad zu verterben vmb meinen willen.
+23:11 Werden mich auch die Bürger zu Kegila vberantworten in seine hende? Vnd wird aber Saul erab komen / wie dein Knecht gehört hat? Das verkündige HERR Gott Jsrael deinem Knecht. Vnd der HERR sprach / Er wird erab komen.
+23:12 Dauid sprach / Werden aber die Bürger zu Kegila mich vnd meine Menner vberantworten in die hende Saul? Der HERR sprach / Ja.
+23:13 DA macht sich Dauid auff sampt seinen Mennern / der bey sechs hundert waren / vnd zogen aus von Kegila / vnd wandelten wo sie hin kundten. Da nu Saul angesagt ward / das Dauid von Kegila entrunnen war / lies er sein ausziehen anstehen.
+23:14 Dauid aber bleib in der wüsten in der Burg / vnd bleib auff dem berge in der wüsten Siph. Saul aber sucht jn sein leben lang / Aber Gott gab jn nicht in seine hende.
+23:15 Vnd Dauid sahe das Saul ausgezogen war sein leben zu suchen / Aber Dauid war in der wüsten Siph / in der Heide.
+23:16 DA macht sich Jonathan auff / der son Saul / vnd gieng hin zu Dauid in die Heide / vnd sterckt seine hand in Gott /
+23:17 vnd sprach zu jm / Fürchte dich nicht / meins vaters Sauls hand wird dich nicht finden / vnd du wirst König werden vber Jsrael / So wil ich der Nehest vmb dich sein / Auch weis solchs mein Vater wol.
+23:18 Vnd sie machten beide einen Bund mit einander fur dem HERRN / Vnd Dauid bleib in der Heide / Aber Jonathan zoch wider heim.
+NOTE: Bund zwisschen Jonathan vnd Dauid.
+XREF: Sup. 18.; Sup. 20.
+23:19 Aber die siphiter zogen hinauff zu saul gen Gibea / vnd sprachen / Jst nicht Dauid bey vns verborgen in der Burg in der Heide auff dem hügel Hachila / der zur rechten ligt an der wüsten?
+NOTE: Siphiter.
+23:20 So kom nu der König ernider nach alle seins hertzen beger / So wöllen wir jn vberantworten in des Königs hende.
+23:21 Da sprach Saul / Gesegenet seid jr dem HERRRN / das jr euch mein erbarmet habt.
+23:22 So gehet nu hin / vnd werdets noch gewisser / das jr wisset vnd sehet / an welchem Ort seine füsse gewesen sind / vnd wer jn daselbs gesehen habe / Denn mir ist gesagt / das er listig ist.
+23:23 Besehet vnd erkundet alle Orter / da er sich verkreucht / vnd komet wider zu mir / wenn jrs gewis seid / so wil ich mit euch ziehen / Jst er im Lande / so wil ich nach jm forschen vnter allen tausenten in Juda.
+XREF: Jnf. 26.; Psal. 54.
+23:24 DA machten sie sich auff / vnd giengen gen Siph fur Saul hin. Dauid aber vnd seine Menner waren in der wüsten Maon / auff dem gefilde zur rechten der wüsten.
+23:25 Da nu Saul hin zoch mit seinen Mennern zu suchen / wards Dauid angesagt / Vnd er macht sich hinab in den Fels / vnd bleib in der wüsten Maon. Da das Saul höret / jaget er Dauid nach in der wüsten Maon.
+23:26 Vnd Saul mit seinen Mennern gieng an einer seiten des Berges / Dauid mit seinen Mennern an der andern seiten des berges. Da Dauid aber eilet dem Saul zu entgehen / da vmbringete Saul sampt seinen mennern Dauid vnd seine menner / das er sie griffe.
+23:27 ABer es kam ein Bote zu Saul / vnd sprach / Eile vnd kom / Denn die Philister sind ins Land gefallen.
+23:28 Da keret sich Saul von dem nachiagen Dauid / vnd zoch hin den Philistern entgegen / Da her heisst man den ort / SelaMahelkoth.
+NOTE: Das heisst Scheidefels.

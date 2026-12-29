@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 4
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 Then Jhesus was led by the Spirit into the wilderness, so that he might be tried by the devil.
+4:2 And when he had fasted forty days and forty nights, he hungered.
+4:3 And the tester stepped to him, and said, If you are God's son, then say that these stones become bread.
+4:4 And he answered and said, It stands written, A human does not live from bread alone, but from every word that goes through the mouth of God.
+XREF: Marc. 1; Luc. 4; Deut. 8.
+4:5 Then the devil led him with him into the holy city, and set him on the pinnacle of the temple,
+4:6 and said to him, If you are God's son, then let yourself down. For it stands written, He will command his angels over you, and they will carry you on their hands, so that you not strike your foot on a stone.
+4:7 Then Jhesus said to him, Again it also stands written, You shall not try God your LORD.
+XREF: Psal. 91; Deut. 6.
+4:8 Again the devil led him with him onto a very high mountain, and showed him all the kingdoms of the world, and their glory,
+4:9 and said to him, All that I will give you, if you fall down and worship me.
+4:10 Then Jhesus said to him, Get yourself away from me, Satan. For it stands written, You shall worship God your LORD, and serve him alone.
+4:11 Then the devil left him. And see, the angels stepped to him and served him.
+XREF: Deut. 6.
+4:12 When Jhesus now heard that Johannes was handed over, he moved into the Galilean land,
+4:13 and left the city Nazareth, came and lived at Capernaum, which lies at the sea, on the border of Zabulon and Nephthalim,
+4:14 so that what is said through the prophet Jsaiam might be fulfilled, who says,
+4:15 The land Zabulon, and the land Nephthalim, on the way of the sea, on the far side of the Jordan, and heathen Galilee.
+4:16 The people that sat in darkness have seen a great light, and to those who sat in the place and shadow of death, to them a light has risen.
+4:17 From that time on, Jhesus began to preach, and to say, Do repentance. The kingdom of heaven has come near.
+XREF: Luc. 4; Johan. 2; Jsai. 9.
+4:18 When Jhesus now walked at the Galilean sea, he saw two brothers, Simon, who is called Petrus, and Andrean his brother. They threw their nets into the sea, for they were fishers.
+NOTE: The calling of Petrus, Andreas, Iacobus and Ioannes.
+4:19 And he said to them, Follow after me. I will make you fishers of humans.
+4:20 At once they left their nets, and followed after him.
+4:21 And when he went on from there, he saw two other brothers, Jacobum the son of Zebedeus, and Johannen his brother, in the ship with their father Zebedeo, that they were mending their nets. And he called them.
+4:22 At once they left the ship and their father, and followed after him.
+XREF: Luc. 5.
+4:23 And Jhesus went about in the whole Galilean land, taught in their schools, and preached the Gospel of the kingdom, and healed every kind of plague and sickness in the people.
+4:24 And his report sounded into the whole land of Syria. And they brought to him every kind of sick person afflicted with various plagues and torment, the possessed, the moon-sick, and the gout-broken. And he made them all healthy.
+4:25 And a great people followed after him, out of Galilee, out of the ten cities, from Jerusalem, out of the Jewish land, and from the far side of the Jordan.
+XREF: Luc. 6.

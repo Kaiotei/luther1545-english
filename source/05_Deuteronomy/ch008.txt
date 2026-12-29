@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 8
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 ALle Gebot / die ich dir heute gebiete / solt jr halten / das jr darnach thut / Auff das jr lebet vnd gemehret werdet / vnd einkomet vnd einnemet das Land / das der HERR ewrn Vetern geschworen hat.
+8:2 Vnd gedenckest alle des wegs / durch den dich der HERR dein Gott geleitet hat / diese vierzig jar in der wüsten / Auff das er dich demütigte / vnd versüchte / Das kund würde / was in deinem hertzen were / Ob du sein Gebot halten würdest oder nicht.
+8:3 Er demütiget dich vnd lies dich hungern / vnd speiset dich mit Man / das du vnd deine Veter nie erkand hattest / Auff das er dir kund thet / Das der Mensch nicht lebet vom Brot allein / Sondern von allem das aus dem Mund des HERRN gehet.
+8:4 Deine Kleider sind nicht veraltet an dir / vnd deine Füsse sind nicht geschwollen diese vierzig jar.
+8:5 So erkennestu je in deinem hertzen / das der HERR dein Gott dich gezogen hat / wie ein Man seinen Son zeucht.
+XREF: Exo. 16.; Num. 11.; Matt. 4.; Deut. 29.
+8:6 SO halt nu die Gebot des HERRN deines Gottes / das du in seinen wegen wandelst vnd fürchtest jn.
+8:7 Denn der HERR dein Gott füret dich in ein gut Land / ein land da beche vnd brünnen vnd seen innen sind / die an den Bergen vnd in den Awen fliessen /
+8:8 Ein Land da weitzen / gersten / weinstöcke / Feigenbewm / vnd Granatepffel innen sind. Ein Land da Olebewm vnd honig innen wechst /
+8:9 Ein Land da du Brot gnug zu essen hast / da auch nichts mangelt / Ein Land / des steine eisen sind / da du ertz aus den bergen hawest.
+8:10 Vnd wenn du gessen hast vnd sat bist / Das du den HERRN deinen Gott lobest / für das gute Land / das er dir gegeben hat.
+8:11 SO hüte dich nu / das du des HERRN deines Gottes nicht vergessest / damit / das du seine Gebot / vnd seine Gesetz vnd Rechte / die ich dir heute gebiete / nicht haltest.
+8:12 Das / wenn du nu gessen hast vnd sat bist / vnd schöne Heuser erbawest / vnd drinnen wonest /
+8:13 vnd deine rinder vnd schafe / vnd silber vnd gold / vnd alles was du hast / sich mehret /
+8:14 Das denn dein Hertz sich nicht erhebe vnd vergessest des HERRN deines Gottes / der dich aus Egyptenland gefüret hat / aus dem Diensthause.
+8:15 Vnd hat dich geleitet durch die grosse vnd grawsame Wüsten / da fewrige Schlangen / vnd Scorpion / vnd eitel dürre / vnd kein wasser war / Vnd lies dir wasser aus dem harten Felsen gehen /
+8:16 Vnd speiset dich mit Man in der wüsten / von welchem deine Veter nichts gewust haben / Auff das er dich demütiget vnd versüchet / das er dir hernach wolthet.
+8:17 Du möchtest sonst sagen in deinem hertzen / Meine kreffte vnd meiner hende stercke haben mir dis vermügen ausgericht.
+8:18 Sondern das du gedechtest an den HERRN deinen Gott / Denn er ists / der dir kreffte gibt / solch mechtige Thatten zu thun / Auff das er hielte seinen Bund / den er deinen Vetern geschworen hat / wie es gehet heuts tages.
+XREF: Num. 21.; Exod. 17.
+8:19 WJrstu aber des HERRN deines Gottes vergessen / vnd andern Göttern nachfolgen / vnd jnen dienen / vnd sie anbeten / So bezeuge ich heute vber euch / das jr vmbkomen werdet.
+8:20 Eben wie die Heiden / die der HERR vmbbringet fur ewrem angesicht / So werdet jr auch vmbkomen / Darumb das jr nicht gehorsam seid der stimme des HERRN ewres Gottes.

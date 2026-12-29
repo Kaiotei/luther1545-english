@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 3
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 Then the kings and princes of Syria, Mesopotamia, SyrienSobal, Lyblien, and Cilicien sent their messages out of all cities and lands. They came to Holofernes and said,
+3:2 Turn your wrath from us.
+3:3 For it is better that we serve NebucadNezar the great king, and be obedient to you, and remain alive, than that we perish, and gain nothing for all that.
+3:4 All our cities, goods, mountains, hills, fields, oxen, sheep, goats, horses, and camels, and whatever we only have, and also our household, is all yours. Do with it what you will.
+3:5 Yes, we too, together with our children, are your servants. Come to us, and be our gracious lord, and use our service as it pleases you.
+3:6 Then Holofernes went down from the mountain with the whole war-people, and took in the fortified cities and the whole land.
+3:7 And he chose servants out there, the best people that he found among them.
+3:8 From that all the lands were so greatly terrified that the regents and the foremost out of all the cities, together with the people, came to meet him, and received him with wreaths, candles, dances, drums, and pipes.
+3:9 And yet with such honor they could obtain no grace.
+3:10 For he broke their cities, and hewed down their groves.
+3:11 For NebucadNezar the king had commanded him that he should destroy all gods in the lands, so that all peoples whom Holofernes would subdue would praise him alone as God.
+3:12 When he had now passed through SyrienSobal, Apamean, and Mesopotamia, he came to the Edomites in the land of Gabaa, and took in their cities, and lay there thirty days long. Meanwhile he summoned all his war-people together.

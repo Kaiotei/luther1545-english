@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 25
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 VND Dauid sampt den Feldheubtleuten sondert ab zu Emptern vnter den kindern Assaph / Heman vnd Jedithun die Propheten mit Harffen / Psaltern / vnd Cymbalen / vnd sie wurden gezelet zum Werck nach jrem Ampt.
+25:2 Vnter den kindern Assaph war / Sacur / Joseph / Nethanja / Asarela / kinder Assaph vnter Assaph / der da weissaget bey dem König.
+25:3 Von Jedithun / Die kinder Jedithun waren / Gedalja / Zori / Jesaja / Hasabja / Mathithja / Die sechse vnter jrem vater Jedithun mit Harffen / die da weissagten zu dancken vnd zu loben den HERRN.
+25:4 Von Heman / Die kinder Heman waren / Bukia / Mathanja / Vsiel / Sebuel / Jerimoth / Hananja / Hanani / Eliatha / Gidalthi / RomamthiEser / Jasbekasa / Mallothi / Hothir vnd Mahesioth.
+25:5 Diese waren alle kinder Heman des Schawers des königs in den worten Gottes / das Horn zu erheben / Denn Gott hatte Heman vierzehen Söne vnd drey Töchter gegeben.
+NOTE: Jch acht das dieser Heman sey Dauids Prophet gewesen / in königlichen Geschefften die das Königreich belanget haben / wie er hat streiten vnd regieren sollen. Denn Horn bedeut je Regiment vnd Königreich.
+25:6 DJese waren alle vnter jren vetern / Assaph / Jedithun vnd Heman zu singen im Hause des HERRN mit Cymbeln / Psaltern vnd Harffen / nach dem Ampt im hause Gottes bey dem Könige.
+25:7 Vnd es war jr zal / sampt jren Brüdern die im gesang des HERRN gelert waren / alle sampt Meister / zwey hundert vnd acht vnd achzig.
+25:8 Vnd sie worffen Los vber jre Ampt zu gleich / dem kleinesten wie dem grössesten / dem Lerer wie dem Schüler.
+25:9 VND das erst Los fiel vnter Assaph auff Joseph. Das ander auff Gedalja sampt seinen brüdern vnd sönen / der waren zwelffe.
+25:10 Das dritte auff Sacur / sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:11 Das vierde auff Jezri sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:12 Das fünfft auff Nethanja sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:13 Das sechste auff Bukia sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:14 Das siebend auff Jsreela sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:15 Das achte auff Jesaja sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:16 Das neunde auff Mathanja sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:17 Das zehende auff Simei sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:18 Das eilfft auff Asareel sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:19 Das zwelfft auff Hasabja sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:20 DAs dreizehend auff Subael sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:21 Das vierzehend auff Mathithja sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:22 Das funffzehend auff Jeremoth sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:23 Das sechzehend auff Ananja sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:24 Das siebenzehend auff Jasbekasa sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:25 Das achzehend auff Hanani sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:26 Das neunzehend auff Mallothi sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:27 Das zwenzigst auff Eliatha sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:28 Das ein vnd zwenzigst auff Hothir sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:29 Das zwey vnd zwenzigst auff Gidalthi sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:30 Das drey vnd zwenzigst auff Mahesioth sampt seinen sönen vnd brüdern / der waren zwelffe.
+25:31 Das vier vnd zwenzigst auff RomamthiEser sampt seinen sönen vnd brüdern / der waren zwelffe.

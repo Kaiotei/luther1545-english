@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 5
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 But the prophets Haggai and Sacharja the son of Jddo prophesied to the Jews who were in Juda and Jerusalem, in the name of the God of Jsrael.
+NOTE: Haggai and Sacharja exhort to build the temple, etc.
+5:2 Then Serubabel the son of Sealthiel and Jesua the son of Jozadak got up and began to build the house of God at Jerusalem, and with them the prophets of God, who strengthened them.
+5:3 At that time Thathnai, the governor on this side of the water, and StharBosnai and their council came to them and said thus to them: Who has commanded you to build this house and to make its walls?
+5:4 Then we told them what the men were called who were doing this building.
+5:5 But the eye of their God came upon the elders of the Jews, so that they were not hindered until one had let the matter come to Darius and a writing came back about it.
+NOTE: Darius.
+5:6 But this is the content of the letter of Thathnai, the governor on this side of the water, and StharBosnai and their council from Apharsach, who were on this side of the water, to King Darius,
+NOTE: Letter of Thathnai, etc., to Darius, etc.
+5:7 and the words that they sent to him read thus: To King Darius all peace.
+5:8 Let it be known to the king that we have come into the Jewish land, to the house of the great God, which one is building with all kinds of stones, and one lays beams in the walls, and the work goes on briskly under their hand.
+5:9 But we asked the elders and said thus to them: Who has commanded you to build this house and to make its walls?
+5:10 We also asked what they were called, so that we might make them known to you. And we have written down the names of the men who were their chiefs.
+5:11 But they gave us such words as answer and said: We are servants of the God of heaven and earth, and are building the house that was built before, many years ago, which a great king of Jsrael built and set up.
+5:12 But when our fathers angered the God of heaven, he gave them into the hand of NebucadNezar the king at Babel, the Chaldean, who broke down this house and led the people away to Babel.
+5:13 But in the first year of Cores the king at Babel, that same King Cores commanded to build this house of God.
+5:14 For also the golden and silver vessels in the house of God, which NebucadNezar took out of the temple at Jerusalem and brought into the temple at Babel, King Cores took out of the temple at Babel and gave them to one Sesbazar by name, whom he set as governor,
+5:15 and said to him: Take these vessels, go and bring them into the temple at Jerusalem, and let the house of God be built in its place.
+5:16 Then that same Sesbazar came and laid the foundation of the house of God at Jerusalem. Since that time one has been building, and it is not yet finished.
+XREF: Sup. 1.
+5:17 Now if it pleases the king, let him have search made in the treasure-house of the king that is at Babel, whether it was commanded by King Cores to build the house of God at Jerusalem; and let him send us the king's mind concerning this.

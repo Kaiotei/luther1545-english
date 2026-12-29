@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 8
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 On that day King Ahasueros gave Queen Esther the house of Haman, the Jews' enemy. And Mardachai came before the king; for Esther told how he was related to her.
+8:2 And the king took off his finger-ring, which he had taken from Haman, and gave it to Mardachai. And Esther set Mardachai over the house of Haman.
+8:3 And Esther spoke further before the king, and fell at his feet and implored him that he would put away the wickedness of Haman the Agagite and his schemes that he had devised against the Jews.
+NOTE: Esther pleads for her people, etc.
+8:4 And the king held out the golden scepter to Esther. Then Esther stood up and stepped before the king,
+8:5 and said: If it pleases the king, and if I have found grace before him, and it seems fitting to the king, and I please him, let it be written that the letters of the schemes of Haman, the son of Medatha, the Agagite, which he has written to put to death the Jews in all the king's lands, be revoked.
+NOTE: That is, because Haman's former letters were sealed with the king's seal, it would not have helped the Jews if they had not been revoked anew by other letters, etc.
+8:6 For how can I look on at the evil that would strike my people? And how can I look on while my kindred perishes?
+8:7 Then King Ahasueros said to Queen Esther and to Mardachai the Jew: See, I have given Esther the house of Haman, and he has been hanged on a tree because he laid his hand on the Jews.
+8:8 So now write for the Jews as it pleases you, in the king's name, and seal it with the king's ring; for the writings that were written in the king's name and sealed with the king's ring no one might revoke.
+8:9 Then the king's scribes were called, at that time in the third month, that is the month Siuan, on the twenty-third day; and it was written as Mardachai commanded, to the Jews and to the princes, governors, and captains in the lands from Jndia to the Moren, namely a hundred and twenty-seven lands, to each land according to its script, to each people according to its language, and to the Jews according to their script and language.
+8:10 And it was written in King Ahasueros' name and sealed with the king's ring. And he sent the letters by the riding messengers on young mules,
+8:11 in which the king granted the Jews, wherever they were in cities, to gather and to stand for their life, and to destroy, to slay, and to put to death all the power of the people and land that distressed them, together with the children and women, and to plunder their goods,
+8:12 on one day, in all the lands of King Ahasueros, namely on the thirteenth day of the twelfth month, that is the month Adar.
+8:13 But the content of the writing was that a command should be given in all lands, to be made known to all peoples, that the Jews should be ready on that day to avenge themselves on their enemies.
+8:14 And the riding messengers on the mules rode out quickly and in haste, according to the king's word; and the command was posted in the castle Susan.
+8:15 But Mardachai went out from the king in royal clothes, yellow and white, and with a great golden crown, clothed with a linen and purple mantle; and the city of Susan shouted for joy and was glad.
+8:16 But to the Jews had come a light and joy, and delight and honor.
+8:17 And in all lands and cities, in whatever place the king's word and command reached, there was joy and delight among the Jews, good living and good days; so that many of the peoples in the land became Jews, for the fear of the Jews came over them.

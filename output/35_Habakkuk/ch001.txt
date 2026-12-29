@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Habakkuk (Habakuk) 1
+# German short name: Hab
+# Folder: 35_Habakkuk
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 This is the burden which the prophet Habacuc has seen.
+1:2 LORD, how long shall I cry, and you will not hear? How long shall I call to you over outrage, and you will not help?
+1:3 Why do you let me see toil and labor? Why do you show me plunder and outrage around me? Violence goes over the right.
+NOTE: Or thus: Quarrel and strife have the upper hand.
+1:4 Therefore it goes quite otherwise than right, and no right cause can win; for the godless overreaches the righteous. Therefore perverted verdicts go.
+1:5 Look among the heathen, see, and wonder; for I will do something in your times which you will not believe when one tells of it.
+NOTE: This saying S. Paulus, Act. 13, leads in another way than the prophet does here, as he is otherwise wont to do more.
+1:6 For behold, I will raise up the Chaldeans, a bitter and swift people, which will go as far as the land is, to take in dwellings that are not theirs.
+1:7 And it will be gruesome and terrible, which commands and compels as it will.
+1:8 Their horses are swifter than the leopards. They are also more biting than the wolves of the evening. Their riders come with a great heap from far off, as if they flew, as the eagles hurry to the carrion.
+1:9 They all come together to do harm. Where they want to go, they tear through like an east wind, and will snatch captives together like sand.
+1:10 They will mock the kings, and they will laugh at the princes. All fortresses will be a jest to them; for they will make an earthwork, and yet take them.
+1:11 Then they will take a new courage, will go on, and sin. Then their victory must be their god's.
+1:12 But you, LORD my God, my Holy One, you who are from eternity, let us not die. But let them, O LORD, be only a punishment to us, and let them, O our refuge, only chasten us.
+1:13 Your eyes are clean, so that you cannot bear to see evil, and you cannot look on at the woe. Why then do you look on at the despisers, and keep silent, so that the godless swallows him who is more pious than he?
+1:14 And you let the humans go like fish in the sea, like vermin that has no lord.
+1:15 They draw it all with the hook, and catch it with their net, and gather it with their seine. At that they rejoice and are glad.
+1:16 Therefore they offer to their net, and burn incense to their seine, because through those their portion has become so fat, and their food so full.
+1:17 For that reason they still keep throwing out their nets, and will not leave off slaying people.

@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 1
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 PAulus ein Apostel Jhesu Christi / Durch den willen Gottes / vnd bruder Timotheus. DEr gemeine Gottes zu Corinthen / sampt allen Heiligen in gantz Achaia.
+1:2 GNade sey mit euch / vnd Friede / Von Gott vnserm Vater / vnd dem HErrn Jhesu Christo.
+1:3 GElobet sey Gott vnd der Vater vnsers HErrn Jhesu Christi / der Vater der barmhertzigkeit / vnd Gott alles Trostes /
+1:4 der vns tröstet in alle vnserm trübsal / Das wir auch trösten können / die da sind in allerley trübsal / mit dem trost / da mit wir getröstet werden von Gott.
+1:5 Denn gleich wie wir des leidens Christi viel haben / Also werden wir auch reichlich getröstet durch Christum.
+1:6 Wir haben aber trübsal oder trost / so geschicht es euch zu gute. Jsts trübsal / so geschicht es euch zu trost vnd heil (Welches heil beweiset sich / so jr leidet mit gedult / der massen wie wir leiden) Jsts trost / so geschicht es euch auch zu trost vnd heil.
+1:7 Vnd stehet vnser hoffnung feste fur euch / die weil wir wissen / das / wie jr des Leidens teilhafftig seid / so werdet jr auch des Trostes teilhafftig sein.
+XREF: Psal. 94.
+1:8 DEnn wir wollen euch nicht verhalten / lieben Brüder / vnsern Trübsal / der vns in Asia widerfaren ist / da wir vber die masse beschweret waren vnd vber macht / also / das wir vns auch des Lebens erwegen /
+1:9 vnd bey vns beschlossen hatten / wir müsten sterben. Das geschach aber darumb / Das wir vnser vertrawen nicht auff vns selbs stellen / sondern auff Gott / der die Todten aufferwecket /
+1:10 Welcher vns von solchem Todte erlöset hat / vnd noch teglich erlöset / Vnd hoffen auff jn / er werde vns auch hinfurt erlösen /
+1:11 durch hülffe ewer Furbit fur vns / Auff das vber vns / fur die Gabe / die vns gegeben ist / durch viel Personen / viel Dancks geschehe.
+1:12 DEnn vnser Rhum ist der / nemlich / das zeugnis vnsers Gewissens / Das wir in einfeltigkeit vnd Göttlicher lauterkeit / nicht in fleischlicher weisheit / sondern in der gnade Gottes auff der Welt gewandelt haben / allermeist aber bey euch.
+1:13 Denn wir schreiben euch nichts anders / denn das jr leset / vnd auch befindet. Jch hoffe aber / jr werdet vns auch bis ans ende also befinden / gleich wie jr vns zum teil befunden habt.
+1:14 Denn wir sind ewer Rhum / gleich wie auch jr vnser Rhum seid / auff des HErrn Jhesu tag.
+1:15 Vnd auff solch vertrawen / gedachte ich jenes mal zu euch zu komen / Auff das jr abermal eine wolthat empfienget /
+1:16 vnd ich durch euch in Macedoniam reisete / vnd widerumb aus Macedonia zu euch keme / vnd von euch geleitet würde in Judeam.
+1:17 HAb ich aber einer leichtfertigkeit gebrauchet / da ich solchs gedachte? Oder sind meine anschlege fleischlich? Nicht also / sondern bey mir ist ja / Ja / vnd nein ist Nein.
+1:18 Aber O ein trewer Gott / das vnser wort an euch nicht ja vnd nein gewesen ist.
+1:19 Denn der Son Gottes Jhesus Christus / der vnter euch durch vns geprediget ist / durch mich vnd Siluanum vnd Timotheum / der war nicht ja vnd nein / sondern es war ja in jm.
+NOTE: Siluanus. Timotheus.
+1:20 Denn alle Gottes verheissung sind Ja in jm / vnd sind Amen in jm / Gotte zu lobe / durch vns.
+NOTE: Das ist / Gewis vnd warhafftig.
+1:21 Gott ists aber / der vns befestiget sampt euch in Christum / vnd vns gesalbet
+1:22 vnd versiegelt / vnd in vnser hertzen das Pfand / den Geist gegeben hat.
+1:23 JCH ruffe aber Gott an zum Zeugen / auff meine Seele / das ich ewr verschonet habe / in dem / das ich nicht wider gen Corinthen komen bin.
+1:24 Nicht das wir Herrn sein vber ewren glauben / sondern wir sind Gehülffen ewrer freude / denn jr stehet im glauben.

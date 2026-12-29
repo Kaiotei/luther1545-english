@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 23
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 Niemand sol seines vaters Weib nemen / vnd nicht auffdecken seines vaters decke.
+NOTE: Welche in die Gemeine des HERRN komen sollen / welche nicht.
+XREF: Exo. 22.; Leui. 18.; Deut. 27.
+23:2 ES sol kein Zestossener noch Verschnittener in die Gemeine des HERRN komen.
+23:3 Es sol auch kein Hurkind in die Gemeine des HERRN komen / auch nach dem zehenden Gelied / sondern sol schlecht nicht in die Gemeine des HERRN komen.
+23:4 DJe Ammoniter vnd Moabiter sollen nicht in die Gemeine des HERRN komen / auch nach dem zehenden Gelied / sondern sie sollen nimer mehr hin ein komen. Darumb /
+23:5 das sie euch nicht zuuor kamen mit Brot vnd Wasser / auff dem wege / da jr aus Egypten zoget / Vnd dazu wider euch dingeten den Bileam den son Beor / von Pethor aus Mesopotamia / das er dich verfluchen solte.
+23:6 Aber der HERR dein Gott wolt Bileam nicht hören / vnd wandelt dir den fluch in den segen / Darumb / das dich der HERR dein Gott lieb hatte.
+23:7 Du solt jnen weder glück noch guts wündschen / dein lebenlang ewiglich.
+XREF: Num. 22.; Josu. 24.
+23:8 DJe Edomiter soltu nicht fur Grewel halten / Er ist dein bruder. Den Egypter soltu auch nicht fur Grewel halten / Denn du bist ein Frembdling in seinem Lande gewesen.
+23:9 Die Kinder die sie im dritten Gelied zeugen / sollen in die Gemeine des HERRN komen.
+XREF: Gen. 25.
+23:10 WEnn du aus dem Lager gehest / wider deine Feinde / So hüte dich fur allem bösen.
+NOTE: Das du selbs nicht strefflich seiest / vnd also den Sieg zur straffe / verlierest vnd geschlagen werdest / Wie zur zeit Eli / vnd Saul geschach.
+23:11 WEnn jemand vnter dir ist / der nicht rein ist / das jm des nachts was widerfaren ist / Der sol hin aus fur das Lager gehen / vnd nicht wider hin ein komen /
+23:12 Bis er fur abends / sich mit wasser bade / Vnd wenn die Sonn vntergangen ist / sol er wider ins Lager gehen.
+23:13 VND du solt aussen fur dem Lager einen Ort haben / da hin du zur not hinaus gehest.
+23:14 Vnd solt ein Scheufflin haben / vnd wenn du dich draussen setzen wilt / soltu da mit graben / vnd wenn du gesessen bist / soltu zuscharren was von dir gangen ist.
+23:15 Denn der HERR dein Gott wandelt vnter deinem Lager / das er dich errette / vnd gebe deine Feinde fur dir / Darumb sol dein Lager heilig sein / das kein schand vnter dir gesehen werde / vnd er sich von dir wende.
+23:16 DV solt den Knecht nicht seinem Herrn vberantworten / der von jm zu dir sich entwand hat.
+23:17 Er sol bey dir bleiben an dem Ort / den er erwelet in deiner Thor einem / jm zu gut / Vnd solt jn nicht schinden.
+23:18 ES sol kein Hure sein vnter den töchtern Jsrael / Vnd kein Hurer vnter den sönen Jsrael.
+XREF: Num. 25.
+23:19 DV solt kein Hurnlohn noch Hundgelt in das haus Gottes deines HERRN bringen / aus jrgend einem Gelübd / Denn das ist dem HERRN deinem Gott beides ein Grewel.
+XREF: Exod. 22.; Leui. 25.
+23:20 DV solt an deinem Bruder nicht wuchern / weder mit geld noch mit speise / noch mit allem da mit man wuchern kan.
+23:21 An dem Frembden magstu wuchern / aber nicht an deinem bruder / Auff das dich der HERR dein Gott segene / in allem das du furnimpst / im Lande / dahin du komest dasselb ein zunemen.
+23:22 WEnn du dem HERRN deinem Gott ein Gelübd thust / so soltu es nicht verziehen zu halten / Denn der HERR dein Gott wirds von dir foddern / vnd wird dir sunde sein.
+23:23 Wenn du das geloben vnterwegen lessest / so ist dirs kein sunde /
+23:24 Aber was zu deinen lippen ausgangen ist / soltu halten vnd darnach thun / wie du dem HERRN deinem Gott freiwillig gelobd hast das du mit deinem mund geredt hast.
+XREF: Num. 30.
+23:25 WEnn du in deines Nehesten Weinberg gehest / So magstu der Drauben essen nach deinem willen / bis du sat habest / Aber du solt nichts in dein gefess thun.
+23:26 WEnn du in die Saat deines Nehesten gehest / so magstu mit der hand Ehren abrupffen / Aber mit der sicheln soltu nicht drinnen hin vnd her faren.

@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 14
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 After this event, when Tobias had become seeing again, he lived yet forty-two years, and saw his children's children.
+14:2 And when he was now a hundred and two years old, he was honorably buried at Nineue.
+14:3 For when he was fifty-six years old, he became blind, and in the sixtieth year he became seeing again.
+14:4 And he spent the rest of the time of his life gladly, and increased in the fear of God, and died in good peace.
+14:5 But before his death he summoned Tobias his son to him, and seven young boys, his son's children, and said to them,
+14:6 Nineue will soon go to the ground; for the word of the LORD will not fail. But in Meden there will then still be peace for a time.
+14:7 And our brothers, who are scattered out of the land of Jsrael, will come back. And our land, which is now waste, will be inhabited again everywhere. And the house of God, which is burned there, shall be built again, and all who fear God will come there again.
+14:8 And the heathen also will leave their idols, and will come to Jerusalem, and dwell there.
+14:9 And all heathen and kings will rejoice in her, and worship the God of Jsrael.
+14:10 So hear now, my sons, your father. Serve the LORD in the truth, and hold yourselves to him uprightly.
+14:11 Do what he has commanded, and teach such to your children, that they also give alms, that they fear God at all times, and trust with a whole heart.
+14:12 And dear children, hear me, and do not remain here at Nineue. But when you have also buried your mother beside me in my grave, then get up, that you go from here.
+14:13 For I see that the sin of Nineue will make an end with her.
+14:14 And soon after his mother's death, Tobias went from Nineue, with his wife, children, and children's children, and went into Meden to his father-in-law, and his wife's friends,
+14:15 and found them fresh and healthy in a good comfortable age. And he cared for them. And when they died, he also pressed their eyes shut. And so he got the whole inheritance and goods of Raguelis. And he lived into the fifth generation, and saw his children and children's children.
+14:16 And when he was ninety-nine years old, which he had spent gladly in the fear of God, his friends buried him.
+14:17 And all his family remained in a holy walk and life, so that they were acceptable before God and the people, and all who dwelt in the land. - End of the book of Tobias.

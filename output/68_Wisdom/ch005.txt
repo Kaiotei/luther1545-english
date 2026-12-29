@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Wisdom (Weisheit) 5
+# German short name: Weish
+# Folder: 68_Wisdom
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 Then the righteous will stand with great boldness against those who have pressed him hard, and who have rejected his labor.
+NOTE: His teaching and his doings.
+5:2 When those same then see such, they will be terribly terrified at such salvation, which they had not expected,
+5:3 and will speak among one another with regret, and sigh for anguish of spirit: This is he whom we once held for a mockery, and for a scornful example.
+5:4 We fools held his life for senseless, and his end for a shame.
+5:5 How is he now counted among the children of God, and his inheritance is among the saints?
+5:6 Therefore we have missed the right way, and the light of righteousness has not shone on us, and the sun has not risen for us.
+5:7 We have gone sheer wrong and harmful ways, and have walked waste no-ways; but the way of the LORD we have not known.
+5:8 What does the pomp help us now? What does the riches bring us now, together with the haughtiness?
+5:9 It has all gone away like a shadow, and like a cry that passes by,
+5:10 like a ship that runs away on the water-billows, of which, when it has passed, one can find no trace, nor its track in the flood.
+5:11 Or like a bird that flies through the air, where one can find no trace of its way; for it stirs and strikes into the light air, drives and divides it with its hovering wings, and afterward one finds no sign of such flight in it.
+5:12 Or as when an arrow is shot off to the mark, where the divided air soon falls together again, so that one cannot trace its flight through it.
+5:13 So we also, after we have been born, have taken an end,
+5:14 and have shown no sign of virtue, but in our wickedness we are consumed.
+5:15 For the hope of the godless is like a dust scattered by the wind, and like a thin hoarfrost driven by a storm, and like a smoke woven away by the wind, and as one forgets him who has been a guest only one day.
+5:16 But the righteous will live forever, and the LORD is their reward, and the Highest cares for them.
+NOTE: Their goods and riches.
+5:17 Therefore they will receive a glorious kingdom, and a beautiful crown, from the hand of the LORD. For he will shield them with his right hand, and defend them with his arm.
+5:18 He will take his zeal for armor, and will arm the creature for vengeance over the enemies.
+5:19 He will put on righteousness for a breastplate, and will set the earnest judgment on for a helmet.
+5:20 He will take holiness for an invincible shield.
+5:21 He will whet the stern wrath for a sword, and the world will go out with him to the battle against the unwise.
+5:22 The shots of the lightnings will hit just so, and will go from the clouds, as from a hard-bent bow, to the mark.
+5:23 And thick hail will fall out of the wrath of the thunder-strokes. So the water of the sea also will rage against them, and the streams will pour out mightily with one another.
+5:24 And a strong wind also will set itself against them, and will scatter them like whirlwinds.

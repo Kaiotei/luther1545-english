@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 3
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 In the fifteenth year of the emperorship of the emperor Tiberius, when Pontius Pilatus was governor in Judea, and Herodes a four-prince in Galilee, and his brother Philippus a four-prince in Iturea and in the region Trachonitis, and Lysanias a four-prince at Abilene,
+3:2 when Hannas and Caiphas were high priests, the command of God happened to Johannes, the son of Zacharias, in the wilderness.
+3:3 And he came into all the region around the Jordan, and preached the baptism of repentance, for the forgiveness of sin,
+3:4 as it stands written in the book of the speech of Jesaias the prophet, who says, It is a voice of a preacher in the wilderness, Prepare the way of the LORD, and make his paths right.
+3:5 Every valley shall be filled, and every mountain and hill shall be lowered. And what is crooked shall become right, and what is uneven shall become a plain way.
+3:6 And all flesh will see the Savior of God.
+XREF: Matt. 3; Mar. 1; Jesa. 42.
+3:7 Then he said to the people that went out, that it let itself be baptized by him, You adder's brood, who then has shown you that you will escape the coming wrath?
+3:8 See to it, do proper fruit of repentance. And do not take it upon yourselves to say, We have Abraham as father. For I say to you, God can raise up children for Abraham out of these stones.
+3:9 The ax is already laid at the root of the trees. Whichever tree does not bring good fruits will be cut off, and thrown into the fire.
+3:10 And the people asked him, and said, What then shall we do?
+3:11 He answered and said to them, Whoever has two coats, let him give to the one who has none. And whoever has food, let him do the same.
+3:12 The toll-collectors also came, that they let themselves be baptized, and said to him, Master, what then shall we do?
+3:13 He said to them, Demand no more than is set.
+3:14 Then the war-people also asked him, and said, What then shall we do? And he said to them, Do force to no one, nor wrong, and let yourselves be content with your pay.
+NOTE: Force is open outrage. Wrong is when one, with evil tricks, presses down the other's right, and turns his matter.
+3:15 But when the people was in the opinion, and all thought in their hearts of Johannes, whether he might perhaps be Christus,
+3:16 Johannes answered and said to all, I baptize you with water. But one stronger comes after me, before whom I am not sufficient to loose the straps of his shoes. He will baptize you with the Holy Spirit and with fire.
+3:17 In that same one's hand is the winnowing-shovel, and he will sweep his threshing-floor, and gather the wheat into his barns. And the chaff he will burn with eternal fire.
+3:18 And much else besides he admonished and announced to the people.
+XREF: Matt. 3; Mar. 1; Joh. 1.
+3:19 But Herodes the four-prince, when he was chastised by him, because of Herodias, his brother's wife, and because of all the evil that Herodes did,
+3:20 over all that, he laid Johannes in prison.
+XREF: Matt. 14; Mar. 6.
+3:21 And it happened, when all the people let themselves be baptized, and Jhesus also was baptized, and prayed, that the heaven opened,
+3:22 and the Holy Spirit came down in bodily form upon him, like a dove. And a voice came out of heaven that said, You are my dear Son, in whom I am well pleased.
+XREF: Matt. 3; Mar. 1; Joh. 1.
+3:23 And Jhesus went into the thirtieth year, and was held for a son of Joseph, who was a son of Eli.
+XREF: Mat. 1.
+3:24 Who was a son of Mathath. Who was a son of Levi. Who was a son of Melchi. Who was a son of Janna. Who was a son of Joseph.
+3:25 Who was a son of Mathathias. Who was a son of Amos. Who was a son of Nahum. Who was a son of Esli. Who was a son of Nange.
+3:26 Who was a son of Maath. Who was a son of Mathathias. Who was a son of Semei. Who was a son of Josech. Who was a son of Juda.
+3:27 Who was a son of Johanna. Who was a son of Resia. Who was a son of Zorobabel. Who was a son of Salathiel. Who was a son of Neri.
+3:28 Who was a son of Melchi. Who was a son of Addi. Who was a son of Kosam. Who was a son of Elmadam. Who was a son of Her.
+3:29 Who was a son of Jeso. Who was a son of Eliezer. Who was a son of Jorem. Who was a son of Mattha. Who was a son of Levi.
+3:30 Who was a son of Simeon. Who was a son of Juda. Who was a son of Joseph. Who was a son of Jonam. Who was a son of Eliakim.
+3:31 Who was a son of Melea. Who was a son of Menam. Who was a son of Mathathan. Who was a son of Nathan. Who was a son of Dauid.
+3:32 Who was a son of Jesse. Who was a son of Obed. Who was a son of Boos. Who was a son of Salmon. Who was a son of Nahasson.
+3:33 Who was a son of Aminadab. Who was a son of Aram. Who was a son of Esrom. Who was a son of Phares. Who was a son of Juda.
+3:34 Who was a son of Jacob. Who was a son of Jsaac. Who was a son of Abraham. Who was a son of Thara. Who was a son of Nachor.
+3:35 Who was a son of Saruch. Who was a son of Ragahu. Who was a son of Phaleg. Who was a son of Eber. Who was a son of Sala.
+3:36 Who was a son of Cainan. Who was a son of Arphachsad. Who was a son of Sem. Who was a son of Noah. Who was a son of Lamech.
+3:37 Who was a son of Mathusala. Who was a son of Enoch. Who was a son of Jared. Who was a son of Maleleel. Who was a son of Cainan.
+NOTE: Of these write Philo and Josephus, some of whom Matthew leaves out.
+3:38 Who was a son of Enos. Who was a son of Seth. Who was a son of Adam. Who was God's.

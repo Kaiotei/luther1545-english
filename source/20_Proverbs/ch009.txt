@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 9
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 DJE Weisheit bawete jr Haus / vnd hieb sieben Seulen.
+9:2 Schlachtet jr Vieh / vnd trug jren Wein auff / vnd bereitet jren Tisch.
+9:3 Vnd sandte jre Dirne aus / zu laden oben auff die Pallast der stad /
+9:4 Wer Alber ist / der mache sich hie her. Vnd zum Narren sprach sie /
+9:5 Kompt zehret von meinem Brot / vnd trincket des Weins / den ich schencke.
+9:6 Verlasset das alber wesen / So werdet jr leben / vnd gehet auff dem wege des verstandes.
+9:7 WEr den Spötter züchtiget / der mus schande auff sich nemen / Vnd wer den Gottlosen strafft / der mus gehönet werden.
+NOTE: Heisst Salomo alle Verechter vnd widerspenstige der wahrheit.
+NOTE: Die Welt wil ungestrafft sein.
+9:8 Straffe den Spötter nicht / er hasset dich / Straffe den Weisen / der wird dich lieben.
+9:9 Gib dem Weisen / so wird er noch weiser werden / Lere den Gerechten / so wird er in der lere zunemen.
+9:10 Der weisheit anfang ist des HERRN furcht / Vnd der verstand leret was Heilig ist.
+9:11 Denn durch mich wird deiner tage viel werden / Vnd werden dir der jar des Lebens mehr werden.
+9:12 Bistu Weise / so bistu dir weise / Bistu ein Spötter / so wirstu es allein tragen.
+NOTE: Non me doctorem, sed te deluseris ipsum.
+XREF: Sup. 1.; Psal. 111.
+9:13 ES ist aber ein töricht / wild Weib / vol schwetzens / vnd weis nichts.
+9:14 Die sitzt in der thür jres Hauses auffm stuel / oben in der Stad /
+9:15 zu laden alle die fur vber gehen / vnd richtig auff jrem wege wandeln.
+9:16 Wer ist Alber? Der mache sich hie her / Vnd zum Narren spricht sie /
+9:17 Die verstolen wasser sind süsse / vnd das verborgen brot ist niedlich.
+9:18 Er weis aber nicht / das daselbs Todten sind / vnd jre Geste in der tieffen Hellen.

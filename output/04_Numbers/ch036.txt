@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 36
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 And the chief fathers of the families of the children of Gilead, the son of Machir, who was Manasse's son, of the family of the children of Joseph, stepped near and spoke before Mose and before the princes, the chief fathers of the children of Jsrael,
+NOTE: Zelaphehad's daughters.
+36:2 and said: Dear lord, the LORD has commanded that one should give the land as an inheritance by lot to the children of Jsrael; and you, my lord, have commanded through the LORD that one shall give the inheritance of Zelaphehad our brother to his daughters.
+36:3 If anyone from the tribes of Jsrael takes them as wives, then our father's inheritance will become less; and as much as they have will come to the inheritance of the tribe into which they come. So the lot of our inheritance is lessened.
+36:4 Now when the sounding-year of the children of Jsrael comes, then their inheritance will come to the inheritance of the tribe where they are; so our father's inheritance is lessened by as much as they have.
+XREF: Josu. 14.; Num. 27.; Josu. 17.
+36:5 Mose commanded the children of Jsrael according to the command of the LORD and said: The tribe of the children of Joseph has spoken rightly.
+NOTE: The tribes are not to be mixed together.
+36:6 This is what the LORD commands the daughters of Zelaphehad, and says: Let them marry as it pleases them, alone that they marry within the family of their father's tribe,
+36:7 so that the inheritances of the children of Jsrael do not fall from one tribe to the other. For each one among the children of Jsrael shall cling to the inheritance of his father's tribe.
+36:8 And all daughters who possess inheritances among the tribes of the children of Jsrael shall marry one of the family of their father's tribe, so that each one among the children of Jsrael keep his father's inheritance,
+36:9 and no inheritance fall from one tribe onto the other, but each one cling to his inheritance among the tribes of the children of Jsrael.
+36:10 As the LORD had commanded Mose, so the daughters of Zelaphehad did,
+36:11 Mahela, Thirza, Hagla, Milca, and Noa, and married the children of their uncles,
+36:12 of the family of the children of Manasse, the son of Joseph. So their inheritance remained with the tribe of their father's family.
+36:13 These are the commandments and rights that the LORD commanded the children of Jsrael through Mose, on the plain of the Moabites, at the Jordan opposite Jeriho. - End of the fourth book of Mose.

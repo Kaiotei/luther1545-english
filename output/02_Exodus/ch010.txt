@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 10
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 And the LORD said to Mose, Go in to Pharao, for I have hardened his heart and his servants' hearts, so that I may do these signs of mine among them.
+10:2 And that you may proclaim in the ears of your children and your children's children what I have carried out in Egypten, and how I have shown my signs among them, that you may know: I am the LORD.
+10:3 So Mose and Aaron went in to Pharao and said to him, So says the LORD, the God of the Hebrews: How long do you refuse to humble yourself before me, that you let my people go to serve me?
+10:4 If you refuse to let my people go, see, then tomorrow I will let locusts come in all places,
+10:5 that they cover the land, so that one cannot see the land; and they shall eat what is left over to you and rescued from the hail, and shall eat all your growing trees in the field.
+10:6 And they shall fill your house, all your servants' houses, and all the Egyptians' houses, the like of which your fathers and your fathers' fathers have not seen since the time they have been on earth until this day. And he turned and went out from Pharao. Sap. 16.
+10:7 Then the servants of Pharao said to him, How long shall we be plagued with this? Let the people go, that they may serve the LORD their God. Do you want first to learn that Egypten has perished?
+10:8 Mose and Aaron were brought back to Pharao; he said to them, Go and serve the LORD your God. But who are they that are to go?
+10:9 Mose said, We will go with young and old, with sons and daughters, with sheep and cattle, for we have a feast of the LORD. He said to them,
+10:10 Oh yes, the LORD be with you! Should I let you and your children go besides? See there, whether you do not intend evil.
+10:11 Not so, but you men go and serve the LORD, for that also you have sought. And one thrust them out from Pharao.
+10:12 Then the LORD said to Mose, Stretch your hand over Egypt-land for the locusts, that they come upon Egypt-land and eat up all the herbs in the land, together with all that the hail has left over.
+NOTE: VIII. Plague: locusts.
+NOTE: The locusts here are not called Hagab in Hebrew, as in some places, but Arbe. But they are four-footed, flying animals, and clean to eat, like Hagab, Leui. 11. But unknown to us, except that they are like locusts.
+10:13 Mose stretched his staff over Egypt-land, and the LORD drove an east wind into the land the whole day and the whole night, and in the morning the east wind brought the locusts.
+10:14 And they came over all Egypt-land and settled down in all places in Egypten, so very many that the like had never been before, nor will be hereafter.
+10:15 For they covered the land and darkened it. And they ate up all the herbs in the land and all the fruits on the trees that had been left over from the hail, and left nothing green over on the trees and in the herbs in the field in all Egypt-land.
+10:16 Then Pharao hastily summoned Mose and Aaron and said, I have sinned against the LORD your God and against you;
+10:17 Forgive me my sin this time also, and ask the LORD your God that he only take away this death from me.
+10:18 And he went out from Pharao and asked the LORD.
+10:19 Then the LORD turned a very strong west wind, and lifted up the locusts and threw them into the Reed Sea, so that not one remained over in all places of Egypti.
+10:20 But the LORD hardened Pharao's heart, so that he did not let the children of Jsrael go.
+XREF: Rom. 7.
+10:21 The LORD said to Mose, Stretch your hand toward heaven, that it may become so dark in Egypt-land that one can grasp it.
+NOTE: IX. Plague: darkness.
+10:22 And Mose stretched his hand toward heaven; then there was a thick darkness in all Egypt-land three days,
+10:23 so that no one saw the other, nor stood up from the place where he was, in three days. But with all the children of Jsrael it was light in their dwellings.
+XREF: Sap. 17.; Sap. 18.
+10:24 Then Pharao summoned Mosen and said, Go and serve the LORD; alone leave your sheep and cattle here; let your little children also go with you.
+10:25 Mose said, You must also give us offerings and burnt offerings, that we may make them to our God, the LORD.
+10:26 Our cattle shall go with us, and not one claw remain behind. For from what is ours we will take for the service of our God, the LORD; for we do not know with what we shall serve the LORD until we come there.
+10:27 But the LORD hardened the heart of Pharao, so that he would not let them go.
+10:28 And Pharao said to him, Go from me, and guard yourself that you come no more before my eyes; for on the day you come before my eyes, you shall die.
+10:29 Mose answered, As you have said; I will come no more before your eyes.

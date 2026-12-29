@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Additions to Daniel (xDaniel) 4
+# German short name: xDan
+# Folder: 74_Additions_to_Daniel
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:27 Then these three began to sing with one another, praised and lauded God in the oven, and said,
+4:28 Praised be you, LORD, the God of our fathers, and you must be praised and highly boasted forever.
+4:29 Praised be your glorious and holy name, and it must be praised and highly boasted forever.
+4:30 Praised be you in your holy, glorious temple, and you must be praised and highly boasted forever.
+4:31 Praised be you, who sit on the Cherubim, and look into the deep, and you must be praised and highly boasted forever.
+4:32 Praised be you on your glorious royal seat, and you must be praised and highly boasted forever.
+4:33 Praised be you in the firmament of heaven, and you must be praised and highly boasted forever.
+4:34 All his works praise the LORD, and must praise and boast him forever.
+4:35 You heavens, praise the LORD. Praise and boast him forever.
+4:36 Praise the LORD, you angels of the LORD. Praise and boast him forever.
+4:37 All waters above in heaven, praise the LORD. Praise and boast him forever.
+4:38 All hosts of the LORD, praise the LORD. Praise and boast him forever.
+4:39 Sun and moon, praise the LORD. Praise and boast him forever.
+4:40 All stars in heaven, praise the LORD. Praise and boast him forever.
+4:41 Rain and dew, praise the LORD. Praise and boast him forever.
+4:42 All winds, praise the LORD. Praise and boast him forever.
+4:43 Fire and heat, praise the LORD. Praise and boast him forever.
+4:44 Hailstones and hail, praise the LORD. Praise and boast him forever.
+4:45 Day and night, praise the LORD. Praise and boast him forever.
+4:46 Light and darkness, praise the LORD. Praise and boast him forever.
+4:47 Ice and frost, praise the LORD. Praise and boast him forever.
+4:48 Hoarfrost and snow, praise the LORD. Praise and boast him forever.
+4:49 Lightning and clouds, praise the LORD. Praise and boast him forever.
+4:50 Let the earth praise the LORD. Praise and boast him forever.
+4:51 Mountains and hills, praise the LORD. Praise and boast him forever.
+4:52 Let everything that grows out of the earth praise the LORD. Praise and boast him forever.
+4:53 You springs, praise the LORD. Praise and boast him forever.
+4:54 Sea and water-streams, praise the LORD. Praise and boast him forever.
+4:55 Whales, and everything that moves in the water, praise the LORD. Praise and boast him forever.
+4:56 All birds under heaven, praise the LORD. Praise and boast him forever.
+4:57 All wild beasts and cattle, praise the LORD. Praise and boast him forever.
+4:58 You children of humans, praise the LORD. Praise and boast him forever.
+4:59 Let Jsrael praise the LORD. Praise and boast him forever.
+4:60 You priests of the LORD, praise the LORD. Praise and boast him forever.
+4:61 You servants of the LORD, praise the LORD. Praise and boast him forever.
+4:62 You spirits and souls of the righteous, praise the LORD. Praise and boast him forever.
+4:63 You saints, who are miserable and troubled, praise the LORD. Praise and boast him forever.
+4:64 Anania, Azaria, and Misael, praise the LORD. Praise and boast him forever. For he has redeemed us out of hell, and has helped us from death, and has rescued us out of the glowing oven, and has upheld us in the middle of the fire.
+4:65 Thank the LORD; for he is kind, and his goodness lasts forever.
+4:66 All who fear the LORD, praise the God of all gods. Praise him and boast, that his goodness lasts forever.

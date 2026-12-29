@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 56
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+56:1 SO spricht der HERR / Haltet das Recht / vnd thut Gerechtigkeit / Denn mein Heil ist nahe / das es kome / vnd meine Gerechtigkeit / das sie offenbart werde.
+56:2 Wol dem Menschen / der solchs thut / vnd dem menschen Kind / der es fest helt / das er den Sabbath halte / vnd nicht entheilige / vnd halte seine hand / das er kein arges thue.
+56:3 VND der Frembde der zum HERRN sich gethan hat / sol nicht sagen / Der HERR wird mich scheiden von seinem Volck. Vnd der Verschnitten sol nicht sagen / Sihe ich bin ein dürrer Bawm.
+56:4 Denn so spricht der HERR zu den Verschnitten / welche meine Sabbathen halten / vnd erwelen / was mir wolgefellet / vnd meinen Bund feste fassen /
+56:5 Jch wil jnen in meinem Hause vnd in meinen Mauren einen ort geben / vnd einen bessern namen / denn den Sönen vnd Töchtern / einen ewigen namen wil ich jnen geben / der nicht vergehen sol.
+56:6 VND der frembden Kinder / die sich zum HERRN gethan haben / das sie jm dienen / vnd seinen Namen lieben / auff das sie seine Knechte seien / ein jglicher der den Sabbath helt / das er jn nicht entweihe / vnd meinen Bund feste helt /
+56:7 Die selbigen wil ich zu meinem heiligen Berge bringen / vnd wil sie erfrewen in meinem Bethause / vnd jr Opffer vnd Brandopffer sollen mir angeneme sein auff meinem Altar / Denn mein Haus heisset ein Bethaus allen Völckern.
+56:8 Der HErr HERR der die verstossenen aus Jsrael samlet / spricht / Jch wil noch mehr zu dem Hauffen die versamlet sind / samlen.
+XREF: 3. Reg. 8; Math. 21.
+56:9 ALle Thier auff dem felde komet vnd fresset / ja alle Thier im walde.
+56:10 Alle jre Wechter sind blind / sie wissen alle nichts / stumme Hunde sind sie / die nicht straffen können / sind faul / liegen vnd schlaffen gerne.
+NOTE: Das sind falsche Lerer.
+56:11 Es sind aber starcke Hunde von Leibe / die nimer sat werden können. Sie die Hirten / wissen keinen verstand / ein jglicher sihet auff seinen weg / Ein jglicher geitzet fur sich in seinem stande.
+NOTE: Das ist / Gottes wort.
+56:12 Kompt her / Lasset vns Wein holen vnd vol sauffen / vnd sol morgen sein wie heute / vnd noch viel mehr.
+XREF: Jere. 6; Jere. 8.

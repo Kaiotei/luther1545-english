@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 38
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+38:1 ES höreten aber Saphatja der son Mathan / vnd Gedalja der son Pashur / vnd Juchal der son Selemja / vnd Pashur der son Malchia / die Rede / so Jeremia zu allem Volck redet / vnd sprach /
+38:2 So spricht der HERR / Wer in dieser Stad bleibt / der wird durch Schwert / Hunger vnd Pestilentz / sterben müssen / Wer aber hinaus gehet zu den Chaldeern / der sol lebend bleiben / vnd wird sein Leben / wie eine Beute dauon bringen.
+38:3 Denn also spricht der HERR / Diese Stad sol vbergeben werden dem Heer des königes zu Babel / vnd sollen sie gewinnen.
+38:4 DA sprachen die Fürsten zum Könige / Las doch diesen Man tödten / Denn mit der weise wendet er die Kriegsleute abe / so noch vbrig sind in dieser Stad / Des gleichen das gantze Volck auch / weil er solche wort zu jnen sagt / Denn der Man sucht nicht / was zum friede diesem Volck / sondern was zum vnglück dienet.
+38:5 Der könig Zedekia sprach / Sihe / Er ist in ewern henden / Denn der König kan nichts wider euch.
+38:6 Da namen sie Jeremia vnd worffen jn in die Gruben Malchia des sons Hamelech / die am Vorhofe des gefengnis war / vnd liesen jn an seilen hinab in die Gruben / da nicht wasser / sondern schlam war / Vnd Jeremia sanck in den Schlam.
+38:7 ALS aber EbedMelech der Mor / ein Kemerer ins / Königs hause / höret / das man Jeremia hatte in die Gruben geworffen / vnd der König eben sas im thor BenJamin.
+NOTE: Ebed Melech
+38:8 Da gieng EbedMelech aus des Königes hause / vnd redet mit dem Könige / vnd sprach /
+38:9 Mein herr König / Die Menner handeln vbel mit dem Propheten Jeremia / das sie jn haben in die Gruben geworffen / da er mus Hungers sterben / Denn es ist kein Brot mehr in der Stad.
+38:10 DA befalh der König EbedMelech dem Moren / vnd sprach / Nim dreissig Menner mit dir von diesen / vnd zeuch den Propheten Jeremia aus der Gruben / ehe denn er sterbe.
+38:11 Vnd EbedMelech nam die Menner mit sich / vnd gieng ins Königs haus / vnter die Schatzkamer / vnd nam daselbst zurissen vnd vertragene alte Lumpen / vnd lies sie an einem Seil hin ab zu Jeremia in die Gruben.
+38:12 Vnd EbedMelech der Mor / sprach zu Jeremia / Lege diese zurissen vertragene alte Lumpen vnter deine Achsel vmb das seil / Vnd Jeremia thet also.
+38:13 Vnd sie zogen Jeremia er auff aus der Gruben an den stricken / Vnd bleib also Jeremia im Vorhofe des gefengnis.
+38:14 VND der könig Zedekia sandte hin / vnd lies den Propheten Jeremia zu sich holen / vnter den dritten Eingang am Hause des HERRN. Vnd der König sprach zu Jeremia / Jch wil dich etwas fragen / Lieber / verhalte mir nichts.
+38:15 Jeremia sprach zu Zedekia / Sage ich dir etwas / so tödtestu mich doch / Gebe ich aber einen Rat / so gehorchestu mir nicht.
+38:16 Da schwur der könig Zedekia / dem Jeremia heimlich vnd sprach / So war der HERR lebt / der vns diese Seele gemacht hat / so wil ich dich nicht tödten / noch den Mennern in die hende geben / die dir nach deinem Leben stehen.
+38:17 VND Jeremia sprach zu Zedekia / so spricht der HERR der Gott Zebaoth / der Gott Jsrael / Wirstu hinaus gehen zu den Fürsten des Königes zu Babel / So soltu leben bleiben / vnd diese Stad sol nicht verbrand werden / Sondern du vnd dein Haus sollen bey leben bleiben.
+38:18 Wirstu aber nicht hinaus gehen zu den Fürsten des königes zu Babel / So wird diese Stad den Chaldeern in die hende gegeben / vnd werden sie mit Fewr verbrennen / vnd du wirst auch nicht jren Henden entrinnen.
+38:19 Der könig Zedekia sprach zu Jeremia / Jch besorge mich aber / das ich den Jüden / so zu den Chaldeern gefallen sind / möcht vbergeben werden / das sie mein spotten.
+38:20 JEremia sprach / Man wird dich nicht vbergeben / Lieber / gehorche doch der stimme des HERRN / die ich dir sage / So wird dirs wolgehen / vnd du wirst lebend bleiben.
+38:21 Wirstu aber nicht hinaus gehen / So ist dis das wort / das mir der HERR gezeigt hat.
+38:22 Sihe / alle Weiber die noch vorhanden sind in dem Hause des königes Juda / werden hin aus müssen zu den Fürsten des Königes zu Babel / Die selbigen werden denn sagen / Ah / deine Tröster haben dich vberredt vnd verfürt / vnd in schlam gefurt / vnd lassen dich nu stecken.
+38:23 Also werden denn alle deine Weiber vnd Kinder hinaus müssen zu den Chaldeern / vnd du selbest wirst jren henden nicht entgehen / Sondern du wirst vom Könige zu Babel gegriffen / vnd diese Stad wird mit Fewr verbrennet werden.
+38:24 VND Zedekia sprach zu Jeremia / Sihe zu / das niemand diese rede erfare / so wirstu nicht sterben.
+38:25 Vnd obs die Fürsten erfüren / das ich mit dir geredt habe / vnd kemen zu dir / vnd sprechen / Sage an / was hastu mit dem Könige geredt / leugne es vns nicht / so wollen wir dich nicht tödten / vnd was hat der König mit dir geredt?
+38:26 So sprich / Jch hab den König gebeten / das er mich nicht widerumb liesse ins Jonathan haus füren / ich möcht daselbs sterben.
+38:27 DA kamen alle Fürsten zu Jeremia / vnd fragten jn / Vnd er saget jnen / wie jm der König befolhen hatte / Da liessen sie von jm / weil sie nichts erfaren kundten.
+38:28 Vnd Jeremia bleib im Vorhofe des gefengnis / Bis auff den tag / da Jerusalem gewonnen war.

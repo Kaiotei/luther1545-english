@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 6
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 VND der HERR redet mit Mose / vnd sprach /
+6:2 Gebeut Aaron vnd seinen Sönen / vnd sprich / Dis ist das Gesetz des Brandopffers. Das Brandopffer sol brennen auff dem Altar / die gantze nacht bis an den morgen / Es sol aber allein des Altars fewr drauff brennen.
+NOTE: Gesetz des Brandopffers.
+6:3 Vnd der Priester sol seinen leinen Rock anziehen / vnd die leinen Niderwad an seinen Leib / vnd sol die Asschen auffheben / die das fewr des Brandopffers auff dem Altar gemacht hat / vnd solt sie neben den Altar schütten
+6:4 Vnd sol seine Kleider darnach ausziehen / vnd ander kleider anziehen / vnd die Asschen hin aus tragen / ausser dem Lager an eine reine stete.
+6:5 DAs Fewr auff dem Altar sol brennen / vnd nimer verlesschen / Der Priester sol alle morgen Holtz drauff anzünden / vnd oben drauff das Brandopffer zurichten / vnd das fette der Danckopffer drauff anzünden.
+6:6 Ewig sol das Fewr auff dem Altar brennen / vnd nimer verleschen.
+6:7 VND das ist das Gesetz des Speisopffers / das Aarons söne opffern sollen fur dem HERRN auff dem Altar.
+NOTE: Gesetz des Speisopffers.
+6:8 Es sol einer Heben seine hand vol semelmelhs vom Speisopffer / vnd des öles / vnd den gantzen weyrauch der auff dem Speisopffer ligt / vnd sols anzünden auff dem Altar zum süssen geruch / ein gedechtnis dem HERRN.
+6:9 Das vbrige aber sollen Aaron vnd seine Söne verzehren / vnd sols vngesewrt essen / an heiliger stete / im Vorhof der Hütten des Stiffts.
+6:10 Sie sollen nichts mit sawrteig backen / Denn es ist jr teil / das ich jnen gegeben habe von meinem Opffer / Es sol jnen das Allerheiligst sein / gleich wie das Sündopffer vnd Schuldopffer /
+6:11 Was menlich ist vnter den kindern Aaron / sollens essen. Das sey ein ewiges Recht ewrn Nachkomen / an den Opffern des HERRN / Es sol sie niemand anrüren / er sey denn geweihet.
+6:12 VND der HERR redet mit Mose / vnd sprach /
+6:13 Das sol das Opffer sein / Aarons vnd seiner Söne / das sie dem HERRN opffern sollen am tage seiner salbunge / Das zehende teil Ephi von semelmehl des teglichen Speisopffers / eine helfft des morgens / die ander helfft des abends.
+NOTE: Gesetz des Sündopffers.
+6:14 Jn der Pfannen mit öle soltu es machen / vnd geröstet darbringen / vnd in stücken gebacken / soltu solchs opffern / zum süssen geruch dem HERRN /
+6:15 Vnd der Priester / der vnter seinen Sönen an seine stat gesalbet wird / sol solchs thun. Das ist ein ewiges Recht dem HERRN / Es sol gantz verbrand werden /
+6:16 Denn alle Speisopffer eins Priesters / sol gantz verbrand / vnd nicht gessen werden.
+6:17 VND der HERR redet mit Mose / vnd sprach /
+6:18 Sage Aaron vnd seinen Sönen / vnd sprich / Dis ist das Gesetz des Sündopffers. An der stet / da du das Brandopffer schlachtest / soltu auch das Sündopffer schlachten fur dem HERRN / das ist das allerheiligst.
+6:19 Der Priester der das Sündopffer thut / sols essen an heiliger stet / im vorhof der Hütten des Stiffts.
+6:20 Niemand sol seines fleischs anrüren / er sey denn geweihet. Vnd wer von seinem blut ein Kleid besprenget / der sol das besprengte stück wasschen an heiliger stet.
+6:21 Vnd das töpffen / darin es gekochet ist / sol man zubrechen. Jsts aber ein ehern topff so sol man jn schewren / vnd mit wasser spülen.
+6:22 Was menlich ist vnter den Priestern / sollen dauon essen / Denn es ist das allerheiligste.
+6:23 Aber alle das Sündopffer / des blut in die Hütten des Stiffts bracht wird / zuuersünen Heiligen / sol man nicht essen / sondern mit fewr verbrennen.
+NOTE: Hie sihestu / das Moses klerlich zweierley Sündopffer / oder zweierley brauch des Sündopffers setzt. Eins / da man das blut nicht in das Heilige bringet zuuersünen / Solchs mochten sie essen. Das ander / Da man das blut in das Heilige bringt zuuersünen / Solches muste man nicht essen / sondern ausser dem Lager alles verbrennen. Dauon in der Epistel an die Ebre. 13. Quorum animalium sanguis. Et supra Cap. 4.

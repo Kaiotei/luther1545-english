@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 9
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 And Dauid said: Is there still anyone left of the house of Saul, that I may do mercy to him for Jonathan's sake?
+9:2 But there was a servant of the house of Saul who was called Ziba; him they called to Dauid. And the king said to him: Are you Ziba? He said: Yes, your servant.
+9:3 The king said: Is there still anyone of the house of Saul, that I may do God's mercy to him? Ziba said to the king: There is still a son of Jonathan there, lame in the feet.
+9:4 The king said to him: Where is he? Ziba said to the king: See, he is at Lodabar, in the house of Machir the son of Ammiel.
+9:5 Then King Dauid sent and had him fetched from Lodabar, out of the house of Machir the son of Ammiel.
+9:6 Now when MephiBoseth the son of Jonathan, the son of Saul, came to Dauid, he fell on his face and worshiped. But Dauid said: MephiBoseth. He said: Here I am, your servant.
+NOTE: MephiBoseth, Jonathan's son.
+9:7 Dauid said to him: Do not be afraid, for I will do mercy to you for the sake of Jonathan your father, and will give you back all the field of your father Saul; but you shall eat bread at my table daily.
+9:8 But he worshiped and said: Who am I, your servant, that you turn to a dead dog such as I am?
+XREF: 1. Reg. 18.
+9:9 Then the king called Ziba, Saul's boy, and said to him: All that was Saul's and his whole house's, I have given to your lord's son.
+9:10 So work his field for him now, you and your children and servants, and bring it in, that it may be your lord's son's bread, that he may feed himself; but MephiBoseth, your lord's son, shall eat bread daily at my table. But Ziba had fifteen sons and twenty servants.
+9:11 And Ziba said to the king: All that my lord the king has commanded his servant, so shall his servant do. And MephiBoseth may eat at my table like one of the king's children.
+9:12 And MephiBoseth had a little son who was called Micha. But all that dwelt in the house of Ziba served MephiBoseth.
+NOTE: Micha, MephiBoseth's son.
+9:13 But MephiBoseth dwelt at Jerusalem, for he ate daily at the king's table, and limped with both his feet.

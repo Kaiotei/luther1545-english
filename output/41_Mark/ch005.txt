@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 5
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 And they came to the far side of the sea, into the region of the Gadarenes.
+5:2 And when he stepped out of the ship, there ran to meet him at once, out of the graves, a possessed human, with an unclean spirit,
+5:3 who had his dwelling in the graves. And no one could bind him, not even with chains.
+5:4 For he had often been bound with fetters and chains, and had torn the chains off, and rubbed the fetters apart, and no one could tame him.
+5:5 And he was at all times, both day and night, on the mountains and in the graves, crying and striking himself with stones.
+XREF: Mat. 8; Luc. 8.
+5:6 But when he saw Jhesum from a distance, he ran up, and fell down before him, cried aloud, and said,
+5:7 What have I to do with you, O Jhesu, you Son of God the All-highest? I adjure you by God, that you not torment me.
+5:8 But he said to him, Go out, you unclean spirit, from the human.
+5:9 And he asked him, What are you called? And he answered and said, Legion I am called, for we are many.
+5:10 And he asked him very much, that he not drive them out of that region.
+5:11 And there was there, at the mountains, a great herd of sows at pasture.
+5:12 And the devils all asked him, and said, Let us go into the sows.
+5:13 And as soon as Jhesus allowed them, the unclean spirits went out, and went into the sows. And the herd threw itself with a rush into the sea. There were about two thousand of them, and they drowned in the sea.
+5:14 And the sow-herdsmen fled, and announced it in the city and in the country. And they went out to see what had happened there,
+5:15 and came to Jhesu, and saw the one who had been possessed by the devils, that he sat, and was clothed, and in his right mind, and they feared.
+5:16 And those who had seen it told them what had happened to the possessed one, and about the sows.
+5:17 And they began, and asked him that he move out of their region.
+5:18 And when he stepped into the ship, the possessed one asked him that he might be with him.
+5:19 But Jhesus did not allow him, but said to him, Go into your house, and to your own, and announce to them how great a benefit the Lord has done you, and has had mercy on you.
+5:20 And he went, and began to cry out in the ten cities how great a benefit Jhesus had done him. And everyone wondered.
+5:21 And when Jhesus crossed back over in the ship, much people gathered to him, and he was at the sea.
+5:22 And see, one of the rulers of the school came, named Jairus. And when he saw him, he fell at his feet,
+5:23 and asked him very much, and said, My daughter is in the last throes. Would you come, and lay your hand on her, that she become healthy, and live.
+5:24 And he went with him. And a great people followed after him, and they pressed him.
+XREF: Mat. 9; Luc. 8.
+5:25 And there was a woman who had had the blood-flow twelve years,
+5:26 and had suffered much from many physicians, and had consumed all her goods on it. And it helped her nothing, but it became much worse with her.
+5:27 When she heard of Jhesu, she came in the people from behind, and touched his garment.
+5:28 For she said, If I might only touch his garment, I would become healthy.
+5:29 And at once the spring of her blood dried up. And she felt in her body that she had become healthy from her plague.
+5:30 And Jhesus at once felt in himself the power that had gone out from him, and turned around to the people, and said, Who has touched my clothes?
+5:31 And the disciples said to him, You see that the people press you, and you say, Who has touched me?
+5:32 And he looked around for the one who had done it.
+5:33 But the woman feared, and trembled, for she knew what had happened to her, came and fell down before him, and told him the whole truth.
+5:34 But he said to her, My daughter, your faith has made you healthy. Go with peace, and be healthy from your plague.
+5:35 While he was still speaking thus, some of the household of the ruler of the school came, and said, Your daughter is dead. Why do you trouble the master further?
+5:36 But Jhesus soon heard the speech that was said, and said to the ruler of the school, Do not fear. Only believe.
+5:37 And he let no one follow after him except Petrus, and Jacobus, and Johannes the brother of Jacobus.
+5:38 And he came into the house of the ruler of the school, and saw the tumult, and those who wept and howled greatly.
+5:39 And he went in, and said to them, Why do you tumult and weep? The child is not dead, but she sleeps. And they laughed at him.
+5:40 And he drove them all out, and took with him the child's father, and the mother, and those who were with him, and went in where the child lay.
+5:41 And he grasped the child by the hand, and said to her, Talitha kumi, that is interpreted, Little maid, I say to you, stand up.
+5:42 And at once the little maid stood up, and walked. But she was twelve years old. And they were dismayed beyond measure.
+5:43 And he forbade them hard, that no one should know it. And he said they should give her to eat.

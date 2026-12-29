@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 47
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+47:1 DArnach zur zeit Dauids / weissagete Nathan.
+XREF: 2. Reg. 12.
+47:2 VND Dauid war vnter den kindern Jsrael auserkorn / wie das fette am opffer Gott geeigent war.
+47:3 Er gieng mit Lewen vmb als schertzt er mit Böcklin vnd mit Beren / als mit Lemmern /
+47:4 Jn seiner Jugent schlug er den Risen tod / vnd nam weg die schmach von seinem Volck.
+47:5 Auffhube er seine Hand / vnd warff mit der Schleuder / vnd schlug den stoltzen Goliath darnider.
+47:6 Denn er rieff den HERRN den höhesten an / der sterckt jm seine Hand / das er erwürget den starcken Krieger / vnd erhöhet das Horn seines Volcks.
+47:7 Er lies jn rhümen / als zehen tausent Man werd / vnd ehret jn mit göttlichem Segen / das er die königliche Krone kreig.
+47:8 Er schlug die Feinde allenthalben / vnd vertilget die Philister / seine Widersacher / vnd zerbrach jr Horn / wie es noch heutiges tages zerbrochen ist.
+XREF: 1. Reg. 17; 1. Reg. 18.
+47:9 FVR ein jglichs Werck danckt er dem Heiligen dem Höhesten / mit einem schönen Liede.
+47:10 Er sang von gantzem hertzen / vnd liebete den der jn gemacht hatte.
+47:11 Er stifftet Senger bey den Altar / vnd lies sie seine süsse Lieder singen.
+47:12 Vnd ordent die Feiertage herrlich zu halten / vnd das man die Jarfeste durchs gantze jar schön begehen solte / mit loben den Namen des HERRN / vnd mit singen des morgens im Heiligthum.
+47:13 Der HERR vergab jm seine Sünde / vnd erhöhet sein Horn ewiglich / Vnd macht einen Bund mit jm / Das das Königreich vnd königlicher Stuel in Jsrael auff jm bleiben sol.
+47:14 Nach jm ward könig / sein kluger son salomo / dem der Vater gute Ruge geschafft hatte / das er im Friede regierte.
+47:15 Denn Gott hat alles vmbher stille gemacht / Das er seinem Namen ein Haus bawete / vnd ein Heiligthum auff richtet / das fur vnd fur bliebe.
+47:16 O wie wol lernestu in deiner Jugent / vnd warest vol verstands / wie ein wasser das Land bedeckt.
+47:17 Vnd hast alles mit Sprüchen vnd Leren erfüllet / Vnd dein Name ward beruffen fern in die Jnsulen / Vnd vmb deines Friedes willen / warestu lieb vnd werd gehalten.
+47:18 Alle Land verwunderten sich deiner Lieder / Sprüche / Gleichnis vnd Auslegung /
+47:19 vnd lobeten den HERRN / der da heisset der Gott Jsrael.
+47:20 Du brachst so viel Gold zu wegen / als Zihn / vnd so viel Silber als Bley.
+XREF: 3. Reg. 4.
+47:21 DEin hertz hieng sich an die Weiber / vnd liessest dich sie bethören / vnd hiengest deiner ehre ein Schandflecken an /
+47:22 Vnd machtest / das deine Kinder verworffen sein musten / vnd der Zorn vber deine Nachkomen gieng / Zur straffe deiner Torheit /
+47:23 Da das Königreich zerteilet ward / vnd in Ephraim ein abgöttisch Königreich entstund.
+47:24 ABer der HERR wendet sich nicht von seiner Barmhertzigkeit / vnd enderte nicht sein verheissen werck / vnd vertilgete nicht gar seines Ausserwelten Nachkomen / vnd thet nicht weg den Samen seines Liebhabers /
+47:25 Sondern behielt noch etwas vber dem volck Jacob / vnd eine wurtzel von Dauid.
+XREF: 3. Reg. 11.
+47:26 Vnd salomo entschlieff mit seinen vetern /
+47:27 Vnd lies hinder sich seines samens Roboam / einen vnweisen Man / das Volck zu regieren /
+47:28 der keinen verstand hatte / der das Volck mit seinem eigen sinn abfellig macht.
+47:29 Da zu Jerobeam den son Nebat / der Jsrael zur Abgötterey bracht / vnd füret Ephraim in sunde /
+47:30 vnd jrer Sünde wurden fast viel / Das sie zuletzt aus jrem Lande vertrieben wurden /
+47:31 Denn sie erdachten allerley Abgötterey / bis die Rache vber sie kam.
+XREF: 3. Reg. 11.

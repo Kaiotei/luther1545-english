@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 26
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 When you come into the land that the LORD your God will give you as an inheritance, and take it and dwell in it,
+NOTE: First fruits to be brought to the LORD.
+26:2 then you shall take every kind of first fruits of the land that come out of the earth, which the LORD your God gives you, and shall lay them in a basket, and go to the place that the LORD your God will choose, that his name dwell there.
+26:3 And you shall come to the priest who is there at that time, and say to him: I confess today to the LORD your God that I have come into the land that the LORD has sworn to our fathers to give us.
+XREF: Deut. 16.
+26:4 And the priest shall take the basket from your hand and set it down before the altar of the LORD your God.
+26:5 Then you shall answer and say before the LORD your God: The Syrians wanted to destroy my father. He went down into Egypten and was a stranger there with few people, and became there a great, strong, and numerous people.
+26:6 But the Egyptians treated us badly and forced us, and laid a hard service on us.
+26:7 Then we cried to the LORD, the God of our fathers, and the LORD heard our crying and saw our misery, anguish, and distress,
+26:8 and led us out of Egypten with a mighty hand and outstretched arm, and with great terror, through signs and wonders,
+26:9 and brought us to this place, and gave us this land in which milk and honey flow.
+26:10 Now I bring the first fruits of the land that you, LORD, have given me. And you shall leave them before the LORD your God, and worship before the LORD your God,
+26:11 and be joyful over all the good that the LORD your God has given you and your house, you and the Levite and the stranger who is with you.
+26:12 When you have brought together all the tithes of your yield in the third year, that is a tithe-year, then you shall give to the Levite, the stranger, the orphan, and the widows, that they eat within your gate and become full.
+26:13 And you shall say before the LORD your God: I have brought what is sanctified out of my house, and have given it to the Levites, the strangers, the orphans, and the widows, according to all your commandment that you have commanded me. I have not transgressed your commandments nor forgotten them.
+26:14 I have not eaten of it in my mourning, and have not put away any of it in uncleanness; I have not given of it to the dead. I have been obedient to the voice of the LORD my God, and have done all as you have commanded me.
+NOTE: God's offering shall be joyful, clean, and holy. Therefore nothing of it shall be eaten in sadness, nothing of it taken in uncleanness, nothing of it given to the idols or the dead.
+26:15 Look down from your holy dwelling, from heaven, and bless your people Jsrael and the land that you have given us, as you have sworn to our fathers, a land in which milk and honey flow.
+XREF: Deut. 14.
+26:16 Today the LORD your God commands you that you do according to all these commandments and rights, that you keep them and do according to them with your whole heart and with your whole soul.
+26:17 To the LORD you have spoken today, that he be your God, that you walk in all his ways, and keep his laws, commandments, and right, and obey his voice.
+26:18 And the LORD has spoken to me today, that you shall be his own people, as he has spoken to you, that you keep all his commandments,
+26:19 and that he make you the highest, and you be famed, praised, and honored above all peoples that he has made, that you be a holy people to the LORD your God, as he has spoken.
+XREF: Deut. 7.

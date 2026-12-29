@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 55
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+55:1 WOlan alle die jr Dürstig seid / komet her zum Wasser / Vnd die jr nicht Gelt habt / kompt her / keuffet vnd esset / Kompt her vnd keufft on gelt vnd vmb sonst / beide wein vnd milch.
+55:2 Warumb zelet jr Gelt dar / da kein Brot ist / vnd ewer Erbeit / da jr nicht sat von werden könnet? Höret mir doch zu / vnd esset das gute / So wird ewer Seele in wollust fett werden.
+55:3 Neiget ewr Ohren her / vnd kompt her zu mir / Höret / so wird ewer Seele leben / Denn ich wil mit euch einen ewigen Bund machen / nemlich / die gewissen gnaden Dauids.
+NOTE: Die Dauid verheissen ist.
+XREF: Joh. 7; 2. Reg. 7; Act. 13.
+55:4 SJhe / Jch habe jn den Leuten zum Zeugen gestellet / zum Fürsten vnd Gebieter den Völckern.
+55:5 Sihe / du wirst Heiden ruffen / die du nicht kennest / vnd Heiden die dich nicht kennen / werden zu dir lauffen / Vmb des HERRN willen deines Gottes vnd des Heiligen in Jsrael / der dich preise.
+55:6 SVchet den HERRN / weil er zu finden ist / Rufft jn an / weil er nahe ist.
+55:7 Der Gottlose lasse von seinem wege / vnd der Vbeltheter seine gedancken / vnd bekere sich zum HERRN / So wird er sich sein erbarmen / vnd zu vnserm Gotte / Denn bey jm ist viel vergebung.
+55:8 Denn meine gedancken sind nicht ewr gedancken / vnd ewer wege sind nicht meine wege / spricht der HERR.
+55:9 Sondern so viel der Himel höher ist denn die Erde / So sind auch meine Wege höher denn ewr wege / vnd meine gedancken denn ewr gedancken.
+XREF: Psal. 130.
+55:10 DEnn gleich wie der Regen vnd Schnee vom Himel fellet / vnd nicht wider dahin kompt / Sondern feuchtet die Erden / vnd machet sie fruchtbar vnd wachsend / das sie gibt Samen zu seen / vnd Brot zu essen.
+55:11 Also sol das Wort / so aus meinem Munde gehet / auch sein / Es sol nicht wider zu mir leer komen / Sondern thun das mir gefellet / vnd sol jm gelingen / dazu ichs sende.
+55:12 Denn jr solt in Freuden auszihen / vnd im Friede geleitet werden / Berge vnd Hügel sollen fur euch her frolocken mit Rhum / vnd alle Bewme auff dem felde mit den Henden klappen.
+55:13 Es sollen Tennen fur Hecken wachsen / vnd Mirten fur Dornen / Vnd dem HERRN sol ein Name vnd ewiges Zeichen sein / das nicht ausgerottet werde.

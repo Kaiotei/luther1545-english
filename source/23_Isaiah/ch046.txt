@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 46
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+46:1 DEr Bel ist gebeuget / der Nebo ist gefallen / Jre Götzen sind den thieren vnd Vihe zu teil worden / das sie sich müde tragen an ewer Last.
+46:2 Ja sie fallen vnd beugen sich alle sampt / vnd können die Last nicht wegbringen sondern jre Seele müssen ins Gefengnis gehen.
+46:3 HOret mir zu / jr vom hausse Jacob / vnd alle Vbrigen vom hause Jsrael / die jr von mir im Leibe getragen werdet / vnd mir in der Mutter ligt.
+46:4 Ja ich wil euch tragen bis ins Altar / vnd bis jr Graw werdet / Jch wil es thun / Jch wil heben vnd tragen vnd erretten.
+46:5 NAch wem bildet / vnd wem vergleicht jr mich denn? Gegen wem messet jr mich / dem ich gleich sein solle?
+46:6 Sie schütten das Gold aus dem beutel / vnd wegen dar das Silber mit der wagen / vnd lohnen dem Goldschmiede / das er einen Gott draus mache / fur dem sie knien vnd anbeten.
+46:7 Sie heben jn auff der achseln vnd tragen jn / vnd setzen jn an seine Stete / Da stehet er / vnd kompt von seinem ort nicht / Schreiet einer zu jm / So antwortet er nicht / vnd hilfft jm nicht aus seiner Not.
+XREF: Sup. 40; Sup. 44; Bar. 6.
+46:8 AN solchs gedencket doch / vnd seid feste / jr Vbertretter gehet in ewr hertze.
+46:9 Gedenckt des vorigen von altars her / Denn ich bin Gott / vnd keiner mehr / ein Gott / des gleichen nirgend ist.
+46:10 Der ich verkündige zuuor / was hernach komen sol / vnd vorhin / ehe denn es geschicht / vnd sage / Mein Anschlag bestehet / vnd ich thue alles was mir gefellet.
+46:11 Jch ruffe einem Vogel vom Auffgang / vnd einem Man der meinen Anschlag thu / aus fernem Lande. Was ich sage / das lasse ich komen / Was ich dencke / das thu ich auch.
+NOTE: Dem König Cores / der schnel kompt / als flöge er.
+46:12 HOret mir zu / jr von stoltzem Hertzen / die jr ferne seid von der Gerechtigkeit.
+NOTE: Das sind die Babylonier.
+46:13 Jch habe meine Gerechtigkeit nahe bracht / sie ist nicht ferne / vnd mein Heil seumet sich nicht / Denn ich wil zu Zion das Heil geben / vnd in Jsrael meine Herrligkeit.

@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 11
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And on the way, when they came to Haran, which is halfway toward Nineue, on the eleventh day,
+11:2 the angel said, Tobias my brother, you know how we have left it with your father.
+11:3 If it pleased you, we would go on ahead, and let your wife come on gently afterward, with the household and the cattle.
+11:4 And when this pleased Tobias, Raphael said, Take with you of the fish's gall; for you will need it.
+11:5 Then Tobias took the fish's gall with him, and so they went on ahead.
+11:6 But Hanna sat daily on the way, on a mountain, so that she could see far about her. And when she looked after him at that place, she became aware of her son from far, and knew him at once, and ran, and told it to her husband, and said, Behold, your son comes.
+11:7 And Raphael said to Tobias, As soon as you come into the house, pray and call to the LORD, and thank him, and after that go to your father, and kiss him,
+11:8 and at once anoint his eyes with the gall of the fish, which you have with you. So his eyes will be opened at once? and your father will see again, and be very glad.
+11:9 Then the dog ran ahead, which they had taken with them, and wagged with his tail, leaped, and set himself gladly.
+11:10 And his blind father stood up hurrying, and hurried so that he struck himself. Then he called a servant, who led him by the hand, to meet his son.
+11:11 The mother did the like, and they kissed him, and both wept for joy.
+11:12 And when they had prayed, and thanked God, they sat down together.
+11:13 Then Tobias took of the gall of the fish, and anointed his father's eyes. And he suffered that almost half an hour,
+11:14 and the cataract went from his eyes, like a little skin from an egg.
+11:15 And Tobias took it, and drew it from his eyes, and at once he saw again.
+11:16 And they praised God, he and his wife, and all who learned it.
+11:17 And Tobias said, I thank you, LORD, you God of Jsrael, that you have chastened me, and yet helped me again, so that I can see my dear son again.
+11:18 And after seven days Sara, his son's wife, also came, with all her household, cattle, and camels, and brought much gold with them, and also the money that he had received from Gabel. And Tobias told his parents so much good that God had done with him, through the companion who had traveled with him.
+11:19 And Achior and Nabath, Tobias's cousins, came to him, and wished him good luck, and rejoiced with him in all the good luck that God had given him.
+11:20 And for seven days they ate with one another, and were glad.

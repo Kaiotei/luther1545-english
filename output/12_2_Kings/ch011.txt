@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 11
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 But Athalia, Ahasja's mother, when she saw that her son was dead, got up and destroyed all the royal seed.
+NOTE: Athalia.
+11:2 But Joseba, the daughter of King Joram, Ahasja's sister, took Joas the son of Ahasja and stole him from among the king's children who were being killed, with his nurse, in the bedchamber; and they hid him from Athalia, so that he was not killed.
+NOTE: Joas hidden from Athalia, etc.
+11:3 And he was hidden with her in the house of the LORD six years. But Athalia was queen in the land.
+XREF: 2. Par. 22.
+11:4 But in the seventh year Joiada sent and took the chiefs over hundreds with the captains and the guards, and had them come to him into the house of the LORD, and made a covenant with them, and took an oath from them in the house of the LORD, and showed them the king's son.
+NOTE: Joiada.
+11:5 And he commanded them and said: This is what you shall do. A third part of you, who come on duty on the Sabbath, shall keep the watch in the house of the king.
+NOTE: These were those who waited on the king's service one week after the other. When one part went off, the other went on.
+11:6 And a third part shall be at the gate Sur, and a third part at the gate that is behind the guards, and you shall keep the watch at the house Massa.
+11:7 But two parts of all of you, who go off duty on the Sabbath, shall keep the watch in the house of the LORD around the king.
+11:8 And you shall place yourselves all around the king, each one with his weapon in his hand. And whoever comes in between the wall, let him die, that you may be with the king when he goes out and in.
+XREF: 2. Par. 22.
+11:9 And the chiefs over hundreds did everything as Joiada the priest had commanded them, and took to themselves their men who came on duty on the Sabbath, with those who went off on the Sabbath, and came to the priest Joiada.
+11:10 And the priest gave the captains spears and shields that had been King Dauid's and were in the house of the LORD.
+11:11 And the guards stood around the king, each one with his weapon in his hand, from the corner of the house on the right to the corner on the left, toward the altar and toward the house.
+11:12 And he had the king's son come forth, and set a crown on him, and gave him the Testimony, and they made him king and were joyful, and clapped their hands together and said: Good fortune to the king!
+NOTE: That was the book of Mose, the fifth, that was committed to the king.
+XREF: Deut. 17.
+11:13 And when Athalja heard the cry of the people running together, she came to the people into the house of the LORD,
+11:14 and looked, and see, there stood the king by the pillar, as the custom was, and the singers and trumpets by the king, and all the people of the land were joyful and blew with trumpets. But Athalja tore her clothes and said: Uproar, uproar!
+11:15 But the priest Joiada commanded the chiefs over hundreds who were set over the army, and said to them: Lead her out of the house into the court, and whoever follows her, let him die by the sword. For the priest had said she should not die in the house of the LORD.
+NOTE: Athalia killed.
+11:16 And they laid hands on her, and she went in by the way where the horses go to the house of the king, and was killed there.
+11:17 Then Joiada made a covenant between the LORD and the king and the people, that they should be the LORD's people; so also between the king and the people.
+11:18 Then all the people of the land went into the church of Baal and broke down his altars, and broke his image thoroughly, and Mathan the priest of Baal they slew before the altars. But the priest appointed the offices in the house of the LORD.
+11:19 And he took the chiefs over hundreds, and the captains, and the guards, and all the people of the land, and they led the king down from the house of the LORD, and came by the way from the gate of the guards to the king's house; and he sat down on the throne of the kings.
+11:20 And all the people in the land were joyful, and the city became quiet. But Athalja they killed with the sword in the king's house.

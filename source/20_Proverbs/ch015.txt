@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 15
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 EJN linde antwort stillet den zorn / Aber ein hart wort richtet grim an.
+NOTE: Ein gut wort / findet ein gute stat.
+15:2 DEr Weisen zunge machet die lere lieblich / Der Narren mund speiet eitel narrheit.
+15:3 Die Augen des HERRN schawen an allen orten / Beide die Bösen vnd Fromen.
+15:4 Ein heilsame Zunge ist ein bawm des lebens / Aber ein Lügenhafftige macht hertzleid.
+15:5 Der narr lestert die zucht seines Vaters / Wer aber straffe annimpt / der wird Klug werden.
+15:6 Jn des Gerechten haus ist Guts gnug / Aber in dem Einkomen des Gottlosen ist verderben.
+15:7 Der Weisen mund strewet guten Rat / Aber der Narren hertz ist nicht also.
+15:8 Der Gottlosen opffer ist dem HERRN ein Grewel / Aber das gebet der Fromen ist jm angeneme.
+15:9 Des Gottlosen weg ist dem HERRN ein Grewel / Wer aber der Gerechtigkeit nachiaget / der wird geliebet.
+15:10 Das ist ein böse Zucht / den weg verlassen / Vnd wer die straffe hasset / der mus sterben.
+15:11 Helle vnd Verderbnis ist fur dem HERRN / Wie viel mehr der Menschen hertze?
+15:12 Der Spötter liebet nicht der jn straffet / Vnd gehet nicht zu dem Weisen.
+NOTE: Sie lassen jnen nicht sagen.
+15:13 Ein frölich Hertz macht ein frölich Angesicht / Aber wens hertz bekümert ist / so felt auch der mut.
+XREF: Jnfr. 17.
+15:14 Ein kluges Hertz handelt bedechtiglich / Aber die künen Narren regieren nerrisch.
+15:15 Ein Betrübter hat nimer keinen guten tag / Aber ein guter Mut ist ein teglich wolleben.
+15:16 Es ist besser ein wenig mit der furcht des HERRN / Denn grosser Schatz darin Vnruge ist.
+XREF: Jnfr. 16.; Jnfr. 17.
+15:17 Es ist besser ein Gericht kraut mit liebe / Denn ein gemester Ochse mit Hass.
+15:18 Ein zornig man richtet hadder an / Ein Gedültiger aber stillet den zanck.
+15:19 Der weg des Faulen ist dörnicht / Aber der weg der Fromen ist wol gebenet.
+15:20 Ein weiser son erfrewet den Vater / Vnd ein nerrischer Mensch ist seiner Mutter schande.
+XREF: Sup. 10.; Jnfr. 17.;19.
+15:21 Dem Thoren ist die torheit eine freude / Aber ein verstendiger Man bleibt auff dem rechten wege.
+15:22 Die Anschlege werden zu nicht wo nicht Rat ist / Wo aber viel Ratgeben sind / bestehen sie.
+15:23 Es ist einem ein freude / wo man jm richtig antwortet / Vnd ein wort zu seiner zeit ist seer lieblich.
+15:24 Der weg des Lebens gehet vberwerts klug zu machen / Auff das man meide die Helle vnterwerts.
+15:25 Der HERR wird das haus der Hoffertigen zubrechen / Vnd die grentze der Widwen bestetigen.
+15:26 Die anschlege des Argen sind dem HERRN ein grewel / Aber tröstlich reden die reinen.
+NOTE: Vel / Die rede der Freundlichen sind rein.
+15:27 Der Geitzige verstöret sein eigen Haus / Wer aber Geschenck hasset / der wird leben.
+15:28 Das hertz des Gerechten tichtet was zu antworten ist / Aber der mund der Gottlosen scheumet böses.
+15:29 Der HERR ist ferne von den Gottlosen / Aber der Gerechten gebet erhöret er.
+15:30 Freundlicher anblick erfrewet das hertz / Ein gut Gerücht machet das gebeine fett.
+15:31 DAs ohre das da höret die straffe des lebens wird vnter den Weisen wonen.
+15:32 Wer sich nicht ziehen lesst / Der macht sich selbs zunichte / Wer aber straffe höret / der wird klug.
+NOTE: Das ist / Er kompt an den Galgen.
+15:33 Die furcht des HERRN ist zucht zur Weisheit / Vnd ehe man zu ehren kompt / Mus man zuuor leiden.
+XREF: 1. Pet. 1.

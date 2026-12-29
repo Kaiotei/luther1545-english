@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 129
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+129:1 Ein Lied im höhern Chor. Sie haben mich offt gedrenget von meiner Jugent auff / So sage Jsrael.
+129:2 Sie haben mich offt gedrenget von meiner Jugent auff / Aber sie haben mich nicht vbermocht.
+129:3 Die Pflüger haben auff meinem Rücken geackert / Vnd jre furche lang gezogen.
+129:4 Der HERR der Gerecht ist / Hat der Gottlosen seile abgehawen.
+129:5 Ah das müssen zu schanden werden vnd zu rücke keren / Alle die Zion gram sind.
+129:6 Ah das sie müssen sein / wie das Gras auff den dechern / Welches verdorret ehe man es ausreufft.
+129:7 Von welchem der Schnitter seine hand nicht füllet / Noch der Garbenbinder seinen arm vol.
+129:8 Vnd die fur vber gehen / nicht sprechen / Der Segen des HERRN sey vber euch / Wir segenen euch im Namen des HERRN.

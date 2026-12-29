@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 13
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 If I come to you for the third time, then every matter shall stand in the mouth of two or three.
+13:2 I have told it to you before, and tell it to you before, as present, the second time, and now write it in absence, to those who have sinned before and to all the others: when I come again, I will not spare.
+13:3 Since you seek that you may once become aware of him who speaks in me, namely Christus, who is not weak among you, but is mighty among you.
+13:4 And although he is crucified in weakness, yet he lives in the power of God. And although we also are weak in him, yet we live with him in the power of God, among you.
+NOTE: That is, if I come, I will indeed show that I live in Christo, even if some of you hold me for nothing.
+XREF: Deut. 19; Mat. 18.
+13:5 Test yourselves, whether you are in the faith; prove yourselves. Or do you not know yourselves, that Jhesus Christus is in you? Unless you are unfit.
+13:6 But I hope you know that we are not unfit.
+13:7 But I beg God that you do nothing evil; not so that we may be seen fit, but so that you do the good, and we be as the unfit.
+13:8 For we can do nothing against the truth, but for the truth.
+13:9 But we rejoice when we are weak and you are mighty; and that same thing we also wish, namely your perfection.
+13:10 For this reason I also write such things while absent, so that I do not, when I am present, have to use sharpness, according to the power which the Lord has given me to better and not to ruin.
+XREF: Sup. 10.
+13:11 Finally, dear brothers, rejoice, be perfect, comfort yourselves, have one mind, be peaceable; so the God of love and of peace will be with you.
+13:12 Greet one another with the holy kiss. All the saints greet you.
+13:13 The grace of our Lord Jhesu Christi, and the love of God, and the fellowship of the Holy Spirit be with you all, Amen. - The second to the Corinthians. Sent from Philippi in Macedonia by Titum and Lucam.

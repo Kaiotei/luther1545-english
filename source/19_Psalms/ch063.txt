@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 63
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+63:1 Ein Psalm Dauids / Da er war in der wüsten Juda.
+XREF: 1. Reg. 22.; 1. Reg. 23.; 1. Reg. 24.
+63:2 GOtt du bist mein Gott / früe wache ich zu dir / Es dürstet meine Seele nach dir / Mein fleisch verlanget nach dir / in eim trocken vnd dürren Lande / da kein Wasser ist.
+63:3 Da selbs sehe ich nach dir in deinem Heiligthum / Wolt gerne schawen deine Macht vnd Ehre.
+NOTE: Jch wolt gerne bey deinem Gottesdienst sein / da du mechtig bist vnd geehret wirst. Aber nu mus ich hie sein in der wüsten.
+63:4 DEnn deine Güte ist besser denn Leben / Meine Lippen preisen dich.
+63:5 Da selbs wolt ich dich gerne loben mein leben lang / Vnd meine hende in deinem Namen auffheben.
+63:6 Das were meines hertzen freud vnd wonne / Wenn ich dich mit frölichem munde loben solte.
+63:7 WEnn ich mich zu Bette lege / so denck ich an dich / Wenn ich erwache / so rede ich von dir.
+63:8 Denn du bist mein Helffer / Vnd vnter dem schatten deiner Flügel rhüme ich.
+63:9 Meine Seele hanget dir an / Deine rechte Hand erhelt mich.
+63:10 SJe aber stehen nach meiner Seele mich zu vberfallen / Sie werden vnter die Erden hinunter faren.
+63:11 Sie werden ins Schwert fallen / Vnd den Füchsen zu teil werden.
+63:12 ABer der König frewet sich in Gott / Wer bey jm schweret / wird gerhümet werden / Denn die Lügenmeuler sollen verstopfft werden.

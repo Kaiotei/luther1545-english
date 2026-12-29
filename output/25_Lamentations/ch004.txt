@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Lamentations (Klagelieder) 4
+# German short name: Kla
+# Folder: 25_Lamentations
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 How is the gold so entirely darkened, and the fine gold become so ugly? And the stones of the sanctuary lie scattered at the head of every street.
+4:2 The noble children of Zion, reckoned equal to gold, how are they now compared to the earthen pots that a potter makes!
+4:3 The dragons give the breasts to their young and suckle them; but the daughter of my people must be merciless, like an ostrich in the wilderness.
+NOTE: She cannot suckle nor tend her children, which yet the most cruel of all beasts do; for the famine is too great.
+4:4 The tongue of the suckling cleaves to his palate for thirst; the young children ask for bread, and there is no one who breaks it for them.
+4:5 Those who before ate the daintiest things now waste away in the streets; those who before were brought up in silk must now lie in the filth.
+4:6 The iniquity of the daughter of my people is greater than the sin of Sodom, which was suddenly overthrown, and no hand came to it.
+4:7 Her Nazarites were purer than the snow, and clearer than milk; their form was ruddier than corals; their appearance was like sapphire.
+4:8 But now their form is so dark from blackness that one does not know them in the streets; their skin hangs on their bones, and they are as dry as a log.
+4:9 It went better with those slain by the sword than with those who died of hunger, who wasted away and were pierced through by lack of the fruits of the field.
+4:10 The most merciful women have had to cook their own children, so that they had something to eat, in the misery of the daughter of my people.
+4:11 The LORD has accomplished his fury; he has poured out his fierce wrath; he has kindled a fire in Zion that has also consumed her foundations.
+4:12 The kings on earth would not have believed it, nor all the people in the world, that the adversary and enemy should enter by the gate of Jerusalem.
+4:13 But it has happened because of the sin of her prophets, and because of the iniquity of her priests, who shed the blood of the righteous in her.
+4:14 They went to and fro in the streets like the blind, and were defiled with blood, and also could not touch the garments of those others,
+NOTE: That is, they had shed much innocent blood.
+4:15 but they called out to them, Give way, you unclean, give way, give way, touch nothing! For they shunned them and fled from them, so that it was said even among the heathen, They will not stay there long.
+4:16 Therefore the wrath of the LORD has scattered them, and he will no longer look on them, because they did not honour the priests, and showed no mercy to the elders.
+4:17 Still our eyes gaped at the vain help, until they grew quite weary, as we waited for a people that yet could not help us.
+NOTE: They relied on Egypt and humans, and boldly slew the pious prophets.
+4:18 We were hunted, so that we dared not walk in our streets; then our end came too. Our days are over; our end has come.
+4:19 Our persecutors were swifter than the eagles under heaven; they pursued us on the mountains, and lay in wait for us in the wilderness.
+4:20 The anointed of the LORD, who was our comfort, has been captured when they destroyed us, he of whom we comforted ourselves that we would live under his shadow among the heathen.
+NOTE: Our king; for we thought our kingdom should have no distress and defy all heathen.
+4:21 Yes, rejoice and be glad, you daughter Edom, who dwell in the land of Uz; for the cup will come upon you too; you too must be drunk and stripped bare.
+4:22 But your iniquity has an end, you daughter Zion; he will no longer let you be carried away. But your iniquity, you daughter Edom, he will visit, and uncover your sins.

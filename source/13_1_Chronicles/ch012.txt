@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 12
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 AVch kamen diese zu Dauid gen Ziklag / da er noch verschlossen war fur Saul dem son Kis / Vnd sie waren auch vnter den Helden die zum streit hulffen /
+NOTE: Das ist / Verborgen.
+12:2 vnd mit Bogen geschickt waren zu beiden henden / auff steine / pfeile vnd bogen. Von den brüdern Saul die aus BenJamin waren /
+12:3 der furnemest Ahieser vnd Joas die kinder Samaa des Gibeathiters / Jesiel vnd Pelet die kinder Asmaueth / Baracha vnd Jehu der Anthothiter.
+12:4 Jesinaja der Gibeoniter / gewaltig vnter dreissigen vnd vber dreissige. Jeremia / Jahesiel Johanan / Josabad der Gederathiter.
+12:5 Eleusai / Jerimoth / Bealja / Samarja / Saphatja / der Harophiter.
+12:6 Elkana / Jesija / Asareel / Joeser / Jasabeam die Korhiter.
+12:7 Joela vnd Sabadja die kinder Jeroham von Gedor.
+12:8 VON den Gadditern sonderten sich aus zu Dauid in die Burg in der wüsten / starcke Helden vnd Kriegsleute / die schilt vnd spies füreten vnd jr angesicht wie der Lewen / vnd schnel wie die Rehe auff den bergen.
+12:9 Der erst Eser / der ander Obadja / der dritte Eliab /
+12:10 der vierde Masmanna / der fünfft Jeremja /
+12:11 der sechst Athai / der siebende Eliel /
+12:12 der achte Johanan / der neunde Elsabad /
+12:13 der zehend Jeremja / der eilfft Machbanai.
+12:14 Diese waren von den kindern Gad / Heubter im Heer / der kleinest vber hundert / vnd der grössest vber tausent.
+12:15 Die sinds / die vber den Jordan giengen im ersten monden / da er vol war an beiden vfern / das alle Gründe eben waren / beide gegen morgen vnd gegen abend.
+12:16 ES kamen aber auch von den kindern BenJamin vnd Juda zu der Burg Dauid.
+12:17 Dauid aber gieng er aus zu jnen vnd antwortet / vnd sprach zu jnen / So jr komet im friede zu mir vnd mir zu helffen / So sol mein hertz mit euch sein / So jr aber komet auff list / vnd mir wider zu sein / so doch kein freuel an mir ist / So sehe der Gott vnser veter drein / vnd straffs.
+12:18 Aber der Geist zoch an Amasai / den Heubtman vnter dreissigen / Dein sind wir Dauid / vnd mit dir halten wirs du son Jsai / Fried / fried / sey mit dir / Fried sey mit deinen Helffern / denn dein Gott hilfft dir. Da nam sie Dauid an / vnd setzt sie zu Heubtern vber die Kriegsleut.
+12:19 VND von Manasse fielen zu Dauid / da er kam mit den Philistern wider Saul zum streit / vnd halff jnen nicht / Denn die fürsten der Philister liessen jn mit Rat von sich / vnd sprachen / Wenn er zu seinem Herrn Saul fiele / so möchts vns vnsern hals kosten.
+12:20 Da er nu gen Ziklag zoch fielen zu jm von Manasse / Adna / Jobasad / Jediael / Michael / Josabad / Elihu / Zilthai / Heubter vber tausent in Manasse /
+12:21 Vnd sie holffen Dauid wider die Kriegsleut / Denn sie waren alle redliche Helden / vnd worden Heubtleut vber das Heer.
+12:22 Auch kamen alle tage etliche zu Dauid jm zu helffen / bis das ein gros Heer ward / wie ein Heer Gottes.
+XREF: 1. Reg. 29.
+12:23 VND dis ist die zal der Heubter gerüst zum Heer / die zu Dauid gen Hebron kamen / das Königreich Saul zu jm zu wenden / nach dem wort des HERRN.
+12:24 Der kinder Juda / die schilt vnd spies trugen / waren sechs tausent / vnd acht hundert gerüst zum Heer.
+12:25 Der kinder Simeon redliche Helden zum Heer / sieben tausent vnd hundert.
+12:26 Der kinder Leui / vier tausent vnd sechs hundert.
+12:27 Vnd Joiada der Fürst vnter den von Aaron / mit drey tausent vnd sieben hundert.
+12:28 Zadok der Knabe ein redlicher Held mit seines vaters hause / zwey vnd zwenzig Obersten.
+12:29 Der kinder BenJamin Sauls brüdere drey tausent / Denn bis auff die zeit hielten jr noch viel an dem hause Saul.
+12:30 DER kinder Ephraim / zwenzig tausent vnd acht hundert / redliche Helden vnd berümbte Menner im hause jrer Veter.
+12:31 Des halben stams Manasse achzehen tausent / die mit namen genennet worden / das sie kemen vnd machten Dauid zum Könige.
+12:32 Der kinder Jsaschar die verstendig waren / vnd rieten was zu jeder zeit Jsrael thun solt / zwey hundert Heubtleut / vnd alle jre Brüder folgeten jrem wort.
+NOTE: Kriegsuerstendig.
+12:33 Von Sebulon / die ins Heer zogen zum streit / gerüst mit allerley Waffen zum streit / funffzig tausent / sich in die ordnung zuschicken eintrechtiglich.
+12:34 Von Naphthali / tausent Heubtleut vnd mit jnen die schild vnd spies füreten / sieben vnd dreissig tausent.
+12:35 Von Dan zum streit gerüst acht vnd zwenzig tausent / sechs hundert.
+12:36 Von Asser / die ins Heer zogen gerüst zum streit / vierzig tausent.
+12:37 Von jenseid dem Jordan / von den Rubenitern / Gadditern vnd halben stam Manasse / mit allerley Waffen zum streit / hundert vnd zwenzig tausent.
+12:38 ALle diese Kriegsleute / den Zeug zu ordnen / kamen von gantzem hertzen gen Hebron / Dauid könig zu machen vber gantz Jsrael / Auch war alles ander Jsrael eins hertzen / das man Dauid zum Könige machet.
+12:39 Vnd waren daselbs bey Dauid drey tage / asen vnd truncken / Denn jre Brüder hatten fur sie zubereit.
+12:40 Auch welche die nehesten vmb sie waren / bis hin an Jsaschar / Sebulon / vnd Naphthali / die brachten Brot auff eselen / kameln / meulern vnd rindern zu essen / mehl / feigen / rosin / wein / öle / rinder / schafe die menge / Denn es war eine freude in Jsrael.

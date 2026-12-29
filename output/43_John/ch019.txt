@@ -1,0 +1,58 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 19
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 Then Pilatus took Jhesum, and scourged him.
+19:2 And the war-servants braided a crown of thorns, and set it on his head, and laid a purple-coat on him,
+19:3 and said, Be greeted, dear king of the Jews. And they gave him cheek-strokes.
+19:4 Then Pilatus went out again, and said to them, See, I lead him out to you, that you recognize that I find no guilt in him.
+19:5 So Jhesus went out, and wore a crown of thorns and a purple-coat. And he says to them, See, what a human.
+19:6 When the high priests and the servants saw him, they cried and said, Crucify, crucify. Pilatus says to them, Take him, and crucify him, for I find no guilt in him.
+19:7 The Jews answer him, We have a Law, and according to the Law he shall die, for he has made himself God's Son.
+XREF: Mat. 27; Mar. 15; Luc. 23; Leui. 24; Joh. 5.
+19:8 When Pilatus heard that word, he feared yet more.
+19:9 And he went in again into the judgment-house, and says to Jhesu, From where are you? But Jhesus gave him no answer.
+19:10 Then Pilatus said to him, Do you not speak with me? Do you not know that I have power to crucify you, and power to release you?
+19:11 Jhesus answered, You would have no power over me, if it had not been given you from above. Therefore he who has handed me over to you has greater sin.
+19:12 From that on Pilatus sought how he might release him. But the Jews cried and said, If you release this one, you are not the emperor's friend. For whoever makes himself king is against the emperor.
+19:13 When Pilatus heard that word, he led Jhesum out, and sat himself on the judgment-seat, at the place that is called high-pavement, but in Hebrew Gabbatha.
+19:14 But it was the preparation-day in the Passover, about the sixth hour. And he says to the Jews, See, that is your king.
+19:15 But they cried, Away, away with him. Crucify him. Pilatus says to them, Shall I crucify your king? The high priests answer, We have no king except the emperor.
+19:16 Then he handed him over to them, that he be crucified. But they took Jhesum, and led him away.
+XREF: Mat. 27; Mar. 15; Luc. 23.
+19:17 And he carried his cross, and went out to the place that is called skull-place, which is called in Hebrew Golgatha.
+NOTE: IIII. Jhesus crucified.
+19:18 There they crucified him, and two others with him, on both sides, but Jhesum in the midst.
+19:19 But Pilatus wrote a superscription, and set it on the cross. And it was written, Jhesus of Nazareth, the king of the Jews.
+19:20 Many Jews read this superscription, for the place was near by the city where Jhesus is crucified. And it was written in Hebrew, Greek, and Latin speech.
+19:21 Then the high priests of the Jews said to Pilatus, Do not write, The king of the Jews, but that he has said, I am the king of the Jews.
+19:22 Pilatus answered, What I have written, that I have written.
+19:23 But the war-servants, when they had crucified Jhesum, took his clothes, and made four parts, one part for each war-servant, and also the coat. But the coat was unsewn, worked from the top, through and through.
+19:24 Then they said among one another, Let us not part this, but cast lots for it, whose it shall be, so that the Scripture be fulfilled which says, They have parted my clothes among themselves, and have cast the lot over my coat. Such the war-servants did.
+XREF: Psal. 22.
+19:25 But there stood by the cross of Jhesu his mother, and his mother's sister, Maria, Cleophas's wife, and Maria Magdalene.
+19:26 When Jhesus now saw his mother, and the disciple standing by, whom he had dear, he says to his mother, Woman, see, that is your son.
+19:27 After that he says to the disciple, See, that is your mother. And from that hour the disciple took her to himself.
+19:28 After that, when Jhesus knew that everything was already completed, so that the Scripture be fulfilled, he says, I thirst.
+19:29 Then a vessel full of vinegar stood there. But they filled a sponge with vinegar, and laid it about a hyssop, and held it to his mouth.
+19:30 When Jhesus had now taken the vinegar, he said, It is completed. And he bowed the head, and departed.
+XREF: Psal. 69.
+19:31 But the Jews, because it was the preparation-day, so that the corpses not remain on the cross over the Sabbath (for that Sabbath's day was great), asked Pilatus that their bones be broken, and they be taken down.
+19:32 Then the war-servants came, and broke the bones of the first, and of the other who was crucified with him.
+19:33 But when they came to Jhesu, and saw that he had already died, they did not break his bones,
+19:34 but one of the war-servants opened his side with a spear, and at once blood and water went out.
+19:35 And he who has seen it has witnessed it, and his witness is true. And that same one knows that he says the truth, so that you also believe.
+19:36 For such has happened that the Scripture be fulfilled, You shall break him no bone.
+19:37 And again another Scripture says, They will see into whom they have stabbed.
+XREF: Exod. 12; Zach. 12.
+19:38 After that Joseph of Arimathia, who was a disciple of Jhesu, yet secretly, for fear of the Jews, asked Pilatus that he might take down the corpse of Jhesu. And Pilatus allowed it.
+NOTE: V. Jhesus buried.
+19:39 But Nicodemus also came, who had come to Jhesu by night before, and brought myrrh and aloes mixed together, about a hundred pounds.
+19:40 Then they took the corpse of Jhesu, and bound him in linen cloths with spices, as the Jews are accustomed to bury.
+19:41 But at the place where he was crucified there was a garden, and in the garden a new grave, in which no one had ever been laid.
+19:42 There they laid Jhesum, for the sake of the Jews' preparation-day, because the grave was near.
+XREF: Joh. 3.

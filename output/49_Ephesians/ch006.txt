@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Ephesians (Epheser) 6
+# German short name: Eph
+# Folder: 49_Ephesians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 You children, be obedient to your parents in the Lord, for that is fair.
+6:2 Honor father and mother; that is the first commandment that has promise,
+6:3 So that it may go well with you, and you may live long on earth.
+XREF: Coloss. 3; Exod. 20.
+6:4 And you fathers, do not provoke your children to anger, but bring them up in the discipline and admonition toward the Lord.
+6:5 You servants, be obedient to your bodily masters with fear and trembling, in simplicity of your heart, as to Christo,
+6:6 Not with service alone before the eyes, as to please humans, but as the servants of Christi, that you do such will of God from the heart, with good will.
+6:7 Let yourselves think that you serve the Lord and not humans,
+6:8 And know that whatever good each one will do, that he will receive from the Lord, whether he be a servant or a free man.
+6:9 And you masters, do the same toward them, and leave off the threatening, and know that your Lord also is in heaven, and with him there is no respect of the person.
+6:10 Finally, my brothers, be strong in the Lord and in the might of his strength.
+6:11 Put on the armor of God, that you can stand against the cunning assaults of the devil.
+6:12 For we do not have to fight with flesh and blood, but with princes and powerful ones, namely with the lords of the world, who reign in the darkness of this world, with the evil spirits under heaven.
+6:13 For this reason take hold of the armor of God, so that, when the evil little hour comes, you may offer resistance, and carry out everything well, and keep the field.
+6:14 So now stand, your loins girded about with truth, and clothed with the cuirass of righteousness,
+6:15 and booted on the legs, as ready to drive the Gospel of peace, with which you may be prepared.
+NOTE: That is, to preach, confess, and do everything that belongs to the Gospel.
+6:16 But before all things take hold of the shield of faith, with which you can quench all the fiery arrows of the evil one.
+6:17 And take the helmet of salvation, and the sword of the Spirit, which is the word of God.
+6:18 And pray constantly in every concern with asking and beseeching in the spirit, and watch to that end with all persistence and beseeching for all saints,
+6:19 and for me, so that the word may be given me, with bold opening of my mouth, that I may make known the mystery of the Gospel,
+6:20 whose messenger I am in the chain, so that in it I may act boldly and speak as is fitting.
+6:21 But so that you also may know how it stands with me and what I am doing, Tychicus, my dear brother and faithful servant in the Lord, will make it all known to you,
+6:22 Whom I have sent to you for that same reason, that you may learn how it stands with me, and that he may comfort your hearts.
+6:23 Peace be to the brothers, and love with faith, from God the Father and the Lord Jhesu Christo.
+6:24 Grace be with all who hold our Lord Jhesum Christ dear unwaveringly, Amen. - Written from Rome to the Ephesians by Tychicum.

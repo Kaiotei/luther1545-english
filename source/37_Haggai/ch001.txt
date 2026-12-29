@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Haggai (Haggai) 1
+# German short name: Hagg
+# Folder: 37_Haggai
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 JM andern jar des Königes Darij / im sechsten monden / am ersten tage des monden / Geschach des HERRN wort durch den Propheten Haggai / zu SeruBabel / dem son Sealthiel / dem Fürsten Juda / vnd zu Jesua / dem son Jozadac dem Hohenpriester / vnd sprach /
+1:2 So spricht der HERR Zebaoth / Dis Volck spricht / Die zeit ist noch nicht da / das man des HERRN Haus bawe.
+1:3 Vnd des HERRN wort geschach durch den Propheten Haggai /
+1:4 Aber ewer zeit ist da / das jr in geteffelten Heusern wonet / vnd dis Haus mus wüst stehen.
+1:5 NV / so spricht der HERR Zebaoth / Schawet / wie es euch gehet.
+1:6 Jr seet viel / Vnd bringet wenig ein / Jr esset / Vnd werdet doch nicht sat / Jr trincket / Vnd werdet doch nicht truncken / Jr kleidet euch / Vnd künd euch doch nicht erwermen / Vnd welcher Geld verdienet / Der legts in einen löcherten Beutel.
+1:7 So spricht der HERR Zebaoth / Schawet / wie es euch gehet.
+1:8 Gehet hin auff das Gebirge / vnd holet Holtz / vnd bawet das Haus / Das sol mir angenem sein / vnd wil meine Ehre erzeigen / spricht der HERR.
+1:9 Denn jr wartet wol auff viel / vnd sihe / Es wird wenig / Vnd ob jrs schon heimbringt / So zersteube ichs doch. Warumb das / spricht der HERR Zebaoth? Darumb / das mein Haus so wüst stehet / vnd ein jglicher eilet auff sein Haus.
+1:10 Darumb hat der Himel vber euch den Thaw verhalten / vnd das Erdreich sein Gewechs.
+1:11 Vnd ich habe die Dürre geruffen / beide vber Land vnd Berge / vber Korn / Most / Ole / vnd vber alles / was aus der Erden kompt / auch vber Leute vnd Viehe / vnd vber alle erbeit der hende.
+1:12 DA gehorcht SeruBabel der son Sealthiel / vnd Jesua der son Jozadac / der Hohepriester / vnd alle vbrige des Volcks / solcher stimme des HERRN jres Gottes / vnd den worten des Propheten Haggai / Wie jn der HERR jr Gott gesand hatte / Vnd das Volck furcht sich fur dem HERRN.
+1:13 Da sprach Haggai / der Engel des HERRN / der die Botschafft des HERRN hatte an das Volck / Jch bin mit euch / spricht der HERR.
+NOTE: Das ist / Bote oder Prediger.
+1:14 VND der HERR erweckt den geist SeruBabel des sons Sealthiel des Fürsten Juda / vnd den geist Jesua des sons Jozadac des Hohenpriesters vnd den geist des gantzen vbrigen Volcks / Das sie kamen vnd erbeiten am Hause des HERRN Zebaoth jres Gottes.
+1:15 AM vier vnd zwenzigsten tage des sechsten monden / im andern jar des königs Darij /

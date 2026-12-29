@@ -1,0 +1,98 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 14
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 VND nach zween tagen war Ostern / vnd die tage der Süssenbrot. Vnd die Hohenpriester vnd Schrifftgelerten suchten / wie sie jn mit listen grieffen / vnd tödten.
+14:2 Sie sprachen aber / Ja nicht auff das Fest / Das nicht ein Auffrhur im Volck werde.
+XREF: Mat. 26; Luc. 22.
+14:3 VND da er zu Bethanien war in Simonis des Aussetzigen hause / vnd sas zu tisch / Da kam ein Weib / die hatte ein glas mit vngefelschtem vnd köstlichem Nardenwasser / vnd sie zubrach das glas / vnd gos es auff sein Heubt.
+14:4 Da waren etliche / die wurden vnwillig / vnd sprachen / Was sol doch dieser vnrat?
+14:5 Man künd das Wasser mehr denn vmb drey hundert Grosschen verkaufft haben / vnd dasselb den Armen geben. Vnd murreten vber sie.
+NOTE: Dieser grosschen einer / würde bey vns machen / fast dreissig Meissnische lawenpfennig oder drithalben vnser grosschen.
+XREF: Joh. 12.
+14:6 JHesus aber sprach / Lasset sie mit frieden / was bekümmert jr sie? Sie hat ein gut werck an mir gethan.
+14:7 Jr habt alle zeit Armen bey euch / vnd wenn jr wolt könnet jr jnen guts thun / Mich aber habt jr nicht allezeit.
+14:8 Sie hat gethan / was sie kund / Sie ist zuuor komen meinen Leichnam zusalben zu meinem begrebnis.
+14:9 Warlich ich sage euch / wo dis Euangelium geprediget wird in aller Welt / Da wird man auch das sagen zu jrem Gedechtnis / das sie jtzt gethan hat.
+14:10 VND Judas Jscharioth / einer von den Zwelffen / gieng hin zu den Hohenpriestern / das er jn verrhiete.
+14:11 Da sie das höreten / wurden sie fro / vnd verhiessen jm das Geld zu geben. Vnd er suchete / wie er jn füglich verrhiete.
+XREF: Mat. 26; Luc. 22.
+14:12 Vnd am ersten tage der süssenbrot / da man das Osterlamb opfferte / sprachen seine Jünger zu jm / Wo wiltu / das wir hin gehen vnd bereiten / das du das Osterlamb essest?
+NOTE: I. Alte Osterlamb.
+14:13 Vnd er sandte seiner Jünger zween / vnd sprach zu jnen / Gehet hin in die Stad / vnd es wird euch ein Mensch begegen / der tregt einen Krug mit wasser / folget jm nach /
+14:14 Vnd wo er eingehet / da sprechet zu dem Hauswirte / Der Meister lesset dir sagen / Wo ist das Gasthaus / darinne ich das Osterlamb esse mit meinen Jüngern?
+14:15 Vnd er wird euch einen grossen Saal zeigen / der gepflastert vnd bereit ist / Daselbs richtet fur vns zu.
+14:16 Vnd die Jünger giengen aus / vnd kamen in die Stad / vnd fundens / wie er jnen gesagt hatte / Vnd bereiteten das Osterlamb.
+14:17 AM abend aber kam er mit den Zwelffen.
+14:18 Vnd als sie zu tische sassen vnd assen / sprach Jhesus / Warlich / Jch sage euch / Einer vnter euch / der mit mir isset / wird mich verrhaten.
+14:19 Vnd sie wurden trawrig / vnd sagten zu jm / einer nach dem andern / Bin ichs? Vnd der ander / Bin ichs?
+14:20 Er antwortet / vnd sprach zu jnen / Einer aus den Zwelffen / der mit mir in die Schüssel tauchet.
+14:21 Zwar des menschen Son gehet hin / wie von jm geschrieben stehet. Weh aber dem Menschen / durch welchen des menschen Son verrhaten wird / Es were dem selben Menschen besser / das er nie geborn were.
+XREF: Mat. 26; Luc. 22.
+14:22 VND in dem sie assen / Nam Jhesus das Brot / dancket / vnd brachs / vnd gabs jnen / vnd sprach / Nemet / esset / Das ist mein Leib.
+NOTE: Abendmal des HERRN.
+14:23 Vnd nam den Kelch / vnd dancket / vnd gab jnen den / Vnd sie truncken alle draus /
+14:24 Vnd er sprach zu jnen / Das ist mein Blut / des newen Testaments / das fur viele vergossen wird.
+14:25 Warlich / Jch sage euch / das ich hinfurt nicht trincken werde vom gewechse des Weinstocks / bis auff den tag / da ichs newe trincke / in dem reich Gottes.
+XREF: 1. Cor. 11.
+14:26 Vnd da sie pen lobgesang gesprochen hatten / giengen sie hin aus an den Oleberg.
+NOTE: II. Oleberg.
+14:27 Vnd Jhesus sprach zu jnen / Jr werdet euch in dieser nacht alle an mir ergern / Denn es stehet geschrieben / Jch werde den Hirten schlahen / vnd die Schafe werden sich zurstrewen.
+14:28 Aber nach dem ich aufferstehe / wil ich fur euch hin gehen in Galilean.
+14:29 Petrus aber saget zu jm / Vnd wenn sie sich alle ergerten / So wolte doch ich mich nicht ergern.
+14:30 Vnd Jhesus sprach zu jm / Warlich ich sage dir / Heute / in dieser nacht / ehe denn der Hane zweymal krehet / wirstu mich drey mal verleugnen.
+14:31 Er aber redete noch weiter / Ja wenn ich mit dir auch sterben müste / wolt ich dich nicht verleugnen. Desselbigen gleichen sagten sie alle.
+XREF: Mat. 26; Luc. 22; Zach. 13; Joh. 18.
+14:32 VND sie kamen zu dem Hofe / mit namen Gethsemane / Vnd er sprach zu seinen Jüngern / setzet euch hie bis ich hingehe / vnd bete.
+14:33 Vnd nam zu sich Petrum vnd Jacobum vnd Johannem / Vnd fieng an zu zittern vnd zu zagen /
+NOTE: Geistlich leiden Christi im Garten.
+14:34 vnd sprach zu jnen / Meine Seele ist betrübt / bis an den tod / Enthaltet euch hie vnd wachet.
+14:35 Vnd gieng ein wenig furbas / fiel auff die erden / vnd betet / Das / so es müglich were / die stunde fur vbergienge /
+NOTE: Leiblich leiden Christi im Garten.
+14:36 vnd sprach / Abba / mein Vater / Es ist dir alles müglich / vberhebe mich dieses Kelchs. Doch nicht was ich wil / sondern was du wilt.
+14:37 Vnd kam vnd fand sie schlaffend. Vnd sprach zu Petro / Simon schleffestu? Vermöchtestu nicht eine stunde zu wachen?
+14:38 Wachet vnd betet / das jr nicht in versuchung fallet. Der Geist ist willig / Aber das fleisch ist schwach.
+XREF: Mat. 26; Luc. 22.
+14:39 VND gieng wider hin / vnd betet / vnd sprach die selbigen wort.
+14:40 Vnd kam wider / vnd fand sie abermal schlaffend / Denn jr augen waren vol schlaffs vnd wusten nicht / was sie jm antworten.
+14:41 Vnd er kam zum dritten mal / vnd sprach zu jnen / Ah wolt jr nu schlaffen vnd rugen? Es ist gnug. Die stunde ist komen / Sihe / des menschen Son wird vberantwortet in der Sünder hende /
+14:42 Stehet auff / lasst vns gehen. Sihe / der mich verrhet / ist nahe.
+14:43 VND als bald / da er noch redet / kam erzu Judas der Zwelffen einer / vnd eine grosse Schar mit jm / mit schwerten vnd mit stangen / von den Hohenpriestern vnd Schrifftgelerten vnd Eltesten.
+14:44 Vnd der Verrheter hatte jnen ein Zeichen gegeben / vnd gesagt / Welchen ich küssen werde / der ists / den greiffet / vnd füret jn gewis.
+14:45 Vnd da er kam / trat er bald zu jm / vnd sprach zu jm / Rabbi / Rabbi / vnd küsset in.
+14:46 Die aber legten jre hende an jn / vnd grieffen jn.
+XREF: Mat. 26; Luc. 22; Joh. 18.
+14:47 EJner aber von denen / die da bey stunden / zoch sein Schwert aus / vnd schlug des Hohenpriesters knecht / vnd hieb jm ein Ohre ab.
+14:48 Vnd Jhesus antwortet / vnd sprach zu jnen / Jr seid ausgegangen / als zu einem Mörder / mit schwerten vnd mit stangen / mich zu fahen /
+14:49 Jch bin teglich bey euch im Tempel gewesen / vnd habe geleret / vnd jr habt mich nicht gegriffen / Aber auff das die Schrifft erfüllet werde.
+14:50 VND die Jünger verliessen jn alle / vnd flohen /
+14:51 Vnd es war ein Jüngling / der folgete jm nach / der war mit Linwand bekleidet auff der blossen haut / vnd die Jünglinge grieffen jn.
+14:52 Er aber lies den Linwand faren / vnd flohe blos von jnen.
+14:53 Vnd sie füreten jhesum zu dem hohenpriester / da hin zusamen komen waren alle Hohepriester vnd Eltesten vnd Schrifftgelerten.
+NOTE: III. Caiphas.
+14:54 Petrus aber folgete jm nach von fernen / bis hin ein in des Hohenpriesters Pallast / Vnd er war da / vnd sas bey den Knechten / vnd wermete sich bey dem liecht.
+XREF: Mat. 26; Luc. 22; Joh. 18.
+14:55 ABer die Hohenpriester vnd der gantze Rat / suchten Zeugnis wider Jhesum / auff das sie jn zum Tode brechten / Vnd funden nichts.
+14:56 Viel gaben falsch Zeugnis wider jn / Aber jr Zeugnis stimmete nicht vber ein.
+14:57 Vnd etliche stunden auff / vnd gaben falsch Zeugnis wider jn / vnd sprachen /
+14:58 Wir haben gehöret das er saget / Jch wil den Tempel / der mit henden gemacht ist / abbrechen / vnd in dreien tagen einen andern bawen / der nicht mit henden gemacht sey.
+14:59 Aber jr zeugnis stimmete noch nicht vber ein.
+XREF: Joh. 2.
+14:60 VNd der Hohepriester stund auff vnter sie / vnd fragete Jhesum / vnd sprach Antwortestu nichts zu dem / das diese wider dich zeugen?
+14:61 Er aber schweig stille / vnd antwortet nichts. Da fragete jn der Hohepriester abermal / vnd sprach zu jm / Bistu Christus der Son des Hochgelobten?
+14:62 Jhesus aber sprach Jch bins / Vnd jr werdet sehen des menschen Son sitzen zur rechten Hand der Krafft / vnd komen mit des Himels wolcken.
+14:63 Da zureis der Hohepriester seinen Rock vnd sprach / was dürffen wir weiter Zeugen?
+14:64 Jr habt gehöret die Gotteslesterung. Was düncket euch? Sie aber verdampten jn alle / das er des Todes schüldig were.
+14:65 Da fiengen an etliche jn zu verspeien / vnd verdecken sein Angesichte / vnd mit feusten schlahen / vnd zu jm sagen / Weissage vns / Vnd die Knechte schlugen jn ins Angesichte.
+14:66 VND Petrus war da nidden im Pallast / Da kam des Hohenpriesters Megde eine /
+14:67 vnd da sie sahe Petrum sich wermen / schawet sie jn an / vnd sprach / Vnd du warest auch mit Jhesu von Nazareth.
+14:68 Er leugnet aber vnd sprach / Jch kenne jn nicht / weis auch nicht was du sagest. Vnd er gieng hinaus in den Vorhoff / vnd der Han krehet.
+14:69 Vnd die Magd sahe jn / vnd hub aber mal an zu sagen denen die da bey stunden / Dieser ist der einer.
+14:70 Vnd er leugnet abermal. Vnd nach einer kleinen weile sprachen abermal zu Petro / die da bey stunden / Warlich du bist der einer / Denn du bist ein Galileer / vnd deine Sprache lautet gleich also.
+14:71 Er aber fieng an sich zu verfluchen vnd schweren / Jch kenne des Menschen nicht / von dem jr saget.
+14:72 Vnd der Han krehet zum andernmal / Da gedachte Petrus an das wort / das Jhesus zu jm sagte / Ehe der Hane zweymal krehet / wirstu mich drey mal verleugnen. Vnd er hub an zu weinen.
+XREF: Mat. 26; Luc. 22; Joh. 18.

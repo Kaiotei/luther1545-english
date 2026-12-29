@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 93
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+93:1 DER HERR ist König / vnd herrlich geschmuckt / Der HERR ist geschmuckt / vnd hat ein Reich angefangen / so weit die Welt ist / Vnd zugericht / das es bleiben sol.
+93:2 Von dem an stehet dein Stuel fest / Du bist ewig.
+93:3 HERR / Die Wasserströme erheben sich / die wasserströme erheben jr brausen / Die wasserströme heben empor die wellen.
+93:4 Die wasserwogen im Meer sind gros / Vnd brausen grewlich / Der HERR aber ist noch grösser in der Höhe.
+93:5 DEin wort ist eine rechte Lere / Heiligkeit ist die zierde deines Hauses ewiglich.

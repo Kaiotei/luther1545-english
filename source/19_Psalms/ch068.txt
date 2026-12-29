@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 68
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+68:1 Ein Psalm Lied Dauids vor zu singen.
+NOTE: Dieser Psalm redet durchaus von Christo / Darumb mus man wol drauff mercken / Denn er füret seltzame rede vnd wort nach dem buchstaben.
+68:2 ES stehe Gott auff / das seine Feinde zurstrewet werden / Vnd die jn hassen fur jm fliehen.
+68:3 Vertreibe sie wie der Rauch vertrieben wird / Wie das Wachs zurschmeltzt vom fewr / So müssen vmbkomen die Gottlosen fur Gott.
+68:4 DJe Gerechten aber müssen sich frewen vnd frölich sein fur Gott / Vnd von hertzen sich frewen.
+68:5 SJnget Gott / lobsinget seinem Namen / Macht ban dem der da sanfft her feret / er heist HERR vnd frewet euch fur jm.
+68:6 Der ein Vater ist der Waisen / vnd ein Richter der Widwen / Er ist Gott in seiner heiligen Wonunge.
+68:7 Ein Gott der den Einsamen das haus vol Kinder gibt / Der die Gefangen ausfüret zu rechter zeit / Vnd lesst die Abtrinnigen bleiben in der dürre.
+68:8 GOtt / da du fur deinem Volck her zogest / Da du einher giengest in der wüsten / Sela.
+68:9 DA bebet die Erde / vnd die Himel troffen / fur diesem Gott in Sinai / Fur dem Gott der Jsraels Gott ist.
+68:10 NV aber gibstu Gott einen gnedigen Regen / Vnd dein Erbe / das dürre ist / erquickestu.
+68:11 Das deine Thier drinnen wonen können / Gott du labest die Elenden mit deinen Gütern.
+68:12 DEr HERR gibt das Wort / Mit grossen scharen Euangelisten.
+68:13 DJe Könige der Herrscharen sind vnternander freunde / Vnd die Hausehre teilet den Raub aus.
+NOTE: Sind die Aposteln / die eintrechtig leren.
+NOTE: Heisst auff Ebreisch eine Hausfraw. Vnd redet hie von der Kirchen vnd Braut Christi.
+68:14 WEnn jr zu Felde ligt / so glentzets als der Tauben flügel / Die wie silber vnd gold schimmern.
+NOTE: Rot vnd weis / wie ein Heer von harnisch vnd paniren scheinet.
+68:15 Wenn der Allmechtige hin vnd wider vnter jnen Könige setzt / So wird es helle / wo es tunckel ist.
+68:16 DER berg Gottes ist ein fruchtbar Berg / Ein gros vnd fruchtbar Gebirge.
+NOTE: Auff Ebreisch fett / das ist gut Land / nicht kale Berge.
+68:17 Was hüpffet jr grosse Gebirge? Gott hat lust auff diesem Berge zu wonen / Vnd der HERR bleibt auch jmer daselbst.
+NOTE: Rhümet / trotzet / pochet auff ewr herrligkeit.
+68:18 Der wagen Gottes ist viel tausent mal tausent / Der HERR ist vnter jnen im Heiligen Sinai.
+68:19 du bist in die höhe gefaren / vnd hast das Gefengnis gefangen / Du hast Gaben empfangen fur die Menschen / Auch die Abtrinnigen / das Gott der HERR dennoch daselbs bleiben wird. Ephe. 4.
+NOTE: Christum müssen leiden auch seine Feinde.
+68:20 GElobet sey der HERR teglich / Gott legt vns eine Last auff / Aber er hilfft vns auch / Sela.
+XREF: Matth. 11.
+68:21 Wir haben einen Gott der da hilfft / Vnd den HERRN HERRN / der vom Tode errettet.
+68:22 ABer Gott wird den Kopff seiner Feinde zuschmeissen sampt jrem Harscheddel / Die da fort fahren in jrer Sünde.
+NOTE: Das Königreich vnd Priesterthum der Jüden / Darumb das sie bleiben im vnglauben.
+68:23 DOch spricht der HERR / Jch wil vnter den Fetten etliche holen / Aus der Tieffe des meers wil ich etliche holen.
+NOTE: Aus dem volck Jsrael / das reich / herrlich war von Gottes wegen.
+68:24 Darumb wird dein fus in der Feinde blut geferbet werden / Vnd deine Hunde werdens lecken.
+68:25 MAn sihet Gott wie du einher zeuchst / Wie du mein Gott vnd König einher zeuchst im Heiligthum.
+68:26 Die Senger gehen vorher / Darnach die Spielleute vnter den Megden die da paucken.
+68:27 Lobet Gott den HERRN in den versamlungen / Fur den Brun Jsrael.
+NOTE: Das ist / Fur das Reich Christi / das angefangen hat / quellet vnd wechst.
+68:28 DA herrschet vnter jnen der kleine BenJamin / Die fürsten Juda mit jren hauffen / Die fürsten Sebulon / Die fürsten Naphthali.
+68:29 DEin Gott hat dein Reich auffgerichtet / Das selbe woltestu Gott vns stercken / Denn es ist dein Werck.
+68:30 Vmb deines Tempels willen zu Jerusalem / Werden dir die Könige Geschencke zu füren.
+68:31 Schilt das Thier im Rhor / Die Rotte der ochsen vnter jren kelbern / Die da zutretten vmb Gelts willen / Er zerstrewet die Völcker die da gern kriegen.
+NOTE: Falsche Lerer mit jrem Hauffen.
+NOTE: Das ist / vnter jrem Volck.
+NOTE: Wie die Hengst das wasser zutretten vnd trübe machen das nicht zu trincken ist. Also zutretten / vnd machen trübe die Schrifft alle Rottengeister.
+68:32 DJE Fürsten aus Egypten werden komen / Morenland wird seine hende ausstrecken zu Gott.
+68:33 Jr Königreiche auff Erden singet Gott / Lobsinget dem HERRN / Sela.
+68:34 Dem der da feret im Himel allenthalben von anbegin / Sihe / er wird seinem Donner krafft geben.
+NOTE: Seiner predigt.
+68:35 Gebt Gott die Macht / seine Herrligkeit ist in Jsrael / Vnd seine Macht in den wolcken.
+NOTE: Das ist / das Reich / lasst jn Herr sein.
+68:36 Gott ist wundersam in seinem Heiligthum / Er ist Gott Jsrael / Er wird dem volck macht vnd krafft geben / Gelobt sey Gott.

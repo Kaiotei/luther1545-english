@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 18
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 DArnach schied Paulus von Athene / vnd kam gen Corinthen /
+NOTE: Corinthus.
+18:2 vnd fand einen Jüden mit namen Aquila / der geburt aus Ponto / welcher war newlich aus welschemlande komen sampt seinem weibe Priscilla / darumb / das der Keiser Claudius geboten hatte allen Jüden / zuweichen aus Rom.
+NOTE: Claudius.
+NOTE: Aquila / Priscilla.
+18:3 Zu den selbigen gieng er ein / vnd dieweil er gleichs Handwercks war / bleib er bey jnen vnd erbeitet / Sie waren aber des handwercks Teppichmacher.
+18:4 Vnd er leret in der Schule auff alle Sabbather / vnd beredet beide Jüden vnd Griechen.
+18:5 DA aber Silas vnd Timotheus aus Macedonia kamen / drang Paulum der Geist zu bezeugen den Jüden / Jhesum / das er der Christ sey.
+18:6 Da sie aber widerstrebeten vnd lesterten / schüttelt er die Kleider aus / vnd sprach zu jnen / Ewer Blut sey vber ewer heubt / Jch gehe von nu an rein zu den Heiden.
+18:7 Vnd macht sich von dannen / vnd kam in ein Haus eines mit namen Just der gottfürchtig war / vnd desselbigen Haus war zu nehest an der Schule.
+18:8 Crispus aber der Oberste der Schulen gleubte an den HErrn / mit seinem gantzen Hause. Vnd viel Corinther / die zuhöreten / wurden gleubig / vnd liessen sich teuffen.
+NOTE: Die komen auch on Gesetz vnd werck.
+18:9 ES sprach aber der HErr durch ein Gesichte in der nacht zu Paulo / Fürchte dich nicht / sondern rede / vnd schweige nicht /
+18:10 Denn ich bin mit dir / vnd niemand sol sich vnterstehen dir zu schaden / Denn ich habe ein gros Volck in dieser Stad.
+18:11 Er sas aber daselbs ein jar vnd sechs monden / vnd leret sie das wort Gottes.
+18:12 DA aber Gallion Landuogt war in Achaia / empöreten sich die Jüden einmütiglich wider Paulum / vnd füreten jn fur den Richtstuel /
+NOTE: Gallion.
+18:13 vnd sprachen / Dieser vberredet die Leute Gotte zu dienen / dem Gesetze zu wider.
+18:14 Da aber Paulus wolte den mund auffthun / sprach Gallion zu den Jüden / Wenn es ein freuel oder schalckheit were / lieben Jüden / so höret ich euch billich /
+18:15 Weil es aber ein Frage ist von der lere / vnd von den worten / vnd von dem Gesetze vnter euch / So sehet jr selber zu / ich gedencke darüber nicht Richter zu sein.
+18:16 Vnd treib sie von dem Richtstuel.
+18:17 Da ergriffen alle Geiechen Sosthenen den Obersten der Schulen / vnd schlugen jn fur dem Richtstuel / Vnd Gallion nam sichs nichts an.
+NOTE: Sosthenes.
+18:18 PAVlus aber bleib noch lange daselbs / Darnach machet er seinen abschied mit den Brüdern / vnd wolt in Syrien schiffen / vnd mit jm Priscilla vnd Aquila. Vnd er beschor sein Heubt zu Kenchrea / Denn er hatte ein Gelübde.
+18:19 Vnd kam hin ab gen Ephesum / vnd lies sie daselbs / Er aber gieng in die Schule vnd redet mit den Jüden.
+18:20 Sie baten jn aber / das er lenger zeit bey jnen bliebe. Vnd er verwilliget nicht /
+18:21 sondern machet seinen abschied mit jnen / vnd sprach / Jch mus aller ding das künfftig Fest zu Jerusalem halten / wils Gott / so wil ich zu euch komen. Vnd fuhr weg von Epheso /
+18:22 vnd kam gen Cesarien / vnd gieng hin auff vnd grüsset die Gemeine. Vnd zoch hin ab gen Antiochian /
+18:23 vnd verzog etliche zeit. Vnd reiset aus / vnd durchwandelte nach einander das Galatischland vnd Phrygian / vnd sterckete alle Jünger.
+XREF: Num. 6.
+18:24 ES kam aber gen Ephesum ein Jüde / mit namen Appollo / der geburt von Alexandria / ein beredter Man / vnd mechtig in der Schrifft.
+18:25 Dieser war vnterweiset den weg des HErrn / vnd redet mit brünstigem geist / vnd lerete mit vleis von dem HErrn / vnd wuste allein von der tauffe Johannis.
+18:26 Dieser fieng an frey zu predigen / in der Schule. Da jn aber Aquila vnd Priscilla höreten / namen sie jn zu sich / vnd legten jm den weg Gottes noch vleissiger aus.
+18:27 Da er aber wolte in Achaiam reisen / schrieben die Brüder / vnd vermaneten die Jünger / das sie jn auffnamen. Vnd als er dar komen war / halff er viel denen / die gleubig waren worden durch die gnade.
+NOTE: Das man den Schleichern nicht sol gleuben / on Brieue.
+18:28 Denn er vberwand die Jüden bestendiglich / vnd erweisete öffentlich durch die Schrifft / Das Jhesus der Christ sey.

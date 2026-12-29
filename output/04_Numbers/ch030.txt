@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 30
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+30:1 And Mose told the children of Jsrael all that the LORD had commanded him.
+30:2 And Mose spoke with the princes of the tribes of the children of Jsrael and said: This is what the LORD has commanded.
+30:3 When anyone makes a vow to the LORD, or swears an oath, so that he binds his soul, he shall not weaken his word, but do all as it has gone out of his mouth.
+XREF: Deut. 23.
+30:4 When a female person makes a vow to the LORD and binds herself while she is in her father's house and in maidenhood,
+30:5 and her vow and binding that she makes over her soul comes before her father, and he keeps silent at it, then all her vow and all her binding, with which she has bound herself over her soul, holds.
+NOTE: That is, when she bound herself to fast, or otherwise to do something with her body in God's service; so that soul here means as much as the living body, as the scripture uses it everywhere.
+30:6 But if her father forbids it on the day when he hears it, then no vow nor binding holds with which she has bound herself over her soul; and the LORD will be gracious to her, because her father has forbidden her.
+30:7 But if she has a husband and has a vow on her, or a binding over her soul slips from her lips,
+30:8 and the husband hears it and keeps still on that same day, then her vow and binding, with which she has bound herself over her soul, holds.
+30:9 But if her husband forbids it on the day when he hears it, then her vow that she has on her is loosed, and the binding that has slipped from her lips over her soul; and the LORD will be gracious to her.
+30:10 The vow of a widow and of one cast out, everything with which she binds herself over her soul, that holds on her.
+30:11 When anyone's household servant vows or binds itself with an oath over its soul,
+30:12 and the master of the house hears it and keeps silent at it and does not forbid it, then all that same vow holds, and everything with which it has bound itself over its soul.
+30:13 But if the master of the house makes it loose on the day when he hears it, then nothing holds that has gone out of its lips, that it has vowed or bound itself over its soul; for the master of the house has made it loose, and the LORD will be gracious to him.
+30:14 And all vows and oaths that bind to chastise the body, the master of the house may strengthen or weaken, thus:
+30:15 if he keeps silent at it from one day to the next, then he confirms all its vow and binding that it has on itself, because he has kept silent on the day when he heard it.
+30:16 But if he weakens it after he has heard it, then he shall carry the misdeed.
+30:17 These are the statutes that the LORD commanded Mose, between husband and wife, between father and daughter, while she is still a maid in her father's house.

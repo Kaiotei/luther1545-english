@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 8
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 ZV der zeit / da viel Volcks da war / vnd hatten nicht zu essen / rieff Jhesus seine Jünger zu sich / vnd sprach zu jnen /
+8:2 Mich jamert des volcks / Denn sie haben nu drey tage bey mir beharret / vnd haben nichts zu essen /
+8:3 Vnd wenn ich sie vngeessen von mir heim liesse gehen / würden sie auff dem wege verschmachten / Denn etliche waren von ferne komen.
+XREF: Mat. 15.
+8:4 SEine Jünger antworten jm / Woher nemen wir Brot hie in der wüsten / das wir sie settigen?
+8:5 Vnd er fragte sie / Wie viel habt jr Brots? Sie sprachen / Sieben.
+8:6 Vnd er gebot dem volck / das sie sich auff die erden lagerten. Vnd er nam die sieben Brot / vnd dancket / Vnd brach sie / vnd gab sie seinen Jüngern / das sie die selbigen furlegten. Vnd sie legten dem Volck fur.
+8:7 Vnd hatten ein wenig Fischlin / Vnd er danckt / vnd hies die selbigen auch furtagen.
+8:8 Sie assen aber vnd wurden sat / Vnd huben die vbrigen Brocken auff / sieben Körbe.
+8:9 Vnd jrer war bey vier tausent / die da gessen hatten. Vnd er lies sie von sich.
+8:10 VND als bald trat er in ein Schiff mit seinen Jüngern / vnd kam in die gegend Dalmanutha.
+8:11 Vnd die Phariseer giengen heraus / vnd fiengen an sich mit jm zubefragen / versuchten jn / vnd begerten an jm ein Zeichen vom Himel.
+8:12 Vnd er seufftzet in seinem Geist / vnd sprach / Was suchet doch dis Geschlechte zeichen? Warlich / Jch sage euch / Es wird diesem Geschlecht kein zeichen geben.
+8:13 Vnd er lies sie / vnd trat widerumb in das schiff / vnd fur herüber.
+XREF: Mat. 16; Luc. 12.
+8:14 VND sie hatten vergessen Brot mit sich zunemen / vnd hatten nicht mehr mit sich im schiff denn ein Brot.
+8:15 Vnd er gebot jnen / vnd sprach / Schawet zu / vnd sehet euch fur / fur dem Sawerteig der Phariseer / vnd fur dem sawerteig Herodis.
+8:16 Vnd sie gedachten hin vnd wider / vnd sprachen vnternander / Das ists / das wir nicht Brot haben.
+8:17 Vnd Jhesus vernam das / vnd sprach zu jnen / Was bekümmert jr euch doch / das jr nicht brot habt? Vernemet jr noch nichts / vnd seid noch nicht verstendig? Habt jr noch ein verstarret Hertz in euch?
+8:18 Habt augen vnd sehet nicht / vnd habt ohren vnd höret nicht. Vnd dencket nicht dran /
+8:19 Da ich fünff brot brach vnter fünff tausent / Wie viel Körbe vol brocken hubt jr da auff? Sie sprachen / zwelffe.
+8:20 Da ich aber die sieben brach vnter die vier tausent / Wie viel Körbe vol brocken hubt jr da auff? Sie sprachen / sieben.
+8:21 Vnd er sprach zu jnen / Wie vernemet jr denn nichts.
+XREF: Mat. 16.
+8:22 VND er kam gen Bethsaida / vnd sie brachten zu jm einen Blinden / vnd baten jn / das er jn anrüret.
+8:23 Vnd er nam den Blinden bey der hand / vnd füret jn hin aus fur den Flecken / vnd spützet in seine augen / vnd legete seine Hand auff jn / vnd fraget jn / Ob er ichtes sehe?
+8:24 Vnd er sahe auff / vnd sprach / Jch sehe menschen gehen / als sehe ich Bewme.
+NOTE: Er sihet noch dunckel wie man von ferne Menschen für Bewme oder Stemme ansihet. Also ist auch vnser anfang / Christum zu erkennen schwach / wird aber jmer stercker vnd gewisser.
+8:25 Darnach leget er aber mal die Hende auff seine augen / vnd hies jn abermal sehen / Vnd er ward wider zu rechte bracht / das er alles scharff sehen kundte.
+NOTE: Das ist / Er sprach / Wie sihestu nu?
+8:26 Vnd er schicket jn heim vnd sprach / Gehe nicht hin ein in den Flecken / vnd sage es auch niemand drinnen.
+8:27 VND jhesus gieng aus / vnd seine jünger in die merckte der stad Cesaree Philippi / Vnd auff dem wege fraget er seine Jünger / vnd sprach zu jnen / Wer sagen die Leute / das ich sey?
+8:28 Sie antworten / Sie sagen Du seiest Johannes der Teuffer. Etliche sagen du seiest Elias. Etliche du seiest der Propheten einer.
+8:29 Vnd er sprach zu jnen / Jr aber / wer saget jr / das ich sey? Da antwortet Petrus / vnd sprach zu jm / Du bist Christus.
+8:30 Vnd er bedrawet sie / das sie niemand von jm sagen solten.
+XREF: Mat. 16; Luc. 9.
+8:31 VND hub an sie zu leren / des menschen son mus viel leiden / vnd verworffen werden von den Eltesten vnd Hohenpriestern vnd Schrifftgelerten / vnd getödtet werden / Vnd vber drey tage aufferstehen.
+8:32 Vnd er redet das wort frey offenbar. Vnd Petrus nam jn zu sich / fieng an jm zu weren.
+8:33 Er aber wand sich vmb / vnd sahe seine Jünger an / vnd bedrawet Petrum / vnd sprach / Gehe hinder mich du Satan / Denn du meinest nicht das Göttlich / sondern das menschlich ist.
+XREF: Mat. 16; Luc. 9; Joh. 12.
+8:34 VND er rieff zu sich dem volck sampt seinen Jüngern / vnd sprach zu jnen / Wer mir wil nachfolgen / der verleugne sich selbs / vnd neme sein Creutz auff sich / vnd folge mir nach.
+8:35 Denn wer sein Leben wil behalten / der wirds verlieren / Vnd wer sein Leben verleuret / vmb meinen vnd des Euangelij willen / der wirds behalten.
+8:36 Was hülffs den Menschen / wenn er die gantze Welt gewünne / vnd neme an seiner Seelen schaden?
+8:37 Oder was kan der Mensch geben / da mit er seine Seele löse?
+8:38 Wer sich aber mein vnd meiner wort schemet / vnter diesem ehebrecherischen vnd sündigem Geschlecht / Des wird sich auch des menschen Son schemen / wenn er komen wird in der Herrligkeit seines Vaters / mit den heiligen Engeln.

@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Colossians (Kolosser) 4
+# German short name: Kol
+# Folder: 51_Colossians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 You masters, what is right and equal, show that to the servants, and know that you also have a Lord in heaven.
+4:2 Hold on in prayer, and watch in that same with thanksgiving,
+4:3 And pray at the same time also for us, that God may open to us the door of the Word, to speak the mystery of Christi, for which I also am bound,
+4:4 so that I may reveal that same thing as I ought to speak.
+4:5 Walk wisely toward those who are outside, and fit yourselves into the time.
+4:6 Let your speech be always lovely and seasoned with salt, that you may know how you ought to answer each one.
+NOTE: Comforting, as above.
+4:7 How it stands with me, Tychicus, the dear brother and faithful servant and fellow servant in the Lord, will make it all known to you,
+NOTE: Tychicus.
+4:8 Whom I have sent to you for this reason, that he may learn how it holds with you, and that he may admonish your hearts,
+4:9 together with Onesimo, the faithful and dear brother, who is one of yours. They will make known to you everything as it stands here.
+NOTE: Onesimus.
+4:10 Aristarchus, my fellow prisoner, greets you, and Marcus, the nephew of Barnabe, concerning whom you have received some command; if he comes to you, take him up,
+NOTE: Aristarchus. Marcus. Jesus. Epaphras.
+4:11 and Jesus, who is called Just, who are of the circumcision. These alone are my helpers in the kingdom of God, who have become a comfort to me.
+4:12 Epaphras greets you, who is one of yours, a servant of Christi, and at all times wrestles for you with prayers, so that you may stand perfect and filled with all the will of God.
+4:13 I give him witness that he has great diligence for you and for those at Laodicea and at Hierapolis.
+4:14 Lucas the physician, the beloved, greets you, and Demas.
+NOTE: Lucas: Demas.
+4:15 Greet the brothers at Laodicea, and Nymphan, and the congregation in his house.
+NOTE: Nymphan.
+4:16 And when the epistle has been read among you, then see to it that it is also read in the congregation at Laodicea, and that you read the one to those of Laodicea.
+4:17 And say to Archippo, Look to the office that you have received in the Lord, that you carry it out.
+NOTE: Archippus.
+4:18 My greeting with my, Paulus's, hand. Remember my bonds. Grace be with you, Amen. - Written from Rome by Tychicum and Onesimum.

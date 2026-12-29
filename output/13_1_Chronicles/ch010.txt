@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 10
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 The Philistines fought against Jsrael, and those of Jsrael fled before the Philistines, and the slain fell on the mountain Gilboa.
+NOTE: Saul with three sons perishes.
+10:2 But the Philistines hung on Saul and his sons behind them, and struck Jonathan, Abinadab, and Malchisua, the sons of Saul.
+10:3 And the battle became hard against Saul, and the archers came upon him, so that he was wounded by the shooters.
+10:4 Then Saul said to his weapon-bearer: Draw your sword and stab me with it, that these uncircumcised do not come and deal shamefully with me. But his weapon-bearer would not, for he was very afraid. Then Saul took his sword and fell on it.
+10:5 But when his weapon-bearer saw that Saul was dead, he also fell on the sword and died.
+10:6 So Saul died, and his three sons, and his whole house together.
+10:7 But when the men of Jsrael who were in the valley saw that they had fled, and that Saul and his sons were dead, they forsook their cities and fled; and the Philistines came and dwelt in them.
+10:8 On the next morning the Philistines came to strip the slain, and found Saul and his sons lying on the mountain Gilboa.
+10:9 And they stripped him, and took up his head and his weapons, and sent them around into the land of the Philistines, and had it proclaimed before their idols and the people.
+10:10 And they laid his weapons in the house of their god, and his skull they fastened to the house of Dagon.
+10:11 But when all those at Jabes in Gilead heard all that the Philistines had done to Saul,
+10:12 they got up, all warlike men, and took the corpse of Saul and of his sons, and brought them to Jabes, and buried their bones under the oak at Jabes, and fasted seven days.
+XREF: 1. Reg. 31.
+10:13 So Saul died in his misdeed that he had done against the LORD, in the word of the LORD that he did not keep; also that he asked the soothsayeress,
+10:14 and did not ask the LORD; therefore he killed him, and turned the kingdom to Dauid the son of Jsai.
+XREF: 1. Reg. 28.

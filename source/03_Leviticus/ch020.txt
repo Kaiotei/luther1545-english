@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 20
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 VND der HERR redet mit Mose / vnd sprach.
+20:2 Sage den kindern Jsrael / Welcher vnter den kindern Jsrael / oder ein Frembdlinger der in Jsrael wonet / seines samens dem Molech gibt / Der sol des tods sterben / das volck im Lande sol jn steinigen.
+NOTE: Das ist / seiner kinder.
+20:3 Vnd ich wil mein Andlitz setzen wider solchen Menschen / vnd wil jn aus seinem Volck rotten / das er dem Molech seines samens gegeben / vnd mein Heiligthum verunreinigt / vnd meinen heiligen Namen entheiliget hat.
+20:4 Vnd wo das volck im Lande / durch die finger sehen würde / dem Menschen / der seins samens dem Molech gegeben hat / das es jn nicht tödtet /
+20:5 So wil doch ich mein Andlitz wider den selben Menschen setzen / vnd wider sein Geschlecht / vnd wil jn vnd alle die jm nach gehuret haben mit dem Molech / aus jrem Volck rotten.
+XREF: Leui. 18.; Psal. 106.
+20:6 WEnn eine Seele sich zu den Warsagern vnd Zeichendeuter wenden wird / das sie jnen nachhuret / So wil ich mein Andlitz wider dieselben Seele setzen / vnd wil sie aus jrem Volck rotten.
+20:7 Darumb heiliget euch vnd seid heilig / Denn ich bin der HERR ewr Gott /
+20:8 Vnd haltet meine Satzung / vnd thut sie / Denn ich bin der HERR der euch heiliget.
+XREF: Leui. 19.
+20:9 WEr seinem Vater oder seiner Mutter fluchet / der sol des tods sterben / Sein blut sev auff jm / das er seinem Vater oder Mutter geflucht hat.
+XREF: Exo. 21.; Prou. 10.; Matt. 15.
+20:10 WEr die Ehe bricht mit jemands Weibe / der sol des tods sterben / beide Ehebrecher vnd Ehebrecherin / Darumb / das er mit seines Nehesten weib die Ehe gebrochen hat.
+XREF: Deut. 22.; Matt. 5.; Johan. 8.
+20:11 WEnn jemands bey seines Vaters weib schlefft / das er seins Vaters schambd geblösset hat / Die sollen beide des tods sterben / Jr blut sey auff jnen.
+XREF: Leui. 18.; Deut. 27.
+20:12 WEnn jemand bey seiner Schnur schlefft / So sollen sie beide des tods sterben / denn sie haben eine schande begangen / Jr blut sey auff jnen.
+20:13 WEnn jemand beim Knaben schlefft / wie beim Weibe / die haben einen Grewel gethan / Vnd sollen beide des tods sterben / Jr blut sey auff jnen.
+20:14 WEnn jemand ein Weib nimpt / vnd jre Mutter dazu / der hat ein laster verwirckt / Man sol jn mit Fewr verbrennen / vnd sie beide auch / das kein laster sey vnter euch.
+20:15 WEnn jemand beim Vieh ligt / der sol des Tods sterben / Vnd das Vieh sol man erwürgen.
+XREF: Exo. 22.
+20:16 WEnn ein Weib sich jrgent zu einem Vieh thut / das sie mit jm zuschaffen hat / Die soltu tödten / vnd das Vieh auch / Des tods sollen sie sterben / Jr blut sey auff jnen.
+20:17 WEnn jemand seine Schwester nimpt / seins Vaters tochter oder seiner Mutter tochter / vnd jre schambd beschawet / vnd sie wider seine schambd / Das ist ein blutschande / Die sollen ausgerottet werden fur den Leuten jres volcks / Denn er hat seiner Schwester schambd entblösset / er sol seine missethat tragen.
+20:18 WEnn ein Man beim Weibe schlefft zur zeit jrer Kranckheit / vnd entblösset jre schambd / vnd deckt jren brun auff / vnd sie entblösset den brun jrs bluts / Die sollen beide aus jrem Volck gerottet werden.
+20:19 DEiner Mutter schwester schambd / vnd deines Vaters schwester schambd soltu nicht blössen / Denn ein solcher hat seine neheste Blutfreundin auffgedeckt / vnd sie sollen jre missethat tragen.
+XREF: Leui. 18.
+20:20 WEnn jemand bey seines Vatern bruders weib schlefft / der hat seines Vettern schambd geblösset / Sie sollen jre sünde tragen / on Kinder sollen sie sterben.
+20:21 WEnn jemand seines Bruders weib nimpt / das ist eine schendliche that / Sie sollen on Kinder sein / darumb / das er hat seines Bruders schambd geblösset.
+20:22 SO haltet nu alle meine Satzung vnd meine Rechte / vnd thut darnach / auff das euch nicht das Land ausspeie / dar ein ich euch füre / das jr drinnen wonet.
+20:23 Vnd wandelt nicht in den Satzungen der Heiden / die ich fur euch her werde ausstossen / Denn solchs alles haben sie gethan / vnd ich hab einen Grewel an inen gehabt.
+20:24 EVch aber sage ich / Jr solt jener Land besitzen / Denn ich wil euch ein Land zum Erbe geben / darin milch vnd honig fleusst. Jch bin der HERR ewr Gott / der euch von den Völckern abgesondert hat /
+20:25 das jr auch absondern solt / das reine Vieh / vom vnreinen / vnd vnreine Vogel von den reinen / vnd ewre Seelen nicht verunreiniget am Vieh / an Vogeln / vnd an allem das auff Erden kreucht / das ich euch abgesondert habe / das es vnreine sey.
+20:26 Darumb solt jr mir heilig sein / Denn ich der HERR bin heilig / der euch abgesondert hat von den Völckern / das jr mein weret.
+XREF: Leui. 11.; Leu. 19.; Deut. 14.
+20:27 WEnn ein Man oder Weib ein Warsager oder Zeichendeuter sein wird / Die sollen des tods sterben / man sol sie steinigen / Jr blut sey auff jnen.
+XREF: Deut. 18.

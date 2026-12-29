@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Wisdom (Weisheit) 11
+# German short name: Weish
+# Folder: 68_Wisdom
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 SJe füret der selbigen werck durch die hand des heiligen Propheten.
+11:2 Vnd geleitet sie durch eine wilde Wüsten / das sie Gezelt auffschlugen in der Einöde /
+11:3 vnd jren Feinden widerstunden / vnd sich recheten an jren Widerwertigen.
+11:4 Da sie dürstet / rieffen sie dich an / vnd jnen ward Wasser gegeben aus dem hohen Fels / vnd lesscheten den Durst aus hartem stein.
+11:5 Vnd eben da durch jre Feinde geplagt wurden / Da durch geschach jnen guts / da sie not lidden.
+11:6 Denn wie jene erschracken fur dem Blut / so an stat des fliessenden Wassers kam /
+NOTE: Da das Wasser zu Blut ward in Egypten. Exo. 7
+11:7 Zur straffe des Gebots das man die Kinder tödten muste. Also gabestu diesen Wassers die fülle vnuersehens /
+11:8 vnd zeigest damit an durch jener Durst / wie du die Widerwertigen plagest.
+XREF: Exo. 16; Exo. 17; Num. 20; Exo. 7.
+11:9 DEnn da diese versucht / vnd mit gnaden gezüchtiget worden / erkandten sie / wie die Gottlosen mit zorn gericht vnd gequelet werden.
+11:10 Diese zwar hastu als ein Vater vermanet vnd geprüfet / Jene aber / als ein strenger König gestrafft vnd verdampt.
+11:11 Vnd es wurden beide / die dabey waren / vnd die nicht dabey waren / gleich geplagt.
+11:12 Denn es kam zwifeltig leid vber sie / dazu auch seufftzen / so sie des vorigen gedachten.
+11:13 Denn da sie höreten / das Diesen da durch gutes geschach / Durch welchs sie gequelet wurden / fületen sie den HERRN.
+11:14 Denn den sie etwa verechtlich verstossen vnd verworffen hatten / vnd jn verlachten / Des musten sie sich zu letzt / da es so hin aus gieng / verwundern / das jr Durst nicht so war / wie der Gerechten.
+11:15 ALso auch fur die tollen gedancken jres vngerechten wandels / durch welche sie betrogen / vnuernünfftige Würme vnd verechtliche Thiere anbeten / Sandtestu vnter sie die menge der vnuernünfftigen Thiere zur rache /
+11:16 Auff das sie erkenneten / das / wo mit jemand sündiget / da mit wird er auch geplagt.
+11:17 Denn es mangelte deiner allmechtigen Hand nicht (welche hat die Welt geschaffen aus vngestaltem wesen) vber sie zu schicken menge der Beeren / oder freidige Lewen /
+11:18 oder von new geschaffen / grimmige / vnbekandte Thier / oder die da Fewr speieten / oder mit grimmigem Rauch schnaubeten / oder grausame funcken aus den Augen blicketen /
+11:19 Welche nicht allein mit Verserung sie mochten zuschmettern / sondern auch wol mit jrem schrecklichen gesicht / erwürgen.
+11:20 Ja sie möchten wol on das / durch einen einigen Odem fallen / mit rache verfolget / vnd durch den Geist deiner krafft zerstrewet werden.
+11:21 ABer du hast alles geordenet mit mas / zal vnd gewicht. Denn gros vermügen ist allezeit bey dir / vnd wer kan der Macht deines Arms widerstehen?
+11:22 Denn die Welt ist fur dir / wie das Zünglin an der wage / vnd wie ein Tropff des morgenthawes / der auff die Erden fellet.
+NOTE: Gleich wie es leicht sein mag / das das Zünglin ausschlecht. Also ein geringes ist die Welt gegen Gott. Jsa. 40
+11:23 Aber du erbarmest dich vber alles / Denn du hast gewalt vber alles / vnd versihest der Menschen sünde / das sie sich bessern sollen.
+11:24 Denn du liebest alles das da ist / vnd hassest nichts was du gemacht hast / Denn du hast freilich nichts bereitet / da du hass zu hettest.
+11:25 Wie künd etwas bleiben / wenn du nicht woltest? Oder wie kündte erhalten werden / das du nicht geruffen hettest?
+11:26 Du schonest aber allen / Denn sie sind dein HERR / du liebhaber des Lebens /

@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 28
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 And the LORD spoke with Mose and said:
+28:2 Command the children of Jsrael and say to them: The offerings of my bread, which is my offering of sweet smell, you shall keep at their times, that you offer them to me.
+28:3 And say to them: These are the offerings that you shall offer to the LORD: yearling lambs that are without blemish, daily two, as the daily burnt offering,
+NOTE: Daily offering.
+28:4 one lamb in the morning, the other between evenings;
+28:5 in addition a tenth of an Epha of fine flour as a food offering, mixed with oil that is pounded, of a fourth part of a Hin.
+28:6 That is a daily burnt offering that you offered at the mount Sinai, for a sweet smell, a fire to the LORD.
+28:7 In addition its drink offering, for each lamb a fourth of a Hin. In the sanctuary one shall offer the wine of the drink offering to the LORD.
+NOTE: Here it is Sicera, that is, intoxicating, that is, pure, not diluted, but unmixed and strong. For the pure word truly intoxicates souls, etc.
+28:8 The other lamb you shall make between evenings, like the food offering of the morning and its drink offering, as an offering of sweet smell to the LORD.
+28:9 But on the Sabbath day two yearling lambs without blemish, and two tenths of fine flour as a food offering mixed with oil, and its drink offering.
+28:10 That is the burnt offering of every Sabbath, over the daily burnt offering together with its drink offering.
+28:11 But on the first day of your months you shall offer a burnt offering to the LORD: two young bulls, one ram, seven yearling lambs without blemish,
+28:12 and three tenths each of fine flour as a food offering mixed with oil for one bull, and two tenths of fine flour as a food offering mixed with oil for one ram,
+28:13 and one tenth each of fine flour as a food offering mixed with oil for one lamb. That is the burnt offering of sweet smell, an offering to the LORD.
+28:14 And their drink offering shall be half a Hin of wine for the bull, a third of a Hin for the ram, a fourth of a Hin for the lamb. That is the burnt offering of each month in the year.
+28:15 In addition one shall make a he-goat as a sin offering to the LORD, over the daily burnt offering and its drink offering.
+28:16 But on the fourteenth day of the first month is the Passah to the LORD,
+28:17 and on the fifteenth day of the same month is feast. Seven days one shall eat unleavened bread.
+28:18 The first day shall be called holy, that you come together; no service-work shall you do on it.
+28:19 And you shall make burnt offerings to the LORD: two young bulls, one ram, seven yearling lambs without blemish,
+28:20 together with their food offerings, three tenths of fine flour mixed with oil for one bull, and two tenths for the ram,
+28:21 and one tenth each for one lamb among the seven lambs;
+28:22 in addition a goat as a sin offering, that you be reconciled.
+28:23 And you shall do such in the morning, over the burnt offering, which is a daily burnt offering.
+28:24 In this manner you shall offer the bread every day, the seven days long, as an offering of sweet smell to the LORD, over the daily burnt offering, in addition its drink offering.
+28:25 And the seventh day shall be called holy among you, that you come together; no service-work shall you do on it.
+XREF: Exod. 12.; Leui. 23.; Deut. 16.; Leui. 23.
+28:26 And the day of the firstlings, when you offer the new food offering to the LORD, when your weeks are over, shall be called holy, that you come together; no service-work shall you do on it.
+28:27 And you shall make burnt offerings to the LORD for a sweet smell: two young bulls, one ram, seven yearling lambs,
+28:28 together with their food offering, three tenths of fine flour mixed with oil for one bull, two tenths for the ram,
+28:29 and one tenth each for one lamb of the seven lambs,
+28:30 and a he-goat to reconcile you.
+28:31 This you shall do over the daily burnt offering with its food offering; it shall be without blemish; in addition their drink offerings.

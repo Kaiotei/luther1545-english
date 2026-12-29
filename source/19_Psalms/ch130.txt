@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 130
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+130:1 Ein Lied im höhern Chor. Aus der tieffen / Ruffe ich HERR zu dir.
+130:2 HErr höre meine stimme / Las deine Ohren mercken auff die stimme meines flehens.
+130:3 So du wilt HErr sünde zu rechen? HErr / Wer wird bestehen?
+130:4 Denn bey dir ist die Vergebung / Das man dich fürchte.
+130:5 Jch harre des HERRN / meine Seele harret / Vnd ich hoffe auff sein Wort.
+130:6 Meine Seele wartet auff den HErrn / Von einer Morgenwache bis zur andern.
+130:7 Jsrael hoffe auff den HERRN / Denn bey dem HERRN ist die Gnade / vnd viel Erlösung bey jm.
+130:8 Vnd er wird Jsrael erlösen / Aus allen seinen Sünden.

@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 4
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 But when the adversaries of Juda and Benjamin heard that the children of the captivity were building the temple to the LORD the God of Jsrael,
+4:2 they came to Serubabel and to the chief fathers and said to them: We will build with you; for we seek your God just as you do, and we have not offered since the time of AssarHaddon the king of Assur, who brought us up here.
+4:3 But Serubabel and Jesua and the other chief fathers among Jsrael answered them: It is not fitting for us and you to build the house of our God; but we will build alone to the LORD the God of Jsrael, as Cores the king in Persia has commanded us.
+XREF: 4. Reg. 19.
+4:4 Then the people in the land hindered the hand of the people of Juda and frightened them off from building,
+NOTE: Building of the temple hindered.
+4:5 and hired counselors against them and hindered their counsel, as long as Cores the king in Persia lived, until the kingdom of Darius the king in Persia.
+NOTE: Darius.
+4:6 For when Ahasueros became king, at the beginning of his kingdom, they wrote an accusation against those of Juda and Jerusalem.
+NOTE: Ahasueros.
+4:7 And in the times of Arthahsastha, Bislam, Mithredath, Tabeel, and the others of their council wrote to Arthahsastha the king in Persia. But the writing of the letter was written in Syrian and interpreted in Syrian.
+NOTE: Arthahsastha.
+4:8 Rehum the chancellor and Simsai the scribe wrote this letter against Jerusalem to Arthahsastha the king:
+4:9 We, Rehum the chancellor and Simsai the scribe, and others of the council from Dina, from Apharsach, from Tarplat, from Persia, from Arach, from Babel, from Susan, from Deha, and from Elam,
+4:10 and the other peoples whom the great and famous Asnaphar brought over and set in the cities of Samaria, and others on this side of the water and in Canaan.
+4:11 And this is the content of the letter that they sent to King Arthahsastha: Your servants, the men on this side of the water and in Canaan.
+NOTE: Letter of Rehum, etc., to Arthahsastha against the Jews.
+4:12 Let it be known to the king that the Jews who have come up from you to us at Jerusalem, into the rebellious and wicked city, are building it and making its walls and carrying them up from the foundation.
+4:13 So now let it be known to the king: if this city is built and the walls made again, they will not give tax, toll, and yearly rents, and their undertaking will bring harm to the kings.
+4:14 But now, since we all are there by who destroyed the temple, we would no longer see the disgrace of the king. Therefore we send and let the king know,
+4:15 that one may have search made in the chronicles of your fathers. So you will find in those same chronicles and learn that this city is rebellious and harmful to kings and lands, and makes others also fall away, from of old; for which reason the city was also destroyed.
+4:16 Therefore we let the king know that if this city is built and its walls made, you will keep nothing on this side of the water because of it.
+4:17 Then the king sent an answer to Rehum the chancellor and Simsai the scribe, and the others of their council who dwelt in Samaria, and the others beyond the water: Peace and greeting.
+4:18 The letter that you sent us has been read openly before me.
+4:19 And it was commanded by me that one should search, and one has found that this city from of old has risen up against the kings, and uproar and falling away happen in it.
+4:20 Also mighty kings have been at Jerusalem who ruled over all that is beyond the water, and toll, tax, and yearly rents were given to them.
+4:21 So now act according to this command: hinder those same men, that the city not be built until the command is given by me.
+4:22 So see to it now that you are not negligent in this, so that no harm arises to the king.
+4:23 Now when the letter of King Arthahsastha was read before Rehum and Simsai the scribe and their council, they went up quickly to Jerusalem to the Jews and hindered them with arm and force.
+4:24 Then the work on the house of God at Jerusalem stopped, and remained behind until the second year of Darius the king in Persia.

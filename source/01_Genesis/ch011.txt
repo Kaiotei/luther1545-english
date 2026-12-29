@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 11
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 ES hatte aber alle Welt einerley zungen vnd sprache.
+11:2 Da sie nu zogen gen Morgen / funden sie ein eben Land / im lande Sinear / vnd woneten daselbs.
+11:3 Vnd sprachen vnternander / Wolauff / lasst vns Ziegel streichen vnd brennen / Vnd namen ziegel zu stein / vnd thon zu kalck /
+11:4 vnd sprachen / Wolauff / Lasst vns eine Stad vnd Thurn bawen / des spitze bis an den Himel reiche / das wir vns einen namen machen / Denn wir werden vieleicht zerstrewet in alle Lender.
+NOTE: Thurn zu Babel.
+11:5 DA fur der HERR ernider / das er sehe die Stad vnd Thurn / die die Menschenkinder baweten.
+11:6 Vnd der HERR sprach / Sihe / Es ist einerley Volck vnd einerley Sprach vnter jnen allen / vnd haben das angefangen zu thun / sie werden nicht ablassen von allem das sie furgenomen haben zu thun.
+11:7 Wolauff / lasst vns ernider faren / vnd jre Sprache da selbs verwirren / das keiner des andern sprache verneme.
+NOTE: Verwirrung der sprachen.
+11:8 Also zerstrewet sie der HERR von dannen in alle Lender / das sie musten auffhören die Stad zu bawen /
+11:9 Da her heisst jr name Babel / das der HERR daselbs verwirret hatte aller Lender sprache / vnd sie zerstrewet von dannen in alle Lender.
+NOTE: Auff Deudsch / Ein vermischung oder verwirrung.
+11:10 Djs sind die geschlecht sem / sem war hundert jar alt / vnd zeuget Arphachsad / zwey jar nach der Sindflut /
+NOTE: Sems Geschlecht / der 600. jar gelebt hat.
+NOTE: Linea Christi.
+11:11 Vnd lebet darnach funffhundert jar / vnd zeuget Söne vnd Töchter.
+11:12 ARphachsad ward funff vnd dreissig jar alt / vnd zeugete Salah /
+NOTE: Arphachsad 438.
+11:13 Vnd lebet darnach vierhundert vnd drey jar / vnd zeuget Söne vnd Töchter.
+11:14 SAlah war dreissig jar alt / vnd zeuget Eber /
+NOTE: Salah 433.
+11:15 Vnd lebet darnach vier hundert vnd drey jar / vnd zeugete Söne vnd Töchter.
+11:16 EBer war vier vnd dreissig jar alt / vnd zeuget Peleg /
+NOTE: Eber 464.
+11:17 Vnd lebet darnach vier hundert vnd dreissig jar / vnd zeuget Söne vnd Töchter.
+11:18 PEleg war dreissig jar alt / vnd zeuget Regu /
+NOTE: Peleg 239.
+11:19 Vnd lebet darnach zwey hundert vnd neun jar / vnd zeuget Söne vnd Töchter.
+11:20 REgu war zwey vnd dreissig jar alt / vnd zeuget Serug /
+NOTE: Regu 239.
+11:21 Vnd lebet darnach zwey hundert vnd sieben jar / vnd zeuget Söne vnd Töchter.
+11:22 SErug war dreissig jar alt / vnd zeuget Nahor /
+NOTE: Serug 230.
+11:23 Vnd lebet darnach zwey hundert jar / vnd zeuget Söne vnd Töchter.
+11:24 NAhor war neun vnd zwenzig jar alt / vnd zeuget Tharah /
+NOTE: Nahor 148.
+11:25 Vnd lebet darnach hundert vnd neunzehen jar / vnd zeuget Söne vnd Töchter.
+11:26 THArah war siebenzig jar alt / vnd zeuget / Abram / Nahor / vnd Haran.
+NOTE: Tharah.
+11:27 Djs sind die geschlecht tharah / tharah zeuget Abram / Nahor / vnd Haran / Aber Haran zeuget Lot.
+NOTE: Tharah Geschlecht.
+11:28 Haran aber starb vor seinem Vater Tharah in seinem Vaterland zu Vr in Chaldea.
+11:29 Da namen Abram vnd Nahor weiber / Abrams weib hies Sarai / vnd Nahors weib Milca Harans tochter / der ein Vater war der Milca / vnd der Jisca /
+NOTE: Abram. Sarai.
+11:30 Aber Sarai war vnfruchtbar / vnd hatte kein Kind.
+11:31 DA nam Tharah seinen son Abram / vnd Lot seines sons Harans son / vnd seine schnur Sarai / seines sons Abrams weib / vnd füret sie von Vr aus Chaldea / das er ins land Canaan zöge / Vnd sie kamen gen Haran / vnd woneten daselbs.
+11:32 Vnd Tharah ward zwey hundert vnd funff jar alt / vnd starb in Haran.
+NOTE: Tharah alter 205.

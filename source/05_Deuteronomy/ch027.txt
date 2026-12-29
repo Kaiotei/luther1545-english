@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 27
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 VND Mose gebot sampt den Eltesten Jsrael dem volck / vnd sprach / Behaltet alle Gebot / die ich euch heute gebiete.
+27:2 Vnd zu der zeit / wenn jr vber den Jordan gehet ins Land / das dir der HERR / dein Gott geben wird / Soltu grosse Steine auffrichten / vnd sie mit kalck tünchen /
+27:3 Vnd drauff schreiben alle wort dieses Gesetzs wenn du hinüber komest / Auff das du komest ins Land / das der HERR dein Gott dir geben wird / ein Land / da milch vnd honig innen fleusst / Wie der HERR deiner veter Gott dir geredt hat.
+27:4 WEnn jr nu vber den Jordan gehet / So solt jr solche Steine auffrichten (dauon ich euch heute gebiete) auff dem berge Ebal / vnd mit kalck tünchen.
+27:5 Vnd solt daselbs dem HERRN deinem Gott ein steinern Altar bawen / darüber kein Eisen feret /
+27:6 von gantzen Steinen soltu diesen Altar dem HERRN deinem Gott bawen / vnd Brandopffer drauff opffern dem HERRN deinem Gott.
+27:7 Vnd solt Danckopffer opffern / vnd daselbs essen vnd frölich sein fur dem HERRN deinem Gott.
+27:8 Vnd solt auff die Steine alle wort dieses Gesetzs schreiben klar vnd deutlich.
+XREF: Exod. 20.; Josu. 8.
+27:9 VND Mose sampt den Priestern den Leuiten redeten mit dem gantzen Jsrael / vnd sprachen / Merck vnd höre zu Jsrael / Heute dieses tages bistu ein Volck worden des HERRN deines Gottes /
+27:10 Das du der stim des HERRN deines Gottes gehorsam seiest / vnd thust nach seinen Geboten vnd Rechten / die ich dir heute gebiete.
+27:11 VND Mose gebot dem Volck desselben tages / vnd sprach.
+27:12 Diese sollen stehen auff dem berge Grisim zu segen das Volck / wenn jr vber den Jordan gangen seid / Simeon / Leui / Juda / Jsaschar / Joseph / vnd BenJamin.
+27:13 Vnd diese sollen stehen auff dem berge Ebal zu fluchen / Ruben / Gad / Asser / Sebulon / Dan vnd Naphthali.
+27:14 Vnd die Leuiten sollen anheben / vnd sagen zu jederman von Jsrael mit lauter stimme.
+27:15 VErflucht sey / wer ein Götzen oder gegossen Bild macht / einen Grewel des HERRN / ein werck der Werckmeister hende / vnd setzt es verborgen / Vnd alles volck sol antworten vnd sagen / Amen.
+27:16 VErflucht sey / wer seim Vater oder Mutter flucht / Vnd alles volck sol sagen / Amen.
+XREF: Leui. 20.; Math. 15.
+27:17 VErflucht sey / wer seines Nehesten grentze engert / Vnd alles volck sol sagen / Amen.
+27:18 VErflucht sey / wer einen Blinden jrren macht auff dem wege / Vnd alles volck sol sagen / Amen.
+27:19 VErflucht sey / wer das Recht des Frembdlingen / des Waisen / vnd der Widwen beuget / Vnd alles volck sol sagen / Amen.
+27:20 VErflucht sey / wer bey seines Vaters weibe ligt / das er auffdecke den fittich seines Vaters / Vnd alles volck sol sagen / Amen.
+27:21 VErflucht sey / wer jrgend bey einem Vieh ligt / Vnd alles volck sol sagen / Amen.
+27:22 VErflucht sey / wer bey seiner Schwester ligt / die seines vaters oder seiner mutter tochter ist / Vnd alles volck sol sagen / Amen.
+27:23 VErflucht sey / wer bey seiner Schwieger ligt / Vnd alles volck sol sagen / Amen.
+27:24 VErflucht sey / wer seinen Nehesten heimlich schlegt / Vnd alles volck sol sagen / Amen.
+27:25 VErflucht sey / wer Geschenck nimpt / das er die Seele des vnschüldigen bluts schlegt / Vnd alles volck sol sagen / Amen.
+27:26 VErflucht sey / wer nicht alle wort dieses Gesetzes erfüllet / das er darnach thue / Vnd alles volck sol sagen / Amen.
+XREF: Gal. 3.

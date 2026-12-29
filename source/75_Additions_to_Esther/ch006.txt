@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 6
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 Jm andern jar des grossen königs artaxerxes / am ersten tage des monden Nisan / hatte Mardocheus einen Trawm / der ein Jüde war / ein son Jairi / des sons Semei / des sons Kis / vom stam BenJamin / vnd wonet in der stad Susan / ein ehrlicher Man / vnd am königlichen Hofe wolgehalten /
+NOTE: Dis stücke mag man lesen zu erst oder zu letzt / Denn der Trawm ist gewest fur der Geschicht / vnd die deutung der geschicht.
+6:2 Er war aber der Gefangener einer / so NebucadNezar der könig zu Babel weggefüret hatte von Jerusalem mit dem könige Jechania dem könige Juda / Vnd das war sein Trawm.
+6:3 ES erhub sich ein geschrey vnd Getümel / Donner vnd Erdbeben / vnd ein schrecken auff Erden. Vnd sihe / da waren zween grosse Drachen / die giengen gegen einander zu streiten.
+6:4 Vnd das geschrey war so gros / das alle Lender sich auffmachten / zu streiten wider ein heilig Volck.
+6:5 Vnd es war ein tag / grosser finsternis / trübsal vnd angst / vnd war ein gros jamer vnd schrecken auff Erden.
+6:6 Vnd das heilige Volck war hoch betrübt / vnd furchten sich fur jrem vnglück / vnd hatten sich jres Lebens erwegen /
+6:7 Vnd sie schrien zu Gott. Vnd nach solchem geschrey / ergos sich ein gros Wasserstrom aus einem kleinen Brun /
+6:8 vnd die Sonne gieng auff / vnd ward helle / vnd die Elenden gewonnen / vnd brachten vmb die Stoltzen.
+6:9 ALs nu Mardocheus erwacht / nach dem Trawm / dacht er / was Gott damit meinet / vnd behielt den Trawm in seinem hertzen / vnd dacht jm nach / bis in die nacht / vnd hette gern gewust / was er bedeutet.

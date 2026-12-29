@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 13
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 A wise son lets his father discipline him, but a mocker does not obey rebuke.
+13:2 One enjoys the fruit of the mouth, but the despisers think only of outrage.
+13:3 Whoever guards his mouth guards his life, but whoever blurts out with his mouth comes into terror.
+NOTE: That is, danger and punishment.
+13:4 The sluggard desires and yet does not get it, but the diligent get enough.
+13:5 The righteous is the enemy of lies, but the godless disgraces and reviles himself.
+13:6 Righteousness guards the innocent, but godless conduct brings one to sin.
+13:7 Many a one is poor with great goods, and many a one is rich in his poverty.
+13:8 With riches one can rescue his life, but a poor man does not hear the scolding.
+NOTE: One scolds a rich man, but lets him go for money. A poor man must hold still for it; whoever has no money pays with his hide.
+13:9 The light of the righteous makes joyful, but the lamp of the godless will go out.
+13:10 Among the proud there is always quarreling, but wisdom makes reasonable people.
+13:11 Riches become little where one squanders them, but what one holds together becomes great.
+13:12 Hope that is drawn out makes the heart anxious, but when what one desires comes, that is a tree of life.
+13:13 Whoever despises the word ruins himself, but whoever fears the commandment will be rewarded.
+13:14 The teaching of the wise is a living spring, to avoid the snares of death.
+13:15 Good counsel does gently, but the way of the despisers brings pain.
+13:16 A prudent man does everything with reason, but a fool spreads out folly.
+13:17 A godless messenger brings misfortune, but a faithful envoy is wholesome.
+13:18 Whoever lets discipline go has poverty and shame; whoever gladly lets himself be rebuked will come to honor.
+13:19 When what one desires comes, that does the heart good; but whoever avoids evil is an abomination to fools.
+13:20 Whoever goes about with the wise becomes wise, but whoever is the companion of fools will have misfortune.
+13:21 Misfortune pursues sinners, but to the righteous good is repaid.
+13:22 The good man will leave an inheritance to children's children, but the sinner's goods are saved up for the righteous.
+13:23 There is much food in the furrows of the poor, but those who do wrong are ruined.
+NOTE: God gives the poor enough, where they are pious.
+XREF: Jnfr. 22.
+13:24 Whoever spares his rod hates his son, but whoever loves him disciplines him early.
+13:25 The righteous eats so that his soul is satisfied, but the belly of the godless never has enough.
+NOTE: He lets himself be content.

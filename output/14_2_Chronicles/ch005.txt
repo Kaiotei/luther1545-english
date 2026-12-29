@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 5
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 So all the work was accomplished that Salomo did on the house of the LORD. And Salomo brought in all that his father Dauid had sanctified, namely silver and gold and all kinds of implements, and laid it in the treasure in the house of God.
+XREF: 3. Reg. 7.
+5:2 Then Salomo gathered all the elders in Jsrael, all the captains of the tribes, princes of the fathers among the children of Jsrael, to Jerusalem, that they might bring up the ark of the covenant of the LORD out of the city of Dauid, that is Zion.
+NOTE: Ark of the covenant brought into the temple.
+5:3 And all the men of Jsrael gathered to the king at the feast, that is in the seventh month,
+5:4 and all the elders of Jsrael came. And the Levites lifted up the ark,
+5:5 and brought it up, together with the hut of the foundation and all the holy implements that were in the tent; the priests, the Levites, brought them up with it.
+5:6 But King Salomo, and the whole congregation of Jsrael gathered to him before the ark, offered sheep and oxen, so many that no one could count or reckon them.
+XREF: 3. Reg. 8.
+5:7 So the priests brought the ark of the covenant of the LORD to its place in the choir of the house, into the Most Holy, under the wings of the Cherubim,
+5:8 so that the Cherubim spread out their wings over the place of the ark, and the Cherubim covered the ark and its poles from above.
+5:9 But the poles were so long that one saw their knobs from the ark before the choir; but outside one did not see them. And it was there until this day.
+5:10 And there was nothing in the ark except the two tablets that Mose had put in it at Horeb, when the LORD made a covenant with the children of Jsrael when they moved out of Egypt.
+5:11 And when the priests went out of the holy place (for all the priests who were at hand sanctified themselves, so that even the orders were not kept),
+5:12 and the Levites, with all who were under Assaph, Heman, Jedithun, and their children and brothers, clothed in linen, sang with cymbals, psalters, and harps, and stood toward the morning side of the altar, and with them a hundred and twenty priests who blew with trumpets,
+5:13 and it was as if it were one who trumpeted and sang, as if one heard one voice to praise and to thank the LORD. And when the voice rose from the trumpets, cymbals, and other stringed instruments, and from the praising of the LORD, that he is good and his mercy endures forever, then the house of the LORD was filled with a cloud,
+5:14 so that the priests could not stand to serve before the cloud; for the glory of the LORD filled the house of God.

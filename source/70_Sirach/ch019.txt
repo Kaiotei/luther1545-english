@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 19
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 EJn Erbeiter / der sich gern vol seufft / der wird nicht reich / Vnd wer ein geringes nicht zu rat helt / Der nimpt für vnd für abe.
+19:2 WEin vnd Weiber bethören die Weisen /
+19:3 Vnd die sich an Huren hengen werden wild / vnd kriegen Motten vnd Würme zu lohn / Vnd verdorren den andern zum mercklichen Exempel.
+NOTE: Frantzosen / Leuse vnd ander kranckheit der Betler.
+19:4 WEr bald gleubet / der ist Leichtfertig / Vnd thut jm / wenn er sich so verfüren lesst / selbs schaden.
+19:5 WEr sich frewet / das er schalckheit treiben kan / der wird verachtet / Wer aber solche vnnütze Schwetzer hasset / der verhütet schaden.
+NOTE: Als Vlenspiegel / Vincentius / Pfaff vom Kalenberg.
+19:6 HOrestu was böses / das sage nicht nach / Denn schweigen schadet dir nicht /
+19:7 Du solts weder Freund noch Feinde sagen /
+19:8 Vnd offenbars nicht / wo du es on böse gewissen thun kanst /
+19:9 Denn man höret dir wol zu / vnd mercket drauff / Aber man hasset dich gleichwol.
+19:10 HAstu etwas gehöret / las es mit dir sterben / so hastu ein rügig Gewissen / Denn du wirst ja nicht dauon bersten.
+19:11 Aber ein Narr bricht heraus wie ein zeitig Kind heraus wil /
+19:12 Wenn ein wort im Narren steckt / so ists eben / als wenn ein Pfeil in der Hufft steckt.
+19:13 SPrich deinen Nehesten drumb an / vileicht hat ers nicht gethan / Oder hat ers gethan / das ers nicht mehr thu.
+19:14 SPrich deinen Nehesten drumb an / vileicht hat ers nicht geredt / Hat ers aber geredt / das ers nicht mehr thu.
+19:15 SPrich deinen Freund drumb an / Denn man leuget gern auff die Leute / drumb gleube nicht alles / was du hörest.
+19:16 Es entferet offt einem ein wort / vnd meinets doch nicht also / Denn wer ist / dem nicht zu weilen ein wort entferet?
+19:17 SPrich deinen Nehesten drumb an / ehe du mit jm pochest / vnd dencke an Gottes gebot.
+19:18 Denn die furcht Gottes / machet weislich thun in allen Sachen vnd Gottes gebot / leret klüglich faren in allem Handel.
+19:19 ARglistigkeit ist nicht Weisheit / vnd der Gottlosen tücke sind keine klugheit /
+19:20 Sondern ist eine bosheit / vnd Abgötterey / vnd eitel torheit vnd vnweisheit.
+19:21 ES ist besser / geringe klugheit mit Gottes furcht / Denn grosse klugheit / mit Gottes verachtung.
+19:22 ES ist mancher Scharffsinniger / vnd doch ein Schalck / vnd kan die Sachen drehen / wie ers haben wil.
+19:23 Derselbe Schalck / kan den Kopff hengen vnd ernst sehen / vnd ist doch eitel betrug.
+19:24 Er schleget die Augen nider / vnd horchet mit Schalcks ohren / Vnd wo du nicht acht auff jn hast / So wird er dich vbereilen.
+19:25 Vnd ob er schwach ist / dir schaden zu thun / So wird er dich doch / wenn er seine zeit sihet / berücken.
+19:26 Man sihets einem wol an / vnd ein vernünfftiger merckt den Man an seinen geberden /
+19:27 Denn seine Kleidung / lachen vnd gang / zeigen jn an.

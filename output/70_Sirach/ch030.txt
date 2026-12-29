@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 30
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+30:1 Whoever loves his child holds it always under the rod, so that he afterward live to have joy in it.
+30:2 Whoever holds his child in discipline will rejoice in it, and need not be ashamed of it among the acquaintances.
+30:3 When one brings up his child, that vexes his enemy, and makes his friends glad.
+30:4 For where his father dies, it is as if he had not died; for he has left his like behind him.
+30:5 While he lived, he saw his pleasure, and had joy in him. When he died, he need not worry.
+30:6 For he has left behind him a protection against his enemies, and one who can serve the friends again.
+30:7 But whoever is too soft with his child laments his stripes, and is terrified as often as it weeps.
+30:8 A spoiled child becomes wanton, like a wild horse.
+30:9 Be tender with your child, so you must afterward fear it. Play with it, so it will afterward trouble you.
+30:10 Do not jest with it, so that you not afterward have to mourn with it, and your teeth at last have to creak.
+30:11 Do not leave it its will in youth, and do not excuse its folly.
+30:12 Bend its neck while it is still young. Thrash its back while it is still small, so that it not become stiff-necked and disobedient to you.
+30:13 Bring up your child, and do not let it go idle, so that you not come to shame over it.
+30:14 It is better that one be poor, and with that fresh and healthy, than rich and unhealthy.
+30:15 To be healthy and fresh is better than gold, and a healthy body is better than great goods.
+30:16 There is no riches to compare with a healthy body, and no joy equal to the heart's joy.
+30:17 Death is better than a sickly life, or constant sickness.
+30:18 It is just like a good dish before a mouth that cannot eat, and like the food that one sets by a dead one's grave.
+30:19 For what is the offering useful to the idol? Can it yet neither eat nor smell?
+30:20 So it is also with the rich one whom God makes sick.
+30:21 He does see it with the eyes, and sighs after it. And he is like a eunuch who lies by a virgin, and sighs.
+30:22 Do not make yourself sad, and do not plague yourself with your own thoughts.
+30:23 For a glad heart is the human's life, and his joy is his long life.
+30:24 Do yourself good, and comfort your heart, and drive sadness far from you.
+30:25 For sadness kills many people, and yet serves nowhere.
+NOTE: It helps nothing, and makes no matter better. What then shall it do?
+30:26 Jealousy and wrath shorten life, and care makes one old before the time.
+30:27 To a glad heart everything tastes well that he eats.

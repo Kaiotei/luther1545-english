@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 17
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 VND die gantze gemeine der kinder Jsrael / zoch aus der wüsten Sin / jre Tagereise / wie jnen der HERR befalh / vnd lagerten sich in Raphidim / Da hatte das Volck kein wasser zu trincken.
+NOTE: Raphidim.
+17:2 Vnd sie zanckten mit Mose / vnd sprachen / Gebt vns wasser / das wir trincken. Mose sprach zu jnen / Was zancket jr mit mir? Warumb versucht jr den HERRN?
+NOTE: Jsrael murret das nicht wasser hat etc.
+17:3 Da aber das volck daselbs dürstet nach wasser / murreten sie wider Mose / vnd sprachen / Warumb hastu vns lassen aus Egypten ziehen / das du vns / vnser Kinder / vnd vieh / durst sterben liessest?
+XREF: Num. 20.
+17:4 MOse schrey zum HERRN / vnd sprach / Wie sol ich mit dem Volck thun? Es feilet nicht weit / sie werden mich noch steinigen.
+17:5 Der HERR sprach zu jm / Gehe vorhin fur dem volck / vnd nim etliche Eltesten von Jsrael mit dir / vnd nim deinen Stab in deine hand / da mit du das wasser schlugest / vnd gehe hin /
+17:6 Sihe / Jch wil daselbs stehen fur dir auff einem Fels in Horeb / da soltu den Fels schlahen / so wird wasser er aus lauffen / das das Volck trincke. Mose thet also fur den Eltesten von Jsrael /
+17:7 Da hies man den ort / Massa vnd Meriba/ vmb des Zancks willen der kinder Jsrael / Vnd das sie den HERRN versucht vnd gesagt hatten / Jst der HERR vnter vns oder nicht.
+NOTE: Heisst versuchung.
+NOTE: Heisst zanck.
+XREF: Num. 20.; Psal. 78.; Psal. 95.; 1. Cor. 10.
+17:8 Da kam amalek / vnd streit wider jsrael in Raphidim.
+NOTE: AMALEK streit wider Jsrael / vnd wird geschlagen etc.
+17:9 Vnd Mose sprach zu Josua / Erwele vns Menner / zeuch aus vnd streit wider Amalek / Morgen wil ich auff des hügels spitzen stehen / vnd den stab Gottes in meiner hand haben.
+17:10 Vnd Josua thet wie Mose jm saget / das er wider Amalek stritte. Mose aber vnd Aaron vnd Hur giengen auff die spitzen des Hügels /
+17:11 Vnd die weil Mose seine hende empor hielt / siegte Jsrael / Wenn er aber seine hende nider lies / siegte Amalek.
+17:12 Aber die hende Mose waren schweer / darumb namen sie einen Stein / vnd legten jn vnter jn / das er sich drauff satzt. Aaron aber vnd Hur vnterhielten jm seine hende / auff jglicher seiten einer / Also blieben seine hende steiff / bis die Sonne vntergieng.
+NOTE: Mose Hende schweer.
+17:13 Vnd Josua dempffet den Amalek vnd sein volck / durch des schwerts scherpffe.
+17:14 VND der HERR sprach zu Mose / Schreibe das zum gedechtnis in ein Buch / vnd befilhs in die ohren Josua / Denn ich wil den Amalek vnter den Himel austilgen / das man sein nicht mehr gedencke.
+17:15 Vnd Mose bawet einen Altar / vnd hies jn / der HERR / Nissi/
+NOTE: Das heisst / mein Panir.
+17:16 Denn er sprach / Es ist ein Malzeichen bey dem Stuel des HERRN / das der HERR streiten wird wider Amalek von Kind zu Kindeskind.
+XREF: Num. 24.; 3. Reg. 15.

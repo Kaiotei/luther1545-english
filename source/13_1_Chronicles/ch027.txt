@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 27
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 DJE kinder Jsrael aber nach jrer zal waren Heubter der Veter / vnd vber tausent vnd vber hundert / vnd Amptleute die auff den König warten / nach jrer Ordenung / ab vnd zu zu ziehen / Ein jglichen monden einer / in allen monden des jars / Ein jgliche Ordnung aber hatte vier vnd zwenzig tausent.
+27:2 VBer die erste Ordnung des ersten monden / war Jasabeam der son Sabdiel / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:3 Aus den kindern aber Perez war der Oberste vber alle Heubtleute der Heere im ersten monden.
+27:4 Vber die Ordenung des andern monden / war Dodai der Ahohiter / vnd Mikloth war Fürst vber seine ordenung / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:5 Der dritte Feldheubtman des dritten monden / der Oberst war Benaja der son Joiada des Priesters / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:6 Das ist der Benaja der Helt vnter dreissigen vnd vber dreissige / Vnd seine Ordenung war vnter seinem son AmmiSabad.
+27:7 DER vierde im vierden monden war Asahel Joabs bruder / Vnd nach jm Sabadja sein Son / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:8 Der fünfft im fünfften monden / war Samehuth der Jesrahiter / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:9 Der sechst im sechsten monden / war Jra der son Jkes der Thekoiter / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:10 DER siebend im siebenden monden / war Helez der Peloniter aus den kindern Ephraim / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:11 Der acht im achten monden / war Sibechai / der Husathiter aus den Sarehitern / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:12 Der neunde im neunden monden / war Abieser der Anthothiter aus den kindern Jemini / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:13 DER zehend im zehenden monden war Maherai der Netophatiter aus den Serahitern / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:14 Der eilfft im eilfften monden / war Benaia der Pirgathoniter / aus den kindern Ephraim / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:15 Der zwelfft im zwelfften monden / war Heldai der Netophathiter aus Athniel / vnd vnter seiner Ordenung waren vier vnd zwenzig tausent.
+27:16 VBer die stemme Jsrael aber waren diese / Vnter den Rubenitern war fürst Elieser der son Sichri. Vnter den Simeonitern / war Sephatja der son Maecha.
+NOTE: Fürsten der stemme Jsrael etc.
+27:17 Vnter den Leuiten war Hasabja der son Kemuel. Vnter den Aaronitern war Zadok.
+27:18 Vnter Juda war / Elihu aus den brüdern Dauid. Vnter Jsaschar war / Amri der son Michael.
+27:19 Vnter Sebulon war / Jesmaia der son Obadja. Vnter Naphthali war Jeremoth der son Asriel.
+27:20 Vnter den kindern Ephraim war / Hosea der son Asasja. Vnter dem halben stam Manasse war / Joel der son Pedaia.
+27:21 Vnter dem halben stam Manasse in Gilead war / Jeddo der son Sacharja. Vnter BenJamin war Jaesiel der son Abner.
+27:22 Vnter Dan war / Asareel der son Jeroham. Das sind die Fürsten der stemme Jsrael.
+27:23 ABer Dauid nam die zal nicht dere / die von zwenzig jaren vnd drunter waren / Denn der HERR hatte geredt Jsrael zu mehren / wie die Stern am Himel.
+27:24 Joab aber der son Zeruja / der hatte angefangen zu zelen / vnd volendet es nicht / Denn es kam darumb ein zorn vber Jsrael / Darumb kam die zal nicht in die Chronica des königs Dauid.
+27:25 VBer den schatz des Königs war Asmaueth der son Adiel. Vnd vber die schetz auffm Lande in stedten / dörffern vnd schlössern / war Jonathan der son Vsia.
+NOTE: Obersten vber die Güter Dauids.
+27:26 Vber die Ackerleute das Land zu bawen / war Esri der son Chelub.
+27:27 Vber die Weinberge war / Simei der Ramathiter. Vber die Weinkeller vnd Schetze des weins war Sabdi der Siphimiter.
+27:28 Vber die Olegarten vnd Maulbeerbewm in den awen / war BaalHanan der Gaderiter. Vber den Oleschatz / war Joas.
+27:29 Vber die Weidrinder zu Saron / war Sitari der Saroniter. Aber vber die rinder in gründen / war Saphat der son Adlai.
+27:30 Vber die kamel war Obil der Jsmaeliter. Vber die esel war Jehedja der Meronothiter.
+27:31 Vber die schafe / war Jasis der Hagariter. Diese waren alle Obersten vber die güter des königs Dauid.
+27:32 JOnathan aber Dauids vetter / war der Rat vnd Hofemeister vnd Cantzler. Vnd Jehiel der son Hachmoni / war bey den kindern des Königs.
+27:33 Ahitophel war auch Rat des Königs. Husai der Arachiter war des Königs freund.
+27:34 Nach Ahitophel war Joiada der son Benaia vnd AbJathar. Joab aber war Feldheubtman des Königs.

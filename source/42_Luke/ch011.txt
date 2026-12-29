@@ -1,0 +1,70 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 11
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VND es begab sich / das er war an einem ort / vnd betet. Vnd da er auffgehöret hatte / sprach seiner Jünger einer zu jm / HErr / Lere vns beten / wie auch Johannes seine Jünger lerete.
+11:2 Er aber sprach zu jnen / Wenn jr betet / so sprecht / Vnser Vater im Himel. Dein Name werde geheiliget. Dein Reich kome. Dein wille geschehe / auff Erden wie im Himel.
+11:3 Gib vns vnser teglich Brot jmerdar.
+11:4 Vnd vergib vns vnser Sünde / Denn auch wir vergeben allen die vns schüldig sind. Vnd füre vns nicht in Versuchung. Sondern erlöse vns von dem Vbel.
+11:5 VND er sprach zu jnen / Welcher ist vnter euch / der einen Freund hat / vnd gieng zu jm zu mitternacht / vnd spreche zu jm / Lieber Freund / leihe mir drey brot /
+11:6 Denn es ist mein Freund zu mir komen von der strassen / vnd ich habe nicht das ich jm furlege /
+11:7 Vnd er drinnen würde antworten / vnd sprechen / Mach mir keine vnruge / die Thür ist schon zugeschlossen / vnd meine Kindlin sind bey mir in der Kamer / ich kan nicht auffstehen / vnd dir geben.
+11:8 Jch sage euch / vnd ob er nicht auffstehet / vnd gibt jm / darumb / das er sein Freund ist / So wird er doch vmb seines vnuerschampten geilens willen auffstehen / vnd jm geben wie viel er bedarff.
+11:9 VNd Jch sage euch auch / Bittet so wird euch gegeben / Suchet / so werdet jr finden / Klopffet an / so wird euch auffgethan.
+11:10 Denn wer da bittet / der nimpt / vnd wer da suchet / der findet / vnd wer da anklopffet / dem wird auffgethan.
+11:11 Wo bittet vnter euch ein Son den Vater vmbs brot / Der jm einen Stein dafür biete? Vnd so er vmb einen Fisch bittet / Der jm eine Schlangen fur den fisch biete?
+11:12 Oder so er vmb ein Ey bittet / Der jm einen Scorpion da fur biete?
+11:13 So denn jr die jr arg seid / könnet ewern Kindern gute gaben geben / Viel mehr wird der Vater im Himel den heiligen Geist geben / denen / die jn bitten.
+XREF: Matt. 7; Joh. 16.
+11:14 Vnd er treib einen teufel aus / der war stum / Vnd es geschach / da der Teufel ausfur / da redete der Stumme / Vnd das Volck verwunderte sich.
+11:15 Etliche aber vnter jnen sprachen / Er treibt die Teufel aus / durch Beelzebub den obersten der Teufel.
+11:16 Die andern aber versuchten jn / vnd begerten ein Zeichen von jm / vom Himel.
+11:17 Er aber vernam jre gedancken / vnd sprach zu jnen / Ein jglich reich / so es mit jm selbs vneins wird / das wird wüste / Vnd ein Haus fellet vber das ander.
+11:18 Jst denn der Satanas auch mit jm selbs vneins / Wie wil sein Reich bestehen? Die weil jr saget / Jch treibe die Teufel aus durch Beelzebub.
+11:19 So aber ich die Teufel durch Beelzebub austreibe / durch wen treiben sie ewre Kinder aus? Darumb werden sie ewre Richter sein.
+11:20 So ich aber durch Gottes finger die Teufel austreibe / So kompt je das reich Gottes zu euch.
+XREF: Matt. 12; Mar. 3.
+11:21 WEnn ein Starcker gewapneter sein Pallast bewaret / so bleibt das seine mit frieden.
+11:22 Wenn aber ein Stercker vber jn kompt / vnd vberwindet jn / So nimpt er jm seinen Harnisch / darauff er sich verlies / vnd teilet den Raub aus.
+11:23 Wer nicht mit mir ist / Der ist wider mich / Vnd wer nicht mit mir samlet / der zurstrewet.
+11:24 WEnn der vnsauber Geist von dem Menschen ausferet / So durchwandelt er dürre stete / sucht ruge / vnd findet jr nicht. So spricht er / Jch wil wider vmbkeren in mein Haus / daraus ich gegangen bin.
+11:25 Vnd wenn er kompt / So findet ers mit besemen gekeret vnd geschmücket.
+11:26 Denn gehet er hin / vnd nimpt sieben Geister zu sich / die erger sind / denn er selbs / Vnd wenn sie hin ein komen / wonen sie da / Vnd wird hernach mit dem selbigen Menschen erger / denn vorhin.
+11:27 VND es begab sich / da er solchs redet / Erhob ein Weib im volck die stimme / vnd sprach zu jm / Selig ist der Leib / der dich getragen hat / vnd die Brüste die du gesogen hast.
+11:28 Er aber sprach / Ja selig sind / die das wort Gottes hören / vnd bewaren.
+11:29 DAs Volck aber drang hin zu / Da fieng er an / vnd saget / Dis ist ein arge Art / Sie begeret ein Zeichen / vnd es wird jr kein zeichen gegeben / denn nur das zeichen des Propheten Jonas.
+11:30 Denn wie Jonas ein Zeichen war den Niniuiten / Also wird des menschen Son sein diesem Geschlecht.
+11:31 Die Königin von Mittag wird aufftretten fur dem Gerichte / mit den Leuten dieses Geschlechts / Vnd wird sie verdamnen / Denn sie kam von der Welt ende / zu hören die weisheit Salomonis / Vnd sihe / hie ist mehr denn Salomon.
+11:32 Die Leute von Niniue werden aufftretten fur dem Gerichte / mit diesem Geschlecht / Vnd werdens verdamnen / Denn sie thetten busse nach der predigt Jonas / Vnd sihe / hie ist mehr denn Jonas.
+XREF: Jon. 1; Jon. 2; 3. Reg. 10; Jon. 3.
+11:33 NJemand zündet ein Liecht an / vnd setzt es an einen heimlichen Ort / auch nicht vnter einen Scheffel / sondern auff den Leuchter / auff das / wer hin eingehet das liecht sehe.
+11:34 Das auge ist des leibs liecht / Wenn nu dein Auge einfeltig sein wird / so ist dein gantzer Leib liechte. So aber dein Auge ein schalck sein wird / so ist auch dein leib finster.
+11:35 So schawe drauff / das nicht das liecht in dir finsternis sey.
+11:36 Wenn nu dein Leib gantz liechte ist / das er kein stück vom finsternis hat / so wird er gantz liecht sein / vnd wird dich erleuchten / wie ein heller Blitz.
+XREF: Mat. 5; Mar. 4; Mat. 6.
+11:37 DA er aber in der Rede war / bat jn ein Phariseer / das er mit jm das Mittagsmalh esse. Vnd er gieng hin ein / vnd satzte sich zu tische.
+11:38 Da das der Phariseer sahe / verwunderte er sich / das er sich nicht vor dem essen gewasschen hette.
+11:39 Der HErr aber sprach zu jm / Jr Phariseer haltet die Becher vnd Schüssel auswendig reinlich / Aber ewer inwendiges ist vol raubs vnd bosheit?
+11:40 Jr Narren / meinet jr / das inwendig rein sey / wens auswendig rein ist?
+11:41 Doch gebt Almosen von dem das da ist / sihe / so ists euch alles rein.
+11:42 ABer weh euch Phariseer / das jr verzehendet die Mintze vnd Rauten / vnd allerley Kol / Vnd gehet fur dem Gericht vber / vnd fur der liebe Gottes. Dis solt man thun / Vnd jenes nicht lassen.
+XREF: Matt. 23.
+11:43 WEh euch Phariseer / das jr gerne oben ansitzet in den Schulen / Vnd wolt gegrüsset sein auff dem Marckte.
+11:44 WEH euch Schrifftgelerten vnd Phariseer / jr Heuchler / Das jr seid wie verdeckte Todtengreber / darüber die Leute lauffen / vnd kennen sie nicht.
+11:45 DA antwortet einer von den Schrifftgelerten / vnd sprach zu jm / Meister / mit den worten schmehestu vns auch.
+11:46 Er aber sprach / Vnd weh auch euch Schrifftgelerten / Denn jr beladet die Menschen mit vntreglichen Lasten / vnd jr rüret sie nicht mit einem finger an.
+11:47 WEh euch / Denn jr bawet der Propheten greber / Ewer veter aber haben sie getödtet /
+11:48 So bezeuget jr zwar / vnd bewilliget in ewer Veter werck / Denn sie tödten sie / so bawet jr jre Greber.
+XREF: Mat. 23.
+11:49 DARumb spricht die Weisheit Gottes / Jch wil Propheten vnd Apostel zu jnen senden / Vnd der selbigen werden sie etliche tödten vnd verfolgen /
+11:50 Auff das gefoddert werde von diesem Geschlecht aller Propheten blut / das vergossen ist / sind der Welt grund gelegt ist /
+11:51 von Abels blut an / bis auff das blut Zacharie / der vmbkam zwischen dem Altar vnd Tempel. Ja ich sage euch / Es wird gefoddert werden von diesem Geschlechte.
+XREF: 2. Par. 24.
+11:52 WEH euch Schrifftgelerten / Denn jr den Schlüssel des erkentnis habt / Jr kompt nicht hin ein / vnd weret denen / die hin ein wöllen.
+XREF: Mat. 23.
+11:53 DA er aber solches zu jnen saget / Fiengen an die Schrifftgelerten vnd Phariseer hart auff jn zu dringen / vnd jm mit mancherley Fragen den mund zu stopffen /
+11:54 Vnd laureten auff jn / vnd suchten / ob sie etwas erjagen kündten aus seinem munde / Das sie eine sache zu jm hetten.

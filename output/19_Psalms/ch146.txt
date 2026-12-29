@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 146
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+146:1 Halelu ia. Praise the LORD, my soul.
+146:2 I will praise the LORD as long as I live, and sing praise to my God while I am here.
+146:3 Do not rely on princes; they are humans, who indeed cannot help.
+146:4 For man's spirit must go away, and he must become earth again; then all his schemes are lost.
+NOTE: Whoever hopes in humans, his schemes fail him, and it is for nothing.
+146:5 Well for him whose help is the God of Jacob, whose hope stands on the LORD his God,
+146:6 who made heaven, earth, sea, and all that is in them, who keeps faith forever,
+146:7 who gets justice for those who suffer violence, who feeds the hungry.
+146:8 The LORD sets the captives loose; the LORD makes the blind see; the LORD raises up those who are struck down; the LORD loves the righteous.
+146:9 The LORD guards strangers and orphans, and upholds the widows, and turns back the way of the godless.
+NOTE: He plays the reverse game with them.
+146:10 The LORD is King forever, your God, Zion, on and on. Halelu ia.

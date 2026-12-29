@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 10
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 Vnd in diesem allen machen wir einen Bund / vnd schreiben / vnd lassens vnsere Fürsten / Leuiten vnd Priester versiegeln.
+10:2 DJE Versiegeler aber waren / Nehemja / Hathirsatha / der son Hachalja / vnd Zidekia /
+10:3 Seraia / Asarja / Jeremja /
+10:4 Pashur / Amaria / Malchia /
+10:5 Hattus / Sebanja / Malluch /
+10:6 Harim / Meremoth / Obadja /
+10:7 Daniel / Ginthun / Baruch /
+10:8 Mesullam / Abia / Meiamin /
+10:9 Maasga / Bilgai vnd Semaia / Das waren die Priester.
+10:10 DJe Leuiten aber waren / Jesua der son Asanja / Binui vnter den kindern Henadad / Kadmiel.
+10:11 Vnd jre brüder / Sechanja / Hodia / Klita / Plaja / Hanan /
+10:12 Micha / Rehob / Hasabja /
+10:13 Sachur / Serebja / Sebanja /
+10:14 Hodia / Bani vnd Beninu.
+10:15 DJE Heubter im volck waren / Pareos / PahathMoab / Elam / Sathu / Bani /
+10:16 Buni / Asgad / Bebai /
+10:17 Adonia / Biguai / Adin /
+10:18 Ater / Hiskia / Asur /
+10:19 Hodia / Hasum / Bezai /
+10:20 Hariph / Anathoth / Neubai /
+10:21 Magpias / Mesullam / Hesir /
+10:22 Mesesabeel / Zadok / Jaddua /
+10:23 Platja / Hanan / Anaja /
+10:24 Hosea / Hananja / Hasub /
+10:25 Halohes / Pilha / Sobek /
+10:26 Rehum / Hasabna / Maeseja /
+10:27 Ahia / Hanan / Anan /
+10:28 Malluch / Harim / vnd Baena.
+10:29 Vnd das ander volck / Priester / Leuiten / Thorhüter / Senger / Nethinim / vnd alle die sich von den Völckern in Landen gesondert hatten / zum gesetz Gottes / sampt jren Weibern / Sönen vnd Töchtern / alle die es verstehen kundten /
+10:30 vnd jre Mechtigen namens an fur jre Brüder. Vnd sie kamen das sie schwuren / vnd sich mit Eide verpflichten zu wandeln im gesetz Gottes / das durch Mose den knecht Gottes gegeben ist / Das sie hielten vnd thun wolten nach allen Geboten / Rechten vnd Sitten des HERRN vnsers Herrschers.
+10:31 Vnd das wir den Völckern im Lande vnsere Töchter nicht geben / noch jre töchter vnsern Sönen nemen wolten.
+10:32 Auch wenn die völcker im Lande am Sabbahtage bringen Wahr / vnd allerley Fütterung zu verkeuffen / das wirs nicht von jnen nemen wolten auff den Sabbath vnd heiligen Tagen. Vnd das wir das siebende Jar aller hand beschwerung frey lassen wolten /
+10:33 Vnd legen ein Gebot auff vns / das wir jerlich einen dritten teil eins Sekels geben zum dienst im Hause vnsers Gottes /
+10:34 nemlich / zu Schawbrot / zu teglichem Speisopffer / zu teglichem Brandopffer des Sabbaths / der Newmonden vnd Festagen / vnd zu den Geheiligeten / vnd zu Sündopffer / damit Jsrael versünet werde / vnd zu allem geschefft im Hause vnsers Gottes.
+10:35 VND wir worffen das Los vnter den Priestern / Leuiten vnd dem Volck vmb das Opffer des holtzs / das man zum Hause vnsers Gottes bringen solt jerlich / nach den heusern vnser Veter auff bestimpte zeit / zu brennen auff dem Altar des HERRN vnsers Gottes / wie es im Gesetz geschrieben stehet.
+10:36 Vnd jerlich zu bringen die Erstlinge vnsers Lands / vnd die erstlinge aller Früchte auff allen bewmen / zum Hause des HERRN.
+10:37 Vnd die erstlinge vnser Söne vnd vnsers Viehs / wie es im Gesetz geschrieben stehet / Vnd die Erstlinge vnser Rinder vnd vnser Schaf / das wir das alles zum Hause vnsers Gottes bringen sollen den Priestern / die im Hause vnsers Gottes dienen.
+10:38 Auch sollen wir bringen die erstlinge vnsers Teiges vnd vnser Hebe / vnd die Früchte allerley bewme most vnd öle / den Priestern / in die Kasten am Hause vnsers Gottes. Vnd den Zehenden vnsers landes den Leuiten / das die Leuiten den Zehenden haben in allen Stedten vnsers Ackerwercks.
+10:39 VNd der Priester der son Aaron / sol mit den Leuiten auch an den zehenden der Leuiten haben / Das die Leuiten den zehenden jrer zehenden er auff bringen zum Hause vnsers Gottes / in die Kasten im Schatzhause.
+10:40 Denn die kinder Jsrael vnd die kinder Leui / sollen die Hebe des getreides / mosts vnd öles erauff in die Kasten bringen / Daselbs sind die gefesse des Heiligthums / vnd die Priester die da dienen / vnd die Thorhüter vnd Senger / das wir das Haus vnsers Gottes nicht verlassen.

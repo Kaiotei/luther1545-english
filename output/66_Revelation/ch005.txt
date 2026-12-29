@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Revelation (Offenbarung) 5
+# German short name: Offb
+# Folder: 66_Revelation
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 And I saw in the right hand of him who sat on the throne a book written within and without, sealed with seven seals.
+NOTE: This book has in it the coming history, which is revealed through Christum.
+5:2 And I saw a strong angel preaching with a great voice, Who is worthy to open the book and to break its seals?
+5:3 And no one in heaven nor on earth nor under the earth could open the book and look into it.
+5:4 And I wept greatly that no one was found worthy to open the book and to read, nor to look into it.
+5:5 And one of the elders says to me, Do not weep. See, the lion who is of the tribe of Juda, the root of Dauid, has overcome, to open the book and to break its seven seals.
+5:6 And I saw, and see, in the midst of the throne and of the four animals, and in the midst among the elders, stood a lamb as if it were slain, and had seven horns and seven eyes, which are the seven spirits of God sent into all lands.
+5:7 And it came and took the book out of the right hand of him who sat on the throne.
+5:8 And when it took the book, the four animals and the twenty-four elders fell down before the lamb, and each one had harps and golden bowls full of incense, which are the prayers of the saints,
+5:9 and they sang a new song and said, You are worthy to take the book and to open its seals, for you are slain, and have bought us with your blood out of every kind of tribe and tongue and people and Gentiles,
+5:10 and have made us kings and priests to our God, and we will be kings on earth.
+XREF: Sup. 1.
+5:11 And I saw, and heard a voice of many angels around the throne and around the animals and around the elders, and their number was many thousand times thousand,
+5:12 and they said with a great voice, The lamb that is slain is worthy to take power and riches and wisdom and strength and honor and praise and laud.
+5:13 And every creature that is in heaven and on earth and under the earth and in the sea, and all that is in them, I heard say to him who sat on the throne and to the lamb, Laud and honor and praise, power from eternity to eternity.
+5:14 And the four animals said, Amen. And the twenty-four elders fell down and worshiped him who lives from eternity to eternity.

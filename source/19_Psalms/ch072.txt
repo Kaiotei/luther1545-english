@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 72
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+72:1 Des Salomo. Gott gib dein Gericht dem Könige / Vnd deine Gerechtigkeit des Königes Sone.
+72:2 Das er dein Volck bringe zur Gerechtigkeit / Vnd deine Elenden rette.
+72:3 Las die Berge den Frieden bringen vnter das Volck / Vnd die Hügel die Gerechtigkeit.
+72:4 ER wird das elende Volck bey Recht erhalten / vnd den Armen helffen / Vnd die Lesterer zeschmeissen.
+72:5 Man wird dich fürchten / so lange die Sonne vnd der Mond weret / Von Kind zu kindes kinden.
+72:6 ER wird herab faren wie der Regen auff das fell / Wie die tropffen / die das Land feuchten.
+NOTE: Wie Gideon geschach.
+XREF: Jud. 6.
+72:7 Zu seinen zeiten wird blühen der Gerechte / vnd grosser Friede / Bis das der Mond nimer sey.
+72:8 ER wird herrschen von eim Meer bis ans ander / Vnd von dem Wasser an bis zur Welt ende.
+NOTE: Das ist vom Jordan.
+72:9 Fur jm werden sich neigen die in der Wüsten / Vnd seine Feinde werden staub lecken.
+72:10 Die Könige am Meer vnd in den Jnsulen werden Geschencke bringen / Die Könige aus Reicharabien vnd Seba werden Gaben zufüren.
+72:11 Alle Könige werden jn anbeten / Alle Heiden werden jm dienen.
+72:12 DEnn er wird den Armen erretten der da schreiet / Vnd den Elenden der keinen Helffer hat.
+NOTE: Ein König der Armen schreienden.
+72:13 ER wird gnedig sein den geringen vnd armen / Vnd den Seelen der armen wird er helffen.
+72:14 Er wird jre Seele aus dem Trug vnd Freuel erlösen / Vnd jr Blut wird thewr geacht werden fur jm.
+72:15 Er wird leben / vnd man wird jm vom Gold aus Reicharabien geben / Vnd man wird jmerdar fur jm beten / Teglich wird man jn loben.
+72:16 AVff Erden oben auff den Bergen wird das Getreide dick stehen / Seine frucht wird beben wie Libanon / Vnd wird grünen in den Stedten / wie gras auff Erden.
+NOTE: Das ist / Der berg Libanon stehet dick von bewmen vnd bebet wenn der wind webd. So dick wird auch das Euangelium stehen vnd beben in den Stedten / Das ist / Es wird das Euangelium vnd die Christen reichlich wachsen vnd zunemen.
+72:17 Sein Name wird ewiglich bleiben / so lange die Sonne weret wird sein Name auff die Nachkomen reichen / Vnd werden durch denselben gesegenet sein / Alle Heiden werden jn preisen.
+NOTE: Das ist / Man wird seinen Namen jmer predigen fur vnd fur / ob gleich die Alten sterben / so thuns die Nachkomen.
+72:18 GElobet sey Gott der HERR der Gott Jsrael / Der alleine Wunder thut.
+72:19 Vnd gelobet sey sein herrlicher Name ewiglich / Vnd alle Land müssen seiner Ehre vol werden / Amen / Amen.
+72:20 Ein ende haben die Gebet Dauids / des sons Jsai.

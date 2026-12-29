@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 14
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 Ein Psalm Dauids / vor zu singen. DJe Thoren sprechen in jrem hertzen / Es ist kein Gott / Sie tügen nichts vnd sind ein Grewel mit jrem wesen / Da ist keiner der guts thue.
+NOTE: Das ist / rohe lose Leute / die nach Gott nicht fragen.
+XREF: Jnfr. 53.
+14:2 DEr HERR schawet vom Himel auff der Menschen kinder / Das er sehe / Ob jemand klug sey / vnd nach Gott frage.
+14:3 Aber sie sind alle abgewichen / vnd alle sampt vntüchtig / Da ist keiner der Gutes thue / auch nicht einer.
+14:4 Wil denn der Vbeltheter keiner das mercken? Die mein Volck fressen / das sie sich neeren / Aber den HERRN ruffen sie nicht an.
+14:5 Daselbs fürchten sie sich / Aber Gott ist bey dem Geschlecht der Gerechten.
+NOTE: Gott fürchten sie nicht / Sonst fürchten sie allerley / Als bauch / brot / gut / ehre / fahr / tod.
+14:6 JR schendet des Armen rat / Aber Gott ist seine zuuersicht.
+14:7 AH / das die hülffe aus Zion vber Jsrael keme / vnd der HERR sein gefangen Volck erlösete / So würde Jacob frölich sein / vnd Jsrael sich frewen.

@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Zechariah (Sacharja) 13
+# German short name: Sach
+# Folder: 38_Zechariah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 At that time the house of Dauid and the citizens at Jerusalem will have a freely open spring against sin and uncleanness.
+13:2 At that time, says the LORD Zebaoth, I will root out the names of the idols from the land, so that one shall remember them no more. Also I will drive the prophets and the unclean spirits out of the land,
+13:3 so that it shall go thus: if anyone prophesies further, his father and mother, who have begotten him, shall say to him, You shall not live, for you speak falsely in the name of the LORD. And so father and mother, who have begotten him, will pierce him when he prophesies.
+13:4 For it shall happen at that time that the prophets stand with shame, with their visions, when they prophesy of them, and shall no more put on a hairy cloak, with which to deceive.
+13:5 But he will have to say, I am no prophet, but a farmer; for I have served humans from my youth up.
+NOTE: In Hebr. I am a bondman from my youth up, of a human.
+13:6 But if one will say to him, What are those wounds in your hands? he will say, So I am struck in the house of those who love me.
+XREF: 3. Reg. 18.
+13:7 Sword, get up over my shepherd, and over the man who is the nearest to me, says the LORD Zebaoth. Strike the shepherd, so the flock will scatter. Then I will turn my hand to the little ones.
+13:8 And it shall happen, in whatever land, says the LORD, there are two parts, they shall be rooted out and go under, and the third part shall remain over in it.
+13:9 And I will lead that same third part through the fire, and refine it as one refines silver, and purge it as one purges gold. They will then call on my name, and I will hear them. I will say, It is my people. And they will say, LORD my God.
+XREF: Mat. 26; Mar. 14.

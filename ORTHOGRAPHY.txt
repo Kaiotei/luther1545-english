@@ -1,0 +1,104 @@
+ORTHOGRAPHY CHEAT SHEET
+Early New High German in Luther's 1545 spelling
+
+This is a helper for you, not part of the default API prompt. The master
+instruction already carries a shorter version of these notes. Skim this
+when a form looks impossible, or when you are translating by hand.
+
+
+LETTERS THAT STAND FOR OTHER LETTERS
+------------------------------------
+v  often = u     vnd (und), vns (uns), vnter (unter), vber (über),
+                 auff (auf), vmb (um), vnterthan (untertan),
+                 vrsache (Ursache), vrtel (Urteil)
+u  may = v       especially at the beginning of a word in some prints
+j  often = i     jm (ihm), jn (ihn), jre (ihre), jrer (ihrer),
+                 jnn / inn (in), jglicher (jeglicher), jnwendig (inwendig)
+J  often = I     Jst (Ist), JM (Im), Jch (Ich),
+                 Jhesus / Jhesu / Jhesu Christo (Jesus / Jesus Christ)
+y  often = i     seyn (sein), zwey (zwei), bey (bei), seynem (seinem)
+w  is usually the same as modern German w (like English v)
+s / ss           A sharp ß is rare in this electronic text; "ss" is common
+
+PUNCTUATION
+-----------
+The virgule  /  is the usual pause mark. Treat it as a comma, or sometimes
+as a semicolon or a short breath, not as "and/or."
+
+A period ends a sentence much as it does now. Question marks appear.
+Capital letters mid-sentence often just mark a noun, or a word Luther
+wanted to stress.
+
+COMMON OLDER FORMS
+------------------
+on           ohne        without
+nu           nun         now
+fur          für         for / before  (fur Gott = before God)
+darumb       darum       therefore
+warheit      Wahrheit    truth
+Liecht       Licht       light
+schuff       schuf       created
+Himel        Himmel      heaven
+Tieffe       Tiefe       deep
+geschach     geschah     happened / it was so
+Vnterscheid  Unterschied distinction / difference
+Jare         Jahre       years
+vierde       vierte      fourth
+ander        zweiter / anderer   the second (in "the second day") or "other"
+Frewlin      Fräulein    female / woman (Genesis 1:27, a female human)
+Menlin       Männlein    male
+gleuben      glauben     to believe
+Euangelium   Evangelium  Gospel
+Tauffe       Taufe       baptism
+Creutz       Kreuz       cross
+auff         auf         on / upon
+aus          aus         out / from
+eygen        eigen       own
+selbs        selbst      himself / itself
+jglicher     jeglicher   each / every
+werd / ward  wird / wurde    is / became
+sey          sei         be (subjunctive)
+kundte       konnte      could
+muste        musste      had to
+theyl / teil Teil        part
+heubt        Haupt       head
+Hirn / hertz Herz        heart (hertz is the usual form)
+sihe / siehe siehe       behold / see
+yenner       jener       that (one)
+dis / dises  dies / dieses    this
+solch / solcher  such
+wil          will / will
+sol          soll
+mag          mag / can / may
+thun         tun         to do
+thon / gethan getan      done
+kommen / komen  kommen
+gepredigt    gepredigt
+furwar       fürwahr     truly
+allzumal     all together / one and all
+zubrachen    zerbrachen  broke
+zu strewen   zerstreuen  to scatter
+
+"das" may be:
+  - the article "das" (the)
+  - the relative / conjunction "daß" (that)
+Judge by the sentence, not by the spelling, which often does not mark the
+difference.
+
+"den" / "denn" / "den" can be "the" (accusative), "than," or "for."
+"denn" as "for" or "because" is very common at the start of a clause.
+
+PRONUNCIATION (ROUGH)
+---------------------
+You do not need this to translate, but it helps the forms stick:
+  ei = English "eye"     ie = English "ee"
+  eu / ew = "oy"         au = "ow" as in "house"
+  v (as a consonant) is usually like English f when it is really a v-letter
+  standing for a v-sound; but many written v's are just u
+  w is like English v    j is like English y when it is really a j-sound;
+  but many written j's are just i
+
+If a word still will not yield, read it aloud with v as u and j as i, then
+look at the glossary. Do not open another Bible, in English or in a later
+German revision, to decide the English. USER_LAW.txt forbids that check.
+The printed 1545 line is the text.

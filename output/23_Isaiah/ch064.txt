@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 64
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+64:1 Ah, that you would tear the heaven open and come down, so that the mountains melted before you,
+64:2 as hot water boils away from a fierce fire, so that your name would become known among your enemies, and the heathen would have to tremble before you,
+64:3 through the wonders that you do, which one does not expect, when you came down and the mountains melted before you.
+64:4 As indeed from the beginning of the world it has not been heard, nor heard with ears, nor has any eye seen, besides you, God, what happens to those who wait for him.
+XREF: 1. Cor. 2.
+64:5 You met the joyful, and those who practiced righteousness and remembered you in your ways. Behold, you were indeed angry when we sinned and remained in it long; but we were nevertheless helped.
+64:6 But now we are all together like the unclean, and all our righteousness is like a filthy garment. We have all withered like the leaves, and our sins carry us away like a wind.
+64:7 No one calls upon your name, or rises up to hold on to you; for you hide your face from us and let us languish in our sins.
+64:8 But now, LORD, you are our Father; we are clay, you are our potter, and we are all the work of your hands.
+XREF: Rom. 9.
+64:9 LORD, do not be too greatly angry, and do not remember sin forever; behold, look at this, that we are all your people.
+XREF: Psal. 79.
+64:10 The cities of your sanctuary have become a wilderness; Zion has become a wilderness; Jerusalem lies devastated.
+64:11 The house of our holiness and glory, in which our fathers praised you, is burned with fire, and all that we had of beauty is brought to shame.
+64:12 LORD, will you be so hard toward this, and keep silent, and strike us down so greatly?

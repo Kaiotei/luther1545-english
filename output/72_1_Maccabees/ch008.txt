@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 8
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 But Judas heard of the Romans, that they were very mighty, and gladly took foreign peoples into protection who sought help with them, and that they kept faithfulness and faith.
+8:2 For he heard what honorable deeds they had done against the Gauls, whom they had subdued and brought under them.
+8:3 Also what great wars they had made in Hispania, and conquered the mines, where one digs gold and silver, and that they had won many lands far from Rome with great understanding and earnestness, and upheld them.
+8:4 That they had also struck and driven away many mighty kings who had come into their land with might, and brought their kingdoms under them.
+8:5 And that they had lately overcome the king of Kithim, Philippus, and afterward his son Perses.
+8:6 Also of the great Antiochus, the king in Asia, who had gone against the Romans with a hundred and twenty elephants, with great horsemen's gear and wagons. But the Romans had struck his army,
+8:7 and compelled him, so that he had to ask for peace. And they have laid on him and his heirs after him a great tribute, which they had to give the Romans yearly. Besides he had to send the Romans hostages.
+8:8 They also took from him Ionia, Asia, and Lydia, the noblest lands, and gave them to king Eumenes.
+8:9 The Greeks also set themselves against them with great might,
+8:10 but they sent a captain against the Greeks, who struck them, and took in the land, and had the walls in the cities torn down, so that they had to keep peace, and be obedient.
+8:11 Such earnestness they showed toward all their enemies, so that they subdued all those who set themselves against them.
+XREF: Dan. 11.
+8:12 But with the friends and covenant-companions they kept good peace, and kept faith, and were mighty and feared in all lands.
+8:13 Whom they helped, he was protected, and upheld in his kingdom. But whom they would punish, he was driven away from land and people. And they became very mighty.
+8:14 And there was such virtue with them, that no one made himself king. There was also no king there,
+8:15 but the council, that was three hundred and twenty men, who ruled well.
+8:16 And yearly one chooses a captain, who had to command in all their lands. Him they all had to obey. And there was no haughtiness, envy, nor discord with them.
+8:17 And Judas chose Eupolemus the son of Johannis, the son of Jacob, and Jason the son of Eleasar, and sent them to Rome, to make friendship and a covenant with the Romans,
+8:18 so that they might help them, that the kingdom of Jsrael not be pressed down by the Greeks.
+8:19 These went to Rome a long way, and came before the council, and spoke thus:
+8:20 Judas Maccabeus, and his brothers, and the Jewish people, have sent us to you, to make a peace and covenant with you, so that you would take us into protection, as friends and covenant-companions.
+8:21 That pleased the Romans,
+8:22 and they had the covenant written on a brass tablet, which they sent to Jerusalem, for a memorial of the peace and covenant that was set up. And it reads thus:
+8:23 God give the Romans and the Jews good luck and peace on land and on water, and guard them from war and enemies forever.
+8:24 But if the Romans should have war at Rome, or in their lands and territories,
+8:25 the Jews shall faithfully do the Romans help, according as the need requires,
+8:26 and shall not send the enemies of the Romans food, weapons, money, ships, and other things. This the Romans require of the Jews. And the Jews shall keep such pieces faithfully, without any deceit and exception.
+8:27 Against that also, if the Jews should have war, the Romans shall help them faithfully, according as the need requires,
+8:28 and shall not send the enemies of the Jews food, weapons, money, ships, or other things. That the Romans promise, and will keep such a covenant faithfully and without deceit.
+8:29 So the covenant is set up between the Romans and the Jews.
+8:30 But if afterward this or that part should think to add more pieces to it, or to change something, and take something from it, each part shall have power to do that. And what they add to it, or take from it, shall all be held firm and fast.
+8:31 That also king Demetrius practises violence on the Jews, of that we have written to him thus: Why do you plague our friends and covenant-companions?
+8:32 If they complain further about you, we must protect them, and will attack you on land and water.

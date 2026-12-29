@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 2
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 I am a flower of Saron, and a rose in the valley.
+2:2 As a rose among the thorns, so is my friend among the daughters.
+2:3 As an apple tree among the wild trees, so is my friend among the sons. I sit under the shadow that I desire, and his fruit is sweet to my throat.
+2:4 He leads me into the wine cellar, and love is his banner over me.
+2:5 He refreshes me with flowers, and revives me with apples; for I am sick with love.
+2:6 His left hand lies under my head, and his right embraces me.
+2:7 I adjure you, you daughters of Jerusalem, by the roes or by the hinds of the field, that you do not awaken or stir my friend until it pleases her herself.
+2:8 There is the voice of my friend. See, he comes and leaps on the mountains and springs on the hills.
+2:9 My friend is like a roe or a young hart. See, he stands behind our wall, and looks through the window, and peeps through the lattice.
+2:10 My friend answers and says to me: Get up, my friend, my beautiful one, and come here.
+2:11 For see, the winter has passed; the rain is gone and away;
+2:12 the flowers have come forth in the land; the spring has come; and the turtledove lets herself be heard in our land.
+2:13 The fig tree has put forth knots, the vines have put forth eyes and give their scent. Get up, my friend, and come; my beautiful one, come here.
+2:14 My dove in the clefts of the rock, in the cracks of the stones, show me your form; let me hear your voice; for your voice is sweet and your form lovely.
+2:15 Catch us the foxes, the little foxes that ruin the vineyards; for our vineyards have put forth eyes.
+2:16 My friend is mine and I am his, who pastures among the roses,
+2:17 until the day becomes cool and the shadow departs. Turn around; be like a roe, my friend, or like a young hart on the mountains of separation.

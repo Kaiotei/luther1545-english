@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 21
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 DArnach offenbaret sich Jhesus abermal an dem meer bey Tyberias. Er offenbaret sich aber also.
+21:2 Es war bey einander Simon Petrus vnd Thomas / der da heisset Zwilling / vnd Nathanael von CanaGalilea / vnd die söne Zebedei / vnd andere zween seiner Jünger.
+21:3 Spricht Simon Petrus zu jnen / Jch wil hin fischen gehen. Sie sprachen zu jm / So wollen wir mit dir gehen. Sie giengen hin aus / vnd tratten in das Schiff also bald / Vnd in derselbigen nacht fiengen sie nichts.
+21:4 DA es aber itzt morgen war / stund Jhesus am vfer / Aber die Jünger wusten nicht / das es Jhesus war.
+21:5 Spricht Jhesus zu jnen / Kinder habt jr nichts zu essen? Sie antworteten jm / Nein.
+21:6 Er aber sprach zu jnen / Werffet das netze zur rechten des schiffs / so werdet jr finden. Da wurffen sie / vnd kundens nicht mehr ziehen / fur der menge der Fische.
+21:7 Da spricht der Jünger / welchen Jhesus lieb hatte / zu Petro / Es ist der HErr. Da Simon Petrus höret / das der HErr war / gürtet er das Hembd vmb sich / denn er war nacket / vnd warff sich ins meer.
+21:8 Die andern Jünger aber kamen auff dem schiffe / denn sie waren nicht ferne vom lande / sondern bey zwey hundert ellen / vnd zogen das Netze mit den Fischen.
+21:9 ALs sie nun austratten auff das land / sahen sie Kolen geleget / vnd Fisch drauff / vnd Brot.
+21:10 Spricht Jhesus zu jnen / Bringet her von den Fischen / die jr itzt gefangen habt.
+21:11 Simon Petrus steig hin ein / vnd zoch das Netze auff das land / vol grosser Fische / hundert vnd drey vnd funffzist. Vnd wiewol jr so viel waren / zureis doch das Netze nicht.
+21:12 Spricht Jhesus zu jnen / Kompt / vnd haltet das mal. Niemand aber vnter den Jüngern thurste jn fragen / Wer bistu? Denn sie wusten das der HErr war.
+21:13 Da kompt Jhesus vnd nimpt das Brot / vnd gibts jnen / Desselbigen gleichen auch Fisch.
+21:14 Das ist nu das dritte mal / das Jhesus offenbaret ist seinen Jüngern / nach dem er von den Todten aufferstanden ist.
+21:15 DA sie nu das Mal gehalten hatten / spricht Jhesus zu Simon Petro / Simon Johanna / hastu mich lieber / denn mich diese haben? Er spricht zu jm / ja HErr / du weissest / das ich dich lieb habe. Spricht er zu jm / Weide meine Lemmer.
+21:16 Spricht er aber zum andern mal zu jm / Simon Johanna / hastu mich lieb? Er spricht zu jm / Ja HErr / du weissest / das ich dich lieb habe. Spricht er zu jm / Weide meine schafe.
+21:17 Spricht er zum dritten mal zu jm / Simon Johanna / hastu mich lieb? Petrus ward trawrig / das er zum dritten mal zu jm saget / hastu mich lieb / vnd sprach zu jm / HErr / du weisst alle ding / Du weissest / das ich dich lieb habe. Spricht Jhesus zu jm / Weide meine Schafe.
+21:18 WARlich / warlich / Jch sage dir / Da du jünger warest / gürtestu dich selbs / vnd wandelst wo du hin woltest / Wenn du aber alt wirst / wirstu deine Hende ausstrecken / Vnd ein ander wird dich gürten / vnd füren / wo du nicht hin wilt.
+21:19 Das saget er aber zu deuten / mit welchem Tode er Gott preisen würde. DA er aber das gesaget / spricht er zu jm / Folge mir nach.
+21:20 Petrus aber wandte sich vmb / vnd sahe den Jünger folgen / welchen Jhesus lieb hatte / der auch an seiner Brust am Abendessen gelegen war / vnd gesaget hatte / HErr / wer ists / der dich verrhet?
+21:21 Da Petrus diesen sahe / spricht er zu Jhesu / HErr / was sol aber dieser?
+21:22 Jhesus spricht zu jm / So ich wil das er bleibe / bis ich kome / was gehet es dich an? Folge du mir nach.
+21:23 Da gieng eine rede aus vnter den Brüdern / Dieser Jünger stirbt nicht. Vnd Jhesus sprach nicht zu jm / Er stirbet nicht / Sondern / so ich wil / das er bleibe / bis ich kome / was gehet es dich an?
+21:24 Dis ist der Jünger / der von diesen dingen zeuget / vnd hat dis geschrieben / Vnd wir wissen / das sein Zeugnis warhafftig ist.
+21:25 ES sind auch viel ander ding / die Jhesus gethan hat / Welche / so sie solten eins nach dem andern geschrieben werden / achte ich / die Welt würde die Bücher nicht begreiffen / die zu beschreiben weren.

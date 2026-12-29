@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Wisdom (Weisheit) 2
+# German short name: Weish
+# Folder: 68_Wisdom
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 DEnn es sind rohe Leute / vnd sagen / Es ist ein kurtz vnd müheselig ding vmb vnser Leben / Vnd wenn ein Mensch dahin ist / so ists gar aus mit jm / So weis man keinen nicht / der aus der Helle widerkomen sey.
+2:2 On gefehr sind wir geboren / vnd faren wider dahin / als weren wir nie gewest. Denn das schnauben in vnser Nasen ist ein rauch / Vnd vnser Rede ist ein füncklin / das sich aus vnserm hertzen regt.
+NOTE: Das ist / Wir werden geborn on Gottes Versehung oder Rat.
+2:3 Wenn dasselbige verlosschen ist / so ist der Leib dahin / wie ein Loderassche / Vnd der Geist zufladdert / wie eine dünne lufft.
+2:4 Vnd vnsers namens wird mit der zeit vergessen / das freilich niemand vnsers Thuns gedencken wird. Vnser Leben feret dahin / als were ein Wolcke da gewest / vnd zergehet wie ein Nebel / von der Sonnen glantz zutrieben / vnd von jrer hitze verzeret.
+2:5 Vnser zeit ist / wie ein Schatte dahin feret / Vnd wenn wir weg sind / ist kein widerkeren / Denn es ist fest versiegelt / das niemand widerkompt.
+2:6 WOl her nu / vnd lasset vns wolleben / weils da ist / vnd vnsers Leibs brauchen / weil er jung ist.
+2:7 Wir wöllen vns mit dem besten Wein vnd Salben füllen / Lasst vns die Meyenblumen nicht verseumen.
+NOTE: Das ist / Vnser schönen frischen Jugent / ehe wir alt vnd vntüchtig werden / Vtendum est etate etc.
+2:8 Lasst vns Krentze tragen von jungen Rosen / ehe sie welck werden.
+2:9 Vnser keiner las jm feilen mit brangen / Das man allenthalben spüren müge / wo wir frölich gewesen sind / Wir haben doch nicht mehr dauon / denn das.
+NOTE: Jm sause leben.
+2:10 LAsst vns den armen Gerechten vberweldigen / vnd keiner Widwen noch alten Mans schonen. Lasst vns der alten Greisen straffe nicht achten.
+2:11 Was wir nur thun können / das sol recht sein / Denn wer nicht thun kan was jn gelüst / der gilt nichts.
+2:12 So lasst vns auff den Gerechten lauren / Denn er macht vns viel vnlust / vnd setzet sich wider vnser Thun / vnd schilt vns / Das wir wider das Gesetze sündigen / vnd ruffet aus vnser wesen fur sünde.
+2:13 Er gibt für / das er Gott kenne / vnd rhümet sich Gottes kind /
+2:14 strafft was wir im hertzen haben.
+2:15 Er ist vns nicht leidlich / auch anzusehen / Denn sein Leben reimet sich nichts mit dem andern / vnd sein wesen ist gar ein anders.
+2:16 Er helt vns fur vntüchtig / vnd meidet vnser Thun / als einen vnflat / Vnd gibt fur / wie es die Gerechten zu letzt gut haben werden / vnd rhümet / das Gott sein Vater sey.
+2:17 SO lasst doch sehen / Ob sein wort war sey / vnd versuchen / wie es mit jm ein ende werden wil.
+2:18 Jst der Gerecht / Gottes son / so wird er jm helffen / vnd erretten von der hand der Widersacher.
+2:19 Mit schmach vnd qual wöllen wir jn stöcken / das wir sehen / wie from er sey / vnd erkennen / wie gedültig er sey.
+2:20 Wir wöllen jn zum schendlichen Tod verdamnen / Da wird man jn kennen an seinen worten.
+2:21 SOlchs schlahen sie an / vnd feilen / Jr bosheit hat sie verblendet /
+2:22 das sie Gottes heimlich Gericht nicht erkennen. Denn sie haben der Hoffnung nicht / das ein heilig Leben belohnet werde / Vnd achten der ehren nichts / so vnstreffliche Seelen haben werden.
+2:23 Denn Gott hat den Menschen geschaffen / zum ewigen Leben / vnd hat jn gemacht zum Bilde / das er gleich sein sol / wie er ist.
+2:24 Aber durchs Teufels neid / ist der Tod in die Welt komen /
+2:25 Vnd die seins teils sind / helffen auch dazu.

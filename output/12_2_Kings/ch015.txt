@@ -1,0 +1,59 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 15
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 In the twenty-seventh year of Jerobeam the king of Jsrael, Asarja the son of Amazja the king of Juda became king.
+NOTE: Asarja king in Juda 52 years.
+15:2 And he was sixteen years old when he became king, and reigned fifty-two years at Jerusalem. His mother was called Jechalja, of Jerusalem.
+15:3 And he did what pleased the LORD, in all things as his father Amazja.
+15:4 Except that they did not take away the high places; for the people still offered and burned incense on the high places.
+15:5 But the LORD plagued the king, so that he was leprous until his death, and dwelt in a separate house. But Jotham the king's son governed the house and judged the people in the land.
+15:6 But what more is to be said of Asarja, and all that he has done, see, that is written in the Chronicle of the kings of Juda.
+15:7 And Asarja fell asleep with his fathers, and one buried him beside his fathers in the city of Dauid. And his son Jotham became king in his place.
+XREF: 2. Par. 26.
+15:8 In the thirty-eighth year of Asarja the king of Juda, Sacharja the son of Jerobeam became king over Jsrael at Samaria, six months.
+NOTE: Sacharja king over Jsrael 6 months.
+15:9 And he did what displeased the LORD, as his fathers had done. He did not leave off from the sins of Jerobeam the son of Nebat, who made Jsrael sin.
+15:10 And Sallum the son of Jabes made a covenant against him, and struck him before the people and killed him, and became king in his place.
+15:11 But what more is to be said of Sacharja, see, that is written in the Chronicle of the kings of Jsrael.
+15:12 And this is what the LORD had spoken to Jehu: Your children shall sit on the throne of Jsrael to the fourth generation. And so it has happened.
+XREF: Sup. 10.
+15:13 But Sallum the son of Jabes became king in the thirty-ninth year of Asarja the king of Juda, and reigned one month at Samaria.
+NOTE: Sallum king over Jsrael 1 month.
+NOTE: Others: Vsia.
+15:14 For Menahem the son of Gadi moved up from Thirza and came to Samaria, and struck Sallum the son of Jabes at Samaria and killed him, and became king in his place.
+15:15 But what more is to be said of Sallum, and of his covenant that he set up, see, that is written in the Chronicle of the kings of Jsrael.
+15:16 At that time Menahem struck Tiphsah and all who were in it, and its borders from Thirza, because they would not let him in; and he struck all their pregnant women and tore them apart.
+15:17 In the thirty-ninth year of Asarja the king of Juda, Menahem the son of Gadi became king over Jsrael, ten years at Samaria.
+NOTE: Menahem king over Jsrael 10 years.
+15:18 And he did what displeased the LORD; all his life long he did not leave off from the sins of Jerobeam the son of Nebat, who made Jsrael sin.
+15:19 And Phul the king of Assyria came into the land. And Menahem gave Phul a thousand hundredweight of silver, that he might hold with him and strengthen the kingdom for him.
+NOTE: Phul.
+15:20 And Menahem laid a money levy in Jsrael on the richest, fifty shekels of silver on each man, that he might give it to the king of Assyria. So the king of Assyria went back home and did not stay in the land.
+15:21 But what more is to be said of Menahem, and all that he has done, see, that is written in the Chronicle of the kings of Jsrael.
+15:22 And Menahem fell asleep with his fathers, and Pekahja his son became king in his place.
+15:23 In the fiftieth year of Asarja the king of Juda, Pekahja the son of Menahem became king over Jsrael at Samaria, two years.
+NOTE: Pekahja king over Jsrael 2 years.
+15:24 And he did what displeased the LORD; for he did not leave off from the sin of Jerobeam the son of Nebat, who made Jsrael sin.
+15:25 And Pekah the son of Remalja, his knight, made a covenant against him, and struck him at Samaria in the palace of the king's house, with Argob and Arie, and fifty men with him of the children of Gilead, and killed him, and became king in his place.
+15:26 But what more is to be said of Pekahja, and all that he has done, see, that is written in the Chronicle of the kings of Jsrael.
+15:27 In the fifty-second year of Asarja the king of Juda, Pekah the son of Remalja became king over Jsrael at Samaria, twenty years.
+NOTE: Pekah king over Jsrael 20 years.
+15:28 And he did what displeased the LORD; for he did not leave off from the sin of Jerobeam the son of Nebat, who made Jsrael sin.
+15:29 In the times of Pekah the king of Jsrael came Thiglath Pillesser, the king of Assyria, and took Hion, AbelBethMaecha, Janoha, Kedes, Hazor, Gilead, Galilea, and the whole land of Naphthali, and led them away into Assyria.
+NOTE: Thiglath Pillesser.
+15:30 And Hosea the son of Ela made a covenant against Pekah the son of Remalja, and struck him dead, and became king in his place, in the twentieth year of Jotham the son of Vsia.
+15:31 But what more is to be said of Pekah, and all that he has done, see, that is written in the Chronicle of the kings of Jsrael.
+15:32 In the second year of Pekah the son of Remalja the king of Jsrael, Jotham the son of Vsia the king of Juda became king.
+NOTE: Jotham king in Juda 16 years.
+15:33 And he was twenty-five years old when he became king, and reigned sixteen years at Jerusalem. His mother was called Jerusa, a daughter of Zadok.
+15:34 And he did what pleased the LORD, in all things as his father Vsia had done.
+15:35 Except that they did not take away the high places; for the people still offered and burned incense on the high places. He built the high gate at the house of the LORD.
+XREF: 2. Par. 27.
+15:36 But what more is to be said of Jotham, and all that he has done, see, that is written in the Chronicle of the kings of Juda.
+15:37 At that time the LORD began to send into Juda Rezin the king of Syria and Pekah the son of Remalja.
+15:38 And Jotham fell asleep with his fathers and was buried beside his fathers in the city of Dauid his father. And Ahas his son became king in his place.

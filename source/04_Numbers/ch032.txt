@@ -1,0 +1,59 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 32
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+32:1 DJE kinder Ruben vnd die kinder Gad hatten seer viel vieh / vnd sahen das land Jaeser vnd Gilead an fur bequeme stet zu jrem vieh / Vnd kamen /
+NOTE: Rubeniter vnd Gadditer bitten vmb das Land Gilead etc.
+32:2 vnd sprachen zu Mose vnd dem Priester Eleasar vnd zu den Fürsten der gemeine.
+32:3 Das land Atroth / Dibon / Jaeser / Nimra / Hesbon / Eleale / Seban / Nebo vnd Beon /
+32:4 das der HERR geschlagen hat fur der gemeine Jsrael / ist bequeme zum Vieh / vnd wir deine Knechte haben vieh.
+32:5 Vnd sprachen weiter / Haben wir gnade fur dir funden / So gib dis Land deinen Knechten zu eigen / so wöllen wir nicht vber den Jordan ziehen.
+32:6 MOse sprach zu jnen / Ewre Brüder sollen in streit ziehen / vnd jr wolt hie bleiben?
+32:7 Warumb macht jr der kinder Jsrael hertzen wendig / das sie nicht hinüber ziehen in das Land / das jnen der HERR geben wird?
+32:8 Also theten auch ewre Veter / da ich sie aussandte von Kades Barnea das Land zu schawen /
+32:9 Vnd da sie hin auff komen waren bis an den bach Escol / vnd sahen das Land / machten sie das hertz der kinder Jsrael wendig / das sie nicht in das Land wolten / das jnen der HERR geben wolt.
+XREF: Num. 13.
+32:10 VNd des HERRN zorn ergrimmet zur selbigen zeit / vnd schwur / vnd sprach /
+32:11 Diese Leute die aus Egypten gezogen sind von zwenzig jaren vnd drüber / sollen ja das Land nicht sehen / das ich Abraham / Jsaac vnd Jacob geschworen habe / darumb / das sie mir nicht trewlich nachgefolget haben.
+32:12 Ausgenomen Caleb den son Jephunne des Kenisiters / vnd Josua den son Nun / Denn sie haben dem HERRN trewlich nachgefolget.
+32:13 Also ergrimmet des HERRN zorn vber Jsrael / vnd lies sie hin vnd her in der wüsten ziehen vierzig jar / Bis das ein ende ward alle des Geschlechts / das vbel gethan hatte fur dem HERRN.
+32:14 Vnd sihe / Jr seid auffgetreten an ewr Veter stat / das der Sündiger deste mehr seien / vnd jr auch den zorn vnd grim des HERRN noch mehr macht wider Jsrael.
+32:15 Denn wo jr euch von jm wendet / so wird er auch noch lenger sie lassen in der wüsten / Vnd jr werdet dis Volck alles verderben.
+XREF: Num. 14.
+32:16 DA tratten sie erzu / vnd sprachen / Wir wöllen nur schafhürten hie bawen fur vnser Vieh / vnd stedte fur vnser Kinder.
+32:17 Wir aber wöllen vns rüsten forn an fur die kinder Jsrael / bis das wir sie bringen an jren Ort. Vnser Kinder sollen in den verschlossen Stedten bleiben / vmb der Einwoner willen des lands.
+32:18 Wir wöllen nicht heim keren / bis die kinder Jsrael einnemen ein jglicher sein Erbe.
+32:19 Denn wir wöllen nicht mit jnen erben jenseid des Jordans / Sondern vnser Erbe sol vns disseid des Jordans gegen dem morgen gefallen sein.
+32:20 MOse sprach zu jnen / Wenn jr das thun wolt / das jr euch rüstet zum streit fur dem HERRN /
+32:21 So ziehet vber den Jordan fur dem HERRN / wer vnter euch gerüst ist / bis das er seine Feinde austreibe von seinem Angesicht /
+32:22 vnd das Land vnterthan werde fur dem HERRN / Darnach solt jr vmbwenden vnd vnschüldig sein dem HERRN vnd fur Jsrael / vnd solt dis Land also haben zu eigen fur dem HERRN.
+32:23 Wo jr aber nicht also thun wolt / Sihe / so werdet jr euch an dem HERRN versündigen / vnd werdet ewr sünden innen werden / wenn sie euch finden wird.
+32:24 So bawet nu stedte fur ewre Kinder / vnd hürten fur ewr Vieh / vnd thut was jr geredt habt.
+XREF: Josu. 1.; Josu. 4.
+32:25 DJe kinder Gad / vnd die kinder Ruben sprachen zu Mose / Deine Knechte sollen thun / wie mein Herr geboten hat.
+32:26 Vnser Kinder / Weiber / Habe / vnd alle vnser Vieh / sollen in den stedten Gilead sein /
+32:27 Wir aber deine Knechte wöllen alle gerüst zum Heer in den streit ziehen fur dem HERRN / wie mein Herr geredt hat.
+32:28 DA gebot Mose jrer halben dem Priester Eleasar vnd Josua dem son Nun / vnd den öbersten Vetern der stemme der kinder Jsrael /
+32:29 vnd sprach zu jnen. Wenn die kinder Gad / vnd die kinder Ruben mit euch vber den Jordan ziehen alle gerüst zum streit fur dem HERRN / vnd das Land euch vnterthan ist / So gebet jnen das land Gilead zu eigen.
+32:30 Ziehen sie aber nicht mit euch gerüst / So sollen sie mit euch erben im lande Canaan.
+32:31 Die kinder Gad vnd die kinder Ruben antworten / vnd sprachen / Wie der HERR redet zu deinen Knechten / so wöllen wir thun /
+32:32 Wir wöllen gerüst ziehen fur dem HERRN ins land Canaan / vnd vnser Erbgut besitzen disseid des Jordans.
+XREF: Josu. 4.
+32:33 ALso gab Mose den kindern Gad / vnd den kindern Ruben / vnd dem halben stam Manasse des sons Joseph / das königreich Sihon / des königes der Amoriter / vnd das königreich Og / des königes zu Basan / das Land sampt den Stedten in der gantzen grentze vmb her.
+32:34 Da baweten die kinder Gad / Dibon / Atharoth / Aroer /
+32:35 Atroth / Sophan / Jaeser / Jegabeha /
+32:36 Bethnimra / vnd Betharan verschlossen Stedte / vnd Schafhürten.
+32:37 Die kinder Ruben baweten / Hesbon / Eleale / Kiriathaim /
+32:38 Nebo / BaalMeon / vnd enderten die namen / vnd Sibama / vnd gaben den Stedten namen die sie baweten.
+XREF: Deut. 3.; Josu. 22.
+32:39 VND die kinder Machir des sons Manasse / giengen in Gilead vnd gewonnens / vnd vertrieben die Amoriter die drinnen waren.
+NOTE: Machir.
+32:40 Da gab Mose dem Machir / dem son Manasse / Gilead / vnd er wonet drinnen.
+32:41 Jair aber der son Manasse gieng hin vnd gewan jre Dörffer / vnd hies sie Hauoth Jair.
+NOTE: Jair.
+32:42 Nobah gieng hin vnd gewan Knath mit jren Töchtern / vnd hies sie Nobah / nach seinem namen.
+NOTE: Nobah.

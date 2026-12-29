@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 4
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 HOret meine Kinder die zucht ewers Vaters / merckt auff / das jr lernet vnd klug werdet.
+4:2 Denn ich gebe euch eine gute Lere / verlasset mein Gesetze nicht.
+4:3 Denn ich war meines Vaters son / ein zarter vnd ein einiger fur meiner Mutter.
+4:4 Vnd er leret mich / vnd sprach / Las dein hertz meine Wort auffnemen / halt mein Gebot / so wirstu leben.
+4:5 Nim an Weisheit / nim an Verstand / vergiss nicht vnd weiche nicht von der Rede meines munds.
+4:6 Verlas sie nicht / so wird sie dich behalten / Liebe sie / so wird sie dich behüten.
+4:7 Denn der Weisheit anfang ist / wenn man sie gerne höret / vnd die Klugheit lieber hat / denn alle Güter.
+4:8 Achte sie hoch / so wird sie dich erhöhen / vnd wird dich zu Ehren machen / wo du sie hertzest.
+4:9 Sie wird dein Heubt schön schmücken / vnd wird dich zieren mit einer hübschen Krone.
+4:10 SO höre mein Kind / vnd nim an meine rede / So werden deiner jar viel werden.
+4:11 Jch wil dich den weg der Weisheit füren / Jch wil dich auff rechter bahn leiten.
+4:12 Das / wenn du gehest / dein gang dir nicht saur werde / vnd wenn du leuffest / das du dich nicht anstossest.
+4:13 Fasse die Zucht / las nicht daruon / beware sie / Denn sie ist dein Leben.
+4:14 KOm nicht auff der Gottlosen pfad / vnd tritt nicht auff den weg der bösen.
+4:15 Lasse jn faren / vnd gehe nicht drinnen / weiche von jm / vnd gehe fur vber.
+4:16 Denn sie schlaffen nicht / sie haben denn vbel gethan / vnd sie rugen nicht / sie haben denn schaden gethan.
+4:17 Denn sie neeren sich von gottlosem Brot / vnd trincken vom Wein des freuels.
+4:18 Aber der Gerechten pfad glentzet wie ein Liecht / das da fort gehet vnd leuchtet bis auff den vollen tag.
+4:19 Der Gottlosen weg aber / ist wie tunckel / vnd wissen nicht / wo sie fallen werden.
+4:20 MEin son / Mercke auff mein wort / vnd neige dein ohre zu meiner Rede.
+4:21 Las sie nicht von deinen augen faren / behalte sie in deinem hertzen.
+4:22 Denn sie sind das Leben denen / die sie finden / vnd gesund jrem gantzen Leibe.
+4:23 Behüte dein hertz mit allem vleis / Denn daraus gehet das Leben.
+4:24 Thu von dir den verkereten Mund / vnd las das Lestermaul ferne von dir sein.
+4:25 Las deine augen stracks fur sich sehen / vnd deine augenlied richtig fur dir hin sehen.
+4:26 Las deinen Fus gleich fur sich gehen / so gehestu gewis.
+4:27 Wancke weder zur rechten noch zur lincken / wende deinen Fus vom bösen.

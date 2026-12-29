@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 10
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 And it happened after this that the king of the children of Ammon died, and his son Hanon became king in his place.
+10:2 Then Dauid said: I will do mercy to Hanon the son of Nahas, as his father did mercy to me. And he sent and had him comforted by his servants over his father. Now when Dauid's servants came into the land of the children of Ammon,
+XREF: 1. Par. 19.
+10:3 the mighty ones of the children of Ammon said to their lord Hanon: Do you think that Dauid honors your father before your eyes, that he has sent comforters to you? Do you not think that he has sent his servants to you so that he may search out and spy out the city and overturn it?
+10:4 Then Hanon took Dauid's servants and shaved off half their beards, and cut off their clothes in half, up to the belt, and let them go.
+10:5 When that was told to Dauid, he sent to meet them, for the men were greatly disgraced. And the king had them told: Stay at Jeriho until your beard has grown; then come back.
+10:6 But when the children of Ammon saw that they had become a stink before Dauid, they sent and hired the Syrians of the house of Rehob and the Syrians at Zoba, twenty thousand men of foot-soldiers, and from the king of Maacha a thousand men, and from Jstob twelve thousand men.
+10:7 When Dauid heard that, he sent Joab with the whole army of the war-people.
+10:8 And the children of Ammon went out and armed themselves for battle before the door of the gate; but the Syrians of Zoba, of Rehob, of Jstob, and of Maacha were alone in the field.
+10:9 Now when Joab saw that the battle was set against him, in front and behind, he chose out of all the young manpower in Jsrael and armed himself against the Syrians,
+10:10 and the rest of the people he put under the hand of his brother Abisai, that he might arm himself against the children of Ammon,
+10:11 and said: If the Syrians are too strong for me, then come to my help; but if the children of Ammon are too strong for you, then I will come to your help.
+10:12 Be comforted, and let us be strong for our people and for the cities of our God; but the LORD do what pleases him.
+10:13 And Joab moved up with the people who were with him to fight against the Syrians, and they fled before him.
+NOTE: Syrians and Ammonites struck, etc.
+10:14 And when the children of Ammon saw that the Syrians fled, they also fled before Abisai and went into the city. So Joab turned back from the children of Ammon and came to Jerusalem.
+XREF: 1. Par. 19.
+10:15 And when the Syrians saw that they had been struck before Jsrael, they came together.
+10:16 And HadadEser sent and brought out the Syrians beyond the water, and brought in their power, and Sobach the field-headman of HadadEser went before them.
+NOTE: HadadEser.
+10:17 When that was told to Dauid, he gathered together the whole of Jsrael, and went over the Jordan and came to Helam. And the Syrians armed themselves against Dauid to fight with him.
+10:18 But the Syrians fled before Jsrael, and Dauid slew of the Syrians seven hundred chariots and forty thousand horsemen; in addition he struck Sobach the field-headman, so that he died there.
+10:19 But when the kings who were under HadadEser saw that they had been struck before Jsrael, they made peace with Jsrael and became subject to them. And the Syrians were afraid to help the children of Ammon any more.

@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 6
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 HAbt acht auff ewer Almosen / das jr die nicht gebt fur den Leuten / das jr von jnen gesehen werdet / Jr habt anders keinen Lohn bey ewerm Vater im Himel.
+6:2 Wenn du nu Almosen gibst / soltu nicht lassen fur dir posaunen / wie die Heuchler thun / in den Schulen vnd auff den gassen / Auff das sie von den Leuten gepreiset werden / Warlich ich sage euch / sie haben jren Lohn dahin.
+6:3 Wenn du aber Almosen gibst / So las deine lincke hand nicht wissen / was die rechte thut /
+6:4 Auff das dein Almosen verborgen sey / vnd dein Vater / der in das verborgen sihet / wird dirs vergelten öffentlich.
+6:5 Vnd wenn du betest / soltu nicht sein wie die Heuchler / die da gerne stehen vnd beten in den Schulen / vnd an den ecken vnd auff den Gassen / Auff das sie von den Leuten gesehen werden. Warlich ich sage euch / sie haben jren lohn da hin.
+6:6 Wenn aber du betest / So gehe in dein Kemmerlin / vnd schleus die thür zu / vnd bete zu deinem Vater im verborgen / vnd dein Vater / der in das verborgen sihet / wird dirs vergelten öffentlich.
+6:7 Vnd wenn jr betet / solt jr nicht viel plappern / wie die Heiden / Denn sie meinen / sie werden erhöret / wenn sie viel wort machen.
+6:8 Darumb solt jr euch jnen nicht gleichen / Ewer Vater weis / was jr bedürffet / ehe denn jr jn bittet.
+6:9 Darumb solt jr also beten. Vnser Vater in dem Himel. Dein Name werde geheiliget.
+6:10 Dein Reich kome. Dein Wille geschehe / auff Erden / wie im Himel.
+6:11 Vnser teglich Brot gib vns heute.
+6:12 Vnd vergib vns vnsere Schulde / wie wir vnsern Schüldigern vergeben.
+6:13 Vnd füre vns nicht in versuchung. Sondern erlöse vns von dem vbel. Denn dein ist das Reich / vnd die Krafft / vnd die Herrligkeit in ewigkeit Amen.
+6:14 Denn so jr den Menschen jre feile vergebet / So wird euch ewer himlischer Vater auch vergeben.
+6:15 Wo jr aber den Menschen jre feile nicht vergebet / So wird euch ewer Vater ewre feile auch nicht vergeben.
+XREF: Luc. 11; Mar. 11.
+6:16 WEnn jr fastet / solt jr nicht sawr sehen / wie die Heuchler / Denn sie verstellen jre angesicht / Auff das sie fur den Leuten scheinen mit jrem fasten. Warlich ich sage euch / sie haben jren Lohn da hin.
+NOTE: Fasten.
+6:17 Wenn du aber fastest / so salbe dein heubt / vnd wassche dein angesicht /
+6:18 Auff das du nicht scheinest fur den Leuten mit deinem fasten / Sondern fur deinem Vater / welcher verborgen ist / vnd dein Vater / der in das verborgen sihet / wird dirs vergelten öffentlich.
+6:19 JR solt euch nicht Schetze samlen auff Erden / Da sie die Motten vnd der Rost fressen / vnd da die Diebe nach graben vnd stelen.
+NOTE: Schetze samlen.
+6:20 Samlet euch aber Schetze im Himel / da sie weder motten noch rost fressen / vnd da die Diebe nicht nach graben / noch stelen /
+6:21 Denn wo ewer Schatz ist / da ist auch ewer Hertz.
+XREF: Luc. 12.
+6:22 DAS Auge ist des leibs Liecht. Wenn dein auge einfeltig ist / so wird dein gantzer Leib liecht sein.
+6:23 Wenn aber dein Auge ein Schalck ist / so wird dein gantzer Leib finster sein. Wenn aber das liecht / das in dir ist / finsternis ist / Wie gros wird denn die finsternis selber sein?
+XREF: Luc. 11.
+6:24 NJemand kan zweien herrn dienen / entweder er wird einen hassen / vnd den andern lieben / Oder wird einem anhangen / vnd den andern verachten. Jr künd nicht Gott dienen / vnd dem Mammon.
+6:25 Darumb sage ich euch / Sorget nicht fur ewer Leben / was jr essen vnd trincken werdet / Auch nicht fur ewren Leib / was jr anziehen werdet. Jst nicht das Leben mehr denn die Speise? vnd der Leib mehr denn die Kleidung?
+6:26 Sehet die Vogel vnter dem Himel an / Sie seen nicht / sie erndten nicht / sie samlen nicht in die Schewnen / Vnd ewer himlischer Vater neeret sie doch. Seid jr denn nicht viel mehr denn sie?
+6:27 Wer ist vnter euch / der seiner Lenge eine elle zusetzen müge / ob er gleich darumb sorget?
+XREF: Luc. 16; Luc. 12.
+6:28 VND warumb sorget jr fur die Kleidung? Schawet die Lilien auff dem felde / wie sie wachsen / Sie erbeiten nicht / auch spinnen sie nicht.
+6:29 Jch sage euch / Das auch Salomon in aller seiner Herrligkeit nicht bekleidet gewesen ist / als der selbigen eins.
+6:30 So denn Gott das Gras auff dem felde also kleidet / das doch heute stehet / vnd morgen in den ofen geworffen wird / Solt er das nicht viel mehr euch thun / o jr Kleingleubigen?
+6:31 DArumb solt jr nicht sorgen / vnd sagen / Was werden wir essen? Was werden wir trincken? Wo mit werden wir vns kleiden?
+6:32 Nach solchem allen trachten die Heiden / Denn ewer himlischer Vater weis / das jr des alles bedürfft.
+6:33 Trachtet am ersten nach dem reich Gottes / vnd nach seiner Gerechtigkeit / So wird euch solches alles zufallen.
+6:34 Darumb sorget nicht fur den andern morgen / Denn der morgend tag wird fur das seine sorgen. Es ist gnug / das ein jglicher tag sein eigen Plage habe.
+NOTE: Das ist / tegliche erbeit. Vnd wil / es sey gnug / das wir teglich erbeiten / sollen nicht weiter sorgen.

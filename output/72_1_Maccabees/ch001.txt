@@ -1,0 +1,75 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 1
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 Alexander the son of Philippi, king at Macedonia, the first monarch out of Grecia, went out of the land of Chithim, and made great wars, conquered the fortified cities, and struck Darium the king of the Persians.
+1:2 After that he brought other kings in all lands under him.
+1:3 And he went always on, and took in all lands and kingdoms.
+1:4 And no one dared to set himself against him, and he had a mighty good war-people.
+1:5 Now when he had the kingdoms in hand, he became proud, and fell into sickness.
+1:6 But when he marked that he would die,
+1:7 he summoned to himself his princes, who had been brought up with him from youth up, and set them as captains over the lands in his lifetime.
+1:8 After that Alexander died, when he had ruled twelve years.
+1:9 After his death the kingdom came to his princes. They took in the lands, each captain his place,
+1:10 and they all made themselves kings, and they and their descendants ruled a long time. And there were great wars among them, and everywhere in the whole world there became much woe.
+1:11 From one of these princes was born a harmful evil root, named Antiochus the Noble, who has been a hostage at Rome for his father, the great Antiochus. And this Antiochus the Noble began to rule in the hundred and thirty-seventh year of the Greek kingdom.
+1:12 At this time there were evil people in Jsrael, who pressed the people, and said, Let us make a covenant with the heathen round about, and take on their service of God; for we have had to suffer much since the time when we set ourselves against the heathen.
+1:13 This opinion pleased them well,
+1:14 and some of the people were sent to the king, who commanded them to begin the heathen manner.
+1:15 Then they set up heathen playhouses at Jerusalem,
+1:16 and no longer kept the circumcision, and fell away from the holy covenant, and held themselves as heathen, and became quite hardened, to practise all shame and vice.
+1:17 Now when Antiochus had his kingdom mightily in hand, he undertook also to bring the kingdom of Egypt to himself, so that he might have both kingdoms.
+1:18 And he went into Egypt well armed, with wagons, elephants, horsemen, and many ships,
+1:19 and made war with Ptolemeo the king of Egypt. But Ptolemeus feared, and fled, and many Egyptians perished.
+1:20 And Antiochus took in the fortified cities in Egypt, and robbed great goods there, and brought them away.
+1:21 But when Antiochus had been victorious in Egypt, and went home again, in the hundred and forty-third year, he traveled through Jsrael,
+1:22 and came to Jerusalem with a great people.
+1:23 And he went defiantly into the sanctuary, and had taken away the golden altar, the lampstand, and what belonged to it, the table on which the showbread lay, the cups, bowls, the golden ladles, the curtain, the crowns, and the golden adornment on the temple, and smashed it all.
+1:24 And he took the silver and gold, and precious vessels, and the hidden treasures, as much as he found, and led them with him into his land.
+1:25 And he had many people killed, and blasphemous commandments cried out.
+1:26 Then there was great heart-suffering in all Jsrael, and where they dwelt.
+1:27 The princes mourned. The elders, virgins, and women looked piteous.
+1:28 Husband and wife lamented,
+1:29 and the whole land was troubled, for the sake of the raging that happened in it, and the whole house of Jacob was full of woe.
+1:30 And after two years the king sent a captain into Juda. He came with a great war-people to Jerusalem,
+1:31 and desired that one should let him in, so he would do no harm. But it was sheer deceit.
+1:32 Now when they believed him, and let him in, he fell on the city treacherously, and slew many people of Jsrael,
+1:33 and plundered the city, and burned the houses, tore the walls down,
+1:34 and led away wife and child and cattle.
+1:35 And he fortified the castle of Dauid with strong walls and towers,
+1:36 and manned it with a godless heap, who practised all wantonness on it.
+1:37 And they robbed weapons and food out of the city of Jerusalem, and brought them up onto the castle.
+1:38 And they besieged the sanctuary there, and lay in wait for the people who went into the temple, and fell out of the castle into the sanctuary, to hinder the service of God,
+1:39 and shed much innocent blood by the sanctuary, and desecrated it.
+1:40 And the citizens at Jerusalem fled away, and the strangers remained at Jerusalem, and those who were born there had to yield.
+1:41 The sanctuary became waste. The feast-days became sheer mourning-days, the Sabbaths sheer woe, and all their glory became nothing.
+1:42 As glorious and high as Jerusalem had been before, so miserable and wretched it had to be then.
+1:43 And Antiochus let a commandment go out through his whole kingdom, that all peoples should alike hold one and the same service of God.
+1:44 Then all peoples left their laws, and consented to the manner of Antiochus.
+1:45 And many out of Jsrael also consented to it, and offered to the idols, and desecrated the Sabbath.
+1:46 Antiochus also sent letters to Jerusalem, and into all the cities of Juda, in which he commanded that they should take on the service of God of the heathen,
+1:47 and put away the burnt offerings, meal offerings, sin offerings in the sanctuary,
+1:48 the Sabbath, and other feasts,
+1:49 and commanded that one should desecrate the sanctuary and the holy people of Jsrael.
+1:50 And he had altars, temples, and idols set up, and swine-flesh offered, and other unclean beasts.
+1:51 And he forbade the circumcision, and commanded the people to be accustomed to all abominations, so that they should forget God's Law and right, and take on another manner.
+1:52 And whoever would not be obedient to Antiochus, him one should kill.
+1:53 This commandment he let go out through his whole kingdom, and appointed captains who should compel the people to keep such.
+1:54 These set up offerings in Juda, and commanded them to be kept.
+1:55 And many of the people fell away from God's Law to them.
+1:56 They practised all wantonness in the land, and drove out the people of Jsrael, so that it had to hide and conceal itself in the caves, as the fugitives.
+1:57 In the hundred and forty-fifth year, on the fifteenth day of the month Casleu, king Antiochus had the abomination of desolation set on God's altar, and had altars set up in all the cities of Juda,
+1:58 so that one burned incense and offered publicly in the lanes, and each one before his house.
+1:59 And he had the books of the Law of God torn up and burned, and
+1:60 all those with whom one found the books of the covenant of God, and all who kept God's Law, struck dead.
+1:61 And they did that with their war-people every month, when the people came together into the cities.
+1:62 On the twenty-fifth day of the month they offered on the altar which they had set up, over against the altar of the LORD.
+1:63 The women who circumcised their children were killed, as Antiochus had commanded.
+1:64 The parents were slain in their houses, and the children hanged in them.
+1:65 But many of the people of Jsrael were constant, and would eat nothing unclean,
+1:66 and let themselves rather be killed than defile themselves,
+1:67 and would not fall away from the holy Law of God. Therefore they were killed.

@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 4
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 So that seven women will seize one man at that time and say: We will feed and clothe ourselves; only let us be called by your name, that our disgrace may be taken from us.
+4:2 At that time the Branch of the LORD will be dear and precious, and the fruit of the earth glorious and beautiful, among those who are preserved in Jsrael.
+NOTE: Or growth.
+4:3 And whoever will be left in Zion and remain in Jerusalem will be called holy, each one who is written among the living in Jerusalem.
+4:4 Then the Lord will wash away the filth of the daughter Zion, and drive the blood-guilt of Jerusalem out of her, through the Spirit who will judge and kindle a fire.
+4:5 And the LORD will create over every dwelling of the mount Zion, and wherever it is assembled, clouds and smoke by day, and the glow of fire that burns by night. For there will be a shelter over everything that is glorious,
+NOTE: That which is glorious before God, as the believers.
+4:6 and there will be a tabernacle for shade by day against the heat, and a refuge and hiding place from the storm and rain.

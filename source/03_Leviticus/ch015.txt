@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3 Mose) 15
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 VND der HERR redet mit Mose vnd Aaron / vnd sprach /
+15:2 Redet mit den kindern Jsrael / vnd sprecht zu jnen. Wenn ein Man an seinem fleisch einen flus hat / der selb ist vnrein /
+NOTE: Flus am fleisch etc.
+15:3 Denn aber ist er vnrein an diesem flus / wenn sein fleisch vom flus eitert oder verstopfft ist /
+15:4 Alle lager darauff er ligt / vnd alles darauff er sitzt / wird vnrein werden.
+15:5 Vnd wer sein lager anrüret / der sol seine kleider wasschen vnd sich mit wasser baden / vnd vnrein sein bis auff den abend.
+15:6 VND wer sich setzt / da er gesessen ist / der sol seine kleider wasschen / vnd sich mit wasser baden / Vnd vnreine sein bis auff den abend.
+15:7 Wer sein fleisch anrüret / der sol seine kleider wasschen / vnd sich mit wasser baden / vnd vnreine sein bis auff den abend.
+15:8 Wenn er seinen speichel wirfft auff den der rein ist / der sol seine kleider wasschen / vnd sich mit wasser baden / vnd vnrein sein bis auff den abend.
+15:9 Vnd der sattel darauff er reitet / wird vnrein werden.
+15:10 Vnd wer anrüret jrgent etwas / das er vnter sich gehabt hat / Der wird vnrein sein bis auff den abend. Vnd wer solchs tregt / der sol seine kleider waschen / vnd sich mit wasser baden / vnd vnrein sein bis auff den abend.
+15:11 Vnd welchen er anrüret ehe er die hende wesscht / der sol seine kleider wasschen / vnd sich mit wasser baden / vnd vnrein sein bis auff den abend.
+15:12 Wenn er ein erden gefess anrüret / das sol man zubrechen / Aber das hültzen fass sol man mit wasser spüren.
+15:13 VND wenn er rein wird von seinem flus / So sol er sieben tage zelen / nach dem er rein worden ist / vnd seine kleider wasschen / vnd sein fleisch mit fliessendem wasser baden / so ist er rein.
+15:14 Vnd am achten tage sol er zwo Dordeltauben oder zwo Jungetauben nemen / vnd fur den HERRN bringen fur der thür der Hütten des Stiffts / vnd dem Priester geben.
+15:15 Vnd der Priester sol aus einer ein Sündopffer / aus der andern ein Brandopffer machen / vnd jn versünen fur dem HERRN seines flus halben.
+15:16 WEnn einem Man im schlaff der Samen entgehet / der sol sein gantzes fleisch mit wasser baden / vnd vnrein sein bis auff den abend.
+15:17 Vnd alles kleid vnd alles fell / das mit solchem samen befleckt ist / sol er wasschen mit wasser / vnd vnrein sein bis auff den abend.
+15:18 Ein Weib / bey welchem ein solcher ligt / die sollen sich mit wasser baden / vnd vnrein sein bis auff den abend.
+15:19 WEnn ein Weib jrs leibs Blutflus hat / die sol sieben tag bey seit gethan werden / Wer sie anrüret / der wird vnrein sein bis auff den abend.
+NOTE: Blutflus.
+15:20 Vnd alles worauff sie ligt / so lang sie jre zeit hat / wird vnrein sein / vnd worauff sie sitzt / wird vnrein sein.
+15:21 Vnd wer jr lager anrüret / der sol seine kleider wasschen / vnd sich mit wasser baden / vnd vnrein sein bis auff den abend.
+15:22 Vnd wer anrüret jrgent was / darauff sie gesessen hat / sol seine kleider wasschen / vnd sich mit wasser baden / vnd vnrein sein bis auff den abend.
+15:23 Vnd wer anrüret das auf jren Lager / oder wo sie gesessen / gelegen oder gestanden hat / sol vnrein sein bis auff den abend.
+15:24 Vnd wenn ein Man bey jr ligt / vnd es kompt sie jre zeit an bey jm / der wird sieben tage vnrein sein.
+15:25 WEnn aber ein Weib jren Blutflus eine lange zeit hat / nicht allein zur gewönlicher zeit / sondern auch vber die gewönlichen zeit / So wird sie vnrein sein / so lange sie fleusst / Wie zur zeit jrer absonderung / So sol sie auch hie vnrein sein.
+15:26 Alles lager darauff sie ligt die gantze zeit jrs flus / sol sein wie das lager jrer absonderung. Vnd alles worauff sie sitzt / wird vnrein sein / gleich der vnreinigkeit jrer absonderung.
+15:27 Wer der etwas anrüret / der wird vnrein sein / Vnd sol seine kleider wasschen / vnd sich mit wasser baden / vnd vnrein sein bis auff den abend.
+15:28 WJrd sie aber rein von jrem flus / So sol sie sieben tage zelen / darnach sol sie rein sein.
+15:29 Vnd am achten tage sol sie zwo Dordeltauben oder zwo Junge tauben nemen / vnd zum Priester bringen / fur die thür der Hütten des Stiffts.
+15:30 Vnd der Priester sol aus einer machen ein Sündopffer / aus der andern ein Brandopffer / vnd sie versünen fur dem HERRN vber dem flus jrer vnreinigkeit.
+15:31 So solt jr die kinder Jsrael warnen fur jrer vnreinigkeit / das sie nicht sterben in jrer vnreinigkeit / wenn sie meine Wonunge verunreinigen / die vnter euch ist.
+15:32 DAS ist das Gesetz vber den / der einen Flus hat / vnd dem der Same im schlaff entgehet / das er vnrein dauon wird.
+15:33 Vnd vber die die jren Blutflus hat. Vnd wer einen Flus hat / es sey Man oder Weib / Vnd wenn ein Man bey einer vnreinen ligt.

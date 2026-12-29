@@ -1,0 +1,64 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 1
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 These are the words that Mose spoke to all Jsrael beyond the Jordan, in the wilderness on the plain, opposite the Reed Sea, between Paran and Thophel, Laban, Hazeroth, and Disahab,
+1:2 eleven days' journey from Horeb by the way of the mountains Seir to Kades Barnea.
+1:3 And it happened in the fortieth year, on the first day of the eleventh month, that Mose spoke with the children of Jsrael all that the LORD had commanded him for them,
+1:4 after he had struck Sihon, the king of the Amorites, who dwelt at Hesbon, and also Og, the king of Basan, who dwelt at Astharoth at Edrei.
+NOTE: Sihon. Og.
+1:5 Beyond the Jordan, in the land of the Moabites, Mose began to expound this law and said:
+XREF: Num. 21.
+1:6 The LORD our God spoke with us at the mountain Horeb and said: You have been long enough at this mountain.
+1:7 Turn and move on, that you come to the mountains of the Amorites and to all their neighbors, in the plain, on mountains, and in valleys, toward midday and toward the shore of the sea, in the land of Canaan, and to the mountain Libanon, as far as the great water Phrath.
+1:8 See there, I have given you the land that lies before you. Go in and take it, which the LORD has sworn to your fathers Abraham, Jsaac, and Jacob, that he would give it to them and to their seed after them.
+XREF: Gen. 15.; Gen. 17.
+1:9 Then I said to you at that same time: I cannot bear you alone.
+1:10 For the LORD your God has multiplied you, so that today you are like the multitude of the stars in heaven
+1:11 (the LORD, the God of your fathers, make you yet many thousand more, and bless you as he has spoken to you).
+1:12 How can I alone bear such toil and burden and quarrel of yours?
+1:13 Procure wise, understanding, and experienced people among your tribes; them I will set over you as heads.
+NOTE: Whom one shall choose as rulers.
+XREF: Exod. 18.
+1:14 Then you answered me and said: That is a good thing of which you speak, that you will do it.
+1:15 Then I took the heads of your tribes, wise and experienced men, and set them over you as heads, over thousands, over hundreds, over fifties, and over tens, and officers among your tribes.
+1:16 And I commanded your judges at that same time and said: Hear your brothers and judge rightly between everyone and his brother and the stranger.
+1:17 You shall regard no person in judgment, but shall hear the small as the great, and fear before no one's person; for the office of judging is God's. But if a matter will be too hard for you, let it come to me, that I may hear it.
+1:18 So I commanded you at that time all that you should do.
+XREF: Exod. 18.; 2. Par. 19.; Exod. 18.; Leui. 19.; Deut. 16.
+1:19 Then we moved out from Horeb and walked through the whole wilderness (which is great and dreadful, as you have seen) on the road to the mountains of the Amorites, as the LORD our God had commanded us, and came as far as KadesBarnea.
+1:20 Then I said to you: You have come to the mountains of the Amorites, which the LORD our God will give us.
+1:21 See there the land before you, which the LORD your God has given you. Go up and take it, as the LORD, the God of your fathers, has spoken to you. Do not fear, and do not let yourself dread.
+1:22 Then you all came to me and said: Let us send men before us who explore the land for us and report back to us by which way we shall go in, and the cities into which we shall come.
+1:23 That pleased me well, and I took twelve men from you, one from each tribe.
+1:24 When these went their way and moved up onto the mountains and came to the brook Escol, they looked at it,
+1:25 and took of the fruits of the land with them and brought them down to us, and reported back to us and said: The land is good that the LORD our God has given us.
+XREF: Num. 13.
+1:26 But you would not go up, and became disobedient to the mouth of the LORD your God,
+1:27 and murmured in your huts and said: The LORD is hostile to us; therefore he has led us out of Egypt-land, to give us into the hands of the Amorites to destroy us.
+1:28 Where shall we go up? Our brothers have made our heart despondent and said, The people are greater and taller than we; the cities are great and walled up to heaven; in addition we have seen the children of the Enakim there.
+1:29 But I said to you: Do not be appalled, and do not fear them.
+1:30 The LORD your God goes before you and will fight for you, as he has done with you in Egypten before your eyes,
+1:31 and in the wilderness, where you have seen how the LORD your God has carried you, as a man carries his son, through all the way that you have walked, until you came to this place.
+1:32 But it counted for nothing with you, that you should have believed in the LORD your God,
+1:33 who went before you to show you the place where you should camp; by night in fire, that he showed you the way in which you should go, and by day in the cloud.
+XREF: Exo. 13.
+1:34 But when the LORD heard your cry, he became angry and swore and said:
+1:35 None of this evil generation shall see the good land that I have sworn to give to their fathers,
+1:36 except Caleb the son of Jephunne; he shall see it, and to him I will give the land on which he has trodden, and to his children, because he has faithfully followed the LORD.
+1:37 The LORD also became angry at me for your sake and said: You also shall not come in.
+1:38 But Josua the son of Nun, who is your servant, he shall come in. Strengthen him, for he shall divide the inheritance to Jsrael.
+1:39 And your children, of whom you said they would become a prey, and your sons who today understand neither good nor evil, they shall come in; to them I will give it, and they shall take it.
+1:40 But you, turn and move toward the wilderness, the way to the Reed Sea.
+XREF: Num. 14.; Num. 26.; Deut. 2.; Josu. 14.; Deut. 3.; Deut. 34.; Num. 20.; Num. 27.; Num. 34.; Num. 14.
+1:41 Then you answered and said to me: We have sinned against the LORD. We will go up and fight, as the LORD our God has commanded us. Now when you armed yourselves, each one with his armor, and were at the point of going up onto the mountains,
+1:42 the LORD said to me: Tell them that they shall not go up, nor fight, for I am not among you, so that you are not struck before your enemies.
+1:43 When I told you that, you did not obey, and became disobedient to the mouth of the LORD, and were presumptuous, and went up onto the mountains.
+1:44 Then the Amorites, who dwelt on the mountains, went out against you and chased you, as the bees do, and struck you at Seir, as far as Harma.
+1:45 Now when you came back and wept before the LORD, the LORD would not hear your voice and did not incline his ears to you.
+1:46 So you remained in Kades a long time.
+XREF: Num. 14.; Num. 20.

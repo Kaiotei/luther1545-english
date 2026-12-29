@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — 1 Timothy (1 Timotheus) 3
+# German short name: 1Tim
+# Folder: 54_1_Timothy
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 This is indeed certainly true: if anyone desires a bishop's office, he desires a costly work.
+3:2 But a bishop shall be blameless, husband of one wife, sober, measured, mannerly, hospitable, apt to teach,
+3:3 not a wine-swiller, not a brawler, not practicing dishonorable trade, but mild, not quarrelsome, not greedy,
+3:4 Who presides well over his own house, who has obedient children with all honorableness
+3:5 (but if anyone does not know how to preside over his own house, how will he provide for the congregation of God?),
+3:6 Not a newcomer, so that he does not puff himself up and fall into the slanderer's verdict.
+3:7 But he must also have a good witness from those who are outside, so that he does not fall into the slanderer's reproach and snare.
+3:8 In the same way the servants shall be honorable, not double-tongued, not wine-swillers, not practicing dishonorable trade,
+3:9 Who have the mystery of faith in a pure conscience.
+3:10 And let these first be tested; after that let them serve, if they are blameless.
+XREF: Tit. 1.
+3:11 In the same way their wives shall be honorable, not slanderers, sober, faithful in all things.
+3:12 Let the servants each be husband of one wife, who preside well over their children and their own houses.
+3:13 But those who serve well acquire for themselves a good step, and a great boldness in faith in Christo Jhesu.
+3:14 Such things I write to you, and hope to come to you very soon.
+3:15 But if I should delay, that you may know how you ought to walk in the house of God, which is the congregation of the living God, a pillar and foundation of the truth.
+3:16 And manifestly great is the godly mystery: God is revealed in the flesh, justified in the Spirit, appeared to the angels, preached to the Gentiles, believed by the world, taken up into glory.
+NOTE: The Holy Spirit praises Christum in the Gospel and faith, whom otherwise all the world condemns and slanders.

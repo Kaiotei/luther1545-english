@@ -1,0 +1,84 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 9
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 ER foddert aber die Zwelffe zusamen / vnd gab jnen gewalt vnd macht vber alle Teufel / vnd das sie Seuche heilen kundten.
+9:2 Vnd sandte sie aus zu predigen das reich Gottes / vnd zu heilen die Krancken.
+9:3 Vnd sprach zu jnen / Jr solt nichts mit euch nemen auff den weg / weder Stab noch Tasschen / noch Brot / noch Geld / Es sol auch einer nicht zween Röcke haben.
+9:4 Vnd wo jr in ein Haus gehet / da bleibet bis jr von dannen ziehet.
+9:5 Vnd welche euch nicht auffnemen / Da gehet aus von der selben Stad / vnd schüttelt auch ab den staub von / ewren Füssen / zu einem zeugnis vber sie.
+9:6 Vnd sie giengen hin aus / vnd durchzogen die Merckte / predigeten das Euangelium / vnd machten gesund an allen Enden.
+XREF: Mat. 10; Mar. 6; Act. 13.
+9:7 ES kam aber fur Herodes den Vierfürsten alles was durch jn geschach / Vnd er besorget sich / die weil von etlichen gesagt ward / Johannes ist von den Todten aufferstanden /
+9:8 Von etlichen aber / Elias ist erschienen / Von etlichen aber / Es ist der alten Propheten einer aufferstanden.
+9:9 Vnd Herodes sprach / Johannem / den habe ich entheubtet / Wer ist aber dieser / von dem ich solchs höre? Vnd begeret jn zu sehen.
+XREF: Mat. 14; Mar. 6.
+9:10 VND die Apostel kamen wider / vnd erzeleten jm / wie gros ding sie gethan hatten. Vnd er nam sie zu sich / vnd entweich besonders in eine Wüsten bey der Stad / die da heisset Bethsaida.
+9:11 Da des das Volck innen ward / zog es jm nach. Vnd er lies sie zu sich / vnd saget jnen vom reich Gottes / vnd machte gesund / die es bedurfften. Aber der tag fieng an sich zu neigen.
+9:12 DA tratten zu jm die Zwelffe / vnd sprachen zu jm / Las das Volck von dir / das sie hin gehen in die Merckte vmb her / vnd in die Dörffer / das sie Herberge vnd Speise finden / Denn wir sind hie in der wüsten.
+9:13 Er aber sprach zu jnen / Gebt jr jnen zu essen. Sie sprachen / Wir haben nicht mehr den fünff Brot / vnd zween Fisch. Es sey denn das wir hin gehen sollen / vnd Speise keuffen fur so gros Volck
+9:14 (denn es waren bey fünff tausent Man) Er sprach aber zu seinen Jüngern / Lasset sie sich setzen bey schichten / ja funffzig vnd funffzig.
+9:15 Vnd sie thaten also / vnd satzten sich alle.
+9:16 Da nam er die fünff Brot / vnd zween Fisch / vnd sahe auff gen Himel / vnd dancket drüber / brach sie / vnd gab sie den Jüngern / das sie dem Volck furlegten.
+9:17 Vnd sie assen vnd wurden alle sat. Vnd wurden auffgehaben / das jnen vberbleib von Brocken / zwelff Körbe.
+XREF: Mat. 14; Mar. 6; Joh. 6.
+9:18 VND es begab sich / da er allein war / vnd betet / vnd seine Jünger bey jm / fraget er sie / vnd sprach / Wer sagen die Leute das ich sey?
+9:19 Sie antworten / vnd sprachen / Sie sagen / du seiest Johannes der Teuffer / Etliche aber / Du seiest Elias / Etliche aber / es sey der alten Propheten einer aufferstanden.
+9:20 Er aber sprach zu jnen / Wer saget jr aber das ich sey? Da antwortet Petrus / vnd sprach / Du bist der Christ Gottes.
+9:21 Vnd er bedrawet sie / vnd gebot / das sie das niemand sagten /
+9:22 Vnd sprach / Denn des menschen Son mus noch viel leiden / vnd verworffen werden von den Eltesten vnd Hohenpriestern / vnd Schrifftgelerten / vnd getödtet werden / Vnd am dritten tage aufferstehen.
+XREF: Mat. 16; Mar. 8; Mat. 17; Mar. 9.
+9:23 DA sprach er zu jnen allen / Wer mir folgen wil / der verleugne sich selbs / vnd neme sein Creutz auff sich teglich / vnd folge mir nach.
+9:24 Denn wer sein Leben erhalten wil / der wird es verlieren / Wer aber sein Leben verleuret vmb Meinen willen / der wirds erhalten.
+9:25 Vnd was nutz hette der Mensch / ob er die gantze Welt gewünne / Vnd verlüre sich selbs / oder beschediget sich selbs?
+9:26 Wer sich aber mein vnd meiner wort schemet / Des wird sich des menschen Son auch schemen / wenn er komen wird in seiner Herrligkeit / vnd seines Vaters vnd der heiligen Engel.
+9:27 Jch sage euch aber warlich / Das etliche sind von denen / die hie stehen / die den Tod nicht schmecken werden / bis das sie das reich Gottes sehen.
+XREF: Mat. 16; Mar. 8.
+9:28 VND es begab sich nach diesen Reden bey acht tagen / das er zu sich nam / Petrum / Johannem vnd Jacobum / vnd gieng auff einen Berg zu beten.
+9:29 Vnd da er betet / ward die gestalt seines Angesichts anders / vnd sein Kleid ward weis vnd glentzet.
+9:30 Vnd sihe / zween Menner redeten mit jm / welche waren Moses vnd Elias /
+9:31 die erschienen in Klarheit / vnd redeten von dem Ausgang / welchen er solte erfüllen zu Jerusalem.
+NOTE: Das ist / Was er fur ein ende nemen würde.
+9:32 Petrus aber vnd die mit jm waren / waren vol schlaffs. Da sie aber auffwachten / sahen sie seine Klarheit / vnd die zween Menner bey jm stehen.
+XREF: Mat. 17; Mar. 9.
+9:33 VND es begab sich / da die von jm wichen / sprach Petrus zu Jhesu / Meister / hie ist gut sein / Lasset vns drey Hütten machen / Dir eine / Mosi eine / vnd Elias eine / Vnd wuste nicht was er redet.
+9:34 Da er aber solchs redet / kam eine Wölcken / vnd vberschattet sie / Vnd sie erschracken / da sie die wolcke vberzog.
+9:35 Vnd es fiel eine stimme aus der Wolcken / die sprach / Dieser ist mein lieber Son / Den solt jr hören.
+9:36 Vnd in dem solche stimme geschach / funden sie Jhesum alleine. Vnd sie verschwiegen vnd verkündigeten niemand nichts in den selbigen tagen / was sie gesehen hatten.
+9:37 ES begab sich aber den tag hernach / da sie von dem Berge kamen / kam jnen entgegen viel Volcks.
+9:38 Vnd sihe / ein Man vnter dem Volck rieff / vnd sprach / Meister / ich bitte dich / besihe doch meinen Son / Denn er ist mein einiger son.
+9:39 Sihe / der Geist ergreifft jn / So schreiet er als bald / vnd reisset jn / das er schewmet / vnd mit not weichet er von jm / wenn er jn gerissen hat /
+9:40 Vnd ich habe deine Jünger gebeten / das sie jn austrieben / vnd sie kundten nicht.
+9:41 Da antwortet Jhesus / vnd sprach / O du vngleubige vnd verkerte Art / wie lange sol ich bey euch sein / vnd euch dulden? Bringe deinen Son her.
+9:42 Vnd da er zu jm kam / Reis jn der Teufel / vnd zerret jn. Jhesus aber bedrawet den vnsaubern Geist / vnd machet den Knaben gesund / vnd gab jn seinem Vater wider.
+9:43 Vnd sie entsatzten sich alle vber der herrligkeit Gottes. DA sie sich aber alle verwunderten / vber allem das er thet / sprach er zu seinen Jüngern /
+XREF: Mat. 17; Mar. 9.
+9:44 Fasset jr zu ewren ohren diese Rede / Denn des menschen Son mus vberantwortet werden in der Menschen hende.
+9:45 Aber das wort vernamen sie nicht / vnd es war fur jnen verborgen / das sie es nicht begriffen. Vnd sie furchten sich jn zu fragen vmb dasselbige wort. Jnf. 18.
+9:46 ES kam auch ein gedancken vnter sie / Welcher vnter jnen der Grössest were.
+9:47 Da aber Jhesus den gedancken jres hertzen sahe / ergreiff er ein Kind / vnd stellete es neben sich /
+9:48 vnd sprach zu jnen / Wer das Kind auffnimpt in meinem Namen / der nimpt Mich auff / vnd wer Mich auffnimpt / der nimpt Den auff / der mich gesand hat. Welcher aber der Kleinest ist vnter euch allen / der wird Gros sein.
+XREF: Mat. 18; Mar. 9.
+9:49 DA antwortet Johannes / vnd sprach / Meister / Wir sahen einen / der treib die Teufel aus in deinem Namen / vnd wir wereten jm / Denn er folget dir nicht mit vns.
+9:50 Vnd Jhesus sprach zu jm / Weret jm nicht / Denn wer nicht wider vns ist / der ist fur vns.
+XREF: Mar. 9.
+9:51 Es begab sich aber / da die zeit erfüllet war / das er solt von hinnen genomen werden / wendet er sein Angesichte stracks gen Jerusalem zu wandeln.
+NOTE: Hie fehet S. Lucas an zu beschreiben den zug Christi gen Jerusalem.
+9:52 Vnd er sandte Boten fur jm hin / Die giengen hin / vnd kamen in einen marckt der Samariter / das sie jm Herberge bestelleten.
+9:53 Vnd sie namen jn nicht an / darumb das er sein Angesichte gewendet hatte zu wandeln gen Jerusalem.
+9:54 Da aber das seine Jünger / Jacobus vnd Johannes sahen / sprachen sie / HErr wiltu / So wollen wir sagen / das fewer vom Himel falle / vnd verzere sie / wie Elias thet?
+9:55 Jhesus aber wandte sich / vnd bedrawet sie / vnd sprach / Wisset jr nicht / welches Geistes kinder jr seid?
+9:56 Des menschen Son ist nicht komen / der menschen Seelen zuuerderben / sondern zu erhalten.
+XREF: 4. Reg. 1.
+9:57 VND sie giengen in einen andern Marckt. Es begab sich aber / da sie auff dem wege waren / sprach einer zu jm / Jch wil dir folgen / wo du hin gehest.
+9:58 Vnd Jhesus sprach zu jm / Die Füchse haben gruben / vnd die Vogel vnter dem Himel haben nester / Aber des Menschen Son hat nicht / da er sein Heubt hin lege.
+XREF: Matt. 8.
+9:59 VND er sprach zu einem andern / Folge mir nach. Der sprach aber / HErr / Erleube mir / das ich zuuor hingehe / vnd meinen Vater begrabe.
+9:60 Aber Jhesus sprach zu jm / Las die Todten jre Todten begraben / Gehe du aber hin vnd verkündige das reich Gottes.
+XREF: Matt. 8.
+9:61 VND ein ander sprach / HErr / Jch wil dir nachfolgen / Aber erleube mir zu vor / das ich einen Abscheid mache mit denen / die in meinem Hause sind.
+9:62 Jhesus sprach zu jm / Wer seine hand an den Pflug leget / vnd sihet zurück / der ist nicht geschickt zum reich Gottes.

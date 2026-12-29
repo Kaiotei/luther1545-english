@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 29
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 VND der erste tag des siebenden Monden / sol bey euch heilig heissen / das jr zusamen kompt / kein diensterbeit solt jr drinnen thun / Es ist ewr drometen tag.
+NOTE: Fest des 7. Mondens etc.
+29:2 Vnd solt Brandopffer thun zum süssen geruch dem HERRN / einen jungen farren / einen widder / sieben jerige lemmer on wandel.
+29:3 Dazu jr Speisopffer / drey zehenden semelmelhs mit öle gemenget zu dem farren / zwo zehenden zu dem widder /
+29:4 Vnd ein zehenden auff ein jglich lamb der siebenden lemmer.
+29:5 Auch einen zigenbock zum Sündopffer / euch zu versünen /
+29:6 vber das Brandopffer des monden vnd sein Speisopffer / vnd vber das tegliche Brandopffer mit seinem Speisopffer / vnd mit jrem Tranckopffer / nach jrem Rechten zum süssen geruch / Das ist ein opffer dem HERRN.
+29:7 DER zehende tag dieses siebenden monden / sol bey euch auch heilig heissen / das jr zusamen kompt / vnd solt ewre Leibe casteien / vnd kein erbeit drinnen thun /
+29:8 Sondern Brandopffer dem HERRN zum süssen geruch opffern / Einen jungen farren / einen widder / sieben jerige lemmer on wandel.
+29:9 Mit jren Speisopffern / drey zehenden semelmelhs mit öle gemengt zu dem farren / zwo zehenden zu dem widder /
+29:10 vnd ein zehenden ja zu einem der sieben lemmer.
+29:11 Da zu einen zigenbock zum Sündopffer / vber das Sündopffer der versünung vnd das tegliche Brandopffer / mit seinem Speisopffer / vnd mit jrem Tranckopffer.
+29:12 DER funffzehende tag des siebenden monden / sol bey euch heilig heissen / das jr zusamen kompt / Kein diensterbeit solt jr drinnen thun / vnd solt dem HERRN sieben tage feiren.
+29:13 Vnd solt dem HERRN Brandopffer thun / zum opffer des süssen geruchs dem HERRN / Dreizehen junge Farren / zween Widder / vierzehen jerige Lemmer on wandel.
+29:14 Sampt jrem Speisopffer / drey zehenden semelmelhs mit öle gemenget / ja zu einem der dreyzehen farren / zween zehenden / ja zu einem der zweien widder /
+29:15 vnd ein zehenden / ja zu einem der vierzehen lemmer.
+29:16 Da zu einen zigenbock zum Sündopffer / vber das tegliche Brandopffer mit seinem Speisopffer / vnd seinem Tranckopffer.
+XREF: Leui. 3.
+29:17 AM andern tag / zwelff junge farren / zween widder / vierzehen jerige lemmer on wandel /
+29:18 Mit jrem Speisopffer vnd Tranckopffer zu den farren / zu den widdern / vnd zu den lemmern / in jrer zal nach dem Recht.
+29:19 Da zu einen zigenbock zum Sündopffer / vber das tegliche Brandopffer / mit seinem Speisopffer / vnd mit jrem Tranckopffer.
+29:20 AM dritten tage / eilff Farren / zween Widder / vierzehen jerige Lemmer on wandel /
+29:21 Mit jren Speisopffern vnd Tranckopffern / zu den farren / zu den widdern / vnd zu den lemmern / in jrer zal nach dem Recht.
+29:22 Da zu einen bock zum Sündopffer / vber das tegliche Brandopffer / mit seinem Speisopffer vnd seinem Tranckopffer.
+29:23 AM vierden tage / zehen Farren / zween Widder / vierzehen jerige Lemmer on wandel /
+29:24 Sampt jren Speisopffern vnd Tranckopffern / zu den farren / zu den widdern / vnd zu den lemmern in jrer zal nach dem Recht.
+29:25 Da zu einen zigenbock zum Sündopffer / vber das tegliche Brandopffer / mit seinem Speisopffer vnd seinem Tranckopffer.
+29:26 AM fünfften tage / neun Farren / zween Widder / vierzehen jerige Lemmer on wandel /
+29:27 Sampt jren Speisopffern vnd Tranckopffern zu den farren / zu den widdern / vnd zu den lemmern / in jrer zal nach dem Recht.
+29:28 Da zu einen zigenbock zum Sündopffer / vber das tegliche Brandopffer / mit seinem Speisopffer vnd seinem Tranckopffer.
+29:29 AM sechsten tage / acht Farren / zween Widder / vierzehen jerige Lemmer on wandel /
+29:30 Sampt jren Speisopffern vnd Tranckopffern zu den farren / zu den widdern / vnd zu den lemmern in jrer zal nach dem Recht.
+29:31 Da zu einen bock zum Sündopffer / vber das tegliche Brandopffer / mit seinem Speisopffer vnd seinem Tranckopffer.
+29:32 AM siebenden tage / sieben Farren / zween Widder / vierzehen jerige Lemmer on wandel /
+29:33 Sampt jren Speisopffern vnd Tranckopffern zu den farren / zu den widdern / vnd zu den lemmern / in jrer zal / nach dem Recht.
+29:34 Da zu einen bock zum Sündopffer / vber das tegliche Brandopffer / mit seinem Speisopffer vnd seinem Tranckopffer.
+29:35 AM achten / sol der tag der Versamlung sein / kein Diensterbeit solt jr drinnen thun.
+NOTE: (Ezereth) Versamlung / als auffm Kirchoff versamlet vnd beschlossen / vt liceat audire maledictiones etc. Deut. 28.
+29:36 Vnd solt Brandopffer opffern / zum opffer des süssen geruchs dem HERRN / Einen Farren / einen Widder / sieben jerige Lemmer on wandel /
+29:37 Sampt jren Speisopffern vnd Tranckopffern / zu den farren / zu den widdern / vnd zu den lemmern / in jrer zal / nach dem Recht.
+29:38 Da zu einen bock zum Sündopffer / vber das tegliche Brandopffer / mit seinem Speisopffer vnd seinem Tranckopffer.
+29:39 SOlchs solt jr dem HERRN thun auff ewr Fest / ausgenomen / was jr gelobd vnd freiwillig gebt zu Brandopffern / Speisopffern / Tranckopffern vnd Danckopffern.

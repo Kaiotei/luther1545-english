@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 1
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJS sind die Geschichte Nehemja / des sons Hachalja. Es geschach im monden Chislef des zwenzigsten jars / das ich war zu Susan auff dem Schlos /
+1:2 kam Hanani einer meiner brüder / mit etlichen Mennern aus Juda / Vnd ich fraget sie / Wie es den Jüden gienge / die errettet vnd vberig waren von dem Gefengnis / vnd wie es zu Jerusalem gienge?
+1:3 Vnd sie sprachen zu mir / Die vbrigen von dem Gefengnis sind daselbs im Lande in grossem vnglück vnd schmach / Die mauren Jerusalem sind zubrochen / vnd jre Thor mit fewr verbrand.
+1:4 Da ich aber solche wort höret / sas ich vnd weinet / vnd trug leid zween tage / vnd fastet vnd betet fur dem Gott von Himel /
+1:5 vnd sprach. Ah HERR Gott von Himel / grosser vnd schrecklicher Gott / der da helt den Bund vnd barmhertzigkeit denen / die jn lieben / vnd seine Gebot halten /
+NOTE: Nehemia Gebet.
+1:6 Las doch deine Ohren auffmercken / vnd deine Augen offen sein / das du hörest das gebet deines Knechts / das ich nu fur dir bete tag vnd nacht / fur die kinder Jsrael deine Knechte / vnd bekenne die sünde der kinder Jsrael / die wir an dir gethan haben / vnd ich vnd meins Vaters haus haben auch gesündiget.
+1:7 Wir sind verruckt worden / Das wir nicht gehalten haben die Gebot / Befelh vnd Rechte / die du geboten hast deinem knecht Mose.
+1:8 GEdenck aber doch des worts / das du deinem knecht Mose gebotest / vnd sprachest / Wenn jr euch vergreifft / So wil ich euch vnter die Völcker strewen.
+1:9 Wo jr euch aber bekeret zu mir / vnd haltet meine Gebot / vnd thut sie / vnd ob jr verstossen weret bis an der Himel ende / So wil ich euch doch von dannen versamlen / vnd wil euch bringen an den Ort / den ich erwelet habe / das mein Name daselbs wone.
+1:10 Sie sind doch ja deine Knechte vnd dein Volck / die du erlöset hast / durch deine grosse Krafft vnd mechtige Hand.
+1:11 Ah HERR / las deine Ohren auffmercken auff das gebet deines Knechtes / vnd auffs gebet deiner Knechte / die da begern deinen Namen zu fürchten / vnd las deinem Knechte heute gelingen / vnd gib jm barmhertzigkeit fur diesem Manne / Denn ich war des königs Schencke.
+XREF: Deut. 12.

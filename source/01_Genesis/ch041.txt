@@ -1,0 +1,76 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 41
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+41:1 VND nach zweien jaren hatte Pharao einen Trawm / Wie er stünde am wasser /
+NOTE: Treume Pharao.
+41:2 vnd sehe aus dem wasser steigen sieben schöne fette Küe / vnd giengen an der weide im grase.
+41:3 Nach diesen / sahe er ander sieben küe aus dem wasser auffsteigen / die waren heslich vnd mager / vnd traten neben die Küe an das vfer am wasser /
+41:4 Vnd die heslichen vnd magere frassen die sieben schönen fette Küe / Da erwacht Pharao.
+41:5 VND er schlieff wider ein / vnd jm treumet abermal / vnd sahe / Das sieben Ehern wuchsen aus einem Halm vol vnd dicke.
+41:6 Darnach sahe er sieben dünne vnd versengete Ehern auffgehen /
+41:7 Vnd die sieben mager Ehern verschlungen die sieben dicke vnd volle Ehern. Da erwachet Pharao / vnd merckt / das ein Traum war.
+41:8 Vnd da es morgen ward / war sein Geist bekümmert / vnd schicket aus / vnd lies ruffen alle Warsager in Egypten vnd alle Weisen / vnd erzelet jnen seine Treume / Aber da war keiner / der sie dem Pharao deuten kundte.
+41:9 DA redet der öberste Schencke zu Pharao / vnd sprach / Jch gedencke heute an meine sünde /
+41:10 Da Pharao zornig ward vber seine Knechte / vnd mich mit dem öbersten Becker ins Gefengnis legt / ins Hofemeisters hause /
+41:11 Da treumet vns beiden in einer nacht einem jglichen sein Traum / des deutung jn betraff.
+41:12 Da war bey vns ein ebreischer Jüngling / des Hofemeisters knecht / dem erzeleten wirs / Vnd er deutet vns vnsere Treume / einem jglichen nach seinem Traum.
+41:13 Vnd wie er vns deutet / so ists ergangen / Denn ich bin wider an mein Ampt gesetzt / vnd jener ist gehenckt.
+41:14 DA sandte Pharao hin / vnd lies Joseph ruffen / Vnd liessen jn eilend aus dem Loch / Vnd er lies sich bescheren / vnd zoch andere Kleider an / vnd kam hin ein zu Pharao.
+NOTE: Joseph wird aus dem Gefengnis los.
+41:15 Da sprach Pharao zu jm / Mir hat ein Traum getreumet / vnd ist niemand / der jn deuten kan / Jch hab aber gehöret von dir sagen / wenn du einen Traum hörest / so kanstu jn deuten.
+41:16 Joseph antwortet Pharao / vnd sprach / Das stehet bey mir nicht / Gott wird doch Pharao gutes weissagen.
+NOTE: Wil sagen / Jch bins nicht / der die Treume gedeutet hat / oder könne / Gott ists / der es durch mich gethan hat / kan dirs auch thun. Dat gloriam Deo / nec tamen negat ministerium suum.
+XREF: Psal. 105.
+41:17 PHArao saget an zu Joseph / Mir treumete / Jch stunde am vfer bey dem Wasser /
+41:18 vnd sahe aus dem wasser steigen sieben schöne fette Küe / vnd giengen an der weide im grase.
+41:19 Vnd nach jnen / sahe ich andere sieben dürre / seer hesliche vnd magere Kühe her aus steigen / Jch hab in gantz Egyptenland nicht so hesliche gesehen.
+41:20 Vnd die sieben magere vnd hesliche Küe / frassen auff die sieben ersten fette Küe.
+41:21 Vnd da sie die hinein gefressen hatten / mercket mans nicht an jnen / das sie die gefressen hatten / vnd waren heslich gleich wie vorhin / Da wachet ich auff.
+41:22 VND sahe aber mal in meinem Traum / sieben Ehern auff einem Halm wachsen / vol vnd dicke.
+41:23 Darnach giengen auff sieben dürre Ehern / dünne vnd versenget /
+41:24 Vnd die sieben dünne Ehern verschlungen die sieben dicke Ehren / Vnd ich habs den Warsagern gesagt / Aber die könnens mir nicht deuten.
+41:25 JOseph antwortet Pharao / Beide treume Pharao sind einerley / Denn Gott verkündiget Pharao / was er fur hat.
+NOTE: Joseph deutet Pharao sein Treume.
+41:26 Die sieben schöne Küe / sind sieben jar / Vnd die sieben gute Ehern / sind auch die sieben jar / Es ist einerley Traum.
+41:27 Die sieben magere vnd hesliche Küe / die nach jenen auffgestigen sind / das sind sieben jar / Vnd die sieben magere vnd versengete Ehren / sind sieben jar Thewre zeit.
+41:28 Das ist nu / das ich gesagt habe zu Pharao / Das Gott Pharao zeiget / was er fur hat.
+41:29 SJhe / sieben reiche jar werden komen in gantz Egyptenlande.
+41:30 Vnd nach den selben werden sieben jar Thewrezeit komen / das man vergessen wird aller solcher fülle in Egyptenlande / Vnd die Thewrezeit wird das Land verzehren /
+41:31 das man nichts wissen wird von der fülle im Lande / fur der Thewrenzeit / die her nach kompt / denn sie wird fast schweer sein.
+41:32 Das aber dem Pharao zum andern mal getreumet hat / bedeut / Das solchs Gott gewislich vnd eilend thun wird.
+41:33 NV sehe Pharao nach einem verstendigen vnd weisen Man / den er vber Egyptenland setze /
+41:34 vnd schaffe / das er Amptleute verordne im Lande / vnd neme den Fünfften in Egyptenlande / in den sieben reichen jaren /
+41:35 vnd samle alle Speise der guten Jare / die komen werden / Das sie Getreide auffschütten in Pharao kornheuser zum Vorrat in den Stedten / vnd verwarens /
+41:36 Auff das man Speise verordnet finde dem Lande in den sieben thewren Jaren / die vber Egyptenland komen werden / das nicht das Land fur Hunger verderbe.
+41:37 DJE rede gefiel pharao vnd allen seinen Knechten wol.
+41:38 Vnd Pharao sprach zu seinen knechten / Wie kündten wir einen solchen Man finden / in dem der geist Gottes sey?
+41:39 Vnd sprach zu Joseph / Weil dir Gott solches alles hat kund gethan / ist keiner so verstendig vnd weise als du.
+41:40 Du solt vber mein Haus sein / vnd deinem wort sol alle mein Volck gehorsam sein / Alleine des königlichen Stuels wil ich höher sein denn du.
+41:41 VND weiter sprach Pharao zu Joseph / Sihe / Jch habe dich vber gantz Egyptenland gesetzt.
+NOTE: Joseph wird hoch erhaben vnd geehret / nach seinem grossen vnglück vnd leide.
+41:42 Vnd that seinen Ring von seiner Hand / vnd gab jn Joseph an seine Hand / vnd kleidet jn mit weisser Seiden / vnd hieng jm ein gülden Keten an seinen Hals.
+41:43 Vnd lies jn auff seinem andern Wagen fahren / vnd lies vor jm her ausruffen / Der ist des Landesuater. Vnd setzt jn vber gantz Egyptenland.
+NOTE: Was Abrech heisse / lassen wir die Zencker suchen bis an den Jüngstentage / wollens die weil verstehen / wie es gedeudscht ist.
+41:44 Vnd Pharao sprach zu Joseph / Jch bin Pharao / on dein willen sol niemand seine Hand oder seinen Fus regen in gantz Egyptenland.
+41:45 Vnd nennet jn / den heimlichen Rat / Vnd gab jm ein weib Asnath die tochter Potiphera des Priesters zu On. Also zog Joseph aus / das land Egypten zu besehen /
+NOTE: Asnath Josephs weib.
+41:46 Vnd er war dreissig jar alt / da er fur Pharao stund / dem könige in Egypten / Vnd fuhr aus von Pharao / vnd zoch durch gantz Egyptenland.
+41:47 Vnd das Land thet also die sieben reichen Jar /
+41:48 vnd samleten alle Speise der sieben jar / so im lande Egypten waren / vnd theten sie in die Stedte. Was fur Speise auff dem felde einer jglichen Stad vmbher wuchs / das theten sie hinein /
+41:49 Also schüttet Joseph das Getreide auff / vber die mas viel / wie sand am meer / also / das er auffhöret zu zelen / denn man kunds nicht zelen.
+41:50 VND Joseph wurden zween Söne geboren / ehe denn die Thewrezeit kam / welche gebar jm Asnath / Potiphera des Priesters zu On tochter.
+41:51 Vnd hies den ersten Manasse / Denn Gott (sprach er) hat mich lassen vergessen alles meines vnglücks / vnd alle meines Vaters hauses.
+NOTE: Heisst vergessen.
+41:52 Den andern hies er / Ephraim / Denn Gott (sprach er) hat mich lassen wachsen in dem lande meines elends.
+NOTE: Heisst gewachsen.
+41:53 DA nu die sieben reiche Jar vmb waren im lande Egypten /
+41:54 Da fiengen an die sieben thewre Jar zu komen / da Joseph von gesagt hatte. Vnd es ward eine Thewrung in allen Landen / Aber in gantz Egyptenland war Brot.
+NOTE: Thewrung 7. jar lang zu Jacobs zeiten.
+41:55 Da nu das gantze Egyptenland auch hunger leid / schrey das volck zu Pharao vmb brot. Aber Pharao sprach zu allen Egyptern / Gehet hin zu Joseph / Was euch der saget / das thut.
+41:56 Als nu im gantzen lande Thewrung war / thet Joseph allenthalben Kornheuser auff / vnd verkauffte den Egyptern / Denn die Thewrung ward je lenger je grösser im Lande.
+41:57 Vnd alle Land kamen in Egypten zu keuffen bey Joseph / Denn die Thewrung war gros in allen Landen.

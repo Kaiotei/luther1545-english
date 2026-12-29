@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 12
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 And Rehabeam moved to Sichem, for all Jsrael had come to Sichem to make him king.
+NOTE: Rehabeam king in Juda, etc.
+12:2 And Jerobeam the son of Nebat heard it, when he was still in Egypten (where he had fled from King Salomo), and remained in Egypten.
+12:3 And they sent and had him called. And Jerobeam, together with the whole congregation of Jsrael, came and spoke with Rehabeam, and said:
+12:4 Your father has made our yoke too hard. So now make the hard service and the heavy yoke lighter that he has laid upon us, and we will be subject to you.
+12:5 But he said to them: Go away until the third day, then come back to me. And the people went away.
+XREF: 2. Par. 10.
+12:6 And King Rehabeam held counsel with the elders who stood before his father Salomo while he lived, and said: How do you counsel, that we give this people an answer?
+12:7 They said to him: If you will do this people a service today, and be at their will and hear them, and give them good words, then they will be subject to you all your life long.
+12:8 But he forsook the counsel of the elders that they had given him, and held counsel with the young men who had grown up with him and stood before him.
+XREF: Eccl. 47.
+12:9 And he said to them: What do you counsel, that we answer this people who have said to me: Make the yoke lighter that your father has laid on us?
+12:10 And the young men who had grown up with him said to him: You shall say thus to the people who say to you, Your father has made our yoke too heavy, make it lighter for us: My smallest finger shall be thicker than my father's loins.
+12:11 Now, my father has loaded a heavy yoke on you, but I will make it still more over you. My father has chastised you with whips; I will chastise you with scorpions.
+12:12 So Jerobeam, together with all the people, came to Rehabeam on the third day, as the king had said and spoken: Come back to me on the third day.
+12:13 And the king gave the people a hard answer, and forsook the counsel that the elders had given him,
+12:14 and spoke with them according to the counsel of the young men, and said: My father has made your yoke heavy, but I will make it still more over you. My father has chastised you with whips, but I will chastise you with scorpions.
+12:15 So the king did not obey the people, for it was so turned by the LORD, so that he might confirm his word that he had spoken through Ahia of Silo to Jerobeam the son of Nebat.
+XREF: Sup. 11.
+12:16 But when all Jsrael saw that the king would not hear them, the people gave the king an answer and said: What part then do we have in Dauid, or inheritance in the son of Jsai? Jsrael, take yourself to your huts. So now see to your own house, Dauid. So Jsrael went into its huts,
+12:17 so that Rehabeam reigned only over the children of Jsrael who dwelt in the cities of Juda.
+12:18 And when King Rehabeam sent Adoram the rent-master, all Jsrael threw him to death with stones. But King Rehabeam climbed quickly onto a chariot, that he might flee to Jerusalem.
+NOTE: Adoram.
+12:19 So Jsrael fell away from the house of Dauid, until this day.
+NOTE: Falling away of Jsrael from Juda.
+12:20 Now when all Jsrael heard that Jerobeam had come back, they sent and had him called to the whole congregation, and made him king over all Jsrael. And no one followed the house of Dauid except the tribe of Juda alone.
+NOTE: Jerobeam king over Jsrael.
+12:21 And when Rehabeam came to Jerusalem, he gathered the whole house of Juda and the tribe of BenJamin, a hundred and eighty thousand young warlike men, to fight against the house of Jsrael and to bring the kingdom back to Rehabeam the son of Salomo.
+12:22 But the word of God came to Semaja the man of God and said:
+NOTE: Semaja the prophet.
+12:23 Say to Rehabeam the son of Salomo, the king of Juda, and to the whole house of Juda and BenJamin, and to the other people, and speak:
+12:24 Thus says the LORD: You shall not move up and fight against your brothers the children of Jsrael. Let each one go back home, for such has happened from me. And they obeyed the word of the LORD and turned around, so that they went away, as the LORD had said.
+12:25 But Jerobeam built Sichem on the mountains of Ephraim and dwelt in it, and moved out from there and built Pnuel.
+NOTE: Sichem. Pnuel.
+12:26 But Jerobeam thought in his heart: The kingdom will now fall back to the house of Dauid,
+12:27 if this people is to go up to make sacrifices in the house of the LORD at Jerusalem; and the heart of the people will turn to their lord Rehabeam the king of Juda, and they will slay me and fall back to Rehabeam the king of Juda.
+12:28 And the king held counsel, and made two golden calves, and said to them: It is too much for you to go up to Jerusalem. See, there are your gods, Jsrael, who have led you out of Egyptenland.
+NOTE: Jerobeam's calves.
+12:29 And he set one at BethEl, and the other he put at Dan.
+12:30 And that turned into sin, for the people went before the one as far as Dan.
+12:31 He also made a house of the high places, and made priests from the lowest in the people, who were not of the children of Leui.
+12:32 And he made a feast on the fifteenth day of the eighth month, like the feast in Juda, and sacrificed on the altar. So he did at BethEl, that one sacrificed to the calves that he had made. And he founded at BethEl the priests of the high places that he had made.
+12:33 And he sacrificed on the altar (which he had made) at BethEl on the fifteenth day of the eighth month, which he had devised out of his own heart. And he made feasts for the children of Jsrael, and sacrificed on the altar, that one should burn incense.

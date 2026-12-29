@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 18
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 And the LORD spoke with Mose and said,
+18:2 Speak with the children of Jsrael and say to them: I am the LORD your God.
+18:3 You shall not do according to the works of the land of Egypten, in which you have dwelt, nor according to the works of the land of Canaan, into which I will lead you. You shall also not conduct yourselves according to their ways,
+18:4 but according to my rights you shall do, and my statutes you shall keep, that you walk in them; for I am the LORD your God.
+18:5 Therefore you shall keep my statutes and my rights. For whatever human does them will live by them; for I am the LORD.
+XREF: Rom. 10.; Galt. 3.
+18:6 No one shall go near to his nearest blood-relative to bare her shame; for I am the LORD.
+18:7 You shall not bare the shame of your father and of your mother. She is your mother; therefore you shall not bare her shame.
+18:8 You shall not bare the shame of your father's wife, for it is your father's shame.
+18:9 You shall not bare the shame of your sister, who is your father's or your mother's daughter, born at home or outside.
+18:10 You shall not bare the shame of your son's or your daughter's daughter, for it is your shame.
+18:11 You shall not bare the shame of the daughter of your father's wife, who is born to your father and is your sister.
+18:12 You shall not bare the shame of your father's sister, for she is your father's nearest blood-relative.
+18:13 You shall not bare the shame of your mother's sister, for she is your mother's nearest blood-relative.
+18:14 You shall not bare the shame of your father's brother, by taking his wife; for she is your aunt.
+18:15 You shall not bare the shame of your daughter-in-law, for she is your son's wife; therefore you shall not bare her shame.
+18:16 You shall not bare the shame of your brother's wife, for she is your brother's shame.
+18:17 You shall not bare the shame of your wife together with her daughter, nor take her son's daughter or daughter's daughter to bare her shame; for she is her nearest blood-relative, and it is a vice.
+18:18 You shall also not take your wife's sister beside her, to bare her shame, against her, while she still lives.
+18:19 You shall not go to the woman while she has her sickness, in her uncleanness, to bare her shame.
+18:20 You shall also not lie with your neighbor's wife, to give her seed, by which you defile yourself with her.
+18:21 You shall also not give of your seed, that it be burned to the Molech, so that you do not profane the name of your God; for I am the LORD.
+NOTE: Was an idol to whom they burned their own children in service, as Manasse, the king of Juda, did; and they meant to serve God with it, as Abraham when he offered Jsaac his son. But because God had not commanded it to them as to Abraham, it was wrong. Therefore God says here that his name is profaned by it, for it happened under God's name and yet was devilish. As also now cloister vows and other human ordinances ruin many people under the divine name, as if it were service of God.
+XREF: Leui. 20.; 1. Reg. 18.
+18:22 You shall not lie with boys as with a woman, for it is an abomination.
+18:23 You shall also not lie with any animal, that you be defiled with it. And no woman shall have to do with an animal, for it is an abomination.
+XREF: Exod. 26.
+18:24 You shall not defile yourselves in any of these. For in all these the heathen have defiled themselves, whom I will thrust out before you,
+18:25 and the land is defiled by it. And I will visit their misdeed on them, so that the land spews out its inhabitants.
+18:26 Therefore keep my statutes and rights, and do none of these abominations, neither the native nor the stranger among you.
+18:27 For all such abominations the people of this land who were before you have done, and have defiled the land,
+18:28 so that the land does not spew you out also when you defile it, just as it has spewed out the heathen who were before you.
+18:29 For whoever does these abominations, their souls shall be rooted out from their people.
+18:30 Therefore keep my statutes, so that you do not do according to the abominable customs that were before you, that you be not defiled by them; for I am the LORD your God.

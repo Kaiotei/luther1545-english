@@ -1,0 +1,69 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 6
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 And it happened on an after-Sabbath, that he went through the grain, and his disciples plucked ears, and ate, and rubbed them with their hands.
+NOTE: Just as we call Tuesday the after-Monday, so the Jews called the second day after the high Sabbath the after-Sabbath. As can well be taken from Matthew 28.
+6:2 But some of the Pharisees said to them, Why do you do what is not fitting to do on the Sabbaths?
+6:3 And Jhesus answered and said to them, Have you not read what Dauid did, when he hungered, and those who were with him?
+6:4 How he went into the house of God, and took show-bread, and ate, and also gave to those who were with him, which yet no one dared to eat, except the priests alone.
+6:5 And he said to them, The son of man is a Lord also of the Sabbath.
+XREF: Matt. 12; Mar. 2; 1. Reg. 21.
+6:6 But it happened on another Sabbath, that he went into the school, and taught. And there was a human whose right hand was withered.
+6:7 But the Scripture-learned and Pharisees watched him, whether he would also heal on the Sabbath, so that they might find a case against him.
+6:8 But he marked their thoughts, and said to the human with the dry hand, Stand up, and step forth. And he stood up, and stepped there.
+6:9 Then Jhesus said to them, I ask you, what is fitting to do on the Sabbaths, good or evil? To keep life, or to ruin it?
+6:10 And he looked around at them all, and said to the human, Stretch out your hand. And he did it. Then his hand was brought back to right for him, healthy like the other.
+6:11 But they became wholly senseless, and took counsel with one another what they would do to him.
+XREF: Matt. 12; Mar. 3.
+6:12 But it happened at that time that he went onto a mountain to pray, and he stayed overnight in the prayer to God.
+6:13 And when it became day, he called his disciples, and chose out twelve of them, whom he also names apostles:
+6:14 Simon, whom he names Petrus, and Andreas his brother, Jacobus and Johannes, Philippus and Bartholomeus,
+6:15 Mattheus and Thomas, Jacobus the son of Alpheus, Simon called Zelotes,
+6:16 Judas the son of Jacobus, and Judas Jscharioth the betrayer.
+XREF: Mat. 10; Mar. 3.
+6:17 And he went down with them, and stood on a place in the field, and the heap of his disciples, and a great multitude of the people, from all the Jewish land and Jerusalem, and Tyre, from Sidon, which lies at the sea,
+6:18 who had come to hear him, and that they be healed of their plagues. And those who were driven about by unclean spirits became healthy.
+6:19 And all the people desired to touch him, for power went from him, and healed them all.
+6:20 And he lifted his eyes up over his disciples, and said, Blessed are you poor, for the kingdom of God is yours.
+6:21 Blessed are you who hunger here, for you shall be satisfied. Blessed are you who weep here, for you will laugh.
+6:22 Blessed are you, when the humans hate you, and set you apart, and revile you, and reject your name as a wicked one, for the son of man's sake.
+6:23 Then rejoice and leap, for see, your reward is great in heaven. Their fathers did the same to the prophets also.
+6:24 But against that, woe to you rich, for you have your comfort away.
+6:25 Woe to you who are full, for you will hunger. Woe to you who laugh here, for you will weep and howl.
+6:26 Woe to you, when everyone speaks well of you. Their fathers did the same to the false prophets also.
+XREF: Mat. 5.
+6:27 But I say to you who listen, Love your enemies. Do good to those who hate you.
+6:28 Bless those who curse you. Pray for those who injure you.
+6:29 And whoever strikes you on one cheek, offer him the other also. And whoever takes your cloak, do not refuse him the coat also.
+6:30 Whoever asks you, give to him. And whoever takes what is yours, do not demand it back.
+6:31 And as you want the people to do to you, so do also to them.
+XREF: Mat. 5; Mat. 7.
+6:32 And if you love those who love you, what thanks do you have from it? For the sinners also love their lovers.
+6:33 And if you do good to those who do you good, what thanks do you have from it? For the sinners also do the same.
+6:34 And if you lend to those from whom you hope to take, what thanks do you have from it? For the sinners also lend to the sinners, so that they take the like back.
+6:35 But rather, love your enemies. Do good, and lend, so that you hope nothing for it. Then your reward will be great, and you will be children of the All-highest. For he is kind over the unthankful and the wicked.
+NOTE: Whoever lends or does good to his enemy teaches himself that he need not hope nor wait for anything for it. But no one does that except a Christian.
+6:36 Therefore be merciful, as your Father also is merciful.
+6:37 Do not judge, then you also will not be judged. Do not condemn, then you will not be condemned. Forgive, then it will be forgiven you.
+6:38 Give, then it will be given to you. A full, pressed, shaken, and overflowing measure one will give into your lap. For with the very measure with which you measure, one will measure back to you.
+XREF: Mat. 7.
+6:39 And he told them a parable. Can a blind man also show the way to a blind man? Will they not both fall into the pit?
+6:40 The disciple is not over his master. When the disciple is like his master, then it is complete.
+NOTE: That is, when it goes with the disciple as with the master, then it goes right.
+6:41 But why do you see a splinter in your brother's eye, and not become aware of the beam in your eye?
+6:42 Or how can you say to your brother, Hold still, brother, I will pull the splinter out of your eye, and you yourself do not see the beam in your eye? You hypocrite, first pull the beam out of your eye, and then see to it that you pull the splinter out of your brother's eye.
+XREF: Matt. 15.
+6:43 For there is no good tree that bears rotten fruit, and no rotten tree that bears good fruit.
+6:44 Each tree is known by its own fruit. For one does not gather figs from the thorns, and one also does not gather grapes from the hedges.
+6:45 A good human brings good forth out of the good treasure of his heart. And a wicked human brings evil forth out of the evil treasure of his heart. For of what the heart is full, of that the mouth runs over.
+XREF: Mat. 7; Mat. 12.
+6:46 But why do you call me Lord, Lord, and do not do what I say to you?
+6:47 Whoever comes to me, and hears my speech, and does it, I will show you whom he is like.
+6:48 He is like a human who built a house, and dug deep, and laid the foundation on the rock. But when a water came, the stream tore toward the house, and could not move it, for it was founded on the rock.
+6:49 But whoever hears and does not do is like a human who built a house on the earth without a foundation. And the stream tore toward it, and it soon fell, and the house took a great tear.
+XREF: Matt. 7.

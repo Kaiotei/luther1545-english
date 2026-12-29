@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — 1 Corinthians (1 Korinther) 13
+# German short name: 1Kor
+# Folder: 46_1_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 If I spoke with the tongues of humans and of angels, and did not have love, then I would be a droning brass or a ringing bell.
+13:2 And if I could prophesy, and knew all mysteries and all knowledge, and had all faith, so that I moved mountains, and did not have love, then I would be nothing.
+NOTE: Although faith alone makes righteous, as St. Paulus drives everywhere, yet where love does not follow, the faith would certainly not be right, even if it did wonders.
+13:3 And if I gave all my possessions to the poor, and let my body burn, and did not have love, then it would be of no use to me.
+13:4 Love is long-suffering and friendly; love is not envious; love does not practice wantonness; it does not puff itself up;
+13:5 it does not behave unseemly; it does not seek its own; it does not let itself be embittered; it does not strive after harm;
+NOTE: As the angry, stubborn, impatient heads do.
+13:6 it does not rejoice in unrighteousness, but it rejoices in the truth;
+13:7 It bears everything, it believes everything, it hopes everything, it endures everything.
+13:8 Love does not become weary. The prophecies must cease, and the tongues cease, and the knowledge will also cease.
+NOTE: That is, it does not leave off doing good, whether one does it love or grief, but holds firm with doing good, and does not become otherwise.
+13:9 For our knowing is piecework, and our prophesying is piecework.
+NOTE: Although in faith we have everything, and know what God is and gives us, yet that same knowing is still piecework, and imperfect compared with the coming clarity.
+13:10 But when the perfect comes, then the piecework will cease.
+13:11 When I was a child, I spoke like a child, and was clever like a child, and had childish schemes. But when I became a man, I put off what was childish.
+13:12 We see now through a mirror in a dark word, but then from face to face. Now I know it piece by piece, but then I will know just as I am known.
+13:13 But now remain faith, hope, love, these three, but love is the greatest among them.
+NOTE: Love does not make righteous, but faith, Ro. 1. But since faith and hope deal toward God and only receive good, and moreover must cease, but love deals toward the neighbor and only does good, and moreover remains eternally, it is greater, that is, wider, more active, and more truthful.

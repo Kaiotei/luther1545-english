@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 103
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+103:1 Ein Psalm Dauids. Lobe den HERRN meine Seele / Vnd was in mir ist / seinen heiligen Namen.
+103:2 Lobe den HERRN meine Seele / Vnd vergiss nicht was er mir Guts gethan hat.
+103:3 DEr dir alle deine Sünde vergib / Vnd heilet alle deine Gebrechen.
+103:4 Der dein Leben vom verderben erlöset / Der dich krönet mit Gnade vnd Barmhertzigkeit.
+103:5 Der deinen Mund frölich machet / Vnd du wider Jung wirst / wie ein Adeler.
+103:6 DER HERR schaffet Gerechtigkeit vnd Gericht / Allen die vnrecht leiden.
+103:7 Er hat seine wege Mose wissen lassen / Die kinder Jsrael sein Thun.
+103:8 Barmhertzig vnd Gnedig ist der HERR / Gedültig vnd von grosser Güte.
+XREF: Exo. 34.; Psal. 145.
+103:9 Er wird nicht jmer haddern / Noch ewiglich zorn halten.
+NOTE: Vngnedig sein.
+103:10 Er handelt nicht mit vns nach vnsern Sünden / Vnd vergilt vns nicht nach vnser Missethat.
+103:11 Denn so hoch der Himel vber der Erden ist / Lesst er seine Gnade walten vber die so jn fürchten.
+103:12 So ferne der Morgen ist vom Abend / Lesset er vnser Vbertrettung von vns sein.
+103:13 WJe sich ein Vater vber Kinder erbarmet / So erbarmet sich der HERR vber die / so jn fürchten.
+103:14 DEnn er kennet was für ein Gemecht wir sind / Er gedencket daran / das wir Staub sind.
+NOTE: Wie ein schwach / lose gebew oder zimer / eines kurtzen armen lebens.
+103:15 EJn Mensch ist in seinem Leben wie Gras / Er blüet wie eine Blume auff dem felde.
+103:16 Wenn der Wind darüber gehet / so ist sie nimer da / Vnd jr stete kennet sie nicht mehr.
+NOTE: Das ist / Sie weis nicht mehr von der Blume / noch dencket mehr dran. Jd est / Nullum vestigium aut memoria relinquitur.
+103:17 DJE gnade aber des HERRN weret von ewigkeit zu ewigkeit / vber die so jn fürchten / Vnd seine Gerechtigkeit auff Kinds kind.
+103:18 Bey denen die seinen Bund halten / Vnd gedencken an seine Gebot / das sie darnach thun.
+103:19 DER HERR hat seinen Stuel im Himel bereit / Vnd sein Reich herrschet vber alles.
+103:20 LObet den HERRN jr seine Engel / Jr starcken Helde / die jr seine befelh ausrichtet / Das man höre die stimme seines Worts.
+XREF: Ebre. 1.
+103:21 Lobet des HERRN alle seine Heerscharen / Seine Diener / die jr seinen willen thut.
+103:22 Lobet den HERRN alle seine Werck an allen orten seiner Herrschafft / Lobe den HERRN meine Seele.

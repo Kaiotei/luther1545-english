@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 19
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 A Psalm of Dauid, to sing before.
+19:2 The heavens recount the glory of God, and the firmament proclaims the work of his hands.
+19:3 One day tells it to the other, and one night makes it known to the other.
+19:4 There is no language nor speech where one does not hear their voice.
+19:5 Their line goes out into all lands, and their speech to the end of the world. He has made a hut for the sun in them.
+XREF: Rom. 10.
+19:6 And it goes out like a bridegroom out of his chamber, and rejoices like a hero to run the way.
+19:7 It rises at one end of heaven, and runs around until it comes back to the same end, and nothing remains hidden from its heat.
+19:8 The Law of the LORD is blameless and refreshes the soul. The testimony of the LORD is sure and makes the simple wise.
+19:9 The charges of the LORD are right and make the heart rejoice. The commandments of the LORD are pure and enlighten the eyes.
+19:10 The fear of the LORD is clean and remains forever. The rights of the LORD are true, righteous altogether.
+19:11 They are more costly than gold, and much fine gold; they are sweeter than honey and honeycomb.
+19:12 Your servant too is reminded by them; and whoever keeps them has great wages.
+19:13 Who can notice how often he fails? Forgive me the hidden failings.
+19:14 Keep your servant also from the proud, that they not rule over me; then I will be blameless and remain innocent of great misdeed.
+19:15 Let the speech of my mouth be well pleasing to you, and the talk of my heart before you, LORD, my refuge and my Redeemer.

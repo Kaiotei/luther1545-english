@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 22
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 Dauid went from there and escaped into the cave Adullam. When his brothers heard that, and the whole house of his father, they came down there to him.
+22:2 And all kinds of men gathered to him who were in distress and debt and of troubled heart. And he was their chief, so that about four hundred men were with him.
+XREF: Psal. 57.
+22:3 And Dauid went from there to Mizpe in the land of the Moabites, and said to the king of the Moabites: Let my father and my mother go out and in with you until I learn what God will do with me.
+22:4 And he left them before the king of the Moabites, so that they stayed with him as long as Dauid was in the stronghold.
+22:5 But the prophet Gad said to Dauid: Do not stay in the stronghold, but go and come into the land of Juda. Then Dauid went and came into the forest Hareth.
+22:6 And it came before Saul that Dauid and the men who were with him had come to light. Now as Saul was dwelling at Gibea, under a grove in Rama, he had his spear in his hand, and all his servants stood beside him.
+XREF: Psal. 63.
+22:7 Then Saul said to his servants who stood beside him: Hear, you children of Jemini: Will the son of Jsai also give all of you fields and vineyards, and make all of you chiefs over thousands and over hundreds,
+22:8 that you have all bound yourselves together against me, and there is no one who revealed it to my ears? Since my son has also made a covenant with the son of Jsai. Is there no one among you whom it grieves on my account, and who reveals it to my ears? For my son has stirred up my servant against me, so that he lies in wait for me, as is plain today.
+22:9 Then Doeg the Edomite, who stood beside the servants of Saul, answered and said: I saw the son of Jsai, that he came to Nobe to Ahimelech the son of Ahitob.
+22:10 He asked the LORD for him, and gave him food, and the sword of Goliath the Philistine.
+XREF: Psal. 52.
+22:11 Then the king sent and had Ahimelech the priest called, the son of Ahitob, and his father's whole house, the priests who were at Nobe. And they all came to the king.
+22:12 And Saul said: Hear, you son of Ahitob. He said: Here I am, my lord.
+22:13 And Saul said to him: Why have you made a covenant against me, you and the son of Jsai, that you have given him bread and sword, and asked God for him, that you rouse him to lie in wait for me, as is plain today?
+22:14 Ahimelech answered the king and said: And who is among all your servants like Dauid, who is faithful, and the king's son-in-law, and goes in your obedience, and is held glorious in your house?
+22:15 Have I then only today begun to ask God for him? Far be that from me. Let the king not lay such a thing on his servant, in all my father's house; for your servant has known nothing of all this, neither small nor great.
+22:16 But the king said: Ahimelech, you must die the death, you and your father's whole house.
+22:17 And the king said to his guards who stood beside him: Turn and kill the priests of the LORD, for their hand also is with Dauid, and when they knew that he fled, they did not disclose it to me. But the servants of the king would not lay their hands on the priests of the LORD to strike them down.
+22:18 Then the king said to Doeg: You turn and strike down the priests. Doeg the Edomite turned and struck down the priests, so that on that day eighty-five men died who wore linen body-robes.
+NOTE: Saul has 85 priests murdered for Dauid's sake, etc.
+22:19 And the city of the priests, Nobe, he struck with the edge of the sword, both man and woman, children and sucklings, oxen and donkeys and sheep.
+22:20 But one son of Ahimelech, the son of Ahitob, escaped, who was called AbJathar, and fled after Dauid,
+NOTE: AbJathar escapes.
+22:21 and told him that Saul had slain the priests of the LORD.
+22:22 But Dauid said to AbJathar: I knew it well on the day when the Edomite Doeg was there, that he would tell it to Saul. I am guilty of all the souls of your father's house.
+22:23 Stay with me and do not be afraid. Whoever seeks after my life shall also seek after your life, and you shall be kept safe with me.

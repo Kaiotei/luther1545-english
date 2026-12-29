@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 14
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 A Psalm of Dauid, to sing before. The fools say in their heart: There is no God. They are good for nothing and are an abomination with their being; there is none who does good.
+NOTE: That is, coarse, loose people who do not ask after God.
+XREF: Jnfr. 53.
+14:2 The LORD looks from heaven on the children of men, to see whether anyone is wise and asks after God.
+14:3 But they have all turned aside and are all together unfit; there is none who does good, not even one.
+14:4 Will none of the evildoers notice this, who eat my people that they may feed themselves? But they do not call on the LORD.
+14:5 There they are afraid; but God is with the generation of the righteous.
+NOTE: God they do not fear; otherwise they fear all kinds of things, such as belly, bread, goods, honor, danger, death.
+14:6 You put to shame the counsel of the poor; but God is his confidence.
+14:7 Ah, that the help would come out of Zion over Jsrael, and the LORD would redeem his captive people; then Jacob would be joyful, and Jsrael would rejoice.

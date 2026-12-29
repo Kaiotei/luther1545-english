@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 18
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 VND des HERRN wort geschach zu mir / vnd sprach /
+18:2 Was treibt jr vnter euch im lande Jsrael dis Sprichwort / vnd sprecht? Die Veter haben Heerlinge gessen / Aber den Kindern sind die Zeene dauon stumpff worden.
+18:3 So war als ich lebe / spricht der HErr HERR / solch Sprichwort sol nicht mehr vnter euch gehen in Jsrael /
+18:4 Denn sihe / alle Seelen sind mein / Des Vaters seele ist so wol mein / als des Sons seele / Welche Seele sündigt / die sol sterben.
+XREF: Jere. 31.
+18:5 WEnn nu einer frum ist / der recht vnd wol thut /
+18:6 Der auff den Bergen nicht isset / Der seine augen nicht auffhebt zu den Götzen des hauses Jsrael / Vnd seines nehesten Weib nicht befleckt / Vnd ligt nicht bey der Frawen in jrer kranckheit /
+18:7 Der niemand beschediget / Der dem Schuldner sein Pfand widergibt / Der niemand etwas mit gewalt nimpt / Der dem Hungerigen sein Brot mitteilet / vnd den Nacketen kleidet /
+18:8 Der nicht wuchert / Der niemand vbersetzt / Der seine hand vom vnrechten keret / Der zwisschen den Leuten recht vrteilet /
+18:9 Der nach meinen Rechten wandelt / vnd meine Gebot helt / das er ernstlich darnach thue / Das ist ein frumer Man / der sol das Leben haben / spricht der HErr HERR.
+18:10 WEnn er aber einen Son zeuget / vnd derselbige wird ein Mörder der Blut vergeusst / oder dieser stück eins thut /
+18:11 vnd der andern stück keines nicht thut / Sondern isset auff den Bergen / vnd befleckt seines Nehesten weib beschedigt /
+18:12 die Armen vnd Elenden / mit gewalt etwas nimpt / das Pfand nicht wider gibt / seine augen zu den Götzen auffhebt / damit er einen Grewel begehet /
+18:13 gibt auff wucher / vbersetzt / Solt der leben? Er sol nicht leben / Sondern / weil er solche Grewel alle gethan hat / sol er des todes sterben / Sein blut sol auff jm sein.
+18:14 WO er aber einen Son zeuget / der alle solche sünde sihet / so sein Vater thut / vnd sich fürchtet / vnd nicht also thut /
+18:15 Jsset nicht auff den Bergen / hebt seine augen nicht auff zu den Götzen des hauses Jsrael / befleckt nicht seines Nehesten weib /
+18:16 beschediget niemand / behelt das Pfand nicht / nicht mit gewalt etwas nimpt / Teilet sein brot mit dem Hungerigen / vnd kleidet den Nacketen /
+18:17 der seine hand vom vnrechten keret / keinen wucher noch vbersatz nimpt / Sondern meine Gebot helt / vnd nach meinen Rechten lebet / Der sol nicht sterben vmb seines Vaters missethat willen / sondern leben.
+18:18 Aber sein Vater / der gewalt vnd vnrecht geübt / vnd vnter seinem Volck gethan hat / das nicht taug / Sihe / der selbe sol sterben / vmb seiner missethat willen.
+18:19 SO sprecht jr / Warumb sol denn ein Son nicht tragen seines Vaters missethat? Darumb / das er recht vnd wol gethan / vnd alle meine Rechte gehalten vnd gethan hat / sol er leben /
+18:20 Denn welche Seele sündigt / die sol sterben. Der Son sol nicht tragen die missethat des Vaters / vnd der Vater sol nicht tragen die missethat des Sons / Sondern des Gerechten gerechtigkeit sol vber jm sein / Vnd des Vngerechten vngerechtigkeit sol vber jm sein.
+XREF: Deut. 24; 4. Reg. 14; 2. Par. 25.
+18:21 WO sich aber der Gottlose bekeret von allen seinen Sünden / die er gethan hat / vnd helt alle meine Rechte / vnd thut recht vnd wol / So sol er leben vnd nicht sterben.
+18:22 Es sol aller seiner Vbertrettung / so er begangen hat / nicht gedacht werden / sondern sol leben vmb der gerechtigkeit willen / die er thut.
+18:23 Meinestu / das jch gefallen habe am Tode des Gottlosen (spricht der HErr HERR) vnd nicht viel mehr / das er sich bekere von seinem wesen / vnd lebe?
+18:24 VND wo sich der Gerechte keret von seiner gerechtigkeit / vnd thut böses / vnd lebet nach allen Greweln / die ein Gottloser thut / solt der leben? Ja aller seiner gerechtigkeit / die er gethan hat / sol nicht gedacht werden / Sondern in seiner vbertrettung vnd sünden / die er gethan hat / sol er sterben /
+18:25 Noch sprecht jr / Der HERR handelt nicht recht. So höret nu jr vom hause Jsrael / Jsts nicht also / das ich recht habe / vnd jr vnrecht habt?
+18:26 Denn wenn der Gerecht sich keret von seiner gerechtigkeit vnd thut böses / So mus er sterben / Er mus aber vmb seiner bosheit willen / die er gethan hat / sterben.
+18:27 Widerumb / wenn sich der Gottlose keret von seiner vngerechtigkeit / die er gethan hat / vnd thut nu recht vnd wol / der wird seine Seele lebendig behalten.
+18:28 Denn weil er sihet / vnd bekeret sich von alle seiner bosheit / die er gethan hat / So sol er leben vnd nicht sterben.
+18:29 NOch sprechen die vom hause Jsrael / Der HERR handelt nicht recht. Solt ich vnrecht haben? Jr vom hause Jsrael habt vnrecht.
+18:30 Darumb wil ich euch richten / jr vom hause Jsrael / einen jglichen nach seinem wesen / spricht der HErr HERR. Darumb / so bekeret euch von aller ewer vbertrettung / Auff das jr nicht fallen müsset / vmb der missethat willen.
+18:31 Werfft von euch alle ewre vbertrettung / da mit jr vbertretten habt / vnd machet euch ein new hertz vnd newen Geist. Denn warumb wiltu also sterben / du haus Jsrael?
+18:32 DENN ich hab kein gefallen am Tod des sterbenden / spricht der HErr HERR / Darumb bekeret euch / so werdet jr leben.

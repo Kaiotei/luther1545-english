@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 6
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 A Psalm of Dauid, to sing before, on eight strings.
+6:2 Ah LORD, do not punish me in your wrath, and do not chasten me in your fury.
+6:3 LORD, be gracious to me, for I am weak; heal me, LORD, for my bones are terrified.
+6:4 And my soul is greatly terrified. Ah you LORD, how long?
+6:5 Turn, LORD, and rescue my soul; help me for the sake of your goodness.
+6:6 For in death one does not remember you; who will thank you in hell?
+6:7 I am so weary from sighing; I flood my bed the whole night, and wet my couch with my tears.
+NOTE: I have lain in sweat.
+6:8 My form has fallen in from mourning and has grown old; for I am distressed on every side.
+6:9 Depart from me, all evildoers; for the LORD hears my weeping.
+XREF: Matth. 7.
+6:10 The LORD hears my pleading; the LORD accepts my prayer.
+6:11 All my enemies must come to shame and be greatly terrified, turn back, and come to shame suddenly.

@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Baruch (Baruch) 2
+# German short name: Bar
+# Folder: 71_Baruch
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 And the LORD has kept his word, which he spoke to us, and to our judges, kings, and princes, who should rule Jsrael, and to those of Jsrael and Juda.
+2:2 And he has let such great punishment go over us, the like of which has not happened under all heaven, as has gone over Jerusalem. Just as it stands written in the Law of Mose,
+2:3 that a human shall eat the flesh of his son and of his daughter.
+2:4 And he gave them away as servants, into all kingdoms that lie round about, for a shame and for a curse among all peoples who are about us, among whom the LORD has scattered them.
+2:5 And they are always pressed down, and cannot come up again; for we have sinned ourselves against the LORD our God, in that we have not obeyed his voice.
+XREF: Deut. 28.
+2:6 The LORD our God is righteous, but we and our fathers rightly bear our shame, as it now goes.
+2:7 All the misfortune that the LORD has spoken against us has come over us.
+2:8 And we have not pleaded with the LORD, that each one might have turned from the thoughts of his evil heart.
+2:9 And the LORD has watched over us for misfortune, that he has let go over us; for the LORD is righteous in all his works, which he has commanded us.
+2:10 But we did not obey his voice, that we might have walked according to the commandments of the LORD, which he has given us.
+2:11 And now, LORD, God of Jsrael, you who have led your people out of the land of Egypt with a strong hand, with great might, and high power, through signs and wonders, and have made yourself a name, as it now is,
+2:12 we have indeed sinned, and have alas been godless, and have done against all your commandments.
+2:13 Ah LORD our God, leave off from your fury over us; for we have become very small among the heathen, where you have scattered us.
+2:14 Hear, LORD, our prayer and our pleading, and help us for your sake, and let us find grace with those who have led us away,
+2:15 so that all the world recognize that you, LORD, are our God; for Jsrael and his seed is indeed named after you.
+2:16 Look, LORD, from your holy house, and do remember us. Incline, LORD, your ear, and do hear.
+2:17 Open, LORD, your eyes, and do see. For the dead in hell, whose spirit has gone out of their body, do not praise the glory and righteousness of the LORD.
+2:18 But a soul that is very troubled, and goes along bowed and woeful, and has almost wept out her eyes, and is hungry, she praises, LORD, your glory and righteousness.
+2:19 And now, LORD our God, we lie before you with our prayer, not for the sake of the righteousness of our fathers and of our kings,
+2:20 but for the sake of your mercy, after you have let your fury and wrath go over us, as you have spoken through the prophets, your servants, and said,
+2:21 thus says the LORD, Incline your shoulders, and give yourselves over to the king at Babel, so you will remain in the land which I have given to your fathers.
+2:22 But if you will not obey the voice of the LORD, to give yourselves over to the king at Babel,
+2:23 I will take away from the cities of Juda, and from Jerusalem, the cry of joy and delight, and the voice of the bridegroom and of the bride, and the whole land shall stand waste, and no one dwell in it.
+XREF: Jere. 29.
+2:24 But we did not obey your voice, that we might have given ourselves over to the king at Babel. Therefore you have kept your word, which you spoke through the prophets, your servants, that one has thrown the bones of our kings, and the bones of our fathers, out of their graves, and scattered them,
+2:25 so that they have lain by day in the sun, and by night in the dew, and have perished very miserably through hunger, sword, and imprisonment.
+2:26 And for the sake of the misdeed of the house of Jsrael and of the house of Juda, you have let your house, in which one has called on your name, be so destroyed, as it now stands.
+2:27 And you, LORD our God, have dealt quite graciously with us, and according to all your great mercy,
+2:28 as you spoke through Mosen your servant, on the day when you commanded him to write your Law before the children of Jsrael, and said,
+2:29 If you will not obey my voice, this heap, of which there is a great multitude, shall surely become quite small among the heathen, where I will scatter them.
+2:30 For I know well that they will not obey me; for it is a stiff-necked people. But they will turn again, in the land in which they are captive,
+2:31 and will recognize that I am the LORD their God. And I will give them an understanding heart, and ears that hear.
+2:32 Then they will praise me, in the land in which they are captive, and will remember my name,
+2:33 and turn from their hard neck and from their sins; for they will remember how it went with their fathers, who sinned before the LORD.
+2:34 And I will bring them back into the land that I swore to their fathers Abraham, Jsaac, and Jacob, and they shall rule in it. And I will multiply them, and not lessen them.
+2:35 And I will set up an eternal covenant with them, that I will be their God, and they my people. And I will no more drive my people Jsrael out of the land that I have given them.

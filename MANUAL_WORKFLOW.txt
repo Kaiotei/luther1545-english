@@ -1,0 +1,166 @@
+MANUAL WORKFLOW
+Translating without the xAI API, in Grok chat or Kilo Code
+
+Use this when you would rather work under your SuperGrok / X Premium or
+Kilo Code usage than pay per token through the API. The result should
+still land in the same output files so compile.py can build the books.
+
+USER_LAW.txt is the authority. The user supersedes this kit. The rule for
+the English is direct translation of Luther's printed German: true,
+correct, and logical. Readability does not outrank that. Do not smooth a
+chapter toward familiar English Bible wording, and do not consult an
+English Bible to check it.
+
+The working rule is still: one chapter per prompt, USER_LAW.txt, the
+master instruction, the glossary, then the chapter. Save the English in
+the matching output file.
+
+
+FILE NAMES
+----------
+German source, for example:
+
+```
+source\01_Genesis\ch001.txt
+source\43_John\ch001.txt
+source\45_Romans\ch003.txt
+```
+
+English output, same book folder and same chapter number:
+
+```
+output\01_Genesis\ch001.txt
+output\43_John\ch001.txt
+output\45_Romans\ch003.txt
+```
+
+Create the output book folder the first time you need it. In PowerShell,
+from the kit folder:
+
+```
+mkdir output\01_Genesis
+```
+
+Or, in VS Code, create the folder in the Explorer pane. The first Genesis
+chapter is ch001.txt, John 1 is ch001.txt, Romans 3 is ch003.txt, Psalm
+119 is ch119.txt. Always use three digits.
+
+
+THE PROMPT
+----------
+Every time, send three pieces, in this order:
+
+1. The full text of MASTER_INSTRUCTION.txt
+2. The full text of GLOSSARY.txt
+3. The one chapter file from source\
+
+A simple way to package them is to paste this short wrapper on top, then
+paste the three files underneath it:
+
+```
+Translate this chapter of Luther's 1545 German Bible according to the
+master instruction and the glossary. Output only the formatted English
+chapter: one verse per line, keep the verse numbers, translate NOTE
+lines, copy XREF lines unchanged, and do not add commentary.
+```
+
+If you have already pasted the instruction and glossary earlier in the
+same chat, you can send only the wrapper plus the next chapter, but the
+model will follow the instruction more reliably if you include all three
+every time, or start a fresh chat each day and paste them again.
+
+
+IN GROK (WEB OR THE APP)
+------------------------
+1. Open a new conversation when you start a sitting, so an earlier
+   experiment does not color the tone.
+2. Paste the wrapper, then MASTER_INSTRUCTION.txt, then GLOSSARY.txt,
+   then one chapter from source\.
+3. Copy the English it returns in full.
+4. In VS Code, save it as the matching file under output\, UTF-8, with
+   a .txt extension.
+5. Glance at the verses. Confirm the verse numbers match, that "alone"
+   is present if the German had allein / alleine, and that XREF lines
+   were copied rather than translated.
+6. When the chat is getting long, start a new one and paste the
+   instruction and glossary again. Long threads drift.
+
+Do not ask for a smoother line, a more biblical line, or a line closer
+to any English Bible. The point is Luther's German wording.
+
+
+IN KILO CODE (VS CODE)
+----------------------
+Kilo Code can read the kit files directly, which is handy.
+
+1. Open the luther1545 folder as your VS Code workspace.
+2. Tell Kilo Code, in a new thread, something like the following, and
+   point it at the files:
+
+```
+Read MASTER_INSTRUCTION.txt and GLOSSARY.txt. Translate
+source/01_Genesis/ch001.txt according to those two files. Write the
+English only to output/01_Genesis/ch001.txt. Do not change the German
+source. Do not add commentary.
+```
+
+3. Check the output file yourself before you ask for the next chapter.
+4. Then ask for the next chapter the same way, changing only the paths:
+
+```
+Using the same instruction and glossary as before, translate
+source/01_Genesis/ch002.txt to output/01_Genesis/ch002.txt.
+```
+
+If Kilo Code starts editing the instruction, the glossary, or a German
+source file, stop it and remind it that those files are read-only for
+this task. Only output\ (and later compiled\) should be written, plus
+GLOSSARY.txt when you yourself decide to add a term.
+
+
+A SHORT QUALITY CHECK AFTER EACH CHAPTER
+----------------------------------------
+- Every verse number in the source is present, and no extra verses
+  were invented.
+- NOTE lines are English and still sit under the verse they belong to.
+- XREF lines are unchanged.
+- allein / alleine became "alone."
+- Gnade is "grace," Buße / Busse is "repentance" (not "penance"),
+  Heiland is "Savior," Gemeine is "congregation."
+- The English follows USER_LAW.txt: his German, not a familiar English Bible line.
+- Nothing that looks like a chat preamble ("Here is the translation")
+  or a closing comment is in the file. Delete those if they appear.
+
+If you add a new recurring term to GLOSSARY.txt, use it from then on.
+
+
+COMPILING
+---------
+When you have a book, or even a few chapters and you want a preview:
+
+```
+py compile.py --book Genesis
+py compile.py --all
+```
+
+Untranslated chapters will show up as "[Chapter N not yet translated]."
+
+
+IF YOU SWITCH BETWEEN MANUAL WORK AND THE API
+---------------------------------------------
+That is fine. The API script skips any chapter that already has a file
+in output\, unless you pass --force. Do not --force a book after you have
+carefully hand-edited chapters, or those edits will be overwritten.
+
+A practical pattern is: do the first book, or the first few test
+chapters, by hand so you can settle the glossary and the register, then
+use the API for the long stretch, then review.
+
+
+PACE
+----
+There are 1,338 chapters (1,189 without the Apocrypha). A sustainable
+pace is a few chapters on a weekday and a short book on a weekend. At
+three chapters a day, the canon is a little over a year; at ten a day,
+a few months. There is no prize for rushing it. The compile step will
+wait.

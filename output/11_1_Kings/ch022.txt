@@ -1,0 +1,69 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 22
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 And three years came around in which there was no war between the Syrians and Jsrael.
+22:2 But in the third year Josaphat the king of Juda went down to the king of Jsrael.
+22:3 And the king of Jsrael said to his servants: Do you not know that Ramoth in Gilead is ours, and we sit still and do not take it from the hand of the king of Syria?
+22:4 And said to Josaphat: Will you go with me into the battle to Ramoth in Gilead? Josaphat said to the king of Jsrael: I will be as you, and my people as your people, and my horses as your horses.
+XREF: 2. Par. 18.
+22:5 And Josaphat said to the king of Jsrael: Do ask today for the word of the LORD.
+22:6 Then the king of Jsrael gathered prophets, about four hundred men, and said to them: Shall I go to Ramoth in Gilead to fight, or shall I let it rest? They said: Go up; the LORD will give it into the hand of the king.
+22:7 But Josaphat said: Is there no more prophet of the LORD here, that we may ask of him?
+22:8 The king of Jsrael said to Josaphat: There is still one man, Micha the son of Jemla, of whom one may ask the LORD; but I bear him ill will, for he prophesies nothing good to me, but sheer evil. Josaphat said: Let the king not speak so.
+22:9 Then the king of Jsrael called a chamberlain and said: Bring Micha the son of Jemla here quickly.
+22:10 But the king of Jsrael and Josaphat the king of Juda sat each one on his throne, clothed with garments, on the open place before the door at the gate of Samaria, and all the prophets prophesied before them.
+22:11 And Zedekia the son of Cnaena had made himself iron horns, and said: Thus says the LORD: With these you will push the Syrians until you clear them away.
+22:12 And all the prophets prophesied so and said: Go up to Ramoth in Gilead and fare prosperously; the LORD will give it into the hand of the king.
+22:13 And the messenger who had gone to call Micha said to him: See, the speech of the prophets is with one accord good for the king. So let your word now also be like the word of them, and speak good.
+22:14 Micha said: As truly as the LORD lives, I will speak what the LORD will say to me.
+22:15 And when he came to the king, the king said to him: Micha, shall we go to Ramoth in Gilead to fight, or shall we let it rest? He said to him: Yes, go up and fare prosperously; the LORD will give it into the hand of the king.
+22:16 The king said again to him: I adjure you, that you tell me nothing other than the truth in the name of the LORD.
+22:17 He said: I saw all Jsrael scattered on the mountains like the sheep that have no shepherd. And the LORD, he said: Have these no master? Let each one turn back home in peace.
+22:18 Then the king of Jsrael said to Josaphat: Did I not tell you that he prophesies nothing good to me, but sheer evil?
+22:19 He said: Therefore hear now the word of the LORD. I saw the LORD sitting on his throne, and all the heavenly host standing beside him at his right and left.
+22:20 And the LORD said: Who will persuade Ahab, that he go up and fall at Ramoth in Gilead? And one said this, the other that.
+22:21 Then a spirit went out and stepped before the LORD and said: I will persuade him. The LORD said to him: With what?
+22:22 He said: I will go out and will be a false spirit in the mouth of all his prophets. He said: You shall persuade him, and shall accomplish it; go out and do so.
+22:23 Now see, the LORD has given a false spirit in the mouth of all these your prophets, and the LORD has spoken evil over you.
+22:24 Then Zedekia the son of Cnaena stepped up and struck Micha on the cheek, and said: What? Has the spirit of the LORD departed from me, that he speaks with you?
+NOTE: Zedekia strikes Micha.
+22:25 Micha said: See, you will see it on the day when you will go from one chamber into the other to hide yourself.
+22:26 The king of Jsrael said: Take Micha and let him stay with Amon the burgomaster and with Joas the son of the king,
+22:27 and say: Thus says the king: Put this one into the prison, and feed him with bread and water of tribulation until I come back in peace.
+22:28 Micha said: If you come back in peace, then the LORD has not spoken through me. And said: Listen, all people.
+22:29 So the king of Jsrael and Josaphat the king of Juda went up to Ramoth in Gilead.
+22:30 And the king of Jsrael said to Josaphat: Disguise yourself, and come into the battle with your clothes put on. But the king of Jsrael also disguised himself and went into the battle.
+22:31 But the king of Syria commanded the chiefs over his chariots, of whom there were thirty-two, and said: You shall fight against neither small nor great, but against the king of Jsrael alone.
+22:32 And when the chiefs of the chariots saw Josaphat, they thought he was the king of Jsrael, and fell on him with fighting. But Josaphat cried out.
+22:33 But when the chiefs of the chariots saw that he was not the king of Jsrael, they turned back away from him.
+22:34 But a man drew the bow at random and shot the king of Jsrael between the coat of mail and the hanger. And he said to his driver: Turn your hand and lead me out of the army, for I am wounded.
+NOTE: Where the sword hangs on, from the shoulders over down to the hip.
+22:35 And the battle got the upper hand that same day, and the king stood on the chariot against the Syrians, and died in the evening. And the blood flowed from the wounds into the middle of the chariot.
+22:36 And one had it proclaimed in the army, when the sun went down, and said: Let each one go to his city and to his land.
+22:37 So the king died and was brought to Samaria, and they buried him at Samaria.
+22:38 And when they washed the chariot by the pond of Samaria, the dogs licked his blood. But the harlots washed it, according to the word of the LORD that he had spoken.
+NOTE: Where the harlots washed, that is, tavern-women, washerwomen.
+22:39 What more is to be said of Ahab, and all that he has done, and the ivory house that he built, and all the cities that he has built, see, that is written in the Chronicle of the kings of Jsrael.
+22:40 So Ahab fell asleep with his fathers, and his son Ahasia became king in his place.
+22:41 And Josaphat the son of Assa became king over Juda in the fourth year of Ahab the king of Jsrael.
+NOTE: Josaphat king in Juda 25 years.
+22:42 And he was thirty-five years old when he became king, and reigned twenty-five years at Jerusalem. His mother was called Asuba, a daughter of Silhi.
+22:43 And he walked in all the way of his father Assa and did not turn aside from it, and he did what pleased the LORD.
+22:44 Yet he did not put away the high places, and the people still offered and burned incense on the high places.
+22:45 And he had peace with the king of Jsrael.
+22:46 But what more is to be said of Josaphat, and the might, what he did, and how he fought, see, that is written in the Chronicle of the kings of Juda.
+22:47 He also put out of the land what whoremongers were still remaining, who had been left over in the time of his father Assa.
+XREF: 2. Par. 20.; 2. Par. 18.
+22:48 And there was no king in Edom.
+22:49 And Josaphat had had ships made for the sea, which were to go to Ophir to fetch gold. But they did not go, for they were broken to pieces at Ezeon Geber.
+22:50 At that time Ahasia the son of Ahab said to Josaphat: Let my servants go with your servants in ships. But Josaphat would not.
+22:51 And Josaphat fell asleep with his fathers and was buried with his fathers in the city of Dauid his father. And Joram his son became king in his place.
+22:52 Ahasia the son of Ahab became king over Jsrael at Samaria in the seventeenth year of Josaphat the king of Juda, and reigned over Jsrael two years.
+NOTE: Ahasja king over Jsrael 2 years.
+22:53 And did what displeased the LORD, and walked in the way of his father and of his mother, and in the way of Jerobeam the son of Nebat, who made Jsrael sin.
+22:54 And served Baal and worshiped him, and angered the LORD the God of Jsrael, as his father did. - End of the First Book, of the Kings. -

@@ -1,0 +1,15 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 12
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 ZV derselbigen zeit wirstu sagen. Ich dancke dir HERR / das du zornig bist gewesen vber mich / Vnd dein Zorn sich gewendet hat / vnd tröstest mich.
+12:2 SJhe / Gott ist mein Heil / ich bin sicher / vnd fürchte mich nicht / Denn Gott der HERR ist meine Stercke / vnd mein Psalm / vnd ist mein Heil. Exod. 15; Psal. 118.
+12:3 JR werdet mit freuden Wasser schepffen / Aus den Heilbrunnen.
+XREF: Joh. 7.
+12:4 Vnd werdet sagen zur selbigen zeit / Dancket dem HERRN / prediget seinen Namen / Machet kund vnter den Völckern sein Thun / verkündiget wie sein Name so hoch ist.
+12:5 Lobsinget dem HERRN / denn er hat sich herrlich beweiset / solchs sey kund in allen Landen.
+12:6 Jauchtze vnd rhüme du Einwonerin zu Zion / Denn der Heilige Jsraels ist gros bey dir.

@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 37
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+37:1 And Zedekia the son of Josia became king in place of Jechania the son of Joiakim; for NebucadNezar the king of Babel made him king in the land of Juda.
+NOTE: Zedekia
+37:2 But he and his servants and the people of the land did not obey the words of the LORD which he spoke through the prophet Jeremia.
+37:3 Nevertheless King Zedekia sent Juchal the son of Selemja, and Zephanja the son of Maseja, the priest, to the prophet Jeremia, and had him told, Pray to the LORD our God for us.
+37:4 For Jeremia now went out and in among the people, and no one put him in prison.
+37:5 For the army of Pharao had gone out of Egypt, and the Chaldeans who lay before Jerusalem, when they had heard such a report, had withdrawn from Jerusalem.
+37:6 And the word of the LORD came to the prophet Jeremia, and said,
+37:7 thus says the LORD, the God of Jsrael, Thus say to the king of Juda, who has sent you to me to inquire of me: Behold, the army of Pharao, which has gone out to your help, will go back home into Egypt,
+37:8 and the Chaldeans will come back, and fight against this city and take it and burn it with fire.
+37:9 Therefore the LORD says thus, Do not deceive your souls by thinking, The Chaldeans will withdraw from us. They will not withdraw.
+37:10 And even if you struck the whole army of the Chaldeans that fight against you, and some of them remained wounded, yet they would rise up, each in his tent, and burn this city with fire.
+37:11 Now when the army of the Chaldeans had withdrawn from Jerusalem because of the army of Pharao,
+37:12 Jeremia went out of Jerusalem, and wanted to go into the land of BenJamin, to tend a field among the people.
+37:13 And when he came into the gate of BenJamin, there was one appointed as gatekeeper, named Jeria, the son of Selemja, the son of Hananja; he seized the prophet Jeremia, and said, You want to defect to the Chaldeans.
+37:14 Jeremia said, That is not true; I will not defect to the Chaldeans. But Jeria would not hear him, but seized Jeremia and brought him to the princes.
+37:15 And the princes became angry with Jeremiam, and had him beaten, and threw him into prison in the house of Jonathan the scribe; they had made him jailer.
+NOTE: Jeremia beaten and thrown into prison.
+37:16 So Jeremia went into the pit and dungeon, and lay there a long time.
+37:17 And Zedekia the king sent and had him fetched, and asked him secretly in his house, and said, Is there any word from the LORD at hand? Jeremia said, Yes, for you will be given into the hands of the king of Babel.
+37:18 And Jeremia said to King Zedekia, What have I sinned against you, against your servants and against this people, that they have thrown me into the dungeon?
+37:19 Where now are your prophets who prophesied to you and said, The king of Babel will not come against you nor against this land?
+37:20 And now, my lord king, hear me, and let my request prevail before you, and do not let me be brought back into the house of Jonathan the scribe, lest I die there.
+37:21 Then King Zedekia commanded that Jeremia should be kept in the court of the prison, and had a little loaf of bread given him daily from the bakers' street, until all the bread in the city was used up. So Jeremia remained in the court of the prison.

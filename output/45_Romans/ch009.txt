@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 9
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 I say the truth in Christo, and do not lie, of which my conscience gives me witness in the Holy Spirit,
+9:2 That I have great sadness and pain without ceasing in my heart.
+9:3 I have wished to be banned from Christo, for my brothers, who are my kinsmen according to the flesh,
+9:4 who are of Jsrael, to whom belongs the childship, and the glory, and the covenant, and the Law, and the service of God, and the promise,
+9:5 whose also are the fathers, from whom Christus comes according to the flesh, who is God over all, praised in eternity, Amen.
+9:6 But I do not say such a thing, that God's word is therefore out. For not all are Israelites who are of Jsrael,
+9:7 also not all who are Abraham's seed are therefore also children, but in Jsaac shall the seed be named for you.
+9:8 That is, those are not God's children who are children according to the flesh, but the children of the promise are reckoned for seed.
+9:9 For this is a word of the promise, when he says, About this time I will come, and Sara shall have a son.
+XREF: Gen. 21; Gen. 18.
+9:10 But not alone is it so with that, but also when Rebecca became pregnant by the one Jsaac our father,
+9:11 before the children were born and had done neither good nor evil, so that the purpose of God might stand, according to the choice, it was said to her,
+9:12 Not out of merit of the works, but out of grace of the caller, thus: The greatest shall become serviceable to the small,
+9:13 As indeed it is written, Jacob I have loved, but Esau I have hated.
+XREF: Gen. 25; Mal. 1.
+9:14 What then shall we say here? Is God then unrighteous? Let that be far.
+9:15 For he says to Mose, To whom I am gracious, to him I am gracious, and on whom I have mercy, on him I have mercy.
+9:16 So now it does not lie in anyone's willing or running, but in God's having mercy.
+9:17 For the Scripture says to Pharao, For just this reason I have raised you up, that I might show my power in you, so that my name may be proclaimed in all lands.
+9:18 So now he has mercy on whom he will, and hardens whom he will.
+XREF: Exo. 33; Exo. 9.
+9:19 So you say to me, Why then does he blame us? Who can withstand his will?
+9:20 Yes, dear human, who are you then, that you will go to law with God? Does a work also say to its master, Why do you make me thus?
+9:21 Does not a potter have power, out of one lump to make one vessel for honor, and the other for dishonor?
+9:22 Therefore, when God wanted to show wrath and make known his power, he has borne with great patience the vessels of wrath that are prepared for damnation,
+9:23 So that he might make known the riches of his glory in the vessels of mercy, which he has prepared for glory.
+9:24 Whom he has called, namely us, not alone out of the Jews, but also out of the Gentiles.
+9:25 As he then also says through Osee, I will call that my people which was not my people, and my love her who was not the love.
+9:26 And it shall happen, in the place where it was said to them, You are not my people, there they shall be named children of the living God.
+XREF: Osee. 2.
+9:27 But Jsaias cries out for Jsrael, If the number of the children of Jsrael were to be as the sand by the sea, yet the remnant will be saved.
+9:28 For there will happen a ruin and a checking to righteousness, and the LORD will do that same checking on earth.
+NOTE: Although the greater part falls away and remains unbelieving, yet he will not let them all fall so, but will preserve the remaining ones, and through them spread his Word and grace all the more richly, whereby they become righteous and glorious.
+9:29 And as Jsaias says before, If the Lord Zebaoth had not let seed remain over for us, then we would have become like Sodoma, and just like Gomorra.
+XREF: Jesa. 10; Jesa. 1.
+9:30 What shall we say here now? This we will say: The Gentiles, who have not stood after righteousness, have attained righteousness. But I speak of the righteousness that comes from faith.
+9:31 But Jsrael has stood after the Law of righteousness, and has not obtained the Law of righteousness.
+9:32 Why that? Because they seek it not from faith, but as from the works of the Law. For they have stumbled on the stone of running-against,
+NOTE: Christus makes righteous without works; him they do not believe. So they stumble on him and are offended.
+9:33 As it is written, See there, I lay in Zion a stone of running-against, and a rock of offense, and whoever believes in him shall not come to shame.
+XREF: Jesa. 28.

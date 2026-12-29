@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 10
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 HERR / warumb trittestu so ferne? Verbirgest dich zur zeit der not?
+10:2 Weil der Gottlose vbermut treibet / mus der Elende leiden / Sie hengen sich an einander / vnd erdencken böse Tück.
+NOTE: Scilicet, docendo et nocendo superbit confidenter, quasi re optime gesta.
+10:3 Denn der Gottlose rhümet sich seines mutwillens / Vnd der Geitzige segenet sich / vnd lestert den HERRN.
+10:4 Der Gottlose ist so stoltz vnd zornig / Das er nach niemand fraget / Jn allen seinen tücken helt er Gott fur nichts.
+10:5 Er feret fort mit seinem thun jmerdar Deine Gerichte sind ferne von jm / Er handelt trötzig mit allen seinen Feinden.
+NOTE: Erbeit vnd lessts jm sawr werden / doch gern / Das sein thun bestehe vnd fort gehe.
+10:6 Er spricht in seinem hertzen / Jch werde nimer mehr darnider ligen / Es wird fur vnd fur keine not haben.
+10:7 Sein Mund ist vol fluchens / falsches vnd trugs / Seine Zungen richt mühe vnd erbeit an.
+XREF: Rom. 3.
+10:8 Er sitzt vnd lauret in den Höfen / Er erwürget die Vnschüldigen heimlich / Seine Augen halten auff die Armen.
+10:9 Er lauret im verborgen / wie ein Lew in der hüle / Er lauret das er den Elenden erhassche / Vnd er hasschet jn / wenn er jn in sein netze zeucht.
+10:10 Er zuschlehet vnd drücket nider / Vnd stösset zu boden den Armen mit gewalt.
+10:11 Er spricht in seinem hertzen / Gott hats vergessen / Er hat sein Andlitz verborgen / Er wirds nimer mehr sehen.
+10:12 Stehe auff HERR Gott / erhebe deine Hand / Vergis des Elenden nicht.
+10:13 Warumb sol der Gottlose Gott lestern / vnd in seinem hertzen sprechen / Du fragest nicht darnach?
+10:14 Du sihest ja / Denn du schawest das elend vnd jamer / Es stehet in deinen Henden / Die Armen befelhens dir / Du bist der Waisen Helffer.
+10:15 Zubrich den arm des Gottlosen / vnd suche das böse / So wird man sein gottlos wesen nimer finden.
+10:16 Der HERR ist König jmer vnd Ewiglich / Die Heiden müssen aus seinem Land vmbkomen.
+10:17 Das verlangen der Elenden hörestu HERR / Jr hertz ist gewis / das dein Ohre drauff mercket.
+10:18 Das du Recht schaffest dem Waisen vnd Armen / Das der Mensch nicht mehr trotze auff Erden.

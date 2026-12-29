@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 37
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+37:1 VND Zedekia der son Josia / ward König an stat Jechania des sons Joiakim / Denn NebucadNezar der König zu Babel / machte jn zum Könige im lande Juda /
+NOTE: Zedekia
+37:2 Aber er vnd seine Knechte vnd das Volck im Lande / gehorchten nicht des HERRN wort / die er durch den Propheten Jeremia redet.
+37:3 ES sandte gleichwol der könig Zedekia / Juchal den son Selemja / vnd Zephanja den son Maseja den Priester / zum Propheten Jeremia / vnd lies jm sagen / Bitte den HERRN vnsern Gott fur vns.
+37:4 Denn Jeremia gieng nu vnter dem Volck aus vnd ein / vnd legt jn niemand ins Gefengnis.
+37:5 So war das Heer Pharao aus Egypten gezogen / vnd die Chaldeer / so fur Jerusalem gelegen / da sie solch gerücht gehort hatten / waren von Jerusalem abgezogen.
+37:6 VND des HERRN wort geschach zum Propheten Jeremia / vnd sprach
+37:7 so spricht der HERR der Gott Jsrael / So sagt dem könige Juda / der euch zu mir gesand hat / mich zufragen / Sihe / das Heer Pharao / das euch zu hülff ist ausgezogen / wird widerumb heim in Egypten zihen /
+37:8 Vnd die Chaldeer werden widerkomen / vnd wider diese Stad streiten vnd sie gewinnen / vnd mit fewr verbrennen.
+37:9 Darumb spricht der HERR also / Betrieget ewer seele nicht / das jr denckt / Die Chaldeer werden von vns abzihen / Sie werden nicht abzihen.
+37:10 Vnd wenn jr schon schlüget das gantze Heer der Chaldeer / so wider euch streiten / vnd blieben jr etliche verwund vber / So würden sie doch / ein jglicher in seinem Gezelt sich auff machen / vnd diese Stad mit fewer verbrennen.
+37:11 ALS nu der Chaldeer Heer von Jerusalem war abgezogen / vmb des Heers willen Pharaonis /
+37:12 gieng Jeremia aus Jerusalem / vnd wolt ins land BenJamin gehen / Acker zu bestellen vnter dem Volck.
+37:13 Vnd da er vnter das thor BenJamin kam / da war einer bestellet zum Thorhüter / mit namen Jeria / der son Selemja des sons Hananja / Der selbige greiff den Propheten Jeremia / vnd sprach / Du wilt zu den Chaldeern fallen.
+37:14 Jeremia sprach / Das ist nicht war / Jch wil nicht zu den Chaldeern fallen. Aber Jeria wolt jn nicht hören / sondern greiff Jeremia / vnd bracht jn zu den Fürsten.
+37:15 Vnd die Fürsten wurden zornig vber Jeremiam / vnd liessen jn schlahen / vnd worffen jn ins Gefengnis im haus Jonathan des Schreibers / Den selbigen satzten sie zum Kerckermeister.
+NOTE: Jeremia geschlagen vnd ins Gefengnis geworffen.
+37:16 Also gieng Jeremia in die Gruben vnd kercker / vnd lag lange zeit daselbst.
+37:17 VND Zedekia der König sandte hin vnd lies jn holen / vnd fragt jn heimlich in seinem Hause / vnd sprach / Jst auch ein wort vom HERRN fur handen? Jeremia sprach / Ja / Denn du wirst dem Könige zu Babel in die hende gegeben.
+37:18 Vnd Jeremia sprach zum könige Zedekia / Was hab ich wider dich / wider deine Knechte / vnd wider dis Volck / gesündigt / das sie mich in den Kercker geworffen haben?
+37:19 Wo sind nu ewre Propheten / die euch weissagten / vnd sprachen / Der könig zu Babel wird nicht vber euch noch vber dis Land komen?
+37:20 Vnd nu mein Herr König / höre mich / vnd las meine Bitte fur dir gelten / vnd las mich nicht wider in Jonathan des Schreibers haus bringen / das ich nicht sterbe daselbs.
+37:21 Da befalh der könig Zedekia / das man Jeremia im Vorhofe des gefengnis behalten solt / Vnd lies jm des tages ein Leblin brot geben aus der Beckergassen / bis das alles brot in der Stad auff war / Also bleib Jeremia im Vorhofe des gefengnis.

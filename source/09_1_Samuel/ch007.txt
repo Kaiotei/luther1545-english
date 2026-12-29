@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 7
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 ALso kamen die Leute von KiriathJearim / vnd holeten die Lade des HERRN hin auff / vnd brachten sie ins haus AbiNadab zu Gibea / Vnd seinen son Eleasar heiligeten sie / das er der Lade des HERRN hütet.
+NOTE: Lade Gottes zu Kiriath Jearim etc.
+7:2 Vnd von dem tage an da die Lade des HERRN zu KiriathJearim bleib / verzoch sich die zeit so lange bis zwenzig jar wurden / vnd das gantze haus Jsrael weinete fur dem HERRN.
+NOTE: Das ist / sie trugen leide vnd klagten dem HERRN jr leid vber die Philister.
+7:3 Samuel aber sprach zum gantzen hause jsrael / So jr euch mit gantzem hertzen bekeret zu dem HERRN / So thut von euch die frembden Götter vnd Astharoth / vnd richtet ewr hertz zu dem HERRN vnd dienet jm allein / So wird er euch erretten aus der Philister hand.
+7:4 Da thaten die kinder Jsrael von sich Baalim vnd Astharoth / vnd dieneten dem HERRN allein.
+7:5 Samuel aber sprach / Versamlet das gantze Jsrael gen Mizpa / das ich fur euch bitte zum HERRN.
+7:6 Vnd sie kamen zusamen gen Mizpa / vnd schepfften wasser / vnd gossens aus fur dem HERRN / vnd fasteten den selben tag / vnd sprachen daselbs / Wir haben dem HERRN gesündigt. Also richtet Samuel die kinder Jsrael zu Mizpa.
+7:7 DA aber die Philister höreten / das die kinder Jsrael zusamen komen waren gen Mizpa / zogen die Fürsten der Philister hin auff wider Jsrael. Da das die kinder Jsrael höreten / furchten sie sich fur den Philistern /
+7:8 vnd sprachen zu Samuel / Las nicht ab fur vns zu schreien zu dem HERR / vnserm Gott / das er vns helffe aus der Philister hand.
+7:9 Samuel nam ein milch Lemblin / vnd opfferte dem HERRN ein gantz Brandopffer / vnd schrey zum HERRN fur Jsrael / Vnd der HERR erhöret jn.
+NOTE: Das ist / das noch an der milch ist.
+XREF: Eccl. 48.
+7:10 VND in dem Samuel das Brandopffer opfferte / kamen die Philister erzu / zu streiten wider Jsrael / Aber der HERR lies donnern einen grossen Donner vber die Philister desselben tages / vnd schrecket sie / das sie fur Jsrael geschlagen wurden.
+7:11 Da zogen die Menner Jsrael aus von Mizpa / vnd jagten die Philister vnd schlugen sie bis vnter BethCar.
+7:12 DA nam Samuel einen Stein / vnd setzt jn zwisschen Mizpa vnd Sen / vnd hies jn EbenEzer vnd sprach / Bis hie her hat vns der HERR geholffen.
+7:13 Also wurden die Philister gedempfft / vnd kamen nicht mehr in die grentze Jsrael / Vnd die Hand des HERRN war wider die Philister / so lange Samuel lebt.
+7:14 Also worden Jsrael die Stedte wider / die die Philister jnen genomen hatten / von Ekron an bis gen Gath / sampt jren grentzen / die errettet Jsrael von der hand der Philister / Denn Jsrael hatte friede mit den Amoritern.
+XREF: Sup. 4.
+7:15 SAmuel aber richtet Jsrael sein leben lang.
+7:16 Vnd zoch jerlich vmbher zu BethEl vnd Gilgal vnd Mizpa. Vnd wenn er Jsrael an allen diesen Orten gerichtet hatte /
+7:17 kam er wider gen Ramath / Denn da war sein Haus / vnd richtet Jsrael daselbs / Vnd bawet dem HERRN daselbs einen Altar.

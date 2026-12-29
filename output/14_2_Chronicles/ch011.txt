@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 11
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And when Rehabeam came to Jerusalem, he gathered the house of Juda and BenJamin, a hundred and eighty thousand of young manhood who were warlike, to fight against Jsrael, that they might bring the kingdom back to Rehabeam.
+NOTE: Rehabeam.
+11:2 But the word of the LORD came to Semaja the man of God, and said:
+NOTE: Semaja.
+11:3 Say to Rehabeam the son of Salomo, the king of Juda, and to all Jsrael that is under Juda and BenJamin, and speak:
+11:4 Thus says the LORD: You shall not go up nor fight against your brothers; let each one go back home; for this has happened from me. They obeyed the words of the LORD and left off from the campaign against Jerobeam.
+XREF: 3. Reg. 12.
+11:5 But Rehabeam dwelt at Jerusalem, and built the cities strong in Juda,
+11:6 namely Bethlehem, Etam, Tekoa,
+11:7 Bethzur, Socho, Adullam,
+11:8 Gath, Maresa, Siph,
+11:9 Adoraim, Lachis, Aseka,
+11:10 Zarega, Aialon, and Hebron, which were the strongest cities in Juda and BenJamin.
+11:11 And he made them strong, and set princes in them, and stores of food, oil, and wine.
+11:12 And in all the cities he provided shields and spears, and made them very strong. And Juda and BenJamin were under him.
+11:13 The priests and Levites out of all Jsrael and all their borders also came to him,
+11:14 and they forsook their suburbs and possessions and came to Juda, to Jerusalem; for Jerobeam and his sons thrust them out, so that they might not tend the priestly office to the LORD.
+NOTE: Jerobeam.
+11:15 But he established for himself priests for the high places and for the field-devils and calves that he had had made.
+11:16 And after them there came out of all the tribes of Jsrael those who gave their heart to ask after the LORD the God of Jsrael, to Jerusalem, to offer to the LORD the God of their fathers.
+11:17 And so they strengthened the kingdom of Juda and confirmed Rehabeam the son of Salomo three years long; for they walked in the way of Dauid and Salomo three years.
+XREF: 3. Reg. 12.
+11:18 And Rehabeam took Mahelath, the daughter of Jerimoth the son of Dauid, for a wife, and Abihail, the daughter of Eliab the son of Jsai.
+11:19 She bore him these sons: Jeus, Semarja, and Saham.
+11:20 After her he took Maecha the daughter of Absalom; she bore him Abia, Athai, Sisa, and Selomith.
+11:21 But Rehabeam loved Maecha the daughter of Absalom more than all his wives and concubines; for he had eighteen wives and sixty concubines, and begot twenty-eight sons and sixty daughters.
+11:22 And Rehabeam set Abia the son of Maecha as head and prince among his brothers; for he thought to make him king.
+NOTE: Abia.
+11:23 And he increased and broke out before all his sons in the lands of Juda and BenJamin, in all the fortified cities. And he gave them provisions in multitude, and took many wives.

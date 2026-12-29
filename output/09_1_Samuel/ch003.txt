@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 3
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 And when the boy Samuel served the LORD under Eli, the word of the LORD was dear at that same time, and there was little prophecy.
+NOTE: There were not preachers nor parsons enough; the Bible lay there under the bench, no one studied it; Samuel came and drew it forth again, etc.
+3:2 And it came to pass at that same time that Eli lay in his place, and his eyes began to grow dim, so that he could not see.
+3:3 And Samuel had lain down in the temple of the LORD, where the ark of God was, before the lamp of God went dim.
+3:4 And the LORD called Samuel. But he answered: See, here I am.
+3:5 And he ran to Eli and said: See, here I am; you called me. But he said: I did not call you; go back and lie down to sleep. And he went and lay down to sleep.
+3:6 The LORD called again: Samuel! And Samuel stood up and went to Eli and said: See, here I am; you called me. But he said: I did not call you, my son; go back and lie down to sleep.
+3:7 But Samuel did not yet know the LORD, and the word of the LORD was not yet revealed to him.
+3:8 And the LORD called Samuel again for the third time. And he stood up and went to Eli and said: See, here I am; you called me. Then Eli marked that the LORD was calling the boy,
+3:9 and said to him: Go back and lie down to sleep; and if you are called, then say: Speak, LORD, for your servant hears. Samuel went and lay down in his place.
+3:10 Then the LORD came and stepped there, and called as before: Samuel, Samuel! And Samuel said: Speak, for your servant hears.
+3:11 And the LORD said to Samuel: See, I do a thing in Jsrael that whoever hears it, both his ears will ring.
+3:12 On that day I will raise up over Eli what I have spoken against his house; I will begin it and finish it.
+3:13 For I have announced to him that I will be judge over his house forever, because of the misdeed, that he knew how his children behaved shamefully, and had not once looked sour at it.
+3:14 Therefore I have sworn to the house of Eli that this misdeed of the house of Eli shall not be atoned, neither with offering nor with food offering, forever.
+3:15 And Samuel lay until the morning, and opened the door at the house of the LORD. But Samuel was afraid to announce the vision to Eli.
+3:16 Then Eli called him and said: Samuel, my son. He answered: See, here I am.
+3:17 He said: What is the word that has been said to you? Conceal nothing from me. God do to you this and that, if you conceal anything from me that has been said to you.
+3:18 Then Samuel told him everything and concealed nothing from him. But he said: It is the LORD; let him do what pleases him well.
+3:19 But Samuel grew, and the LORD was with him, and not one of all his words fell to the earth.
+3:20 And all Jsrael from Dan as far as Bersaba knew that Samuel was a faithful prophet of the LORD.
+3:21 And the LORD appeared from then on at Silo; for the LORD had been revealed to Samuel at Silo through the word of the LORD.
+NOTE: That is, God began to appear with abundant word under Samuel.

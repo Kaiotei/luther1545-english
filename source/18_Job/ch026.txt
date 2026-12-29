@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 26
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 HJob antwortet / vnd sprach /
+26:2 Wem stehestu bey? Dem der keine krafft hat / Hilffstu dem der keine stercke in armen hat?
+26:3 wem gibstu rat? Dem der keine weisheit hat? vnd zeigest einem Mechtigen / wie ers ausfüren sol?
+26:4 Fur wen redestu? vnd fur wen gehet der odem von dir?
+26:5 Die Risen engsten sich vnter den wassern / vnd die bey jnen wonen.
+NOTE: Die grossen Walfisch / welche bedeuten die grossen Tyrannen auff Erden.
+26:6 Die Hell ist auffgedeckt fur jm / vnd das verderben hat keine decke.
+26:7 Er breitet aus die Mitternacht nirgent an / vnd henget die Erden an nichts.
+26:8 Er fasset das Wasser zusamen in seine wolcken / vnd die Wolcken zureissen drunder nicht.
+26:9 Er helt seinen Stuel / vnd breitet seine wolcken dafur.
+26:10 Er hat vmb das Wasser ein ziel gesetzt / bis das liecht sampt dem finsternis vergehe.
+26:11 Die seulen des Himels / zittern / vnd entsetzen sich fur seinem schelten.
+26:12 Fur seiner Krafft wird das Meer plötzlich vngestüm / vnd fur seinem verstand erhebt sich die höhe des meers.
+26:13 Am Himel wirds schön durch seinen Wind / vnd seine Hand bereitet die gerade Schlangen.
+26:14 Sihe / also gehet sein thun / Aber dauon haben wir ein gering wörtlin vernomen / Wer wil aber den donner seiner macht verstehen?

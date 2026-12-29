@@ -1,0 +1,98 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 78
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+78:1 An instruction of Assaph. Hear, my people, my law; incline your ears to the speech of my mouth.
+78:2 I will open my mouth in sayings, and speak out old histories,
+XREF: Matth. 13.
+78:3 which we have heard and know, and our fathers have told us,
+78:4 that we should not keep them back from their children who come after, and that they proclaim the praise of the LORD, and his might and wonders that he has done.
+78:5 He set up a testimony in Jacob and gave a law in Jsrael, which he commanded our fathers to teach their children,
+78:6 so that those who come after might learn it, and the children who were yet to be born;
+78:7 when they grew up, that they also proclaim it to their children; that they set their hope on God, and not forget the deeds of God, and keep his commandments,
+78:8 and not become like their fathers, an apostate and disobedient breed, whose heart was not firm, and whose spirit did not hold faithfully to God.
+78:9 As the children of Ephraim, armored as they were, carried the bow, fell away in the time of battle.
+NOTE: Before the kings the rule stood in the tribe of Ephraim. They carried the armor and bow, but they were proud and did not trust God; therefore it was taken from them, and Silo destroyed, and it was set up in Juda.
+NOTE: Battle here means spiritual trial, danger, and distress.
+78:10 They did not keep the covenant of God, and would not walk in his law,
+78:11 and forgot his deeds and his wonders that he had shown them.
+78:12 Before their fathers he did wonders in the land of Egypt, in the field of Zoan.
+78:13 He divided the sea and let them go through, and set the water like a wall.
+XREF: Exod. 14.
+78:14 He led them by day with a cloud, and by night with a bright fire.
+XREF: Exod. 13.; Psal. 105.
+78:15 He split the rocks in the wilderness, and gave them water to drink in fullness,
+XREF: Exo. 17.; Num. 20.
+78:16 and let brooks flow out of the rock, so that they flowed down like water-streams.
+78:17 Still they sinned further against him, and angered the Most High in the wilderness,
+78:18 and tested God in their heart, demanding food for their souls.
+XREF: Num. 11.
+78:19 And they spoke against God and said: Yes, should God indeed be able to prepare a table in the wilderness?
+78:20 See, he has indeed struck the rock, so that water flowed and brooks poured out; but how can he give bread and provide flesh for his people?
+XREF: Num. 20.
+78:21 Now when the LORD heard that, he was kindled, and fire went up in Jacob, and wrath came over Jsrael,
+XREF: Num. 11.
+78:22 because they did not believe in God, and did not hope in his help.
+78:23 And he commanded the clouds above, and opened the door of heaven,
+78:24 and let the Man rain on them to eat, and gave them heaven-bread.
+XREF: Exod. 16.; Joh. 6.; Sap. 16.
+78:25 They ate angel-bread; he sent them food in fullness.
+78:26 He let the east wind blow under heaven, and stirred up the south wind through his strength,
+78:27 and let flesh rain on them like dust, and birds like sand of the sea,
+78:28 and let them fall in the midst of their camp, all around where they dwelt.
+78:29 Then they ate and were all full; he let them sate their lust.
+78:30 When they had now sated their lust, and were still eating of it,
+XREF: Num. 11.
+78:31 then the wrath of God came over them, and slain the foremost among them, and struck down the best in Jsrael.
+78:32 But over all this they sinned still more, and did not believe in his wonders.
+78:33 Therefore he let them die away, so that they attained nothing, and had to be plagued their life long.
+NOTE: That they did not get the promised land, and had gone out of Egypt for nothing.
+78:34 When he slain them, they sought him, and turned early to God,
+78:35 and remembered that God is their refuge, and God the Most High is their Redeemer,
+78:36 and flattered him with their mouth, and lied to him with their tongue;
+78:37 but their heart was not firm toward him, and they did not hold faithfully to his covenant.
+78:38 But he was merciful, and forgave the misdeed and did not exterminate them, and often turned his wrath away, and did not let all his wrath go.
+78:39 For he remembered that they are flesh, a wind that passes away and does not come back.
+78:40 They angered him very often in the wilderness, and provoked him in the desert.
+78:41 They tested God again and again, and schoolmastered the Holy One in Jsrael.
+NOTE: They always set God the time and manner, when and how he should help at once, present and tangible, and would not trust or hope in what was to come. Now they want to have flesh, now water, now bread. But so to set and teach how God shall do it, that is called testing God.
+78:42 They did not think of his hand, on the day when he redeemed them from the enemies,
+78:43 how he had done his signs in Egypt and his wonders in the land of Zoan;
+78:44 when he turned their water into blood, so that they could not drink their brooks;
+78:45 when he sent vermin among them, which devoured them, and toads, which destroyed them;
+78:46 and gave their growth to the caterpillars, and their seed to the locusts;
+78:47 when he struck their vines with hail, and their mulberry trees with hailstones;
+78:48 when he struck their cattle with hail, and their herds with lightning-shafts;
+78:49 when he sent evil angels among them in his fierce wrath, and let them rage and storm and do harm;
+78:50 when he let his wrath go forward, and did not spare their souls from death, and let their cattle die of the pestilence;
+78:51 when he struck all the firstborn in Egypt, the first heirs in the huts of Ham.
+XREF: Exod. 12.
+78:52 And he let his people go out like sheep, and led them like a flock in the wilderness.
+78:53 And he guided them safely, so that they did not fear; but the sea covered their enemies.
+78:54 And he brought them into his holy border, to this mountain which his right hand acquired,
+78:55 and drove out the peoples before them, and let the inheritance be divided to them, and let the tribes of Jsrael dwell in those huts.
+78:56 But they tested and angered God the Most High, and did not keep his testimonies,
+78:57 and fell back and despised everything, like their fathers, and did not hold, just like a loose bow,
+78:58 and angered him with their high places, and provoked him with their idols.
+78:59 And when God heard that, he was kindled, and rejected Jsrael greatly,
+78:60 so that he let go his dwelling at Silo, the hut where he dwelt among humans,
+XREF: 1. Reg. 4.
+78:61 and gave their might into captivity, and their glory into the hand of the enemy.
+NOTE: That is, the Ark of the Covenant, on which they relied, etc.
+78:62 And he gave his people over to the sword, and was kindled over his inheritance.
+78:63 The fire devoured their young men, and their virgins had to remain unwooed.
+78:64 Their priests fell by the sword, and there were no widows to weep.
+78:65 And the LORD awoke like one sleeping, like a strong man shouting who comes from the wine,
+78:66 and struck his enemies in the hinder parts, and hung an everlasting shame on them.
+XREF: 1. Reg. 5.
+78:67 And he rejected the hut of Joseph, and did not choose the tribe of Ephraim,
+78:68 but chose the tribe of Juda, Mount Zion, which he loves.
+78:69 And he built his sanctuary high, like a land that shall stand fast forever.
+78:70 And he chose his servant Dauid, and took him from the sheepfolds.
+XREF: 1. Reg. 16.
+78:71 From the nursing ewes he fetched him, that he should pasture his people Jacob and his inheritance Jsrael.
+78:72 And he also pastured them with all faithfulness, and ruled them with all diligence.

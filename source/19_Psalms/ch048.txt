@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 48
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+48:1 Ein Psalmlied der kinder Korah.
+48:2 GRos ist der HERR vnd hoch berümbt / Jn der Stad vnsers Gottes / auff seinem heiligen Berge.
+48:3 DEr berg Zion ist wie ein schön Zweiglin / des sich das gantze Land tröstet / An der seiten gegen Mitternacht ligt die Stad des grossen Königs.
+48:4 Gott ist in jren Pallasten bekand / Das er der Schutz sey.
+48:5 DEnn sihe / Könige sind versamlet / Vnd miteinander fur vber gezogen.
+NOTE: Das ist / Könige haben fur dieser Stad müssen erschrecken / vnd offt mit schanden dauon ziehen.
+48:6 Sie haben sich verwundert / da sie solchs sahen / Sie haben sich entsetzt / vnd sind gestürtzt.
+48:7 Zittern ist sie da selbs ankomen / Angst wie eine Gebererin.
+48:8 DV zubrichst Schiff im Meer / Durch den Ostwind.
+48:9 WJe wir gehört haben / so sehen wirs an der Stad des HERRN Zebaoth / An der stad vnsers Gottes / Gott erhelt die selbige ewiglich / Sela.
+48:10 GOtt wir warten deiner Güte / Jn deinem Tempel.
+48:11 Gott / wie dein Name / so ist auch dein Rhum / bis an der Welt ende / Deine Rechte ist vol Gerechtigkeit.
+48:12 ES frewe sich der berg Zion / vnd die töchter Juda seien frölich / Vmb deiner Rechte willen.
+48:13 Machet euch vmb Zion vnd vmbfahet sie / Zelet jre Thürne.
+48:14 Leget vleis an jre Mauren / vnd erhöhet jre Pallast / Auff das man dauon verkündige bey den Nachkomen.
+NOTE: Das ist / predigen müge Gottes wort.
+48:15 Das dieser Gott sey vnser Gott jmer vnd ewiglich / Er füret vns wie die Jugent.
+NOTE: Das ist / gnediglich vnd sanfft durchs wort der gnaden / Wie vater vnd mutter ein kind auffziehen / nicht wie Hencker vnd Stockmeister durch Gesetz vnd zwang treiben vnd würgen.

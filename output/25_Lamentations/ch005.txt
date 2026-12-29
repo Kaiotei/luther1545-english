@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Lamentations (Klagelieder) 5
+# German short name: Kla
+# Folder: 25_Lamentations
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 Remember, LORD, how it goes with us; look and regard our reproach.
+NOTE: Jeremia's prayer.
+5:2 Our inheritance has fallen to strangers, and our houses to foreigners.
+5:3 We are orphans and have no father; our mothers are like widows.
+5:4 We must drink our own water for money; our wood must be brought to us for pay.
+5:5 We are driven headlong, and even when we are weary, yet no rest is given us.
+5:6 We have had to surrender to Egypt and Assur, so that we might yet have bread enough to eat.
+5:7 Our fathers have sinned, and are no more, and we must pay for their iniquity.
+5:8 Servants rule over us, and there is no one who rescues us from their hand.
+5:9 We must fetch our bread at the peril of our lives, before the sword in the wilderness.
+5:10 Our skin is burned as in an oven, from the terrible hunger.
+5:11 They have ravished the women in Zion, and the virgins in the cities of Juda.
+5:12 The princes are hanged by them, and the persons of the old men were not honoured.
+5:13 The young men have had to carry millstones, and the boys stumble under carrying wood.
+5:14 The old men sit no longer in the gate, and the young men play no more stringed music.
+5:15 The joy of our heart has an end; our dancing is turned into wailing.
+5:16 The crown of our head has fallen off; O woe, that we have so sinned!
+5:17 Therefore our heart too is grieved, and our eyes have become dark.
+NOTE: Our sight fails us, and everything is black before the eyes, from great misery and sorrow.
+5:18 Because of Mount Zion, that it lies so desolate that the foxes run over it.
+5:19 But you, LORD, who remain forever, and your throne from generation to generation,
+5:20 why will you forget us so entirely, and forsake us so entirely for so long?
+5:21 Bring us back to you, LORD, so that we come home again; renew our days as of old.
+5:22 For you have rejected us, and are angry beyond measure with us. - End of the Lamentations of Jeremia.

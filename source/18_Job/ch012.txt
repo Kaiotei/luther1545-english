@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 12
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 DA antwortet Hiob / vnd sprach /
+NOTE: Hiob.
+12:2 Ja jr seid die Leute / mit euch wird die weisheit sterben.
+12:3 Jch hab so wol ein hertz als jr / vnd bin nicht geringer denn jr / Vnd wer ist / der solchs nicht wisse?
+12:4 Wer von seinem Nehesten verlachet wird / der wird Gott anruffen / der wird jn erhören / Der gerechte vnd frome mus verlachet sein.
+12:5 Vnd ist ein verachtet Liechtlin fur den gedancken der Stoltzen / stehet aber das sie sich dran ergern.
+NOTE: Jd est / Glommend tocht.
+12:6 Der Verstörer hütten haben die fülle / vnd toben wider Gott thürstiglich / wiewol es jnen Gott in jre hende gegeben hat.
+12:7 FRage doch das Vieh / das wird dichs leren / vnd die Vogel vnter dem Himel / die werden dirs sagen.
+12:8 Oder rede mit der Erden / die wird dichs leren / vnd die fisch im meer werden dirs erzelen.
+12:9 Wer weis solchs alles nicht / das des HERRN Hand das gemacht hat?
+12:10 Das in seiner Hand ist die Seele alles des da lebet / vnd der Geist alles fleischs eins jglichen?
+12:11 Prüfet nicht das ohre die rede? vnd der mund schmeckt die speise?
+12:12 Ja bey den Grosuetern ist die weisheit / vnd der verstand bey den Alten.
+NOTE: Das ist / Jr saget weisheit sey bey den Grosuetern. Jch sage aber sie sey bey Gott / welcher allein aller Könige / Priester / Richter / gewalt / kunst / heiligkeit zu nicht macht.
+12:13 Bey jm ist weisheit vnd gewalt / rat vnd verstand.
+12:14 Sihe / wenn er zubricht / so hilfft kein bawen. Wenn er jemand verschleusst / kan niemand auffmachen.
+12:15 Sihe / wenn er das wasser verschleusst / So wirds alles dürre / Vnd wenn ers auslesset / So keret es das Land vmb.
+12:16 Er ist starck vnd fürets aus / Sein ist der da jrret / vnd der da verfüret.
+12:17 ER füret die Klugen wie ein raub / vnd macht die Richter toll.
+12:18 Er löset auff der Könige zwang / Vnd gürtet mit einem gürtel jre Lenden.
+12:19 Er füret die Priester wie ein raub / Vnd lessts feilen den Fessten.
+12:20 Er wendet weg die lippen der Warhafftigen / vnd nimpt weg die sitten der Alten.
+12:21 Er schüttet verachtung auff die Fürsten / vnd macht den bund der Gewaltigen los.
+12:22 Er öffenet die finstern gründe / vnd bringt er aus das tunckel an das liecht.
+12:23 Er macht etlich zum grossen Volck / vnd bringet sie wider vmb. Er breitet ein Volck aus / vnd treibts wider weg.
+12:24 Er nimpt weg den mut der Obersten des Volcks im Lande / vnd macht sie jrre auff eim vnwege / da kein weg ist.
+12:25 Das sie die finsternis tappen on liecht / vnd macht sie jrre / wie die Trunckene.

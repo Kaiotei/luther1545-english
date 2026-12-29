@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 22
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 Reputation is more precious than great riches, and favor better than silver and gold.
+22:2 Rich and poor must be among one another; the LORD has made them all.
+22:3 The clever man sees misfortune and hides himself; the simple go on through and are harmed.
+22:4 Where one suffers in the fear of the LORD, there are riches, honor, and life.
+22:5 Thorns and snares are on the way of the perverse, but whoever keeps far from them preserves his life.
+22:6 As one accustoms a boy, so he does not leave it when he grows old.
+NOTE: Accustomed young, done old.
+XREF: Sup. 20.
+22:7 The rich man rules over the poor, and whoever borrows is the lender's servant.
+22:8 Whoever sows wrong will reap trouble, and will perish through the rod of his wickedness.
+22:9 A good eye is blessed, for he gives of his bread to the poor.
+NOTE: That is, a generous human.
+22:10 Drive out the mocker, and strife goes away; so quarreling and disgrace cease.
+22:11 Whoever has a faithful heart and lovely speech, the king is his friend.
+22:12 The eyes of the LORD guard good counsel, but the words of the despiser he overturns.
+NOTE: Whatever good remains in teaching and counseling, God guards that; otherwise there are so many false mouths that everything would be ruined.
+22:13 The sluggard says: There is a lion outside; I might be slain in the street.
+NOTE: These are preachers, regents, and servants who will not bite the fox, and do not go through thick and thin.
+22:14 The mouth of the harlot is a deep pit; the one with whom the LORD is ungracious falls into it.
+22:15 Folly is stuck in the heart of the boy, but the rod of discipline will drive it far from him.
+22:16 Whoever does wrong to the poor, that his goods may become many, will also give to a rich man and come to want.
+22:17 Incline your ears and hear the words of the wise, and take my teaching to heart.
+22:18 For it will do you good if you keep them with you, and they will prosper together through your mouth.
+NOTE: You will be useful and helpful with it to yourself and to others.
+22:19 That your hope may be in the LORD, I must remind you of this daily, for your good.
+22:20 Have I not written it out to you in many ways, with counseling and teaching,
+22:21 that I might show you a sure ground of truth, that you could rightly answer those who send you?
+NOTE: You can say with a good conscience: Yes, Lord, what you commanded me has been done. For you know that what you do according to his word pleases God.
+22:22 Do not rob the poor because he is poor, and do not oppress the miserable in the gate.
+22:23 For the LORD will plead their cause, and will tread down those who tread them down.
+22:24 Do not join yourself to the angry man, and do not keep company with a furious man;
+22:25 you might learn his way, and receive an offense to your soul.
+22:26 Do not be among those who strike hands, and become surety for debt.
+XREF: Sup. 11.; Sup. 17.
+22:27 For if you have nothing to pay with, they will take your bed from under you.
+22:28 Do not move back the former borders that your fathers have made.
+XREF: Deut. 27.; Jnfr. 23.
+22:29 If you see a man diligent in his business, he will stand before kings, and will not stand before the ignoble.

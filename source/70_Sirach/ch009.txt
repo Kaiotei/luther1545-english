@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 9
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 EJuer nicht vber dein fromes Weib / Denn solch hart auffsehen / bringt nichts guts.
+9:2 Las deinem Weibe nicht gewalt vber dich / Das sie nicht dein Herr werde.
+9:3 FLeuch die Bulerin / das du nicht in jre stricke fallest.
+9:4 Gewene dich nicht zu der Singerin / das sie dich nicht fahe mit jrem reitzen.
+9:5 Sihe nicht nach den Megden / das du nicht entzündet werdest gegen sie.
+9:6 Henge dich nicht an die Huren / das du nicht vmb das deine komest.
+9:7 GAffe nicht in der Stad hin vnd wider / vnd lauffe nicht durch alle winckel.
+9:8 Wende dein angesicht von schönen Frawen / vnd sihe nicht nach der gestalt anderer Weiber.
+9:9 Denn schöne Weiber haben manchen bethöret /
+9:10 vnd böse lust entbrennet dauon / wie ein fewr.
+9:11 Sitze nicht bey eins andern Weib /
+9:12 vnd hertze dich nicht mit jr /
+9:13 vnd prasse nicht mit jr / das dein hertze nicht an sie gerate / vnd deine sinne nicht bethöret werden.
+9:14 VBergib einen alten Freund nicht / denn du weissest nicht / ob du so viel am newen kriegest.
+9:15 Ein newer Freund / ist ein newer wein / Las jn alt werden / so wird er dir wol schmecken.
+9:16 LAs dich auch nicht bewegen den Gottlosen in seinen grossen Ehren / Denn du weissest nicht wie es ein ende nemen wird.
+NOTE: Heuchel vnd henge dich nicht an jn.
+9:17 Las dir nicht gefallen der Gottlosen furnemen / Denn sie werden nimer mehr From bis in die Helle hinein.
+9:18 HAlt dich von denen / so gewalt haben zu tödten / So darffestu dich nicht besorgen / das er dich tödte.
+9:19 Mustu aber vmb jn sein / so vergreiff dich nicht / das er dir nicht das Leben neme / da du dichs am wenigsten versihest /
+9:20 Vnd wisse / das du vnter den stricken wandelst / vnd gehest auff eitel hohen Spitzen.
+NOTE: Als auff hohen Thürnen / da es fehrlich ist / vnd der Schwindel kompt.
+9:21 ERlern mit allem vleis deinen Nehesten / vnd wo du Rat bedarffst so suchs bey weisen Leuten /
+9:22 vnd besprich dich mit den Verstendigen / Vnd richte alle deine Sache nach Gottes wort.
+9:23 GEselle dich zu fromen Leuten / Vnd sey frölich / Doch mit Gottes furcht.
+NOTE: Das ist / halt collation / jss vnd trinck etc.
+9:24 DAs werck lobet den Meister / vnd einen weisen Fürsten seine Hendel.
+9:25 Es ist ein fehrlich ding mit einem Regiment / vmb einen Schwetzer / Vnd ein jecher Wesscher wird zu schanden.
+NOTE: Der vol ratens / klügels vnd schreiens ist / vnd alles gewesch sein mus sein.

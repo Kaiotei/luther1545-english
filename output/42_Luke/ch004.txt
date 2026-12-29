@@ -1,0 +1,63 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 4
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 But Jhesus, full of the Holy Spirit, came back from the Jordan, and was led by the Spirit into the wilderness,
+4:2 and was tried forty days long by the devil. And he ate nothing in those days. And when those came to an end, he hungered after that.
+4:3 But the devil said to him, If you are God's Son, then say to this stone that it become bread.
+4:4 And Jhesus answered and said to him, It stands written, The human does not live from bread alone, but from every word of God.
+XREF: Matt. 4; Mar. 1; Deut. 8.
+4:5 And the devil led him onto a high mountain, and showed him all the kingdoms of the whole world, in one moment,
+4:6 and said to him, All this power I will give you, and their glory, for it is handed over to me, and I give it to whomever I will.
+4:7 If you will now worship me, then it shall all be yours.
+4:8 Jhesus answered him and said, Get yourself away from me, Satan. It stands written, You shall worship God your LORD, and serve him alone.
+XREF: Deut. 6.
+4:9 And he led him to Jerusalem, and set him on the pinnacle of the temple, and said to him, If you are God's Son, then let yourself down from here.
+4:10 For it stands written, He will command his angels concerning you, that they guard you,
+4:11 and carry you on their hands, so that you not strike your foot on a stone.
+4:12 Jhesus answered and said to him, It is said, You shall not try God your LORD.
+4:13 And when the devil had completed every temptation, he withdrew from him for a time.
+XREF: Psal. 91; Deut. 6.
+4:14 And Jhesus came back in the power of the Spirit into Galilee. And the report of him sounded through all the surrounding places.
+4:15 And he taught in their schools, and was praised by everyone.
+4:16 And he came to Nazareth, where he was raised, and went into the school according to his custom on the Sabbath day, and stood up, and wanted to read.
+4:17 Then the book of the prophet Jsaias was handed to him. And when he unrolled the book, he found the place where it stands written,
+4:18 The Spirit of the LORD is with me, therefore he has anointed me, and sent me to announce the Gospel to the poor, to heal the crushed hearts, to preach to the captives that they shall be loose, and to the blind the sight, and to the beaten-down that they shall be free and unburdened,
+4:19 and to preach the acceptable year of the LORD.
+XREF: Jesa. 61.
+4:20 And when he shut the book, he gave it to the servant, and sat himself. And all eyes that were in the school looked at him.
+4:21 And he began to say to them, Today this Scripture is fulfilled before your ears.
+4:22 And they all gave witness of him, and wondered at the gracious words that went out of his mouth, and said, Is this not Joseph's son?
+NOTE: How does it come that Joseph's son can teach and speak thus, the poor carpenter's servant?
+4:23 And he said to them, You will surely say to me this proverb, Physician, help yourself. For how great a thing have we heard happened at Capernaum? Do also thus here in your fatherland.
+4:24 But he said, Truly I say to you, no prophet is acceptable in his fatherland.
+XREF: Matt. 13; Mar. 9; Joh. 4.
+4:25 But in truth I say to you, there were many widows in Jsrael in the times of Elias, when the heaven was shut three years and six months, when there was a great dearth in the whole land,
+4:26 and to none of them was Elias sent, except alone to Sarephtha of the Sidonians, to a widow.
+4:27 And many set-out ones were in Jsrael in the times of the prophet Eliseus, and none of them was cleansed, except Naaman of Syria alone.
+XREF: 3. Reg. 17; 4. Reg. 5.
+4:28 And they became full of wrath, all who were in the school, when they heard that.
+4:29 And they stood up, and thrust him out of the city, and led him onto a hill of the mountain on which their city was built, that they might throw him down.
+4:30 But he went away through the midst of them.
+4:31 And he came to Capernaum, into the city of Galilee, and taught them on the Sabbaths.
+4:32 And they wondered at his teaching, for his speech was powerful.
+XREF: Matt. 7; Mar. 1.
+4:33 And there was a human in the school, possessed with an unclean devil. And he cried aloud,
+4:34 and said, Hold. What have we to do with you, Jhesu of Nazareth? Have you come to ruin us? I know who you are, namely, the holy one of God.
+4:35 And Jhesus threatened him, and said, Be mute, and go out from him. And the devil threw him into the midst of them, and went out from him, and did him no harm.
+4:36 And a fear came over them all, and they spoke with one another, and said, What kind of thing is this? He commands the unclean spirits with might and power, and they go out.
+4:37 And his cry sounded into all places of the surrounding land.
+XREF: Mar. 1.
+4:38 And he stood up out of the school, and came into Simon's house. And Simon's mother-in-law was afflicted with a hard fever. And they asked him for her.
+4:39 And he stepped to her, and commanded the fever, and it left her. And soon she stood up, and served them.
+XREF: Matt. 8; Mar. 1.
+4:40 And when the sun had gone down, all who had sick persons, with various plagues, brought them to him. And he laid his hands on each one, and made them healthy.
+4:41 The devils also went out from many, cried, and said, You are Christus, the Son of God. And he threatened them, and did not let them speak, for they knew that he was Christus.
+4:42 But when it became day, he went out to a waste place. And the people sought him, and came to him, and held him, that he not go from them.
+4:43 But he said to them, I must also preach the Gospel of the kingdom of God to other cities. For for that I am sent.
+4:44 And he preached in the schools of Galilee.
+XREF: Mar. 1.

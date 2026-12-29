@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 43
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+43:1 VND wer kan sich seiner Herrligkeit sat sehen? Man sihet seine Herrligkeit / an der mechtigen grossen Höhe / an dem hellen Firmament / an dem schönen Himel.
+43:2 DJe Sonne wenn sie auffgehet / verkündiget sie den tag / Sie ist ein Wunderwerck des Höhesten.
+43:3 Jm mittage trockent sie die Erde / vnd wer kan fur jrer Hitze bleiben?
+43:4 Sie machets heisser denn viel Ofen / vnd brennet die Berge / vnd bleset eitel hitze von sich / vnd gibt so hellen Glantz von sich / das sie die augen blendet.
+43:5 Das mus ein grosser HERR sein / der sie gemacht hat / vnd hat sie heissen so schnell lauffen.
+43:6 VND der Mond / in aller Welt mus scheinen zu seiner zeit / vnd die Monat vnterscheiden / vnd das Jar austeilen.
+43:7 Nach dem Mond rechent man die Feste / Es ist ein Liecht das abnimpt vnd wider zunimpt /
+43:8 Er machet den Monat / Er wechst vnd verendert sich wunderbarlich.
+43:9 ES leucht auch das gantz himlisch Heer in der höhe / am Firmament / vnd die hellen Sterne zieren die Himel.
+43:10 Also hat sie der HERR in der Höhe heissen die Welt erleuchten /
+43:11 Durch Gottes wort halten sie jre Ordnung / vnd wachen sich nicht müde.
+43:12 SJhe den Regenbogen an / vnd lobe den / der jn gemacht hat / Denn er hat seer schöne Farben.
+43:13 ER hat den Himel fein rund gemacht / vnd die Hand des Höhesten hat jn ausgebreitet.
+43:14 DVrch sein wort fellt ein grosser Schnee / Vnd er lesset es wünderlich durch einander blitzen / das sich der Himel auffthut /
+43:15 vnd die Wolcken schweben wie die Vögel fliegen.
+43:16 Er macht durch seine Krafft die Wolcken dicke / das Hagel eraus fallen /
+43:17 Sein Donner erschreckt die Erde / vnd Berge zittern fur jm.
+43:18 DVrch seinen willen wehet der Sudwind vnd der Nordwind /
+43:19 vnd wie die Vogel fliegen / so wenden sich die Winde / vnd wehen den Schnee durch einander / das er sich zuhauffen wirfft / als wenn sich die Hewschrecken nider thun.
+43:20 Er ist so weis / das er die Augen blendet / vnd das Hertz mus sich verwundern / solchs setzams Regens.
+43:21 ER schüttet den Reiffen auff die Erden wie saltz / vnd wenn es gefrewret / so werden Eiszacken / wie die spitzen an den stecken.
+43:22 Vnd wenn der kalte Nordwind wehet / so wird das wasser zu Eiss / wo wasser ist / da wehet er vber her / vnd zeucht dem wasser gleich ein Harnisch an.
+43:23 Er verderbt die Gebirge / vnd verbrennet die wüsten / vnd verdorret alles was grün ist / wie ein Fewr.
+43:24 Da wider hilfft ein dicker Nebel / vnd ein Thaw nach der Hitze / der erquickt alles wider.
+43:25 DVrch sein wort / wehret er dem Meer / das es nicht ausreisse / Vnd hat Jnsulen drein geseet.
+43:26 Die auff das Meer faren / die sagen von seiner ferligkeit / vnd die wirs hören / verwundern vns.
+43:27 Daselbst sind setzame Wunder / mancherley Thiere vnd Walfische / durch dieselben schifft man hin.
+43:28 SVmma / durch sein wort bestehet alles /
+43:29 wenn wir gleich viel sagen / so können wirs doch nicht erreichen / Kurtz / Er ists gar.
+43:30 Wenn wir gleich alles hoch rhümen / was ist das? Er ist doch noch viel Höher weder alle seine Werck.
+43:31 Der HERR ist vnaussprechlich gros / vnd seine Macht ist wunderbarlich.
+43:32 Lobet vnd preiset den HERRN / so hoch jr vermügt / Er ist doch noch höher.
+43:33 Preiset jn aus allen Krefften / vnd lasst nicht abe /
+43:34 Noch werdet jrs nicht erreichen /
+43:35 Wer hat jn gesehen / das er von jm sagen kündte? WEr kan jn so hoch preisen / als er ist?
+43:36 Wir sehen seiner Werck des wenigst / Denn viel grössere sind vns noch verborgen.
+43:37 Denn alles was da ist / das hat der HERR gemacht / vnd gibts den Gottfürchtigen zu wissen.

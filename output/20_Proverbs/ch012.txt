@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 12
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 Whoever gladly lets himself be rebuked will become prudent, but whoever wants to be unrebuked remains a fool.
+12:2 Whoever is pious obtains comfort from the LORD, but a reckless man condemns himself.
+12:3 Godless conduct does not further a man, but the root of the righteous will remain.
+12:4 A diligent wife is a crown to her husband, but an undiligent one is a pus in his bones.
+NOTE: Domestic.
+NOTE: Undomestic: one who takes care of nothing, as if she were a guest in the house.
+XREF: Jnfr. 14.
+12:5 What the righteous counsel is a sure thing, but what the godless counsel deceives.
+12:6 The preaching of the godless brings about bloodshed, but the mouth of the pious rescues.
+12:7 The godless will be overthrown and be no more, but the house of the righteous remains standing.
+12:8 The counsel of a wise man is praised, but tricks come to shame.
+NOTE: Truth conquers.
+12:9 Whoever is lowly and tends to his own is better than one who wants to be great and lacks bread.
+12:10 The righteous has mercy on his cattle, but the heart of the godless is unmerciful.
+12:11 Whoever tills his field will have bread in fullness, but whoever goes after needless things is a fool.
+NOTE: Whoever tends to his own, in his calling or station. Otherwise it is said: fourteen trades, fifteen misfortunes.
+12:12 The delight of the godless is to do harm, but the root of the righteous will bring fruit.
+12:13 The evil man is caught in his own false words, but the righteous escapes anguish.
+12:14 Much good comes to one through the fruit of the mouth, and a man is repaid according to what his hands have earned.
+12:15 The fool is well pleased with his own way, but whoever obeys counsel is wise.
+12:16 A fool shows his anger at once, but whoever hides the insult is clever.
+12:17 Whoever is truthful says freely what is right, but a false witness deceives.
+12:18 Whoever blurts out unthinkingly stabs like a sword, but the tongue of the wise is wholesome.
+NOTE: Those who pay no heed to their words, or whom they strike; which happens both in preaching, in courts, and otherwise in assemblies.
+12:19 A truthful mouth stands forever, but the false tongue does not stand long.
+12:20 Those who counsel evil deceive, but those who counsel peace make joy.
+12:21 No harm will happen to the righteous, but the godless will be full of misfortune.
+12:22 False mouths are an abomination to the LORD, but those who deal faithfully please him well.
+12:23 A clever man does not make a show of prudence, but the heart of the fools cries out its folly.
+12:24 A diligent hand will rule, but the slack one will have to pay tribute.
+12:25 Care in the heart grieves, but a friendly word gladdens.
+12:26 The righteous has it better than his neighbor, but the way of the godless leads them astray.
+NOTE: Even though he suffers much and it goes well with the godless.
+12:27 The dealings of a slack human do not prosper, but a diligent human becomes rich.
+12:28 On the right way is life, and on the beaten path there is no death.
+NOTE: The highway is safe; the wood-path is dangerous. God's word leads to life, but one's own conceit to death.

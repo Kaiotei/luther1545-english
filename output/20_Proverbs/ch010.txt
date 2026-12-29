@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 10
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 A wise son is his father's joy, but a foolish son is his mother's grief.
+XREF: Jnfr. 15.
+10:2 Unjust goods do not help, but righteousness rescues from death.
+10:3 The LORD does not let the soul of the righteous suffer hunger, but he overthrows the extortion of the godless.
+NOTE: Through which they become rich to the harm of all people.
+10:4 A slack hand makes poor, but the hand of the diligent makes rich.
+10:5 Whoever gathers in summer is prudent, but whoever sleeps in the harvest comes to shame.
+NOTE: Salomo often calls poverty and riches shame and honor, because whoever is rich has honor.
+10:6 Blessing is on the head of the righteous, but their outrage will overtake the mouth of the godless.
+10:7 The remembrance of the righteous remains in blessing, but the name of the godless will rot.
+10:8 Whoever is wise of heart accepts the commandments, but whoever has a fool's mouth will be struck.
+10:9 Whoever lives innocently lives safely, but whoever is perverse in his ways will become manifest.
+10:10 Whoever winks with the eyes will stir up trouble, and whoever has a fool's mouth will be struck.
+10:11 The mouth of the righteous is a living fountain, but their outrage will overtake the mouth of the godless.
+10:12 Hatred stirs up quarrels, but love covers all transgressions.
+NOTE: Love does not let itself be angered.
+XREF: 1. Cor. 13.; 1. Pet. 4.
+10:13 On the lips of the understanding one finds wisdom, but a rod belongs on the back of the fool.
+10:14 The wise keep teaching, but the mouth of the fool is near to terror.
+NOTE: That is, to danger and misfortune.
+10:15 The goods of the rich man are his strong city, but poverty makes the poor timid.
+NOTE: Goods make courage; poverty gives pain.
+10:16 The righteous uses his goods for life, but the godless uses his income for sin.
+NOTE: That he may feed himself.
+10:17 To keep discipline is the way to life, but whoever forsakes rebuke remains astray.
+NOTE: It does not go well with him.
+10:18 False mouths cover hatred, and whoever slanders is a fool.
+NOTE: The one does not admonish his brother of his sins, or when he comes to grief, he likes to see it. The other backbites, and improves no one by it either.
+10:19 Where there are many words, it does not go off without sin; but whoever holds his lips is prudent.
+10:20 The tongue of the righteous is costly silver, but the heart of the godless is nothing.
+10:21 The lips of the righteous feed many, but the fools will die of their folly.
+10:22 The blessing of the LORD makes rich without trouble.
+NOTE: God bestows, God provides.
+10:23 A fool practices wantonness, and makes a mockery of it besides; but the man who pays heed to it is wise.
+10:24 What the godless fears will meet him, and what the righteous desire will be given to them.
+10:25 The godless is like a tempest that passes over and is no more, but the righteous stands forever.
+10:26 As vinegar does to the teeth and smoke to the eyes, so the sluggard does to those who send him.
+NOTE: Where there are loose lords and officials, there the eyes do not see and the teeth do not bite. That is, discipline and punishment go under.
+10:27 The fear of the LORD increases the days, but the years of the godless will be shortened.
+10:28 The waiting of the righteous will become joy, but the hope of the godless will be lost.
+10:29 The way of the LORD is the defiance of the pious, but the evildoers are timid.
+10:30 The righteous will never be overthrown, but the godless will not remain in the land.
+10:31 The mouth of the righteous brings forth wisdom, but the mouth of the perverse will be rooted out.
+10:32 The lips of the righteous teach wholesome things, but the mouth of the godless is perverse.

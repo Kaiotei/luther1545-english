@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 17
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 And after six days Jhesus took to himself Petrus, and Jacobus, and Johannes his brother, and led them aside onto a high mountain.
+17:2 And he was transfigured before them. And his face shone like the sun, and his clothes became white as a light.
+17:3 And see, Moses and Elias appeared to them, who spoke with him.
+17:4 But Petrus answered and said to Jhesu, Lord, it is good to be here. If you will, we will make three huts, one for you, one for Moses, and one for Elias.
+17:5 While he was still speaking thus, see, a bright cloud overshadowed them. And see, a voice from the cloud said, This is my dear Son, in whom I am well pleased. Him you shall hear.
+XREF: Mar. 9; Luc. 9.
+17:6 When the disciples heard that, they fell on their face, and were very frightened.
+17:7 But Jhesus stepped to them, touched them, and said, Stand up, and do not fear.
+17:8 But when they lifted up their eyes, they saw no one except Jhesus alone.
+17:9 And when they went down from the mountain, Jhesus commanded them, and said, You shall tell this vision to no one, until the son of man is risen from the dead.
+17:10 And his disciples asked him, and said, What then do the Scripture-learned say, that Elias must come first?
+17:11 Jhesus answered and said to them, Elias shall indeed come first, and bring everything to right.
+17:12 Yet I say to you, Elias has already come, and they have not known him, but have done to him what they wanted. Thus the son of man must also suffer from them.
+17:13 Then the disciples understood that he had spoken to them of Johannes the baptizer.
+17:14 And when they came to the people, a human stepped to him, and fell at his feet,
+17:15 and said, Lord, have mercy on my son, for he is moon-sick, and has a heavy suffering. He often falls into the fire, and often into the water.
+17:16 And I brought him to your disciples, and they could not help him.
+17:17 But Jhesus answered and said, O you unbelieving and perverted kind, how long shall I be with you? How long shall I bear you? Bring him here to me.
+17:18 And Jhesus threatened him. And the devil went out from him, and the boy became healthy at that same hour.
+XREF: Mar. 9; Luc. 9.
+17:19 Then his disciples stepped to him apart, and said, Why could we not drive him out?
+17:20 But Jhesus answered and said to them, Because of your unbelief. For truly I say to you, if you have faith as a mustard-seed, you may say to this mountain, Lift yourself from here to there, and it will lift itself. And nothing will be impossible for you.
+17:21 But this kind does not go out except through praying and fasting.
+XREF: Luc. 17.
+17:22 But when they had their being in Galilee, Jhesus said to them, It is coming, that the son of man will be handed over into the hands of humans,
+17:23 and they will kill him, and on the third day he will rise. And they became very grieved.
+XREF: Mar. 9; Luc. 9.
+17:24 When they now came to Capernaum, those who took in the tax-groschen went to Petrus, and said, Does your master not usually give the tax-groschen?
+17:25 He said, Yes. And when he came home, Jhesus came to him first, and said, What do you think, Simon? From whom do the kings on earth take the toll or taxes? From their children, or from strangers?
+17:26 Then Petrus said to him, From the strangers. Jhesus said to him, Then the children are free.
+NOTE: Although Christ was free, he still gave the tax for his neighbor's sake. Thus a Christian, for his own part, is free in every thing, and yet gives himself willingly to service for his neighbor.
+17:27 But so that we not offend them, go to the sea, and throw the hook. And the first fish that comes up, take it. And when you open its mouth, you will find a stater. Take that same one, and give it for me and you.
+NOTE: It is a lot. When it is silver, it makes a half gulden.

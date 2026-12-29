@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 24
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 Behold, the LORD makes the land empty and desolate, and overturns what is in it, and scatters its inhabitants.
+24:2 And it goes with the priest as with the people, with the lord as with the servant, with the mistress as with the maid, with the seller as with the buyer, with the lender as with the borrower, with the creditor as with the debtor.
+24:3 For the land will be empty and plundered, for the LORD has spoken this.
+24:4 The land stands miserable and ruined, the earth wanes and perishes, the highest of the people in the land wane.
+24:5 The land is profaned by its inhabitants, for they transgress the law and change the commandments, and let go of the everlasting covenant.
+XREF: Osee. 4.
+24:6 Therefore the curse devours the land, for those who dwell in it are guilty of it. Therefore the inhabitants of the land wither, so that few people remain.
+24:7 The new wine vanishes, the vine languishes, and all who were joyful of heart sigh.
+24:8 The joy of the drums rests, the shouting of the joyful is over, and the joy of the harp has an end.
+24:9 One does not sing over the drinking of wine, and good drink is bitter to those who drink it.
+24:10 The empty city is broken down; all houses are shut up, so that no one goes in.
+24:11 One laments for wine in the streets, that all joy is gone, all delight of the land is gone.
+24:12 Pure desolation has remained in the city, and the gates stand empty.
+24:13 For it goes in the land and among the people just as when an olive tree is plucked off, as when one gleans after the grape harvest is over.
+24:14 Those same lift up their voice and boast, and shout from the sea over the glory of the LORD.
+24:15 So praise now the LORD in the valleys, in the islands of the sea the name of the LORD, the God of Jsrael.
+XREF: Sup. 17.
+24:16 We hear songs of praise from the end of the earth, in honor of the Righteous One. And I must say: But how am I so lean? But how am I so lean? Woe to me, for the despisers despise, yes, the despisers despise.
+NOTE: The heathen praise God in crowds, and those of our people who do this are so thin and few.
+24:17 Therefore terror, pit and snare come upon you, inhabitants of the land.
+24:18 And though one escaped from the cry of terror, he will yet fall into the pit; if he comes out of the pit, he will yet be caught in the snare. For the windows on high are opened, and the foundations of the earth quake.
+24:19 It will go ill with the land and nothing succeed, and it will fall apart.
+24:20 The land will reel like a drunkard, and be carried away like a hut; for its misdeed presses on it, so that it must fall and cannot remain standing.
+24:21 At that time the LORD will visit the high knighthood that is on high, and the kings of the earth that are on earth,
+24:22 that they be gathered into a little bundle for the pit and be shut up in the prison, and after a long time be visited again.
+24:23 And the moon will be ashamed and the sun stand in shame, when the LORD Zebaoth will be king on mount Zion and at Jerusalem, and before his elders, in glory.

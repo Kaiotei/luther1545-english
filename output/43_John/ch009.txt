@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 9
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 And Jhesus passed by, and saw one who was born blind.
+9:2 And his disciples asked him and said, Master, who has sinned, this one, or his parents, that he is born blind?
+9:3 Jhesus answered, Neither this one has sinned, nor his parents, but that the works of God become manifest on him.
+9:4 I must work the works of him who has sent me, so long as it is day. The night comes, when no one can work.
+9:5 While I am in the world, I am the light of the world.
+9:6 When he had said such, he spat on the earth, and made a mud out of the spit, and smeared the mud on the blind one's eyes,
+9:7 and said to him, Go to the pool Siloha (that is interpreted, sent), and wash yourself. Then he went, and washed himself, and came seeing.
+9:8 The neighbors, and those who had seen him before, that he was a beggar, said, Is this not he who sat and begged?
+NOTE: Some texts have it here thus, That he was blind.
+9:9 Some said, It is he. But some, He is like him. But he himself said, I am he.
+9:10 Then they said to him, How are your eyes opened?
+9:11 He answered and said, The human who is called Jhesus made a mud, and smeared my eyes, and said, Go to the pool Siloha, and wash yourself. I went, and washed myself, and became seeing.
+9:12 Then they said to him, Where is that same one? He said, I do not know.
+9:13 Then they led him to the Pharisees, who once was blind
+9:14 (but it was Sabbath when Jhesus made the mud, and opened his eyes).
+9:15 Then they asked him again, the Pharisees also, how he had become seeing. But he said to them, He laid mud on my eyes, and I washed myself, and am now seeing.
+9:16 Then some of the Pharisees said, The human is not from God, since he does not keep the Sabbath. But the others said, How can a sinful human do such signs? And there was a discord among them.
+9:17 They said again to the blind one, What do you say of him, that he has opened your eyes? But he said, He is a prophet.
+9:18 The Jews did not believe of him that he had been blind and had become seeing, until they called the parents of him who had become seeing,
+9:19 asked them, and said, Is this your son, of whom you say that he was born blind? How then is he now seeing?
+9:20 His parents answer them and said, We know that this is our son, and that he was born blind.
+9:21 But how he is now seeing, we do not know. Or who has opened his eyes, we also do not know. He is old enough. Ask him. Let him speak for himself.
+9:22 His parents said such because they feared the Jews. For the Jews had already agreed that if someone confessed him as Christum, that same one would be put in the ban.
+9:23 Therefore his parents said, He is old enough. Ask him.
+9:24 Then they called the second time the human who had been blind, and said to him, Give God the honor. We know that this human is a sinner.
+9:25 He answered and said, Whether he is a sinner, that I do not know. One thing I know well, that I was blind, and am now seeing.
+9:26 Then they said again to him, What did he do to you? How did he open your eyes?
+9:27 He answers them, I have told you just now. Have you not heard it? Why do you want to hear it again? Will you also become his disciples?
+9:28 Then they cursed him, and said, You are his disciple. But we are Moses's disciples.
+9:29 We know that God has spoken with Mose. But this one, we do not know from where he is.
+9:30 The human answered and said to them, That is a wondrous thing, that you do not know from where he is, and he has opened my eyes.
+9:31 But we know that God does not hear the sinners. But if someone is God-fearing, and does his will, him he hears.
+9:32 From the world on, it has not been heard that someone has opened the eyes of one born blind.
+9:33 If this one were not from God, he could do nothing.
+9:34 They answered and said to him, You are born altogether in sins, and you teach us? And they thrust him out.
+9:35 It came before Jhesum that they had thrust him out. And when he found him, he said to him, Do you believe in the Son of God?
+9:36 He answered and said, Lord, which one is it, so that I believe in him?
+9:37 Jhesus said to him, You have seen him, and he who speaks with you, he it is.
+9:38 But he said, Lord, I believe. And he worshiped him.
+9:39 And Jhesus said, I have come into this world for judgment, so that those who do not see become seeing, and those who see become blind.
+9:40 And some of the Pharisees who were with him heard such, and said to him, Are we then also blind?
+9:41 Jhesus said to them, If you were blind, you would have no sin. But now you say, We are seeing. Your sin remains.

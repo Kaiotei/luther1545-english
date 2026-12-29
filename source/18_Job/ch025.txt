@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 25
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 DA antwortet Bildad von Suah / vnd sprach /
+NOTE: Bildad.
+NOTE: Wer solt dir thun? Gott ist Allmechtig vnd kan wol steuren den Grossen / Wenn du nur from werest. Vnd du meinst / Er wisse es nicht / wie du jtzt newlich gesagt hast.
+25:2 Jst nicht die Herrschafft vnd furcht bey jm / der den frieden macht vnter seinen Höhesten?
+25:3 Wer wil seine Kriegsleute zelen? vnd vber welchen gehet nicht auff sein liecht?
+25:4 Vnd wie mag ein Mensch gerecht fur Gott sein? vnd wie mag rein sein eins weibs kind?
+25:5 Sihe / der Mond scheinet noch nicht / vnd die Sterne sind noch nicht rein fur seinen augen.
+25:6 Wie viel weniger ein Mensch / die made / vnd ein Menschen Kind / der wurm.

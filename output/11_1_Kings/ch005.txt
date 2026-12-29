@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 5
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 So Salomo was a lord over all kingdoms, from the water on in the land of the Philistines to the border of Egypti, who brought him gifts and served him all his life long.
+5:2 And Salomo had to have daily for provision thirty cor of fine flour, sixty cor of other meal,
+NOTE: Daily provision for Salomo's court.
+5:3 ten fatted cattle and twenty pasture cattle and a hundred sheep, besides harts and deer and chamois and fatted livestock.
+5:4 For he ruled in the whole land on this side of the water, from Tiphsah to Gasa, over all kings on this side of the water, and had peace from all his subjects round about,
+5:5 so that Juda and Jsrael dwelt securely, each one under his vine and under his fig tree, from Dan to BerSeba, as long as Salomo lived.
+5:6 And Salomo had forty thousand chariot horses and twelve thousand horsemen.
+5:7 And the officers provided for King Salomo and all that belonged to the king's table, each one in his month, and let nothing be lacking.
+5:8 They also brought barley and straw for the horses and runners to the place where he was, each one according to his command.
+5:9 And God gave Salomo very great wisdom and understanding and a confident heart, like sand that lies on the shore of the sea,
+NOTE: Wisdom of Salomo.
+5:10 so that the wisdom of Salomo was greater than all the children's toward the morning, and all the Egyptians' wisdom.
+5:11 And he was wiser than all humans, also wiser than the poets, Ethan the Esrahite, Heman, Chalchal, and Darda; and he was renowned among all the heathen round about.
+5:12 And he spoke three thousand proverbs, and his songs were a thousand and five.
+5:13 And he spoke of trees, from the cedar on Libanon to the hyssop that grows out of the wall. He also spoke of livestock, of birds, of creeping things, of fish.
+5:14 And there came from all peoples to hear the wisdom of Salomo, from all kings on earth who had heard of his wisdom.
+XREF: Ecc. 47.
+5:15 And Hiram the king of Tyro sent his servants to Salomo, for he had heard that they had anointed him king in his father's place; for Hiram loved Dauid all his life long.
+5:16 And Salomo sent to Hiram and had him told:
+5:17 You know that my father Dauid could not build a house to the name of the LORD his God, because of the war that was around him, until the LORD gave them under the soles of his feet.
+5:18 But now the LORD my God has given me rest round about, so that there is no adversary nor evil hindrance any more.
+5:19 See, so I have thought to build a house to the name of the LORD my God, as the LORD spoke to my father Dauid and said: Your son, whom I will set in your place on your throne, he shall build a house to my name.
+5:20 So command now that one cut me cedars from Libanon, and that your servants be with my servants; and the wage of your servants I will give you, all as you say. For you know that among us there is no one who knows how to cut wood like the Sidonians.
+5:21 But when Hiram heard the words of Salomo, he rejoiced greatly and said: Praised be the LORD today, who has given Dauid a wise son over this great people.
+5:22 And Hiram sent to Salomo and had him told: I have heard what you have sent to me. I will do according to all your desire, with cedar and fir wood.
+5:23 My servants shall bring them down from Libanon to the sea, and I will have them laid in rafts on the sea, as far as the place that you will have told me, and will untie them there, and you shall have them fetched. But you shall also do my desire, and give food to my household.
+5:24 So Hiram gave Salomo cedar and fir wood according to all his desire.
+5:25 But Salomo gave Hiram twenty thousand cor of wheat to eat for his household, and twenty cor of beaten oil. This Salomo gave to Hiram yearly.
+5:26 And the LORD gave Salomo wisdom as he had spoken to him. And there was peace between Hiram and Salomo, and they both made a covenant with each other.
+NOTE: Covenant between Salomo and Hiram.
+5:27 And Salomo laid a levy on all Jsrael, and the levy was thirty thousand men.
+5:28 And he sent them to Libanon, ten thousand each month, so that they were one month on Libanon and two months at home. And Adoniram was over such levy.
+5:29 And Salomo had seventy thousand who carried loads, and eighty thousand who hewed on the mountain,
+5:30 besides the chief officers of Salomo who were set over the work, namely three thousand and three hundred, who ruled over the people who worked at the work.
+5:31 And the king commanded that they quarry great and costly stones, namely hewn stones for the foundation of the house.
+5:32 And Salomo's builders and Hiram's builders and the Giblim hewed out, and prepared wood and stones to build the house.

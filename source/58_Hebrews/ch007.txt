@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 7
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 DJeser Melchisedech aber war ein König zu Salem / ein Priester Gottes des Allerhöhesten / Der Abraham entgegen gieng / da er von der Könige schlacht wider kam / vnd segenet jn /
+7:2 Welchem auch Abraham gab den Zehenden aller güter. Auffs erst / wird er verdolmetscht / ein König der gerechtigkeit / Darnach aber / ist er auch ein könig Salem / das ist / ein König des friedes /
+7:3 On Vater / on Mutter / on Geschlecht / vnd hat weder anfang der tage noch ende des Lebens / Er ist aber vergleicht dem Son Gottes / vnd bleibet Priester in ewigkeit.
+XREF: Gen. 14.
+7:4 SChawet aber / wie gros ist der / dem auch Abraham der Patriarch den Zehenden gibt von der eröberten Beute.
+7:5 Zwar die kinder Leui / da sie das Priesterthum empfangen / haben sie ein gebot / den Zehenden vom Volck / das ist / von jren Brüdern / zunemen / nach dem Gesetz / wiewol auch dieselbigen aus den lenden Abrahe komen sind.
+7:6 Aber der / des Geschlecht nicht genennet wird vnter jnen / der nam den Zehenden von Abraham / vnd segnete den / der die Verheissung hatte.
+7:7 Nu ists on alles widersprechen also / das das geringer von dem bessern gesegnet wird.
+7:8 Vnd hie nemen den Zehenden die sterbenden Menschen / Aber dort bezeuget er / das er lebe.
+7:9 Vnd das ich also sage / Es ist auch Leui / der den Zehenden nimpt / verzehendet durch Abraham /
+7:10 Denn er war je noch in den Lenden des Vaters / da jm Melchisedech entgegen gieng.
+7:11 JSt nu die Volkomenheit durch das Leuitische Priesterthum geschehen / (Denn vnter demselbigen hat das Volck das Gesetz empfangen) Was ist denn weiter not zu sagen / Das ein ander Priester auffkomen solle / Nach der ordenung Melchisedech / Vnd nicht nach der ordenung Aaron?
+7:12 Denn wo das Priesterthum verendert wird / da mus auch das Gesetz verendert werden.
+7:13 Denn von dem solchs gesagt ist / der ist von einem andern Geschlecht / aus welchem nie keiner des Altars gepfleget hat.
+7:14 Denn es ist ja offenbar / das von Juda auffgegangen ist vnser HErr / Zu welchem geschlecht Moses nichts geredt hat vom Priesterthum.
+XREF: Psal. 110.
+7:15 VND es ist noch klerlicher / So nach der weise Melchisedech ein ander Priester auffkompt /
+7:16 welcher nicht nach dem Gesetz des fleischlichen gebots gemacht ist / sondern nach der krafft des vnendlichen lebens.
+7:17 Denn er bezeuget / Du bist ein Priester ewiglich / nach der ordnung Melchisedech.
+7:18 Denn da mit wird das vorige Gesetz auffgehaben (Darumb das es zu schwach vnd nicht nütz war /
+7:19 Denn das Gesetz kundte nichts volkomen machen) Vnd wird eingefüret eine bessere Hoffnung / durch welche wir zu Gott nahen.
+XREF: Psal. 110.
+7:20 VND dazu / das viel ist / Nicht on Eid / Denn jene sind on eid Priester worden /
+7:21 Dieser aber mit dem Eid / durch den / der zu jm spricht / Der HERR hat geschworen / vnd wird jn nicht gerewen / Du bist ein Priester in ewigkeit / nach der ordnung Melschisedech.
+7:22 Also gar viel eines bessern Testaments Ausrichter ist Jhesus worden.
+XREF: Psal. 110.
+7:23 VND jener sind viel / die Priester wurden / darumb das sie der Tod nicht bleiben lies.
+7:24 Dieser aber / darumb das er bleibet ewiglich / hat er ein vnuergenglich Priesterthum /
+7:25 Daher er auch selig machen kan jmerdar / die durch jn zu Gott komen / vnd lebet jmerdar / vnd bittet fur sie.
+XREF: Rom. 8.
+7:26 DEnn einen solchen Hohenpriester solten wir haben / der da were Heilig / vnschüldig / vnbefleckt / von den Sündern abgesondert / vnd höher denn der Himel ist /
+7:27 Dem nicht teglich not were / wie jenen Hohenpriestern / zu erst fur eigene sünde Opffer zu thun / darnach fur des Volcks sünde / Denn das hat er gethan ein mal / da er sich selbs opffert.
+7:28 Denn das Gesetz macht Menschen zu Hohenpriestern / die da schwacheit haben / Dis wort aber des Eides / das nach dem Gesetz gesagt ist / setzet den Son ewig vnd volkomen.

@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 11
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VND auff dem wege / da sie gen Haran kamen / welches auff halbem wege ist gegen Nineue / am eilfften tage /
+11:2 sprach der Engel / Tobia mein bruder / Du weist / wie wir mit deinem Vater verlassen haben.
+11:3 Wenn dirs gefiel / so wolten wir vorhin ziehen / vnd dein Weib so gemach lassen hernach ziehen / mit dem Gesinde vnd Vieh.
+11:4 Vnd als Tobia solchs gefiel / sprach Raphael / Nim zu dir von des fisches Gallen / Denn du wirst jr bedürffen.
+11:5 Da nam Tobias des fisches Galle zu sich / vnd zogen also vorhin.
+11:6 HAnna aber sass teglich am wege auff einem Berge / das sie kund weit vmb sich sehen. Vnd als sie an dem ort nach jm sahe / ward sie jres Sons gewar von ferne / vnd kand jn von stund an / vnd lieff hin / vnd sagets jrem Manne / vnd sprach / Sihe / dein Son kompt.
+11:7 VND Raphael sprach zu Tobia / Bald wenn du wirst ins Haus komen / So bete vnd ruffe zum HERRN / vnd dancke jm / vnd gehe darnach zu deinem Vater / vnd küsse jn /
+11:8 vnd als bald salbe jm die Augen mit der Gallen vom fische / welche du bey dir hast / So werden von stund seine Augen geöffnet werden? vnd dein Vater wird wider sehend / vnd seer fro werden.
+11:9 DA lieff der Hund vorhin / welchen sie mit sich genomen hatten / vnd wedelt mit seinem Schwantz / sprang vnd stellet sich frölich.
+11:10 Vnd sein blinder Vater stund eilend auff / vnd eilet / das er sich sties / Da rüffet er einem Knecht / der jn bey der hand füret / seinem Son entgegen.
+11:11 Der gleichen that die Mutter / vnd küsseten jn / vnd weineten beide fur freuden.
+11:12 Vnd als sie gebetet hatten / vnd Gott gedanckt / satzten sie sich zusamen nider.
+11:13 DA nam Tobias von der Gallen des fisches / vnd salbet dem Vater seine Augen. Vnd er leid das fast eine halbe stunde /
+11:14 vnd der Star gieng jm von den Augen / wie ein heutlin von einem ey.
+11:15 Vnd Tobias nam es / vnd zog es von seinen Augen / vnd als bald ward er wider sehend.
+11:16 Vnd sie preiseten Gott / er vnd sein Weib / vnd alle / die es erfuren.
+11:17 Vnd Tobias sprach / Jch dancke dir HERR / du Gott Jsrael / das du mich gezüchtiget hast / vnd doch mir wider geholffen / das ich meinen lieben Son wider sehen kan.
+11:18 VND nach sieben tagen / kam auch Sara seins Sons weib / mit alle jrem Gesinde / Viehe vnd Kamel / vnd brachten viel Goldes mit sich / vnd auch das Geld / das er empfangen hatte von dem Gabel. Vnd Tobias erzelet seinen Eltern / so viel guts / das Gott bey jm gethan hatte / durch den Gesellen / der mit jm gezogen war.
+11:19 Vnd Achior vnd Nabath / Tobie vettern kamen zu jm / vnd wündscheten jm glück / freweten sich mit jm alles des glücks / das jm Gott gegeben hatte.
+11:20 Vnd sieben tage lang assen sie mit einander / vnd waren frölich.

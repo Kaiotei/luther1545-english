@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 12
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 WJltu guts thun / So sihe zu / wenn du es thust / so verdienstu danck damit.
+12:2 Thu dem Fromen guts / So wird dirs reichlich vergolten / Wo nicht von jm / so geschichts gewislich vom HERRN.
+12:3 Aber den bösen Buben / die nicht dancken fur die Wolthat / wirds nicht wolgehen.
+12:4 GJb dem Gottfürchtigen / vnd erbarm dich des Gottlosen nicht /
+12:5 Thu guts dem Elenden / vnd gib dem Gottlosen nicht. Behalt dein Brot fur jm / vnd gib jm nichts / das er da durch nicht gestercket werde / vnd dich vntertrette /
+12:6 Du wirst noch eins so viel Bosheit durch jn empfahen / als du jm Guts gethan hast. Denn der Allerhöhest ist den Gottlosen feind / vnd wird die Gottlosen straffen.
+12:7 WEns einem wolgehet / so kan man keinen Freund recht erkennen. Wens aber vbelgehet / so kan sich der Feind auch nicht bergen /
+12:8 Denn wens einem wolgehet / das verdreusst seinen Feind / Wens aber vbelgehet / So weichen auch die Freunde von jm.
+12:9 TRaw deinem Feinde nimer mehr /
+12:10 Denn gleich wie das eisen jmer wider rostet / Also lesset er auch seine tücke nicht.
+12:11 Vnd ob er sich schon neiget vnd bücket / So halt doch an dich / vnd hüte dich fur jm. Vnd wenn du gleich an jm polirest / wie an einem Spiegel / so bleibt er doch rostig.
+12:12 Zeuch jn nicht zu dir / das er dich nicht wegstosse / vnd trette an deine stat. Setze jn nicht neben dich / das er nicht nach deinem Stuel trachte / Vnd zu letzt an meine wort dencken müssest / vnd dich denn gerewen wird.
+12:13 GLeich als wenn ein schlangen Beschwerer gebissen wird / das jamert niemand / als wenig als das / so einer mit wilden Thieren vmbgehet / vnd von jnen zurissen wird. Also gehets dem auch / der sich an den Gottlosen henget / vnd sich in jre sünde menget.
+12:14 Er bleibet wol eine weil bey dir / Aber wenn du strauchlest / so beharret er nicht.
+12:15 DEr Feind gibt wol gute wort / vnd klaget dich seer / vnd stellet sich freundlich /
+12:16 kan auch dazu weinen. Aber im hertzen dencket er / wie er dich in die Gruben felle / Vnd kriegt er raum / so kan er deines Bluts nicht sat werden
+12:17 Wil dir jemand schaden thun / So ist er der erste /
+12:18 vnd stellet sich als wolt er dir helffen / vnd fellet dich meuchlinges.
+12:19 Seinen Kopff wird er schütteln / vnd in die faust lachen / dein spotten / vnd das Maul auffwerffen.

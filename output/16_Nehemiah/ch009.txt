@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 9
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 On the twenty-fourth day of this month the children of Jsrael came together with fasting and sackcloth and earth on them,
+NOTE: Jsrael confesses its sins, etc.
+9:2 and separated the seed of Jsrael from all foreign children, and stepped forward and confessed their sins and their fathers' misdeeds.
+9:3 And they stood up in their place, and one read in the book of the law of the LORD their God four times a day; and they confessed and worshipped the LORD their God four times a day.
+9:4 And the Levites stood up on high, namely Jesua, Bani, Kadmiel, Sebanja, Buni, Serebja, Bani, and Chenani, and cried aloud to the LORD their God.
+9:5 And the Levites Jesua, Kadmiel, Bani, Hasabenja, Serebja, Hodja, Sebanja, and Pethahja said: Stand up, praise the LORD your God from eternity to eternity. And let one praise the name of your glory, which is exalted above all blessing and praise.
+9:6 LORD, you alone are it. You have made heaven and the heaven of all heavens with all their host, the earth and all that is on it, the seas and all that is in them. You make all things alive, and the heavenly host worships you.
+9:7 You are the LORD God, who chose Abram and led him out of Vr in Chaldea and named him Abraham,
+9:8 and found his heart faithful before you, and made a covenant with him to give to his seed the land of the Canaanites, Hittites, Amorites, Perizzites, Jebusites, and Girgashites; and you have kept your word, for you are righteous.
+XREF: Gen. 12.; Gen. 17.
+9:9 And you looked on the misery of our fathers in Egypten, and heard their crying at the Reed Sea,
+9:10 and did signs and wonders on Pharao and all his servants and on all the people of his land; for you knew that they were proud against them. And you made yourself a name, as it goes today.
+9:11 And you tore the sea apart before them, so that they went through the midst of the sea on dry ground; and their pursuers you cast into the depth like stones into mighty waters.
+9:12 And you led them by day in a pillar of cloud and by night in a pillar of fire, to light for them the way that they went.
+XREF: Exo. 1.; Exo. 2.; Exo. 14.; Exod. 15.
+9:13 And you came down on Mount Sinai and spoke with them from heaven, and gave a true right and a right law, and good commandments and customs,
+9:14 and made known to them your holy Sabbath, and commanded them commandments, customs, and law through your servant Mose.
+9:15 And you gave them bread from heaven when they hungered, and let water go out of the rock when they thirsted. And you told them that they should go in and take the land, over which you raised your hand to give it to them.
+XREF: Exo. 19.
+9:16 But our fathers became proud and stiff-necked, so that they did not obey your commandments,
+NOTE: Sin and ingratitude of the people of Jsrael.
+9:17 and refused to hear, and did not remember your wonders that you did among them; but they became stiff-necked and threw up a head, that they might turn back to their bondage in their impatience. But you, my God, forgave and were gracious, merciful, patient, and of great mercy, and did not forsake them.
+9:18 And although they made a cast calf and said: That is your God who led you out of Egyptenland, and committed great blasphemies,
+9:19 yet you did not forsake them in the wilderness, according to your great mercy; and the pillar of cloud did not depart from them by day, to lead them on the way, nor the pillar of fire by night, to light for them the way that they went.
+9:20 And you gave them your good Spirit to instruct them, and you did not withhold your Man from their mouth, and gave them water when they thirsted.
+NOTE: Heaven-bread.
+9:21 Forty years you provided for them in the wilderness, so that they lacked nothing. Their clothes did not grow old, and their feet did not swell.
+9:22 And you gave them kingdoms and peoples, and divided them here and there, so that they took the land of Sihon the king at Hesbon and the land of Og the king in Basan.
+9:23 And you multiplied their children like the stars in heaven, and brought them into the land of which you had spoken to their fathers, that they should go in and take it.
+9:24 And the children went in and took the land. And you humbled before them the inhabitants of the land, the Canaanites, and gave them into their hands, and their kings and peoples in the land, that they might do with them according to their will.
+9:25 And they won fortified cities and a fat land, and took houses full of all kinds of goods, hewn-out wells, vineyards, olive gardens, and trees from which one eats, in abundance; and they ate and became full and fat, and lived in delight through your great goodness.
+9:26 But they became disobedient and resisted you, and threw your laws back behind them, and slew your prophets who testified to them that they should turn to you, and committed great blasphemies.
+9:27 Therefore you gave them into the hand of their enemies, who distressed them. And in the time of their anguish they cried to you, and you heard them from heaven, and through your great mercy you gave them Saviors who helped them out of their enemies' hand.
+9:28 But when they came to rest, they turned back to doing evil before you. Then you left them in their enemies' hand, so that they ruled over them. Then they turned again and cried to you, and you heard them from heaven and rescued them many times according to your great mercy,
+9:29 and had them testified to, that they should turn to your Law. But they were proud and did not obey your commandments, and sinned against your rights (which, if a human does them, he lives in them), and turned their shoulders away and became stiff-necked and did not obey.
+9:30 And you bore with them many years, and had them testified to through your Spirit in your prophets; but they did not take it to their ears. Therefore you have given them into the hand of the peoples in the lands.
+9:31 But according to your great mercy you have not made an entire end of them, nor forsaken them; for you are a gracious and merciful God.
+9:32 Now, our God, you great God, mighty and terrible, who keeps covenant and mercy, do not count as small all the toil that has struck us and our kings, princes, priests, prophets, fathers, and your whole people, from the time of the kings at Assur until this day.
+9:33 You are righteous in all that you have brought over us; for you have done right, but we have been godless.
+9:34 And our kings, princes, priests, and fathers have not done according to your Law, and have not paid heed to your commandments and testimony that you had testified to them.
+9:35 And they have not served you in their kingdom and in your great goods that you gave them, and in the wide and fat land that you laid out before them, and have not turned from their evil ways.
+9:36 See, we are servants this very day; and in the land that you gave to our fathers, to eat its fruits and goods, see, there we are servants in it.
+9:37 And its income increases for the kings whom you have set over us for the sake of our sins; and they rule over our bodies and cattle according to their will, and we are in great distress.

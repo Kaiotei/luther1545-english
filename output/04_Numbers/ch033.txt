@@ -1,0 +1,74 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 33
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+33:1 These are the journeys of the children of Jsrael, who moved out of Egypt-land according to their army, through Mose and Aaron.
+NOTE: The journeys out of Egypt into the promised land.
+33:2 And Mose wrote down their going out, how they moved, according to the command of the LORD; and these are namely the journeys of their march.
+33:3 They moved out from Raemses on the fifteenth day of the first month, the second day of the Passover, through a high hand, so that all the Egyptians saw it,
+33:4 and were just burying the firstborn whom the LORD had struck among them; for the LORD had also exercised judgments on their gods.
+XREF: Nu. 20.; Nu. 21.; Exod. 12.
+33:5 When they moved out from Raemses, they camped in Suchoth.
+33:6 And they moved out from Suchoth and camped in Etham, which lies at the end of the wilderness.
+33:7 From Etham they moved out and remained in the valley Hahiroth, which lies opposite Baal Zephon, and camped opposite Migdol.
+33:8 From Hahiroth they moved out and went through the midst of the sea into the wilderness, and traveled three days' journey in the wilderness of Etham, and camped in Marah.
+33:9 From Marah they moved out and came to Elim; in it were twelve wells of water and seventy palms; and they camped there.
+XREF: Exod. 13.; Exod. 14.; Exod. 15.
+33:10 From Elim they moved out and camped by the Reed Sea.
+33:11 From the Reed Sea they moved out and camped in the wilderness of Sin.
+33:12 From the wilderness of Sin they moved out and camped in Daphka.
+33:13 From Daphka they moved out and camped in Alus.
+33:14 From Alus they moved out and camped in Raphidim; there the people had no water to drink.
+33:15 From Raphidim they moved out and camped in the wilderness of Sinai.
+XREF: Exod. 16.; Exod. 17.
+33:16 From Sinai they moved out and camped in the Lust-graves.
+33:17 From the Lust-graves they moved out and camped in Hazeroth.
+33:18 From Hazeroth they moved out and camped in Rithma.
+33:19 From Rithma they moved out and camped in Rimon Parez.
+33:20 From Rimon Parez they moved out and camped in Libna.
+33:21 From Libna they moved out and camped in Rissa.
+33:22 From Rissa they moved out and camped in Kehelatha.
+33:23 From Kehelatha they moved out and camped on the mountain Sapher.
+33:24 From the mountain Sapher they moved out and camped in Harada.
+33:25 From Harada they moved out and camped in Makeheloth.
+XREF: Exod. 19.; Num. 10.; Num. 11.; Num. 12.
+33:26 From Makeheloth they moved out and camped in Tahath.
+33:27 From Tahath they moved out and camped in Tharah.
+33:28 From Tharah they moved out and camped in Mithka.
+33:29 From Mithka they moved out and camped in Hasmona.
+33:30 From Hasmona they moved out and camped in Moseroth.
+33:31 From Moseroth they moved out and camped in BneJaekon.
+33:32 From BneJaekon they moved out and camped in Horgidgad.
+33:33 From Horgidgad they moved out and camped in Jathbatha.
+33:34 From Jathbatha they moved out and camped in Abrona.
+33:35 From Abrona they moved out and camped in Ezeongaber.
+33:36 From Ezeongaber they moved out and camped in the wilderness of Zin, that is Kades.
+XREF: Deut. 10.; Num. 20.
+33:37 From Kades they moved out and camped at the mountain Hor, at the border of the land of Edom.
+33:38 Then Aaron the priest went up onto the mountain Hor according to the command of the LORD, and died there in the fortieth year of the going out of the children of Jsrael from Egypt-land, on the first day of the fifth month,
+33:39 when he was a hundred and twenty-three years old.
+NOTE: Aaron's age, 123 years.
+33:40 And Arad, the king of the Canaanites, who dwelt toward midday of the land of Canaan, heard that the children of Jsrael were coming.
+XREF: Num. 20.; Num. 21.
+33:41 And from the mountain Hor they moved out and camped in Zalmona.
+33:42 From Zalmona they moved out and camped in Phunon.
+33:43 From Phunon they moved out and camped in Oboth.
+33:44 From Oboth they moved out and camped in Jgim, on the mountains Abarim, in the Moabites' border.
+33:45 From Jgim they moved out and camped in DibonGad.
+33:46 From DibonGad they moved out and camped in AlmonDiblathaim.
+33:47 From AlmonDiblathaim they moved out and camped on the mountains Abarim opposite Nebo.
+33:48 From the mountains Abarim they moved out and camped in the plain of the Moabites at the Jordan opposite Jeriho.
+33:49 But they camped from Beth Jesimoth to the broad Sittim of the plain of the Moabites.
+XREF: Num. 21.; Num. 25.
+33:50 And the LORD spoke with Mose in the plain of the Moabites at the Jordan opposite Jeriho and said:
+33:51 Speak with the children of Jsrael and say to them: When you have gone over the Jordan into the land of Canaan,
+33:52 then you shall drive out all the inhabitants before your face, and destroy all their pillars and all their cast images, and wipe out all their heights,
+33:53 so that you thus take the land and dwell in it; for to you I have given the land, that you take it.
+33:54 And you shall divide the land by lot among your families. To those who are many you shall allot so much the more, and to those who are few you shall allot so much the less. As the lot falls to each one there, so he shall have it, according to the tribes of their fathers.
+XREF: Deut. 7.; Num. 26.; Josu. 14.
+33:55 But if you will not drive out the inhabitants of the land before your face, then those whom you let remain will become thorns in your eyes and goads in your sides, and will press you in the land in which you dwell.
+33:56 So then it will go, that I will do to you just what I thought to do to them.

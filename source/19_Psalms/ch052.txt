@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 52
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+52:1 Ein vnterweisung Dauids / vor zu singen /
+52:2 Da Doeg der Edomiter kam / vnd saget Saul an / vnd sprach / Dauid ist in Ahimelechs haus komen.
+XREF: 1. Reg. 21.
+52:3 WAs trotzestu denn / du Tyran / das du kanst schaden thun? So doch Gottes güte noch teglich wehret.
+52:4 Deine Zunge trachtet nach schaden / Vnd schneit mit Lügen / wie ein scharff Schermesser.
+NOTE: Das du ander vnglück zurichtest vnd schaden thust.
+52:5 Du redest lieber Böses denn Gutes / Vnd Falsch denn Recht / Sela.
+52:6 Du redest gern alles was zu verderben dienet / Mit falscher Zungen.
+52:7 Darumb wird dich Gott auch gantz vnd gar zerstören / vnd zuschlagen / Vnd aus der Hütten reissen / vnd aus dem Lande der Lebendigen ausrotten / Sela.
+NOTE: Vier Plagen erzelet er / Das er sol kein Haus / kein gut behalten / Dazu in keiner Stad / in keinem Lande bleiben.
+52:8 VNd die Gerechten werdens sehen vnd sich fürchten / Vnd werden sein lachen.
+52:9 Sihe / Das ist der Man / der Gott nicht fur seinen Trost hielt / Sondern verlies sich auff seinen grossen Reichthum / Vnd war mechtig schaden zu thun.
+52:10 JCh aber werde bleiben / wie ein grüner Olebawm / im hause Gottes / Verlasse mich auff Gottes güte jmer vnd ewiglich.
+52:11 JCh dancke dir ewiglich / Denn du kansts wol machen / Vnd wil harren auff deinen Namen / Denn deine Heiligen haben freude dran.

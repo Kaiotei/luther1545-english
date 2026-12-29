@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 35
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 VND Elihu antwortet / vnd sprach /
+35:2 Achtestu das fur recht / das du sprichst / Jch bin gerechter denn Gott?
+35:3 Denn du sprichst / Wer gilt bey dir etwas? Was hilffts / ob ich mich on sünde mache?
+35:4 Jch wil dir antworten ein wort / vnd deinen Freunden mit dir.
+35:5 Schaw gen Himel vnd sihe / vnd schaw an die wolcken / das sie dir zu hoch sind.
+35:6 Sündigestu / was kanstu mit jm machen? vnd ob deiner missethat viel ist / was kanstu jm thun?
+35:7 Vnd ob du gerecht seiest / was kanstu jm geben? oder was wird er von deinen henden nemen?
+35:8 EJnem Menschen wie du bist / mag wol etwas thun deine bosheit / vnd einem Menschenkind deine gerechtigkeit.
+35:9 Die selbigen mügen schreien wenn jnen viel gewalt geschicht / vnd ruffen vber den arm der Grossen.
+35:10 Die nicht dar nach fragen / wo ist Gott mein Schepffer / der das gesenge macht in der nacht /
+NOTE: Das ist / Der Vogel gesenge. Oder geistlich / das man jn lobt in leid vnd vnfal. Wie der Psalm auch saget Et nocte canticum eius.
+35:11 Der vns gelerter macht / denn das vieh auff Erden / vnd weiser / denn die vogel vnter dem Himel.
+35:12 Aber sie werden da auch schreien vber den hohmut der Bösen / vnd er wird sie nicht erhören.
+35:13 Denn Gott wird das eitel nicht erhören / vnd der Allmechtige wird es nicht ansehen.
+35:14 Da zu sprichstu / du werdest jn nicht sehen / Aber es ist ein gericht fur jm / harre sein nur.
+35:15 Ob sein zorn so bald nicht heimsucht / vnd sich nicht annimpt / das so viel laster da sind.
+35:16 Darumb hat Hiob seinen mund vmb sonst auffgespert / vnd gibt stoltze teiding fur mit vnuerstand.

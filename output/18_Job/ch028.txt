@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 28
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 Silver has its veins, and gold its place where one smelts it.
+28:2 Iron one brings out of the earth, and out of the stones one smelts ore.
+28:3 There is surely at some point an end of the dark, and someone at last finds the slate hidden deep.
+NOTE: That is, one at last digs so deep that one finds what lies hidden in the darkness of the earth.
+28:4 Such a brook breaks forth that those who dwell around it lose the way there; and it falls again and shoots away from the people.
+28:5 One also brings fire up from below out of the earth, where yet food grows up above.
+28:6 One finds sapphire in some places, and clods of earth where gold is.
+28:7 The path no bird has known, and no vulture's eye has seen.
+28:8 The proud children have not trodden on it, and no lion has walked on it.
+NOTE: These are young lions.
+28:9 One also lays a hand on the rocks, and digs up the mountains.
+28:10 One tears brooks out of the rocks, and the eye sees all that is costly.
+28:11 One holds back the stream of water, and brings what is hidden in it to the light.
+28:12 But where shall one find wisdom? And where is the place of understanding?
+NOTE: God's wisdom.
+28:13 No one knows where it lies, and it is not found in the land of the living.
+28:14 The abyss says: It is not in me; and the sea says: It is not with me.
+28:15 One cannot give gold for it, nor weigh out silver to pay for it.
+28:16 Ophir gold does not equal it, or costly onyx and sapphire.
+28:17 Gold and diamond cannot equal it, nor can golden jewels be exchanged for it.
+28:18 Ramoth and Gabis one does not regard; wisdom is higher to weigh than pearls.
+28:19 Topaz from Morenland is not esteemed equal to it, and the purest gold is not worth as much as it.
+28:20 From where then does wisdom come? And where is the place of understanding?
+28:21 It is concealed from the eyes of all the living, also hidden from the birds under heaven.
+28:22 Damnation and death say: We have heard its report with our ears.
+28:23 God knows the way to it and knows its place.
+28:24 For he sees the ends of the earth and beholds all that is under heaven.
+28:25 When he made the wind its weight, and set the water its sure measure;
+28:26 when he made the rain a limit, and the lightning and thunder the way;
+28:27 then he saw it and recounted it, prepared it, and he found it.
+28:28 And he said to the human: See, the fear of the LORD, that is wisdom; and to shun evil, that is understanding.

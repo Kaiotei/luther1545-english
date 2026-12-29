@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 21
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 MEin Kind / hastu gesündiget / so höre auff / Vnd bitte / das dir die vorigen auch vergeben werden.
+21:2 Fleuch fur der sünde / wie fur einer Schlange / Denn so du jr zu nahe komest / so sticht sie dich /
+21:3 Jre zeene sind wie Lewen zeene / vnd tödten den Menschen.
+21:4 EJn jgliche sünde ist / wie ein scharff Schwert / vnd verwundet das niemand heilen kan.
+21:5 WEr gewalt vnd vnrecht thut / mus zu letzt zum Bettler werden / Vnd wer Stoltz ist / kompt zu letzt von Haus vnd hofe.
+NOTE: Als die scharhansen vnd Tyrannen.
+21:6 Denn so bald der Elende rüfft / so hörets Gott / vnd die rache wird eilend komen.
+21:7 Wer jm nicht sagen lesst / der ist schon auff der ban des Gottlosen. VNd wer Gott fürchtet / der nimpts zu hertzen /
+NOTE: Verdampten vnd zur straffe verurteilet.
+21:8 Wer aber noch dazu trotzt / den sihet Gott von fern / Vnd ein Kluger merckt wol / das er vntergehen wil.
+21:9 WEr sein Haus bawet mit ander Leute gut / Der samlet steine jm zum Grabe.
+21:10 DJe Rotte der Gottlosen ist / wie ein Hauff wergs / das mit fewr verzehret wird.
+21:11 DJe Gottlosen gehen zwar auff einem feinen Pflaster / des ende der Hellen abgrund ist.
+21:12 WEr Gottes gebot helt / der folget seinem eigen Kopff nicht /
+21:13 Vnd Gott mit ernst fürchten / ist weisheit.
+21:14 WO nicht vernunfft in ist / Das lesst sich nicht ziehen /
+21:15 Etliche sind vernünfftig gnug / richten aber damit viel vnglücks an.
+21:16 EJns weisen Mans lere fleusst daher wie ein Flut / Vnd wie eine lebendige Quelle.
+21:17 DEs Narren hertz ist wie ein Topff / der da rinnet / Vnd kan keine Lere halten.
+21:18 WEnn ein Vernünfftiger / ein gute Lere höret / so lobet er sie / vnd breitet sie aus / Höret sie aber ein mutwilliger / So misfelt sie jm / vnd wirfft sie hinder sich.
+21:19 DJe rede des Narren drücket wie eine Last auff dem wege / Aber wenn ein Weiser redet / das ist lieblich zu hören.
+21:20 JM Rat hat man acht / was der Weise redet / vnd was er ret / das gilt
+NOTE: Sein Rat vnd bedencken.
+21:21 Des Narren rede sihet wie ein eingefallen Haus / vnd des Vnuerstendigen rat / kan man nicht wissen / was es ist.
+21:22 WEnn man den Narren ziehen wil / So stellet er sich / als wolt man jm Fessel an hende vnd füsse legen.
+21:23 Aber ein Weiser achts fur einen gülden Schmuck / vnd fur ein Geschmeide am rechten arm.
+21:24 EJn Narr leufft frey einem ins Haus / Aber ein Vernünfftiger schewet sich.
+21:25 Ein Narr kucket frey einem zum fenster hinein / Aber ein Vernünfftiger bleibt eraussen stehen.
+NOTE: Die an der Ratstuben horchen vnd lauren / was man sagt oder thut.
+21:26 ES ist ein vnuernunfft / einem an der Thür horchen / Ein Vernünfftiger hielt es fur eine schmach.
+21:27 DJe vnnützen Wesscher plaudern / Das nichts zur sachen dienet / Die Weisen aber bewegen jre wort mit der Goldwage.
+21:28 DJe Narren haben jr Hertz im maul / Aber die Weisen haben jren mund im hertzen.
+21:29 EJn Narr lachet vber laut / Ein Weiser lechelt ein wenig.
+21:30 WEnn der Gottlos einem schalck flucht / So flucht er jm selber.
+21:31 DJe Ohrenbleser thun jnen selbs schaden / Vnd hat sie niemand gern vmb sich.

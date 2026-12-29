@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 42
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+42:1 And Hiob answered the LORD and said:
+NOTE: Hiob.
+42:2 I recognize that you can do all things, and no thought is hidden from you.
+42:3 It is a thoughtless man who thinks to hide his counsel. Therefore I confess that I have spoken unwisely, of what is too high for me and that I do not understand.
+42:4 So hear now, let me speak; I will ask you; teach me.
+42:5 I have heard you with the ears, and my eye also sees you now.
+42:6 Therefore I accuse myself, and do repentance in dust and ashes.
+42:7 Now when the LORD had spoken these words with Hiob, he said to Eliphas of Theman: My wrath is kindled against you and against your two friends; for you have not spoken rightly of me, as my servant Hiob has.
+42:8 So now take seven bulls and seven rams, and go to my servant Hiob, and offer burnt offerings for yourselves, and let my servant Hiob pray for you. For him I will regard, so that I do not let you see how you have committed folly; for you have not spoken rightly of me, as my servant Hiob has.
+42:9 Then Eliphas of Thema, Bildad of Suah, and Zophar of Naema went and did as the LORD had told them, and the LORD regarded Hiob.
+42:10 And the LORD turned the captivity of Hiob, when he prayed for his friends; and the LORD gave Hiob twice as much as he had had.
+NOTE: Hiob receives back double what he had lost before.
+42:11 And there came to him all his brothers and all his sisters and all who had known him before, and ate with him in his house, and turned to him and comforted him over all the evil that the LORD had let come over him. And each one gave him a fine groschen and a golden headband.
+42:12 And the LORD blessed Hiob afterward more than before, so that he got fourteen thousand sheep and six thousand camels and a thousand yoke of cattle and a thousand donkeys.
+42:13 And he got seven sons and three daughters.
+42:14 And he called the first Jemima, the second Kezia, and the third Kerenhapuch.
+42:15 And no women were found so beautiful in all lands as the daughters of Hiob; and their father gave them an inheritance among their brothers.
+42:16 And Hiob lived after this a hundred and forty years, so that he saw children and children's children, up to the fourth generation.
+42:17 And Hiob died old and full of life. - End of the Book of Hiob.

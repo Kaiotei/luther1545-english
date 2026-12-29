@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 20
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 And when the year was around, at the time when the kings go out, Joab led the army-might and destroyed the land of the children of Ammon, came and besieged Rabba. But Dauid stayed at Jerusalem. And Joab struck Rabba and broke it down.
+20:2 And Dauid took the crown of their king from his head, and found on it a hundredweight of gold in weight, and precious stones, and it was set on Dauid's head. He also led out of the city very much plunder.
+20:3 But the people in it he led out, and divided them with saws and iron hoes and wedges. So Dauid did to all the cities of the children of Ammon. And Dauid went back with the people to Jerusalem.
+XREF: 2. Reg. 11.; 2. Reg. 12.
+20:4 After that there arose a battle at Gasar with the Philistines. At that time Sibechai the Husathite struck Sibai, who was of the children of the giants, and humbled him.
+NOTE: Sibechai.
+NOTE: Sibai.
+20:5 And there arose yet another battle with the Philistines. Then Elhanan the son of Jair struck Lahemi, the brother of Goliath the Gathite, who had a spear-shaft like a weaver's beam.
+NOTE: Elhanan.
+NOTE: Lahemi.
+20:6 Once more there was a battle at Gath. There was a great man who had six fingers and six toes each, which make twenty-four; and he too was born of the giants,
+NOTE: Big man.
+20:7 and he scorned Jsrael. But Jonathan the son of Simea, the brother of Dauid, struck him.
+NOTE: Jonathan.
+20:8 These were born of the giants at Gath, and fell by the hand of Dauid and of his servants.
+XREF: 2. Reg. 21.

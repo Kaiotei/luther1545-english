@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 43
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+43:1 Judge me, God, and lead my cause against the unholy people, and rescue me from the false and evil people.
+43:2 For you are the God of my strength; why do you cast me off? Why do you let me go so sad when my enemy presses me?
+43:3 Send your light and your truth, that they lead me and bring me to your holy mountain and to your dwelling,
+43:4 that I go in to the altar of God, to the God who is my joy and delight, and thank you, God, on the harp, my God.
+43:5 Why are you troubled, my soul, and so restless in me? Wait for God; for I will yet thank him that he is the help of my face and my God.

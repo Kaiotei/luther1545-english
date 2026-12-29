@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 124
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+124:1 Ein Lied Dauids im höhern Chor. Wo der HERR nicht bey vns were / So sage Jsrael.
+124:2 Wo der HERR nicht bey vns were / Wenn die Menschen sich wider vns setzen.
+124:3 So verschlüngen sie vns lebendig / Wenn jr zorn vber vns ergrimmet.
+124:4 So erseuffte vns Wasser / Strömen giengen vber vnser Seele.
+124:5 Es giengen Wasser allzu hoch / Vber vnser Seele.
+124:6 Gelobet sey der HERR / Das er vns nicht gibt zum Raube in jre Zeene.
+124:7 Vnser Seele ist entrunnen / Wie ein Vogel dem stricke des Voglers / Der strick ist zurissen / vnd wir sind los.
+124:8 Vnser Hülffe stehet im Namen des HERRN / Der Himel vnd Erden gemacht hat.

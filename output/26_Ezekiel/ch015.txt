@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 15
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 And the word of the LORD came to me, and said,
+15:2 You son of man, what is the wood of the vine compared with other wood, or a vine branch compared with other wood in the forest?
+15:3 Does one take it and make anything of it? Or does one make a peg of it on which one might hang something?
+15:4 Behold, one throws it into the fire to be consumed, so that the fire consumes both its ends, and its middle is burned; what should it now be good for? Is it then good for anything?
+15:5 Behold, when it was still whole, nothing could be made of it; how much less can anything be made of it from now on, when the fire has consumed and burned it?
+15:6 Therefore the Lord LORD says, Just as I give the wood of the vine, compared with other wood in the forest, to the fire to consume, so will I deal with the inhabitants of Jerusalem too.
+15:7 And I will set my face against them, so that they shall not escape the fire, but the fire shall devour them. And you shall learn that I am the LORD, when I set my face against them,
+15:8 and make the land waste, because they despise me, says the Lord LORD.

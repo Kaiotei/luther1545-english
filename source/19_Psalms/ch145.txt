@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 145
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+145:1 Ein Lob Dauid. JCH wil dich erhöhen mein Gott / du König / Vnd deinen Namen loben jmer vnd ewiglich.
+145:2 Jch wil dich teglich loben / Vnd deinen Namen rhümen jmer vnd ewiglich.
+145:3 DEr HERR ist gros vnd seer löblich / Vnd seine Grösse ist vnaussprechlich.
+145:4 Kinds kind werden deine Werck preisen / Vnd von deiner Gewalt sagen.
+145:5 Jch wil reden von deiner herrlichen schönen Pracht / Vnd von deinen Wundern.
+145:6 Das man sol reden von deinen herrlichen Thatten / Vnd das man erzele deine Herrligkeit.
+145:7 Das man preise deine grosse Güte / Vnd deine Gerechtigkeit rhüme.
+145:8 Gnedig vnd barmhertzig ist der HERR / Gedültig vnd von grosser Güte.
+XREF: Exo. 34.
+145:9 Der HERR ist allen gütig / Vnd erbarmet sich aller seiner Werck.
+145:10 ES sollen dir dancken HERR alle deine Werck / Vnd deine Heiligen dich loben.
+145:11 Vnd die Ehre deines Königreichs rhümen / Vnd von deiner Gewalt reden.
+145:12 Das den Menschen kindern deine Gewalt kund werde / Vnd die ehrliche Pracht deines Königreichs.
+145:13 Dein reich ist ein ewiges Reich / Vnd deine Herrschafft weret fur vnd fur.
+145:14 DEr HERR erhelt alle die da fallen / Vnd richtet auff alle die nider geschlagen sind.
+145:15 Aller augen warten auff dich / Vnd du gibst jnen ire Speise zu seiner zeit.
+145:16 Du thust deine Hand auff / Vnd erfüllest alles was lebet mit wolgefallen.
+NOTE: Das ist / Gnug vnd sat / das sie wolgefallen dran haben mügen / Ob wol ein Geitziger anders suchet etc.
+145:17 DEr HERR ist Gerecht in allen seinen Wegen / Vnd Heilig in allen seinen Wercken.
+145:18 DEr HERR ist nahe allen die jn anruffen / Allen die jn mit ernst anruffen.
+145:19 Er thut was die Gottfürchtigen begeren / Vnd höret jr schreien / Vnd hilfft jnen.
+145:20 Der HERR behütet alle die jn lieben / Vnd wird vertilgen alle Gottlosen.
+145:21 Mein mund sol des HERRN lob sagen / Vnd alles Fleisch lobe seinen heiligen Namen jmer vnd ewiglich.

@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 51
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+51:1 Ein Psalm Dauids / vor zu singen /
+51:2 Da der Prophet Nathan zu jm kam / Als er war zu BathSaba eingangen.
+51:3 GOtt sey mir gnedig / nach deiner Güte / Vnd tilge meine Sünde / nach deiner grossen Barmhertzigkeit.
+51:4 Wassche mich wol von meiner Missethat / Vnd reinige mich von meiner Sünde.
+51:5 Denn ich erkenne meine Missethat / Vnd meine Sünde ist jmer fur mir.
+51:6 An dir allein hab ich gesündigt / Vnd vbel fur dir gethan. Auff das du recht behaltest in deinen worten / Vnd rein bleibest / wenn du gerichtet wirst.
+XREF: Rom. 3.
+51:7 SJhe / Jch bin aus sündlichem Samen gezeuget / Vnd meine Mutter hat mich in sünden empfangen.
+51:8 SJhe / du hast lust zur Warheit die im verborgen ligt / Du lessest mich wissen die heimliche Weisheit.
+51:9 Entsündige mich mit Jsopen / das ich rein werde / Wassche mich / das ich schnee weis werde.
+NOTE: Das ist / Absoluire mich vnd sprich mich los. Wie vor zeiten im Gesetz durchs sprengen mit Jsopen bedeutet ward.
+51:10 Las mich hören freude vnd wonne / Das die Gebeine frölich werden / die du zeschlagen hast.
+51:11 Verbirge dein Andlitz von meinen Sünden / Vnd tilge alle meine Missethat.
+51:12 SChaffe in mir Gott ein rein Hertz / Vnd gib mir einen newen gewissen Geist.
+NOTE: Das ist / Ein Geist der im glauben on zweiuel vnd der sachen gewis ist / vnd sich nicht jrren noch bewegen lesst / von mancherley wahngedancken / leren etc. Als die Dünckler / Zweiueler sind.
+51:13 Verwirff mich nicht von deinem Angesichte / Vnd nim deinen heiligen Geist nicht von mir.
+51:14 Tröste mich wider mit deiner Hülffe / Vnd der freidige Geist enthalte mich.
+51:15 DEnn ich wil die Vbertretter deine Wege leren / Das sich die Sünder zu dir bekeren.
+51:16 ERrette mich von den Blutschulden Gott / der du mein Gott vnd Heiland bist / Das meine Zunge deine Gerechtigkeit rhüme.
+NOTE: Das ist / Von der schuld / da mit ich den Tod verdient habe / Wie wir alle sind fur Gott.
+51:17 HERR thu meine Lippen auff / Das mein Mund deinen Rhum verkündige.
+51:18 DEnn du hast nicht lust zum Opffer / Jch wolt dir es sonst wol geben / Vnd Brandopffer gefallen dir nicht.
+51:19 Die Opffer die Gott gefallen sind ein geengster Geist / Ein geengestes vnd zuschlagen Hertz wirstu Gott nicht verachten.
+51:20 Thu wol an Zion nach deiner Gnade / Bawe die mauren zu Jerusalem.
+51:21 Denn werden dir gefallen die Opffer der gerechtigkeit / Die Brandopffer vnd gantzen Opffer / Denn wird man Farren auff deinen Altar opffern.

@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 30
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+30:1 A Psalm to sing, of the dedication of the house of Dauid.
+30:2 I praise you, LORD, for you have lifted me up, and do not let my enemies rejoice over me.
+30:3 LORD my God, when I cried to you, you made me healthy.
+30:4 LORD, you have led my soul out of hell; you have kept me alive, when those went down into hell.
+30:5 You saints, sing praise to the LORD; give thanks and praise his holiness.
+NOTE: That is, preach that God is not a God of the false hypocrites, as they boast, but he is holy and loves the right saints. Psal. 18: With the holy you will be holy, etc.
+30:6 For his wrath lasts a moment, and he has delight in life; the weeping lasts the evening long, but in the morning the joy.
+NOTE: He does not mean it in earnest; he means it well, and not the dying, as it feels.
+30:7 But I said, when it went well with me: I will never lie down.
+30:8 For, LORD, through your good pleasure you had made my mountain strong; but when you hid your face, I was terrified.
+30:9 I will call, LORD, to you; to the LORD I will plead:
+30:10 What use is there in my blood when I am dead? Will the dust also thank you and proclaim your faithfulness?
+30:11 LORD, hear and be gracious to me; LORD, be my helper.
+30:12 You have turned my lament into a round dance for me; you have taken off my sack and girded me with joy,
+30:13 so that my glory may sing praise to you and not become still. LORD my God, I will thank you in eternity.
+NOTE: My tongue and stringed instrument, with which I honor you.
+XREF: Psal. 16.

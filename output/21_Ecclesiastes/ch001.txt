@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 1
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 These are the speeches of the Preacher, the son of Dauid, the king at Jerusalem.
+1:2 It is all utterly vain, said the Preacher; it is all utterly vain.
+1:3 What more does a human have from all his trouble that he has under the sun?
+1:4 One generation passes away, another comes, but the earth remains forever.
+1:5 The sun rises and goes down, and runs to its place, that it may rise there again.
+1:6 The wind goes toward midday, and comes around to midnight, and around again to the place where it began.
+1:7 All waters run into the sea, yet the sea does not become fuller; to the place from which they flow, they flow back again.
+1:8 All doing is so full of trouble that no one can tell it out. The eye never sees its fill, and the ear never hears its fill.
+NOTE: That is, the misery and vanity on earth are greater than one can say, and yet he must speak of them in this book.
+1:9 What is it that has happened? Just what will happen afterward. What is it that has been done? Just what will be done again afterward. And nothing new happens under the sun.
+1:10 Does anything happen of which one might say: See, that is new? For it has happened before too, in former times that were before us.
+1:11 One does not remember how it turned out before; so too what comes afterward will not be remembered by those who will be afterward.
+1:12 I, the Preacher, was king over Jsrael at Jerusalem,
+1:13 and gave my heart to seek and search out wisely all that is done under heaven. Such unblessed trouble God has given to the children of men, that they must torment themselves in it.
+1:14 I looked at all the doing that happens under the sun, and see, it was all vain and misery.
+1:15 Crooked cannot become straight, nor can what is lacking be counted.
+1:16 I said in my heart: See, I have become glorious, and have more wisdom than all who were before me at Jerusalem, and my heart has learned and experienced much.
+1:17 And I also set my heart on learning wisdom and folly and prudence; but I became aware that this too is trouble.
+1:18 For where there is much wisdom, there is much grief; and whoever must teach much must suffer much.
+NOTE: That is, to rule the world.

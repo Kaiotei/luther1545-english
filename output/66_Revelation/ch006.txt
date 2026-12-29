@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Revelation (Offenbarung) 6
+# German short name: Offb
+# Folder: 66_Revelation
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 And I saw that the lamb opened one of the seals, and I heard one of the four animals say, as with a voice of thunder, Come and see.
+NOTE: This is the first plague, the persecution of the tyrants.
+6:2 And I saw, and see, a white horse, and he who sat on it had a bow, and a crown was given to him, and he went out to overcome, and that he might conquer.
+6:3 And when it opened the second seal, I heard the second animal say, Come and see.
+NOTE: This is the 2nd plague, war and blood.
+6:4 And there went out another horse, which was red, and to him who sat on it was given to take peace from the earth, and that they should slay one another; and a great sword was given to him.
+6:5 And when it opened the third seal, I heard the third animal say, Come and see. And I saw, and see, a black horse, and he who sat on it had a balance in his hand.
+NOTE: This is the 3rd plague, dearth.
+6:6 And I heard a voice among the four animals say, One measure of wheat for a groschen, and three measures of barley for a groschen, and do no harm to the oil and wine.
+NOTE: This measure, named Chenix, holds with us a can or two Nössel, that is, half a Metze. And a groschen holds thirty lion-pennies.
+6:7 And when it opened the fourth seal, I heard the voice of the fourth animal say, Come and see.
+NOTE: The 4th plague, pestilence and dying.
+6:8 And see, and I saw a pale horse, and he who sat on it, his name was Death, and Hell followed after him. And power was given to them to kill the fourth part on the earth with the sword and hunger and with death and through the animals on earth.
+6:9 And when it opened the fifth seal, I saw under the altar the souls of those who were slain for the sake of the word of God and for the sake of the witness that they had.
+NOTE: Here he comforts the Christians in their suffering.
+6:10 And they cried with a great voice and said, LORD, you holy and truthful one, how long do you not judge and avenge our blood on those who dwell on the earth?
+6:11 And there was given to them, to each one, a white garment, and it was said to them that they should rest yet a little time, until their fellow servants and brothers should come to completion, who also shall yet be put to death, just as they.
+6:12 And I saw that it opened the sixth seal, and see, there was a great earthquake, and the sun became black like a hairy sack, and the moon became like blood,
+NOTE: These are all kinds of plagues, by which land and people change with uproar and discord until the Last Day.
+6:13 and the stars of heaven fell to the earth, just as a fig tree throws off its figs when it is moved by a great wind.
+6:14 And heaven departed like a rolled-up book, and all mountains and islands were moved out of their places,
+6:15 And the kings on earth, and the rulers, and the rich, and the captains, and the powerful, and all servants and all free men hid themselves in the clefts and rocks of the mountains,
+6:16 and said to the mountains and rocks, Fall on us, and hide us from the face of him who sits on the throne and from the wrath of the lamb.
+6:17 For the great day of his wrath has come, and who can stand?

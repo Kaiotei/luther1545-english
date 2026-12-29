@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 49
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+49:1 VND Jacob berieff seine Söne / vnd sprach / Versamlet euch das ich euch verkündige / was euch begegnen wird in künfftigen zeiten.
+49:2 Kompt zu hauff / vnd höret zu jr Kinder Jacob / vnd höret ewren Vater Jsrael.
+XREF: Gene. 29.
+49:3 RVben mein erster Son / Du bist meine krafft / vnd meine erste macht / der öberst im Opffer / vnd der öberst im Reich.
+NOTE: Solt der Erste geburt wirde haben nemlich das Priesterthum vnd Königreich. Nu aber wird beides von jm genomen / vnd Leui das Priesterthum / vnd Juda das Königreich geben. Hie ist bedeut die Synagoga / die das Bette Jacob / das ist / die Schrifft besudelt mit falscher lere / darüber sie verloren hat Priesterthum vnd Königreich.
+49:4 Er fuhr leichtfertig da hin / wie wasser / Du solt nicht der Oberst sein / Denn du bist auff deines Vaters lager gestiegen / daselbs hastu mein Bette besudelt mit dem auffsteigen.
+XREF: Gene. 35.
+49:5 DJe brüder Simeon vnd Leui / Jre Schwerter sind mordische woffen.
+49:6 Meine Seele kome nicht in jren Rat / vnd meine Ehre sey nicht in jrer Kirchen / Denn in jrem zorn haben sie den Man erwürget / vnd in jrem mutwillen / haben sie den Ochsen verderbet.
+49:7 Verflucht sey jr zorn / das er so hefftig ist / vnd jr grim das er so störrig ist / Jch wil sie zurteilen in Jacob / vnd zerstrewen in Jsrael.
+XREF: Gene. 34.
+49:8 JVda / Du bists / Dich werden deine Brüder loben / Deine hand wird deinen Feinden auff dem halse sein / Fur dir werden deines Vaterskinder sich neigen.
+49:9 Juda ist ein junger Lewe / Du bist hoch komen / mein Son / durch grosse Sieg / Er hat nider gekniet / vnd sich gelagert wie ein Lewe / vnd wie ein Lewin / Wer wil sich wider jn auff lehnen?
+49:10 ES wird das Scepter von Juda nicht entwendet werden / noch ein Meister von seinen füssen / Bis das der Helt kome / Vnd dem selben werden die Völcker anhangen.
+NOTE: Hie fehet an der Segen von Christo / der von Juda geborn solt werden. Vnd heisst jn Silo / das ist / der Glückselig sein / vnd frisch durchdringen solt / mit geist vnd glauben das zuuor durch werck saur vnd vnselig ding war. Darumb nennen wir Silo / ein Helt. Denn das vorige teil dis Segens / betrifft den König Dauid / Vnd ist sonst in allen segen nichts mehr von Christo / Sondern alles ander ist von zeitlichem heil / das den kindern Jsrael gegeben ist. Als das Sebulon solt am meer wonen bis gen Sidon. Vnd Jsaschar mitten im Land vom meer wonen / vnd doch zinsbar gewesen ist / den Königen von Assyrien.
+49:11 Er wird sein Füllen an den Weinstock binden / vnd seiner Eselin son an den edlen Reben / Er wird sein Kleid im Wein wasschen / Vnd seinen Mantel in weinbeer blut.
+49:12 Seine Augen sind rötlicher denn Wein / vnd seine Zeene weisser denn Milch.
+49:13 SEbulon wird am anfurt des Meers wonen / vnd am anfurt der Schiffe / vnd reichen an Sidon.
+49:14 JSaschar wird ein beinern Esel sein / vnd sich lagern zwischen die Grentzen.
+49:15 Vnd er sahe die ruge / das sie gut ist / vnd das Land / das es lüstig ist / Er hat aber seine Schuldern geneigt zu tragen / vnd ist ein zinsbar Knecht worden.
+49:16 DAN wird Richter sein in seinem Volck / wie ein ander Geschlecht in Jsrael.
+NOTE: Den Segen Dan hat Simson erfüllet / Jud. 12.
+49:17 Dan wird eine Schlange werden auff dem wege / vnd ein Otter auff dem steige / vnd das Pferd in die ferssen beissen / das sein Reuter zu rücke falle.
+49:18 HERR ich warte auff dein Heil.
+49:19 GAD / Gerüst / wird das Heer füren / vnd wider herumb füren.
+NOTE: Gad hat seinen Segen ausgericht da sie fur Jsrael her zogen / Josu. 1.
+49:20 VON Asser kompt sein fett Brot / Vnd er wird den Königen zugefallen thun.
+NOTE: Asser hat gut getreide Land innen gehabt.
+49:21 NAphthali ist ein schneller Hirs / Vnd gibt schöne rede.
+NOTE: Naphthali Segen ist erfüllet durch Debora vnd Barac / Jud. 5.
+49:22 JOseph wird wachsen / Er wird wachsen / wie an einer quelle / Die Töchter tretten ein her im Regiment.
+NOTE: Der segen Joesph gehet auff das Königreich Jsrael / vnd ist gantz von leiblichem Regiment gesagt / Das die Töchter (das ist / die Stedte im Lande) wol regieret worden zeitlich vnd viel Propheten vnd grosse Leute zu Ecksteinen hatten. Vnd wiewol sie offt angefochten worden / gewonnen sie doch. Vnd dis Königreich war im geschlecht Ephraim. Also bleibt der geistlich Segen vnd Reich auff Juda / vnd das leibliche Reich auff Ephraim.
+49:23 Vnd wiewol jn die schützen erzürnen / vnd wider jn kriegen / vnd verfolgen /
+49:24 so bleibt doch sein Boge fest / vnd die Arm seiner hende starck / durch die hende des mechtigen in Jacob / Aus jnen sind komen Hirten / vnd Steine in Jsrael.
+49:25 Von deines vaters Gott / ist dir geholffen / vnd von dem Allmechtigen bistu gesegnet / mit segen oben von Himel erab / mit segen von der tieffe die unden ligt / mit segen an brüsten vnd beuchen.
+49:26 Die Segen deines Vaters gehen stercker denn die segen meiner Voreltern (nach wundsch der Hohen in der welt) vnd sollen kommen auff das heubt Joseph / vnd auff die scheitel des Nasir vnter seinen Brüdern.
+49:27 BEnJamin / ist ein reissender Wolff / Des morgens wird er Raub fressen / Aber des abends wird er den Raub austeilen.
+NOTE: BenJamin segen hat erfüllet / der könig Saul vnd die bürger zu Gaba / Jud. 20.
+49:28 Das sind die zwelff stemme jsrael alle / vnd das ists das jr Vater mit jnen geredt hat / da er sie segenet / einen jglichen mit einem sondern Segen.
+49:29 VND er gebot jnen / vnd sprach zu jnen / Jch werde versamlet zu meinem volck / Begrabt mich bey meine Veter / in der Höle auff dem acker Ephron des Hethiters /
+49:30 in der zwifachen höle die gegen Mamre ligt / im lande Canaan / die Abraham kauffte sampt dem acker / von Ephron dem Hethiter zum Erbbegrebnis.
+49:31 Daselbs haben sie Abraham begraben / vnd Sara sein Weib. Daselbs haben sie auch Jsaac begraben / vnd Rebeca sein Weib. Daselbs hab ich auch Lea begraben /
+49:32 in dem Acker vnd der Höle / die von den kindern Heth gekaufft ist.
+XREF: Gen. 23.
+49:33 VND da Jacob volendet hatte die gebot an seine Kinder / thet er seine Füsse zu samen auffs bette / vnd verschied / vnd ward versamlet zu seinem Volck.

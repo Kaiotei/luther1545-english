@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 14
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 But it happened at Iconium that they came together, and preached in the Jews' school, so that a great multitude of the Jews and of the Greeks became believing.
+14:2 But the unbelieving Jews stirred up and embittered the souls of the Gentiles against the brothers.
+14:3 So they now had their being there a long time, and taught freely in the Lord, who witnessed the Word of his grace, and let signs and wonders happen through their hands.
+14:4 But the multitude of the city split itself. Some held with the Jews, and some with the apostles.
+14:5 But when a storm arose of the Gentiles and of the Jews and of their chiefs, to revile them and to stone them,
+14:6 they became aware of it, and fled into the cities of the land Lycaonia, to Lystra and Derbe, and into the region round about,
+14:7 and preached the Gospel there.
+14:8 And there was a man at Lystra who had to sit, for he had bad feet, and was lame from his mother's womb, who had never yet walked.
+NOTE: A lame man made well, etc.
+14:9 He heard Paulus speak. And when he looked at him, and marked that he believed he might be helped,
+14:10 he said with a loud voice, Stand upright on your feet. And he sprang up, and walked.
+14:11 But when the people saw what Paulus had done, they lifted up their voice, and said in Lycaonian, The gods have become like the humans, and have come down to us.
+14:12 And they named Barnabas Jupiter, and Paulus Mercury, because he led the word.
+14:13 But the priest of Jupiter, who was before their city, brought oxen and wreaths before the gate, and wanted to offer, together with the people.
+14:14 When the apostles Barnabas and Paulus heard that, they tore their clothes, and sprang among the people, cried,
+14:15 and said, You men, what are you doing there? We also are mortal humans, just as you, and preach to you the Gospel, that you should convert yourselves from these false ones to the living God, who has made heaven and earth, and the sea, and everything that is in them,
+NOTE: Sermon of St. Paul and Barnabas at Lystra, etc.
+14:16 who in times past has let all the Gentiles walk their own ways.
+14:17 And indeed he has not left himself unwitnessed. He has done us much good, and given rain from heaven, and fruitful seasons, and filled our hearts with food and joy.
+14:18 And when they said that, they scarcely stilled the people, that they not offer to them.
+14:19 But there came there Jews from Antioch and Iconium, and persuaded the people, and stoned Paulus, and dragged him out of the city, and meant he had died.
+NOTE: Paulus stoned.
+14:20 But when the disciples stood around him, he stood up, and went into the city. And the next day he went out with Barnabas to Derbe,
+14:21 and preached the Gospel to that same city, and instructed many of them. And they went again to Lystra and Iconium and Antioch,
+14:22 strengthened the souls of the disciples, and urged them that they remain in the faith, and that we must through much trouble go into the kingdom of God.
+14:23 And they ordained elders for them here and there in the congregations, prayed and fasted, and commended them to the Lord, in whom they had become believing.
+NOTE: The apostles' office.
+14:24 And they went through Pisidia, and came into Pamphylia,
+14:25 and spoke the word at Perga, and went down to Attalia.
+14:26 And from there they sailed to Antioch, from where they had been ordained, through the grace of God, to the work that they had carried out.
+14:27 But when they came there, they gathered the congregation, and announced how much God had done with them, and how he had opened the door of faith to the Gentiles.
+14:28 But they had their being there no small time, with the disciples.

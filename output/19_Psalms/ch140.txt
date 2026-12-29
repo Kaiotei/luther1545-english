@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 140
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+140:1 A Psalm of Dauid, to sing before.
+140:2 Rescue me, LORD, from the evil humans; guard me from the outrageous people,
+140:3 who think evil in their heart, and stir up war daily.
+140:4 They sharpen their tongue like a serpent; adders' venom is under their lips. Sela.
+140:5 Keep me, LORD, from the hand of the godless; guard me from the outrageous people, who think to overthrow my going.
+140:6 The haughty lay snares for me, and spread out ropes for a net, and set traps for me by the way. Sela.
+140:7 But I say to the LORD: You are my God; LORD, perceive the voice of my pleading.
+140:8 LORD Lord, my strong help, you shelter my head in the time of battle.
+140:9 LORD, do not grant the godless his desire; do not strengthen his willfulness; they might exalt themselves. Sela.
+140:10 The misfortune about which my enemies take counsel must fall on their head.
+140:11 He will pour lightning-shafts over them; he will strike them deep into the earth with fire, so that they never rise again.
+NOTE: Lightning and thunder strike them into the earth, as in the Red Sea.
+140:12 An evil mouth will have no fortune on earth; an outrageous, evil human will be chased and overthrown.
+140:13 For I know that the LORD will carry out the cause of the miserable and the right of the poor.
+140:14 The righteous too will thank your name, and the pious will remain before your face.

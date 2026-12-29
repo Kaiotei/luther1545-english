@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 23
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 These are the last words of Dauid. Dauid the son of Jsai said, the man said who is assured of the Messiah of the God of Jacob, lovely with psalms of Jsrael:
+23:2 The Spirit of the LORD has spoken through me, and his speech has come through my tongue.
+NOTE: God's Spirit has spoken through Dauid.
+23:3 The God of Jsrael has spoken to me; the refuge of Jsrael has spoken: the righteous ruler among humans, the ruler in the fear of God.
+23:4 And as the light of the morning when the sun rises, the morning without clouds, when from the brightness after the rain the grass grows out of the earth.
+NOTE: Mose set up the kingdom of the law on Mount Sinai terribly, with thunders, clouds, lightnings. But this kingdom will be lovely, as it is in spring when it has rained and the sun shines early.
+23:5 For my house is not so with God; for he has set me a covenant that is eternal and well ordered in everything and kept. For all my salvation and doing is that nothing grows.
+NOTE: No kingdom is so high before God; it also will not so grow but pass away. This kingdom alone stands forever.
+23:6 But Belial are all together, like thrown-out thistles which one cannot grasp with hands;
+NOTE: These are those who are enemies to the kingdom of Christ, as Jews, Pope, heretics, Turks, etc. They want to be alone useful and the best, and yet are the most harmful; therefore they are called Belial, the useless or harmful. So Jere. 23 says of the false prophets: They are with their usefulness of no use to this people; that is, they are the most harmful just when they want to be useful.
+23:7 but whoever is to take hold of them must have iron and spear-shafts in his hand, and they will be burned with fire in the dwelling.
+23:8 These are the names of Dauid's heroes: Jasabeam the son of Hachmoni, the foremost among three. He lifted up his spear and struck eight hundred at once.
+NOTE: The heroes at Dauid's court.
+NOTE: In this place it stands thus in the Hebrew: These are the names of Dauid's heroes: JosebBasebeth, Thachmoni, the foremost among three. Jpseadino, HaEznib, and struck eight hundred at once. There we judge that the text has been corrupted by a scribe, perhaps from a book of unrecognizable script and bad letters, and so Adino was made for Orer, and HaEznib for ethhanitho. For the Hebrews know well how in bad handwriting one can read Daleth for Res, Vau for Nun, He for Thau, and the reverse. Therefore we have corrected it according to the text 1. Par. 11, for the text in this place gives nothing. The same can also have happened in the little word three, likewise eight hundred, where in the Chronicle thirty, likewise three hundred, stand. Yet that can have another meaning, as below, 1. Par. 11.
+NOTE: Jasabe.
+XREF: 1. Par. 11.
+23:9 After him was Eleasar the son of Dodo, the son of Ahohi, among the three heroes with Dauid, when they taunted the Philistines and were gathered there for battle, and the men of Jsrael went up.
+NOTE: Eleasar.
+23:10 Then he stood and struck the Philistines until his hand grew tired and stiff on the sword. And the LORD gave a great salvation at that time, so that the people turned back after him, to plunder.
+23:11 After him was Samma the son of Age the Hararite. When the Philistines gathered into a village, and there was a piece of field there full of lentils, and the people fled before the Philistines,
+23:12 then he stepped into the middle of the piece and rescued it and struck the Philistines, and God gave a great salvation.
+23:13 And these three foremost among thirty came down in the harvest to Dauid into the cave Adullam, and the troop of the Philistines lay in the valley Rephaim.
+23:14 But Dauid was at that time in the stronghold; but the people of the Philistines lay at Bethlehem.
+23:15 And Dauid became longing and said: Who will fetch me to drink of the water from the well at Bethlehem under the gate?
+23:16 Then the three heroes broke into the camp of the Philistines and drew of the water from the well at Bethlehem under the gate, and carried it and brought it to Dauid. But he would not drink it, but poured it out to the LORD,
+23:17 and said: Let the LORD keep it far from me that I should do this. Is it not the blood of the men who risked their life and went there? And he would not drink it. This the three heroes did.
+23:18 Abisai, Joab's brother, the son of ZernJa, was also a foremost among three. He lifted up his spear and struck three hundred, and was also renowned among three,
+23:19 and the most glorious among three, and was their chief; but he did not come up to the three.
+23:20 And Banaia the son of Joiada, the son of Jshail, of great deeds, from Kabzeel. He struck two lions of the Moabites, and went down and struck a lion in the well in the time of snow.
+23:21 And he also struck an Egyptian, a fearsome man, who had a spear in his hand; but he went down to him with a stick and tore the spear out of the Egyptian's hand, and slew him with his own spear.
+23:22 This Benaia the son of Joiada did, and was renowned among the three heroes,
+23:23 and more glorious than the thirty; but he did not come up to the three. And Dauid made him a privy counselor.
+23:24 Asahel the brother of Joab is among the thirty. Elhanan the son of Dodo at Bethlehem.
+23:25 Samma the Haradite. Elika the Haradite.
+23:26 Helez the Paltite. Jra the son of Jkes the Tekoiter.
+23:27 Abieser the Anthotite. Mebunai the Husathite.
+23:28 Zalmon the Ahohite. Maherai the Nethopathite.
+23:29 Heleb the son of Baena the Netophathite. Jthai the son of Ribai of Gibea of the children of BenJamin.
+23:30 Benaia the Pirgathonite. Hidai of the brooks Gaas.
+23:31 Abialbon the Arbathite. Asinaueth the Barhumite.
+23:32 Eliaheba the Saalbonite. The children of Jasen and Jonathan.
+23:33 Samma the Hararite. Ahiam the son of Sarar the Hararite.
+23:34 Eliphelet the son of Ahanbai the son of Maechathi. Eliam the son of Ahitophel the Giloniter.
+23:35 Hezrai the Carmelite. Paerai the Arbite.
+23:36 Jegeal the son of Nathan of Zoba. Bani the Gadite.
+23:37 Zeleg the Ammonite. Naharai the Beerothite, the weapon-bearer of Joab the son of ZeruJa.
+23:38 Jra the Jethrite. Garab the Jethrite.
+23:39 Vria the Hittite. These are thirty-seven all together.

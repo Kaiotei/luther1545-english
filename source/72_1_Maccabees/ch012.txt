@@ -1,0 +1,64 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 12
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 DA aber Jonathas sahe / das er nu raum gewonnen hatte / welet er etliche / die er gen Rom sendet / den Bund mit den Römern zuvernewen vnd widerumb auffzurichten.
+12:2 Er schreib auch den von Sparta / vnd an andere Ort mehr.
+12:3 Da nu die Boten gen Rom kamen / giengen sie fur den Rat / vnd sprachen / Jonathas der Hohepriester / vnd das Jüdische volck haben vns gesand / den Bund / so zwischen vns etwa gemacht ist / widerumb zu vernewen.
+12:4 Vnd die Römer gaben jnen Brieue vnd Geleit / das sie sicher widerumb heim zögen.
+XREF: Sup. 8.
+12:5 VND also schreib Jonathas denen von Sparta.
+12:6 Jonathas der Hohepriester / vnd die Eltesten des volcks / vnd die Priester / vnd das Jüdische volck / entbieten jren Brüdern / den von Sparta / jren Grus.
+12:7 VOr etlichen jaren hat ewer könig Areus an vnsern Hohenpriester Oniam geschrieben / Das jr vnser Brüder seid / wie denn der selbig Brieff laut /
+12:8 Vnd Omias empfieng ewern Boten ehrlich / vnd nam die Freundschafft vnd den Bund an / dauon im Brieff geschrieben war.
+12:9 Wiewol wir nu jtzt nicht frembder hülffe bedürffen / vnd trost haben an Gottes wort / das wir teglich lesen.
+12:10 Doch gleichwol senden wir Botschafft zu euch / die Bruderschafft vnd Freundschafft zwisschen vns zu vernewen vnd zubestetigen / das wir der selben nicht vergessen / Denn es ist nu eine lange zeit / das jr zu vns geschickt habt.
+12:11 Darumb wisset / Das wir alle zeit an Feiertagen vnd allen andern tagen / so man opffert in vnserm Gebet vnd Opffer ewer gedencken / wie sichs denn gebürt / der Brüder zu gedencken.
+12:12 Vnd ewre ehre vnd wolfart ist vns eine freude.
+12:13 Aber wir haben mitler zeit grosse not gelidden / vnd schwere Krieg gehabt mit den Königen vmbher.
+12:14 Wir haben aber euch vnd andere vnser Freunde vnd Bundgenossen nicht bemühen wollen in diesen vnsern Kriegen /
+12:15 Denn wir haben hülffe von Himel gehabt / vnd Gott hat vns geschützt wider vnsere Feinde / vnd die feinde vnterdruckt.
+12:16 Dieweil wir aber jtzt diese vnser Boten / Numenium den son Antiochi / vnd Antipatrum den son Jasonis zun Römern senden / die freundschafft vnd Bündnis mit jnen widerumb zu vernewen /
+12:17 Haben wir jnen dabey befolhen / Das sie auch zu euch zihen sollen / vnd euch vnsern Grus sagen / vnd diesen Brieff vberantworten / vnser Bruderschafft zu vernewen /
+12:18 vnd bitten vmb antwort.
+12:19 DJS aber ist die abschrifft des brieues / welchen Areus der könig zu Sparta vns etwa gesand hatte.
+12:20 Areus der könig zu Sparta / Entbeut Onie dem Hohenpriester seinen Grus.
+NOTE: Areus ist der dritte König zu Sparta gewesen vor dem letzten / vnd hatte grosse kriege gefurt mit den königen aus Macedonia / vnd glück gehabt / Vnd den von Athen geholffen wider Antigonum / vnd hat erreicht die zeit Antiochi Magni. Kurtz nach diesem Areo ist Sparta vnter die Römer komen.
+12:21 Wir finden in vnsern alten schrifften / Das die von Sparta vnd Jüden brüder sind (Die weil beide Völcker von Abraham her komen)
+12:22 Nach dem wir nu solchs wissen / Bitten wir / jr wollet vns schreiben / wie es euch gehet.
+12:23 Vnd so es euch gefelt / So sol vnser Vieh / Hab vnd Gut / vnd was wir vermögen / sein / als were es ewer eigen / vnd das ewer sol sein / als were es vnser eigen. Dis haben wir befolhen euch anzuzeigen.
+12:24 DArnach höret Jonathas / das Demetrij Heubtleute widerumb mit grösser Macht denn zuuor / kamen / vnd wolten jn vberziehen /
+12:25 Darumb zog er aus von Jerusalem wider sie in das land Hemath / Denn er wolt nicht harren / das sie jm zuuor in sein Land fielen.
+12:26 Da er nu Kundschaffer in der Feinde lager sendet / kamen sie vnd sagten / das die Feinde beschlossen hetten / diese nacht jn zu vberfallen.
+12:27 Darumb gebot Jonathas seinem Heer abends / das sie wachen vnd die gantze nacht im Harnisch vnd gerüst sein solten / Vnd verordenet Leute vmbs Lager vmbher in die Schiltwache.
+12:28 DA aber die Feinde sahen / das Jonathas zur Schlacht gerüst war / kam sie eine furcht an / das sie auffbrachen / vnd wegzogen / Vnd das man ja solchs nicht mercken solt / liessen sie viel fewr im Lager hin vnd her machen.
+12:29 Darumb dachte Jonathas nicht das sie wegzögen / bis morgens früe / Denn er sahe die fewr hin vnd her im Lager.
+12:30 Morgens aber jaget er jnen nach / vnd kundte sie nicht ereilen / Denn sie waren bereit vber das wasser Eleutherum.
+12:31 Da keret sich Jonathas gegen Araben / welche heissen Zabdei / schlug vnd plündert sie /
+12:32 vnd keret sich wider gen Damasco / vnd verheert das Land alles vmbher.
+12:33 Simon aber zog gen Ascalon / vnd in die festen Stedte dabey / Darnach keret er sich gen Joppe /
+12:34 Denn er vernam / das sie sich wolten des Demetrij Heubtleuten ergeben / Darumb kam er zuuor / vnd nam Joppe ein / vnd leget Kriegsuolck darein / die Stad zu bewaren.
+12:35 DARnach kam Jonathas wider heim / vnd hielt rat mit den Eltesten im volck / Das man etliche Stedte befestigen solt in Judea /
+12:36 vnd die mauren zu Jerusalem höher machen / vnd zwisschen der Burg vnd der Stad eine hohe Maur bawen / das die Stad von der Burg abgesondert würde / Das die auff der Burg nicht in die Stad eraus fallen kündten / vnd das man jnen nichts zu füren vnd verkeuffen möchte.
+12:37 DA nu das Volck zusamen kam vnd anfieng zu bawen / die weil die maur vber dem Bach gegen morgen / verfallen war / baweten sie das selbige stück wider / das da heisset Caphnatha.
+12:38 Vnd Simon bawete die burg Adida zu Sephela / vnd machet sie fest / vnd bewaret sie mit einem starcken Thor.
+12:39 NV hatte Tryphon fur / das Königreich Asie an sich zu bringen / vnd die Kron auffzusetzen / vnd den jungen Antiochum den König zu tödten.
+12:40 Dieweil er aber besorget / Jonathas würde es wehren / vnd wider jn ziehen / trachtet er auch darnach / wie er Jonathan fahen vnd vmb bringen möchte / Darumb zog er gen Bethsan.
+12:41 Da kam Jonathas auch dahin mit vierzig tausent Man wol gerüst.
+12:42 Da aber Tryphon sahe / das Jonathas eine grosse Macht bey sich hatte / fürchte er sich / vnd durfft nichts öffentlich wider jn furnemen /
+12:43 Sondern empfienge jn herrlich / vnd befalh jn seinen Freunden ehrlich zuhalten / vnd gab jm Geschencke / Vnd gebot seinem Heer / das sie Jonathe gehorsam sein solten / wie jm selbs.
+12:44 VND sprach zu Jonatha / Warumb machestu dem volck solche mühe / so wir doch keinen Krieg haben?
+12:45 Las sie wider heim zihen / Allein wele dir wenig Leute / die bey dir bleiben / vnd zeug mit mir gen Ptolemais / Diese stad wil ich dir eingeben / vnd die andern feste Stedte / vnd wil dir alles Kriegsuolck vnd Amptleute befelhen / Denn ich mus widerumb wegziehen / Auch bin ich allein derhalben jtzt herkomen / Darumb wollest mit mir zihen.
+12:46 Jonathas gleubet jm / vnd lies sein Volck von sich heim zihen / ins land Juda /
+12:47 vnd behielt allein drey tausent bey sich / Da von schickt er zwey tausent in Galileam / das eine tausent aber zog mit jm.
+12:48 DA nu Jonathas in die stad Ptolemais kam / lies Tryphon die Thor zuschliessen / vnd nam Jonathan gefangen / vnd lies seine Leute erstechen.
+12:49 Vnd schicket Fussuolc vnd Reisige in Galileam / auffs weite feld / das ander Kriegsvolck Jonathe auch vmb zu bringen.
+12:50 Da sie aber vernamen / das Jonathas gefangen vnd vmbkomen war / sampt seinen Leuten / vermaneten sie einander vnd rüsteten sich zur Schlacht / vnd zogen getrost gegen den Feinden.
+12:51 Da aber die Feinde sahen / das jnen jr Leben gelten solt / dieweil sich diese wehren wolten /
+12:52 kereten sie widerumb / vnd zogen weg. DA zog das Volck auch widerumb heim ins land Juda / mit frieden / Vnd klaget den Jonathan vnd die andern / die mit jm vmbkomen waren / vnd gantz Jsrael trawrete seer vmb Jonatha.
+12:53 Vnd alle Heiden vmbher fiengen an das Volck zu pochen vnd zu plagen / vnd sprachen /
+12:54 Sie haben kein Heubt vnd keinen Schutz mehr / Nu wollen wir sie vberziehen / vnd ausrotten / vnd jren namen auff Erden vertilgen.

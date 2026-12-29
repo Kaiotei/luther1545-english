@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 94
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+94:1 LORD God, to whom vengeance belongs, God, to whom vengeance belongs, appear.
+NOTE: Break forth; let yourself be seen.
+94:2 Exalt yourself, you judge of the world; repay the haughty what they deserve.
+94:3 LORD, how long shall the godless, how long shall the godless swagger,
+NOTE: Ride along with words, like a lord or tyrant whom one must fear, whatever he says or wants.
+94:4 and speak so defiantly, and all evildoers boast so?
+94:5 LORD, they smash your people and plague your inheritance.
+94:6 Widows and strangers they slay, and kill the orphans,
+94:7 and say: The LORD does not see it, and the God of Jacob does not regard it.
+94:8 Take notice, you fools among the people! And you simpletons, when will you become wise?
+94:9 He who planted the ear, should he not hear? He who made the eye, should he not see?
+94:10 He who chastens the heathen, should he not punish? He who teaches humans what they know?
+94:11 But the LORD knows the thoughts of humans, that they are vain.
+94:12 Well for him whom you, Lord, chasten, and teach through your law,
+XREF: 1. Cor. 3.
+94:13 that he may have patience when it goes badly, until the pit is prepared for the godless.
+94:14 For the LORD will not cast off his people, nor forsake his inheritance.
+94:15 For right must yet remain right, and all pious hearts will fall to it.
+94:16 Who stands by me against the wicked? Who steps up to me against the evildoers?
+94:17 If the LORD did not help me, my soul would almost lie in the stillness.
+NOTE: That is, in hell, where it is still and everything is over.
+94:18 I said: My foot has stumbled; but your grace, LORD, held me.
+94:19 I had many worries in my heart, but your comforts delighted my soul.
+94:20 You will indeed never be at one with the harmful throne that interprets the Law wickedly.
+NOTE: That is, where harmful things and destruction of souls are taught.
+94:21 They arm themselves against the soul of the righteous, and condemn innocent blood.
+94:22 But the LORD is my protection; my God is the refuge of my confidence.
+94:23 And he will repay them their wrong, and will exterminate them for their wickedness; the LORD our God will exterminate them.

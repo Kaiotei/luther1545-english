@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — 1 Timothy (1 Timotheus) 4
+# German short name: 1Tim
+# Folder: 54_1_Timothy
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 DER Geist aber saget deutlich / Das in den letzten Zeiten / werden etliche von dem Glauben abtretten / vnd anhangen den verfürischen Geistern / vnd leren der Teufel /
+4:2 Durch die / so in gleisnerey Lügenreder sind / vnd Brandmal in jrem Gewissen haben /
+4:3 vnd verbieten Ehelich zu werden / vnd zu meiden die Speise / die Gott geschaffen hat / zu nemen mit Dancksagung / den gleubigen vnd denen die die warheit erkennen /
+4:4 Denn alle Creatur Gottes ist gut / vnd nichts verwerfflich / das mit Dancksagung empfangen wird /
+4:5 Denn es wird geheiliget durch das Gottes vnd gebet.
+XREF: 2. Tim. 3; 2. Pet. 3.
+4:6 WEnn du den Brüdern solchs furheltest / so wirstu ein guter Diener Jhesu Christi sein / aufferzogen in den worten des glaubens vnd der guten Lere / bey welcher du jmerdar gewesen bist.
+4:7 Der vngeistlichen aber vnd altuetteschen Fabeln entschlahe dich / Vbe dich selbs aber an der Gottseligkeit.
+4:8 Denn die leibliche vbung ist wenig nütz / Aber die Gottseligkeit ist zu allen dingen nütz / vnd hat die Verheissung / dieses vnd des zukünfftigen Lebens.
+4:9 Das ist je gewislich war / vnd ein thewer werdes wort.
+4:10 Denn dahin erbeiten wir auch / vnd werden geschmecht / Das wir auff den lebendigen Gott gehoffet haben / welcher ist der Heiland aller Menschen / sonderlich aber der gleubigen.
+4:11 Solchs gebeut vnd lere.
+XREF: 2. Tim. 2; Tit. 1.
+4:12 NJemand verachte deine Jugent / Sondern sey ein Furbilde den Gleubigen im wort / im wandel / in der liebe / im geist / im glauben / in der keuscheit.
+4:13 Halt an mit lesen / mit ermanen / mit leren / bis ich kome.
+4:14 Las nicht aus der acht die Gabe / die dir gegeben ist durch die Weissagung / mit handaufflegung der Eltesten.
+NOTE: Jd est / Der Priester / oder Priesterschafft.
+4:15 Solches warte / damit gehe vmb / auff das dein zunemen in allen dingen / offenbar sey.
+4:16 Hab acht auff dich selbs vnd auff die lere / beharre in diesen stücken. Denn wo du solches thust / wirstu dich selbs selig machen / vnd die dich hören.
+XREF: 2. Tim. 2.

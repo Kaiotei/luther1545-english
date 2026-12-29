@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 31
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 DJs sind die wort des Königes Lamuel / Die Lere die jn seine Mutter leret.
+NOTE: Das ist aber ein Zusatz eins Königes zu den Sprüchen Salomo.
+31:2 AH mein Ausserwelter / Ah du son meins Leibs / Ah mein gewündschter Son.
+31:3 Las nicht den Weibern dein vermügen / vnd gehe die wege nicht / darin sich die Könige verderben.
+NOTE: Wie die thun / so veriagt oder erstochen werden / oder sonst schendlich vmbkommen.
+31:4 O nicht den Königen / Lamuel gib den Königen nicht Wein zu trincken / noch den Fürsten starck Getrencke.
+31:5 Sie möchten trincken vnd der Recht vergessen / vnd verendern die Sachen jrgend der elenden Leute.
+31:6 GEbt starck Getrencke denen / die vmbkomen sollen / vnd den Wein den betrübten Seelen /
+31:7 Das sie trincken / vnd jres elends vergessen / vnd jres vnglücks nicht mehr gedencken.
+XREF: Eccle. 13.
+31:8 THu deinen mund auff fur die Stummen / Vnd fur die sache aller die verlassen sind.
+31:9 Thu deinen mund auff vnd richte recht / Vnd reche den Elenden vnd Armen.
+31:10 Wem ein tugentsam Weib bescheret ist / Die ist viel Edler denn die köstlichsten Perlen.
+NOTE: Nicht liebers ist auff Erden / Denn Frawlieb / wems kan werden.
+XREF: Sup. 18.
+31:11 Jrs Mans hertz thar sich auff sie verlassen / vnd Narung wird jm nicht mangeln /
+31:12 Sie thut jm liebs vnd kein leids / sein leben lang.
+31:13 Sie gehet mit Wolle vnd Flachs vmb / Vnd erbeitet gerne mit jren henden.
+31:14 Sie ist wie ein Kauffmans schiff / Das seine Narung von ferne bringet.
+31:15 Sie stehet des nachts auff / vnd gibt Futter jrem Hause / Vnd essen jren Dirnen.
+31:16 Sie denckt nach eim Acker / vnd keufft jn / Vnd pflantzt einen Weinberg von den früchten jrer Hende.
+31:17 Sie gürtet jre Lenden fest / Vnd sterckt jre Arme.
+NOTE: Das ist / Sie ist rüstig im Hause.
+31:18 Sie merckt wie jr Handel fromen bringet / Jr Leuchte verlesscht des nachts nicht.
+NOTE: Verhütet schaden / vnd sihet was fromet.
+NOTE: Jn der not / hat sie notdurfft.
+31:19 Sie streckt jre Hand nach dem Rocken / Vnd jre Finger fassen die Spindel.
+31:20 Sie breitet jre Hende aus zu den Armen / Vnd reichet jre Hand dem Dürfftigen.
+31:21 Sie fürcht jres Hauses nicht fur dem schnee / Denn jr gantzes Haus hat zwifache Kleider.
+31:22 Sie macht jr selbs Decke / Weisse seiden vnd purpur ist jr Kleid.
+31:23 JR Man ist berhümpt in den Thoren / Wenn er sitzt bey den Eltesten des Landes.
+31:24 SJe macht ein Rock vnd verkeufft jn / Einen Gürtel gibt sie dem Kremer.
+31:25 Jr Schmuck ist / das sie reinlich vnd vleissig ist / Vnd wird hernach lachen.
+31:26 Sie thut jren mund auff mit Weisheit / Vnd auff jrer zungen ist holdselige Lere.
+NOTE: Zeucht jr Kindlin vnd Gesind fein zu Gottes wort.
+31:27 Sie schawet / wie es in jrem Hause zu gehet / Vnd isset jr Brot nicht mit faulheit.
+31:28 JRe Söne komen auff vnd preisen sie selig / Jr Man lobet sie.
+31:29 Viel Töchter bringen Reichthum / Du aber vbertriffst sie alle.
+31:30 Lieblich vnd schöne sein ist Nichts / Ein Weib das den HERRN fürcht / sol man loben.
+NOTE: Das ist / Eine fraw kan bey einem Manne ehrlich vnd göttlich wonnen / vnd mit gutem gewissen Hausfraw sein / Sol aber darüber vnd darneben Gott fürchten / gleuben vnd beten.
+31:31 Sie wird gerhümbt werden von den früchten jrer Hende / Vnd jre werck werden sie loben in den Thoren. - Ende der Sprüche Salomo.

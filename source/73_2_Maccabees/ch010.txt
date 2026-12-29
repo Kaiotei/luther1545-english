@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — 2 Maccabees (2 Makkabäer) 10
+# German short name: 2Makk
+# Folder: 73_2_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 ALso gab Gott dem Maccabeo vnd seinem Hauffen den mut / das sie den Tempel vnd die Stad wider einnamen /
+10:2 Vnd zerstöreten die andern Altar vnd Kirchen / so die Heiden hin vnd wider auff den Gassen hatten auffgerichtet.
+10:3 Vnd nach dem sie den Tempel gereiniget hatten / machten sie einen andern Altar / vnd namen Fewrstein vnd schlugen Fewer auff / vnd opfferten wider / welchs in zweien jaren vnd sechs monden nicht geschehen war / vnd opfferten Reuchwerg / vnd zündten die Lampen an / vnd legten die Schawbrot auff.
+10:4 Da nu solchs alles geschehen war / fielen sie auff jr angesicht nider fur den HERRN vnd beteten / Das er sie ja nicht mehr in solchen jamer wolt komen lassen. Sondern ob sie sich mehr an jm versündigen würden / Das er sie gnediglich straffen / vnd nicht in der Gotteslesterer / der grausamen Heiden / hende geben wolt.
+10:5 VND Gott schicket es also / das auff den tag der Tempel gereinigt ward auff welchen jn die Heiden verunreiniget hatten / nemlich / auff den fünff vnd zwenzigsten tag des monden Casleu.
+10:6 Vnd sie hielten mit freuden acht tag Feier / wie ein Fest der Lauberhütten. Vnd gedachten daran / das sie vor einer kleinen zeit / jr Lauberhüttenfest in der wildnis vnd in der hülen / wie die wilden Thier / gehalten hatten.
+10:7 Vnd trugen Meien vnd grüne Zweige / vnd Palmen / vnd lobeten Gott / der jnen den Sieg gegeben hatte / seinen Tempel zu reinigen.
+10:8 Sie liessen auch ein Gebot ausgehen durch das gantze Jüdenthum / Das man diesen tag jerlich feiren sol.
+10:9 Also hat Antiochus der Edle ein ende.
+10:10 Nv folget von dem antiocho eupator / des gottlosen Antiochi son / was fur Krieg vnter jm fur vnd fur gewesen sind.
+10:11 Da Eupator König ward / setzt er Lysiam / der vor Heubtman in Phenice vnd Coelosyria war / zum öbersten Fürsten.
+10:12 Aber Ptolemeus Macron / der die Jüden gern bey recht geschützt hette / weil sie bis her so viel gewalt vnd vnrechts erlidden hatten / erbeitet dahin / das man sie solt mit frieden lassen.
+10:13 Derhalben verklagten jn seine Freunde bey dem Eupator / vnd hiessen jn öffentlich einen Verrheter / darumb / das er die Jnsel Cypern / welche jm Philometor befolhen hatte / Antiocho dem Edlen auffgegeben hatte / vnd must ein geringer ampt haben / Da gremet er sich so seer / das er sich selbs mit gifft vmbbracht.
+10:14 DA nu Gorgias vber die selben ort Heubtman ward / nam er Kriegsknecht an / vnd legte sich sonderlich wider die Jüden.
+10:15 Desselben gleichen vnterstunden sich auch die Edomiter / wo sie vermochten / trieben sie die Jüden aus den Festen vnd gelegenen Flecken / vnd namen zu sich die abtrünnigen Jüden aus Jerusalem veriagt.
+10:16 DA machte sich Maccabeus vnd sein Hauff zusamen / vnd beteten / Das jnen Gott wolte beystehen.
+10:17 Vnd fielen den Edomitern in die festen Flecken / vnd eröberten sie mit gewalt / vnd erwürgeten alles was sich auff den mauren zur gegenwehr stellet / vnd was sie sonst ankamen / bis in die zwenzig tausent.
+10:18 Es entrunnen jnen aber auff zween starcke Thürme bey neun tausenten / die sich wider den Sturm gerüstet hatten.
+10:19 Da verordnet Maccabeus den Simon / Joseph vnd Zacheum / vnd lies jnen so viel Leute / das sie starck gnug waren zum sturm / Er aber zoch fort fur ander Stedte.
+10:20 Aber der hauff bey Simon / lies sich die / so auff dem Thurm waren / mit Geld bewegen / vnd namen fünff vnd dreissig tausent Gülden von jnen / vnd liessen sie dauon komen.
+10:21 Da es nu Maccabeus erfur / brachte er die Heubtleute zusamen / vnd klagte sie an / Das sie jre Brüder vmbs Geld verkaufft / vnd die Feinde dauon hetten komen lassen /
+10:22 vnd lies sie tödten als Verrheter / vnd stürmet als bald die zween Thürme.
+10:23 Vnd es glückt jm / vnd erwürget in den zweien Festungen mehr denn zwenzig tausent Man.
+10:24 TJmotheus aber / welchen die Jüden zuuor geschlagen hatten / rüstete sich mit viel frembdem Volck / vnd samlete einen grossen reisigen Zeug aus Asien / Vnd kam der meinunge das er die Jüden gantz vertilgen wolt.
+10:25 Vnd da er ans Land kam / betet Maccabeus vnd sein Hauff zum HERRN /
+10:26 vnd streweten asschen auff jre Heubter / vnd legten Secke an / vnd fielen nider fur den Altar / vnd baten / Das jnen Gott gnedig / vnd jren Feinden vngnedig sein wolte / Vnd sich wider die setzen / so sich wider jn setzten / Wie im Gesetz geschrieben stehet.
+10:27 DA sie nu also gebetet hatten / namen sie jre Wehre / vnd zogen einen guten weg fur die Stad hin aus / bis sie zu den Feinden kamen.
+10:28 Vnd als bald die Sonne auffgieng / traffen sie an einander / wiewol es ein vngleicher Zeug war / Denn die Jüden hatten eine freidige zuuersicht zum HERRN (welche ein gewis zeichen des Siegs ist) Jene aber hattens angefangen aus eitel trotz vnd vermessenheit.
+10:29 ALS nu die Schlacht am hefftigsten war / erschienen den Feinden vom Himel / fünff herrlicher Menner auff Pferden mit gülden Zeumen / die fur den Jüden her zogen /
+10:30 vnd Zween hielten neben dem Maccabeo / vnd beschützeten jn mit jrer Wehre / das jn niemand verwunden kundte / Vnd schossen Pfeil vnd Donnerstral in die Feinde / Das sie geblendet vnd flüchtig wurden /
+10:31 Vnd wurden geschlagen / zwenzig tausent vnd funff hundert zu fuss / vnd sechs hundert Reisige.
+10:32 TJmotheus aber entflohe gen Gazara in einen festen Flecken / welchen der Heubtman Chereas inne hatte.
+10:33 Da lagert sich Maccabeus vnd sein Hauffe da fur vier tage.
+10:34 Aber die in dem Flecken / verliessen sich darauff / das er so hoch lag / vnd lesterten vnd schmeheten vber die masse seer.
+10:35 Aber am fünfften tage / ergrimmeten zwenzig junge Man / vmb der lesterung willen / vnd lieffen menlich mit einem Sturm an die maur / vnd erwürgeten im grimmen was jnen entgegen kam.
+10:36 Den folgeten die andern / vnd erstiegen den Flecken / vnd zundten die Thürm an / vnd verbrandten die Gotteslesterer.
+10:37 Etliche hieben die thür auff / das der gantze Hauffe hin ein kundte / vnd eröberten also die Stad / vnd erschlugen den Timotheum / der sich in einem Pful versteckt hatte / vnd den Cheream seinen bruder / vnd Apollophanem.
+10:38 Als sie solchs alles ausgerichtet hatten / preiseten sie den HERRN mit Lobgesang / der Jsrael so grosse Wolthat erzeiget / vnd jnen den Sieg gegeben hatte.

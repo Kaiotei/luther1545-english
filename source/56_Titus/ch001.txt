@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Titus (Titus) 1
+# German short name: Tit
+# Folder: 56_Titus
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 PAulus ein Knecht Gottes / Aber ein Apostel Jhesu Christi / Nach dem Glauben der ausserweleten Gottes / vnd der erkentnis der Warheit zur Gottseligkeit /
+1:2 in der Hoffnung des ewigen Lebens / welches verheissen hat / der nicht leuget / Gott / vor den zeiten der welt /
+1:3 Hat aber offenbaret zu seiner zeit / sein wort durch die predigt / die mir vertrawet ist / nach dem befelh Gottes vnsers Heilandes.
+1:4 TJto meinem rechtschaffen Son / nach vnser beider Glaube. Gnade / Barmhertzigkeit / Friede von Gott dem Vater / vnd dem HErrn Jhesu Christo / vnserm Heiland.
+1:5 DErhalben lies ich dich in Creta / Das du soltest vollend anrichten / da ichs gelassen habe / vnd besetzen die Stedte hin vnd her mit Eltesten / wie ich dir befolhen habe.
+1:6 Wo einer ist vntaddelich / eines weibes man / Der gleubige Kinder habe / nicht berüchtiget / das sie Schwelger vnd vngehorsam sind.
+1:7 Denn ein Bischoff sol vntaddelich sein / als ein Haushalter Gottes / Nicht eigensinnig / nicht zornig / nicht ein Weinseuffer / nicht bochen / nicht vnehrliche Hantierung treiben /
+NOTE: Der seinen eigen Kopff hat / niemand weichet / man mus jm weichen / Wie man spricht / Mit dem kopff hindurch.
+1:8 Sondern gastfrey / gütig / züchtig / gerecht / heilig / keusch /
+NOTE: Vernünfftig / messig etc.
+1:9 Vnd halte ob dem wort / das gewis ist / vnd leren kan / Auff das er mechtig sey zu ermanen / durch die heilsame Lere / vnd zu straffen die Widersprecher.
+XREF: 1. Tim. 3.
+1:10 DEnn es sind viel frechen / vnd vnnütze Schwetzer vnd Verfürer / sonderlich die aus der Beschneitung /
+1:11 welchen man mus das maul stopffen / Die da gantze Heuser verkeren / vnd leren das nicht taug / vmb schendliches Gewins willen.
+1:12 Es hat einer aus jnen gesagt / jrer eigen Prophet / Die Creter sind jmer Lügener / böse Thier / vnd faule Beuche /
+NOTE: Epimenides.
+1:13 Dis zeugnis ist war. Vmb der sache willen straffe sie scharff / Auff das sie gesund seien im Glauben /
+1:14 vnd nicht achten auff die Jüdischen Fabeln / vnd Menschen gebot / welche sich von der warheit abwenden.
+1:15 Den reinen ists alles rein / Den vnreinen aber vnd vngleubigen ist nichts rein / Sondern vnrein ist beide jr Sin vnd Gewissen.
+1:16 Sie sagen / sie erkennen Gott / Aber mit den wercken verleugnen sie es / Sintemal sie sind / an welchen Gott grewel hat / vnd gehorchen nicht / vnd sind zu allem guten Werck vntüchtig.

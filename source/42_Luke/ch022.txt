@@ -1,0 +1,95 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 22
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 ES war aber nahe das Fest der Süssenbrot / das da Ostern heisset.
+22:2 Vnd die Hohenpriester vnd Schrifftgelerten trachten / wie sie jn tödten / Vnd furchten sich fur dem Volck.
+22:3 Es war aber der Satanas gefaren in den Judas / genant Jscharioth / der da war aus der zal der Zwelffen.
+22:4 Vnd er gieng hin vnd redet mit den Hohenpriestern / vnd mit den Heubtleuten / wie er jn wolte jnen vberantworten.
+22:5 Vnd sie worden fro / vnd gelobten jm Geld zu geben.
+22:6 Vnd er versprach sich / vnd suchte gelegenheit / das er jn vberantwortet on rhumor.
+XREF: Mat. 26; Mar. 14; Joh. 13.
+22:7 ES kam nu der tag der süssenbrot / auff welchen man musste opffern das Osterlamb.
+22:8 Vnd er sandte Petrum vnd Johannem / vnd sprach / Gehet hin / bereitet vns das Osterlamb / auff das wirs essen.
+22:9 Sie aber sprachen zu jm / Wo wiltu / das wirs bereiten?
+22:10 Er sprach zu jnen / Sihe / wenn jr hin ein kompt in die Stad / wird euch ein Mensch begegen / der tregt einen Wasserkrug / Folget jm nach in das Haus / da er hin ein gehet /
+22:11 vnd saget zu dem Hausherrn / Der Meister lesst dir sagen / Wo ist die Herberge / darinne ich das Osterlamb essen müge mit meinen Jüngern?
+22:12 Vnd er wird euch einen grossen gepflasterten Saal zeigen / da selbs bereitet es.
+22:13 Sie giengen hin / vnd funden / wie er jnen gesagt hatte / vnd bereiteten das Osterlamb.
+XREF: Mat. 26; Mar. 14.
+22:14 VND da die stunde kam / satzte er sich nider / vnd die zwelff Apostel mit jm /
+22:15 vnd er sprach zu jnen / Mich hat hertzlich verlanget dis Osterlamb mit euch zu essen / ehe denn ich leide.
+22:16 Denn ich sage euch / Das ich hinfurt nicht mehr dauon essen werde / bis das erfüllet werde im reich Gottes.
+NOTE: Er zeiget jmer an wie er mit dem sterben vmbgehet.
+22:17 Vnd er nam den Kelch / dancket vnd sprach / Nemet denselbigen / vnd teilet jn vnter euch /
+22:18 Denn ich sage euch / Jch werde nicht trincken von dem gewechse des Weinstocks / bis das reich Gottes kome.
+22:19 VND er nam das Brot / dancket vnd brachs / vnd gabs jnen / vnd sprach / Das ist mein Leib / der fur euch gegeben wird / Das thut zu meinem Gedechtnis.
+NOTE: Abendmal des Herrn.
+22:20 Desselbigen gleichen auch den Kelch / nach dem Abendmal / vnd sprach / Das ist der Kelch / das newe Testament in meinem Blut / das fur euch vergossen wird.
+XREF: Mat. 26; Mar. 14.
+22:21 DOch sihe / die hand meines Verrheters / ist mit mir vber tische.
+22:22 Vnd zwar des menschen Son gehet hin / wie es beschlossen ist / Doch weh dem selbigen Menschen / durch welchen er verrhaten wird.
+22:23 Vnd sie fiengen an zu fragen vnter sich selbs / Welcher es doch were vnter jnen / Der das thun würde?
+22:24 ES erhub sich auch ein Zanck vnter jnen / Welcher vnter jnen solte fur den Grösten gehalten werden.
+22:25 Er aber sprach zu jnen / Die weltlichen Könige herrschen / vnd die Gewaltigen heisset man gnedige Herrn.
+22:26 Jr aber nicht also / Sondern der Grössest vnter euch / sol sein wie der Jüngste / vnd der Furnemest wie ein Diener.
+22:27 Denn welcher ist der grössest? Der zu tische sitzt? oder der da dienet? Jsts nicht also / das der zu tische sitzt? Jch aber bin vnter euch / wie ein Diener.
+22:28 Jr aber seids / die jr beharret habt bey mir / in meinen anfechtungen.
+22:29 Vnd ich wil euch das Reich bescheiden / wie mir mein Vater bescheiden hat /
+22:30 das jr essen vnd trincken solt vber meinem Tische in meinem Reich / vnd sitzen auff Stüelen / vnd richten die zwelff geschlechte Jsrael.
+XREF: Mat. 20; Mar. 10.
+22:31 DEr HErr aber sprach / Simon / Simon / sihe / Der Satanas hat ewer begert / das er euch möcht sichten / wie den weitzen /
+22:32 Jch aber hab fur dich gebeten / Das dein Glaube nicht auffhöre / Vnd wenn du der mal eins dich bekerest / so stercke deine Brüder.
+22:33 Er sprach aber zu jm / HErr / ich bin bereit mit dir ins Gefengnis vnd in den Tod zugehen.
+22:34 Er aber sprach / Petre / Jch sage dir / Der Han wird heute nicht krehen / ehe denn du drey mal verleugnet hast / das du mich kennest.
+XREF: Mat. 26; Mar. 14.
+22:35 VND er sprach zu jnen / So offt ich euch gesand habe on Beutel / on Taschen / vnd on Schuch / habt jr auch je mangel gehabt? Sie sprachen / Nie keinen.
+22:36 Da sprach er zu jnen / Aber nu / wer einen Beutel hat / der neme jn / desselbigen gleichen auch die Tasschen / Wer aber nicht hat / verkeuffe sein Kleid / vnd keuffe ein Schwert.
+22:37 Denn ich sage euch / Es mus noch das auch volendet werden an mir / das geschrieben stehet / Er ist vnter die Vbeltheter gerechnet. Denn was von mir geschrieben ist / das hat ein ende.
+22:38 Sie sprachen aber / HErr / Sihe / hie sind zwey Schwert. Er aber sprach zu jnen / Es ist gnug
+NOTE: Das ist / Es gilt nicht mehr / mit dem leiblichen Schwert fechten / sondern es gilt hinfurt leiden vmb des Euangelij willen / vnd Creutz tragen. Denn man kan wider den Teufel nicht mit eisen fechten / darumb ist not alles dran zusetzen / vnd nun das geistliche schwert das wort Gottes zufassen.
+XREF: Jesa. 53.
+22:39 Vnd er gieng hin aus nach seiner gewonheit an den Oleberg. Es folgeten jm aber seine Jünger nach an den selbigen Ort.
+22:40 Vnd als er da hin kam / sprach er zu jnen / Betet / auff das jr nicht in anfechtung fallet.
+22:41 Vnd er reis sich von jnen bey einem Steinworff / vnd kniet nider / betet
+22:42 vnd sprach / Vater wiltu / so nim diesen Kelch von mir / Doch nicht mein / sondern dein Wille geschehe.
+22:43 Es erschein jm aber ein Engel vom Himel / vnd stercket jn.
+22:44 Vnd es kam / das er mit dem Tode rang / vnd betet hefftiger. Es ward aber sein schweis wie Blutstropffen / die fielen auff die Erden.
+22:45 Vnd er stund auff von dem Gebet / vnd kam zu seinen Jüngern / vnd fand sie schlaffen fur trawrigkeit /
+22:46 vnd sprach zu jnen / Was schlaffet jr? Stehet auff vnd betet / auff das jr nicht in anfechtung fallet.
+XREF: Mat. 26; Mar. 14; Joh. 18.
+22:47 DA er aber noch redet / Sihe / die Schar / vnd einer von den Zwelffen / genant Juda / gieng fur jnen her / vnd nahet sich zu Jhesu / jn zu küssen.
+22:48 Jhesus aber sprach zu jm / Juda / verrhetestu des menschen Son mit einem Kus?
+XREF: Mat. 26; Mar. 14; Joh. 18.
+22:49 DA aber sahen / die vmb jn waren / was da werden wolte / sprachen sie zu jm / HErr sollen wir mit dem Schwert drein schlahen?
+22:50 Vnd einer aus jnen schlug des Hohenpriesters Knecht / vnd hieb jm sein recht Ohr ab.
+22:51 Jhesus aber antwortet / vnd sprach / Lasset sie doch so ferne machen. Vnd er rüret sein Ohr an / vnd heilet jn.
+NOTE: Lasset sie jren mutwillen vben / so ferne jnen verhenget wird / Es hat alles seinen Richter / das wir es nicht dürffen selbs rechen.
+22:52 JHesus aber sprach zu den Hohenpriestern vnd Heubtleuten des Tempels / vnd den Eltesten / die vber jn komen waren / Jr seid als zu einem Mörder mit schwerten vnd mit stangen ausgegangen.
+NOTE: Das waren die / so von den Jüden vmb den Tempel bestellet waren / friede zuhalten fur dem Pöbel.
+22:53 Jch bin teglich bey euch im Tempel gewesen / vnd jr habt keine hand an mich gelegt / Aber dis ist ewer stunde / vnd die macht der finsternis.
+22:54 Sje grieffen jn aber vnd füreten jn / vnd brachten jn in des Hohenpriesters haus. Petrus aber folgete von fernen.
+NOTE: III. Jhesus in Caiphas Haus gebracht.
+22:55 Da zundten sie ein fewer an mitten im Pallast / vnd satzten sich zusamen / Vnd Petrus satzte sich vnter sie.
+22:56 Da sahe jn ein Magd sitzen bey dem liecht / vnd sahe eben auff jn / vnd sprach zu jm / Dieser war auch mit jm.
+22:57 Er aber verleugnet jn / vnd sprach / Weib ich kenne sein nicht.
+22:58 Vnd vber ein kleine weile sahe jn ein ander / vnd sprach / Du bist auch der einer. Petrus aber sprach Mensch / ich bins nicht.
+22:59 Vnd vber eine weile / bey einer stunde / bekrefftigets ein ander / vnd sprach / Warlich / Dieser war auch mit jm / denn er ist ein Galileer.
+22:60 Petrus aber sprach / Mensch / ich weis nicht was du sagest. Vnd als bald / da er noch redet / krehet der Han.
+22:61 Vnd der HErr wandte sich / vnd sahe Petrum an. Vnd Petrus gedachte an des HErrn wort / als er zu jm gesaget hatte / Ehe denn der Han krehet / wirstu mich drey mal verleugnen /
+22:62 Vnd Petrus gieng hin aus / vnd weinet bitterlich.
+XREF: Mat. 27; Mar. 14; Joh. 18.
+22:63 DJe Menner aber / die Jhesum hielten / verspotteten jn vnd schlugen jn /
+22:64 verdecketen jn / vnd schlugen jn ins Angesichte / vnd fragten jn / vnd sprachen / Weissage / wer ists / der dich schlug?
+22:65 Vnd viel andere Lesterungen sagten sie wider jn.
+XREF: Mat. 26; Mar. 14; Joh. 18.
+22:66 VND als es tag ward / samleten sich die Eltesten des Volcks / die Hohenpriester vnd Schrifftgelerten / vnd füreten jn hin auff fur jren Rat /
+22:67 vnd sprachen / Bistu Christus? sage es vns. Er sprach aber zu jnen / Sage ichs euch / so gleubet jrs nicht /
+22:68 Frage ich aber / so antwortet jr nicht / vnd lasset mich doch nicht los.
+22:69 Darumb von nu an wird des menschen Son sitzen zur rechten Hand der krafft Gottes.
+22:70 Da sprachen sie alle / Bistu denn Gottes Son? Er sprach zu jnen / Jr sagets / denn ich bins.
+22:71 Sie aber sprachen / Was dürffen wir weiter Zeugnis? wir habens selbs gehöret aus seinem munde.

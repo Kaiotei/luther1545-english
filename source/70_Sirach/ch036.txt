@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 36
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 HERR allmechtiger Gott / erbarm dich vnser /
+36:2 vnd sihe drein / vnd erschreck alle Völcker.
+36:3 Hebe deine Hand auff / vber die Frembden / das sie deine macht sehen.
+36:4 Wie du fur jren augen geheiliget wirst bey vns / Also erzeige dich herrlich an jnen fur vnsern augen /
+36:5 Auff das sie erkennen / gleich wie wir erkennen / das kein ander Gott sey / denn du HERR.
+36:6 Thu newe Zeichen vnd newe Wunder /
+36:7 Erzeige deine Hand vnd rechten Arm herrlich.
+36:8 Errege den grim / vnd schütte zorn aus /
+36:9 reiss den Widersacher dahin / vnd zuschmeisse den Feind /
+36:10 Vnd eile damit / vnd dencke an deinen Eid / Das man deine Wunderthat preise.
+36:11 Der zorn des fewrs / müsse sie verzeren / die so sicher leben / vnd die deinem Volck leide thun / müssen vmbkomen.
+36:12 Zeschmetter den kopff der Fürsten die vns feind sind / vnd sagen / Wir sinds allein.
+NOTE: Gott ist nichts.
+36:13 VErsamle alle stemme Jacob / vnd las sie dein Erbe sein / wie von anfang.
+36:14 Erbarm dich deines Volcks / das von dir den Namen hat / vnd des Jsrael / den du nennest / deinen ersten Son.
+36:15 Erbarm dich der stad Jerusalem / da dein Heiligthum ist / vnd da du wonest.
+36:16 Richte Zion wider an / das da selbest dein wort wider auffgehe / das deine ehre im Volck gros werde.
+36:17 Erzeige dich gegen die / so von anfang dein Eigenthum gewest sind / Vnd erfülle die Weissagung / die in deinem Namen verkündiget sind.
+36:18 Vergilt denen / so auff dich harren / das deine Propheten warhafftig erfunden werden.
+36:19 Erhöre HERR das Gebete dere die dich anruffen / nach dem segen Aaron / vber dein Volck / Auff das alle / so auff Erden wonen / erkennen / das du HERR der ewige Gott bist.
+NOTE: Wie Num. 6 stehet / Das sie solten das Volck segenen in Gottes Namen.
+36:20 DEr Bauch nimpt allerley Speise zu sich / Doch ist eine speise besser denn die ander.
+36:21 WJe die Zunge das wiltpret kostet / Also merckt ein verstendig Hertz die falschen wort.
+36:22 EJn tückischer Mensch / kan einen in ein Vnglück bringen / Aber ein Erfarner / weis sich da fur zu hüten.
+36:23 DJe Mütter haben alle Söne lieb / Vnd geret doch zu weilen eine Tochter bas / denn der son.
+36:24 EJn schöne Fraw erfrewet jren Man / Vnd ein Man hat nichts liebers.
+36:25 Wo sie dazu freundlich vnd from ist / So findet man des Mans gleichen nicht.
+36:26 WEr ein Hausfrawen hat / der bringet sein Gut in rat / Vnd hat ein trewen Gehülffen / vnd eine Seule / der er sich trosten kan.
+36:27 WO kein Zaun ist / wird das Gut verwüstet / Vnd wo kein Hausfraw ist / da gehets dem Hauswirt / als gieng er in der jrre.
+36:28 WJe man nicht vertrawet einem Strassenreuber / der von einer Stad in die ander schleicht / Also trawet man auch nicht einem Man der kein Nest hat / vnd einkeren mus / wo er sich verspattet.

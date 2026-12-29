@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 33
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+33:1 Rejoice in the LORD, you righteous; the pious shall praise him beautifully.
+33:2 Thank the LORD with harps, and sing praise to him on the psaltery of ten strings.
+33:3 Sing him a new song; make it good on stringed instruments with sound.
+33:4 For the LORD's word is true, and what he promises he keeps surely.
+33:5 He loves righteousness and judgment; the earth is full of the goodness of the LORD.
+33:6 The heavens are made through the word of the LORD, and all their host through the spirit of his mouth.
+XREF: Gen. 1.; Gen. 2.
+33:7 He holds the water in the sea together as in a skin, and lays the depths in the hidden place.
+33:8 Let all the world fear the LORD, and let all who dwell on the earth's ground stand in awe of him.
+33:9 For when he speaks, it happens; when he commands, it stands there.
+33:10 The LORD brings to nothing the counsel of the heathen, and turns the thoughts of the peoples.
+33:11 But the counsel of the LORD remains forever, the thoughts of his heart forever and ever.
+33:12 Well for the people whose God the LORD is, the people whom he has chosen as an inheritance.
+33:13 The LORD looks from heaven and sees all the children of men.
+33:14 From his firm throne he looks on all who dwell on earth.
+33:15 He steers the heart of them all; he gives heed to all their works.
+NOTE: That is, what they think, he steers and turns as he wills.
+33:16 A king is not helped by his great might; a giant is not rescued by his great strength.
+33:17 Horses also do not help, and their great strength does not rescue.
+33:18 See, the eye of the LORD looks on those who fear him, who hope in his goodness,
+33:19 that he may rescue their soul from death and feed them in the famine.
+XREF: Psal. 34.; Psal. 37.
+33:20 Our soul waits for the LORD; he is our help and shield.
+33:21 For our heart rejoices in him, and we trust in his holy name.
+33:22 Your goodness, LORD, be over us, as we hope in you.

@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Galatians (Galater) 5
+# German short name: Gal
+# Folder: 48_Galatians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 SO bestehet nu in der Freiheit / da mit Vns Christus befreiet hat / Vnd lasset euch nicht widerumb in das knechtische Joch fangen.
+5:2 Sihe ich Paulus sage euch / Wo jr euch beschneiten lasset / So ist euch Christus kein nütz.
+5:3 Jch zeuge abermal einem jederman / der sich beschneiten lesset / Das er noch das gantze Gesetze schüldig ist zu thun.
+NOTE: Denn on glauben ist kein hertz rein / On hertzen reinigkeit ist kein werck recht vnd rein.
+5:4 Jr habt Christum verloren / die jr durch das Gesetz gerecht werden wolt / vnd seid von der Gnade gefallen.
+5:5 Wir aber warten im Geist / durch den glauben / der Gerechtigkeit der man hoffen mus.
+5:6 Denn in Christo Jhesu gilt weder Beschneitung noch Vorhaut etwas / Sondern der Glaube der durch die Liebe thetig ist.
+5:7 JR lieffet fein / Wer hat euch auffgehalten / der Warheit nicht zu gehorchen?
+5:8 Solch vberreden / ist nicht von dem / der euch beruffen hat.
+5:9 Ein wenig Sawrteig versawret den gantzen Teig.
+5:10 Jch versehe mich zu euch in dem HErrn / jr werdet nichts anders gesinnet sein. Wer euch aber jrre machet / Der wird sein Vrteil tragen / er sey wer er wolle.
+5:11 Jch aber / lieben Brüder / so ich die beschneitung noch predige / Warumb leide ich denn verfolgung? So hette das ergernis des Creutzes auffgehöret.
+5:12 Wolte Gott / das sie auch ausgerottet würden / die euch verstören.
+5:13 JR aber / lieben Brüder / seid zur Freiheit beruffen / Allein sehet zu / das jr durch die Freiheit dem Fleisch nicht raum gebet / Sondern durch die Liebe diene einer dem andern.
+NOTE: Das thun die jenen / die da sagen / dieweil der glaube alles thut / so wollen wir nichts gutes thun / vnd auff den glauben vns verlassen.
+5:14 Denn alle Gesetz werden in einem wort erfüllet / in dem / Liebe deinen Nehesten als dich selbs.
+5:15 So jr euch aber vnternander beisset vnd fresset / So sehet zu / das jr nicht vnternander verzeret werdet.
+5:16 JCH sage aber / Wandelt im Geist / so werdet jr die lüste des Fleisches nicht volnbringen.
+5:17 Denn das Fleisch gelüstet wider den Geist / Vnd den Geist wider das Fleisch / Dieselbige sind widernander / das jr nicht thut was jr wollet.
+5:18 Regieret euch aber der Geist / So seid jr nicht vnter dem Gesetze.
+5:19 Offenbar sind aber die werck des Fleisches / als da sind Ehebruch / Hurerey / Vnreinigkeit / Vnzucht /
+5:20 Abgötterey / Zeuberey / Feindschafft / Hadder / Neid / Zorn / Zanck / Zwitracht / Rotten / Hass / Mord /
+5:21 Sauffen / Fressen / vnd der gleichen. Von welchen ich euch hab zuuor gesagt / vnd sage noch zuuor / Das die solches thun / werden das reich Gottes nicht erben.
+5:22 Die Frucht aber des Geistes ist / Liebe / Freude / Friede / Gedult / Freundligkeit / Gütigkeit / Glaube / Sanfftmut / Keuscheit /
+5:23 Wider solche ist das Gesetz nicht.
+5:24 Welche aber Christum angehören / die creutzigen jr Fleisch sampt den lüsten vnd begirden.
+5:25 SO wir im Geist leben / so lasset vns auch im Geist wandeln.
+5:26 Lasset vns nicht eiteler Ehre geitzig sein / vnternander zu entrüsten vnd zu hassen.

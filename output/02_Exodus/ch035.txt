@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 35
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 And Mose gathered the whole congregation of the children of Jsrael and said to them, This is what the LORD has commanded, that you shall do.
+35:2 Six days you shall labor, but the seventh day you shall keep holy, a Sabbath of the rest of the LORD; whoever labors on it shall die.
+35:3 You shall kindle no fire on the Sabbath day in all your dwellings.
+XREF: Exo. 20.; Exo. 23.; Exo. 24.
+35:4 And Mose said to the whole congregation of the children of Jsrael, This is what the LORD has commanded:
+NOTE: What God above, from the 25th chapter on to the 32nd, commanded Mose to make, of the dwelling and all its equipment, that Mose sets before the people in this chapter, etc.
+35:5 Give from among you heave-offerings to the LORD, so that each one bring the heave-offering of the LORD willingly: gold, silver, brass,
+35:6 yellow silk, scarlet, rose-red, white silk, and goats' hair,
+35:7 reddish ram-skins, badger-skins, and fir-wood,
+35:8 oil for the lamp, and spices for the ointment and for good incense,
+35:9 onyx and set stones for the body-robe and for the little shield.
+XREF: Exo. 25.
+35:10 And whoever among you is understanding, let him come and make what the LORD has commanded,
+35:11 namely the dwelling with its hut and coverings, rings, boards, bars, pillars, and feet;
+35:12 the ark with its poles, the mercy seat and curtain;
+35:13 the table with its poles and all its vessels, and the show-bread;
+35:14 the lampstand for giving light, and its vessels, and its lamps, and the oil for the light;
+35:15 the incense altar with its poles; the ointment and spices for the incense; the cloth before the dwelling's door;
+35:16 the burnt-offering altar with its brass grating, poles, and all its vessels; the hand-basin with its foot;
+35:17 the hanging of the forecourt with its pillars and feet, and the cloth of the gate at the forecourt;
+35:18 the nails of the dwelling and of the forecourt with their pillars;
+35:19 the garments of the office for service in the Holy, the holy garments of Aaron the priest, with the garments of his sons for the priesthood.
+35:20 Then the whole congregation of the children of Jsrael went out from Mose.
+35:21 And all who gave it gladly and willingly came and brought the heave-offering to the LORD for the work of the hut of the foundation, and for all its service, and for the holy garments.
+35:22 But both man and woman brought, whoever did it willingly, clasps, earrings, rings, and bracelets, and all kinds of golden vessels; besides, everyone brought gold as a wave to the LORD.
+NOTE: Heave, wave. These two words, heave and wave, we must learn to use and understand. For an offering or gift for service of God is called a heave or heave-offering because one lifted it straight up to the LORD. But it is called a wave because one drew it back and forth toward four places, toward morning, evening, midday, and midnight.
+35:23 And whoever found with him yellow silk, scarlet, rose-red, white silk, goats' hair, reddish ram-skins, and badger-skins brought it.
+35:24 And whoever lifted silver and brass brought it as a heave to the LORD; and whoever found fir-wood with him brought it for all kinds of work of the service of God.
+35:25 And the women who were understanding worked with their hands and brought their work of yellow silk, scarlet, rose-red, and white silk,
+35:26 and the women who could do such labor and were willing for it worked goats' hair.
+35:27 But the princes brought onyx and set stones for the body-robe and for the little shield,
+35:28 and spices and oil for the lights and for the ointment and for good incense.
+35:29 So the children of Jsrael brought willingly, both man and woman, for all kinds of work that the LORD had commanded through Mose that one should make.
+35:30 And Mose said to the children of Jsrael, See, the LORD has called by name Bezaleel, the son of Vri, the son of Hur, of the tribe of Juda,
+35:31 and has filled him with the Spirit of God, that he be wise, understanding, skilled for every kind of work,
+35:32 to work artfully in gold, silver, and brass,
+35:33 to cut precious stones and set them, to carve wood, to make every kind of artful labor.
+35:34 And he has instructed his heart, together with Ahaliab, the son of Ahisamach, of the tribe of Dan.
+NOTE: Ahaliab.
+35:35 He has filled their heart with wisdom to make every kind of work, of cutting, working, and embroidering, with yellow silk, scarlet, rose-red, and white silk, and with weaving, that they make every kind of work and devise artful labor.
+XREF: Exo. 31.

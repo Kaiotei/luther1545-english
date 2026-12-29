@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 33
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+33:1 JAcob hub seine augen auff / vnd sahe seinen bruder Esau komen mit vierhundert Man. Vnd teilet seine Kinder zu Lea / vnd zu Rahel / vnd zu beiden Megden /
+NOTE: Esau begegnet Jacob etc.
+33:2 Vnd stellet die megde mit jren Kindern forne an / vnd Lea mit jren Kindern hernach / vnd Rahel mit Joseph zu letzt.
+33:3 Vnd er gieng fur jnen her / vnd neigete sich sieben mal auff die Erden / bis er zu seinem Bruder kam.
+33:4 ESau aber lieff jm entgegen / vnd hertzet jn / vnd fiel jm vmb den hals / vnd küsset jn / Vnd sie weineten.
+33:5 Vnd hub seine augen auff / vnd sahe die Weiber mit den Kindern / vnd sprach / Wer sind diese bey dir? Er antwortet / Es sind Kinder / die Gott deinem Knecht bescheret hat.
+33:6 Vnd die Megde traten erzu mit jren Kindern / vnd neigten sich fur jm.
+33:7 Lea trat auch erzu mit jren Kindern / vnd neigeten sich fur jm. Darnach trat Joseph vnd Rahel erzu / vnd neigeten sich auch fur jm.
+33:8 VNd er sprach / Was wiltu mit alle dem Heere / dem ich begegnet bin? Er antwortet / Das ich gnade fünde fur meinem Herrn.
+33:9 Esau sprach / Jch habe gnug / mein Bruder / behalt was du hast.
+33:10 Jacob antwortet / Ah nicht / Hab ich gnade funden fur dir / so nim mein Geschencke von meiner hand / Denn ich sahe dein angesicht / als sehe ich Gottes angesicht / vnd las dirs wolgefallen von mir /
+33:11 Nim doch den Segen von mir an / den ich dir zubracht habe / Denn Gott hat mirs bescheret / vnd ich habe alles gnug / Also nötiget er jn / das ers nam.
+33:12 VND er sprach / Las vns fort ziehen vnd reisen / ich wil mit dir ziehen.
+33:13 Er aber sprach zu jm / Mein Herr / du erkennest / das ich zarte Kinder bey mir habe / dazu vieh vnd seugende küe / Wenn sie einen tag vbertrieben würden / würde mir die gantze Herde sterben.
+33:14 Mein Herr ziehe vor seinem Knechte hin / Jch wil meilich hanach treiben / darnach das vieh vnd die Kinder gehen können / bis das ich kome zu meinem Herrn / in Seir.
+NOTE: Merck / das recht Gleubigen vnd werckheiligen nicht können mit einander wandeln. Denn die Gleubigen faren seuberlich mit stillem geist / Aber die Werckheiligen faren starck mit vermessenheit jrer werck in Gottes Gesetzen.
+33:15 ESau sprach / So wil ich doch bey dir lassen etliche vom Volck / das mit mir ist. Er antwortet / Was ists von nöten? Las mich nur gnade für meinem Herrn finden.
+33:16 Also zoch des tages Esau widerumb seines wegs gen Seir.
+33:17 Vnd Jacob zoch gen Suchoth / vnd bawet jm ein Haus / vnd machet seinem Vieh hütten / Da her heisst die stet Suchoth.
+NOTE: Suchoth.
+33:18 DArnach zoch Jacob gegen Salem / zu der stad des Sichem / die im lande Canaan ligt / nach dem er aus Mesopotamia komen war / vnd machet sein Lager fur der stad.
+NOTE: Salem Sichems stad.
+33:19 Vnd kaufft ein stück Ackers / von den kindern Hemor des vaters Sichem / vmb hundert grosschen / Daselbs richtet er seine Hütten auff.
+NOTE: Oder schafe.
+33:20 Vnd richtet daselbs einen Altar zu / vnd rieff an den Namen des starcken Gottes Jsrael.

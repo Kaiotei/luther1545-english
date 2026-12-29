@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 42
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+42:1 An instruction of the children of Korah, to sing before.
+42:2 As the hart cries for fresh water, so my soul cries, God, to you.
+42:3 My soul thirsts for God, for the living God. When shall I come there, that I behold God's face?
+NOTE: Where God dwells, as in the Temple and where his Word is.
+42:4 My tears are my food day and night, because they say to me daily: Where now is your God?
+42:5 When I then become aware of this, I pour out my heart within myself; for I would gladly go there with the crowd, and walk with them to the house of God, with shouting for joy and thanks, among the crowd that keeps the feast.
+42:6 Why are you troubled, my soul, and so restless in me? Wait for God; for I will yet thank him that he helps me with his face.
+NOTE: That is his knowledge and presence through the Word and faith.
+42:7 My God, my soul is troubled in me; therefore I remember you in the land by the Jordan and Hermonim, on the little mountain.
+NOTE: That is, in the land of the Jews, which he so names because the Jordan flows in it as the land's water. And Hermonim are the great mountains around it, against which Mount Zion is small.
+42:8 Your floods roar along, so that here one deep and there one deep roars; all your water-waves and billows go over me.
+NOTE: Just as happened to the Egyptians in the Red Sea.
+42:9 The LORD has promised his goodness by day, and by night I sing to him and pray to the God of my life.
+42:10 I say to God my rock: Why have you forgotten me? Why must I go so sad when my enemy presses me?
+42:11 It is like a murder in my bones that my enemies revile me, when they say to me daily: Where now is your God?
+42:12 Why are you troubled, my soul, and so restless in me? Wait for God; for I will yet thank him that he is the help of my face and my God.
+NOTE: That is, he will not let my face come to shame, as above, Psal. 34, but will let me be joyfully heard.

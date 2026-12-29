@@ -1,0 +1,15 @@
+# Luther 1545 (Letzte Hand) — Joel (Joel) 3
+# German short name: Joe
+# Folder: 29_Joel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 VND nach diesem / wil ich meinen Geist ausgiessen vber alles Fleisch / Vnd ewre Söne vnd Töchter sollen weissagen / Ewr Eltesten sollen Trewme haben / vnd ewre Jünglinge sollen Gesichte sehen.
+NOTE: So wird das Leuitisch Priesterthum aus sein / wenn allerley stende sollen zum Predigampt komen.
+3:2 Auch wil ich zur selbigen zeit / beide vber Knechte vnd Megde / meinen Geist ausgiessen.
+3:3 Vnd wil Wunderzeichen geben im Himel vnd auff Erden / nemlich / Blut / Fewer vnd Rauchdampff.
+3:4 Die Sonne sol in finsternis / vnd der Mond in blut verwandelt werden / ehe denn der grosse vnd schreckliche Tag des HERRN kompt.
+3:5 Vnd sol geschehen / Wer des HERRN Namen anruffen wird / Der sol errettet werden. Denn auff dem berge Zion vnd zu Jerusalem / wird eine Errettung sein / wie der HERR verheissen hat / Auch bey den andern Vbrigen / die der HERR beruffen wird.
+XREF: Act. 2.

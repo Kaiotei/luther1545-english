@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — 2 Timothy (2 Timotheus) 4
+# German short name: 2Tim
+# Folder: 55_2_Timothy
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 So I now testify before God and the Lord Jhesu Christo, who is to come to judge the living and the dead, with his appearing and with his kingdom:
+4:2 Preach the word, hold on, whether it be in right time or out of time; punish, threaten, admonish, with all patience and teaching.
+4:3 For there will be a time when they will not bear the wholesome teaching, but according to their own lusts they will load teachers upon themselves, as their ears itch,
+4:4 And will turn the ears from the truth, and turn themselves to the fables.
+XREF: Act. 10; 2. Thes. 2.
+4:5 But you, be sober everywhere; suffer; do the work of an evangelical preacher; carry out your office honestly.
+4:6 For I am already being offered, and the time of my departing is at hand.
+4:7 I have fought a good fight, I have finished the course, I have kept faith.
+4:8 From now on there is laid up for me the crown of righteousness, which the Lord, the righteous judge, will give me on that day; but not to me alone, but also to all who hold his appearing dear.
+4:9 Be diligent to come to me soon.
+4:10 For Demas has forsaken me, and come to love this world, and has gone to Thessalonica; Crescens into Galatia, Titus into Dalmatia.
+NOTE: Demas. Crescens. Titus. Lucas. Marcus. Tychicus.
+4:11 Lucas alone is with me. Take Marcum to you, and bring him with you, for he is useful to me for the service.
+4:12 Tychicum I have sent to Ephesus.
+4:13 The cloak that I left at Troas with Carpo, bring with you when you come, and the books, but especially the parchment.
+4:14 Alexander the smith has shown me much evil. The Lord repay him according to his works.
+4:15 Guard yourself against him also, for he has greatly withstood our words.
+4:16 In my first answering no one stood by me, but they all forsook me. May it not be reckoned to them.
+4:17 But the Lord stood by me and strengthened me, so that through me the preaching might be confirmed and all Gentiles might hear; and I am redeemed from the lion's jaws.
+4:18 But the Lord will redeem me from every evil, and help me out into his heavenly kingdom. To him be honor from eternity to eternity, Amen.
+4:19 Greet Priscan and Aquilan, and the house of Onesiphori.
+NOTE: Prisca. Aquila. Onesiphorus.
+4:20 Erastus remained at Corinth. But Trophimum I left sick at Miletus.
+NOTE: Erastus. Trophimus.
+4:21 Be diligent to come before the winter. Eubulus greets you, and Pudens, and Linus, and Claudia, and all the brothers.
+NOTE: Eubulus. Pudens. Linus. Claudia.
+4:22 The Lord Jhesus Christus be with your spirit. Grace be with you, Amen. - Written from Rome, the second epistle to Timotheum, when Paulus was presented the second time before the emperor Nero.

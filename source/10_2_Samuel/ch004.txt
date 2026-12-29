@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 4
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 DA aber der son Saul höret / das Abner zu Hebron tod were / wurden seine hende lass / vnd gantz Jsrael erschrack.
+4:2 ES waren aber zween Menner / Heubtleute vber die Krieger vnter dem son Saul / einer hies Baena / der ander Rechob / söne Rimon des Berothiters / aus den kindern BenJamin / Denn Beroth ward auch vnter BenJamin gerechnet /
+NOTE: Baena. Rechob.
+4:3 Vnd die Berothiter waren geflohen gen Gethaim vnd woneten daselbs gast weise / bis auff den heutigen tag.
+4:4 AVch hatte Jonathan der son Saul einen Son der war lahm an füssen vnd war fünff jar alt / da das geschrey von Saul vnd Jonathan aus Jesreel kam / vnd seine Amme jn auffhub vnd flohe / vnd in dem sie eilete vnd floh / fiel er vnd ward hinckend / Vnd er hies MephiBoseth.
+NOTE: MephiBoset Jonathan Son.
+4:5 SO giengen nu hin die söne Rimon des Berothiters / Rechob vnd Baena vnd kamen zum hause Jsboseth / da der tag am heisten war / vnd er lag auff seinem Lager im mittage.
+4:6 Vnd sie kamen ins haus Weitzen zu holen / vnd stachen jn in den wanst / vnd entrunnen.
+4:7 Denn da sie ins haus kamen / lag er auff seinem Bette in seiner Schlaffkamer / vnd stachen jn tod / vnd hieben jm den Kopff abe. Vnd namen seinen Kopff vnd giengen hin des wegs auff dem blachfelde die gantze nacht /
+NOTE: Jsboseth erwürget von Baena etc.
+4:8 vnd brachten das heubt Jsboseth zu Dauid gen Hebron / Vnd sprachen zum Könige / Sihe / da ist das heubt Jsboseth Sauls son / deines Feindes / der nach deiner seelen stund / Der HERR hat heute meinen Herrn den König gerochen an Saul vnd an seinem Samen.
+4:9 DA antwortet jnen Dauid / So war der HERR lebt / der meine Seele aus allem trübsal erlöset hat /
+4:10 Jch greiff den der mich verkündigt / vnd sprach / Saul ist tod / vnd meinet / er were ein guter Bote / vnd erwürget jn zu Ziklag / dem ich solt Botenlohn geben /
+4:11 Vnd diese gottlose Leute haben einen gerechten Man jn seinem hause auff seinem Lager erwürget / Ja / solt ich das blut nicht foddern von ewren henden / vnd euch von der erden thun?
+4:12 Vnd Dauid gebot seinen Jünglingen / Die erwürgeten sie / vnd hieben jnen hende vnd füsse abe / vnd hiengen sie auff am teich zu Hebron / Aber das heubt Jsboseth namen sie / vnd begrubens in Abners grab zu Hebron.
+XREF: Sup. 1.

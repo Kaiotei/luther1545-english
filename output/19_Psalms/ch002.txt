@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 2
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 Why do the heathen rage, and the people speak so in vain?
+XREF: Act. 4.
+2:2 The kings in the land rise up, and the lords take counsel together against the LORD and his Anointed:
+2:3 Let us tear apart their bonds, and throw their cords from us.
+2:4 But he who dwells in heaven laughs at them, and the LORD mocks them.
+2:5 He will once speak with them in his wrath, and with his fury he will terrify them.
+2:6 But I have installed my King on my holy mountain Zion.
+2:7 I will preach of such a manner, that the LORD has said to me: You are my Son; today I have begotten you.
+NOTE: Of a new manner: that is the new teaching of the Gospel of Christ, God's Son.
+XREF: Act. 13.; Ebre. 1.; Ebre. 5.
+2:8 Ask of me, and I will give you the heathen as an inheritance, and the end of the world as a possession.
+2:9 You shall strike them with an iron scepter; like pots you shall dash them to pieces.
+2:10 So now let yourselves be instructed, you kings, and let yourselves be disciplined, you judges on earth.
+2:11 Serve the LORD with fear, and rejoice with trembling.
+NOTE: Be obedient, subject.
+2:12 Kiss the Son, that he not be angry and you perish on the way; for his wrath will soon kindle. But well for all who trust in him.
+NOTE: Or thus: Pay homage to the Son.
+NOTE: That is, in your manner and being.

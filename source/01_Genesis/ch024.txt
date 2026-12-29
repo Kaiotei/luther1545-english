@@ -1,0 +1,88 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 24
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 ABraham war alt vnd wol betaget / vnd der HERR hatte jn gesegnet allenthalben.
+24:2 Vnd sprach zu seinem eltesten Knecht seines Hauses / der allen seinen gütern furstund / Lege deine Hand vnter meine Hüffte /
+NOTE: Abraham schickt sein eltesten Knecht aus seinem son zu freien.
+24:3 vnd schwere mir bey dem HERRN dem Gott des Himels vnd der Erden / Das du meinem son kein Weib nemest von den Töchtern der Cananiter / vnter welchen ich wone /
+24:4 Sondern das du ziehest in mein Vaterland / vnd zu meiner Freundschafft / vnd nemest meinem son Jsaac ein Weib.
+24:5 DEr Knecht sprach / Wie / wenn das Weib mir nicht wolt folgen in dis Land / Sol ich denn deinen Son widerbringen in jenes Land / daraus du gezogen bist?
+24:6 Abraham sprach zu jm / Da hüt dich fur / das du meinen son nicht wider dahin bringest.
+XREF: Gen. 12.; Gen. 15.
+24:7 Der HERR der Gott des Himels / der mich von meines Vaters hause genomen hat / vnd von meiner heimat / Der mir geredt hat vnd mir auch geschworen hat / vnd gesagt / Dis Land wil ich deinem Samen geben / Der wird seinen Engel fur dir her senden / das du meinem son daselbst ein Weib nemest.
+NOTE: Engel helffen auch Ehestifften.
+24:8 So aber das Weib dir nicht folgen wil / so bistu dieses Eides quit / Alleine bringe meinen Son nicht wider dorthin.
+24:9 Da legt der Knecht seine hand vnter die hüffte Abraham seines Herrn / vnd schwur jm solchs.
+24:10 ALso nam der Knecht zehen Kamel / von den kamelen seines Herrn / vnd zoch hin / vnd hatte mit sich allerley Güter / seines Herrn / vnd macht sich auff vnd zoch gen Mesopotamian zu der stad Nahor.
+24:11 Da lies er die Kamel sich lagern / aussen fur der Stad / bey einem Wasserbrun / des abends vmb die zeit / wenn die Weiber pflegten eraus zu gehen / vnd wasser zuschepffen /
+24:12 vnd sprach. HERR du Gott meines herrn Abrahams / begegen mir heute / vnd thu Barmhertzigkeit an meinem herrn Abraham.
+NOTE: Gebet des Knechts Abrahe.
+24:13 Sihe / Jch stehe hie bey dem Wasserbrun / vnd der Leute töchter in dieser Stad werden er aus komen wasser zu schepffen.
+24:14 Wenn nu eine Dirne kompt / zu der ich spreche / Neige deinen Krug / vnd las mich trincken / Vnd sie sprechen wird / Trincke / Jch wil deine Kamel auch trencken / Das sie die sey / die du deinem diener Jsaac bescheret habst / Vnd ich daran erkenne / das du Barmhertzigkeit an meinem Herrn gethan hast.
+24:15 VND ehe er aus geredt hatte / Sihe / da kam eraus Rebeca Bethuels tochter / der ein Son der Milka war / welche Nahors Abrahams bruder Weib war / vnd trug einen Krug auff jrer achseln /
+NOTE: Rebeca Bethuels Tochter.
+24:16 Vnd sie war ein seer schöne Dirne von angesicht / noch eine Jungfraw / vnd kein Man hatte sie erkand / Die steig hin ab zum Brunnen vnd füllet den Krug / vnd steig er auff.
+24:17 Da lieff jr der Knecht entgegen / vnd sprach / Las mich ein wenig wassers aus deinem Kruge trincken.
+24:18 Vnd sie sprach / Trinck mein Herr / Vnd eilend lies sie den Krug ernider auff jre hand / vnd gab jm zu trincken /
+24:19 Vnd da sie jm zu trincken gegeben hatte / sprach sie / Jch wil deinen Kamelen auch schepffen / bis sie alle getrincken /
+24:20 Vnd eilet vnd goss den Krug aus in die trencke / vnd lieff aber zum Brun zu schepffen / vnd schepffete allen seinen Kamelen.
+XREF: Gen. 22.
+24:21 DEr Man aber wundert sich jr / vnd schweig stille / bis er erkennete / Ob der HERR zu seiner reise gnad gegeben hette / oder nicht.
+24:22 Da nu die Kamel alle getruncken hatten / nam er eine gülden Spangen eins halben sekels schweer / vnd zween Armringe an jre Hende / zehen sekel golds schweer /
+24:23 vnd sprach / Meine tochter / Wem gehörestu an? das sage mir doch / Haben wir auch raum in deines Vaters hause zu herbergen?
+24:24 Sie sprach zu jm / Jch bin Bethuels tochter / des sons Milca / den sie dem Nahor geborn hat /
+24:25 Vnd sagt weiter zu jm / Es ist auch viel stro vnd futter bey vns / vnd raums gnug zu herbergen.
+24:26 DA neiget sich der Man vnd betet den HERRN an /
+NOTE: Abrahams Knecht dancket Gott etc.
+24:27 vnd sprach / Gelobet sey der HERR der Gott meines herrn Abraham / der seine Barmhertzigkeit vnd seine Warheit nicht verlassen hat an meinem Herrn / Denn der HERR hat mich den weg gefüret zu meines Herrn Bruders haus.
+24:28 Vnd die Dirne lieff vnd saget solchs alles an in jrer Mutter hause.
+24:29 VND Rebeca hatte einen Bruder der hies Laban / vnd Laban lieff zu dem Man draussen bey dem Brun.
+NOTE: Laban Rebeca Bruder.
+24:30 Vnd als er sahe die spangen und armringe an seiner schwester hende / vnd höret die wort Rebeca seiner Schwester / das sie sprach / Also hat mir der Man gesagt / kam er zu dem Man / vnd sihe / Er stund bey den Kamelen am Brun.
+24:31 Vnd sprach / Kom er ein du gesegneter des HERRN / Warumb stehestu draussen? Jch habe das haus gereumet / vnd für die Kamel auch raum gemacht.
+24:32 Also füret er den Man ins haus vnd zeumet die Kamel ab / vnd gab jnen stro vnd futter / Vnd wasser zu wasschen seine füsse vnd der Menner die mit jm waren /
+24:33 vnd satzte jm essen fur. ER sprach aber / Jch wil nicht essen / bis das ich zuuor meine Sache geworben habe. Sie antworten / sage her.
+24:34 Er sprach / Jch bin Abrahams knecht /
+24:35 vnd der HERR hat meinen herrn reichlich gesegnet / vnd ist gros worden / vnd hat jm schaf vnd ochsen / silber vnd gold / Knecht vnd Megde / kamel vnd esel gegeben /
+24:36 Dazu hat Sara meines Herrn weib einen Son geborn meinem Herrn in seinem alter / dem hat er alles gegeben was er hat.
+XREF: Gen. 21.
+24:37 VND mein Herr hat einen Eid von mir genomen / vnd gesagt / Du solt meinem Son kein Weib nemen von den töchtern der Cananiter / in der Land ich wone.
+24:38 Sondern zeuch hin zu meines Vaters hause vnd zu meinem Geschlecht / daselbs nim meinem son ein Weib.
+24:39 Jch sprach aber zu meinem herrn / Wie / Wenn mir das weib nicht folgen wil?
+24:40 Da sprach er zu mir / Der HERR fur dem ich wandele / wird seinen Engel mit dir senden / vnd gnad zu deiner reise geben / das du meinem Son ein Weib nemest / von meiner Freundschafft vnd meines Vaters hause.
+24:41 Als denn soltu meines Eides quit sein / wenn du zu meiner Freundschafft komst / Geben sie dir nicht / so bistu meines Eides quit.
+24:42 ALso kam ich heute zum Brun / vnd sprach / HERR Gott meines herrn Abraham / Hastu gnad zu meiner Reise gegeben / daher ich gereiset bin /
+24:43 Sihe / so stehe ich hie bey dem wasserbrun / Wenn nu ein Jungfraw eraus kompt zu schepffen / vnd ich zu jr spreche / Gib mir ein wenig wasser zu trincken aus deinem Krug /
+24:44 vnd sie wird sagen / Trincke du / Jch wil deinen Kamelen auch schepffen / Das die sey das Weib / das der HERR meines Herrn Son bescheret hat.
+24:45 EHe ich nu solche wort ausgeredt hatte in meinem hertzen / Sihe / da kompt Rebeca eraus mit einem Krug auff jrer achseln / vnd gehet hinab zum Brun vnd schepffet. Da sprach ich zu jr / Gib mir zu trincken.
+24:46 Vnd sie nam eilend den Krug von jrer achseln / vnd sprach / Trincke / vnd deine Kamel wil ich auch trencken / Also tranck ich / vnd sie trencket die Kamel auch.
+24:47 VND ich fraget sie / vnd sprach / Wes tochter bistu? Sie antwortet / Jch bin Bethuels tochter des sons Nahor / den jm Milca geborn hat. Da henget ich ein Spangen an jre stirn / vnd Armringe an jre hende.
+NOTE: Diese gülden Spange ist gewest ein halber Cirkel auff der Stirn / bis zu beiden Ohren / darumb heisst ers jtzt Ohrenring / jtzt Stirnspangen. Vnd sihet / als habens beide Man vnd Weibsbilde getragen zum schmuckt. vt Jnfra cap. 35. Prouer 11. Circulus aureus in naribus suis. Das sagen wir Deudschen / Die Saw gekrönet. Jnde diadema Regum et lamina summi Sacerdotis in fronte etc.
+24:48 Vnd neiget mich vnd betet den HERRN an / vnd lobet den HERRN den Gott meines herrn Abraham / der mich den rechten weg gefüret hat / das ich seinem Son / meines Herrn bruder tochter neme.
+24:49 SEid jr nu die / so an meinem Herrn freundschafft vnd trewe beweisen wolt / So sage mirs. Wo nicht / so sagt mirs aber / Das ich mich wende zur rechten oder zur lincken.
+NOTE: Er handelt zuuor mit Mutter vnd Brüdern vmb die Braut. Darans man sihet / das heimliche verlöbnis on vorwissen der Eltern nicht recht ist.
+24:50 DA antwortet Laban vnd Bethuel / vnd sprachen / Das kompt vom HERRN / darumb können wir nichts wider dich reden / weder böses noch guts.
+24:51 Da ist Rebeca fur dir / nim sie vnd zeuch hin / das sie deines Herrn Son weib sey / wie der HERR geredt hat.
+24:52 DA diese wort höret Abrahams knecht / bücket er sich dem HERRN zu der erden /
+24:53 Vnd zoch erfur silber vnd gülden Kleinod vnd Kleider / vnd gab sie Rebeca / Aber jrem Bruder vnd der Mutter gab er Würtze.
+NOTE: Köstliche früchte.
+24:54 Da ass vnd tranck er / sampt den Mennern die mit jm waren / vnd bleib vber nacht alda. DEs morgens aber stund er auff / vnd sprach / Lasst mich ziehen zu meinem Herrn.
+24:55 Aber jr Bruder vnd Mutter sprachen / Las doch die Dirne einen tag oder zehen bey vns bleiben / darnach soltu ziehen.
+24:56 Da sprach er zu jnen / Haltet mich nicht auff / Denn der HERR hat gnade zu meiner reise gegeben / Lasst mich / das ich zu meinem Herrn ziehe.
+24:57 DA sprachen sie / Lasst vns die Dirne ruffen / vnd fragen / Was sie da zu sagt.
+NOTE: Die Braut sol vngezwungen zur Ehe gegeben sein von den Eltern / da zu auch gefragt werden vmb jren willen.
+24:58 Vnd rieffen der Rebeca / vnd sprachen zu jr / Wiltu mit diesem Man ziehen? Sie antwortet / Ja / ich wil mit jm.
+24:59 Also liessen sie Rebeca jre Schwester ziehen mit jrer Ammen sampt Abrahams knecht / vnd seinen Leuten.
+24:60 Vnd sie segneten Rebeca / vnd sprachen zu jr / Du bis vnser Schwester / Wachse in viel tausent mal tausent / vnd dein Same besitze die Thor seiner Feinde.
+24:61 Also macht sich Rebeca auff mit jren Dirnen / vnd setzt sich auff die Kamel / vnd zogen dem Manne nach. Vnd der Knecht nam Rebeca an vnd zoch hin.
+24:62 JSaac aber kam vom brunnen des Lebendigen vnd Sehenden / Denn er wonete im Lande / gegen mittag /
+24:63 vnd war ausgegangen zu beten auff dem Felde vmb den abend. Vnd hub seine augen auff / vnd sahe das Kamel daher kamen.
+24:64 Vnd Rebeca hub jre augen auff / vnd sahe Jsaac / da fiel sie vom Kamel.
+24:65 Vnd sprach zu dem Knecht / Wer ist der Man / der vns entgegen kompt auff dem felde? Der Knecht sprach / Das ist mein Herr / Da nam sie den Mantel vnd verhüllet sich.
+24:66 Vnd der Knecht erzelet Jsaac alle sache die er ausgerichtet hatte.
+24:67 Da füret sie Jsaac in die hütten seiner mutter Sara / Vnd nam die Rebeca / vnd sie ward sein weib / vnd gewan sie lieb / Also ward Jsaac getröstet vber seiner Mutter.

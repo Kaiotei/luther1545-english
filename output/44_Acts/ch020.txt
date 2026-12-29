@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 20
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 When the uprising had now ceased, Paulus called the disciples to himself, and blessed them, and went out to travel into Macedonia.
+20:2 And when he had gone through those same lands, and urged them with many words, he came into Greece, and stayed there three months.
+20:3 But when the Jews lay in wait for him, as he wanted to sail into Syria, he took counsel to turn back again through Macedonia.
+20:4 But there went with him as far as Asia, Sopater of Berea, but of Thessalonica Aristarchus and Secundus, and Gaius of Derbe, and Timotheus, but out of Asia Tychicus and Trophimus.
+NOTE: Sopater. Aristarchus. Secundus. Gaius. Timotheus. Tychicus. Trophimus.
+20:5 These went on ahead, and waited for us at Troas.
+20:6 But we sailed after the Passover days from Philippi, until the fifth day, and came to them at Troas, and had our being there seven days.
+20:7 But on a Sabbath, when the disciples came together to break the bread, Paulus preached to them, and wanted to travel out the next day, and drew the word out until midnight.
+20:8 And there were many torches on the upper room where they were gathered.
+20:9 But a young man named Eutychus sat in a window, and sank into a deep sleep while Paulus spoke, and was taken up dead.
+NOTE: Eutichus raised from death, etc.
+20:10 But Paulus went down, and fell on him, embraced him, and said, Make no tumult, for his soul is in him.
+20:11 Then he went up, and broke the bread, and bit into it, and spoke much with them until the day broke, and so he went out.
+20:12 But they brought the boy living, and were not a little comforted.
+20:13 But we went on ahead on the ship, and sailed to Assos, and wanted to take Paulus to us there. For he had commanded it thus, and he wanted to go on foot.
+20:14 When he now met us at Assos, we took him to us, and came to Mitylene.
+20:15 And from there we sailed, and came the next day over against Chios. And the following day we touched at Samos, and stayed at Trogyllium. And the next day we came to Miletus.
+20:16 For Paulus had decided to sail past Ephesus, that he not have to spend time in Asia. For he hurried to be at Jerusalem on the Pentecost day, if it were possible for him.
+20:17 But from Miletus he sent to Ephesus, and had the elders of the congregation fetched.
+20:18 But when they came to him, he said to them, You know, from the first day when I came into Asia, how I have been with you at all times,
+NOTE: Paulus' exhortation to the elders, etc.
+20:19 and served the Lord with all humility, and with many tears and spiritual trials that have befallen me from the Jews who lay in wait for me,
+20:20 how I have withheld nothing that is useful, that I would not have announced to you, and taught you publicly and apart,
+20:21 and have witnessed, both to the Jews and Greeks, the repentance to God, and the faith in our Lord Jhesu.
+20:22 And now see, I, bound in the Spirit, go on to Jerusalem, and do not know what will meet me there,
+20:23 except that the Holy Spirit in all the cities witnesses and says, Bonds and trouble wait for me there.
+20:24 But I regard none of that. I also do not hold my life itself dear, so that I complete my course with joy, and the office that I have received from the Lord Jhesu, to witness the Gospel of the grace of God.
+20:25 And now see, I know that you will see my face no more, all you through whom I have gone, and have preached the kingdom of God.
+20:26 Therefore I witness to you on this day, that I am clean of all blood.
+20:27 For I have withheld nothing from you, that I would not have announced all the counsel of God.
+20:28 So now take heed to yourselves, and to the whole herd, among which the Holy Spirit has set you as bishops, to pasture the congregation of God, which he has acquired through his own blood.
+20:29 For I know this, that after my departure dreadful wolves will come among you, who will not spare the herd.
+20:30 Also out of yourselves men will stand up who speak turned teaching, to draw the disciples to themselves.
+20:31 Therefore be awake, and think of it, that I have not left off, three years, day and night, to admonish each one with tears.
+20:32 And now, dear brothers, I commend you to God, and to the Word of his grace, who is mighty to build you up, and to give the inheritance among all who are sanctified.
+20:33 I have desired no one's silver, nor gold, nor coat of yours.
+20:34 For you yourselves know that these hands have served for my need, and for those who have been with me.
+20:35 I have shown you everything, that one must work thus, and take up the weak, and think of the word of the Lord Jhesu, that he has said, Giving is more blessed than taking.
+20:36 And when he had said such, he knelt down, and prayed with them all.
+20:37 But there was much weeping among them all, and they fell about Paulus's neck, and kissed him,
+20:38 most of all troubled over the word that he said, they would see his face no more. And they escorted him to the ship.

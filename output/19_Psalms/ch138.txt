@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 138
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+138:1 Of Dauid. I thank you with my whole heart; before the gods I will sing praise to you.
+NOTE: Before the angels and the children of God.
+138:2 I will worship toward your holy Temple, and thank your name for your goodness and faithfulness; for you have made your name glorious above all through your Word.
+138:3 When I call on you, then hear me, and give my soul great strength.
+138:4 All kings on earth thank you, LORD, that they hear the Word of your mouth,
+138:5 and sing in the ways of the LORD, that the honor of the LORD is great.
+138:6 For the LORD is high and looks on the lowly, and knows the proud from afar.
+138:7 When I walk in the midst of anguish, you refresh me, and stretch out your hand over the wrath of my enemies, and help me with your right hand.
+138:8 The LORD will make an end of it for my sake. LORD, your goodness is eternal; would you not forsake the work of your hands.

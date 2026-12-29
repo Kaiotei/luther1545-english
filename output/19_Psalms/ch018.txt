@@ -1,0 +1,63 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 18
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 A Psalm to sing before, of Dauid, the LORD's servant, who spoke to the LORD the words of this song at the time when the LORD had rescued him from the hand of his enemies and from the hand of Saul,
+18:2 and said: Heartily I love you, LORD, my strength.
+XREF: 2. Samu. 22.
+18:3 LORD, my rock, my fortress, my rescuer, my God, my refuge, in whom I trust; my shield and horn of my salvation, and my protection.
+18:4 I will praise and call on the LORD; then I will be redeemed from my enemies.
+18:5 For the bands of death surrounded me, and the brooks of Belial terrified me.
+18:6 The bands of hell surrounded me, and the snares of death overpowered me.
+18:7 When I am in anguish, I call on the LORD and cry to my God; then he hears my voice from his temple, and my crying comes before him into his ears.
+18:8 The earth quaked and was moved, and the foundations of the mountains stirred and quaked, when he was angry.
+18:9 Smoke went up from his nose, and consuming fire from his mouth, so that it flashed from it.
+18:10 He bowed the heavens and came down, and gloom was under his feet.
+18:11 And he rode on the Cherub and flew along; he soared on the wings of the wind.
+18:12 His tent around him was dark, and black thick clouds, in which he was hidden.
+18:13 From the brightness before him the clouds parted, with hail and lightnings.
+18:14 And the LORD thundered in heaven, and the Highest let out his thunder, with hail and lightnings.
+18:15 He shot his arrows and scattered them; he let it lighten greatly and terrified them.
+18:16 Then one saw water-floods, and the ground of the earth was uncovered, LORD, at your rebuke, at the breath and snorting of your nose.
+18:17 He sent from on high and fetched me, and drew me out of great waters.
+18:18 He rescued me from my strong enemies, from my haters who were too mighty for me,
+18:19 who overpowered me at the time of my calamity; and the LORD became my confidence.
+18:20 And he led me out into the open room; he tore me out, for he had delight in me.
+18:21 The LORD does well by me according to my righteousness; he repays me according to the cleanness of my hands.
+NOTE: Not personal but real; that is, I have begun nothing out of outrage, but have remained with God's word and have suffered over it what I was to suffer.
+18:22 For I keep the ways of the LORD, and am not godless against my God.
+NOTE: This is that righteousness of which he speaks here.
+18:23 For I have all his rights before my eyes, and do not throw his commandments from me,
+18:24 but I am blameless before him, and guard myself from sins.
+18:25 Therefore the LORD repays me according to my righteousness, according to the cleanness of my hands before his eyes.
+18:26 With the holy you are holy, and with the pious you are pious,
+18:27 and with the clean you are clean, and with the perverse you are perverse.
+18:28 For you help the miserable people, and the high eyes you bring low.
+18:29 For you light my lamp; the LORD my God makes my darkness light.
+18:30 For with you I can smash troops of war, and with my God leap over the walls.
+18:31 God's ways are blameless; the speeches of the LORD are refined; he is a shield to all who trust in him.
+18:32 For where is a God except the LORD? Or a refuge except our God?
+18:33 God arms me with strength, and makes my ways blameless.
+18:34 He makes my feet like the hinds, and sets me on my heights.
+18:35 He teaches my hand to fight, and teaches my arm to bend a bow of brass.
+18:36 And you give me the shield of your salvation, and your right hand strengthens me; and when you humble me, you make me great.
+18:37 You make room under me to go, so that my ankles do not slip.
+18:38 I will chase after my enemies and seize them, and not turn back until I have put them to death.
+18:39 I will smash them, and they shall not withstand me; they must fall under my feet.
+18:40 You can arm me with strength for battle; you can throw under me those who set themselves against me.
+18:41 You put my enemies to flight for me, so that I destroy my haters.
+18:42 They call, but there is no helper; to the LORD, but he does not answer them.
+18:43 I will crush them like dust before the wind; I will sweep them away like the mire in the street.
+18:44 You help me from the quarrelsome people, and make me a head among the heathen; a people that I did not know serves me.
+18:45 It obeys me with obedient ears; yes, the foreign children have failed against me.
+18:46 The foreign children languish, and writhe in their bonds.
+18:47 The LORD lives, and praised be my refuge; and may the God of my salvation be exalted,
+18:48 the God who gives me vengeance and forces the peoples under me,
+18:49 who rescues me from my enemies and lifts me up out of those who set themselves against me; you help me from the outrageous.
+18:50 Therefore I will thank you, LORD, among the heathen, and sing praise to your name.
+XREF: Rom. 15.
+18:51 He shows great salvation to his king, and does good to his Anointed, Dauid and his seed forever.

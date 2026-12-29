@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 61
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+61:1 Ein Psalm Dauids / vor zu singen / auff eim Seitenspiel.
+61:2 HOre Gott mein geschrey / Vnd merck auff mein Gebet.
+61:3 Hie nidden auff Erden ruffe ich zu dir / Wenn mein Hertz in angst ist / Du woltest mich füren auffm hohen Felsen.
+61:4 DEnn du bist meine Zuuersicht / Ein starcker Thurn fur meinen Feinden.
+61:5 JCh wil wonen in deiner Hütten ewiglich / Vnd trawen vnter deinen Fittichen / Sela.
+61:6 Denn du Gott hörest meine Gelübde / Du belohnest die wol / die deinen Namen fürchten.
+NOTE: Das ich dich lobe vnd anruffe / als einen Gott. Welchs wir im ersten Gebot Gott geloben.
+61:7 DV gibst einem Könige langes leben / Das seine jare wehren jmer fur vnd fur.
+61:8 Das er jmer sitzen bleibet fur Gott / Erzeige jm Güte vnd Trewe / die jn behüten.
+61:9 SO wil ich deinem Namen lobsingen ewiglich / Das ich meine Gelübde bezale teglich.

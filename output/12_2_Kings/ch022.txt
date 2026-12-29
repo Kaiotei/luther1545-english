@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 22
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 Josia was eight years old when he became king, and reigned thirty-one years at Jerusalem. His mother was called Jedida, a daughter of Adaia of Bazkath.
+22:2 And he did what pleased the LORD, and walked in all the way of his father Dauid, and turned aside neither to the right nor to the left.
+22:3 And in the eighteenth year of King Josia the king sent Saphan the son of Azalja, the son of Mesulam, the scribe, into the house of the LORD, and said:
+22:4 Go up to the high priest Hilkia, that one give them the money that has been brought to the house of the LORD, which the keepers at the threshold have gathered from the people,
+22:5 that they give it to the workers who are appointed in the house of the LORD, and they give it to the workers on the house of the LORD, that they repair what is dilapidated on the house,
+22:6 namely to the carpenters and builders and masons, and those who are to buy wood and hewn stone to repair the house.
+22:7 Yet let no reckoning be taken from them for the money that is put under their hand, but let them deal with it on faith.
+XREF: Sup. 12.
+22:8 And the high priest Hilkia said to the scribe Saphan: I have found the law-book in the house of the LORD. And Hilkia gave the book to Saphan, that he might read it.
+NOTE: Book of the law found.
+22:9 And Saphan the scribe brought it to the king and reported back to him and said: Your servants have gleaned together the money that was found in the house, and have given it to the workers who are appointed at the house of the LORD.
+22:10 Saphan the scribe also told the king and said: Hilkia the priest gave me a book. And Saphan read it before the king.
+22:11 But when the king heard the words in the law-book, he tore his clothes.
+22:12 And the king commanded Hilkia the priest, and Ahikam the son of Saphan, and Achbor the son of Michaja, and Saphan the scribe, and Asaja the servant of the king, and said:
+22:13 Go and ask the LORD for me, for the people, and for all Juda, about the words of this book that has been found. For great is the fury of the LORD that is kindled over us, because our fathers have not obeyed the words of this book, that they did all that is written in it.
+22:14 Then Hilkia the priest, Ahikam, Achbor, Saphan, and Asaja went to the prophetess Hulda, the wife of Sallum the son of Thikwa, the son of Harham, the keeper of the clothes; and she dwelt at Jerusalem in the second part; and they spoke with her.
+22:15 But she said to them: Thus says the LORD the God of Jsrael: Say to the man who has sent you to me:
+22:16 Thus says the LORD: See, I will bring misfortune over this place and its inhabitants, all the words of the Law that the king of Juda has had read,
+22:17 because they have forsaken me and burned incense to other gods, so that they angered me with all the works of their hands. Therefore my fury will kindle against this place and not be quenched.
+22:18 But to the king of Juda, who has sent you to ask the LORD, you shall say thus: Thus says the LORD the God of Jsrael:
+22:19 Because your heart has softened over the words that you have heard, and you have humbled yourself before the LORD when you heard what I have spoken against this place and its inhabitants, that they shall be a desolation and a curse, and have torn your clothes and wept before me, so I have also heard it, says the LORD.
+22:20 Therefore I will gather you to your fathers, that you may be gathered into your grave in peace, and your eyes may not see all the misfortune that I will bring over this place. And they reported it back to the king.

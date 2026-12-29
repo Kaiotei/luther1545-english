@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 10
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 This is the lineage of the children of Noah, Sem, Ham, Japheth. And they begot children after the sin-flood.
+NOTE: Japheth's lineage.
+10:2 The children of Japheth are these: Gomer, Magog, Madai, Jauan, Thubal, Mesech, and Thiras.
+10:3 But the children of Gomer are these: Ascenas, Riphath, and Thogarma.
+10:4 The children of Jauan are these: Elisa, Tharsis, Kithim, and Dodanim.
+10:5 From these the islands of the heathen are spread out in their lands, each according to their language, lineage, and peoples.
+10:6 The children of Ham are these: Chus, Mizraim, Put, and Canaan.
+NOTE: Ham's lineage.
+10:7 But the children of Chus are these: Seba, Heuila, Sabtha, Raema, and Sabtecha. But the children of Raema are these: Scheba and Dedan.
+10:8 But Chus begot Nimrod. He began to be a mighty lord upon the earth.
+NOTE: Nimrod.
+10:9 And he was a mighty hunter before the LORD. From that one says, That is a mighty hunter before the LORD, like Nimrod.
+10:10 And the beginning of his kingdom was Babel, Erech, Acad, and Chalne, in the land Sinear.
+NOTE: Babel. Assur. Niniue.
+10:11 From that land Assur afterward came, and built Niniue, and RehobothJr, and Calah,
+10:12 and Ressen besides, between Niniue and Calah. This is a great city.
+10:13 Mizraim begot Ludim, Anamim, Leabim, Naphtuhim,
+10:14 Pathrusim, and Casluhim. From there the Philistim and Caphthorim have come.
+10:15 But Canaan begot Zidon his first son, and Heth,
+10:16 Jebusi, Emori, Girgosi,
+10:17 Hiui, Arki, Sini,
+10:18 Aruadi, Zemari, and Hamathi. From these the lineages of the Canaanites are spread out.
+NOTE: Canaanites.
+10:19 And their borders were from Zidon on, through Gerar, as far as Gasa, until one comes to Sodoma, Gomorra, Adama, Zeboim, and as far as Lasa.
+10:20 Those are the children of Ham in their lineages, languages, lands, and peoples.
+10:21 But Sem, the greater brother of Japheth, also begot children, he who is a father of all the children of Eber.
+NOTE: Sem's lineage.
+10:22 And these are his children: Elam, Assur, Arphachsad, Lud, and Aram.
+10:23 But the children of Aram are these: Vz, Hul, Gether, and Mas.
+10:24 But Arphachsad begot Salah. Salah begot Eber.
+10:25 Eber begot two sons. One was called Peleg, because in his time the world was divided. His brother was called Jaketan.
+NOTE: In German, a division.
+10:26 And Jaketan begot Almodad, Saleph, Hazarmaueth, Jarah,
+10:27 Hadoram, Vsal, Dikela,
+10:28 Obal, Abimael, Seba,
+10:29 Ophir, Heuila, and Jobab. Those are all the children of Jaketan.
+10:30 And their dwelling was from Mesa on, until one comes to Sephar, at the mountain toward the morning.
+10:31 Those are the children of Sem, in their lineages, languages, lands, and peoples.
+10:32 Those now are the descendants of the children of Noah, in their lineages and peoples. From them the peoples are spread out upon the earth after the sin-flood.

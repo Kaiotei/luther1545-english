@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 13
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 A Psalm of Dauid, to sing before.
+13:2 LORD, how long will you so entirely forget me? How long do you hide your face from me?
+13:3 How long shall I worry in my soul, and be distressed in my heart daily? How long shall my enemy exalt himself over me?
+13:4 Look, and hear me, LORD my God; enlighten my eyes, that I not fall asleep in death,
+NOTE: Make my face joyful.
+13:5 that my enemy not boast: He has become mighty over me; and that my adversaries not rejoice that I lie down.
+13:6 But I hope in this, that you are so gracious; my heart rejoices that you so gladly help.
+13:7 I will sing to the LORD, that he does so well by me.

@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 53
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+53:1 Ein vnterweisung Dauids / im Chor vmb einander / vor zu singen.
+53:2 DJe Thoren sprechen in jrem hertzen / Es ist kein Gott / Sie tügen nichts vnd sind ein Grewel worden in jrem bösen wesen / Da ist keiner der guts thut.
+XREF: Psalm. 14.
+53:3 GOtt schawet von Himel auff der Menschen kinder / Das er sehe / Ob jemand klug sey der nach Gott frage.
+53:4 Aber sie sind alle abgefallen / vnd alle sampt Vntüchtig / Da ist keiner der gutes thue / auch nicht einer.
+XREF: Rom. 3.
+53:5 Wollen denn die Vbelthetter jnen nicht sagen lassen? Die mein Volck fressen / das sie sich neeren / Gott ruffen sie nicht an.
+53:6 Da fürchten sie sich aber / da nicht zu fürchten ist / Denn Gott zurstrewet die gebeine der Treiber / Du machest sie zu schanden / Denn Gott verschmehet sie.
+NOTE: Das sind die / so mit gesetzen vnd gewalt die Leute wöllen from machen in eigen wercken / Wie die Heubtleute das Kriegsuolck treiben.
+53:7 AH das die Hülffe aus Zion vber Jsrael keme / vnd Gott sein gefangen Volck erlösete / So wurde sich Jacob frewen / vnd Jsrael frölich sein.

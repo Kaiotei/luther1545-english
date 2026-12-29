@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Revelation (Offenbarung) 15
+# German short name: Offb
+# Folder: 66_Revelation
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 VND ich sahe ein ander Zeichen im Himel / das war gros vnd wundersam / Sieben Engel / die hatten die letzten sieben Plagen / denn mit den selbigen ist volendet der zorn Gottes.
+NOTE: Das sind alle Prediger / so das Euangelium helffen treiben.
+15:2 Vnd sahe / als ein glesern Meer mit fewr gemenget / vnd die den Sieg behalten hatten an dem Thier vnd seinem Bilde / vnd seinem Malzeichen / vnd seines Namens zal / das sie stunden an dem glesern Meer / vnd hatten Gottes harffen /
+15:3 vnd sungen das lied Mosi / des knechtes Gottes / vnd das lied des Lambs / vnd sprachen / Gros vnd wundersam sind deine Werck / HERR allmechtiger Gott / gerecht vnd warhafftig sind deine wege / du König der Heiligen.
+15:4 Wer sol dich nicht fürchten / HERR / vnd deinen Namen preisen? Denn du bist alleine heilig / Denn alle Heiden werden komen vnd anbeten fur dir / denn deine vrteil sind offenbar worden.
+15:5 DArnach sahe ich / vnd sihe / da ward auffgethan der Tempel der Hütten des zeugnis im Himel /
+15:6 vnd giengen aus dem Tempel die sieben Engel / die die sieben Plagen hatten / angethan mit reinem hellem Linwad / vnd vmbgürtet jre Brüste mit güldenen Gürteln.
+15:7 Vnd eines der vier Thier gab den sieben Engeln sieben güldene Schalen vol zorns Gottes / der da lebet von ewigkeit zu ewigkeit.
+15:8 Vnd der Tempel ward vol rauchs fur der herrligkeit Gottes vnd fur seiner krafft / Vnd niemand kund in den Tempel gehen / bis das die sieben Plagen der sieben Engel volendet wurden.

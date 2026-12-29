@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Additions to Esther (xEster) 2
+# German short name: xEst
+# Folder: 75_Additions_to_Esther
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 And Mardocheus prayed to the LORD, and recounted his wonder-works, and said, LORD God, you are the almighty King. Everything stands in your power, and no one can withstand your will, when you will help Jsrael.
+NOTE: This piece one may read after the end of the 4th chapter, before the 5th chapter.
+2:2 You have made heaven and earth, and everything that is in them.
+2:3 You are LORD of all, and no one can withstand you.
+2:4 You know all things, and have seen it, that I, out of no swagger nor haughtiness, would not worship the proud Haman; for I would have been ready, for Jsrael's good, also to kiss his feet willingly. But I have done it out of fear, so that I not give the honor that is due my God to a human, and worship no one else than my God.
+2:5 And now, LORD, you King and God of Abraham, have mercy on your people; for our enemies will wipe us out, and root out your inheritance, which you have had from the beginning.
+2:6 Do not despise your little heap, which you have redeemed out of Egypt.
+2:7 Hear my prayer, and be gracious to your people, and turn our mourning into joy, so that we live, and praise your name. And do not let the mouth of those who praise you be wiped out.
+2:8 And all Jsrael called with all strength to the LORD; for they were in the needs of death.

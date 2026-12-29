@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 62
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+62:1 Ein Psalm Dauids fur Jeduthun / vor zu singen.
+62:2 MEine Seele ist stille zu Gott / Der mir hilfft.
+NOTE: Jst zu frieden / lesst Gott walten / murret / tobet nicht / leidet sich vnd harret.
+62:3 Denn er ist mein Hort / meine Hülffe / mein Schutz / Das mich kein Fall stürtzen wird / wie gros er ist.
+62:4 WJe lange stellet jr alle einem nach / das jr jn erwürget / Als ein hangende Wand / vnd zurissene maur?
+62:5 Sie dencken nur wie sie jn dempffen / vleissigen sich der Lügen / Geben gute wort / Aber im hertzen fluchen sie / Sela.
+62:6 ABer meine Seele harret nur auff Gott / Denn er ist meine Hoffnung.
+62:7 Er ist mein Hort / mein Hülffe vnd mein Schutz / Das ich nicht fallen werde.
+62:8 Bey Gott ist mein Heil / meine Ehre / der Fels meiner stercke / Meine Zuuersicht ist auff Gott.
+62:9 Hoffet auf jn alle zeit / lieben Leute / Schüttet ewer Hertz fur jm aus / Gott ist vnser Zuuersicht / Sela.
+62:10 ABer Menschen sind doch ja nichts / Grosse Leute feilen auch / Sie wegen weniger denn nichts / so viel jr ist.
+NOTE: Wer sich auff menschen lesst der feilet / Wie gros sie auch sind / so ists doch nichts mit jnen / vnd mus feilen.
+62:11 Verlasset euch nicht auff vnrecht vnd freuel / Haltet euch nicht zu solchem das nichts ist / Fellet euch Reichthum zu / so henget das hertz nicht dran.
+62:12 GOtt hat ein Wort geredt / das hab ich etlich mal gehört / Das Gott allein Mechtig ist.
+62:13 Vnd du HERR bist gnedig / Vnd bezalest einem jglichen / wie ers verdienet.
+XREF: Matth. 16.; Rom. 2.

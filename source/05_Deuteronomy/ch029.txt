@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 29
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 Vnd Mose rieff dem gantzen Jsrael / vnd sprach zu jnen / Jr habt gesehen alles was der HERR gethan hat in Egypten fur ewern augen / Dem Pharao mit alle seinen Knechten / vnd seinem gantzen Lande /
+29:2 Die grossen versuchungen / die deine augen gesehen haben / das es grosse Zeichen vnd Wunder waren.
+29:3 Vnd der HERR hat euch bis auff diesen heutigen tag noch nicht gegeben ein hertz / das verstendig were / Augen die da sehen / vnd Ohren die da höreten.
+XREF: Jesa. 6.
+29:4 ER hat euch vierzig jar in der Wüsten lassen wandeln / Ewer Kleider sind an euch nicht veraltet / vnd dein Schuch ist nicht veraltet an deinen fussen.
+29:5 Jr habt kein Brot gessen / vnd keinen Wein getruncken noch starcke Getrencke / Auff das du wissest / das ich der HERR ewer Gott bin.
+XREF: Deut. 8.
+29:6 VND da jr kamet an diesen Ort / zoch aus der könig Sihon zu Hesbon / vnd der könig Og zu Basan / vns entgegen mit vns zu streiten. Vnd wir haben sie geschlagen /
+29:7 vnd jr Land eingenomen / vnd zum Erbteil gegeben den Rubenitern vnd Gadditern / vnd dem halben stam der Manassiter.
+29:8 So haltet nu die wort dieses Bunds vnd thut darnach / Auff das jr weislich handeln müget in alle ewrem thun.
+NOTE: On Gottes Wort ist alle vnser thun narrheit.
+XREF: Num. 21.; Deut. 3.
+29:9 JR stehet heute alle fur dem HERRN ewrem Gott / die Obersten ewer stemmen / ewer Eltesten / ewr Amptleute / ein jederman in Jsrael /
+29:10 ewer Kinder / ewer Weiber / dein Frembdling der in deinem Lager ist / beide dein Holtzhewer vnd deine Wasserschepffer /
+29:11 Das du ein her gehen solt in dem Bund des HERRN deines Gottes / vnd in dem Eide / den der HERR dein Gott heute mit dir macht.
+29:12 Auff das er dich heute jm zum Volck auffrichte / vnd er dein Gott sey / Wie er dir geredt hat / vnd wie er deinen vetern Abraham / Jsaac vnd Jacob geschworen hat.
+29:13 DEnn ich mache diesen Bund vnd diesen Eid nicht mit euch alleine /
+29:14 Sondern beide mit euch / die jr heute hie seid / vnd mit vns stehet fur dem HERRN vnserm Gott / vnd mit denen / die heute nicht mit vns sind.
+29:15 Denn jr wisset / wie wir in Egyptenland gewonet haben / vnd mitten durch die Heiden gezogen sind / Durch welche jr zoget /
+29:16 vnd sahet jre Grewel vnd jre Götzen holtz vnd stein / silber vnd gold / die bey jnen waren.
+29:17 DAs nicht vieleicht ein Man / oder ein Weib / oder ein Gesind / oder ein Stam vnter euch sey / des hertz heute sich von dem HERRN vnserm Gott gewand habe / das es hin gehe vnd diene den Göttern dieser Völcker / vnd werde vieleicht eine wurtzel vnter euch / die da galle vnd wermut trage.
+29:18 Vnd ob er schon höre die wort dieses Fluchs / dennoch sich segene in seinem hertzen / vnd spreche / Es gehet mir wol / weil ich wandel / wie es mein hertz dünckt / Auff das die Trunckene mit der Dürstigen da hin faren.
+NOTE: Das ist der ruchlosen Leute wort vnd gedancken / Ey die Helle ist nicht so heiss / Es hat nicht not / Der Teufel ist nicht so grewlich als man jn malet. Welchs alle Werckheiligen frech vnd thürstiglich thun / Ja noch lohn im Himel gewarten.
+NOTE: Das ist / Weil ich so thu vnd meine Abgötterey treibe / so ist eitel glück da / Wer Gott dienet / dem gehets nimer mehr wol.
+XREF: Act. 8.; Ebre. 12.
+29:19 DA wird der HERR dem nicht gnedig sein / Sondern denn wird sein zorn vnd einer rauchen vber solchen Man / vnd werden sich auff jn legen alle Flüche die in diesem Buch geschrieben sind. Vnd der HERR wird seinen namen austilgen vnter dem Himel /
+29:20 vnd wird jn absondern zum vnglück / aus allen stemmen Jsrael / lauts aller Flüche des Bunds / der in dem Buch dieses Gesetzs geschrieben ist.
+29:21 SO werden denn sagen die Nachkomen ewr Kinder / die nach euch auff komen werden / vnd die Frembden / die aus fernen Landen komen / so sie die Plagen dieses Landes sehen / vnd die Kranckheiten / da mit sie der HERR beladen hat /
+29:22 Das er alle jr Land mit schwefel vnd saltz verbrand hat / das sie nicht beseet werden mag / noch wechset / noch kein kraut drinnen auffgehet / Gleich wie Sodom / Gomorra / Adama vnd Zeboim vmbgekeret sind / die der HERR in seinem zorn vnd grim vmbgekeret hat /
+29:23 So werden alle Völcker sagen / Warumb hat der HERR diesem Land also gethan? Was ist das fur so grosser grimmiger zorn?
+XREF: Gen. 19. 3. Reg. 9.; Jere. 22.
+29:24 SO wird man sagen / Darumb / Das sie den Bund des HERRN jrer veter Gott / verlassen haben / den er mit jnen machet / da er sie aus Egyptenland füret /
+29:25 Vnd sind hin gegangen vnd haben andern Göttern gedienet / vnd sie angebetet / solche Götter die sie nicht kennen / vnd die jnen nichts gegeben haben.
+29:26 Darumb ist des HERRN zorn ergrimmet vber dis Land das er vber sie hat komen lassen alle Flüche / die in diesem Buch geschrieben stehen /
+29:27 Vnd der HERR hat sie aus jrem Lande gestossen / mit grossem zorn / grim vnd vngnaden / vnd hat sie in ein ander Land geworffen / wie es stehet heutiges tages.
+29:28 DAS Geheimnis des HERRN vnsers Gottes ist offenbart / vns vnd vnsern Kindern ewiglich / das wir thun sollen alle wort dieses Gesetzs.
+NOTE: Wil so sagen / Vns Jüden hat Gott fur allen Völckern auff Erden / seinen willen offenbart / vnd was er im sinn hat. Darumb sollen wir auch deste vleissiger sein.
+XREF: Psal. 147.

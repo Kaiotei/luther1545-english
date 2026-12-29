@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 16
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 And when the Sabbath was past, Maria Magdalena, and Maria of Jacobus, and Salome bought spices, so that they might come and anoint him.
+16:2 And they came to the grave on a Sabbath very early, when the sun came up.
+16:3 And they said among themselves, Who will roll the stone away from the grave's door for us?
+16:4 And they looked there, and became aware that the stone was rolled away, for it was very great.
+XREF: Mat. 28; Luc. 24; Joh. 20.
+16:5 And they went in into the grave, and saw a young man sitting at the right hand, who had a long white garment on, and they were dismayed.
+16:6 But he said to them, Do not be dismayed. You seek Jhesum of Nazareth, the crucified one. He is risen, and is not here. See, the place where they laid him.
+16:7 But go, and tell his disciples, and Petrus, that he will go before you into Galilee. There you will see him, as he has told you.
+16:8 And they went out quickly, and fled from the grave, for trembling and dismay had come upon them. And they told no one anything, for they feared.
+16:9 But Jhesus, when he was risen, early on the first day of the Sabbaths, appeared first to Maria Magdalene, from whom he had driven out seven devils.
+16:10 And she went, and announced it to those who had been with him, who bore mourning and wept.
+16:11 And those, when they heard that he lived, and had appeared to her, did not believe.
+16:12 After that, when two of them were walking, he revealed himself under another form, as they went onto the field.
+16:13 And those also went, and announced it to the others. They did not believe them either.
+16:14 At last, when the eleven sat at table, he revealed himself, and scolded their unbelief, and their heart's hardness, that they had not believed those who had seen him risen.
+16:15 And he said to them, Go into all the world, and preach the Gospel to every creature.
+16:16 Whoever believes and is baptized will be saved. But whoever does not believe will be condemned.
+XREF: Luc. 24.
+16:17 But the signs that will follow those who believe are these: in my name they will drive out devils. They will speak with new tongues.
+16:18 They will drive away serpents. And if they drink something deadly, it will not harm them. On the sick they will lay their hands, and it will become better with them.
+16:19 And the Lord, after he had spoken with them, was taken up to heaven, and sits at the right hand of God.
+16:20 But they went out, and preached in all places. And the Lord worked with them, and confirmed the Word through the signs that followed. End of the Gospel of Saint Mark.

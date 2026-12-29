@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 1
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 In the times of Ahasueros, who was king from Jndia to Moren, over a hundred and twenty-seven lands,
+1:2 and when he sat on his royal seat in the castle Susan,
+1:3 in the third year of his kingdom, he made a meal with him for all his princes and servants, namely the mighty ones in Persians and Meden, the governors and chiefs of his lands,
+1:4 that he might let them see the glorious riches of his kingdom and the costly splendor of his majesty, for many days, namely a hundred and eighty days.
+1:5 And when the days were over, the king made a meal for all the people who were in the castle Susan, both great and small, seven days long, in the court of the garden at the king's house.
+1:6 There hung white, red, and yellow cloths, fastened with linen and scarlet cords in silver rings, on marble pillars. The benches were golden and silver, on a pavement made of green, white, yellow, and black marble.
+1:7 And the drink was carried in golden vessels, and always in other and other vessels, and royal wine in abundance, as the king was able.
+1:8 And no one was set what he should drink; for the king had commanded all the overseers in his house that each one should do as it pleased him.
+1:9 And Queen Vasthi also made a meal for the women in the royal house of King Ahasueros.
+1:10 And on the seventh day, when the king was in good spirits from the wine, he commanded Mehuman, Bistha, Harbona, Bigtha, Abagtha, Sethar, and Charcas, the seven chamberlains who served before King Ahasueros,
+1:11 that they should fetch Queen Vasthi before the king with the royal crown, that he might show the peoples and princes her beauty; for she was beautiful.
+1:12 But Queen Vasthi would not come at the king's word through his chamberlains. Then the king became very angry, and his fury burned in him.
+1:13 And the king spoke to the wise men who understood the customs of the land (for the king's matters had to be done before all who were skilled in right and dealings);
+1:14 but the nearest to him were Charsena, Sethar, Admatha, Tharsis, Meres, Marsena, and Memuchan, the seven princes of the Persians and Medes, who saw the king's face and sat at the top in the kingdom:
+1:15 What right should one do to Queen Vasthi, because she had not done according to the king's word through his chamberlains?
+1:16 Then Memuchan said before the king and princes: Queen Vasthi has done wrong not alone against the king, but also against all the princes and against all the peoples in all the lands of King Ahasueros.
+1:17 For this deed of the queen will go out to all women, so that they despise their husbands in their eyes and will say: King Ahasueros commanded Queen Vasthi to come before him, but she would not.
+1:18 So now the princesses in Persians and Meden will also say so to all the king's princes, when they hear of this deed of the queen; so there will arise despising and wrath enough.
+1:19 If it pleases the king, let a royal command go out from him, and be written according to the law of the Persians and Medes, which one may not transgress, that Vasthi come no more before King Ahasueros; and let the king give her royal estate to her neighbor, who is better than she.
+1:20 And let this letter of the king that is made resound in his whole realm (which is great), that all women hold their husbands in honor, both among great and small.
+1:21 That pleased the king and the princes, and the king did according to the word of Memuchan.
+1:22 Then letters were sent out into all the king's lands, into each land according to its script and to each people according to its language, that each man should be the over-lord in his house, and have it spoken according to the language of his people.

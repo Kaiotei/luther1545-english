@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 52
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+52:1 MAche dich auff / Mache dich auff Zion / Zeuch deine sterck an / Schmück dich herrlich du heilige stad Jerusalem / Denn es wird hinfurt kein Vnbeschnitter oder Vnreiner in dir regiern.
+NOTE: Hie redet Christus wieder die Phariseer vnd Verfürer.
+52:2 Mache dich aus dem Staube / stehe auff du gefangene Jerusalem / Mache dich los von den Banden deines Halses / du gefangene tochter Zion.
+52:3 Denn also spricht der HERR / Jr seid vmb sonst verkaufft / Jr solt auch on Gelt geloset werden.
+52:4 DEnn so spricht der HErr HERR / Mein Volck zoch am ersten hinab in Egypten / das es daselbs ein Gast were / Vnd Assur hat jm on vrsach gewalt gethan.
+52:5 Aber wie thut man mir jtzt alhier? spricht der HERR. Mein volck wird vmb sonst verfüret / Seine Herrscher machen eitel heulen spricht der HERR. Vnd mein Name wird jmer teglich gelestert.
+NOTE: Jre lere ist ein geheule / vnd machen die Gewissen mit Gesetzen schweer vnd heulend.
+52:6 Darumb sol mein volck meinen Namen kennen zu derselbigen zeit / Denn sihe / Jch wil selbs reden.
+XREF: Gen. 46; 4. Reg. 18; Ezech. 36; Rom. 2.
+52:7 Wje lieblich sind auff den bergen die füsse der Boten / die da Friede verkündigen / Guts predigen / Heil verkündigen / Die da sagen zu Zion / Dein Gott ist König.
+52:8 Deine Wechter ruffen laut mit jrer Stim / vnd rhümen miteinander / Denn man wirds mit augen sehen / wenn der HERR Zion bekeret.
+52:9 Lasset frölich sein vnd miteinander rhümen das wüste zu Jerusalem / Denn der HERR hat sein Volck getröstet vnd Jerusalem gelöset.
+52:10 Der HERR hat offenbart seinen heiligen Arm fur den augen aller Heiden / Das aller Welt ende sihet das Heil vnsers Gottes.
+XREF: Nahum. 1; Rom. 10; Psal. 98.
+52:11 WEicht weicht / zihet aus von dannen / vnd rüret kein Vnreines an / Gehet aus von jr / reiniget euch / die jr des HERRN Gerete tragt.
+52:12 Denn ir solt nicht mit eilen auszihen / noch mit flucht wandeln / Denn der HERR wird fur euch herzihen / vnd der Gott Jsrael wird euch samlen.
+NOTE: Wie sie aus Egypten mit furcht zogen / etc.
+XREF: 2. Cor. 6; Exod. 12.
+52:13 SJhe / mein Knecht wird weislich thun / vnd wird erhöhet vnd seer hoch erhaben sein.
+52:14 Das sich viel vber dir ergern werden / weil seine Gestalt heslicher ist / denn ander Leute / vnd sein Ansehen / denn der Menschen kinder.
+52:15 Aber also wird er viel Heiden besprengen / das auch Könige werden jren mund gegen jm zuhalten / Denn welchen nichts dauon verkündiget ist / dieselben werdens mit Lust sehen / Vnd die nichts dauon gehort haben / die werdens mercken.
+XREF: Jesa. 65; Rom. 15.

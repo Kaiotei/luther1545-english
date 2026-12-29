@@ -1,0 +1,61 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 39
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+39:1 But of the yellow silk, scarlet, and rose-red they made office-garments for Aaron, to serve in the sanctuary, as the LORD had commanded Mose.
+NOTE: Aaron's garments.
+XREF: Exo. 28.
+39:2 And he made the body-robe with gold, yellow silk, scarlet, rose-red, and twisted white silk.
+NOTE: Body-robe.
+39:3 And he beat the gold and cut it into threads, that one could work it artfully among the yellow silk, scarlet, rose-red, and white silk,
+39:4 that one joined it together on both shoulders, and bound it together at both sides.
+39:5 And its girdle was according to the same art and work, of gold, yellow silk, scarlet, rose-red, and twisted white silk, as the LORD had commanded Mose.
+39:6 And they made two onyx stones, set round about with gold, engraved by the stone-cutters with the names of the children of Jsrael.
+39:7 And he fastened them on the shoulders of the body-robe, that they be stones for a remembrance of the children of Jsrael, as the LORD had commanded Mose.
+39:8 And they made the little shield according to the art and work of the body-robe, of gold, yellow silk, scarlet, rose-red, and twisted white silk,
+NOTE: Little shield.
+39:9 that it was four-cornered and double, a hand long and broad.
+39:10 And they filled it with four rows of stones. The first row was a sard, topaz, and emerald;
+39:11 the second a ruby, sapphire, and diamond;
+39:12 the third a lyncurius, agate, and amethyst;
+39:13 the fourth a turquoise, onyx, and jasper, set round about with gold in all the rows.
+39:14 And the stones stood according to the twelve names of the children of Jsrael, engraved by the stone-cutters, each one with his name, according to the twelve tribes.
+39:15 And they made on the little shield chains with two ends of fine gold,
+39:16 and two golden clasps and two golden rings, and fastened the two rings on the two corners of the little shield,
+39:17 and the two golden chains they put into the two rings on the corners of the little shield.
+39:18 But the two ends of the chains they put on the two clasps, and fastened them on the corners of the body-robe opposite each other.
+39:19 And they made two other golden rings, and fastened them at the two other corners of the little shield at its edge, so that it lay finely on the body-robe.
+39:20 And they made two other golden rings; these they put on the two corners below on the body-robe, opposite each other, where the body-robe comes together below,
+39:21 that the little shield with its rings might be tied to the rings of the body-robe with a yellow cord, that it lay close on the body-robe and did not come loose from the body-robe, as the LORD had commanded Mose.
+39:22 And he made the silk-robe for the body-robe, woven, entirely of yellow silk,
+39:23 and its hole above in the middle, and a border folded around the hole, that it would not tear.
+39:24 And they made on its hem pomegranates of yellow silk, scarlet, rose-red, and twisted white silk,
+39:25 and made bells of fine gold; these they put between the pomegranates round about on the hem of the silk-robe,
+39:26 yes, a pomegranate and a bell, round and round on the hem, to serve in, as the LORD had commanded Mose.
+XREF: Exo. 28.
+39:27 And they also made the narrow-robes of white silk, woven, for Aaron and his sons,
+NOTE: Narrow-robe.
+39:28 and the hat of white silk, and the beautiful caps of white silk, and under-garments of twisted white linen,
+39:29 and the embroidered girdle of twisted white silk, yellow silk, scarlet, rose-red, as the LORD had commanded Mose.
+XREF: Exo. 28.
+39:30 They also made the forehead-plate, namely the holy crown of fine gold, and engraved writing in it: The Holiness of the LORD.
+NOTE: Forehead-plate.
+39:31 And they bound a yellow cord to it, that it be fastened to the hat from above, as the LORD had commanded Mose.
+XREF: Exod. 28.
+39:32 So the whole work of the dwelling, of the hut of the foundation, was completed. And the children of Jsrael did all that the LORD had commanded Mose.
+NOTE: Now the whole work of the dwelling is completed.
+39:33 And they brought the dwelling to Mose, the hut and all its vessels, little hooks, boards, bars, pillars, feet;
+39:34 the covering of reddish ram-skins, the covering of badger-skins, and the curtain;
+39:35 the ark of the Witness with its poles, the mercy seat;
+39:36 the table and all its vessels, and the show-bread;
+39:37 the beautiful lampstand with the lamps prepared, and all its vessels, and oil for the lights;
+39:38 the golden altar, and the ointment and good incense, the cloth in the hut's door;
+39:39 the brass altar, and its brass grating with its poles and all its vessels, the hand-basin with its foot;
+39:40 the hangings of the forecourt with its pillars and feet, the cloth in the gate of the forecourt with its ropes and nails, and all vessels for the service of the dwelling of the hut of the foundation;
+39:41 the office-garments of Aaron the priest, to serve in the sanctuary, and the garments of his sons, that they might do the priest's office.
+39:42 All as the LORD had commanded Mose, so the children of Jsrael did in all this service.
+39:43 And Mose looked at all this work, that they had made it as the LORD had commanded, and blessed them.

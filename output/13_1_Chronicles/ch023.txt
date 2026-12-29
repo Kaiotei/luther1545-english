@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 23
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 So Dauid made his son Salomo king over Jsrael, when he was old and full of life.
+23:2 And Dauid gathered all the chiefs in Jsrael, and the priests and the Levites,
+23:3 that one should count the Levites from thirty years and above; and their number was, head by head, of those who were strong men, thirty-eight thousand.
+NOTE: It seems the Hebrew Bible is falsified here, for otherwise everywhere twenty stands written, as a little below in the 4th paragraph, and in Mose.
+23:4 Of whom twenty-four thousand were ordained to carry on the work at the house of the LORD, and six thousand officers and judges,
+23:5 and four thousand gatekeepers, and four thousand praise-singers of the LORD with stringed instruments that I have made, to sing praise.
+23:6 And Dauid made the order among the children of Leui, namely among Gerson, Kahath, and Merari.
+23:7 The Gershonites were Laedan and Simei.
+23:8 The children of Laedan: the first, Jehiel, Sethan, and Joel, the three.
+23:9 But the children of Simei were: Salomith, Hasiel, and Haran, the three. These were the foremost among the fathers of Laedan.
+23:10 These also were Simei's children: Jahath, Sina, Jeus, and Bria; these four were also Simei's children.
+23:11 But Jahath was the first, Sisa the second. But Jeus and Bria had not many children; therefore they were reckoned as one father's house. Sup. 6.
+23:12 The children of Kahath were: Amram, Jezehar, Hebron, and Vsiel, the four.
+NOTE: Children of Kahath.
+23:13 The children of Amram were: Aaron and Mose. But Aaron was set apart, that he should be sanctified for the Most Holy, he and his sons forever, to burn incense before the LORD, and to serve and to bless in the name of the LORD forever.
+23:14 And the children of Mose the man of God were named among the tribe of the Levites.
+23:15 But the children of Mose were: Gerson and Elieser.
+23:16 The children of Gerson: the first was Sebuel.
+23:17 The children of Elieser: the first was Rahabja. And Elieser had no other children. But of the children of Rehabja there were very many.
+23:18 The children of Jezehar were Salomith, the first.
+23:19 The children of Hebron were: Jeria the first, Amarja the second, Jehasiel the third, and Jakmeam the fourth.
+23:20 The children of Vsiel were: Micha the first, and Jesia the second.
+23:21 The children of Merari were: Maheli and Musi. The children of Maheli were: Eleasar and Kis.
+NOTE: Children of Merari.
+23:22 But Eleasar died and had no sons, but daughters; and the children of Kis, their brothers, took them.
+23:23 The children of Musi were: Maheli, Eder, and Jeremoth, the three.
+23:24 These are the children of Leui among their fathers' houses, and the foremost of the fathers who were reckoned by the number of names by the heads, who did the business of the office in the house of the LORD, from twenty years and above.
+23:25 For Dauid said: The LORD the God of Jsrael has given his people rest, and will dwell at Jerusalem forever.
+23:26 Also among the Levites the children of Leui were counted from twenty years and above, since they did not have to carry the dwelling with all the vessels of their office;
+23:27 but according to the last words of Dauid,
+NOTE: A change of the burdens of Mose.
+23:28 that they should stand under the hand of the children of Aaron, to serve in the house of the LORD, in the court, and at the chests, and at the cleansing, and at every kind of holy thing, and at all the work of the office in the house of God;
+23:29 and at the showbread, at the fine flour, at the food offering, at the unleavened flatcakes, at the pan, at the grates, and at all weight and measure;
+23:30 and to stand in the morning to thank and to praise the LORD, and in the evening likewise;
+23:31 and to offer all burnt offerings to the LORD on the Sabbaths, new moons, and feasts, according to the number and what is due, always before the LORD;
+23:32 that they might keep the watch at the hut of the foundation and of the sanctuary, and of the children of Aaron their brothers, to serve in the house of the LORD.

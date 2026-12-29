@@ -1,0 +1,69 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 6
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 VND es begab sich auff einen Affter sabbath / das er durchs Getreide gieng / vnd seine Jünger raufften Ehren aus / vnd assen / vnd rieben sie mit den henden.
+NOTE: Gleich wie wir den Dinstag nennen den Afftermontag / also nenneten die Jüden den andern tag nach dem hohen Sabbath / den affter Sabbath. Wie das aus Matth. xxviij. wol zunemen ist.
+6:2 Etliche aber der Phariseer sprachen zu jnen / Warumb thut jr / das sich nicht zimet zu thun auff die Sabbather?
+6:3 Vnd Jhesus antwortet / vnd sprach zu jnen / Habt jr nicht das gelesen / das Dauid thet / da jn hungerte / vnd die mit jm waren?
+6:4 Wie er zum hause Gottes eingieng / vnd nam Schawbrot / vnd ass / vnd gab auch denen / die mit jm waren / die doch niemand thurste essen / on die Priester alleine.
+6:5 Vnd sprach zu jnen / Des menschen Son ist ein HErr / auch des Sabbaths.
+XREF: Matt. 12; Mar. 2; 1. Reg. 21.
+6:6 ES geschach aber auff einen andern Sabbath / das er gieng in die Schule / vnd lerete. Vnd da war ein Mensch / des rechte hand war verdorret.
+6:7 Aber die Schrifftgelerten vnd Phariseer hielten auff jn / ob er auch heilen würde am Sabbath / Auff das sie eine sache zu jm fünden.
+6:8 Er aber merckete jre gedancken / vnd sprach zu dem Menschen mit der dürren hand / Stehe auff / vnd trit erfür. Vnd er stund auff / vnd trat da hin.
+6:9 Da sprach Jhesus zu jnen / Jch frage euch / Was zimet sich zu thun auff die Sabbather / Gutes oder böses? Das leben erhalten / oder verderben?
+6:10 Vnd er sahe sie alle vmbher an / vnd sprach zu dem Menschen / Strecke aus deine hand. Vnd er thets / Da ward jm seine hand wider zu recht bracht / gesund wie die ander.
+6:11 Sie aber wurden gantz vnsinnig / vnd beredeten sich mit einander / was sie jm thun wolten.
+XREF: Matt. 12; Mar. 3.
+6:12 ES begab sich aber zu der zeit / das er gieng auff einen Berg zu beten / vnd er bleib vber nacht in dem gebet zu Gott.
+6:13 Vnd da es tag ward / rieff er seinen Jüngern / vnd erwelet jrer Zwelffe / welche er auch Apostel nennet /
+6:14 Simon / welchen er Petrum nennet / vnd Andrean seinen bruder / Jacobum vnd Johannem / Philippum vnd Bartholomeum /
+6:15 Mattheum vnd Thomam / Jacobum Alphei son / Simon genant Zelotes /
+6:16 Judam Jacobs son / vnd Judam Jschariothen den Verrheter.
+XREF: Mat. 10; Mar. 3.
+6:17 VND er gieng ernidder mit jnen / vnd trat auff einen Platz im felde / vnd der hauff seiner Jünger / vnd eine grosse menge des Volcks / von allem Jüdischenlande vnd Jerusalem / vnd Tyro von Sidon / am meer gelegen /
+6:18 die da komen waren / jn zu hören / vnd das sie geheilet würden von jren Seuchen / Vnd die von vnsaubern Geisten vmbgetrieben wurden / die wurden gesund.
+6:19 Vnd alles Volck begeret jn anzurüren / Denn es gieng Krafft von jm / vnd heilet sie alle.
+6:20 VND er hub seine augen auff vber seine Jünger / vnd sprach / Selig seid jr Armen / Denn das reich Gottes ist ewer.
+6:21 Selig seid jr / die jr hie hungert / Denn jr solt sat werden. Selig seid jr / die jr hie weinet / Denn jr werdet lachen.
+6:22 Selig seid jr / so euch die Menschen hassen / vnd euch absondern / vnd schelten euch / vnd verwerffen ewern namen / als einen boshafftigen / vmb des menschen Sons willen.
+6:23 Frewet euch als denn vnd hüpffet / Denn sihe / ewer Lohn ist gros im Himel. Des gleichen theten jre Veter den Propheten auch.
+6:24 Aber dagegen weh euch Reichen / Denn jr habt ewern trost da hin.
+6:25 Weh euch / die jr vol seid / Denn euch wird hungern. Weh euch / die jr hie lachet / Denn jr werdet weinen vnd heulen.
+6:26 Weh euch / wenn euch jederman wol redet. Des gleichen theten jre Veter den falschen Propheten auch.
+XREF: Mat. 5.
+6:27 ABer ich sage euch / die jr zuhöret / Liebet ewre Feind. Thut denen wol die euch hassen.
+6:28 Segenet die / so euch verfluchen. Bittet fur die / so euch beleidigen.
+6:29 Vnd wer dich schlehet auff einen Backen / dem biete den andern auch dar. Vnd wer dir den Mantel nimpt / dem were nicht auch den Rock.
+6:30 Wer dich bittet / dem gib. Vnd wer dir das deine nimpt / da foddere es nicht wider.
+6:31 Vnd wie jr wolt / das euch die Leute thun sollen / Also thut jnen gleich auch jr.
+XREF: Mat. 5; Mat. 7.
+6:32 VND so jr liebet die euch lieben / was dancks habt jr dauon? Denn die Sünder lieben auch jre Liebhaber.
+6:33 Vnd wenn jr ewren Wolthetern wolthut / was dancks habt jr dauon? Denn die Sünder thun dasselbige auch.
+6:34 Vnd wenn jr leihet / von denen jr hoffet zu nemen / was dancks habt jr dauon? Denn die Sünder leihen den sündern auch / auff das sie gleichs widernemen.
+6:35 Doch aber / Liebet ewre Feinde / Thut wol / vnd leihet / das jr nichts dafur hoffet / So wird ewer Lohn gros sein / vnd werdet Kinder des Allerhöchsten sein / Denn er ist gütig vber die vndanckbarn vnd boshafftigen.
+NOTE: Wer seinem Feinde leihet oder wol thut / der leret sich selbs / das er nichts dafur darff hoffen noch gewarten / Das thut aber niemand denn ein Christen.
+6:36 DARumb seid barmhertzig / wie auch ewr Vater barmhertzig ist.
+6:37 Richtet nicht / So werdet jr auch nicht gerichtet. Verdampt nicht / So werdet jr nicht verdampt. Vergebet / So wird euch vergeben.
+6:38 Gebt / So wird euch gegeben. Ein vol / getrückt / gerüttelt vnd vberflüssig Mas wird man in ewern schos geben. Denn eben mit dem Mas / da jr mit messet / wird man euch wider messen.
+XREF: Mat. 7.
+6:39 VND er saget jnen ein Gleichnis / Mag auch ein Blinder einem Blinden den weg weisen? Werden sie nicht alle beide in die Gruben fallen?
+6:40 Der Jünger ist nicht vber seinen Meister / Wenn der Jünger ist wie sein Meister / so ist volkomen.
+NOTE: Das ist / wens dem Jünger gehet wie dem Meister / so gehets recht.
+6:41 Was sihestu aber einen Splitter in deines Bruders auge / vnd des Balcken in deinem auge wirstu nicht gewar?
+6:42 Oder wie kanstu sagen zu deinem Bruder / Halt stille bruder / ich wil den Splitter aus deinem auge ziehen / vnd du sihest selbst nicht den Balcken in deinem auge? Du Heuchler / Zeuch zuuor den Balcken aus deinem auge / vnd besihe denn / das du den Splitter aus deines Bruders auge ziehest.
+XREF: Matt. 15.
+6:43 DEnn es ist kein guter Bawm / der faule frucht trage / vnd kein fauler bawm / der gute frucht trage.
+6:44 Ein jglicher Bawm wird an seiner eigen Frucht erkand. Denn man lieset nicht Feigen von den Dornen / Auch so lieset man nicht Drauben von den Hecken.
+6:45 Ein guter Mensch bringet gutes erfur / aus dem guten Schatz seines hertzen / Vnd ein boshafftiger Mensch bringet böses erfür / aus dem bösen schatz seines hertzen. Denn wes das hertz vol ist / des gehet der Mund vber.
+XREF: Mat. 7; Mat. 12.
+6:46 WAS heisst jr mich aber HErr / HErr / Vnd thut nicht was ich euch sage?
+6:47 Wer zu mir kompt / vnd höret meine rede / vnd thut sie / Den wil ich euch zeigen / wem er gleich ist.
+6:48 Er ist gleich einem Menschen / der ein Haus bawete / vnd grub tieff / vnd legete den grund auff den Fels. Da aber Gewesser kam / da reis der Strom zum Hause zu / vnd mochts nicht bewegen / Denn es war auff den Fels gegründet.
+6:49 Wer aber höret vnd nicht thut / Der ist gleich einem Menschen / der ein Haus bawete auff die Erden on grund. Vnd der Strom reis zu jm zu / vnd es fiel bald / vnd das Haus gewan einen grossen Riss.
+XREF: Matt. 7.

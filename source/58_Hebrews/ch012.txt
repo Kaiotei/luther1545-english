@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 12
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 DArumb auch wir / dieweil wir solchen hauffen Zeugen vmb vns haben / Lasset vns ablegen die Sünde / so vns jmer anklebt vnd trege macht / Vnd lasset vns lauffen durch gedult / in dem Kampff / der vns verordnet ist /
+12:2 Vnd auffsehen auff Jhesum / den Anfenger vnd Volender des glaubens / Welcher / da er wol hette mügen freude haben / erduldet er das Creutz / vnd achtet der schande nicht / Vnd ist gesessen zur Rechten auff dem stuel Gottes.
+12:3 Gedencket an den / der ein solchs widersprechen von den Sündern wider sich erduldet hat / Das jr nicht in ewrem mut mat werdet / vnd ablasset.
+12:4 Denn jr habt noch nicht bis auffs Blut widerstanden / vber dem kempffen wider die sünde /
+12:5 Vnd habt bereit vergessen des Trosts / der zu euch redet / als zu den Kindern. Mein Son / achte nicht geringe die züchtigung des HERRN / vnd verzage nicht wenn du von jm gestrafft wirst /
+12:6 Denn welchen der HERR lieb hat / den züchtiget er / Er steupt aber einen jglichen Son / den er auffnimpt.
+XREF: Pro. 3.
+12:7 SO jr die Züchtigung erduldet / so erbeut sich euch Gott als Kindern. Denn wo ist ein Son / den der Vater nicht züchtiget?
+12:8 Seid jr aber on züchtigung / welcher sie alle teilhafftig worden / So seid jr Bastarte vnd nicht Kinder.
+12:9 Auch so wir haben vnser leibliche Veter zu Züchtigern gehabt / vnd sie geschewet / Solten wir denn nicht viel mehr vnterthan sein dem geistlichen Vater / das wir leben?
+12:10 Vnd jene zwar haben vns gezüchtiget / wenig tage nach jrem düncken / Dieser aber zu nutz / auff das wir seine Heiligung erlangen.
+12:11 Alle Züchtigung aber / wenn sie da ist / dünckt sie vns nicht freude / sondern trawrigkeit sein. Aber darnach wird sie geben eine friedsame Frucht der gerechtigkeit / denen / die da durch geübt sind.
+12:12 DArumb richtet wider auff die lessigen Hende vnd die müden Knie /
+12:13 vnd thut gewissen trit mit ewren fussen / Das nicht jemand strauchele wie ein Lamer / sondern viel mehr gesund werde.
+12:14 Jaget nach dem Friede gegen jederman / vnd der Heiligung / on welche wird niemand den HErrn sehen /
+12:15 Vnd sehet drauff / das nicht jemand Gottes gnade verseume. Das nicht etwa eine bitter wurtzel auffwachse / vnd vnfriede anrichte / vnd viel durch dieselbige verunreiniget werden.
+12:16 Das nicht jemand sey ein Hurer oder ein Gottloser wie Esau / der vmb einer Speise willen / seine Erstegeburt verkauffte /
+12:17 Wisset aber / das er hernach / da er den Segen ererben wolte / verworffen ist / Denn er fand keinen raum zur Busse / wiewol er sie mit threnen suchte.
+XREF: Deut. 29; Ge. 25; Ge. 26.
+12:18 DEnn jr seid nicht komen zu dem Berge / den man anrüren kundte / vnd mit Fewr brandte / noch zu dem tunckel vnd finsternis vnd vngewitter /
+12:19 noch zu dem hall der Posaunen / Vnd zur stimme der wort / welcher sich wegerten / die sie höreten / das jnen das wort ja nicht gesagt würde /
+12:20 Denn sie mochtens nicht ertragen / was da gesagt ward. Vnd wenn ein Thier den Berg anrürete / solte es gesteiniget / oder mit einem Geschos erschossen werden.
+12:21 Vnd also erschrecklich war das Gesichte / das Moses sprach / Jch bin erschrocken vnd zittere.
+XREF: Exod. 19.
+12:22 SOndern jr seid komen zu dem berge Zion / vnd zu der Stad des lebendigen Gottes / zu dem himlischen Jerusalem / vnd zu der menge vieler tausent Engele /
+12:23 vnd zu der gemeine der Erstgebornen / die im Himel angeschrieben sind / vnd zu Gott dem Richter vber alle / vnd zu den Geistern der volkomenen Gerechten /
+12:24 vnd zu dem Mitteler des newen Testaments Jhesu / vnd zu dem Blut vnd der Besprengunge / das da besser redet / denn Habels.
+XREF: Gen. 4.
+12:25 SEhet zu / das jr euch des nicht wegert / der da redet. Denn so jene nicht entflohen sind / die sich wegerten / da er auff Erden redet / Viel weniger wir / so wir vns des wegern / der vom Himel redet /
+12:26 welches stimme zu der zeit die Erde beweget. Nu aber verheisset er / vnd spricht / Noch ein mal wil ich bewegen / nicht alleine die Erden / sondern auch den Himel.
+12:27 Aber solchs / noch ein mal / zeigt an / Das das bewegliche sol verendert werden / als das gemacht ist / Auff das da bleibe das vnbewegliche.
+NOTE: Scilicet mit henden / Er meinet die Hütten Mose.
+12:28 Darumb dieweil wir empfahen ein vnbeweglich Reich / haben wir gnade / durch welche wir sollen Gotte dienen / jm zugefallen / mit zucht vnd furcht /
+12:29 Denn vnser Gott ist ein verzerend Fewr.
+XREF: Hag. 2; Deut. 4.

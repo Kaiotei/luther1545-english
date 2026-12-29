@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 5
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 But the Philistines took the ark of God and brought it from EbenEzer to Asdod,
+5:2 into the house of Dagon, and set it beside Dagon.
+5:3 And when those of Asdod got up early the next morning, they found Dagon lying on his face on the earth before the ark of the LORD. But they took Dagon and set him back in his place.
+5:4 But when they got up early the following morning, they found Dagon again lying on his face on the earth before the ark of the LORD, but his head and both his hands cut off on the threshold, so that the stump alone lay there.
+5:5 Therefore the priests of Dagon, and all who go into Dagon's house, do not tread on the threshold of Dagon at Asdod until this day.
+5:6 But the hand of the LORD became heavy over those of Asdod, and ruined them, and struck Asdod and all its borders in secret places.
+5:7 But when the people at Asdod saw that it went so, they said: Do not let the ark of the God of Jsrael stay with us; for his hand is too hard over us and our god Dagon.
+5:8 And they sent and gathered all the princes of the Philistines to themselves and said: What shall we do with the ark of the God of Jsrael? Then they answered: Let those of Gath carry the ark of the God of Jsrael around. And they carried the ark of the God of Jsrael around.
+5:9 But when they carried it around, through the hand of the LORD a very great uproar came in the city, and it struck the people in the city, both small and great, and they got a secret plague in secret places.
+5:10 Then they sent the ark of the LORD to Ekron. But when the ark of God came to Ekron, those of Ekron cried out: They have carried the ark of God around to me, that it may kill me and my people.
+5:11 Then they sent and gathered all the princes of the Philistines, and said: Send the ark of the God of Jsrael back to its place, that it not kill me and my people. For the hand of God made a very great uproar with slaying in the whole city,
+5:12 and the people who did not die were struck in secret places, so that the cry of the city went up to heaven.

@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 33
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+33:1 And the word of the LORD came to Jeremia the second time, while he was still shut up in the court of the prison, and said,
+33:2 Thus says the LORD, who makes, does and accomplishes this; LORD is his name:
+33:3 Call to me, and I will answer you, and will show you great and mighty things which you do not know.
+33:4 For thus says the LORD, the God of Jsrael, concerning the houses of this city and concerning the houses of the kings of Juda, which are torn down to make bulwarks for defence,
+33:5 and concerning those who have come in to fight against the Chaldeans, that they must fill them with dead corpses, whom I will slay in my wrath and fury; for I have hidden my face from this city because of all its wickedness.
+33:6 Behold, I will heal it and make it healthy, and will grant them their prayer for peace and faithfulness.
+33:7 For I will turn the captivity of Juda and the captivity of Jsrael, and will build them as at the beginning.
+33:8 And will cleanse them from all iniquity with which they have sinned against me, and will forgive them all iniquity with which they have sinned and transgressed against me.
+33:9 And that shall be to me a joyful name, glory and praise among all the heathen on earth, when they hear all the good that I do to them; and they will marvel and be astonished at all the good and at all the peace that I will give them.
+33:10 Thus says the LORD, In this place, of which you say, It is waste, since neither man nor beast remains in the cities of Juda and in the streets of Jerusalem (which are so laid waste that neither man nor citizen nor beast is in them),
+33:11 one will nevertheless hear again the cry of joy and gladness, the voice of the bridegroom and of the bride, and the voice of those who say, Give thanks to the LORD Zebaoth, that he is so gracious and does good forever; and of those who bring thank offerings to the house of the LORD. For I will turn the captivity of the land as at the beginning, says the LORD.
+XREF: Jere. 7; Jere. 10; Jere. 25.
+33:12 Thus says the LORD Zebaoth, In this place, which is so waste that neither man nor beast is in it, and in all its cities, there will nevertheless again be shepherds' houses, who graze flocks,
+33:13 both in cities in the mountains and in cities in the lowlands, and in cities toward the south, in the land of BenJamin and round about Jerusalem, and in the cities of Juda; the flocks shall nevertheless again go out and in counted, says the LORD.
+33:14 Behold, the time comes, says the LORD, that I will raise up the gracious word which I have spoken to the house of Jsrael and to the house of Juda.
+33:15 In those days and at that time I will let a righteous Branch spring up for Dauid (and he shall be a king who will reign well), and he shall establish justice and righteousness on earth.
+33:16 At that time Juda shall be helped, and Jerusalem dwell securely; and he will be called, The LORD, who is our righteousness.
+33:17 For thus says the LORD, It shall never fail: one of Dauid shall sit on the throne of the house of Jsrael.
+33:18 Likewise it shall never fail: there shall be priests and Leuites before me, who offer burnt offerings, kindle grain offerings, and slaughter sacrifices forever.
+XREF: Jere. 23.
+33:19 And the word of the LORD came to Jeremia, and said,
+33:20 thus says the LORD, If my covenant with the day and night shall cease, so that day and night are not in their time,
+33:21 then my covenant with my servant Dauid will also cease, so that he does not have a son as king on his throne, and with the Leuites and priests, my servants.
+33:22 As the host of heaven cannot be counted, nor the sand of the sea measured, so will I multiply the seed of Dauid my servant, and the Leuites who serve me.
+XREF: Jere. 31.
+33:23 And the word of the LORD came to Jeremia, and said,
+33:24 Have you not seen what this people speaks and says? The LORD has indeed also rejected the two families which he had chosen. And they blaspheme my people, as though they should no longer be my people.
+NOTE: That is, they move the people to unbelief and despair.
+33:25 Thus says the LORD, If I do not keep my covenant with day and night, nor the order of heaven and earth,
+33:26 then I will also reject the seed of Jacob and of Dauid my servant, so that I do not take from their seed those who shall rule over the seed of Abraham, Jsac and Jacob. For I will turn their captivity and have mercy on them.

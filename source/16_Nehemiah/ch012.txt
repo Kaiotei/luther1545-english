@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 12
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 DJS sind die Priester vnd Leuiten / die mit Serubabel dem son Sealthiel vnd Jesua er auff zogen. Seraja / Jeremja / Esra /
+12:2 Amarja / Malluch / Hattus /
+12:3 Sechanja / Rehum / Meremoth /
+12:4 Jddo / Ginthoi / Abia /
+12:5 Meiamin / Maadia / Bilga /
+12:6 Semaja / Joiarib / Jedaia /
+12:7 Sallu / Amok / Hilkia / vnd Jedaia. Dis waren die Heubter vnter den Priestern vnd jren Brüdern zun zeiten Jesua.
+12:8 Die Leuiten aber waren diese / Jesua / Benui / Kadmiel / Serebja / Juda / vnd Mathanja / vber das Danckampt / er vnd sein brüder.
+12:9 Bakbukja vnd Vnni jre brüder waren vmb sie zur Hut.
+12:10 JEsua zeuget Joiakim / Joiakim zeuget Eliasib / Eliasib zeuget Joiada /
+12:11 Joiada zeuget Jonathan / Jonathan zeuget Jaddua.
+NOTE: Dis ist Jaddua der den grossen Alexander zu Jerusalem empfieng Also hat Nehemja vieleicht Esra auch / den Alexander erreicht / und seer alt worden / vnd vier oder fünff Hohepriester vberlebt.
+12:12 Vnd zun zeiten Joiakim waren diese öberste Veter vnter den Priestern / nemlich / von Seraja war Meraja / von Jeremja war Hananja /
+12:13 von Esra war Mesullam / von Amarja war Johanan /
+12:14 von Malluch war Jonathan / von Sebanja war Joseph /
+12:15 von Harim war Adna / von Meraioth war Helkai /
+12:16 von Jddo war Sacharja / von Ginthon war Mesullam /
+12:17 von Abia war Sichri / von MeiaminMoadja war Piltai /
+12:18 von Bilga war Sammua / von Semaja war Jonathan /
+12:19 von Joiarib war Mathnai / von Jedaja war Vsi /
+12:20 von Sallai war Kallai / von Amok war Eber /
+12:21 von Hilkia war Hasabja / von Jedaja war Nethaneel.
+12:22 VND zun zeiten Eliasib / Joiada / Johanan / vnd Jaddua wurden die öbersten Veter vnter den Leuiten / vnd die Priester beschrieben vnter dem königreich Darij des Persen.
+12:23 Es wurden aber die kinder Leui die öbersten Veter beschrieben in die Chronica / bis zur zeit Johanan des sons Eliasib.
+12:24 Vnd dis waren die Obersten vnter den Leuiten / Hasabja / Serebja / vnd Jesua der son Kadmiel / vnd jre Brüder neben jnen zu loben vnd zu dancken / wie es Dauid der man Gottes geboten hatte / eine Hut vmb die ander.
+12:25 Mathanja / Bakbukja / Obadja / Mesullam / Talmon vnd Akub waren Thorhüter an der Hut / an den schwellen in den thoren.
+12:26 Diese waren zun zeiten Joiakim des sons Jesua / des sons Jozadak / vnd zun zeiten Nehemja des Landpflegers / vnd des Priesters Esra des Schrifftgelerten.
+12:27 VND in der Einweihung der mauren zu Jerusalem / suchet man die Leuiten aus allen jren Orten / das man sie gen Jerusalem brechte / zu halten Einweihung / in freuden / mit dancken / mit singen / Cymbalen / Psaltern vnd Harffen.
+NOTE: Einweihung der mauren zu Jerusalem.
+12:28 Vnd es versamleten sich die kinder der Senger / vnd von der gegend vmb Jerusalem her / vnd von den höfen Netophathi /
+12:29 vnd vom hause Gilgal / vnd von den Eckern zu Gibea vnd Asmaueth / Denn die Senger hatten jnen höfe gebawet vmb Jerusalem her.
+12:30 Vnd die Priester vnd Leuiten reinigeten sich / vnd reinigeten das Volck / die thor vnd die mauren.
+12:31 VND ich lies die fürsten Juda oben auff die mauren steigen / vnd bestellet zween grosse Danckchör / die giengen hin zur rechten oben auff die mauren zum Mistthor werds.
+12:32 Vnd jnen gieng nach Hosaja / vnd die helfft der fürsten Juda /
+12:33 vnd Asarja / Esra / Mesullam /
+12:34 Juda / BenJamin / Semaja vnd Jeremja.
+12:35 Vnd etliche der Priester kinder mit Drometen / nemlich / Sacharja / der son Jonathan / des sons Semaja / des sons Mathanja / des sons Michaja / des sons Sachur / des sons Assaph /
+12:36 vnd seine brüder / Semaja / Asareel / Milalai / Gilalai / Maai / Nethaneel / vnd Juda / Hanani / mit den Seitenspielen Dauids des mans Gottes / Esra aber der Schrifftgelerte fur jnen her /
+12:37 zum Brunthor werds. Vnd giengen neben jnen auff den stuffen / zur stad Dauid die mauren auff hin / zum hause Dauid hin an / bis an das Wasserthor gegen morgen.
+12:38 DER ander Danckchor gieng gegen jnen vber / Vnd ich jm nach / vnd die helfft des volcks / die mauren hin an / zum Ofenthurm hin auff / bis an die Breite mauren /
+12:39 vnd zum thor Ephraim hin an / vnd zum Altenthor / vnd zum Fischthor / vnd zum thurn Hananeel / vnd zum thurn Mea / bis an das Schaffthor / vnd blieben stehen im Kerckerthor.
+12:40 Vnd stunden also die zween Danckchor im hause Gottes / vnd ich vnd die helfft der Obersten mit mir.
+12:41 Vnd die Priester / nemlich / ElJakim / Maeseja / MinJamin / Michaja / Elioenai / Sacharja / Hananja mit Drometen /
+12:42 vnd Maeseja / Semaja / Eleasar / Vsi / Johanan / Malchia / Elam vnd Asar / Vnd die Senger sungen laut / vnd Jesrahia war der Vorsteher.
+12:43 Vnd es wurden desselben tages grosse Opffer geopffert / vnd waren frölich / Denn Gott hatte jnen eine grosse freude gemacht / das sich beide Weiber vnd Kinder freweten / Vnd man höret die freude Jerusalem ferne.
+12:44 ZV der zeit wurden verordnet Menner vber die Schatzkasten / da die Heben / Erstlingen vnd Zehenden innen waren / das sie samlen solten von den Eckern vnd vmb die Stedte / aus zuteilen nach dem Gesetz fur die Priester vnd Leuiten / Denn Juda hatte eine freude an den Priestern vnd Leuiten / das sie stunden
+12:45 vnd warten der Hut jres Gottes / vnd der Hut der reinigung. Vnd die Senger vnd Thorhüter stunden nach dem gebot Dauid vnd seines sons Salomo /
+12:46 Denn zun zeiten Dauid vnd Assaph wurden gestifftet die öbersten Senger vnd Lobliede vnd danck zu Gott.
+12:47 Aber gantz Jsrael gab den Sengern vnd Thorhütern teil zun zeiten Serubabel vnd Nehemja / einen jglichen tag sein teil / vnd sie gaben geheiligetets fur die Leuiten / Die Leuiten aber gaben geheiligetes fur die kinder Aaron.

@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 8
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 Now this is the sum of what we speak of: we have such a high priest, who sits at the right hand on the throne of the majesty in heaven,
+8:2 and is a minister of the holy goods and of the true hut, which God has set up, and not human.
+8:3 For every high priest is installed to offer gifts and offerings; therefore this one too must have something that he may offer.
+8:4 Now if he were on earth, he would not be priest, since there are priests who offer the gifts according to the Law,
+8:5 Who serve the pattern and the shadow of the heavenly goods, as the divine answer spoke to Mose when he was to complete the hut: Look to it, he said, that you make everything according to the image that is shown to you on the mountain.
+XREF: Exo. 25.
+8:6 But now he has attained a better office, as he is mediator of a better testament, which also stands on better promises.
+8:7 For if that first had been blameless, no room would be sought for another.
+8:8 For he blames them and says, See, the days come, says the LORD, that I will make a new testament over the house of Jsrael and over the house of Juda,
+8:9 Not according to the testament that I have made with their fathers on the day when I took their hand to lead them out of Egypt-land. For they have not remained in my testament; so I have also not wanted to heed them, says the LORD.
+XREF: Jere. 31.
+8:10 For this is the testament that I will make with the house of Jsrael after these days, says the LORD: I will give my Law into their mind, and into their heart I will write it, and will be their God, and they shall be my people,
+8:11 And no one shall teach his neighbor, nor anyone his brother, and say, Know the LORD. For they shall all know me, from the least on up to the greatest.
+8:12 For I will be gracious to their misdeeds and their sins, and their unrighteousness I will no more remember.
+8:13 In that he says, A new one, he makes the first old. But what is old and outdated is near its end.

@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Revelation (Offenbarung) 8
+# German short name: Offb
+# Folder: 66_Revelation
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 And when it opened the seventh seal, there was a silence in heaven for about half an hour.
+NOTE: Here come the seven heretics one after another; and yet there goes before them the comfort of prayer, and so on.
+8:2 And I saw seven angels who stepped before God, and seven trumpets were given to them.
+8:3 And another angel came and stepped to the altar, and had a golden censer, and much incense was given to him, that he might give it with the prayer of all saints on the golden altar before the throne.
+8:4 And the smoke of the incense from the prayer of the saints went up from the hand of the angel before God.
+8:5 And the angel took the censer, and filled it with fire from the altar, and poured it on the earth. And there happened voices and thunders and lightnings and earthquake.
+8:6 And the seven angels with the seven trumpets had made themselves ready to trumpet.
+8:7 And the first angel trumpeted, and there came a hail and fire mingled with blood, and fell on the earth, and the third part of the trees burned up, and all green grass burned up.
+NOTE: H. Tatianus.
+NOTE: That is Tatianus and the Encrarite, who forbade marriage and were work-saints, as later the Pelagians.
+8:8 And the second angel trumpeted, and something like a great mountain burning with fire went into the sea.
+NOTE: That is Martion, Manicheus with his Cataphrygians.
+8:9 And the third part of the sea became blood, and the third part of the living creatures in the sea died, and the third part of the ships were ruined.
+8:10 And the third angel trumpeted, and a great star fell from heaven, which burned like a torch, and fell on the third part of the water streams and over the springs of water,
+NOTE: K. Origenes.
+NOTE: That is Origenes.
+8:11 and the name of the star is called Wormwood. And the third part became wormwood, and many humans died from the waters, because they had become so bitter.
+8:12 And the fourth angel trumpeted, and the third part of the sun was struck, and the third part of the moon, and the third part of the stars, so that their third part was darkened, and the day did not shine for the third part, and the night in the same way.
+NOTE: Nouatus. That is Nouatus and the Cathari, who deny repentance and are special saints above others.
+8:13 And I saw, and heard an angel flying through the midst of heaven, and saying with a great voice, Woe, woe, woe to those who dwell on earth, because of the other voices of the trumpets of the three angels who are yet to trumpet.

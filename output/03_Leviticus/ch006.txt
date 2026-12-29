@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 6
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 And the LORD spoke with Mose and said,
+6:2 Command Aaron and his sons, and say: This is the law of the burnt offering. The burnt offering shall burn on the altar the whole night until the morning; but the altar's fire alone shall burn on it.
+NOTE: Law of the burnt offering.
+6:3 And the priest shall put on his linen robe, and the linen under-garments on his body, and shall take up the ashes that the fire of the burnt offering on the altar has made, and shall pour them beside the altar.
+6:4 And afterward he shall take off his garments and put on other garments, and carry the ashes out outside the camp to a clean place.
+6:5 The fire on the altar shall burn and never go out. The priest shall kindle wood on it every morning, and prepare the burnt offering on top of it, and burn the fat of the thank offerings on it.
+6:6 Eternally the fire shall burn on the altar and never go out.
+6:7 And this is the law of the food offering that Aaron's sons shall offer before the LORD on the altar.
+NOTE: Law of the food offering.
+6:8 One shall heave his hand full of fine flour from the food offering, and of the oil, and all the frankincense that lies on the food offering, and shall burn it on the altar for a sweet smell, a remembrance to the LORD.
+6:9 But the rest Aaron and his sons shall consume, and they shall eat it unleavened at a holy place, in the forecourt of the hut of the foundation.
+6:10 They shall bake nothing with leaven. For it is their part that I have given them from my offering. It shall be to them the most holy, just as the sin offering and guilt offering.
+6:11 Whatever is male among the children of Aaron shall eat it. That be an eternal right for your descendants in the offerings of the LORD. No one shall touch them unless he be consecrated.
+6:12 And the LORD spoke with Mose and said,
+6:13 This shall be the offering of Aaron and his sons, which they shall offer to the LORD on the day of his anointing: the tenth part of an Ephi of fine flour of the daily food offering, one half in the morning, the other half in the evening.
+NOTE: Law of the sin offering.
+6:14 In the pan with oil you shall make it, and bring it roasted; and baked in pieces you shall offer such, for a sweet smell to the LORD.
+6:15 And the priest who is anointed among his sons in his place shall do such. That is an eternal right to the LORD; it shall be burned whole.
+6:16 For every food offering of a priest shall be burned whole and not be eaten.
+6:17 And the LORD spoke with Mose and said,
+6:18 Say to Aaron and his sons, and speak: This is the law of the sin offering. At the place where you slaughter the burnt offering, you shall also slaughter the sin offering before the LORD; that is the most holy.
+6:19 The priest who makes the sin offering shall eat it at a holy place, in the forecourt of the hut of the foundation.
+6:20 No one shall touch its flesh unless he be consecrated. And whoever sprinkles a garment with its blood shall wash the sprinkled piece at a holy place.
+6:21 And the little pot in which it is cooked one shall break. But if it is a brass pot, then one shall scour it and rinse it with water.
+6:22 Whatever is male among the priests shall eat of it, for it is the most holy.
+6:23 But every sin offering whose blood is brought into the hut of the foundation to reconcile the Holy one shall not eat, but burn with fire.
+NOTE: Here you see that Moses clearly sets two kinds of sin offering, or two kinds of use of the sin offering. One, where one does not bring the blood into the Holy to reconcile; such they might eat. The other, where one brings the blood into the Holy to reconcile; such one must not eat, but burn all of it outside the camp. Of this in the epistle to the Hebr. 13: Of which animals the blood. And above, chapter 4.

@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 8
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 And after twenty years, in which Salomo built the LORD's house and his own house,
+8:2 he also built the cities that Huram gave to Salomo, and had the children of Jsrael dwell in them.
+8:3 And Salomo went to HemathZoba and fortified it,
+8:4 and built Thadmor in the wilderness, and all the grain cities that he built in Hemath.
+8:5 He also built upper and lower BethHoron, which were fortified cities with walls, doors, and bars;
+8:6 also Baelath, and all the grain cities that Salomo had, and all the chariot cities and horsemen, and all that Salomo had desire to build, both at Jerusalem and on Libanon, and in the whole land of his dominion.
+XREF: 3. Reg. 9.
+8:7 All the remaining people of the Hittites, Amorites, Perizzites, Hivites, and Jebusites, who were not of the children of Jsrael,
+8:8 and their children whom they had left behind them in the land, whom the children of Jsrael had not destroyed, Salomo made tributary until this day.
+8:9 But of the children of Jsrael Salomo did not make servants for his work; but they were war-people, and over his princes and over his chariots and horsemen.
+8:10 And the chief officers of King Salomo were two hundred and fifty, who ruled over the people.
+NOTE: Chief officials of Salomo, 250.
+8:11 And Salomo had the daughter of Pharao brought up out of the city of Dauid into the house that he had built for her; for he said: My wife shall not dwell with me in the house of Dauid the king of Jsrael; for it is sanctified, because the ark of the LORD has come into it.
+8:12 From then on Salomo offered burnt offerings to the LORD on the altar of the LORD that he had built before the porch,
+8:13 each on its day to offer according to the commandment of Mose, on the Sabbaths, new moons, and appointed times of the year three times, namely at the feast of the unleavened bread, at the feast of the weeks, and at the feast of the tabernacles.
+8:14 And he set the priests in their order for their office, as Dauid his father had appointed it, and the Levites at their watch, to praise and to serve before the priests, each on its day, and the gatekeepers in their order, each at its gate; for so Dauid the man of God had commanded.
+8:15 And there was no departing from the commandment of the king concerning the priests and Levites in all kinds of matters and in the treasures.
+8:16 So all the business of Salomo was ready, from the day that the LORD's house was founded until he finished it, so that the LORD's house was wholly ready.
+8:17 Then Salomo went to EzeonGeber and to Eloth on the shore of the sea in the land of Edomea.
+8:18 And Huram sent him ships through his servants who were skilled at sea, and they went with the servants of Salomo to Ophir, and fetched from there four hundred and fifty hundredweight of gold, and brought it to King Salomo.

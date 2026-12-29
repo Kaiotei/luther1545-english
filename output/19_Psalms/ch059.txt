@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 59
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+59:1 A golden jewel of Dauid (that he not perish), when Saul sent and had his house watched, that he might kill him.
+XREF: 1. Reg. 19.
+59:2 Rescue me, my God, from my enemies, and protect me from those who set themselves against me.
+59:3 Rescue me from the evildoers, and help me from the bloodthirsty.
+59:4 For see, LORD, they lurk for my soul; the strong gather against me, without my guilt and misdeed.
+59:5 They run without my guilt and prepare themselves; awake and come to meet me, and look on it.
+59:6 You, LORD God Zebaoth, God of Jsrael, wake up and visit all the heathen; be gracious to none of those who are such reckless evildoers. Sela.
+NOTE: That is, do not let their evil purpose please you, and do not help their wickedness go forward.
+59:7 In the evening let them howl again like the dogs, and run about in the city.
+59:8 See, they babble with one another; swords are in their lips: Who should hear it?
+NOTE: That is, they act as if there were no God who hears it, and do not say or think that it must one day become loud.
+59:9 But you, LORD, will laugh at them, and mock all the heathen.
+59:10 Before their might I hold to you; for God is my protection.
+NOTE: That is, when they are too mighty for me, I look to you.
+59:11 God shows me his goodness richly; God lets me see my delight on my enemies.
+NOTE: God does me more good than they can do me evil.
+59:12 Do not slay them, so that my people do not forget it; but scatter them with your power, LORD our shield, and push them down.
+59:13 Their teaching is nothing but sin, and they persist in their pride, and preach nothing but cursing and contradicting.
+NOTE: That is, they remain in their defiance and pride.
+59:14 Exterminate them without any grace, exterminate them, so that they are nothing, and become aware that God is ruler in Jacob, in all the world. Sela.
+59:15 In the evening let them howl again like dogs, and run about in the city.
+59:16 Let them run here and there for food, and grumble when they are not full.
+59:17 But I will sing of your power, and in the morning boast of your goodness; for you are my protection and refuge in my distress.
+59:18 I will sing praise to you, my God; for you, God, are my protection and my gracious God.

@@ -1,0 +1,87 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 7
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 Then the high priest said, Is it so?
+7:2 But he said, Dear brothers and fathers, listen. The God of glory appeared to our father Abraham when he was still in Mesopotamia, before he dwelt in Haram,
+NOTE: Stephanus' defense and sermon.
+7:3 and said to him, Go out of your land and from your kindred, and go into a land that I will show you.
+7:4 Then he went out of the land of the Chaldeans, and dwelt in Haram. And from there, when his father had died, he brought him over into this land where you now dwell.
+7:5 And he gave him no inheritance in it, not even a foot's breadth. And he promised him he would give it to him to possess, and to his seed after him, when he yet had no child.
+XREF: Gen. 12.
+7:6 But God spoke thus, Your seed will be a stranger in a strange land, and they will make them bond-servants, and deal badly with them four hundred years.
+7:7 And the people whom they will serve I will judge, said God. And after that they will go out, and serve me at this place.
+7:8 And he gave him the covenant of circumcision. And he fathered Jsaac, and circumcised him on the eighth day. And Jsaac fathered Jacob, and Jacob the twelve arch-fathers.
+XREF: Gen. 15; Gen. 17; Gen. 21; Gen. 25; Gen. 29; Gen. 30.
+7:9 And the arch-fathers envied Joseph, and sold him into Egypt. But God was with him,
+NOTE: Joseph sold, etc.
+7:10 and rescued him out of all his trouble, and gave him grace and wisdom before the king Pharao in Egypt, who set him as a prince over Egypt and over his whole house.
+XREF: Gen. 37.
+7:11 But a dear time came over the whole land of Egypt and Canaan, and a greater trouble, and our fathers found no fodder.
+NOTE: Famine.
+7:12 But Jacob heard that there was grain in Egypt, and sent our fathers out the first time.
+7:13 And the second time Joseph was recognized by his brothers, and Joseph's lineage became manifest to Pharao.
+7:14 But Joseph sent out, and had his father Jacob fetched, and his whole kindred, seventy-five souls.
+7:15 And Jacob went down into Egypt, and died, he and our fathers.
+7:16 And they were brought over into Sichem, and laid in the grave that Abraham had bought for money from the children of Hemor at Sichem.
+XREF: Gen. 41.; Gen. 42.; Gen. 45.; Gen. 46.; Gen. 49.; Gen. 50.; Gen. 23.
+7:17 When the time of the promise now drew near, which God had sworn to Abraham, the people grew and increased in Egypt,
+7:18 until another king came up who knew nothing of Joseph.
+7:19 This one drove cunning against our lineage, and dealt badly with our fathers, and brought it about that one had to throw the young little children out, that they not remain living.
+XREF: Exo. 1.
+7:20 At that time Moses was born, and was a fine child before God, and was nourished three months in his father's house.
+NOTE: Moses born.
+7:21 But when he was thrown out, Pharao's daughter took him up, and raised him as a son.
+7:22 And Moses was taught in all the wisdom of the Egyptians, and was mighty in works and words.
+XREF: Exo. 2.
+7:23 But when he was forty years old, he thought to look after his brothers, the children of Jsrael.
+7:24 And he saw one suffer wrong. Then he helped, and avenged him to whom harm was done, and struck the Egyptian dead.
+7:25 But he meant his brothers would grasp that God through his hand gave them salvation. But they did not grasp it.
+7:26 And the next day he came to them when they quarreled with one another, and dealt with them that they have peace, and said, Dear men, you are brothers. Why does one do the other wrong?
+7:27 But he who did his neighbor wrong pushed him from himself, and said, Who has set you over us as chief and judge?
+7:28 Will you also kill me, as you killed the Egyptian yesterday?
+7:29 But Moses fled over this speech, and became a stranger in the land Madian. There he fathered two sons.
+XREF: Exo. 2.
+7:30 And after forty years the angel of the LORD appeared to him in the wilderness on the mountain Sina, in a flame of fire in a bush.
+NOTE: The angel of the LORD appeared to Mose, etc.
+7:31 But when Moses saw it, he wondered at the vision. But as he went up to look, the voice of the LORD came to him,
+7:32 I am the God of your fathers, the God of Abraham, and the God of Jsaac, and the God of Jacob. But Moses trembled, and dared not look on.
+7:33 But the LORD said to him, Pull the shoes off your feet, for the place where you stand is holy land.
+7:34 I have well seen the suffering of my people that is in Egypt, and have heard their sighing, and have come down to rescue them. And now come here. I will send you into Egypt.
+XREF: Exo. 3; Mat. 22; Ebre. 12.
+7:35 This Moses, whom they denied and said, Who has set you as chief and judge? him God sent as a chief and Redeemer, through the hand of the angel who appeared to him in the bush.
+7:36 This one led them out, and did wonders and signs in Egypt, in the Red Sea, and in the wilderness forty years.
+7:37 This is Moses, who has said to the children of Jsrael, A prophet the LORD your God will raise up for you out of your brothers, just as me. Him you shall hear.
+XREF: Exo. 2; Exod. 14; Deut. 18.
+7:38 This is he who in the congregation, in the wilderness, was with the angel who spoke with him on the mountain Sina, and with our fathers. This one received the living word, to give it to us.
+7:39 Whom your fathers would not obey, but pushed him from themselves, and turned themselves about with their hearts toward Egypt,
+7:40 and said to Aaron, Make us gods that go on before us, for we do not know what has befallen this Moses, who has led us out of the land of Egypt.
+7:41 And they made a calf at that time, and offered the idol-offering, and rejoiced in the works of their hands.
+XREF: Ex. 19; Ex. 20; Exod. 32.
+7:42 But God turned himself, and gave them over, that they served the host of heaven, as it stands written in the book of the prophets, Have you of the house of Jsrael, in the forty years in the wilderness, ever offered me offering and cattle?
+7:43 And you took up the huts of Moloch, and the star of your god Remphan, the images that you had made, to worship them. And I will throw you away beyond Babylon.
+NOTE: Moloch. Remphan.
+XREF: Amos. 5.
+7:44 Our fathers had the hut of the witness in the wilderness, as he had ordered it for them when he spoke to Mose, that he should make it after the pattern that he had seen.
+7:45 Which our fathers also received, and brought it with Josue into the land that the Gentiles had in possession, whom God pushed out before the face of our fathers, until the time of Dauid,
+7:46 who found grace with God, and asked that he might find a hut for the God of Jacob.
+7:47 But Salomon built him a house.
+7:48 But the All-highest does not dwell in temples that are made with hands, as the prophet says,
+7:49 Heaven is my seat, and the earth a stool for my feet. What kind of house then will you build me? says the LORD. Or which is the place of my rest?
+7:50 Has not my hand made all that?
+XREF: Exod. 25.; Ebre. 8.; Josu. 3.; Psal. 132.; 3. Reg. 6.; Jesa. 66.
+7:51 You stiff-necked, and uncircumcised in hearts and ears, you always resist the Holy Spirit, as your fathers, so also you.
+7:52 Which prophet have your fathers not persecuted? And they killed those who announced beforehand the coming of this Righteous One, of whom you have now become betrayers and murderers.
+7:53 You have received the Law through the arrangements of angels, and have not kept it.
+7:54 When they heard such, it went through their heart, and they bit their teeth together over him.
+7:55 But as he was full of the Holy Spirit, he looked up to heaven, and saw the glory of God, and Jhesum standing at the right of God,
+7:56 and said, See, I see heaven open, and the son of man standing at the right of God.
+7:57 But they cried aloud, and held their ears shut, and stormed in upon him of one mind, pushed him out of the city, and stoned him.
+7:58 And the witnesses laid off their clothes at the feet of a young man who was called Saulus.
+7:59 And they stoned Stephanus, who called on and said, Lord Jhesu, take up my spirit.
+7:60 But he knelt down, and cried aloud, Lord, do not retain this sin to them. And when he had said that, he fell asleep.
+NOTE: Stephanus prays for his enemies who stone him.

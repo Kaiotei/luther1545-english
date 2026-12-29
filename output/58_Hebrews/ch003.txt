@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 3
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 For this reason, you holy brothers, who are called with us through the heavenly calling, take heed of the apostle and high priest whom we confess, Christi Jhesu,
+3:2 who is faithful to him who has made him (as Moses also) in his whole house.
+3:3 But this one is worthy of greater honor than Moses, according as he who prepares the house has greater honor in the house than the house.
+3:4 For every house is prepared by someone; but he who prepares everything, that is God.
+3:5 And Moses indeed was faithful in his whole house as a servant, for a witness of that which was to be said,
+3:6 But Christus as a Son over his house, which house we are, if indeed we keep the trust and the boasting of the hope firm until the end.
+3:7 Therefore, as the Holy Spirit says, Today, if you will hear his voice,
+3:8 then do not harden your hearts, as happened in the embitterment, on the day of the temptation in the wilderness,
+3:9 where your fathers tempted me; they tested me and saw my works forty years long.
+3:10 Therefore I became indignant over this generation, and said, They always err with the heart, but they did not know my ways.
+3:11 So that I also swore in my wrath, They should not come to my rest.
+3:12 See to it, dear brothers, that no one among you have a wicked unbelieving heart that steps away from the living God,
+3:13 But admonish yourselves every day, as long as it is called Today, that no one among you be hardened through the deceit of sin.
+XREF: Psal. 95.
+3:14 For we have become partakers of Christus, if indeed we keep the begun being firm until the end.
+3:15 As long as it is said, Today, if you will hear his voice, then do not harden your hearts, as happened in the embitterment.
+3:16 For some, when they heard, brought about an embitterment, but not all who went out of Egypt through Mosen.
+3:17 But over whom did he become indignant forty years long? Is it not so, that over those who sinned, whose bodies fell in the wilderness?
+3:18 But to whom did he swear that they should not come to his rest, except to the unbelieving?
+3:19 And we see that they could not come in for the sake of unbelief.

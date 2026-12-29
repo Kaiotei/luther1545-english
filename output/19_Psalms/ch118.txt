@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 118
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+118:1 Thank the LORD, for he is friendly, and his goodness lasts forever.
+118:2 Let Jsrael now say: His goodness lasts forever.
+118:3 Let the house of Aaron now say: His goodness lasts forever.
+118:4 Let those who fear the LORD now say: His goodness lasts forever.
+118:5 In anguish I called on the LORD, and the LORD heard me and comforted me.
+118:6 The LORD is with me, therefore I do not fear; what can humans do to me?
+XREF: Psal. 56.; Ebre. 13.
+118:7 The LORD is with me, to help me, and I will see my delight on my enemies.
+118:8 It is good to trust in the LORD, and not to rely on humans.
+118:9 It is good to trust in the LORD, and not to rely on princes.
+118:10 All heathen surround me, but in the name of the LORD I will hew them down.
+118:11 They surround me on every side, but in the name of the LORD I will hew them down.
+118:12 They surround me like bees; they smother as a fire among thorns; but in the name of the LORD I will hew them down.
+NOTE: They all run up and quench, as if all the world were to perish because of my teaching; no one wants to be the last.
+118:13 They push me so that I should fall, but the LORD helps me.
+118:14 The LORD is my might and my psalm, and is my salvation.
+XREF: Exo. 15.
+118:15 They sing with joy of victory in the huts of the righteous: The right hand of the LORD keeps the victory.
+118:16 The right hand of the LORD is exalted; the right hand of the LORD keeps the victory.
+118:17 I will not die but live, and proclaim the Lord's works.
+118:18 The LORD chastens me well, but he does not give me over to death.
+118:19 Open to me the gates of righteousness, that I may go in there and thank the Lord.
+118:20 That is the gate of the LORD; the righteous will go in there.
+118:21 I thank you that you humble me and help me.
+118:22 The stone that the builders reject has become the cornerstone.
+NOTE: See Jesa. 28.; Matth. 21.; Act. 4.; Rom. 9.; 1. Pet. 2.
+118:23 This has happened from the LORD, and is a wonder before our eyes.
+118:24 This is the day that the LORD makes; let us rejoice and be joyful in it.
+118:25 O LORD, help; O LORD, let it prosper well.
+XREF: Matth. 21.; Marc. 11.
+118:26 Praised be he who comes in the name of the LORD; we bless you, you who are of the house of the LORD.
+118:27 The LORD is God, who enlightens us; adorn the feast with may-boughs up to the horns of the altar.
+118:28 You are my God, and I thank you; my God, I will praise you.
+118:29 Thank the LORD, for he is friendly, and his goodness lasts forever.

@@ -1,0 +1,78 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 6
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 SO sind nu die kinder Leui diese / Gerson / Kahath / Merari.
+6:2 So heissen aber die kinder Gerson / Libni vnd Simei.
+6:3 Aber die kinder Kahath heissen / Amram / Jezehar / Hebron vnd Vsiel.
+6:4 Die kinder Merari heissen / Maheli vnd Musi. DAS sind die geschlechte der Leuiten vnter jren Vetern.
+XREF: Exod. 6.
+6:5 Gersons son war Libni / des son war Jahath / des son war Sima /
+6:6 des son war Joah / des son war Jddo / des son war Serah / des son war Jeathrai.
+6:7 Kahaths son aber war Amminadab / des son war Korah / des son war Assir /
+6:8 des son war Elkana / des son war AbiAssaph / des son war Assir /
+6:9 des son war Thahath / des son war Vriel / des son war Vsija / des son war Saul.
+6:10 DJe kinder Elkana waren Amasai vnd Ahimoth /
+6:11 des son war Elkana / des son war Elkana von Zoph / des son war Nahath /
+6:12 des son war Elijab / des son war Jeroham / des son war Elkana /
+6:13 des son war Samuel / Des erstgeborner war / Vasni vnd Abija.
+XREF: 1. Reg. 1.
+6:14 MErari son war Maheli / des son war Libni / des son war Simei / des son war Vsa /
+6:15 des son war Simea / des son war Haggija / des son war Asaja.
+6:16 DJS sind aber / die Dauid stellet zu singen im Hause des HERRN / da die Lade ruget /
+NOTE: Senger von Dauid bestellet etc.
+6:17 vnd dieneten fur der Wonung der Hütten des Stiffts mit singen / Bis das Salomo das Haus des HERRN bawet zu Jerusalem / vnd stunden nach jrer weise an jrem ampt /
+6:18 Vnd dis sind sie / die da stunden / vnd jre kinder. Von den kindern Kahath war Heman der Senger / der son Joel / des sons Samuel /
+6:19 des sons Elkana / des sons Jeroham / des sons Eliel / des sons Thoath /
+6:20 des sons Zuph / des sons Elkana / des sons Mahath / des sons Amasai /
+6:21 des sons Elkana / des sons Joel / des sons Asarja / des sons Zephanja /
+6:22 des sons Thahath / des sons Assir / des sons Abiassaph / des sons Korah /
+6:23 des sons Jezehar / des sons Kahath / des sons Leui / des sons Jsrael.
+6:24 VND sein bruder Assaph stund zu seiner rechten. Vnd er / der Assaph war ein son Berechja / des sons Simea /
+6:25 des sons Mihael / des sons Baeseja / des sons Malchija /
+6:26 des sons Athni / des sons Serah / des sons Adaja /
+6:27 des sons Ethan / des sons Sima / des sons Simei /
+6:28 des sons Jahath / des sons Gersom des sons Leui.
+6:29 JRe Brüder aber die kinder Merari stunden zur lincken / nemlich / Ethan der son Kusi / des sons Abdi / des sons Malluch /
+6:30 des sons Hasabja des sons Amazja / des sons Hilkia /
+6:31 des son Amzi / des sons Bani / des sons Samer /
+6:32 des sons Maheli / des sons Musi / des sons Merari / des sons Leui.
+6:33 JRe Brüder aber die Leuiten waren gegeben zu allerley Ampt an der Wonung des Hauses des HERRN.
+6:34 Aaron aber vnd seine Söne waren im Ampt / an zuzünden auff dem Brandopffersaltar / vnd auff dem Reuchaltar / vnd zu allem geschefft im Allerheiligsten vnd zu versünen Jsrael / wie Mose der knecht Gottes geboten hatte.
+6:35 DJs sind aber die kinder Aaron / Eleasar sein son / Des son war Pinehas / des son war Abisua /
+6:36 des son war Buki / des son war Vsi / des son war Serahja /
+6:37 des son war Merajoth / des son war Amarja / des son war Ahitob /
+6:38 des son war Zadok / des son war Ahimaaz.
+6:39 VND dis ist jre Wonung vnd Sitz in jren Grentzen / nemlich / der kinder Aaron des geschlechts der Kahathiter / Denn das Los fiel jnen /
+6:40 vnd sie gaben jnen Hebron im lande Juda / vnd derselben Vorstedte vmb her.
+6:41 Aber das feld der Stad vnd jre Dörffer gaben sie Caleb dem son Jephunne.
+6:42 So gaben sie nu den kindern Aaron die Freistedte / Hebron vnd Libna sampt jren vorstedten. Jather vnd Esthemoa mit jren vorstedten.
+6:43 Hilen / Debir /
+6:44 Asan / vnd Bethsemes / mit jren vorstedten.
+6:45 Vnd aus dem stam BenJamin / Geba / Alemeth vnd Anathoth mit jren vorstedten. Das aller Stedte in jrem Geschlechte waren dreizehen.
+XREF: Num. 35.; Josu. 21.
+6:46 ABer den andern kindern Kahath jres Geschlechtes aus dem halben stam Manasse / wurden durchs los zehen Stedte.
+6:47 Den kindern Gersom jres Geschlechts wurden aus dem stam Jsaschar / vnd aus dem stam Asser / vnd aus dem stam Naphthali / sind aus dem stam Manasse in Basan / dreizehen Stedte.
+6:48 Den kindern Merari jres Geschlechts wurden durchs los / aus dem stam Ruben / vnd aus dem stam Gad / vnd aus dem stam Sebulon / zwelff Stedte.
+6:49 VND die kinder Jsrael gaben den Leuiten auch Stedte mit jren vorstedten /
+6:50 nemlich / durchs loss / Aus dem stam der kinder Juda / vnd aus dem stam der kinder Simeon / vnd aus dem stam der kinder BenJamin / die Stedte die sie mit namen bestimpten.
+6:51 Aber den Geschlechten der kinder Kahath wurden Stedte jrer grentze aus dem stam Ephraim.
+6:52 SO gaben sie nu jnen / dem Geschlecht der andern kinder Kahath / die Freienstedte / Sichem auff dem gebirge Ephraim / Geser /
+6:53 Jakmeam / BethHoron /
+6:54 Aialon / vnd GadRimon mit jren vorstedten.
+6:55 Dazu aus dem halben stam Manasse / Aner vnd Bileam mit jren vorstedten.
+6:56 Aber den kindern Gersom gaben sie aus dem Geschlecht des halben stams Manasse Golan in Basan vnd Astharoth mit jren vorstedten.
+6:57 Aus dem stam Jsaschar / Kedes / Dabrath /
+6:58 Ramoth vnd Anem / mit jren vorstedten.
+6:59 Aus dem stam Asser / Masal / Abdon /
+6:60 Hukok vnd Rehob / mit jren vorstedten.
+6:61 Aus dem stam Naphthali / Kedes in Galilea / Hammon vnd Kiriathaim mit jren vorstedten.
+6:62 DEN andern kindern Merari gaben sie aus dem stam Sebulon / Rimono vnd Thabor mit jren vorstedten.
+6:63 Vnd jenseid dem Jordan gegen Jeriho / gegen der Sonnen auffgang am Jordan / aus dem stam Ruben / Bezer in der wüsten / Jahza /
+6:64 Kedemoth vnd Mepaath mit jren vorstedten.
+6:65 Aus dem stam Gad / Ramoth in Gilead / Mahanaim /
+6:66 Hesbon vnd Jeaser mit jren vorstedten.

@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 87
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+87:1 Ein Psalmlied der Kinder Korah. Sie ist fest gegründet auff den heiligen Bergen /
+87:2 Der HERR liebet die thor Zion / vber alle wonunge Jacob.
+87:3 HErrliche ding werden in dir gepredigt / Du stad Gottes / Sela.
+87:4 JCh wil predigen lassen Rahab vnd Babel / das sie mich kennen sollen / Sihe / die Philister vnd Tyrer sampt dem Moren werden daselbs geborn.
+87:5 Man wird zu Zion sagen / Das allerley Leute drinnen geborn werden / Vnd das Er der Höheste sie bawe.
+87:6 DEr HERR wird predigen lassen in allerley Sprachen / Das der etliche auch daselbs geborn werden / Sela.
+NOTE: Zu Zion.
+87:7 Vnd die Senger wie am Reigen / Werden alle in dir singen eins vmbs ander.

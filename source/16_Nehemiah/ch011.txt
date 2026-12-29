@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Nehemiah (Nehemia) 11
+# German short name: Neh
+# Folder: 16_Nehemiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 VND die Obersten des volcks woneten zu Jerusalem / Das ander Volck aber worffen das Los drumb / das vnter zehen ein teil gen Jerusalem in die heilige Stad zögen zu wonen / vnd neun teil in den Stedten.
+11:2 Vnd das volck segenet alle die Menner / die freiwillig waren zu Jerusalem zu wonen.
+11:3 DJS sind die Heubter in der Landschafft die zu Jerusalem woneten. Jn den stedten Juda aber wonete ein jglicher in seinem Gut das in jren Stedten war / Nemlich / Jsrael / Priester / Leuiten / Nethinim / vnd die kinder der knechte Salomo.
+11:4 Vnd zu Jerusalem woneten etliche der kinder Juda vnd BenJamin. Von den kindern Juda / Athaja der son Vsia / des sons Sacharja / des sons Amarja / des sons Sephatja / des sons Mahelaleel / aus den kindern Parez.
+11:5 Vnd Maeseja der son Baruch / des sons ChalHose / des sons Hasaja / des sons Adaja / des sons Joiarib / des sons Sacharja / des sons Siloni.
+11:6 Aller kinder Parez / die zu Jerusalem woneten waren vierhundert vnd acht vnd sechzig redliche Leute.
+11:7 DJS sind die kinder BenJamin / Sallu / der son Mesullam / des sons Joed / des sons Pedaja / des sons Kolaja / des sons Maeseja / des sons Jthiel / des sons Jesaja.
+11:8 Vnd nach jm Gabai / Sallai / neun hundert vnd acht vnd zwenzig.
+11:9 Vnd Joel der son Sichri / war jr Vorsteher / Vnd Juda der son Hasnua / vber das ander teil der Stad.
+11:10 VON den Priestern woneten / Jedaja der son Joiarib Jachin.
+11:11 Saraja der son Hilkia / des sons Mesullam / des sons Zadok / des sons Meraioth / des sons Ahitob / war Fürst im hause Gottes.
+11:12 Vnd seine brüder die im Hause schafften / der waren acht hundert vnd zwey vnd zwenzig. Vnd Adaja der son Jeroham / des sons Plalia / des sons Amzi / des sons Sacharja / des sons Pashur / des sons Malchia.
+11:13 Vnd seine brüder / Obersten vnter den Vetern waren zwey hundert vnd zwey vnd vierzig. Vnd Amassai der son Asareel / des sons Ahusai / des sons Mesillemoth / des sons Jmmer /
+11:14 Vnd seine brüder / gewaltige Leute / waren hundert vnd acht vnd zwenzig. Vnd jr Vorsteher war Sabdiel der son Gedolim.
+11:15 VON den Leuiten / Sesmaja der son Hasub / des sons Asrikam / des sons Hasabja / des sons Bunni.
+11:16 Vnd Sabthai vnd Josabad aus der Leuiten öbersten / an den eusserlichen geschefften im hause Gottes.
+11:17 Vnd Mathanja der son Micha / des sons Sabdi / des sons Assaph / der das Heubt war / Danck an zu heben zum Gebet. Vnd Babukja der ander vnter seinen brüdern / vnd Abda der son Sammua des sons Galal / des sons Jedithun.
+11:18 Aller Leuiten in der heiligen Stad / waren zwey hundert vnd vier vnd achzig.
+11:19 Vnd die Thorhüter / Akub vnd Talmon / vnd jre brüder / die in den thoren hütten / waren hundert vnd zwey vnd siebenzig.
+11:20 Das ander Jsrael aber / Priester vnd Leuiten / waren in allen stedten Juda / ein jglicher in seinem Erbteil.
+11:21 VND die Nethinim woneten an Ophel / vnd Ziha vnd Gispa gehöreten zu den Nethinim.
+11:22 Der Vorsteher aber vber die Leuiten zu Jerusalem war Vsi der son Bani / des sons Hasabja / des sons Mathanja / des sons Micha. Aus den kindern Assaph waren Senger vmb das geschefft im hause Gottes /
+11:23 Denn es war des Königes gebot vber sie / das die Senger trewlich handelten ein jglichen tag sein gebür.
+11:24 Vnd Pethaja der son Mesesabeel aus den kindern Serah des sons Juda / war Befelhhaber des Königes zu allen Geschefften an das Volck.
+11:25 VND der kinder Juda / die aussen auff den dörffern auff jrem lande waren / woneten etliche zu KiriathArba vnd in jren töchtern / vnd zu Dibon / vnd in jren töchtern vnd zu Kapzeel / vnd in jren dörffern /
+11:26 vnd zu Jesua / Molada / Bethpalet /
+11:27 Hazarsual / Berseba / vnd jren töchtern /
+11:28 vnd zu Ziklag vnd Mochona / vnd jren töchtern /
+11:29 vnd zu Enrimmon / Zarega / Jeremuth /
+11:30 Sanoah / Adullam / vnd jren dörffern / zu Lachis vnd auff jrem felde / zu Aseka / vnd in jren töchtern. Vnd lagerten sich von Berseba an / bis ans tal Hinnom.
+11:31 DJE kinder BenJamin aber von Gaba / woneten zu Michmas / Aia / BethEl / vnd jren töchtern /
+11:32 vnd zu Anathoth / Nob / Ananja /
+11:33 Hazor / Rama / Githaim /
+11:34 Hadid / Ziboim / Neballat /
+11:35 Lod / Ono / vnd im Zimmertal.
+11:36 Vnd etliche Leuiten / die teil in Juda hatten / woneten vnter BenJamin.

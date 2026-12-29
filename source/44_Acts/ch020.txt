@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 20
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 DA nu die Empörunge auffgehöret / rieff Paulus die Jünger zu sich / vnd segenet sie / vnd gieng aus zu reisen in Macedonian.
+20:2 Vnd da er die selbigen Lender durchzoch / vnd sie ermanet hatte mit vielen worten / kam er in Griechenland / vnd verzog alda drey monden.
+20:3 Da aber jm die Jüden nachstelleten / als er in Syrien wolt faren / ward er zu rat / wider vmb zu wenden durch Macedonian.
+20:4 Es zogen aber mit jm bis in Asia / Sopater von Berrhoen / von Thessalonica aber Aristarchus vnd Secundus / vnd Gaius von Derben / vnd Timotheus / Aus Asia aber Tychicus vnd Trophimus.
+NOTE: Sopater. Aristarchus. Secundus. Gaius. Timotheus. Tychicus. Trophimus.
+20:5 Diese giengen vor an vnd harreten vnser zu Troada /
+20:6 Wir aber schiffeten nach den Ostertagen von Philippen bis an den fünfften tag / vnd kamen zu jnen gen Troada / vnd hatten da vnser wesen sieben tage.
+20:7 AVff einen Sabbath aber / da die Jünger zusamen kamen / das Brot zu brechen / prediget jnen Paulus / vnd wolte des andern tages ausreisen / vnd verzoch das wort bis zu mitternacht.
+20:8 Vnd es waren viel Fackeln auff dem Söller / da sie versamlet waren.
+20:9 Es sas aber ein Jüngling / mit namen Eutichus / in einem fenster / vnd sanck in einen tieffen Schlaff / die weil Paulus redet / vnd ward tod auffgehaben.
+NOTE: Eutichus vom tod erweckt etc.
+20:10 Paulus aber gieng hinab / vnd fiel auff jn / vmbfieng jn / vnd sprach / Machet kein getümel / denn seine Seele ist in jm.
+20:11 Da gieng er hin auff / vnd brach das Brot vnd beis an / vnd redet viel mit jnen / bis der tag anbrach / vnd also zoch er aus.
+20:12 Sie brachten aber den Knaben lebendig / vnd wurden nicht wenig getröstet.
+20:13 WJr aber zogen vor an auff dem Schiff / vnd furen gen Asson / vnd wolten daselbs Paulum zu vns nemen / Denn er hatte es also befolhen vnd er wolte zu fusse gehen.
+20:14 Als er nu zu vns schlug zu Asson / namen wir jn zu vns / vnd kamen gen Mitylenen.
+20:15 Vnd von dannen schifften wir / vnd kamen des andern tages hin gegen Chion. Vnd des folgenden tages stiessen wir an Samon / vnd blieben in Trogilion. Vnd des nehesten tages kamen wir gen Mileto /
+20:16 Denn Paulus hatte beschlossen / fur Epheso vber zu schiffen / das er nicht müste in Asia zeit zubringen / Denn er eilet / auff den Pfingstag zu Jerusalem zu sein / so es jm müglich were.
+20:17 ABer von Mileto sandte er gen Ephesum / vnd lies foddern die Eltesten von der Gemeine.
+20:18 Als aber die zu jm kamen / sprach er zu jnen / Jr wisset von dem ersten tage an / da ich bin in Asiam komen / wie ich alle zeit bin bey euch gewesen /
+NOTE: Ermanung Pauli an die Eltesten etc.
+20:19 vnd dem HErrn gedienet / mit aller demut / vnd mit viel threnen vnd anfechtungen / die mir sind widerfaren / von den Jüden / so mir nachstelleten /
+20:20 wie ich nichts verhalten habe / das da nützlich ist / das ich euch nicht verkündiget hette / vnd euch geleret öffentlich vnd sonderlich /
+20:21 Vnd hab bezeuget / beide den Jüden vnd Griechen / die Busse zu Gott / vnd den Glauben an vnsern HErrn Jhesu.
+20:22 VND nu sihe / Jch im Geiste gebunden / fahre hin gen Jerusalem / weis nicht was mir daselbs begegnen wird /
+20:23 On das der heilige Geist / in allen Stedten bezeuget / vnd spricht / Bande vnd trübsal warten mein daselbs.
+20:24 Aber ich achte der keines / Jch halte mein Leben auch nicht selbs thewr / Auff das ich volende meinen Lauff mit freuden / vnd das Ampt / das ich empfangen habe von dem HErrn Jhesu / zu bezeugen das Euangelium von der gnade Gottes.
+20:25 Vnd nu sihe / Jch weis / das jr mein Angesichte nicht mehr sehen werdet / alle die / durch welche ich gezogen bin / vnd geprediget habe das reich Gottes.
+20:26 Darumb zeuge ich euch an diesem heutigen tage / Das ich rein bin von aller Blut /
+20:27 Denn ich habe euch nichts verhalten / das ich nicht verkündiget hette / alle den rat Gottes.
+20:28 SO habt nu acht auff euch selbs / vnd auff die gantze Herd / vnter welche euch der heilige Geist gesetzt hat zu Bischouen / zu weiden die gemeine Gottes / welche er durch sein eigen Blut erworben hat.
+20:29 Denn das weis ich das nach meinem Abschied werden vnter euch komen grewliche Wolffe / die der Herde nicht verschonen werden.
+20:30 Auch aus euch selbs werden auffstehen Menner / die da verkerete Lere reden / die Jünger an sich zu ziehen.
+20:31 Darumb seid wacker vnd dencket dar an / das ich nicht abgelassen habe / drey jar / tag vnd nacht / einen jglichen mit threnen zuuermanen.
+20:32 VND nu / lieben Brüder / Jch befelb euch Gott vnd dem Wort seiner gnaden / der da mechtig ist / euch zu erbawen vnd zugeben das Erbe vnter allen die geheiliget werden.
+20:33 Jch habe ewer keines Silber noch Gold noch Kleid begert /
+20:34 Denn jr wisset selber / das mir diese Hende zu meiner Notdurfft / vnd derer / die mit mir gewesen sind / gedienet haben.
+20:35 Jch habs euch alles gezeiget / Das man also erbeiten müsse / vnd die Schwachen auffnemen / Vnd gedencken an das wort des HErrn Jhesu / das er gesagt hat / Geben ist seliger denn nemen.
+20:36 VNd als er solchs gesagt / kniet er nider / vnd betet mit jnen allen.
+20:37 Es ward aber viel weinens vnter jnen allen / vnd fielen Paulo vmb den Hals vnd küsseten jn /
+20:38 Am allermeist betrübt vber dem wort das er sagete / Sie würden sein Angesicht nicht mehr sehen. Vnd geleiten jn in das Schiff.

@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 2
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 When Jhesus was born at Bethlehem, in the Jewish land, in the time of king Herodis, see, the wise came from the morning-land to Jerusalem, and said,
+NOTE: Those whom St. Matthew names Magos were nature-knowers and priests.
+2:2 Where is the newborn king of the Jews? We have seen his star in the morning-land, and have come to pray to him.
+2:3 When king Herodes heard that, he was frightened, and with him the whole of Jerusalem.
+2:4 And he had all the high priests and the Scripture-learned among the people gathered, and inquired of them where Christus should be born.
+2:5 And they told him, At Bethlehem in the Jewish land. For thus it stands written through the prophet.
+2:6 And you, Bethlehem in the Jewish land, are by no means the smallest among the princes of Juda. For out of you shall come to me the duke who shall be a lord over my people Jsrael.
+NOTE: Bethlehem was small to look at. Therefore Micah also calls it small. But the evangelist has added "by no means," because it was now raised up, when Christus was born.
+XREF: Mich. 5; Joh. 7.
+2:7 Then Herodes called the wise secretly, and learned diligently from them when the star had appeared.
+2:8 And he directed them to Bethlehem, and said, Move on, and inquire diligently after the little child. And when you find it, tell me again, that I also may come and worship it.
+2:9 When they had now heard the king, they moved on. And see, the star that they had seen in the morning-land went on before them, until it came and stood above where the little child was.
+2:10 When they saw the star, they were highly gladdened,
+2:11 and went into the house, and found the little child with Maria his mother, and fell down, and prayed to it, and opened their treasures, and gifted him gold, frankincense, and myrrh.
+2:12 And God commanded them in a dream that they should not turn back to Herodes. And they moved by another way back into their land.
+2:13 But when they had moved away, see, the angel of the LORD appeared to Joseph in a dream, and said, Stand up, and take the little child and his mother to you, and flee into the land of Egypten, and stay there until I tell you. For it is at hand that Herodes seeks the little child, to do away with it.
+2:14 And he stood up, and took the little child and his mother to himself, by night, and withdrew into the land of Egypten,
+2:15 and stayed there until after the death of Herodis, so that what the LORD has said through the prophet might be fulfilled, who says, Out of Egypten I have called my son.
+XREF: Osee. 11; Num. 23.
+2:16 When Herodes now saw that he was deceived by the wise, he became very wrathful, and sent out, and had all the children at Bethlehem killed, and in all their borders, who were two years old and under, according to the time that he had learned diligently from the wise.
+2:17 Then what is said by the prophet Jeremia is fulfilled, who says,
+2:18 On the mountain-range one has heard a cry, much lamenting, weeping, and howling. Rahel weeps for her children, and would not let herself be comforted, for it was over with them.
+NOTE: St. Matthew has specially drawn in this saying, that through it he indicate how it holds at all times with Christendom. For it always looks, before the world, as if it were over with Christendom. Yet they are wonderfully kept by God against all the power of hell. And one sees here in these children how a right Christian being stands in suffering.
+XREF: Jere. 31.
+2:19 But when Herodes had died, see, the angel of the LORD appeared to Joseph in a dream, in the land of Egypten,
+2:20 and said, Stand up, and take the little child and his mother to you, and move on into the land Jsrael. They are dead who stood after the child's life.
+2:21 And he stood up, and took the little child and his mother to himself, and came into the land Jsrael.
+2:22 But when he heard that Archelaus was king in the Jewish land, in his father Herodis's place, he feared to come there. And in a dream he received a command from God, and moved into the places of the Galilean land,
+2:23 and came, and lived in the city that is called Nazareth, so that what is said through the prophets might be fulfilled, He shall be called Nazarenus.
+XREF: Jesa. 11; Jud. 13.

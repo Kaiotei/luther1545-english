@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 11
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And Holofernes said to her, Be of good courage, and do not fear; for I have never done harm to any human who has given himself over under king NebucadNezar.
+11:2 And if your people had not despised me, I would never have lifted up a spear against them.
+11:3 Now tell me why you have turned away from them, and come to me.
+11:4 Judith answered him and said, You would hear your maidservant graciously. If you do as your maidservant will show you, the LORD will give you good luck and victory.
+11:5 God give good luck and welfare to NebucadNezar, the king of the whole land, who has sent you out to punish all the disobedient. For you can make subject to him not alone the people, but also all the beasts on the land.
+11:6 For your understanding and wisdom is highly famed in all the world, and everyone knows that you are the mightiest prince in the whole kingdom, and your good rule is praised everywhere.
+11:7 So we also know what Achior said, and how you dealt with him against that.
+11:8 For our God is so angered over our sins that he has had it proclaimed through his prophets that he will punish the people for the sake of their sins.
+11:9 Because the people of Jsrael now know that they have angered their God, they are terrified before you.
+11:10 Besides they suffer great hunger, and must languish for thirst.
+11:11 And they now intend to slaughter their cattle, that they may drink its blood, and to eat the holy offering, of grain, wine, and oil, which God has forbidden them, so that they should not even touch it. Therefore it is sure that they must perish, because they do such.
+11:12 And because I know that, I have fled from them. And the LORD has sent me to you, that I should show you such.
+11:13 For though I have come to you, yet I have not for that fallen away from God, but will still serve my God with you. And your maidservant will go out and worship God. He will reveal to me when he will give them their wage for their sins. Then I will come and show it to you, and lead you through the middle of Jerusalem, so that you have all the people of Jsrael like sheep that have no shepherd. And not a dog will dare to bark at you; for God has revealed that to me,
+11:14 because he is angered over them, and has sent me that I show it to you.
+11:15 This speech pleased Holoferni and his servants well. And they wondered at her wisdom, and said among one another,
+11:16 The equal of the woman is not on earth, for beauty and wisdom.
+11:17 And Holofernes said to her, God has so arranged it, that he has sent you here before the people came into my hand. If your God now carries out such as you have said, then he shall also be my God. And you shall become great with king NebucadNezar, and your name shall be praised in the whole kingdom.

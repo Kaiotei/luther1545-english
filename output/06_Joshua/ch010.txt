@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 10
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 But when Adoni Zedek, the king of Jerusalem, heard that Josua had won Ai and banned it, and had done to Ai together with its king just as he had done to Jeriho and its king, and that those of Gibeon had made peace with Jsrael and had come among them,
+NOTE: AdoniZedek.
+10:2 they were very afraid (for Gibeon was a great city, like a royal city, and greater than Ai, and all its citizens fit for battle).
+NOTE: Gibeon.
+10:3 He sent to Hoham the king of Hebron, and to Piream the king of Jarmuth, and to Japhia the king of Lachis, and to Debir the king of Eglon, and had them told:
+10:4 Come up to me and help me, that we strike Gibeon; for it has made peace with Josua and the children of Jsrael.
+10:5 Then the five kings of the Amorites came together and went up, the king of Jerusalem, the king of Hebron, the king of Jarmuth, the king of Lachis, the king of Eglon, with all their army-camp, and besieged Gibeon and fought against it.
+10:6 But those of Gibeon sent to Josua into the camp at Gilgal and had him told: Do not draw your hand away from your servants. Come up to us quickly; rescue and help us. For all the kings of the Amorites who dwell on the mountains have struck together against us.
+10:7 Josua went up from Gilgal, and all the war-people with him, and all the men fit for battle.
+NOTE: Josua rescues the Gibeonites and strikes 5 kings.
+10:8 And the LORD said to Josua: Do not fear them, for I have given them into your hands. No one among them will be able to stand before you.
+10:9 So Josua came upon them suddenly; for the whole night he went up from Gilgal.
+10:10 But the LORD terrified them before Jsrael, so that they struck a great slaughter at Gibeon, and chased after them the way up to BethHoron, and struck them as far as Aseka and Makeda.
+10:11 And when they fled before Jsrael on the way down to BethHoron, the LORD let a great hail fall from heaven on them as far as Aseka, so that they died; and many more of them died from the hail than the children of Jsrael slain with the sword.
+NOTE: Great hail.
+10:12 Then Josua spoke with the LORD on the day when the LORD gave over the Amorites before the children of Jsrael, and said before Jsrael present: Sun, stand still at Gibeon, and moon in the valley Aialon.
+NOTE: The sun stands still.
+10:13 Then the sun and the moon stood still until the people avenged themselves on their enemies. Is this not written in the book of the godly? So the sun stood in the midst of heaven and delayed going down a whole day.
+10:14 And there was no day like this, neither before nor after, when the LORD obeyed the voice of a man; for the LORD fought for Jsrael.
+XREF: Eccl. 46.; Jesa. 38.
+10:15 But Josua went back into the camp at Gilgal, and all Jsrael with him.
+10:16 But these five kings had fled and had hidden themselves in the cave at Makeda.
+10:17 Then it was told Josua: We have found the five kings hidden in the cave at Makeda.
+10:18 Josua said: Then roll great stones before the hole of the cave, and appoint men before it to guard them.
+10:19 But you, do not stand still, but chase after your enemies and strike their hindmost, and do not let them come into their cities; for the LORD your God has given them into your hands.
+10:20 And when Josua and the children of Jsrael had completed this very great slaughter on them and struck them entirely, what remained of them came into the fortified cities.
+10:21 So all the people came back into the camp to Josua at Makeda in peace, and no one dared move his tongue against the children of Jsrael.
+10:22 But Josua said: Open the hole of the cave and bring out the five kings to me.
+10:23 They did so and brought the five kings to him out of the cave, the king of Jerusalem, the king of Hebron, the king of Jarmuth, the king of Lachis, the king of Eglon.
+10:24 But when the five kings had been brought out to him, Josua called all Jsrael and said to the chiefs of the war-people who went with him: Come near and tread with your feet on the necks of these kings. And they came near and trod with their feet on their necks.
+10:25 And Josua said to them: Do not fear and do not be terrified; be of good courage and undaunted; for so the LORD will do to all your enemies against whom you fight.
+10:26 And after that Josua struck them and killed them, and hanged them on five trees; and they hung on the trees until evening.
+10:27 But when the sun had gone down, he commanded that one take them from the trees and throw them into the cave in which they had crept away; and they laid great stones before the hole of the cave, which are still there to this day.
+10:28 On that same day Josua also won Makeda and struck it with the edge of the sword, and its king also, and banned them and all the souls that were in it, and let no one remain. And he did to the king of Makeda as he had done to the king of Jeriho.
+10:29 Then Josua and all Jsrael with him went from Makeda to Libna and fought against it.
+10:30 And the LORD gave that same also into the hand of Jsrael, with its king. And he struck it with the edge of the sword, and all the souls that were in it, and let no one remain in it. And he did to its king as he had done to the king of Jeriho.
+10:31 After that Josua and all Jsrael with him went from Libna to Lachis, and besieged it and fought against it.
+10:32 And the LORD gave Lachis also into the hands of Jsrael, so that they won it on the second day and struck it with the edge of the sword, and all the souls that were in it, in all things as he had done to Libna.
+10:33 At that same time Horam the king of Geser went up to help Lachis; but Josua struck him with all his people, until no one remained of them.
+10:34 And Josua went from Lachis, together with all Jsrael, to Eglon, and besieged it and fought against it,
+10:35 and won it on that same day, and struck it with the edge of the sword, and banned all the souls that were in it on that same day, in all things as he had done to Lachis.
+10:36 After that Josua went up, together with all Jsrael, from Eglon to Hebron, and fought against it,
+10:37 and won it, and struck it with the edge of the sword, and its king, with all its cities, and all the souls that were in it, and let no one remain, in all things as he had done to Eglon; and he banned it and all the souls that were in it.
+10:38 Then Josua turned back, together with all Jsrael, to Debir, and fought against it,
+10:39 and won it together with its king and all its cities. And they struck them with the edge of the sword and banned all the souls that were in it, and he let no one remain. As he had done to Hebron, so he did also to Debir and its king, and as he had done to Libna and its king.
+10:40 So Josua struck all the land on the mountains, and toward midday, and in the valleys, and by the brooks, with all their kings, and let no one remain, and banned all that had breath, as the LORD, the God of Jsrael, had commanded.
+10:41 And he struck them from Kades Barnea on to Gasa, and the whole land Gosen as far as Gibeon,
+10:42 and won all these kings with their land at one time; for the LORD, the God of Jsrael, fought for Jsrael.
+10:43 And Josua went back into the camp at Gilgal with all Jsrael.

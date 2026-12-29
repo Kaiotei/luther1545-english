@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 18
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 NAch diesem schlug Dauid die Philister vnd demütiget sie / vnd nam Gath vnd jre töchter aus der Phlister hand.
+NOTE: Philister. Moabiter / Hadad Eser / vnd Syrer von Dauid geschlagen.
+XREF: 2. Reg. 8.
+18:2 Auch schlug er die Moabiter / das die Moabiter Dauid vnterthenig wurden vnd Geschenck brachten.
+18:3 ER schlug auch HadadEser / den könig zu Zoba in Hemath / da er hin zoch / sein Zeichen auffzurichten am wasser Phrath.
+18:4 Vnd Dauid gewan jm ab tausent Wagen / sieben tausent Reuter / vnd zwenzig tausent Man zu fuss / Vnd Dauid verlehmet alle Wagen / vnd behielt hundert wagen vberig.
+18:5 VND die Syrer von Damasco kamen dem HadadEser dem könig zu Zoba zu helffen / Aber Dauid schlug derselbigen Syrer zwey vnd zwenzig tausent Man.
+18:6 Vnd legt volck gen Damascon in Syria / Das die Syrer Dauid vnterthenig wurden / vnd brachten jm Geschencke / Denn der HERR halff Dauid wo er hin zoch.
+18:7 Vnd Dauid nam die gülden Schilde die HadadEsers knechte hatten / vnd bracht sie gen Jerusalem.
+18:8 Auch nam Dauid aus den stedten HadadEsers / Tibehath vnd Chun / seer viel ertzs / Da von Salomo das eherne Meer vnd Seulen vnd eherne Gefess machet.
+18:9 VND da Thogu der könig zu Hemath höret / das Dauid alle macht HadadEsers des königs zu Zoba geschlagen hatte /
+18:10 sandte er seinen son Hadoram zum könige Dauid / vnd lies jn grüssen vnd segenen / das er mit HadadEser gestritten vnd jn geschlagen hatte / Denn Thogu hatte einen streit mit HadadEser.
+NOTE: Glück wündschen.
+18:11 AVch alle güldene / silberne / vnd eherne Gefess heiligete der König Dauid dem HERRN mit dem silber vnd golde / das er den Heiden genomen hatte / nemlich den Edomitern / Moabitern / Ammonitern / Philistern vnd Amalekitern.
+18:12 VND Abisai der son Zeruja schlug der Edomiter im Saltztal achzehen tausent.
+NOTE: Edomiter geschlagen.
+18:13 Vnd legt volck in Edomea / das alle Edomiter Dauid vnterthenig waren / Denn der HERR halff Dauid wo er hin zoch.
+18:14 Also regiert Dauid vber das gantz Jsrael / vnd handhabet Gericht vnd Gerechtigkeit alle seinem Volck.
+18:15 JOab der son Zeruja war vber das Heer. Josaphat der son Ahilud war Cantzeler.
+18:16 Zadok der son Ahitob vnd AbiMelech der son Abjathar waren Priester. Sawsa war Schreiber.
+18:17 Benaja der son Joiada war vber die Chrethi vnd Plethi. Vnd die ersten söne Dauid waren dem könige zur hand.
+XREF: 2. Reg. 8.

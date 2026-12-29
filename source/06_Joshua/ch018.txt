@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 18
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 VND es versamlet sich die gantze Gemeine der kinder Jsrael gen Silo / vnd richten daselbs auff die Hütten des Stiffts / vnd das Land war jnen vnterworffen.
+NOTE: Hütten des Stiffts auffgericht zu Silo.
+18:2 Vnd waren noch sieben Stemme der kinder Jsrael / denen sie jr Erbteil nicht ausgeteilet hatten.
+18:3 Vnd Josua sprach zu den kindern Jsrael / Wie lange seid jr so lass das jr nicht hingehet das Land ein zu nemen / das euch der HERR ewr Gott gegeben hat?
+18:4 Schafft euch aus jglichem stam drey Menner / das ich sie sende / vnd sie sich auffmachen / vnd durchs Land gehen / vnd beschreibens nach jren Erbteilen / vnd komen zu mir.
+18:5 TEilet das Land in sieben teil / Juda sol bleiben auff seiner grentze von mittag her / vnd das haus Joseph sol bleiben auff seiner grentze von mitternacht her.
+18:6 Jr aber beschreibt das Land der sieben Teil / vnd bringet sie zu mir hie her / So wil ich euch das Los werffen fur dem HERRN vnserm Gott.
+18:7 Denn die Leuiten haben kein Teil vnter euch / Sondern das Priesterthum des HERRN ist jr Erbteil. Gad aber vnd Ruben / vnd der halbe stam Manasse / haben jr Teil genomen jenseid dem Jordan / gegen dem morgen / das jnen Mose der knecht des HERRN gegeben hat.
+XREF: Num. 3.; Deut. 18.
+18:8 DA machten sich die Menner auff / das sie hin giengen / Vnd Josua gebot jnen / das sie hin wolten gehen das Land zu beschreiben / vnd sprach / Gehet hin vnd durchwandelt das Land / vnd beschreibt es / Vnd kompt wider zu mir / das ich euch hie das Los werffe fur dem HERRN zu Silo.
+18:9 Also giengen die Menner hin / vnd durchzogen das Land / vnd beschriebens auff einen Brieue / nach den stedten / in sieben Teil / vnd kamen zu Josua ins Lager gen Silo.
+18:10 Da warff Josua das Los vber sie zu Silo fur dem HERRN / vnd teilet daselbs das Land aus vnter die kinder Jsrael / einem jglichen sein Teil.
+18:11 VND das Los des stams der kinder BenJamin fiel nach jren Geschlechten / vnd die grentze jres Los gieng aus zwisschen den kindern Juda vnd den kindern Joseph.
+NOTE: Erbteil der kinder BenJamin.
+18:12 Vnd jre Grentze war an der ecken gegen mitternacht vom Jordan an / vnd gehet erauff an der seiten Jeriho / von mitternacht werts / vnd kompt auffs Gebirge gegen abend werts / vnd gehet aus an der wüsten BethAauen.
+18:13 Vnd gehet von dannen gen Lus / an der seiten her an Lus gegen mittag werts / das ist / Bethel / vnd kompt hin ab gen AtarothAdar an dem berge / der vom mittag ligt an dem nidern BethHoron.
+18:14 Darnach neiget sie sich vnd lencket sich vmb zur ecken des abends gegen mittag von dem berge / der fur BethHoron gegen mittag werts ligt / vnd endet sich an KiriathBaal / das ist KiriathJearim / die stad der kinder Juda / Das ist die ecke gegen abend.
+18:15 ABer die ecke gegen mittag ist von KiriathJearim an / vnd gehet aus gegen abend / vnd kompt hin aus zum Wasserbrunnen Nephthoah.
+18:16 Vnd gehet erab an des berges ande / der fur dem tal des sons Hinnam ligt / welchs im grunde Raphaim gegen mitternacht ligt / vnd gehet erab durchs tal Hinnam / an der seiten der Jebusiter am mittage / vnd kompt hinab zum brun Rogel /
+18:17 Vnd zeucht sich von mitternacht werts / vnd kompt hinaus gen EnSemes / vnd kompt hinaus zu den hauffen die gegen Adumim hin auff ligen / vnd kompt erab zum stein Bohen des sons Ruben.
+18:18 Vnd gehet zur seiten hin neben dem gefilde / das gegen mitternacht ligt / vnd kompt hinab auffs gefilde.
+18:19 Vnd gehet an der seiten BethHagla / die gegen mitternacht ligt / vnd ist sein ende an der zunge des Saltzmeers / gegen mitternacht an dem ort des Jordans gegen mittag / Das ist die mittags grentze.
+18:20 ABer die ecke gegen morgen sol der Jordan enden / Das ist das Erbteil der Kinder BenJamin in jren grentzen vmbher / vnter jren Geschlechten.
+18:21 DJe Stedte aber des stams der kinder BenJamin vnter jren Geschlechten sind diese / Jeriho / BethHagla / EmekKeziz /
+18:22 BethAraba / Zemaraim / BethEl /
+18:23 Auim / Hapara / Ophra /
+18:24 CapharAmonai / Aphni / Gaba / Das sind zwelff Stedte vnd jre Dörffer.
+18:25 Gibeon / Rama / Beeroth /
+18:26 Mizpe / Caphira / Moza /
+18:27 Rekem / Jerpeel / Thareala /
+18:28 Zela / Eleph / vnd die Jebusiter / das ist Jerusalem / Gibeath / Kiriath / vierzehen Stedte vnd jre Dörffer / Das ist das Erbteil der kinder BenJamin in jren Geschlechten.

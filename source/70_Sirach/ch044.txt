@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 44
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+44:1 LAsst vns loben die berümbten Leute / vnd vnsere Veter / nach einander.
+44:2 VJel herrlichs dings hat der HERR bey jnen gethan / von anfang durch seine grosse macht.
+44:3 Sie haben jre Königreiche wol regiret / vnd löbliche Thaten gethan. Sie haben weislich geraten vnd geweissaget.
+44:4 Sie haben Land vnd Leute regiert mit rat vnd verstand der Schrifft.
+44:5 Sie haben Musicam gelernet / vnd geistliche Lieder getichtet.
+44:6 Sie sind auch Reich gewest / vnd haben grosse Güter gehabt / vnd im Frieden regieret / weil sie hie gewesen sind.
+44:7 Also sind sie alle zu jren zeiten löblich gewest / vnd bey jrem Leben gerümbt /
+44:8 Vnd die haben ehrlichen Namen hinder sich gelassen.
+44:9 Aber die andern haben keinen rhum / vnd sind vmbkomen / als weren sie nie gewest. Vnd da sie noch lebeten / waren sie eben / als lebeten sie nicht / Vnd jre Kinder nach jnen auch also.
+44:10 ABer jenen heiligen Leute / welcher gerechtigkeit nicht vergessen wird / ist ein gut Erbe blieben / sampt jren Kindern.
+44:11 Jre Nachkomen sind im Bund blieben / vnd vmb jren willen sind jre Kinds kinder jmer fur vnd fur blieben /
+44:12 vnd jr Lob wird nicht vntergehen.
+44:13 Sie sind im Frieden begraben / Aber jr name lebt ewiglich.
+44:14 Die Leute reden von jrer Weisheit /
+44:15 vnd die Gemeine verkündiget jr Lob.
+44:16 Enoch gefiel dem HERRN wol / vnd ist weggenomen / Das er der Welt eine vermanung zur Busse were.
+XREF: Gen. 5.
+44:17 Noe ward erfunden vnstrefflich / vnd zur zeit des zorns / hat er Gnade funden /
+44:18 vnd ist vbrig behalten auff Erden / da die Sindflut kam.
+44:19 Er empfieng den Bund fur die Welt / Das nicht mehr / alles Fleisch durch die Sindflut vertilget werden solt.
+XREF: Gen. 7.
+44:20 Abraham der hochberümbte vater vieler völcker / hat seines gleichen nicht in der Ehre.
+44:21 Er hielt das gesetz des Höhesten / vnd Gott machet mit jm einen Bund / vnd stifftet den selben bund in sein Fleisch / Vnd er ward trewe erfunden / da er versucht ward.
+44:22 Darumb verhies jm Gott mit einem Eide / Das durch seinen Samen / die Heiden solten gesegnet werden / Vnd er wie der staub der Erden / gemehret solt werden /
+44:23 Vnd sein Same erhöhet wie die Sterne / vnd Erben werden / von einem Meer bis ans ander / vnd vom Wasser an / bis an der Welt ende.
+XREF: Gen. 17; Gen. 22; Psal. 72.
+44:24 Vnd hat denselben segen vber alle menschen / vnd den Bund auch also bestetigt mit Jsaac / vmb seines vaters Abrahams willen.
+44:25 Vnd hats auff Jacob komen vnd bleiben lassen /
+44:26 Er hat jn gnediglich gesegnet / vnd das Erbe gegeben / vnd sein Teil abgesondert / vnd in die zwelff Stemme geteilet.

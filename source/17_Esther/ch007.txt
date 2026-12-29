@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Esther (Ester) 7
+# German short name: Est
+# Folder: 17_Esther
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 VND da der König mit Haman kam zum Mal / das die königin Esther zugerichtet hatte /
+7:2 sprach der König zu Esther des andern tages / da er wein getruncken hatte / Was bittestu königin Esther / das man dirs gebe / vnd was fodderstu? Auch das halbe Königreich / es sol geschehen.
+7:3 Esther die Königin antwortet / vnd sprach / Hab ich gnade fur dir funden / o König / vnd gefellet es dem Könige / so gib mir mein Leben vmb meiner bitte willen / vnd mein Volck vmb meines begerns willen.
+7:4 Denn wir sind verkaufft / ich vnd mein volck / das wir vertilget / erwürget vnd vmbbracht werden. Vnd wolt Gott / wir würden doch zu Knechten vnd Megden verkaufft / so wolt ich schweigen / so würde der Feind doch dem Könige nicht schaden.
+7:5 DER könig Ahasueros redet / vnd sprach zu der königin Esther / Wer ist der? oder wo ist der / der solchs in seinen sinn nemen thüre / also zu thun?
+7:6 Esther sprach / Der Feind vnd Widersacher ist dieser böser Haman / Haman aber entsetzet sich fur dem König vnd der Königin.
+7:7 Vnd der König stund auff vom Mal / vnd vom wein / in seinem grim / vnd gieng / in den Garten am hause. Vnd Haman stund auff / vnd bat die königin Esther vmb sein leben / Denn er sahe / das jm ein vnglück vom Könige schon bereitet war.
+7:8 VND da der König wider aus dem Garten am hause / in den Saal / da man gessen hatte / kam / lag Haman an der banck da Esther auffsass / Da sprach der König / Wil er auch die Königin würgen bey mir im Hause? Da das wort aus des Königes munde gieng / verhülleten sie Haman das andlitz.
+7:9 Vnd Harbona der Kemerer einer fur dem Könige sprach / Sihe / es stehet ein Bawm im hause Haman funffzig ellen hoch / den er Mardachai gemacht hatte / der guts fur den König geredt hat. Der König sprach / Lasst jn dran hengen.
+7:10 Also henget man Haman an den bawm den er Mardachai gemacht hatte / da leget sich des Königes zorn.
+NOTE: Haman wird an den baum gehenget / den er Mardachai hatte machen lassen etc.

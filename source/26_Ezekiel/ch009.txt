@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 9
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 VND er rieff mit lauter stim fur meinen ohren / vnd sprach / Lasst erzu komen / die heimsuchung der Stad / Vnd ein jglicher habe ein mördlich Woffen in seiner hand.
+9:2 Vnd sihe / es kamen sechs Menner auff dem wege / vom Oberthor her / das gegen mitternacht stehet / vnd ein jglicher hatte ein schedlich Woffen in seiner hand. Aber es war einer vnter jnen / der hatte Linwad an / vnd einen Schreibzeug an seiner seiten / Vnd sie giengen hinein / vnd traten neben den Ehrenaltar.
+9:3 VND die Herrligkeit des Gottes Jsrael erhub sich von dem Cherub / vber dem sie war / zu der schwelle am Hause / vnd rieff dem / der die Linwad anhatte vnd den Schreibzeug an seiner seiten.
+9:4 Vnd der HERr sprach zu jm / Gehe durch die stat Jerusalem / vnd zeichen mit einem Zeichen an die stirn / die Leute / so da seufftzen vnd jamern vber alle Grewel / so drinnen geschehen.
+9:5 Zu jenen aber sprach er / das ichs höret / Gehet diesem nach durch die Stat / vnd schlahet drein / Ewer augen sollen nicht schonen / noch vbersehen.
+9:6 Erwürget / beide alte / Jünglinge / Jungfrawen / Kinder vnd Weiber / alles tod / Aber die das Zeichen an sich haben / der solt jr keinen anrüren / Fahet aber an / an meinem Heiligthum. Vnd sie fiengen an / an den alten Leuten / so vor dem Hause waren.
+XREF: 1. Pet. 4.
+9:7 VND er sprach zu jnen / Verunreinigt das Haus / vnd macht die Vorhöfe vol todter Leichnam / Gehet her aus / Vnd sie giengen her aus / vnd schlugen in der Stad.
+9:8 Vnd da sie ausgeschlagen hatten / war ich noch vbrig / Vnd ich fiel auff mein Angesichte / schrey vnd sprach / Ah HErr HERR / Wiltu denn alle vbrigen in Jsrael verderben? das du deinen zorn so ausschüttest vber Jerusalem.
+9:9 VND er sprach zu mir / Es ist die missethat des hauses Jsrael vnd Juda all zu seer gros / Es ist eitel gewalt im Lande / vnd vnrecht in der Stad / Denn sie sprechen / Der HERR hat das Land verlassen / vnd der HERR sihet vns nicht.
+9:10 Darumb sol mein Auge auch nicht schonen / wil auch nicht gnedig sein / Sondern ich wil jr Thun auff jren Kopff werffen.
+9:11 Vnd sihe / der Man / der die Linwad anhatte / vnd den Schreibzeug an seiner seiten / antwortet / vnd sprach / Jch hab gethan / wie du mir geboten hast.

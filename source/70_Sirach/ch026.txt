@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 26
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 WOl dem / der ein tugentsam wWeib hat / Des lebet er noch einest so lange.
+26:2 EJn heuslich Weib ist jrem Manne eine freude / Vnd macht jm ein fein rügig Leben.
+26:3 EJn tugendsam Weib / ist ein edle gabe / vnd wird dem gegeben der Gott fürchtet /
+26:4 Er sey Reich oder Arm / so ists jm ein trost / vnd macht jn allzeit frölich.
+26:5 DRey ding sind schrecklich / vnd das vierde ist grewlich /
+26:6 Verreterey / Auffrhur / vnschüldig Blut vergiessen /
+26:7 welche alle erger sind / denn der Tod.
+26:8 Das ist aber das hertzeleid / Wenn ein Weib wider das ander eiuert / vnd schendet sie bey jederman.
+26:9 WEnn einer ein böse Weib hat / so ists eben / als ein vngleich par Ochsen / die neben ander ziehen sollen.
+NOTE: Die werden selten reich.
+26:10 Wer sie krieget / der krieget ein Scorpion.
+26:11 EJn truncken weib ist eine grosse Plage / Denn sie kan jre schande nicht decken.
+26:12 EJn hürisch Weib / kennet man bey jrem vnzüchtigen Gesicht / vnd an jren Augen.
+26:13 JSt deine Tochter nicht schamhafftig / So halt sie hart / Auff das sie nicht jren mutwillen treibe wenn sie so frey ist.
+26:14 WEnn du merckest / das sie frech vmb sich sihet / So sihe wol darauff / Wo nicht / vnd sie thut darüber wider dich / So las dichs auch nicht wundern.
+26:15 Wie ein Fussgenger / der durstig ist / lechtzet sie / vnd trinckt das nehest wasser / das sie krieget / vnd setzet sich / wo sie einen Stock findet / vnd nimpt an / was jr werden kan.
+26:16 EJn freundlich Weib erfrewet jren Man / Vnd wenn sie vernünfftig mit jm vmbgehet / erfrisscht sie jm sein hertz.
+26:17 EJn Weib das schweigen kan / das ist eine gabe Gottes /
+26:18 Ein wol gezogen weib ist nicht zubezalen.
+26:19 ES ist nichts liebers auff erden / denn ein züchtig Weib /
+26:20 Vnd ist nichts köstlichers / denn ein keusches Weib.
+26:21 WJe die Sonne / wenn sie auffgangen ist / in dem hohen Himel des HERRN ein zierde ist / Also ist ein tugentsam Weib eine zierde in jrem Hause.
+26:22 EJn schön Weib / das from bleibt / Jst wie die helle Lampen auff dem heiligen Leuchter.
+NOTE: Er redet vom Leuchter vnd Seulen in der Hütten Mosi.
+26:23 EJn Weib / das ein ein bestendig gemüt hat /
+26:24 Jst wie die gülden Seulen auff den silbern stülen.
+26:25 ZWey stücke sind / die mich verdriessen / vnd das dritte thut mir zorn /
+26:26 Wenn man einen streitbarn Man / zu letzt armut leiden lesst. Vnd die weisen Rete zu letzt veracht.
+26:27 Vnd wer vom rechten Glauben abfellt zum vnrechten glauben / Diesen hat Gott zum schwert verdampt.
+26:28 EJn Kauffman kan sich schwerlich hüten fur vnrecht / vnd ein Kremer fur sünden.

@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 7
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 And this is the law of the guilt offering, and that is the most holy.
+NOTE: Law of the guilt offering.
+7:2 At the place where one slaughters the burnt offering, one shall also slaughter the guilt offering, and sprinkle of its blood round about on the altar.
+7:3 And all its fat one shall offer, the tail and the fat on the entrails,
+7:4 the two kidneys with the fat that is on them at the loins, and the net over the liver, torn off at the kidneys.
+7:5 And the priest shall burn it on the altar as a fire to the LORD. That is a guilt offering.
+7:6 Whatever is male among the priests shall eat it at a holy place, for it is the most holy.
+7:7 As the sin offering, so also shall the guilt offering be; for both of them there shall be one law. And it shall be the priest's who reconciles by it.
+7:8 Whichever priest offers anyone's burnt offering, to him shall belong the hide of that same burnt offering that he has offered.
+7:9 And every food offering that is baked in the oven, or on the grate, or in the pan, shall be the priest's who offers it.
+7:10 And every food offering that is mixed with oil or dry shall be all Aaron's children's, one as the other.
+7:11 And this is the law of the thank offering that one offers to the LORD.
+7:12 If they will make a praise offering, then they shall offer unleavened cakes mixed with oil, and unleavened flat-cakes spread with oil, and roasted cakes of fine flour mixed with oil.
+NOTE: Praise offering, thank offering. These two offerings are counted as one offering. It is called thank offering when they have slaughtered sheep, oxen, etc. Praise offering, when they have added flat-cakes and cakes (like a food offering) to it. And so he names the one by the other, so that it says, flesh of the praise offering, that is (beside the praise offering); likewise, praise offering of the thank offering.
+7:13 But they shall make such an offering on a cake of leavened bread, as the praise offering of his thank offering.
+7:14 And he shall offer one of them all to the LORD as a heave, and it shall be the priest's who sprinkles the blood of the thank offering.
+7:15 And the flesh of the praise offering in his thank offering shall be eaten the same day that it is offered, and nothing shall be left over until the morning.
+7:16 And if it be a vow or a free-will offering, then it shall be eaten the same day that it is offered; but if anything remains over to the next day, one shall still eat it.
+7:17 But what remains over of offered flesh on the third day shall be burned with fire.
+7:18 And if anyone on the third day will eat of the offered flesh of his thank offering, then he who offered it will not be acceptable, nor will it be reckoned to him, but it will be an abomination. And whatever soul will eat of it is guilty of a misdeed.
+7:19 And the flesh that touches anything unclean shall not be eaten, but burned with fire. Whoever is clean of body shall eat of the flesh.
+7:20 And whatever soul will eat of the flesh of the thank offering that belongs to the LORD, its uncleanness be on it, and it will be rooted out from its people.
+7:21 And when a soul touches anything unclean, whether it be an unclean human, livestock, or whatever else is abominable, and eats of the flesh of the thank offering that belongs to the LORD, it will be rooted out from its people.
+7:22 And the LORD spoke with Mose and said,
+7:23 Speak with the children of Jsrael and say: You shall eat no fat of the ox, lambs, and goats.
+NOTE: Fat and blood one shall not eat.
+7:24 But the fat of a carcass, and of what is torn by wild beasts, make for yourselves into every kind of use; but eat it you shall not.
+7:25 For whoever eats the fat of the livestock that is given to the LORD as an offering, that same soul shall be rooted out from its people.
+7:26 You shall also eat no blood, neither of livestock nor of birds, wherever you dwell.
+7:27 Whatever soul would eat any blood, it shall be rooted out from its people.
+XREF: Leui. 3.; Gen. 9.; Leui. 3.; Leui. 17.; Leui. 19.; Deut. 12.
+7:28 And the LORD spoke with Mose and said,
+7:29 Speak with the children of Jsrael and say: Whoever will make his thank offering to the LORD shall also bring with it what belongs to the thank offering to the LORD.
+7:30 But he shall bring it near with his own hand to the offering of the LORD; namely, the fat on the breast he shall bring, together with the breast, that they become a wave before the LORD.
+7:31 And the priest shall burn the fat on the altar, and the breast shall be Aaron's and his sons'.
+7:32 And the right shoulder they shall give to the priest as a heave from their thank offerings.
+7:33 And whichever among Aaron's sons offers the blood of the thank offerings and the fat, to him shall the right shoulder be for his part.
+7:34 For the wave-breast and the heave-shoulder I have taken from the children of Jsrael from their thank offerings, and have given them to Aaron the priest and his sons as an eternal right.
+7:35 This is the anointing of Aaron and his sons, from the offerings of the LORD, on the day when they were delivered over to be priests to the LORD,
+7:36 when the LORD commanded, on the day when he anointed them, that it should be given to him from the children of Jsrael as an eternal right, to all their descendants.
+7:37 And this is the law of the burnt offering, of the food offering, of the sin offering, of the guilt offering, of the filling offerings, and of the thank offerings,
+7:38 which the LORD commanded Mose on the mount Sinai, on the day when he commanded him to the children of Jsrael to offer their offerings to the LORD in the wilderness of Sinai.

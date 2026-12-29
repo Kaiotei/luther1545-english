@@ -1,0 +1,441 @@
+GLOSSARY
+Luther 1545 (Letzte Hand) — required English renderings
+
+USER_LAW.txt overrides this file. These lines are helpers for his German
+words, not permission to substitute an English Bible technical term.
+If a line below does that, translate the German and correct this file.
+Use these English words for the German terms below, including the old
+spellings and inflected forms that appear in the 1545 text. If a term has a
+context exception, follow the exception only in that case.
+
+Add new terms as you go (see the end of this file). Once a term is added,
+use it from that chapter forward, and go back to earlier chapters only if
+the new choice would otherwise leave the book inconsistent.
+
+
+THEOLOGICAL TERMS
+-----------------
+allein / alleine / alleyn
+    alone
+    Never omit this word, especially in "alleine durch den Glauben"
+    (by faith alone / through faith alone) and similar formulas.
+
+Glaube / Glaub / glaub / gleuben / gleubet / gleubten
+    faith (noun); to believe / to have faith (verb)
+    "aus dem Glauben" / "durch den Glauben" = by faith / through faith.
+    "an Jhesum gleuben" = believe in Jhesum (names as printed).
+
+Gnade / Gnaden
+    grace
+    "aus Gnaden" / "aus seiner Gnade" = by grace. Not "favor."
+
+Gerechtigkeit
+    righteousness
+    "Gerechtigkeit Gottes" / "Gerechtigkeit, die fur Gott gilt" =
+    the righteousness of God / the righteousness that avails before God.
+    Do not render this noun as "justice" unless the sentence is clearly
+    about a court or a just verdict rather than saving righteousness.
+
+gerecht
+    righteous
+    "gerecht werden" = become righteous. Not "be justified."
+    "gerecht machen" = make righteous. Not "justify," unless the verb
+    on the page is rechtfertigen.
+    "der Mensch gerecht werde" = that a human become righteous.
+
+rechtfertigen / rechtfertiget
+    to justify / justifies
+
+Gesetz / Gesetze / gesetzes
+    the Law
+    Capitalize when it means the Mosaic Law or "the Law" as a theological
+    counterpart to the Gospel. "des Gesetzes werck" / "werck des Gesetzes"
+    = works of the Law.
+
+Werck / Werk / werck
+    work / works
+    "gute werck" = good works. "on verdienst" often travels with this:
+    without merit.
+
+Euangelium / Evangelium
+    Gospel
+    Not "good news," even though that is the meaning. Keep "Gospel."
+
+Busse / Buße / busse / busse thun / Busse thun
+    repentance; to repent
+    Never "penance" or "do penance." Luther means a change of heart and
+    life, not a sacramental penalty.
+
+selig / Seligkeit
+    blessed / blessedness or saved / salvation, by context
+    "Selig sind" (Beatitudes and similar) = Blessed are.
+    "selig werden" / "selig wird" = be saved / is saved.
+    "Seligkeit" in a saving sense = salvation; when the sense is the
+    state of the blessed, "blessedness" is allowed.
+
+Heiland
+    Savior
+    Luther's characteristic title for Christ. Not "deliverer" here.
+
+heiliger Geist / heiligen Geist / der Geist Gottes
+    Holy Spirit; the Spirit of God
+    "Geist" alone may be "Spirit" or "spirit" by context (the Holy Spirit,
+    the human spirit, or a wind/spirit). Genesis 1:2 in this edition is
+    the Spirit of God; Luther's note there says so.
+
+Wort / das Wort Gottes
+    Word / the Word of God
+    Capitalize Word when it is the divine Word or, in John 1, the Word
+    who is Christ. Ordinary human words are "word."
+
+Gemeine / Gemein
+    congregation
+    Luther's ordinary word for the gathered people of God. Do not render
+    this as "church" unless the German is Kirche.
+
+Kirche
+    church
+
+Anfechtung / Anfechtungen
+    spiritual trial
+    A distinctive Lutheran word: assault, anguish, or testing of faith,
+    not a small everyday bother. "Temptation" is too narrow if used alone.
+    "trial" or "spiritual trial" is the default; "temptation" only when
+    the sense is clearly being enticed to sin, and even then "Versuchung"
+    is the usual word for that.
+
+Versuchung
+    temptation
+
+Fleisch
+    flesh
+    Keep the Pauline contrast "flesh" and "Spirit." Do not modernize to
+    "human nature" or "self."
+
+Welt
+    world
+
+Mensch / Menschen
+    human / humans
+    Keeps Luther's distinction from Man / Menner (man, men, husband).
+    Set phrase "des menschen Son" = the son of man.
+
+Gewissen
+    conscience
+
+Sünde / Sunde / Sünden / Sünder
+    sin / sins / sinner
+    "SVNDE VERGJBT" or similar emphasized typography = "forgives sin."
+
+Missetat
+    iniquity / misdeed
+
+Vbertretung / Übertretung / vbertreten
+    transgression / to transgress
+
+Schuld
+    guilt or debt, by context
+
+vergeben / Vergebung
+    to forgive / forgiveness
+
+Erlöser / erlösen / Erlösung
+    Redeemer / to redeem / redemption
+
+Versönung / Versöhnung / versönen
+    reconciliation / to reconcile
+
+Mittler
+    mediator
+
+Fürsprecher / Fursprecher
+    advocate
+
+Tröster / Troster
+    Comforter
+    (the Holy Spirit as Paraclete). Not "helper" or "advocate" here;
+    "advocate" is reserved for Fürsprecher.
+
+Barmherzigkeit / barmhertzig
+    mercy / merciful
+
+Zorn
+    wrath
+
+Friede
+    peace
+
+Freude
+    joy
+
+Trost
+    comfort
+
+Liebe / lieben
+    love / to love
+
+Hoffnung
+    hope
+
+Weisheit
+    wisdom
+
+Furcht / furcht Gottes
+    fear / the fear of God
+
+Demut / demütig
+    humility / humble
+
+Hoffart
+    pride / haughtiness
+
+Verdienst
+    merit
+    "on verdienst" = without merit.
+
+verheissen / Verheissung / Verheißung
+    to promise / promise
+
+Bund
+    covenant
+
+Testament
+    testament
+
+erwehlen / erwählen / Erwelung
+    to elect / to choose / election
+    When God is the subject of saving choice, "elect" is right.
+    Ordinary human choosing may be "choose."
+
+berufen
+    to call
+
+verstocken
+    to harden
+
+bekehren / Bekehrung
+    to convert / conversion; to turn
+
+heiligen / Heiligung
+    to sanctify / sanctification
+
+newe Geburt / Wiedergeburt / von Gott geboren
+    new birth / regeneration / born of God
+
+ewiges Leben / das ewige Leben
+    eternal life
+
+Verdammnis / verdammen
+    damnation / to condemn
+
+Helle / Hölle / Hel
+    hell
+
+Himel / Himmel / Himelreich / Himmelreich
+    heaven / the kingdom of heaven
+    "Reich Gottes" = the kingdom of God.
+
+jüngster Tag / jungster Tag
+    the Last Day
+
+Gericht
+    judgment
+
+Creutz / Kreuz
+    cross
+
+aufferstehen / Auferstehung / aufferstehen
+    to rise / resurrection
+
+Tauffe / Taufe / teuffen / taufen
+    baptism / to baptize
+
+Abendmahl
+    the Lord's Supper
+
+Sacrament / Sakrament
+    sacrament
+
+Brot / Brodt
+    bread
+
+Wein
+    wine
+
+Kelch
+    cup
+
+
+OFFICES, PEOPLE, AND NAMES OF GOD
+---------------------------------
+HERR / HERRN / HERRE   (divine name)
+    the LORD
+
+Herr
+    Lord or master, by context (Christ, or a human lord)
+
+Gott
+    God
+
+Vater
+    Father  (capitalize when it is God the Father)
+
+Son / Sohn / Sons
+    Son     (capitalize when it is the Son of God)
+    "eingeboren Son" = only-begotten Son
+
+Allmechtiger / Allmächtiger
+    the Almighty
+
+Teufel / Teuffel
+    devil
+
+Satan
+    Satan
+
+Widerchrist / Widerchristen
+    Against-Christ / Against-Christs
+    Luther's German word, not the Greek-English "Antichrist".
+    Endechrist (1 John 2:18 note) = End-Christ.
+
+Engel
+    angel
+
+Apostel
+    apostle
+
+Prophet
+    prophet
+
+Jünger / Junger
+    disciple
+
+Prediger / Predigt / predigen
+    preacher / preaching / to preach
+
+Hirte
+    shepherd
+
+Bischof
+    bishop
+
+Elder / Eltester / Ältester / Eltesten
+    elder
+
+Diener
+    servant or minister, by context
+
+Knecht
+    servant
+
+Magd
+    maidservant
+
+Heiden
+    Gentiles when the contrast is with Jews in the New Testament;
+    heathen when the sense is the nations or idol-worshipers, especially
+    in the Old Testament. Do not flatten every instance to one English
+    word if the context clearly differs, but stay consistent inside a
+    given book as far as possible.
+
+Jüden / Juden
+    Jews
+
+Volck / Volk
+    people
+
+Abgott / Abgötterey / Abgötterei / Götze
+    idol / idolatry / idol
+
+Schrift / Schrifft / heilige Schrifft
+    Scripture / the Holy Scripture
+
+
+OTHER RECURRING WORDS
+---------------------
+siehe / Sihe / sihe
+    behold   (in the older biblical address);
+    in modern register, "see" or "look" is also allowed if "behold"
+    would sound like a slip into the archaic register. In archaic
+    register, always "behold."
+
+warlich / wahrlich
+    truly    (archaic register: verily)
+
+Wehe
+    Woe
+
+Amen
+    Amen
+
+on / ohne
+    without
+
+nu / nun
+    now
+
+darumb / darum
+    therefore / for that reason
+
+fur / für
+    for / before  ("fur Gott" = before God; "fur jm" = before him)
+
+Eyfer / Eifer
+    zeal
+
+Geduld
+    patience
+
+Keuschheit
+    chastity
+
+Ehe / Ehebrechen
+    marriage / adultery
+
+Hurerey / Hure
+    fornication / harlot
+
+Beschneidung / unbeschnitten
+    circumcision / uncircumcised
+
+erwürgen / würgen
+    slay / kill / put to death / slaughter
+    Not "strangle" (unless choking/strangling prey, e.g. Nahum 2:13).
+
+anbeten / angebetet
+    worship / worshiped
+    Distinct from beten (pray).
+
+Geschichte / Geschichten
+    event / events / happenings
+    Not "story / stories" or "history."
+
+verdolmetscht
+    interpreted / translated
+    Not "put into German" (which translates verdeutscht).
+
+steupen / gesteupet / gesteupt
+    flog / scourge / beat
+    ENHG stäupen (flog/scourge), never "dust" (which is stäuben/Staub).
+
+
+HOW TO ADD A TERM
+-----------------
+When you meet a recurring word that is not listed here:
+
+1. Decide one English rendering and write it on a new line in this file,
+   with the main German form, common 1545 spelling variants, and a short
+   note if the sense can shift with context.
+2. Use that rendering from then on.
+3. If you later change your mind, update this file and search the already
+   translated chapters for the old English word so the book stays consistent.
+4. Do not add proper names unless Luther's form would otherwise be
+   translated several different ways.
+5. Keep additions short. This file is sent with every chapter, so long
+   commentary here raises the cost of the API run.
+
+Suggested line format:
+
+    German form / variants
+        English rendering
+        Optional one-line note.

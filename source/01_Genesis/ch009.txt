@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 9
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 VND Gott segenet Noah vnd seine Söne / vnd sprach / Seid fruchtbar vnd mehret euch / vnd erfüllet die Erde.
+9:2 Ewerfurcht vnd schrecken sey vber alle Thier auff Erden / vber alle Vogel vnter dem Himel / vnd vber alles was auff dem Erdboden kreucht / vnd alle Fisch im Meer seien in ewer hende gegeben.
+9:3 Alles was sich reget vnd lebet / das sey ewre Speise / wie das grüne Kraut / hab ichs euch alles gegeben.
+9:4 ALleine esset das Fleisch nicht / das noch lebt in seinem Blut /
+9:5 Denn ich wil auch ewrs Leibs blut rechen / vnd wils an allen Thieren rechen / vnd wil des Menschen leben rechen an einem jglichen Menschen / als der sein Bruder ist.
+9:6 WEr Menschen Blut vergeusset / Des Blut sol auch durch Menschen vergossen werden / Denn Gott hat den Menschen zu seinem Bilde gemacht.
+NOTE: Hie ist das weltlich Schwert eingesetzt / Das man die Mörder tödten sol.
+9:7 Seid fruchtbar vnd mehret euch / vnd reget euch auff Erden / das ewer viel drauff werden.
+9:8 VND Gott sagt zu Noah vnd seinen Sönen mit jm /
+NOTE: Gottes Bunde nach der Sindflut mit Noah etc.
+9:9 Sihe / Jch richte mit euch einen Bund auff / vnd mit ewrem Samen nach euch /
+9:10 vnd mit allem lebendigen Thier bey euch / an Vogel / an Vieh / vnd an allen Thieren auff Erden bey euch / von allem das aus dem Kasten gegangen ist / waserley Thier es sind auff Erden.
+9:11 Vnd richte meinen Bund also mit euch auff / Das hinfurt nicht mehr alles Fleisch verderbet sol werden / mit dem wasser der Sindflut / vnd sol hinfurt keine Sindflut mehr komen / die die Erde verderbe.
+9:12 VND Gott sprach / Das ist das Zeichen des Bunds / den ich gemacht habe zwischen mir vnd euch / vnd allem lebendigen Thier bey euch hin furt ewiglich.
+9:13 Meinen Bogen hab ich gesetzt in die wolcken / der sol das Zeichen sein des Bunds / zwischen Mir vnd der Erden.
+9:14 Vnd wenn es kompt / das ich wolcken vber die Erden füre / So sol man meinen Bogen sehen / in den wolcken /
+9:15 Als denn wil ich gedencken an meinen Bund / zwischen Mir vnd euch / vnd allem lebendigen Thier / in allerley Fleisch / Das nicht mehr hin furt eine Sindflut kome / die alles Fleisch verderbe.
+9:16 Darumb sol mein Bogen in den wolcken sein / das ich jn ansehe / vnd gedencke an den ewigen Bund zwischen Gott vnd allem lebendigen Thier in allem Fleisch / das auff Erden ist.
+9:17 Daselb saget Gott auch zu Noah / Dis sey das Zeichen des Bunds / den ich auffgerichtet habe zwischen Mir vnd allem Fleisch auff Erden.
+9:18 DJE söne Noah / die aus dem Kasten giengen / sind diese / Sem / Ham / Japheth / Ham aber ist der Vater Canaan.
+NOTE: Noah Söne.
+9:19 Das sind die drey söne Noah / von denen ist alles Land besetzt.
+9:20 NOah aber fieng an vnd ward ein Ackerman / vnd pflantzte Weinberge.
+9:21 Vnd da er des Weins tranck / ward er truncken / vnd lag in der Hütten auffgedeckt.
+NOTE: Noah truncken.
+9:22 Da nu Ham / Canaans vater / sahe seines Vaters scham / saget ers seinen beiden Brüdern draussen.
+9:23 Da nam Sem vnd Japheth ein Kleid / vnd legten es auff jre beide Schulder / vnd giengen rücklings hin zu / vnd deckten jres Vaters scham zu / Vnd jr angesicht war abgewand / das sie jres Vaters scham nicht sahen.
+9:24 ALS nu Noah erwacht von seinem Wein / vnd erfur / was jm sein kleiner Son gethan hatte /
+9:25 sprach er / Verflucht sey Canaan / vnd sey ein Knecht aller knecht vnter seinen Brüdern.
+NOTE: Fluch vber Canaan.
+9:26 Vnd sprach weiter / Gelobet sey Gott der HERR des Sems / Vnd Canaan sey sein Knecht.
+9:27 Gott breite Japheth aus / vnd las jn wonen in den Hütten des Sems / Vnd Canaan sey sein Knecht.
+9:28 NOah aber lebet nach der Sindflut drey hundert vnd funffzig jar /
+9:29 Das sein gantz Alter ward / neunhundert vnd funffzig jar / vnd starb.
+NOTE: Noah alter 950. jar.

@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 109
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+109:1 A Psalm of Dauid, to sing before. God my boast, do not keep silent.
+109:2 For they have opened their godless and false mouth against me, and speak against me with a false tongue.
+109:3 And they speak venomously against me everywhere, and fight against me without cause.
+109:4 For my loving them, they are against me; but I pray.
+109:5 They show me evil for good, and hatred for love.
+109:6 Set godless men over him, and let Satan stand at his right hand.
+NOTE: Their teaching, life, learning, praying must all be condemned.
+109:7 Whoever lets himself be taught by them, let his life be godless, and let his prayer be sin.
+109:8 Let his days become few, and let another receive his office.
+XREF: Act. 1.
+109:9 Let his children become orphans, and his wife a widow.
+109:10 Let his children go astray and beg, and seek as those who are ruined.
+109:11 Let the usurer suck out all that he has, and let strangers rob his goods.
+109:12 And let no one do him good, and let no one have mercy on his orphans.
+109:13 Let his descendants be rooted out; let their name be exterminated in the second generation.
+109:14 Let the misdeed of his fathers be remembered before the LORD, and let his mother's sin not be blotted out.
+109:15 Let the LORD never let them out of his eyes, and let their remembrance be rooted out on earth,
+109:16 because he had no mercy at all, but persecuted the miserable and poor and the troubled, that he might kill him.
+109:17 And he wanted the curse; it will also come to him. He did not want the blessing; so it will also remain far from him.
+109:18 And he put on the curse like his shirt, and it has gone into his inward parts like water, and like oil into his bones.
+109:19 So let it become to him like a garment that he has on, and like a belt with which he always girds himself.
+109:20 So let it happen from the LORD to those who are against me and speak evil against my soul.
+109:21 But you, Lord LORD, be with me for your name's sake; for your grace is my comfort; rescue me.
+109:22 For I am poor and miserable; my heart is slain within me.
+109:23 I go away like a shadow that is driven off, and am chased away like the locusts.
+109:24 My knees are weak from fasting, and my flesh is lean and has no fat.
+109:25 And I must be their mockery; when they see me, they shake their head.
+109:26 Stand by me, LORD my God; help me according to your grace,
+109:27 that they may become aware that this is your hand, that you, LORD, do this.
+109:28 If they curse, then you bless; if they set themselves against me, then they must come to shame; but let your servant rejoice.
+109:29 Let my adversaries be clothed with reproach, and be dressed with their shame as with a coat.
+109:30 I will greatly thank the LORD with my mouth, and boast of him among many.
+109:31 For he stands at the right hand of the poor, to help him from those who condemn his life.

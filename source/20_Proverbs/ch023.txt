@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 23
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+23:1 WEnn du sitzest vnd issest mit einem Herrn / So mercke / wen du fur dir hast.
+23:2 Vnd setze ein Messer an deine Kele / Wiltu das leben behalten.
+NOTE: Das ist / Beware deine zunge / das du nicht zu viel redest / vnd in fahr drüber komest etc. Denn dis recht ist vntrew / So ist zu hofe falsch brot / da jmer einer den andern vberleugnet vnd vberheuchelt / bis er jn hervnter vnd sich empor bringet. Je mehr mans begert / je ferner es kompt.
+23:3 Wündsche dir nicht seiner Speise / Denn es ist falsch Brot.
+23:4 BEmühe dich nicht Reich zu werden / Vnd las ab von deinen Fündlin.
+23:5 Las deine Augen nicht fliegen dahin / das du nicht haben kanst / Denn das selb macht jm flügel wie ein Adeler / vnd fleucht gen Himel.
+23:6 JSs nicht Brot bey eim Neidischen / Vnd wündsche dir seiner Speise nicht.
+23:7 Denn wie ein Gespenst ist er inwendig / Er spricht / Jss vnd trinck / Vnd sein hertz ist doch nicht an dir.
+NOTE: Das vngewis ist / Wie die brendte in der nacht fliegen / darauff man sich nicht lassen that. Also stellet er sich gütig / vnd ist doch nichts.
+23:8 Deine Bissen die du gessen hattest / mustu ausspeien / Vnd must deine freundliche wort verloren haben.
+23:9 REde nicht fur des Narren ohren / Denn er veracht die Klugheit deiner rede.
+23:10 TReibe nicht zu rück die vorigen grentzen / Vnd gehe nicht auff der Waisen acker.
+23:11 Denn jr Erlöser ist mechtig / Der wird jre sach wider dich ausfüren.
+XREF: Sup. 22.
+23:12 Gib dein Hertz zur zucht / Vnd deine Ohren zu vernünfftiger rede.
+23:13 Las nicht an den Knaben zu züchtigen / Denn / wo du jn mit den Ruten hewest / So darff man jn nicht tödten.
+NOTE: Steupestu jn / so darff jn der Hencker nicht steupen / Es mus doch gesteupet sein / Thuts der Vater nicht / So thuts Meister Hans / da wird nicht anders aus / Niemand ist jm je entlauffen / denn es ist Gottes gericht.
+XREF: Sup. 13.
+23:14 Du hewest jn mit der Ruten / Aber du errettest seine Seele von der Hellen.
+23:15 Mein son so du weise bist / So frewet sich auch mein hertz.
+23:16 Vnd meine nieren sind fro / Wenn deine lippen reden was Recht ist.
+23:17 Dein hertz folge nicht den Sündern / Sondern sey teglich in der furcht des HERRN.
+23:18 Denn es wird her nach gut sein / Vnd dein warten wird nicht feilen.
+23:19 Höre mein Son vnd sey weise / Vnd richte dein hertz in den weg.
+23:20 Sey nicht vnter den Seuffern / vnd Schlemmern.
+23:21 Denn die seuffer vnd schlemmer verarmen / Vnd ein Schleffer mus zurissen Kleider tragen.
+XREF: Sup. 21.
+23:22 Gehorche deinem Vater der dich gezeugt hat / Vnd verachte deine Mutter nicht / wenn sie alt wird.
+23:23 Keuffe Warheit / vnd verkeuffe sie nicht / Weisheit / zucht vnd verstand.
+23:24 EJn Vater des gerechten frewet sich / Vnd wer einen Weisen gezeugt hat / ist frölich drüber.
+23:25 Las sich deinen Vater vnd deine Mutter frewen / Vnd frölich sein die dich gezeuget hat.
+23:26 Gib mir / mein Son / dein hertz / Vnd las deinen augen meine wege wol gefallen.
+23:27 Denn eine Hure ist ein tieffe grube / Vnd die Ehebrecherin ist ein enge grube.
+XREF: Sup. 22.
+23:28 Auch lauret sie wie ein Rauber / Vnd die Vrechen vnter den Menschen samlet sie zu sich.
+23:29 WO ist weh? wo ist leid? wo ist zanck? Wo ist klagen? wo sind wunden on vrsach? wo sind rote Augen?
+23:30 Nemlich wo man beim Wein ligt / Vnd kompt auszusauffen was ein geschenckt ist.
+23:31 Sihe den Wein nicht an / das er so Rot ist / vnd im glase so schön stehet / Er gehet glat ein.
+23:32 Aber dar nach beist er wie eine Schlange / Vnd sticht wie eine Ottern.
+23:33 So werden deine augen nach andern Weibern sehen / Vnd dein hertz wird verkerete ding reden.
+23:34 Vnd wirst sein wie einer der mitten im Meer schlefft / Vnd wie einer schlefft oben auff dem Mastbaum.
+23:35 Sie schlahen mich / Aber es thut mir nicht weh / Sie kloppen mich / Aber ich füle es nicht.
+23:36 Wenn wil ich auffwachen? Das ichs mehr treibe.

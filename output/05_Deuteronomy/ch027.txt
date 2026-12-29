@@ -1,0 +1,37 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 27
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 And Mose, together with the elders of Jsrael, commanded the people and said: Keep all the commandments that I command you today.
+27:2 And at the time when you go over the Jordan into the land that the LORD your God will give you, you shall set up great stones and whitewash them with lime,
+27:3 and write on them all the words of this law when you come over, so that you come into the land that the LORD your God will give you, a land in which milk and honey flow, as the LORD, the God of your fathers, has spoken to you.
+27:4 Now when you go over the Jordan, then you shall set up such stones (of which I command you today) on the mountain Ebal, and whitewash them with lime.
+27:5 And there you shall build to the LORD your God a stone altar over which no iron goes;
+27:6 of whole stones you shall build this altar to the LORD your God, and offer burnt offerings on it to the LORD your God.
+27:7 And you shall offer thank offerings, and eat there and be joyful before the LORD your God.
+27:8 And you shall write on the stones all the words of this law, clearly and distinctly.
+XREF: Exod. 20.; Josu. 8.
+27:9 And Mose, together with the priests, the Levites, spoke with all Jsrael and said: Mark and listen, Jsrael. Today, this day, you have become a people of the LORD your God,
+27:10 that you be obedient to the voice of the LORD your God and do according to his commandments and rights that I command you today.
+27:11 And Mose commanded the people on that same day and said:
+27:12 These shall stand on the mountain Grisim to bless the people when you have gone over the Jordan: Simeon, Leui, Juda, Jsaschar, Joseph, and BenJamin.
+27:13 And these shall stand on the mountain Ebal to curse: Ruben, Gad, Asser, Sebulon, Dan, and Naphthali.
+27:14 And the Levites shall begin and say to everyone of Jsrael with a loud voice:
+27:15 Cursed be whoever makes an idol or cast image, an abomination of the LORD, a work of the craftsman's hands, and sets it up in secret. And all the people shall answer and say: Amen.
+27:16 Cursed be whoever curses his father or mother. And all the people shall say: Amen.
+XREF: Leui. 20.; Math. 15.
+27:17 Cursed be whoever narrows his neighbor's border. And all the people shall say: Amen.
+27:18 Cursed be whoever makes a blind man go astray on the way. And all the people shall say: Amen.
+27:19 Cursed be whoever bends the right of the stranger, the orphan, and the widow. And all the people shall say: Amen.
+27:20 Cursed be whoever lies with his father's wife, so that he uncovers his father's wing. And all the people shall say: Amen.
+27:21 Cursed be whoever lies with any animal. And all the people shall say: Amen.
+27:22 Cursed be whoever lies with his sister, who is his father's or his mother's daughter. And all the people shall say: Amen.
+27:23 Cursed be whoever lies with his mother-in-law. And all the people shall say: Amen.
+27:24 Cursed be whoever strikes his neighbor secretly. And all the people shall say: Amen.
+27:25 Cursed be whoever takes gifts, so that he strikes the soul of the innocent blood. And all the people shall say: Amen.
+27:26 Cursed be whoever does not fulfill all the words of this law, that he do according to them. And all the people shall say: Amen.
+XREF: Gal. 3.

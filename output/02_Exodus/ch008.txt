@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 8
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 And the LORD said to Mose, Say to Aaron, Stretch out your hand with your staff over the brooks and streams and lakes, and let frogs come over Egypt-land.
+8:2 And Aaron stretched his hand over the waters in Egypten, and frogs came up, so that Egypt-land was covered.
+8:3 Then the sorcerers also did so with their conjuring, and let frogs come over Egypt-land.
+XREF: Psal. 78.; Psal. 105.; Sap. 17.
+8:4 Then Pharao summoned Mose and Aaron and said, Ask the LORD for me, that he take the frogs from me and from my people; then I will let the people go, that they may offer to the LORD.
+8:5 Mose said, Have the honor over me, and set me the time when I shall ask for you, for your servants, and for your people, that the frogs be driven from you and from your house, and remain in the stream alone.
+8:6 He said, Tomorrow. He said, As you have said, so that you may learn that there is no one like the LORD our God.
+8:7 So the frogs shall be taken from you, from your house, from your servants, and from your people, and remain in the stream alone.
+8:8 So Mose and Aaron went from Pharao, and Mose cried to the LORD on account of the frogs, as he had promised Pharao.
+8:9 And the LORD did as Mose had said, and the frogs died in the houses, in the courtyards, and in the field.
+8:10 And they heaped them together, here a heap and there a heap, and the land stank of them.
+8:11 But when Pharao saw that he had gotten air, his heart was hardened, and he did not hear them, as the LORD had said.
+8:12 And the LORD said to Mose, Say to Aaron, Stretch out your staff and strike into the dust on the earth, that lice may come in all Egypt-land.
+NOTE: III. Plague: lice.
+8:13 They did so. And Aaron stretched out his hand with his staff and struck into the dust on the earth, and there came lice on the humans and on the cattle; all the dust of the land became lice in all Egypt-land.
+8:14 The sorcerers also did so with their conjuring, to bring forth lice, but they could not. And the lice were both on humans and on cattle.
+8:15 Then the sorcerers said to Pharao, That is God's finger. But the heart of Pharao was hardened, and he did not hear them, as the LORD had said.
+XREF: Luc. 11.
+8:16 And the LORD said to Mose, Get up early tomorrow and step before Pharao; see, he will go out to the water; and say to him, So says the LORD: Let my people go, that they may serve me.
+8:17 If not, see, then I will let all kinds of vermin come over you, your servants, your people, and your house, so that the houses of all the Egyptians and the field and what is on it shall become full of vermin.
+NOTE: What the Greeks call Kynomyia is all evil worms that do harm in the field, caterpillars, flies, butterflies, ants, beetles, burners, and the like vermin that ruins trees and growth.
+8:18 And on that day I will do a special thing with the land Gosen, where my people stay, that there be no vermin there, so that you may become aware that I am the LORD everywhere on earth.
+8:19 And I will set a redemption between my people and your people; tomorrow the sign shall happen.
+8:20 And the LORD did so, and there came much vermin into Pharao's house, into his servants' houses, and over all Egypt-land, and the land was ruined by the vermin.
+8:21 Then Pharao summoned Mose and Aaron and said, Go, offer to your God here in the land.
+8:22 Mose said, It is not fit that we do so. For we would offer the Egyptians' abomination to our God, the LORD. See, if we then offered the Egyptians' abomination before their eyes, would they not stone us?
+8:23 Three days' journey we will go into the wilderness, and offer to the LORD our God, as he has told us.
+XREF: Sap. 16.
+8:24 Pharao said, I will let you go, that you may offer to the LORD your God in the wilderness; alone, that you do not go farther; and ask for me.
+8:25 Mose said, See, when I come out from you, I will ask the LORD that this vermin be taken from Pharao and his servants and his people tomorrow; alone, deceive me no more, that you do not let the people go to offer to the LORD.
+8:26 And Mose went out from Pharao and asked the LORD,
+8:27 And the LORD did as Mose had said, and took the vermin away from Pharao, from his servants, and from his people, so that not one remained.
+8:28 But Pharao hardened his heart that time also, and did not let the people go.

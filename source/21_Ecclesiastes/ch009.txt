@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 9
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 DEnn ich habe solchs alles zu hertzen genomen / zu forschen das alles / Das Gerechte vnd Weisen sind / vnd jr Vnterthan in Gottes hand / Doch kennet kein Mensch weder die liebe noch den hass jrgend eines / den er fur sich hat.
+9:2 ES begegenet einem wie dem andern / Dem Gerechten wie dem Gottlosen / Dem guten vnd reinen wie dem Vnreinen / Dem der opffert / wie dem der nicht opffert. Wie es dem Guten gehet / so gehets auch dem Sünder. Wie es dem Meineidigen gehet / so gehets auch dem der den Eid fürchtet.
+9:3 Das ist ein böse ding vnter allem das vnter der Sonnen geschicht / das einem gehet wie dem andern / Da her auch das hertz der Menschen vol arges wird / vnd Torheit ist in jrem hertzen die weil sie leben / Darnach müssen sie sterben.
+9:4 DEnn bey allen Lebendigen ist das man wündscht / nemlich hoffnung / denn ein lebendiger Hund ist besser / weder ein todter Lewe /
+9:5 Denn die Lebendigen wissen / das sie sterben werden / Die Todten aber wissen nichts / sie verdienen auch nichts mehr / Denn jr gedechtnis ist vergessen /
+NOTE: Das ist / Sie mügen gebessert werden / vnd fur dem Tod erschrecken / Die Todten aber fülen nichts.
+9:6 das man sie nicht mehr liebet / noch hasset / noch neidet / Vnd haben kein Teil mehr auff der Welt / in allem / das vnter der Sonnen geschicht.
+XREF: Jsa. 64.
+9:7 SO gehe hin vnd iss dein Brot mit freuden / trinck deinen wein mit gutem mut / Denn dein werck gefelt Gott.
+9:8 Las deine Kleider jmer weis sein / vnd las deinem heubte Salbe nicht mangeln.
+9:9 Brauche des Lebens mit deinem Weibe / das du lieb hast / so lange du das eitel Leben hast / das dir Gott vnter der Sonnen gegeben hat / so lange dein eitel Leben weret. Denn das ist dein Teil im leben vnd in deiner erbeit / die du thust vnter der Sonnen.
+9:10 Alles was dir furhanden kompt zu thun / das thu frisch / Denn in der Helle da du hin ferest / ist weder werck / kunst / vernunfft noch weisheit.
+9:11 JCH wand mich vnd sahe / wie es vnter der Sonnen zugehet / Das zu lauffen nicht hilfft schnell sein / Zum streit hilfft nicht starck sein / Zur narung hilfft nicht geschickt sein / Zum reichthum hilfft nicht klug sein / Das einer angenem sey / hilfft nicht / das er ein ding wol könne / Sondern alles ligt es an der zeit vnd glück.
+NOTE: Es heisst gerate wol / Noch sol man drumb nicht ablassen / sondern jmer schaffen / vnd Gott das gedeien befelhen.
+9:12 Auch weis der Mensch seine zeit nicht / Sondern wie die Fisch gefangen werden mit eim schedlichen Hamen / Vnd wie die Vogel mit eim Strick gefangen werden / So werden auch die Menschen berückt zur bösen zeit / wenn sie plötzlich vber sie fellt.
+9:13 JCH habe auch diese Weisheit gesehen vnter der Sonnen / die mich gros daucht.
+9:14 Das eine kleine Stad war / vnd wenig Leut drinnen / Vnd kam ein grosser König / vnd belegt sie / vnd bawet grosse Bollwerg drumb.
+9:15 Vnd ward drinnen funden ein armer weiser Man / der die selbe Stad durch seine Weisheit kund erretten / Vnd kein Mensch gedacht des selben armen Mans.
+9:16 Da sprach ich / Weisheit ist ja besser denn stercke / Noch ward des Armen Weisheit veracht / vnd seinen worten nicht gehorcht.
+9:17 Das macht / Der Weisen wort gelten mehr bey den Stillen / denn der Herrn schreien bey den Narren.
+9:18 Denn Weisheit ist besser denn Harnisch / Aber ein einiger Bube verderbet viel guts.
+NOTE: Ein Bube verderbet zu weilen ein gantz Land / mit seinem bösen Rat.

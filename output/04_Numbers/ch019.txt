@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 19
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 And the LORD spoke with Mose and Aaron and said:
+19:2 This manner shall be a law that the LORD has commanded and said: Say to the children of Jsrael that they lead to you a reddish cow without blemish, on which there is no defect, and on which no yoke has ever yet come.
+19:3 And give her to Eleasar the priest; he shall lead her out outside the camp and have her slaughtered there before him.
+XREF: Ebre. 9.
+19:4 And Eleasar the priest shall take of her blood with his finger and sprinkle it straight toward the hut of the foundation seven times,
+19:5 and have the cow burned before him, both her hide and her flesh, and also her blood together with her dung.
+19:6 And the priest shall take cedar-wood and hyssop and rose-red wool, and throw them onto the burning cow.
+19:7 And he shall wash his garments and bathe his body with water, and after that go into the camp, and be unclean until the evening.
+19:8 And he who has burned her shall also wash his garments with water and bathe his body in water, and be unclean until the evening.
+19:9 And a clean man shall gather up the ashes of the cow and pour them outside the camp at a clean place, that they be kept there for the congregation of the children of Jsrael for the sprinkling-water; for it is a sin offering.
+19:10 And that same one who has gathered up the ashes of the cow shall wash his garments and be unclean until the evening. This shall be an eternal right for the children of Jsrael and for the strangers who dwell among you.
+19:11 Now whoever touches any dead human will be unclean seven days.
+19:12 He shall un-sin himself with this on the third day and on the seventh day; so he becomes clean. And if he does not un-sin himself on the third day and on the seventh day, then he will not become clean.
+19:13 But if anyone touches any dead human and will not un-sin himself, he defiles the dwelling of the LORD, and such a soul shall be rooted out from Jsrael; because the sprinkling-water has not been sprinkled over him, he is unclean, as long as he does not let himself be cleansed of it.
+19:14 This is the law when a human dies in the hut: whoever goes into the hut, and everything that is in the hut, shall be unclean seven days.
+19:15 And every open vessel that has no lid nor band is unclean.
+19:16 Also whoever touches in the field one slain with the sword, or a dead person, a human's bone, or grave, he is unclean seven days.
+19:17 So now for the unclean they shall take of the ashes of this burned sin offering, and put flowing water on it in a vessel.
+19:18 And a clean man shall take hyssop and dip it in the water, and sprinkle the hut and all the vessels and all the souls that are in it; so also him who has touched a dead person's bone, or one slain, or a dead person, or a grave.
+19:19 But the clean one shall sprinkle the unclean one on the third day and on the seventh day, and un-sin him on the seventh day. And he shall wash his garments and bathe himself in water; so he becomes clean in the evening.
+19:20 But whoever will be unclean and will not un-sin himself, his soul shall be rooted out from the congregation; for he has defiled the sanctuary of the LORD and is not sprinkled with sprinkling-water; therefore he is unclean.
+19:21 And this shall be an eternal right for them. And also he who has sprinkled with the sprinkling-water shall wash his garments. And whoever touches the sprinkling-water shall be unclean until the evening.
+19:22 And everything that he touches will become unclean; and whatever soul he will touch shall be unclean until the evening.

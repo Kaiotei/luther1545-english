@@ -1,0 +1,72 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 24
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 VND Jhesus gieng hin weg von dem Tempel / vnd seine Jünger traten zu jm / das sie jm zeigeten des Tempels gebew.
+24:2 Jhesus aber sprach zu jnen / Sehet jr nicht das alles? Warlich ich sage euch / Es wird hie nicht ein Stein auff dem andern bleiben / der nicht zubrochen werde.
+XREF: Mar. 13; Luc. 21.
+24:3 VNd als er auff dem Oleberge sass / tratten zu jm seine Jünger besonders / vnd sprachen / Sage vns / wenn wird das geschehen? Vnd welchs wird das Zeichen sein deiner zukunfft vnd der Welt ende?
+24:4 Jhesus aber antwortet / vnd sprach zu jnen / Sehet zu / das euch nicht jemand verfüre /
+24:5 Denn es werden viel komen vnter meinem Namen / vnd sagen / Jch bin Christus / vnd werden viel verfüren.
+24:6 JR werdet hören Kriege vnd geschrey von kriegen / Sehet zu / vnd erschreckt nicht / Das mus zum ersten alles geschehen / Aber es ist noch nicht das ende da.
+24:7 Denn es wird sich empören ein Volck vber das ander / vnd ein Königreich vber das ander / vnd werden sein Pestilentz vnd Thewre zeit / vnd Erdbeben hin vnd wider /
+24:8 Da wird sich allererst die Not anheben.
+XREF: Luc. 19.
+24:9 ALs denn werden sie euch vberantworten in trübsal / vnd werden euch tödten / Vnd jr müsset gehasset werden / vmb meines Namens willen / von allen Völckern.
+24:10 Denn werden sich viel ergern / vnd werden sich vnternander verrhaten / vnd werden sich vnternander hassen.
+24:11 Vnd es werden sich viel falscher Propheten erheben / vnd werden viel verfüren.
+24:12 Vnd dieweil die Vngerechtigkeit wird vber hand nemen / wird die Liebe in vielen erkalten.
+24:13 Wer aber beharret bis ans Ende / der wird selig.
+24:14 Vnd es wird geprediget werden das Euangelium vom Reich / in der gantzen Welt / Zu einem zeugnis vber alle Völcker / Vnd denn wird das ende komen.
+24:15 WEnn jr nu sehen werdet den Grewel der verwüstunge / dauon gesagt ist durch den Propheten Daniel / das er stehet an der heiligen Stet / Wer das lieset / der mercke drauff.
+NOTE: Dieser Grewel fur Gott / mus ein schön eusserlich ansehen der heiligkeit fur der Welt haben / da mit die rechte heiligkeit verwüstet wird. Wie des Bapsts regiment / vnd vor zeiten der Jüden vnd Heiden abgötterey waren.
+24:16 Als denn fliehe auff die Berge / wer im Jüdischenlande ist /
+24:17 Vnd wer auff dem Dach ist / der steige nicht ernider etwas aus seinem Hause zu holen /
+24:18 Vnd wer auff dem felde ist / der kere nicht vmb / seine Kleider zu holen.
+24:19 Weh aber den Schwangern vnd Seugern zu der zeit.
+24:20 Bittet aber / das ewre flucht nicht geschehe im Winter / oder am Sabbath.
+NOTE: Das ist auff sprichworts weise geredt / also viel gesagt / Sehet das jr zu rechter zeit fliehet / Denn im Winter ist nicht gut wandern. Vnd des Sabbaths / war es den Jüden verboten.
+24:21 Denn es wird als denn ein gros Trübsal sein / als nicht gewesen ist von anfang der Welt / bis her / vnd als auch nicht werden wird.
+24:22 Vnd wo diese tage nicht würden verkürtzt / So würde kein Mensch selig / Aber vmb der Ausserweleten willen / werden die tage verkürtzt.
+XREF: Dani. 9.
+24:23 SO als denn jemand zu euch wird sagen / sihe / Hie ist Christus / oder da / so solt jrs nicht gleuben.
+NOTE: Das sind die Secten vnd Orden / die ein gut Leben an eusserlichen dingen oder mit wercken suchen / Sonderlich sind jtzt die kamern / alle geistliche Klöstern. Die Wüsten aber sind die Walfarten vnd Feldstiffte.
+24:24 Denn es werden falsche Christi vnd falsche Propheten auffstehen / vnd grosse Zeichen vnd Wunder thun / Das verfüret werden in den jrthum (wo es müglich were) auch die Ausserweleten.
+24:25 Sihe / ich habs euch zuuor gesagt.
+24:26 Darumb / wenn sie zu euch sagen werden / Sihe / er ist in der Wüsten / so gehet nicht hinaus / Sihe / er ist in der Kamer / so gleubt nicht.
+24:27 Denn gleich wie der Blitz ausgehet vom auffgang / vnd scheinet bis zum nidergang / Also wird auch sein die Zukunfft des menschen Sons.
+24:28 Wo aber ein Ass ist / da samlen sich die Adler.
+NOTE: Das ist ein sprichwort / vnd wil sagen so viel / Wir werden vns wol zusamen finden / Wo ich bin / werdet jr auch sein. Gleich wie Ass vnd Adler sich wol zusamen finden / vnd darff kein Ort sonderlich anzeigen.
+XREF: Mar. 13; Luc. 17.
+24:29 BALd aber nach dem trübsal der selbigen zeit / werden Sonn und Mond den schein verlieren / vnd die Sterne werden vom Himel fallen / vnd die kreffte der Himel werden sich bewegen.
+24:30 Vnd als denn wird erscheinen das zeichen des menschen Sons im Himel. Vnd als denn werden heulen alle Geschlechte auff erden / vnd werden sehen komen des menschen Son in den wolcken des Himels / mit grosser Krafft vnd Herrligkeit.
+24:31 Vnd er wird senden seine Engel mit hellen Posaunen / vnd sie werden samlen seine Ausserweleten von den vier Winden / von einem ende des Himels zu dem andern.
+XREF: Luc. 21.
+24:32 AN dem Feigenbaum lernet ein Gleichnis / Wenn sein zweig itzt safftig wird / vnd bletter gewinnet / So wisset jr / das der Somer nahe ist.
+24:33 Also auch / wenn jr das alles sehet / so wisset / das es nahe fur der thür ist.
+24:34 Warlich / Jch sage euch / Dis Geschlecht wird nicht vergehen / bis das dieses alles geschehe.
+NOTE: Das ist / Es wird solchs alles anfahen zu geschehen / noch bey dieser zeit / weil jr lebet.
+24:35 Himel vnd Erden werden vergehen / Aber meine Wort werden nicht vergehen.
+XREF: Mar. 13; Luc. 21.
+24:36 VOn dem Tage aber / vnd von der Stund weis niemand / auch die Engel nicht im Himel / Sondern allein mein Vater.
+24:37 Gleich aber wie es zu der zeit Noe war / Also wird auch sein die zukunfft des menschen Sons.
+24:38 Denn gleich wie sie waren in den tagen / vor der Sindflut / Sie assen / sie truncken / freieten / vnd liessen sich freien / Bis an den tag / da Noe zu der Archen eingieng /
+24:39 vnd sie achtens nicht / Bis die Sindflut kam / vnd nam sie alle dahin. Also wird auch sein die Zukunfft des menschen Sons.
+24:40 Denn werden Zween auff dem felde sein / Einer wird angenomen / Vnd der ander wird verlassen werden.
+24:41 Zwo werden malen auff der müle / Eine wird angenomen / Vnd die ander wird verlassen werden.
+XREF: Luc. 17.
+24:42 DArumb wachet / Denn jr wisset nicht / welche stunde ewer HErr komen wird.
+24:43 Das solt jr aber wissen / Wenn ein Hausuater wüste / welche stunde der Dieb komen wolt / So würde er ja wachen / vnd nicht in sein haus brechen lassen.
+24:44 Darumb seid jr auch bereit / Denn des menschen Son wird komen zu einer stunde / da jr nicht meinet.
+XREF: Mar. 13; Luc. 12.
+24:45 WElcher ist aber nu ein trewer vnd kluger Knecht / den der Herr gesetzt hat vber sein Gesinde / das er jnen zu rechter zeit Speise gebe?
+24:46 Selig ist der Knecht / wenn sein Herr kompt / vnd findet jn also thun.
+24:47 Warlich ich sage euch / Er wird jn vber alle seine Güter setzen.
+24:48 SO aber jener / der böse Knecht / wird in seinem hertzen sagen / Mein Herr kompt noch lange nicht /
+24:49 Vnd fehet an zu schlahen seine Mitknechte / isset vnd trincket mit den Trunckenen.
+24:50 So wird der Herr des selben Knechts komen / an dem tage / des er sich nicht versihet / vnd zu der stunde / die er nicht meinet /
+24:51 vnd wird jn zuscheittern / Vnd wird jm seinen Lohn geben / mit den Heuchlern / Da wird sein heulen vnd zeenklappen.

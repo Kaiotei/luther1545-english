@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 36
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 In the fourth year of Joiakim the son of Josia, the king of Juda, this word came to Jeremia from the LORD, and said,
+36:2 Take a book and write in it all the speeches that I have spoken to you concerning Jsrael, concerning Juda and all peoples, from the time that I spoke to you, namely, from the time of Josia until this day.
+36:3 Perhaps the house of Juda, when they hear all the calamity that I think to do to them, would turn, each one from his evil ways, so that I could forgive them their iniquity and sin.
+36:4 Then Jeremia called Baruch the son of Neria; that same Baruch wrote in a book, from the mouth of Jeremia, all the speeches of the LORD which he had spoken to him.
+36:5 And Jeremia commanded Baruch, and said, I am confined, so that I cannot go into the LORD's house.
+36:6 But you go in and read the book, in which you have written the LORD's speech from my mouth, before the people in the house of the LORD on the fast day; and you shall also read it before the ears of all Juda who come in from their cities.
+36:7 Perhaps they would humble themselves with prayer before the LORD, and turn, each one from his evil ways; for great is the wrath and fury of which the LORD has spoken against this people.
+36:8 And Baruch the son of Neria did all as the prophet Jeremia had commanded him, that he read the speech of the LORD from the book in the house of the LORD.
+36:9 But it came to pass in the fifth year of Joiakim the son of Josia, the king of Juda, in the ninth month, that a fast was proclaimed before the LORD to all the people at Jerusalem and to all the people who come from the cities of Juda to Jerusalem.
+36:10 And Baruch read from the book the speech of Jeremia in the house of the LORD, in the chapel of Gemaria the son of Saphan the chancellor, in the upper court, before the New Gate of the house of the LORD, before the whole people.
+36:11 Now when Michaia the son of Gemaria, the son of Saphan, had heard all the speech of the LORD from the book,
+36:12 he went down into the king's house, into the chancery; and behold, there sat all the princes: Elisama the chancellor, Delaia the son of Semaia, Elnathan the son of Achbor, Gemaria the son of Saphan, and Zedekia the son of Hanania, together with all the princes.
+36:13 And Michaia told them all the speech that he had heard when Baruch read from the book before the ears of the people.
+36:14 Then all the princes sent Judi the son of Nathania, the son of Selemia, the son of Chusi, to Baruch, and had him told, Take the book from which you have read before the people with you, and come. And Baruch the son of Neria took the book with him and came to them.
+NOTE: Judi. Baruch.
+36:15 And they said to him, Sit down and read, that we may hear it. And Baruch read it before their ears.
+36:16 And when they heard all the speech, they were dismayed, one toward another, and said to Baruch, We will report all this speech to the king.
+36:17 And they asked Baruch, Tell us, how did you write all this speech from his mouth?
+36:18 Baruch said to them, He read all this speech to me from his mouth, and I wrote it with ink in the book.
+36:19 Then the princes said to Baruch, Go and hide yourself with Jeremia, so that no one knows where you are.
+36:20 But they went in to the king in the court, and had the book kept in the chamber of Elisama the chancellor, and reported all this speech before the king.
+36:21 Then the king sent Judi to fetch the book; he took it from the chamber of Elisama the chancellor. And Judi read it before the king and all the princes who stood by the king.
+36:22 But the king sat in the winter house in the ninth month before the hearth.
+36:23 But when Judi had read three or four leaves, he cut it with a penknife and threw it into the fire that was on the hearth, until the book was entirely burned in the fire.
+NOTE: Jeremia's book burned.
+36:24 And no one was dismayed, nor tore his clothes, neither the king nor his servants, though they had heard all this speech.
+36:25 Although Elnathan, Delaia and Gemaria begged the king that he would not burn the book, he did not obey them.
+36:26 Moreover the king commanded Jerahmeel the son of Hamelech, and Seraja the son of Asriel, and Selamia the son of Abdeel, that they should seize Baruch the scribe and Jeremia the prophet; but the LORD had hidden them.
+36:27 Then the word of the LORD came to Jeremia, after the king had burned the book and the speech (which Baruch had written from the mouth of Jeremia), and said,
+36:28 Take for yourself again another book, and write in it all the former speech that stood in the first book, which Joiakim the king of Juda has burned.
+36:29 And say concerning Joiakim the king of Juda, Thus says the LORD, You have burned this book, and said, Why have you written in it that the king of Babel will come and ruin this land, and cause that neither man nor beast shall be in it any more?
+36:30 Therefore the LORD says concerning Joiakim the king of Juda, None of his shall sit on the throne of Dauid, and his corpse shall be thrown out to lie in the heat by day and in the frost by night.
+36:31 And I will visit him and his seed and his servants for their iniquity, and I will let come upon them and upon the citizens of Jerusalem and upon those in Juda all the calamity that I have spoken to them, and yet they do not obey.
+36:32 Then Jeremia took another book and gave it to Baruch the son of Neria, the scribe, who wrote in it from the mouth of Jeremia all the speeches that stood in the book which Joiakim the king of Juda had burned with fire; and besides those, many more speeches were added than there had been.

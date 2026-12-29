@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 91
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+91:1 WER vnter den Schirm des Höhesten sitzt / Vnd vnter dem schatten des Allmechtigen bleibt.
+91:2 Der spricht zu dem HERRN / meine Zuuersicht / vnd meine Burg / Mein Gott / auff den ich hoffe.
+91:3 DEnn er errettet mich vom strick des Jegers / Vnd von der schedlichen Pestilentz.
+91:4 ER wird dich mit seinen Fittichen decken / vnd deine Zuuersicht wird sein vnter seinen Flügeln / Seine Warheit ist Schirm vnd Schild.
+NOTE: Wort vnd verheissung der Gnaden.
+91:5 DAS du nicht erschrecken müssest fur dem grawen des Nachts / Fur den Pfeilen die des tages fliegen.
+NOTE: Allerley vnglück zeiget er mit an / Es sey gewalt / vnrecht / list / tücke / freuel etc.
+91:6 Fur der Pestilentz die im finstern schleicht / Fur der Seuche die im mittage verderbet.
+91:7 OB tausent fallen zu deiner Seiten / Vnd zehen tausent zu deiner Rechten / So wird es doch dich nicht treffen.
+91:8 Ja du wirst mit deinen augen deine lust sehen / Vnd schawen / wie es den Gottlosen vergolten wird.
+91:9 DEnn der HERR ist deine Zuuersicht / Der Höhest ist deine Zuflucht.
+91:10 Es wird dir kein Vbels begegen / Vnd keine Plage wird zu deiner Hütten sich nahen.
+91:11 DEnn er hat seinen Engeln befolhen vber dir / Das sie dich behüten auff alle deinen wegen.
+XREF: Matth. 4.
+91:12 Das sie dich auff den henden tragen / Vnd du deinen fus nicht an einen stein stössest.
+91:13 AUff dem Lewen vnd Ottern wirstu gehen / Vnd tretten auff den Jungenlewen vnd Drachen.
+91:14 ER begert mein / so wil ich jm aushelffen / Er kennet meinen Namen / darumb wil ich jn schützen.
+91:15 Er rüffet mich an / so wil ich jn erhören / Jch bin bey jm in der Not / Jch wil jn er aus reissen / vnd zu Ehren machen.
+91:16 Jch wil jn settigen mit langem Leben / Vnd wil jm zeigen mein Heil.

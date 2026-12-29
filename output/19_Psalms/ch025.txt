@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 25
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 A Psalm of Dauid. For you, LORD, I long.
+25:2 My God, I hope in you; let me not come to shame, that my enemies not rejoice over me.
+25:3 For none will come to shame who waits for you; but they must come to shame, the loose despisers.
+NOTE: Who have great and yet empty cause to despise, such as power, skill, wisdom, riches.
+25:4 LORD, show me your ways, and teach me your paths.
+25:5 Lead me in your truth and teach me; for you are the God who helps me; daily I wait for you.
+25:6 Remember, LORD, your mercy and your goodness, which has been from the world's beginning.
+25:7 Do not remember the sins of my youth and my transgression; but remember me according to your mercy, for the sake of your goodness.
+25:8 The LORD is good and pious; therefore he instructs the sinners on the way.
+25:9 He leads the miserable rightly, and teaches the miserable his way.
+25:10 The ways of the LORD are nothing but goodness and truth, to those who keep his covenant and testimony.
+25:11 For the sake of your name, LORD, be gracious to my misdeed, which is great.
+25:12 Who is he who fears the LORD? He will instruct him in the best way.
+25:13 His soul will dwell in good, and his seed will possess the land.
+25:14 The secret of the LORD is among those who fear him, and his covenant he lets them know.
+25:15 My eyes look always to the LORD; for he will draw my foot out of the net.
+25:16 Turn to me and be gracious to me; for I am lonely and miserable.
+25:17 The anguish of my heart is great; lead me out of my distresses.
+25:18 Look at my sorrow and misery, and forgive me all my sins.
+25:19 See how many my enemies are, and they hate me out of outrage.
+25:20 Keep my soul and rescue me; let me not come to shame, for I trust in you.
+25:21 Plain and upright, may that guard me; for I wait for you.
+25:22 God, redeem Jsrael out of all its distress.

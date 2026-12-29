@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — 2 Thessalonians (2 Thessalonicher) 2
+# German short name: 2Thes
+# Folder: 53_2_Thessalonians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 ABer der Zukunfft halben vnsers HErrn Jhesu Christi / vnd vnser Versamlung zu jm / bitten wir euch / lieben Brüder /
+2:2 Das jr euch nicht balde bewegen lasset von ewrem sinn / noch erschrecken / weder durch Geist / noch durch Wort / noch durch Brieue / als von vns gesand / Das der tag Christi furhanden sey.
+2:3 Lasset euch niemand verfüren in keinerley weise / Denn er kompt nicht / Es sey denn / das zuuor der Abfalle kome / vnd offenbaret werde der Mensch der sunden / vnd das Kind des verderbens /
+2:4 Der da ist ein Widerwertiger / vnd sich vberhebet vber alles das Gott oder Gottesdienst heisset / Also / das er sich setzt in den tempel Gottes / als ein Gott / vnd gibt sich fur / er sey Gott.
+NOTE: Das sitzen / ist das Regiment in der Christenheit des Widerchrists / damit er macht / das sein gebot vber Gottes gebot vnd dienst gehalten wird. Vnd der abfal ist / das man vom glauben auff Menschenlere trit Wie auch j. Tim. iij. stehet.
+2:5 GEdencket jr nicht dran / das ich euch solches sagte / da ich noch bey euch war?
+2:6 Vnd was es noch auffhelt / wisset jr / das er offenbaret werde zu seiner zeit.
+2:7 Denn es reget sich schon bereit die bosheit heimlich / On das der es jtzt auff helt / mus hinweg gethan werden /
+2:8 vnd als denn wird der Boshafftige offenbaret werden / Welchen der HErr vmbbringen wird mit dem Geist seines mundes / vnd wird sein ein Ende machen / durch die erscheinung seiner Zukunfft /
+2:9 des / welches zukunfft geschicht nach der wirckung des Satans / mit allerley lügenhafftigen Krefften vnd Zeichen vnd Wundern /
+2:10 vnd mit allerley verfürung zur vngerechtigkeit / vnter denen die verloren werden. Dafur / das sie die liebe zur warheit nicht haben angenomen / das sie selig würden /
+2:11 Darumb wird jnen Gott krefftige jrthum senden / das sie gleuben der Lügen /
+2:12 Auff das gerichtet werden alle die der warheit nicht gleuben / sondern haben lust an der vngerechtigkeit.
+XREF: Jesa. 11.
+2:13 WJr aber sollen Gott dancken alle zeit vmb euch / geliebte Brüder von dem HErrn / das euch Gott erwelet hat von anfang zur seligkeit / in der heiligung des geistes / vnd im glauben der warheit /
+2:14 Darein er euch beruffen hat / durch vnser Euangelium / zum herrlichen eigenthum vnsers HErrn Jhesu Christi.
+2:15 SO stehet nu / lieben Brüder / vnd haltet an den Satzungen / die jr geleret seid / es sey durch vnser wort oder Epistel.
+2:16 Er aber vnser HErr Jhesus Christus / vnd Gott / vnd vnser Vater / Der vns hat geliebet / vnd gegeben einen ewigen Trost vnd eine gute Hoffnung / durch gnade /
+2:17 der ermane ewre hertzen / vnd stercke euch in allerley lere vnd gutem werck.

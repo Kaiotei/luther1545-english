@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — Judith (Judit) 1
+# German short name: Jdt
+# Folder: 67_Judith
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 ARphaxad der Meder König / hatte viel Land vnd Leute vnter sich bracht / vnd bawete eine grosse gewaltige Stad / die nennet er Ecbatana.
+1:2 Jre Mauren machet er aus eitel Werckstücken / siebenzig ellen hoch / vnd dreissig ellen dicke.
+1:3 Jre Thürne aber machet er hundert ellen hoch /
+1:4 vnd zwenzig ellen dicke ins geuierde /
+1:5 Vnd der Stadthore machet er so hoch als Thürne. Vnd trotzete auff seine Macht / vnd grosse Heerskrafft.
+1:6 NEbucadNezar aber der König von Assyrien / regierte in der grossen stad Nineue / vnd streit im zwelfften jar seines Königreichs wider den Arphaxad. Vnd die Völcker die am Wasser Euphrates / Tygris vnd Hydaspes woneten / halffen jm / vnd schlug jn im grossen feld Ragau genant / welches vorzeiten gewest war Arioch des Königes zu Elassar.
+1:7 DA ward das Reich NebucadNezar mechtig / vnd sein hertz stoltz. Vnd sandte Botschafften zu allen / die da woneten in Cilicien / Damasken / auff dem Libanon /
+1:8 Carmel vnd in Kedar / Auch zu denen in Galilea / vnd auff dem grossen felde Esdrelom /
+1:9 Vnd zu allen die da waren in Samaria / vnd jenseid des Jordans / bis gen Jerusalem / Auch ins gantze land Gesem / bis an das Gebirge des Morenlands.
+1:10 Zu den allen sandte NebucadNezar der König von Assyrien Bottschafften. Aber sie schlugens jm alle ab / vnd liessen die Boten mit schanden wider heim ziehen.
+1:11 Da ward der König NebucadNezar seer zornig / wider alle diese Lande / vnd schwur bey seinem Königstuel vnd Reich / Das er sich an allen diesen Landen rechen wolt.

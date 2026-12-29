@@ -1,0 +1,56 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 19
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 Then the king became sorrowful, and went up to the hall in the gate and wept, and as he went he said thus: My son Absalom, my son, my son Absalom! Would God I had died for you! O Absalom, my son, my son!
+NOTE: Dauid's lament over Absalom.
+19:2 And it was told to Joab: See, the king is weeping and mourning for Absalom.
+19:3 And the victory of that day became a grief among the whole people; for the people had heard that day that the king was grieving for his son.
+19:4 And the people stole away that day, so that they did not come into the city, as a people steals away that has come to shame when it has fled in battle.
+19:5 But the king had covered his face and cried aloud: Ah, my son Absalom! Absalom, my son, my son!
+19:6 But Joab came to the king into the house and said: You have today put to shame all your servants, who today have rescued your soul and the souls of your sons, your daughters, your wives, and your concubines,
+19:7 in that you love those who hate you and hate those who love you. For you let it be noticed today that you care nothing for the headmen and servants; for I notice well today that if only Absalom lived and we were all dead today, that would seem right to you.
+19:8 So get up now and go out and speak kindly with your servants; for I swear to you by the LORD: if you will not go out, not a man will stay with you over this night. That will be worse for you than all the evil that has come over you from your youth on until now.
+19:9 Then the king got up and sat down in the gate. And one told all the people: See, the king is sitting in the gate. Then all the people came before the king. But Jsrael had fled, each one into his hut.
+19:10 And all the people quarreled in all the tribes of Jsrael, and said: The king has rescued us from the hand of our enemies and redeemed us from the hand of the Philistines, and has had to flee out of the land from Absalom.
+19:11 Now Absalom, whom we had anointed over us, has died in the battle. Why then are you so still that you do not bring the king back?
+19:12 But King Dauid sent to Zadok and AbJathar the priests and had them told: Speak with the elders in Juda and say: Why will you be the last to bring the king back to his house? (For the talk of the whole of Jsrael had come before the king into his house.)
+19:13 You are my brothers, my bone and my flesh; why then will you be the last to bring the king back?
+19:14 And to Amasa say: Are you not my bone and my flesh? God do to me this and that, if you shall not be field-headman before me all your life long in Joab's place.
+19:15 And he bent the heart of all the men of Juda as of one man. And they sent to the king: Come back, you and all your servants.
+19:16 So the king came back. And when he came to the Jordan, the men of Juda had come to Gilgal, to go down to meet the king, that they might lead the king over the Jordan.
+19:17 And Simei the son of Gera, the son of Jemini, who dwelt at Bahurim, hurried and went down with the men of Juda to meet King Dauid,
+19:18 and there were a thousand men with him from BenJamin; in addition also Ziba, the boy of the house of Saul, with his fifteen sons and twenty servants, and they made their way through the Jordan before the king,
+19:19 and made the ford, that they might bring the king's household over, and did what pleased him. But Simei the son of Gera fell down before the king as he crossed over the Jordan,
+19:20 and said to the king: My lord, do not reckon the misdeed to me, and do not remember that your servant offended you on the day when my lord king went out of Jerusalem, and let the king not take it to heart.
+19:21 For your servant knows that I have sinned. And see, I have come today the first of the whole house of Joseph, that I might go down to meet my lord king.
+XREF: Sup. 16.
+19:22 But Abisai the son of ZeruJa answered and said: And should Simei not die for this, since he has cursed the anointed of the LORD?
+19:23 But Dauid said: What have I to do with you, you children of ZeruJa, that you will become a Satan to me today? Should anyone die in Jsrael today? Do you think I do not know that today I have become king over Jsrael?
+19:24 And the king said to Simei: You shall not die. And the king swore to him.
+19:25 MephiBoseth the son of Saul also came down to meet the king. And he had not cleaned his feet nor his beard, and had not washed his clothes, from the day on when the king went away until the day when he came in peace.
+19:26 Now when he came to Jerusalem to meet the king, the king said to him: Why did you not go with me, MephiBoseth?
+19:27 And he said: My lord king, my servant has deceived me. For your servant thought: I will saddle a donkey and ride on it and go to the king; for your servant is lame.
+19:28 In addition he has slandered your servant before my lord king. But my lord king is like an angel of God; do what pleases you.
+19:29 For all my father's house has been nothing but people of death before my lord king. Yet you have set your servant among those who eat at your table. What further right have I, or what further to cry to the king?
+19:30 The king said to him: Why do you still speak further of your affairs? I have said it: You and Ziba divide the field with each other.
+19:31 MephiBoseth said to the king: Let him take it all away too, since my lord king has come home in peace.
+NOTE: Barsillai.
+XREF: Sup. 16.
+19:32 And Barsillai the Gileadite came down from Roglim and led the king over the Jordan, to escort him at the Jordan.
+19:33 And Barsillai was very old, a good eighty years; he had provided for the king while he was at Mahanaim, for he was a very excellent man.
+19:34 And the king said to Barsillai: You shall go over with me; I will provide for you with me at Jerusalem.
+19:35 But Barsillai said to the king: What is it still that I have to live, that I should go up with the king to Jerusalem?
+19:36 I am today eighty years old. How should I know what is good or evil, or taste what I eat or drink, or hear what the singers or singing women sing? Why should your servant burden my lord king further?
+19:37 Your servant shall go a little way with the king over the Jordan. Why will the king do me such a repayment?
+19:38 Let your servant turn back, that I may die in my city by the grave of my father and my mother. See, there is your servant Chimeham; let him go over with my lord king, and do to him what pleases you.
+19:39 The king said: Chimeham shall go over with me, and I will do to him what pleases you; also all that you choose of me I will do for you.
+19:40 And when all the people had gone over the Jordan, and the king also, the king kissed Barsillai and blessed him, and he turned back to his place.
+19:41 And the king went over to Gilgal, and Chimeham went with him. And all the people of Juda had brought the king over; but of the people of Jsrael only half was there.
+19:42 And see, then all the men of Jsrael came to the king and said to him: Why have our brothers, the men of Juda, stolen you, and brought the king and his house over the Jordan, and all Dauid's men with him?
+19:43 Then those of Juda answered those of Jsrael: The king belongs near to us. Why are you angry about it? Do you think that we have received food or gifts from the king?
+19:44 Then those of Jsrael answered those of Juda and said: We have ten times more with the king, also with Dauid, than you. Why then have you held me so lightly, that ours was not the first, to fetch our king? But those of Juda spoke harder than those of Jsrael.

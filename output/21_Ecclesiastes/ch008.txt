@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 8
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 Who is so wise? And who can interpret this? A man's wisdom lights up his face; but whoever is insolent is hateful.
+NOTE: Whoever has a knavery in mind, or has done one, looks at no one joyfully or rightly. The innocent man looks joyfully and securely.
+8:2 I keep the word of the king, and the oath of God.
+8:3 Do not hasten to go from his face, and do not remain in an evil matter; for he does what he pleases.
+8:4 In the king's word is power; and who may say to him: What are you doing?
+8:5 Whoever keeps the commandment will experience nothing evil; but a wise man's heart knows time and manner.
+8:6 For every undertaking has its time and manner; for the misfortune of the human is great with him.
+8:7 For he does not know what has been; and who will tell him what is to be?
+8:8 A human has no power over the spirit, to restrain the spirit, and has no power in the time of dying, and is not released in battle; and godless conduct does not rescue the godless.
+XREF: Pro. 17.
+8:9 All this I have seen, and gave my heart to all the works that happen under the sun. One human at times rules over another to his misfortune.
+8:10 And then I saw godless men who were buried, who had come and gone in the holy place, and were forgotten in the city where they had done so. That too is vain.
+8:11 Because a sentence on evil works does not happen quickly, the heart of humans becomes full of doing evil.
+8:12 Though a sinner does evil a hundred times and still lives long, yet I know that it will go well with those who fear God, who stand in awe of his face.
+8:13 For it will not go well with the godless, and like a shadow they will not live long, those who do not fear before God.
+8:14 There is a vanity that happens on earth: there are righteous men with whom it goes as if they had the works of the godless; and there are godless men with whom it goes as if they had the works of the righteous. I said: That too is vain.
+8:15 Therefore I praised joy, that the human has nothing better under the sun than to eat and drink and be joyful; and let this be his from his labor all his life long that God gives him under the sun.
+8:16 I gave my heart to know wisdom, and to look at the trouble that happens on earth, so that one sees sleep with his eyes neither day nor night.
+8:17 And I saw all the works of God; for a human cannot find out the work that happens under the sun; and the more a human labors to seek, the less he finds; even if he says: I am wise and know it, still he cannot find it.
+NOTE: He thinks he will surely hit it, but everything still depends on the outcome.

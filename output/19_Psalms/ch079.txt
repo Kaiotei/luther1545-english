@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 79
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+79:1 A Psalm of Assaph. LORD, heathen have fallen into your inheritance; they have defiled your holy Temple, and made Jerusalem into heaps of stones.
+79:2 They have given the corpses of your servants to the birds under heaven to eat, and the flesh of your saints to the animals in the land.
+79:3 They have shed blood around Jerusalem like water, and there was no one who buried.
+79:4 We have become a reproach to our neighbors, a mockery and scorn to those who are around us.
+79:5 LORD, how long will you be so entirely angry, and let your zeal burn like fire?
+79:6 Pour out your fury on the heathen who do not know you, and on the kingdoms that do not call on your name.
+XREF: Jere. 10.
+79:7 For they have devoured Jacob and laid waste his houses.
+XREF: Jesa. 64.
+79:8 Do not remember our former misdeeds; have mercy on us soon, for we have become very thin.
+79:9 Help us, God our helper, for the sake of the honor of your name; rescue us and forgive us our sins, for your name's sake.
+79:10 Why do you let the heathen say: Where now is their God? Let the vengeance for the shed blood of your servants become known among the heathen before our eyes.
+79:11 Let the sighing of the captives come before you; according to your great arm, preserve the children of death.
+NOTE: Whom they slaughter daily and would clear away entirely.
+79:12 And repay our neighbors sevenfold into their bosom their reproach with which they have reviled you, LORD.
+79:13 But we, your people and the sheep of your pasture, thank you forever, and proclaim your praise on and on.

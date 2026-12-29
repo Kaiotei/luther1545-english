@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 6
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 WJR ermanen aber euch als Mithelffer / das jr nicht vergeblich die gnade Gottes empfahet.
+6:2 Denn er spricht / Jch habe dich in der angenemen zeit erhöret / vnd habe dir am tage des Heils geholffen. Sehet / jtzt ist die angeneme zeit / jtzt ist der tag des Heils.
+6:3 Lasset vns aber niemand jrgent eine Ergernis geben / Auff das vnser Ampt nicht verlestert werde /
+6:4 Sondern in allen dingen lasset vns beweisen / als die diener Gottes. JN grosser gedult / in trübsaln / in nöten / in engsten /
+NOTE: Aus der vorigen Epistel waren die Corinther erschreckt / vnd hermeten sich / das sie den Apostel beleidiget hatten. Nu tröstet er sie / vnd spricht / Sein hertz vnd mund sey frölich vnd ausgebreitet / Darumb sollen sie sich nicht engsten noch hermen / als sey er vber sie vnlustig. Das sie sich aber drob hermen sey an jm kein vrsach / sondern als frome Kinder hermen sie sich / aus gutem hertzen / da es auch nicht not ist.
+6:5 in schlegen / in gefengnissen / in auffrhuren / in erbeit / in wachen / in fasten /
+6:6 in keuscheit / in erkentnis / in langmut / in freundligkeit / in dem heiligen Geist / in vngeferbeter liebe /
+6:7 in dem wort der warheit / in der krafft Gottes / durch waffen der Gerechtigkeit / zur rechten vnd zur lincken /
+6:8 durch ehre vnd schande / durch böse gerüchte / vnd gute gerüchte. Als die verfürer / vnd doch warhafftig.
+6:9 Als die vnbekandten / vnd doch bekand. Als die sterbenden / vnd sihe / wir leben. Als die gezüchtigeten / vnd doch nicht ertödtet.
+6:10 Als die traurigen / aber alle zeit frölich. Als die armen aber die doch viel reich machen. Als die nichts inne haben / vnd doch alles haben.
+6:11 OJr Corinther / vnser Mund hat sich zu euch auffgethan / vnser Hertz ist getrost.
+6:12 Vnsert halben dürfft jr euch nicht engsten / Das jr euch aber engstet / das thut jr aus hertzlicher meinung.
+6:13 Jch rede mit euch / als mit meinen Kindern / das jr euch auch also gegen mir stellet / vnd seiet auch getrost.
+6:14 ZJehet nicht am frembden Joch mit den vngleubigen. Denn was hat die Gerechtigkeit fur genies mit der Vngerechtigkeit? Was hat das Liecht fur gemeinschafft mit dem Finsternis?
+6:15 Wie stimpt Christus mit Belial? Oder was fur ein teil hat der Gleubige mit dem Vngleubigen?
+6:16 Was hat der Tempel Gottes fur ein gleiche mit dem Götzen? Jr aber seid der Tempel des lebendigen Gottes / wie denn Gott spricht / Jch wil in jnen wonen / vnd in jnen wandeln / vnd wil jr Gott sein / vnd sie sollen mein Volck sein.
+6:17 Darumb gehet aus von jnen vnd sondert euch abe / spricht der HERR / vnd rüret kein vnreines an / So wil ich euch annemen /
+6:18 vnd ewer Vater sein / vnd jr solt meine Söne vnd Töchter sein / spricht der allmechtige HERR.
+XREF: Leu. 26; Jesa. 52.

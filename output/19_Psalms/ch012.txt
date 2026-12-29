@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 12
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 A Psalm of Dauid, to sing before, on eight strings.
+12:2 Help, LORD; the saints have decreased, and the faithful are few among the children of men.
+12:3 One speaks with another useless things and flatters, and they teach from a divided heart.
+12:4 May the LORD root out all flattery, and the tongue that speaks proudly,
+12:5 who say: Our tongue shall have the upper hand; it belongs to us to speak; who is our lord?
+12:6 Because the miserable are destroyed and the poor sigh, I will arise, says the LORD; I will create a help, so that one shall teach confidently.
+12:7 The speech of the LORD is pure, like refined silver in an earthen crucible, proved seven times.
+12:8 You, LORD, would keep them, and guard us from this generation forever.
+12:9 For it becomes full of godless everywhere, where such loose people rule among the children of humans.

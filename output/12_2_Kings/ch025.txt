@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 25
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 And it happened in the ninth year of his reign, on the tenth day of the tenth month, NebucadNezar the king at Babel came with all his might against Jerusalem, and they camped against it and built a rampart around it.
+25:2 So the city was besieged until the eleventh year of King Zidekia.
+25:3 But in the ninth month the hunger became strong in the city, so that the people of the land had nothing to eat.
+XREF: 2. Par. 36.; Jer. 39.; Jer. 52.
+25:4 Then one broke into the city. And all the war-men fled by night by the way of the gate between the two walls that goes to the king's garden (but the Chaldeans lay around the city). And he fled by the way to the plain field.
+NOTE: Jerusalem besieged, conquered, destroyed and burned.
+NOTE: He: Zidekia.
+25:5 But the force of the Chaldeans chased after the king and seized him in the plain field at Jeriho; and all the war-people who were with him were scattered from him.
+25:6 But they seized the king and led him up to the king of Babel at Riblath. And they pronounced a verdict over him.
+25:7 And they slaughtered the children of Zidekia before his eyes, and blinded Zidekia's eyes, and bound him with chains, and led him to Babel.
+25:8 On the seventh day of the fifth month, that is the nineteenth year of NebucadNezar the king at Babel, NebusarAdan the court-master, the king at Babel's servant, came to Jerusalem,
+25:9 and burned the house of the LORD and the house of the king, and all the houses at Jerusalem; and all great houses he burned with fire.
+25:10 And the whole force of the Chaldeans that was with the court-master broke down the walls around Jerusalem.
+25:11 But the other people that remained in the city, and those who had fallen to the king of Babel, and the other rabble, NebusarAdan the court-master led away.
+25:12 And of the lowliest in the land the court-master left vinedressers and farmers.
+XREF: 3. Reg. 9.
+25:13 But the brass pillars at the house of the LORD, and the stands, and the brass sea that was at the house of the LORD, the Chaldeans broke up, and carried the ore to Babel.
+25:14 And the pots, shovels, knives, spoons, and all the brass vessels with which one served, they took away.
+25:15 Besides, the court-master took the pans and basins, what was golden and silver.
+25:16 Two pillars, a sea, and the stands that Salomo had made for the house of the LORD; the ore of all these vessels was not to be weighed.
+25:17 One pillar was eighteen ells high, and its knob on top was also brass, and three ells high, and the hoops and pomegranates on the knob round about were all brass. In this manner was also the other pillar with the hoops.
+25:18 And the court-master took the priest Seraja of the first order, and the priest Zephanja of the second order, and three doorkeepers,
+25:19 and a chamberlain out of the city, who was set over the war-men, and five men who were always before the king, who were found in the city, and Sopher the field-headman, who taught the people in the land to make war, and sixty men of the people of the land who were found in the city.
+25:20 These NebusarAdan the court-master took and brought to the king of Babel at Riblath.
+25:21 And the king of Babel struck them dead at Riblath in the land of Hemath. So Juda was led away out of its land.
+25:22 But over the remaining people in the land of Juda, whom NebucadNezar the king of Babel left over, he set Gedalja the son of Ahikam, the son of Saphan.
+25:23 Now when all the war-folk's captains and the men heard that the king of Babel had set Gedalja over them, they came to Gedalja at Mizpa, namely Jsmael the son of Nethanja, and Johanan the son of Kareah, and Seraja the son of Thanhumeth the Netophathite, and Jaesanja the son of Maechathi, together with their men.
+25:24 And Gedalja swore to them and to their men and said to them: Do not fear to be subject to the Chaldeans; stay in the land and be subject to the king of Babel, so it will go well with you.
+XREF: Jere. 40.
+25:25 But in the seventh month Jsmael the son of Nethanja, the son of Elisama, of royal lineage, came, and ten men with him, and they struck Gedalja dead, besides the Jews and Chaldeans who were with him at Mizpa.
+25:26 Then all the people got up, both small and great, and the chiefs of the war, and came into Egypt; for they were afraid of the Chaldeans.
+25:27 But in the thirty-seventh year after Joiachin the king of Juda was led away, on the twenty-seventh day of the twelfth month, EuilMerodach the king at Babel, in the first year of his reign, lifted the head of Joiachin the king of Juda out of the prison,
+25:28 and spoke kindly with him, and set his throne above the thrones of the kings who were with him at Babel,
+25:29 and changed the clothes of his imprisonment. And he ate always before him all his life long.
+25:30 And he fixed his portion, that one gave him always from the king for each day all his life long. - End of the Book of the Kings.

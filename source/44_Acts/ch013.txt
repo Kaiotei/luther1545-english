@@ -1,0 +1,75 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 13
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 ES waren aber zu Antiochia in der Gemeine Propheten vnd Lerer / nemlich / Barnabas / vnd Simon genant Niger / vnd Lucius von Cyrenen / vnd Manahen mit Herodes dem Vierfürsten erzogen / vnd Saulus.
+13:2 Da sie aber dem HErrn dieneten vnd fasteten / sprach der heilige Geist / Sondert mir aus Barnabam vnd Saulum / zu dem werck / da zu ich sie beruffen habe.
+NOTE: Barnabas Saulus.
+13:3 Da fasteten sie vnd beteten / vnd legeten die Hende auff sie / vnd liessen sie gehen.
+13:4 Vnd wie sie ausgesand waren vom heiligen Geist / kamen sie gen Seleucia / vnd von dannen schifften sie gen Cypern.
+13:5 Vnd da sie in die stad Salamin kamen / verkündigeten sie das wort Gottes in der Jüden schulen. Sie hatten aber auch Johannem zum Diener.
+13:6 VND da sie die Jnseln durchzogen bis zu der stad Paphos / funden sie einen Zeuberer vnd falschen Propheten / einen Jüden / der hies BarJehu /
+NOTE: Das ist auff deudsch / ein Son Gottes / Denn die Ebreische sprache nennet Gott / Jehu / das ist der name Tetragrammaton dauon die Jüden viel wunders tichten. Also wird dieser Zeuberer auch desselbigen namen gebraucht haben / wie jtzt die Zeuberer des Creutzes vnd andere heilige wort vnd zeichen brauchen.
+13:7 der war Sergio Paulo dem Landuogt / einem verstendigen Man / Derselbige rieff zu sich Barnabam vnd Saulum / vnd begerte das wort Gottes zu hören.
+NOTE: Sergius.
+13:8 Da stund jnen wider der Zeuberer Elimas(Denn also wird sein name gedeutet) vnd trachtet / das er den Landuogt vom glauben wendet.
+NOTE: Laut auff Ebreisch fast als habe er sich Eli Messia / das ist / Gottes könig / genennet / oder ein gesalbeter Gottes. Denn die Jüden / vnd sonderlich solche Leute pflegen hohe Göttliche nemen zu füren.
+13:9 SAulus aber / der auch Paulus heisset / vol heiliges Geistes / sahe jn an /
+13:10 vnd sprach / O du Kind des Teufels / vol aller list vnd aller schalckheit / vnd Feind aller gerechtigkeit / Du hörest nicht auff abzuwenden die rechten wege des HErrn.
+13:11 Vnd nu sihe / die Hand des HErrn kompt vber dich / vnd solt blind sein / vnd die Sonne ein zeit lang nicht sehen. Vnd von stund an fiel auff jn tunckelheit vnd finsternis / vnd gieng vmbher vnd suchte Handleiter.
+13:12 Als der Landuogt das Geschichte sahe / gleubet er / vnd verwunderte sich der lere des HErrn.
+NOTE: Der ist ja auch on Gesetz vnd verdienst / ein Christen vnd heilig / so er doch ein Heide / vnd weltlicher Herr ist.
+13:13 DA aber Paulus vnd die vmb jn waren von Papho schifften / kamen sie gen Pergen im lande Pamphylia. Johannes aber weich von inen vnd zoch wider gen Jerusalem.
+13:14 Sie aber zogen durch von Pergen / vnd kamen gen Antiochian / im lande Pisidia / vnd giengen in die Schule am Sabbather tage / vnd satzten sich.
+13:15 Nach der Lection aber des Gesetzes vnd der Propheten / sandten die Obersten der Schule zu jnen / vnd liessen jnen sagen / Lieben Brüder / wolt jr etwas reden vnd das Volck ermanen / so saget an.
+13:16 DA stund Paulus auff / vnd wincket mit der hand / vnd sprach / Jr Menner von Jsrael / vnd die jr Gott fürchtet / höret zu.
+NOTE: Paulus predigt zu Antiochia in Pisidia etc.
+13:17 Der Gott dieses Volcks hat erwelet vnser Veter / vnd erhöhet das Volck / da sie Frembdlinge waren im lande Egypti / vnd mit einem hohen Arm füret er sie aus dem selbigen /
+13:18 vnd bey vierzig jaren lang duldet er jre weise in der wüsten.
+13:19 Vnd vertilget sieben Völcker in dem lande Canaan / vnd teilet vnter sie nach dem Los jener Lande.
+13:20 Darnach gab er jnen Richter bey drey hundert vnd fünffzig jar lang / bis auff den Propheten Samuel.
+NOTE: Etliche Text haben vier hundert / Aber die Historien vnd rechnung der jar leidens nicht. Jst des Schreibers jrthum / der vier fur drey geschreiben hat / welchs leicht ist geschehen im Griechischen.
+13:21 Vnd von da an baten sie vmb einen König / Vnd Gott gab jnen Saul / den son Kis / einen Man aus dem geschlechte BenJamin vierzig jar lang.
+XREF: Exod. 13; Josu. 13; 1. Reg. 8.
+13:22 VND da er denselbigen wegthet / Richtet er auff vber sie Dauid zum Könige / von welchem er zeugete / Jch hab funden Dauid den son Jesse / einen Man nach meinem hertzen / der sol thun allen meinen willen.
+13:23 Aus dieses Samen hat Gott / wie er verheissen hat / gezeugt Jhesum dem volck Jsrael zum Heiland.
+13:24 Als denn Johannes zuuor dem volck Jsrael prediget die tauffe der Busse / ehe denn er anfieng.
+13:25 Als aber Johannes seinen Lauff erfüllet / sprach er / Jch bin nicht der / da fur jr mich haltet / Aber sihe / Er komet nach mir / Des ich nicht werd bin / das ich jm die schuhe seiner Füsse aufflöse.
+XREF: 1. Reg. 16; Matt. 3; Mar. 1; Joh. 1.
+13:26 JR Menner / lieben Brüder / jr kinder des geschlechtes Abraham / vnd die vnter euch Gott fürchten / Euch ist das wort dieses Heils gesand.
+13:27 Denn die zu Jerusalem wonen vnd jre Obersten / die weil sie Diesen nicht kenneten / noch die stimme der Propheten (welche auff alle Sabbather gelesen werden) haben sie dieselben mit jrem vrteilen erfüllet.
+NOTE: Da sihe / das man wol kan viel von Christo plaudern vnd dennoch denselben leugnen vnd tödten.
+13:28 Vnd wiewol sie keine Vrsache des todes an jm funden / baten sie doch Pilatum jn zu tödten.
+13:29 Vnd als sie alles volendet hatten / was von jm geschrieben ist / namen sie jn von dem Holtz / vnd legten jn in ein Grab.
+13:30 Aber Gott hat jn aufferweckt von den Todten /
+13:31 vnd er ist erschienen viel tage / denen / die mit jm hin auff von Galilea gen Jerusalem gegangen waren / welche sind seine Zeugen an das Volck.
+13:32 VND wir auch verkündigen euch die Verheissunge / die zu vnsern Vetern geschehen ist /
+13:33 Das dieselbige Gott / vns / jren Kindern erfüllet hat / Jn dem das er Jhesum aufferwecket hat. Wie denn im ersten Psalm geschrieben stehet / Du bist mein Son / Heute habe ich dich gezeuget.
+13:34 Das er jn aber hat von den Todten aufferweckt / das er fort nicht mehr sol verwesen / spricht er also / Jch wil euch die gnade Dauid verheissen / trewlich halten.
+13:35 Darumb spricht er auch am andern ort / Du wirst es nicht zugeben / das dein Heiliger die verwesung sehe.
+13:36 Denn Dauid / da er zu seiner zeit gedienet hatte dem willen Gottes / ist er entschlaffen / vnd zu seinen Vetern gethan / Vnd hat die verwesung gesehen.
+13:37 Den aber Gott aufferweckt hat / der hat die verwesung nicht gesehen.
+XREF: Psal. 2; Jesa. 55; Psal. 16.
+13:38 SO sey es nu euch / kund lieben Brüder / Das euch verkündiget wird vergebung der Sünde durch Diesen / vnd von dem allem / durch welches jr nicht kundtet im gesetz Mosi gerecht werden.
+13:39 Wer aber an Diesen gleubet / der ist gerecht.
+13:40 Sehet nu zu / das nicht vber euch kome / das in den Propheten gesagt ist /
+13:41 Sehet jr Verechter vnd verwundert euch / vnd werdet zu nichte / Denn ich thue ein werck zu ewren zeiten / welchs jr nicht gleuben werdet / so es euch jemand erzelen wird.
+XREF: Aba. 1.
+13:42 DA aber die Jüden aus der Schule giengen / baten die Heiden das sie zwischen Sabbaths / jnen die wort sageten.
+13:43 Vnd als die Gemeine der Schule von einander giengen / folgeten Paulo vnd Barnaba nach viel Jüden vnd gottfürchtige Jüdgenossen / Sie aber sagten jnen / vnd vermaneten sie / Das sie bleiben solten in der gnade Gottes.
+13:44 AM folgenden Sabbath aber kam zusamen fast die gantze Stad / das wort Gottes zu hören.
+13:45 Da aber die Jüden das Volck sahen / wurden sie vol neides / vnd widersprachen dem / das von Paulo gesagt ward / widersprachen vnd lesterten.
+13:46 Paulus aber vnd Barnabas sprachen frey öffentlich / Euch muste zu erst das wort Gottes gesagt werden / Nu jr es aber von euch stosset / vnd achtet euch selbs nicht werd des ewigen Lebens / Sihe / so wenden wir vns zu den Heiden.
+13:47 Denn also hat vns der HERR geboten / Jch habe dich den Heiden zum Liecht gesetzt / das du das Heil seiest bis an das ende der Erden.
+XREF: Jesa. 49.
+13:48 DA es aber die Heiden höreten / wurden sie fro / vnd preiseten das wort des HErrn / vnd wurden gleubig / wie viel jrer zum ewigen Leben verordnet waren.
+NOTE: Verbo / sine lege et operibus hi conuertuntur.
+13:49 Vnd das wort des HErrn ward ausgebreitet durch die gantze Gegend.
+13:50 Aber die Jüden bewegeten die andechtigen vnd erbarn Weiber / vnd der stad Obersten / vnd erweckten eine verfolgunge vber Paulum vnd Barnaban / vnd stiessen sie zu jren Grentzen hinaus.
+13:51 Sie aber schüttelten den staub von jren Füssen vber sie / vnd kamen gen Jconion.
+13:52 Die Jünger aber wurden vol freuden vnd heiligen Geists.
+XREF: Matt. 10.

@@ -1,0 +1,78 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 15
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 DAS los des stams der kinder Juda vnter jren Geschlechten / war die grentze Edom an der wüsten Zin / die gegen mittag stösst an der ecken der mittags Lender /
+NOTE: Erbteil des stams Juda.
+15:2 Das jr mittags grentze waren von der ecken an dem Saltzmeer / das ist / von der zungen die gegen mittag werts gehet /
+15:3 Vnd kompt hinaus von dannen hinauff zu Akrabbim / vnd gehet durch Zin / vnd gehet aber hinauff von mittag werts gegen KadesBarnea / vnd gehet durch Hezron / vnd gehet hinauff gen Adar vnd lencket sich vmb Karkaa /
+15:4 vnd gehet durch Azmon / vnd kompt hinaus an den bach Egypti / das das ende der grentze das Meer wird / Das sey ewr grentze gegen Mittag.
+XREF: Num. 34.
+15:5 ABer die Morgen grentze ist von dem Saltzmeer an / bis an des Jordans ende. DJE grentze gegen Mitternacht ist von der zungen des Meers die am ort des Jordans ist /
+15:6 vnd gehet erauff gen BethHagla / vnd zeucht sich von mitternacht werts gen BethAraba / vnd kompt erauff zum stein Bohen des sons Ruben.
+15:7 Vnd gehet erauff gen Debir vom tal Achor / vnd von dem mitternachts ort / der gegen Gilgal sihet / welche ligt gegen vber zu Adumim hinauff / die vom mittag werts am wasser ligt / Darnach gehet sie zu dem wasser EnSemes / vnd kompt hinaus zum brun Rogel.
+15:8 Darnach gehet sie erauff zum tal des sons Hinnam / an der seiten her des Jebusiters / der von mittag werts wonet / das ist Jerusalem / vnd kompt erauff auff die spitze des berges / der fur dem tal Hinnam ligt von abend werts / welcher stösst an die ecke des tals Raphaim gegen mitternacht zu.
+15:9 Darnach kompt sie von desselben berges spitzen zu dem wasser brun Nephthoah / vnd kompt eraus zu den stedten des gebirges Ephron / vnd neiget sich gen Baala / das ist KiriathJearim.
+15:10 Vnd lencket sich erumb von Baala gegen dem abend zum gebirge Seir / vnd gehet an der seiten her des gebirges Jearim von mitternacht werts / das ist Chessalon / vnd kompt erab gen BethSemes / vnd gehet durch Thimna /
+15:11 Vnd bricht eraus an der seiten Ekron her gegen mitternacht werts / vnd zeucht sich gen Sichron / vnd gehet vber den berg Baala / vnd kompt eraus gen Jabneel / das jr letzts ist das Meer.
+15:12 DJE grentze aber gegen Abend ist das grosse Meer / Das ist die grentze der kinder Juda vmbher in jren Geschlechten.
+15:13 CAleb aber dem son Jephunne ward sein Teil gegeben vnter den kindern Juda / nach dem der HERR Josua befalh / nemlich / die KiriathArba / des vaters Enak / das ist Hebron.
+NOTE: Calebs Erbteil.
+15:14 Vnd Caleb vertreib von dannen die drey söne Enak / Sesai / Ahiman / vnd Thalmai / geboren von Enak.
+15:15 Vnd zoch von dannen hinauff zu den einwonern Debir / Debir aber hies vorzeiten KiriathSepher.
+15:16 Vnd Caleb sprach / Wer KiriathSepher schlegt vnd gewinnet / dem wil ich meine tochter Achsa zum weibe geben.
+15:17 Da gewan sie Athniel der son Kenas des Bruders Caleb / Vnd er gab jm seine tochter Achsa zum weibe. Jud. 1.
+15:18 VND es begab sich da sie einzoch / ward jr geraten einen Acker zu foddern von jrem Vater / vnd sie fiel vom Esel. Da sprach Caleb zu jr / Was ist dir?
+15:19 Sie sprach / Gib mir einen Segen / denn du hast mir ein mittags Land gegeben / Gib mir auch Wasserquelle / Da gab er jr quelle oben vnd vnten.
+15:20 Dis ist das Erbteil des stams der kinder Juda vnter jren Geschlechten.
+15:21 VND die stedte des stams der kinder Juda / von einer ecken zu der andern / an der grentze der Edomiter gegen mittag / waren diese / Kapzeel / Eder / Jagur /
+NOTE: Stedte der stemme Juda.
+15:22 Kina / Dimona / AdAda /
+15:23 Kedes / Hazor / Jthnan /
+15:24 Siph / Telem / Bealoth /
+15:25 HazorHadata / Kirioth Hezron / das ist / Hazor.
+15:26 Amam / Sema / Molada /
+15:27 HazarGadda / Hesinon / BethPalet /
+15:28 HazarSual / BeerSeba / Bis iothJa /
+15:29 Baela / Jijm / Azem /
+15:30 Eldolad / Chesil / Harma /
+15:31 Ziklag / Madmanna / SanSanna /
+15:32 Lebaoth / Silhim / Ain / Rimon / Das sind neun vnd zwenzig Stedte vnd jre dörffer.
+15:33 JN den Gründen aber war / Esthaol / Zarea / Asna /
+15:34 Sanoah / EnGanim Thapuah / Enam /
+15:35 Jarmuth / Adullam / Socho / Aseka /
+15:36 Saeraim / Adithaim Gedera / Giderothaim / Das sind vierzehen Stedte vnd jre dörffer.
+15:37 ZEnan / Hadasa / MigdalGad /
+15:38 Dilean / Mizpe / Jakthiel /
+15:39 Lachis / Bazekath / Eglon /
+15:40 Chabon / Lahmam / Cithlis /
+15:41 Gederoth / Beth- Dagon / Naema / Makeda / Das sind sechzehen Stedte vnd jre dörffer.
+15:42 LJbna / Ether / Asan /
+15:43 Jephthah / Asna / Nezib /
+15:44 Regila / Achsib / Maresa / Das sind neun stedte vnd jre dörffer.
+15:45 Ekron mit jren töchtern vnd dörffern.
+15:46 Von Ekron vnd ans Meer / alles was an Asdod langet vnd jre dörffer.
+15:47 Asdod mit jren töchtern vnd dörffern. Gasa mir jren töchtern vnd dörffern / bis an das wasser Egypti / vnd das grosse meer ist seine grentze.
+15:48 AVff dem Gebirge aber war Samir / Jathir / Socho /
+15:49 Danna / KiriathSanna / das ist Debir /
+15:50 Anab / Esthemo / Anim /
+15:51 Gosen / Holon / Gilo / Das sind eilff Stedte vnd jre dörffer.
+15:52 ARab / Duma / Esean /
+15:53 Janum / BethThapuah / Apheka /
+15:54 Humta / KiriathArba / das ist / Hebron / Zior / Das sind neun stedte vnd jre dörffer.
+15:55 Maon / Carmel / Siph / Juta /
+15:56 Jesreel / Jakdeam / Sanoah /
+15:57 Kain / Gibea / Thimna / Das sind zehen stedte vnd jre dörffer.
+15:58 Halhul / Bethzur / Gedor /
+15:59 Maarath / BethAnoth / Elthekon / Das sind sechs Stedte vnd jre dörffer
+15:60 KiriathBaal das ist KiriathJearim / Harabba / zwo Stedte vnd jre dörffer.
+15:61 JN der wüsten aber war BethAraba / Middin / Sechacha /
+15:62 Nibsan vnd die Saltzstad / vnd Engeddi / Das sind sechs Stedte vnd jre dörffer.
+15:63 DJe Jebusiter aber woneten zu Jerusalem / vnd die kinder Juda kundten sie nicht vertreiben / Also blieben die Jebusiter mit den kindern Juda zu Jerusalem bis auff diesen tag.
+NOTE: Jebusiter.
+NOTE: Dauid hats ernach vertrieben. 2. Sam. 5.
+XREF: 2. Reg. 5.

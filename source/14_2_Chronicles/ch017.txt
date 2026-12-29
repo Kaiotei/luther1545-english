@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 17
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 VND sein son Josaphat ward König an seine stat / vnd ward mechtig wider Jsrael.
+NOTE: Josaphat.
+17:2 Vnd er legt Kriegsuolck in alle feste stedte Juda / vnd setzet Amptleute im lande Juda / vnd in den stedten Ephraim / die sein vater Assa gewonnen hatte.
+17:3 Vnd der HERR war mit Josaphat / Denn er wandelt in den vorigen wegen seines vaters Dauids / vnd suchte nicht Baalim /
+17:4 sondern den Gott seines Vaters. Vnd wandelt in seinen Geboten / vnd nicht nach den wercken Jsrael.
+17:5 Darumb bestetiget jm der HERR das Königreich / Vnd gantz Juda gab Josaphat Geschencke / vnd er hatte Reichtum vnd Ehre die menge.
+17:6 Vnd da sein hertz mutig ward in den wegen des HERRN / thet er förder ab die Höhen vnd Hayne aus Juda.
+XREF: 3. Reg. 22.
+17:7 JM dritten jar seines Königreichs sandte er seine Fürsten / Benhail / Obadja / Sacharia / Nethaneel vnd Michaja / das sie leren solten in den stedten Juda /
+17:8 vnd mit jnen die Leuiten / Semaja / Nethanja / Sebadja / Asael / Semiramoth / Jonathan / Adonia / Tobia / vnd TobAdonia / vnd mit jnen die Priester Elisama vnd Joram.
+17:9 Vnd sie lereten in Juda / vnd hatten das Gesetzbuch des HERRN mit sich / vnd zogen vmbher in allen stedten Juda / vnd lereten das volck.
+17:10 VND es kam die furcht des HERRN vber alle Königreich in den Landen / die vmb Juda her lagen / das sie nicht stritten wider Josaphat.
+17:11 Vnd die Philister brachten Josaphat Geschencke / eine last silbers / Vnd die Araber brachten jm sieben tausent vnd sieben hundert Wider / vnd sieben tausent vnd sieben hundert Böcke.
+17:12 Also nam Josaphat zu vnd ward jmer grösser / Vnd er bawete in Juda Schlösser vnd Kornstedte.
+17:13 Vnd hatte viel vorrats in den stedten Juda vnd streitbar Menner vnd gewaltige Leute zu Jerusalem.
+NOTE: Nicht allein des Getreides / sondern auch des Zeugs / Woffen oder Rüstung.
+17:14 VND dis war die Ordnung vnter jrer Veter haus die in Juda vber die tausent Obersten waren. Adna ein Oberster / vnd mit jm waren drey hundert tausent gewaltige Leute.
+17:15 Neben jm war Johanan der Oberst / vnd mit jm waren zwey hundert vnd achzig tausent.
+17:16 Neben jm war Amasja der son Sichri der freiwillige des HERRN / vnd mit jm waren zwey hundert tausent gewaltige Leute.
+17:17 Von den kindern BenJamin war Eliada ein gewaltiger Man / vnd mit jm waren zwey hundert tausent / die mit Bogen vnd Schilde gerüst waren.
+17:18 Neben jm war Josabad / vnd mit jm waren hundert vnd achzig tausent gerüste zum Heer.
+17:19 Diese warteten alle auff den König / On was der König noch gelegt hatte in den festen Stedten in gantzem Juda.

@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — 1 Corinthians (1 Korinther) 1
+# German short name: 1Kor
+# Folder: 46_1_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 PAulus beruffen zum Apostel Jhesu Christi / Durch den willen Gottes / vnd bruder Sosthenes.
+NOTE: Vnterschrifft.
+NOTE: Sosthenes.
+1:2 DEr gemeine Gottes zu Corinthen / den geheiligten in Christo Jhesu / den beruffenen Heiligen / Sampt allen denen / die anruffen den Namen vnsers HErrn Jhesu Christi / an allen jren vnd vnsern Orten.
+NOTE: Vberschrifft.
+1:3 GNade sey mit euch vnd Friede / Von Gott vnserm Vater / vnd dem HErrn Jhesu Christo.
+NOTE: Grus.
+1:4 JCh dancke meinem Gott alle zeit ewer halben / fur die gnade Gottes / die euch gegeben ist in Christo Jhesu /
+1:5 Das jr seid durch jn an allen stücken reich gemacht / an aller Lere / vnd in aller Erkentnis.
+1:6 Wie denn die predigt von Christo in euch krefftig worden ist /
+1:7 Also / das jr keinen mangel habt an jrgent einer Gaben / Vnd wartet nur auff die offenbarung vnsers HErrn Jhesu Christi /
+1:8 welcher auch wird euch fest behalten bis ans ende / Das jr vnstrefflich seid auff den tag vnsers HErrn Jhesu Christi.
+1:9 Denn Gott ist trew / durch welchen jr beruffen seid zur gemeinschafft seines Sons Jhesu Christi vnsers HErrn.
+NOTE: Das ist / Jr seid Miterben vnd Mitgenossen aller güter Christi.
+1:10 Jch ermane euch aber / lieben brüder / durch den Namen vnsers HErrn Jhesu Christi / das jr allzumal einerley Rede füret / vnd lasset nicht Spaltung vnter euch sein / Sondern haltet fest an einander in einem sinne / vnd in einerley meinung.
+NOTE: Das jr euch nicht lasset trennen.
+1:11 Denn mir ist furkomen / lieben Brüder / durch die aus Cloes gesinde / von euch / Das Zanck vnter euch sey.
+1:12 Jch sage aber dauon / Das vnter euch einer spricht / Jch bin Paulisch / Der ander / Jch bin Apollisch / Der dritte / Jch bin Kephisch / Der vierde / Jch bin Christisch.
+1:13 Wie? Jst Christus nu zertrennet? Jst denn Paulus fur euch gecreutziget? Oder seid jr in Paulus namen getaufft?
+1:14 JCH dancke Gott / das ich niemand vnter euch getaufft habe / on Chrispum vnd Gaium /
+1:15 Das nicht jemand sagen möge / Jch hette auff meinen namen getaufft.
+1:16 Jch habe aber auch getaufft des Stephana hausgesinde / Darnach weis ich nicht / ob ich etliche ander getaufft habe.
+1:17 Denn Christus hat mich nicht gesand zu teuffen / sondern das Euangelium zu predigen / Nicht mit klugen worten / Auff das nicht das Creutz Christi zunicht werde.
+1:18 Denn das wort vom Creutz ist eine torheit / denen / die verloren werden / Vns aber / die wir selig werden / ists eine Gottes krafft.
+1:19 Denn es stehet geschrieben / Jch wil vmbbringen die weisheit der Weisen / vnd den verstand der Verstendigen / wil ich verwerffen.
+1:20 Wo sind die Klugen? Wo sind die Schrifftgelerten? Wo sind die Welt weisen? Hat nicht Gott die weisheit dieser Welt zur torheit gemacht?
+XREF: Jesa. 29; Jesa. 33.
+1:21 DEnn die weil die Welt / durch jre weisheit / Gott in seiner weisheit nicht erkandte / Gefiel es Gott wol / durch törichte Predigte selig zu machen / die / so dar an gleuben.
+1:22 Sintemal die Jüden Zeichen foddern / vnd die Griechen nach Weisheit fragen.
+1:23 Wir aber predigen den gecreutzigten Christ / Den Jüden eine Ergernis / Vnd den Griechen eine Torheit /
+1:24 Denen aber die beruffen sind / beide Jüden vnd Griechen / predigen wir Christum / göttliche Krafft vnd göttliche Weisheit.
+1:25 Denn die göttliche Torheit ist weiser denn die Menschen sind / vnd die göttliche Schwacheit ist stercker denn die Menschen sind.
+NOTE: Göttliche torheit vnd schwacheit ist das Euangelium / das fur den Klugen nerrisch / fur den Heiligen ketzerisch / Aber fur den Christen mechtig vnd weise ist.
+1:26 SEhet an / lieben Brüder / ewren beruff / Nicht viel Weisen nach dem fleisch / nicht viel Gewaltige / nicht viel Edle sind beruffen /
+1:27 Sondern was Töricht fur der welt / das hat Gott erwelet / Das er die Weisen zuschanden machet. Vnd was Schwach ist fur der welt / das hat Gott erwelet / Das er zuschanden machet was Starck ist /
+1:28 Vnd das Vnedle fur der welt / vnd das verachte hat Gott erwelet / vnd das da nichts ist / Das er zunicht machet / was etwas ist /
+1:29 Auff das sich fur jm kein Fleisch rhüme.
+1:30 Von welchem auch jr her kompt in Christo Jhesu / Welcher vns gemacht ist von Gott zur Weisheit / vnd zur Gerechtigkeit / vnd zur Heiligung / vnd zur Erlösung.
+1:31 Auff das (wie geschrieben stehet) Wer sich rhümet / der rhüme sich des HERRN.
+XREF: Jere. 9.

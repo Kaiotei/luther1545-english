@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 16
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 But he came to Derbe and Lystra. And see, a disciple was there, named Timotheus, son of a Jewish woman who was believing, but of a Greek father.
+NOTE: Without the Law, and uncircumcised, a right Gentile, yet a Christian.
+16:2 He had a good report with the brothers among the Lystrans, and at Iconium.
+16:3 This one Paulus wanted to let go with him, and took him, and circumcised him for the Jews' sake who were at that same place. For they all knew that his father had been a Greek.
+NOTE: Timotheus circumcised by Paulus.
+16:4 But as they went through the cities, they handed over to them to keep the saying that had been decided by the apostles and elders at Jerusalem.
+NOTE: Of the freedom from the Law. Acts 15.
+16:5 Then the congregations were made firm in the faith, and increased in number daily.
+16:6 But as they went through Phrygia and the land Galatia, they were hindered by the Holy Spirit from speaking the word in Asia.
+16:7 But when they came to Mysia, they tried to travel through Bithynia, and the Spirit did not allow them.
+16:8 But when they had gone over past Mysia, they came down to Troas.
+16:9 And a vision appeared to Paulus by night. That was a man from Macedonia, who stood and asked him, and said, Come down into Macedonia, and help us.
+NOTE: A vision appears to Paulus.
+16:10 But when he had seen the vision, we at once sought to travel into Macedonia, certain that the Lord had called us there, to preach the Gospel to them.
+16:11 Then we set out from Troas, and with a straight run came to Samothrace. The next day to Neapolis,
+16:12 and from there to Philippi, which is the chief city of the land Macedonia, and a free city. But we had our being in this city some days.
+NOTE: Philippi.
+16:13 On the day of the Sabbaths we went out before the city, to the water, where one is accustomed to pray, and sat ourselves, and spoke to the women who came together there.
+16:14 And a God-fearing woman named Lydia, a purple-seller, from the city of the Thyatirans, listened, whose heart the Lord opened, that she took note of what was spoken by Paulus.
+NOTE: Lydia.
+16:15 But when she and her house were baptized, she urged us and said, If you count me that I am believing in the Lord, then come into my house, and stay there. And she pressed us.
+16:16 But it happened, as we went to the prayer, that a maidservant met us who had a soothsaying spirit, and brought her lords much gain with soothsaying.
+NOTE: A maid with the spirit of soothsaying, etc.
+16:17 That same one followed after Paulus and us everywhere, cried, and said, These humans are servants of God the All-highest, who announce to you the way of salvation.
+16:18 Such she did many a day. But it grieved Paulus, and he turned around, and said to the spirit, I command you in the name of Jhesu Christi that you go out from her. And it went out at that same hour.
+16:19 But when her lords saw that the hope of their gain had gone out, they took Paulus and Silas, dragged them onto the market before the chiefs,
+16:20 and led them to the head-humans, and said, These humans make our city stray, and are Jews,
+16:21 and announce a manner which it is not fitting for us to take on, nor to do, because we are Romans.
+16:22 And the people was stirred against them, and the head-men had their clothes torn off, and ordered them beaten.
+16:23 And when they had beaten them well, they threw them into the prison, and commanded the prison-master that he guard them well.
+NOTE: Paulus and Silas scourged and thrown into prison.
+16:24 He took on such a command, and threw them into the innermost prison, and laid their feet in the stocks.
+16:25 But about midnight Paulus and Silas prayed, and praised God. And the prisoners heard them.
+16:26 But suddenly there was a great earthquake, so that the foundations of the prison moved. And at once all the doors were opened, and all the bonds loosed.
+16:27 But when the prison-master started out of sleep, and saw the doors of the prison opened, he drew the sword, and wanted to slay himself, for he meant the prisoners had fled.
+16:28 But Paulus cried aloud and said, Do yourself no evil, for we are all here.
+16:29 But he called for a light, and sprang in, and trembled, and fell at the feet of Paulus and Silas,
+16:30 and led them out, and said, Dear lords, what shall I do, that I be saved?
+16:31 They said, Believe in the LORD Jhesum, and you and your house will be saved.
+NOTE: This man too indeed becomes upright without works and law, through faith.
+16:32 And they told him the word of the Lord, and all who were in his house.
+16:33 And he took them to himself in that same hour of the night, and washed off their stripes. And he let himself be baptized, and all his own, at once.
+16:34 And he led them into his house, and set a table for them, and rejoiced with his whole house that he had become believing in God.
+16:35 And when it became day, the head-humans sent city-servants, and said, Let the humans go.
+16:36 And the prison-master announced this speech to Paulus, The head-men have sent here that you shall be free. Now go out, and go with peace.
+16:37 But Paulus said to them, They have beaten us publicly, without right and verdict, though we are Romans, and thrown us into the prison, and now they would push us out secretly. Not so, but let them come themselves, and lead us out.
+16:38 The city-servants announced these words to the head-men. And they feared when they heard that they were Romans,
+16:39 and came, and urged them, and led them out, and asked them that they go out of the city.
+16:40 Then they went out of the prison, and went to Lydia. And when they had seen the brothers, and comforted them, they went out.

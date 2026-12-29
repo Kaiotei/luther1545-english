@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 20
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 And God spoke all these words.
+20:2 I am the LORD your God, who has led you out of Egypt-land, out of the house of service.
+20:3 You shall have no other gods beside me.
+20:4 You shall make yourself no image nor any likeness, neither of that which is above in heaven, nor of that which is below on earth, or of that which is in the water under the earth.
+20:5 Do not worship them and do not serve them. For I, the LORD your God, am a zealous God, who visits the fathers' misdeed on the children to the third and fourth generation of those who hate me.
+20:6 And I do mercy to many thousands who hold me dear and keep my commandments.
+XREF: Deut. 5.; Psal. 81.
+20:7 You shall not misuse the name of the LORD your God, for the LORD will not leave him unpunished who misuses his name.
+20:8 Remember the Sabbath day, that you sanctify it.
+20:9 Six days you shall labor and see to all your things.
+NOTE: That is, what you have to do.
+20:10 But on the seventh day is the Sabbath of the LORD your God; on it you shall do no work, nor your son, nor your daughter, nor your servant, nor your maidservant, nor your cattle, nor your stranger who is within your gates.
+20:11 For in six days the LORD has made heaven and earth, and the sea, and all that is in them, and rested on the seventh day. Therefore the LORD blessed the Sabbath day and sanctified it.
+XREF: Exo. 23.; Exo. 34.; Exo. 35.; Ezech. 20.
+20:12 You shall honor your father and your mother, so that you may live long in the land that the LORD your God gives you. Ephe. 6.; Matt. 15.
+20:13 You shall not kill.
+XREF: Mat. 5.; Mat. 19.
+20:14 You shall not commit adultery.
+20:15 You shall not steal.
+20:16 You shall speak no false witness against your neighbor.
+20:17 Do not let yourself lust for your neighbor's house. Do not let yourself lust for your neighbor's wife, nor his servant, nor his maidservant, nor his ox, nor his donkey, nor anything that your neighbor has.
+20:18 And all the people saw the thunder and lightning, and the sound of the trumpet, and the mountain smoking. But when they saw such things, they fled and stood afar off,
+NOTE: Work and office of the Law.
+20:19 and said to Mose, You speak with us; we will obey; and do not let God speak with us, or else we might die.
+20:20 But Mose said to the people, Do not fear; for God has come to test you, and that his fear might be before your eyes, so that you do not sin.
+20:21 So the people stood afar off, but Mose went near into the darkness where God was.
+XREF: Rom. 3.; Rom. 4.; Rom. 5.; Rom. 7. etc.
+20:22 And the LORD said to him, So you shall say to the children of Jsrael: You have seen that I have spoken with you from heaven;
+20:23 therefore you shall make nothing beside me; silver and golden gods you shall not make.
+20:24 An altar of earth make for me, on which you offer your burnt offerings and thank offerings, your sheep and cattle. For in whatever place I will found the remembrance of my name, there I will come to you and bless you.
+NOTE: Altar of earth.
+20:25 And if you will make me an altar of stone, you shall not build it of hewn stones; for if you go over it with your knife, you will profane it.
+20:26 You shall also not climb up by steps to my altar, so that your shame is not uncovered before it.

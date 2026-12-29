@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 35
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 VND des HERRN wort geschach zu mir / vnd sprach /
+35:2 Du Menschenkind / Richte dein angesicht wider das gebirge Seir / vnd weissage da wider /
+35:3 vnd sprich zum selbigen / so spricht der HErr HERR / Sihe / Jch wil an dich / du berg Seir / vnd meine Hand wider dich ausstrecken / vnd wil dich gar wüst machen.
+35:4 Jch wil deine Stedte öde machen / das du solt zur wüsten werden / vnd erfaren / das ich der HERR bin /
+35:5 Darumb / das jr ewige Feindschafft tragt wider die kinder Jsrael / vnd triebet sie ins Schwert / da es jnen vbel gieng / vnd jre sünde ein ende hatte.
+XREF: Jere. 49; Hesek. 25.
+35:6 DARumb / so war ich lebe / spricht der HErr HERR / wil ich dich auch blutend machen / vnd solt dem bluten nicht entrinnen / weil du lust zu blut hast / soltu dem bluten nicht entrinnen.
+35:7 Vnd ich wil den berg Seir wüst vnd öde machen / das niemand dar auff wandeln noch gehen sol /
+35:8 Vnd wil sein gebirge / vnd alle hügel / thal vnd alle gründe vol Todten machen / die durchs schwert sollen erschlagen da ligen.
+35:9 Ja zu einer ewigen wüsten wil ich dich machen / das niemand in deinen Stedten wonen sol / Vnd sollet erfaren / das ich der HERR bin.
+35:10 VND darumb / das du sprichst / Diese beide Völcker mit beiden Lendern müssen mein werden / vnd wir wöllen sie einnemen / ob gleich der HERR da wonet.
+35:11 Darumb / so war ich lebe / spricht der HErr HERR / will ich nach deinem zorn vnd hass mit dir vmbgehen / wie du mit jnen vmbgangen bist / aus lauterm hass / vnd wil bey jnen bekand werden / wenn ich dich gestrafft habe.
+35:12 Vnd solt erfaren / das ich der HERR alle dein lestern gehöret habe / so du geredt hast / wider das gebirge Jsrael / vnd gesagt / Sie sind verwüstet / vnd vns zu verterben gegeben /
+35:13 Vnd habt euch wider mich gerhümbt / vnd hefftig wider mich geredt / das habe ich gehöret.
+35:14 SO spricht nu der HErr HERR / Jch wil dich zur wüsten machen / das sich alles Land frewen sol.
+35:15 Vnd wie du dich gefrewet hast / wider das Erbe des haus Jsrael einzunemen / darumb / das es war wüste worden / Eben so wil ich mit dir thun / Das der berg Seir wüste sein mus / sampt dem gantzen Edom / vnd sollen erfaren / das ich der HERR bin.

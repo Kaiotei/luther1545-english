@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 20
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 AN der Sabbather einem / kompt Maria Magdalena früe / da es noch finster war / zum Grabe / vnd sihet / das der stein vom grabe hin weg war.
+20:2 Da leufft sie / vnd kompt zu Simon Petro vnd zu dem andern Jünger / welchen Jhesus lieb hatte / vnd spricht zu jnen / Sie haben den HErrn weggenomen aus dem Grabe / vnd wir wissen nicht / wo sie jn hin gelegt haben.
+XREF: Mat. 28; Mar. 16; Luc. 24.
+20:3 DA gieng Petrus vnd der ander Jünger hin aus / vnd kamen zum Grabe.
+20:4 Es lieffen aber die Zween mit einander / vnd der ander Jünger lieff zuuor / schneller denn Petrus / vnd kam am ersten zum grabe /
+20:5 Kucket hin ein / vnd sihet die Leinen geleget / Er gieng aber nicht hin ein.
+20:6 Da kam Simon Petrus / jm nach / vnd gieng hin ein in das Grab / vnd sihet die Leinen geleget /
+20:7 vnd das Schweistuch / das Jhesu vmb das heubt gebunden war / nicht bey die Leinen geleget / sondern beseits eingewickelt an einen sondern ort.
+20:8 Da gieng auch der ander Jünger hin ein / der am ersten zum Grabe kam / vnd sahe / vnd gleubets.
+NOTE: Das er were weg genomen / Wie Magdalena zu jnen gesagt hatte.
+20:9 Denn sie wusten die Schrifft noch nicht / das er von den Todten aufferstehen müste.
+20:10 Da giengen die Jünger wider zusamen.
+20:11 MAria aber stund fur dem Grabe / vnd weinet draussen. Als sie nu weinet / kucket sie in das Grab /
+20:12 vnd sihet zween Engel in weissen Kleidern sitzen / Einen zun heubten / vnd den andern zun füssen / da sie den leichnam Jhesu hin gelegt hatten.
+20:13 Vnd dieselbigen sprachen zu jr / Weib / was weinestu? Sie spricht zu jnen / Sie haben meinen Herrn weggenomen / vnd ich weis nicht / wo sie jn hin gelegt haben.
+20:14 VND als sie das saget / wandte sie sich zu rücke / vnd sihet Jhesum stehen / vnd weis nicht das es Jhesus ist.
+20:15 Spricht Jhesus zu jr / Weib / was weinestu? wen suchestu? Sie meinet es sey der Gartner / vnd spricht zu jm / Herr / hastu jn weggetragen? so sage mir / wo hastu jn hin geleget? so wil ich jn holen.
+20:16 Spricht Jhesus zu jr / Maria. Da wandte sie sich vmb / vnd spricht zu jm / Rabuni / das heisset Meister.
+20:17 Spricht Jhesus zu jr / Rüre mich nicht an / denn ich bin noch nicht auffgefaren zu meinem Vater. Gehe aber hin zu meinen Brüdern / vnd sage jnen / Jch fare auff zu meinem Vater / vnd zu ewrem Vater / Zu meinem Gott / vnd zu ewrem Gott.
+NOTE: Weil sie noch nicht gleubet / das er Gott war / wolte er sich nicht lassen anrüren / denn anrüren bedeut gleuben. Vnd S. Johannes sonderlich fur andern Euangelisten auff die geistlichen deutungen acht hat / So doch S. Mat. am 28. schreibet / Er habe sich lassen die Weiber anrüren.
+20:18 Maria Magdalena kompt vnd verkündiget den Jüngern / Jch hab den HErrn gesehen / vnd solchs hat er zu mir gesagt.
+20:19 AM abend aber desselbigen Sabbaths / da die Jünger versamlet vnd die thür verschlossen waren / aus furcht fur den Jüden / kam Jhesus / vnd trat mitten ein / vnd spricht zu jnen / Friede sey mit euch.
+20:20 Vnd als er das saget / zeiget er jnen die Hende / vnd seine Seite. Da wurden die Jünger fro / das sie den HErrn sahen.
+20:21 Da sprach Jhesus abermal zu jnen. Friede sey mit euch. Gleich wie mich der Vater gesand hat / So sende ich euch.
+20:22 Vnd da er das saget / blies er sie an / vnd spricht zu jnen / Nemet hin den heiligen Geist /
+20:23 Welchen jr die sünde erlasset / den sind sie erlassen / Vnd welchen jr sie behaltet / den sind sie behalten.
+XREF: Luc. 24.
+20:24 THomas aber der Zwelffen einer / der da heisset Zwilling / war nicht bey jnen / das Jhesus kam.
+20:25 Da sagten die andern Jünger zu jm / Wir haben den HErrn gesehen. Er aber sprach zu jnen / Es sey denn / das ich in seinen Henden sehe die Negelmal / vnd lege meinen Finger in die Negelmal / vnd lege meine Hand in seine Seiten / wil ichs nicht gleuben.
+20:26 VND vber acht tage / waren aber mal seine Jünger drinnen / vnd Thomas mit jnen. Kompt Jhesus / da die thür verschlossen waren / vnd trit mitten ein / vnd spricht / Friede sey mit euch.
+20:27 Darnach spricht er zu Thoma / Reiche deinen Finger her / vnd sihe meine Hende / vnd reiche deine Hand her / vnd lege sie in meine Seiten / vnd sey nicht vngleubig / sondern gleubig.
+20:28 Thomas antwortet / vnd sprach zu jm / Mein HErr vnd mein Gott.
+20:29 Spricht Jhesus zu jm / Dieweil du mich gesehen hast Thoma / so gleubestu / Selig sind / die nicht sehen / vnd doch gleuben.
+20:30 AVch viel andere Zeichen thet Jhesus fur seinen Jüngern / die nicht geschrieben sind in diesem Buch.
+20:31 Diese aber sind geschrieben / Das jr gleubet / Jhesus sey Christ / der Son Gottes / Vnd das jr durch den glauben das Leben habet / in seinem Namen.

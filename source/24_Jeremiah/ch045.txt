@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 45
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+45:1 DJs ist das wort / so der Prophet Jeremia redet zu Baruch / dem son Neria / da er diese Rede auff ein Buch schreib / aus dem munde Jeremia / im vierden jar Joakim des sons Josia des königes Juda / vnd sprach /
+45:2 so spricht der HERR Zebaoth der Gott Jsrael / von dir Baruch.
+45:3 Du sprichst / Weh mir / wie hat mir der HERR jamer vber mein schmertzen zugefügt / Jch seufftze mich müde vnd finde keine ruge.
+45:4 SAge jm also / so spricht der HERR / Sihe / was ich gebawet habe / das brech ich abe / vnd was ich gepflantzt habe / das reute ich aus / sampt diesem gantzem meinem eigen Lande.
+45:5 Vnd du begerest dir grosse ding / Beger es nicht / Denn sihe / Jch wil vnglück komen lassen vber alles Fleisch / spricht der HERR / Aber deine Seele wil ich dir zur Beute geben / an welchen ort du ziehest.

@@ -1,0 +1,50 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 30
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+30:1 These are the words of Agur the son of Jake, teaching and speech of the man Leithiel, Leithiel and Vchal.
+NOTE: This looks like an addition by a wise man among the proverbs of Salomo.
+30:2 For I am the most foolish of all, and human understanding is not with me.
+NOTE: Wise people recognize that their wisdom is nothing. Fools know everything and cannot err.
+30:3 I have not learned wisdom, and what is holy I do not know.
+30:4 Who goes up to heaven and down? Who grasps the wind in his hands? Who binds the waters in a garment? Who has set up all the ends of the world? What is his name? And what is his son's name? Do you know that?
+30:5 All the words of God are refined, and are a shield to those who trust in him.
+XREF: Psal. 18.
+30:6 Add nothing to his words, that he not rebuke you, and you be found a liar.
+XREF: Deut. 4.; Deut. 12.
+30:7 Two things I ask of you; do not refuse them to me before I die.
+30:8 Let idolatry and lies be far from me; give me neither poverty nor riches; but let me take my modest portion of food.
+NOTE: That is a fine prayer. He desires God's word and his daily bread, that he may live here and there.
+30:9 Otherwise, if I became full, I might deny and say: Who is the LORD? Or if I became too poor, I might steal, and lay hands on the name of my God.
+30:10 Do not betray the servant to his lord; he might curse you, and you would have to bear the guilt.
+30:11 There is a kind that curses its father and does not bless its mother;
+30:12 a kind that thinks itself pure, and yet is not washed from its filth;
+30:13 a kind that carries its eyes high and holds its eyelids aloft;
+30:14 a kind that has swords for teeth, that devours with its jaw-teeth, and consumes the miserable in the land and the poor among the people.
+30:15 The leech has two daughters: Bring here, bring here. Three things are not to be satisfied, and the fourth does not say: It is enough:
+30:16 hell, the closed womb of women, the earth that does not become full of water, and the fire does not say: It is enough.
+XREF: Sup. 27.
+30:17 An eye that mocks the father and despises to obey the mother, the ravens at the brook must peck it out, and the young eagles devour it.
+NOTE: That means: to come to the gallows.
+30:18 Three things are too wondrous for me, and the fourth I do not know:
+30:19 the eagle's way in the heaven, the serpent's way on a rock, the ship's way in the midst of the sea, and a man's way with a maid.
+NOTE: That is, love is not to be thought out nor spoken out.
+30:20 So also is the way of the adulteress, who swallows and wipes her mouth and says: I have done no wrong.
+30:21 A land becomes unquiet through three things, and the fourth it cannot bear:
+30:22 a servant when he becomes king; a fool when he is too full;
+30:23 a hateful woman when she is married; and a maid when she becomes her mistress's heir.
+30:24 Four are small on earth, and wiser than the wise:
+30:25 the ants, a weak people, yet they provide their food in the summer;
+30:26 conies, a weak people, yet it lays its house in the rocks; locusts have no king,
+30:27 yet they go out all together in swarms;
+30:28 the spider works with her hands, and is in kings' castles.
+30:29 Three things have a fine gait, and the fourth goes well:
+30:30 the lion, mighty among the animals, and turns back before no one;
+30:31 a greyhound of good loins; and a ram; and the king, against whom no one dares to rise.
+30:32 If you have played the fool, and gone too high, and intended evil, then lay your hand on your mouth.
+NOTE: Do not be ashamed where you have failed in something, and do not defend it. For to fail is human; to defend it is devilish.
+30:33 When one churns milk, one makes butter of it; and whoever blows his nose hard forces out blood; and whoever provokes wrath forces out quarreling.

@@ -1,0 +1,55 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 10
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 AHab aber hatte siebenzig Söne zu Samaria / Vnd Jehu schreib Brieue / vnd sandte sie gen Samaria / zu den Obersten der Stad Jesreel / zu den Eltesten vnd Vormünden Ahab / die lauten also.
+10:2 Wenn dieser Brieff zu euch kompt / bey denen ewrs Herrn Söne sind / wagen / rosse / feste stedte vnd rüstung /
+10:3 So sehet / welcher der beste vnd der geschicktest sey vnter den Sönen ewrs Herrn / vnd setzt jn auff seines vaters Stuel / vnd streitter fur ewrs Herrn haus.
+10:4 SJe aber furchten sich fast seer / vnd sprachen / Sihe / Zween Könige sind nicht gestanden fur jm / Wie wöllen wir denn stehen?
+10:5 Vnd die vber das Haus vnd vber die Stad waren / vnd die Eltesten vnd Vormünden sandten hin zu Jehu / vnd liessen jm sagen / Wir sind deine knechte / Wir wöllen alles thun / was du vns sagest / Wir wöllen niemand zum Könige machen / Thu was dir gefellt.
+10:6 DA schreib er den andern brieff zu jnen / der lautet also / So jr mein seid / vnd meiner stimme gehorchet / So nemet die Heubter von den Mennern ewrs Herrn sönen / vnd bringet sie zu mir morgen vmb diese zeit / gen Jesreel (Der Söne aber des Königs waren siebenzig Man / vnd die grössesten der Stad zogen sie auff)
+10:7 Da nu der brieff zu jnen kam / Namen sie des Königs Söne / vnd schlachteten siebenzig Man / vnd legten jre Heubter in körbe / vnd schicketen sie zu jm gen Jesreel.
+NOTE: LXX. Söne Ahabs getödtet.
+10:8 Vnd da der Bote kam / vnd sagts jm an / vnd sprach / Sie haben die Heubter des Königs kinder gebracht / sprach er / Legt sie auff zween hauffen / fur der thür am thor bis morgen.
+10:9 VND des morgens da er ausgieng / trat er dahin / vnd sprach zu allem Volck / Jr wolt ja recht haben? Sihe / Hab ich wider meinen Herrn einen Bund gemacht / vnd jn erwürget / Wer hat denn diese alle geschlagen?
+10:10 So erkennet jr ja / das kein wort des HERRN ist auff die erden gefallen / das der HERR geredt hat wider das haus Ahab / Vnd der HERR hat gethan / wie er geredt hat durch seinen knecht Elia.
+10:11 Also schlug Jehu alle vbrigen vom hause Ahab zu Jesreel / alle seine Grossen / seine Verwandten / vnd seine Priester / bis das jm nicht einer vberbleib.
+XREF: 3. Reg. 21.
+10:12 VND macht sich auff / zoch hin vnd kam gen Samaria / Vnter wegen aber war ein Hirtenhaus /
+10:13 Da traff Jehu an die brüder Ahasja des königs Juda / vnd sprach / Wer seid jr? Sie sprachen / Wir sind brüder Ahasja / vnd ziehen hin ab zu grüssen des Königs kinder / vnd der Königin kinder.
+NOTE: XLII. Brüder Ahasja erwürget.
+10:14 Er aber sprach / Greiffet sie lebendig / Vnd sie grieffen sie lebendig / vnd schlachten sie bey dem brun am Hirtenhaus / zween vnd vierzig Man / vnd lies nicht einen von jnen vbrig.
+10:15 VND da er von dannen zoch / fand er Jonadab den son Rechab / der jm begegent / vnd grüsset jn / vnd sprach zu jm / Jst dein hertz richtig / wie mein hertz mit deinem hertzen? Jonadab sprach / Ja. Jsts also / so gib mir deine hand Vnd er gab jm seine hand. Vnd er lies jn zu jm auff den Wagen sitzen /
+NOTE: Jonadab.
+10:16 vnd sprach / Kom mit mir / vnd sihe meinen eiuer vmb den HERRN. Vnd sie füreten jn mit jm auff seinen Wagen.
+10:17 Vnd da er gen Samaria kam / schlug er alles was vbrig war von Ahab zu Samaria / bis das er jn vertilget / Nach dem wort des HERRN / das er zu Elia geredt hatte.
+XREF: Jere. 35.
+10:18 VND Jehu versamlet alles Volck / vnd lies zu jnen sagen / Ahab hat Baal wenig gedienet / Jehu wil jm bas dienen.
+10:19 So lasst nu ruffen allen Propheten Baal / allen seinen Knechten / vnd allen seinen Priestern zu mir / das man niemands vermisse / Denn ich habe ein gros opffer dem Baal zu thun / Wes man vermissen wird / der sol nicht leben. Aber Jehu thet solchs zu vntertretten / das er die Diener Baal vmbrechte.
+10:20 Vnd Jehu sprach / Heiliget dem Baal das Fest / vnd lasst ausruffen.
+10:21 Auch sandte Jehu in gantz Jsrael / vnd lies alle Diener Baal komen / das niemand vbrig war / der nicht keme / Vnd sie kamen in das haus Baal / das das haus Baal vol ward an allen enden.
+XREF: 3. Reg. 16.
+10:22 DA sprach er zu denen / die vber das Kleiderhaus waren / Bringet allen Dienern Baal kleider er aus / Vnd sie brachten die kleider er aus.
+NOTE: Jd est / Vber die Sacristey.
+10:23 Vnd Jehu gieng in die Kirchen Baal mit Jonadab dem son Rechab / vnd sprach zu den Dienern Baal / forschet vnd sehet zu / das nicht hie vnter euch sey des HERRN Diener jemand / sondern Baals Diener alleine.
+10:24 Vnd da sie hin ein kamen / Opffer vnd Brandopffer zuthun / bestellet jm Jehu haussen achzig Man / vnd sprach / Wenn der Menner jemand entrinnet / die ich vnter ewre hende gebe / So sol fur seine seele desselben seele sein.
+10:25 DA er nu die Brandopffer volendet hatte / sprach Jehu zu den Drabanten vnd Rittern / Gehet hin ein / vnd schlahet jederman / lasst niemand er aus gehen. Vnd sie schlugen sie mit der scherffe des schwerts / vnd die Drabanten vnd Ritter worffen sie weg / vnd giengen zur stad der Kirchen Baals /
+NOTE: Propheten Baal erwürget.
+10:26 vnd brachten er aus die Seule in der Kirchen Baal / vnd verbranten sie /
+10:27 Vnd zubrachen die seule Baal / sampt der Kirchen Baal / vnd machten ein heimlich Gemach draus / bis auff diesen tag.
+10:28 Also vertilget Jehu den Baal aus Jsrael.
+10:29 Aber von den sünden Jerobeam des sons Nebat / der Jsrael sünndigen machte / lies Jehu nicht / von den gülden Kelbern zu BethEl vnd zu Dan.
+10:30 VND der HERR sprach zu Jehu / Darumb / das du willig gewesen bist zu thun was mir gefallen hat / vnd hast am hause Ahab gethan alles was in meinem hertzen war / Sollen dir auff deinem stuel Jsrael sitzen deine Kinder ins vierde Gelied.
+10:31 Aber doch hielt Jehu nicht / das er im Gesetz des HERRN des Gottes Jsrael wandelte von gantzem hertzen / Denn er lies nicht von den sünden Jerobeam / der Jsrael hatte sündigen gemacht.
+XREF: Jnfr. 15.
+10:32 ZVR selbigen zeit fieng der HERR an vberdrüssig zu werden vber Jsrael / Denn Hasael schlug sie in allen grentzen Jsrael /
+10:33 vom Jordan gegen der sonnen auffgang / Vnd das gantze land Gilead der Gadditer / Rubeniter vnd Manassiter / von Aroer an die am bach bey Arnon ligt / vnd Gilead vnd Basan.
+XREF: 3. Reg. 19.
+10:34 WAS aber mehr von Jehu zu sagen ist / vnd alles was er gethan hat / vnd alle seine macht / Sihe / das ist geschrieben in der Chronica der könige Jsrael.
+10:35 Vnd Jehu entschlieff mit seinen Vetern / vnd sie begruben jn zu Samaria / Vnd Joahas sein Son ward König an seine stat
+10:36 Die zeit aber die Jehu vber Jsrael regiert hat zu Samaria / sind acht vnd zwenzig jar.
+NOTE: Jehu 28. jar König in Jsrael.

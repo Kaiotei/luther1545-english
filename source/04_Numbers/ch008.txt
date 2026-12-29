@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 8
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 VND der HERR redet mit Mose / vnd sprach.
+8:2 Rede mit Aaron / vnd sprich zu jm / Wenn du die Lampen auffsetzest / soltu sie also setzen / das sie alle sieben fürwerts dem Leuchter scheinen.
+NOTE: Das ist / Die zedten oder schnaussen an den Lampen sol er gegen den Vorhang richten / das es fur dem Leuchter oder zwischen dem Leuchter vnd Vorhang liecht sey.
+8:3 Vnd Aaron thet also / vnd setzt die Lampen auff fürwerts dem Leuchter zu scheinen / wie der HERR Mose geboten.
+8:4 Der Leuchter aber war tichte gold / beide sein schafft vnd seine blumen / nach dem Gesicht / das der HERR Mose gezeigt hatte / Also macht er den Leuchter.
+8:5 VND der HERR redet mit Mose / vnd sprach /
+8:6 Nim die Leuiten aus den kindern Jsrael vnd reinige sie.
+NOTE: Reinigung der Leuiten.
+8:7 Also soltu aber mit jnen thun das du sie reinigest / Du solt Sündwasser auff sie sprengen / vnd sollen alle jre Hare rein abscheren / vnd jre Kleider wasschen / so sind sie rein.
+NOTE: Entsündigen ist so viel / als absoluiren oder los sprechen / Daher das wasser / damit sie absoluirt wurden / heisst Sündwasser.
+8:8 DEnn sollen sie nemen einen jungen farren / vnd sein Speisopffer semelmelh mit öle gemenget / Vnd einen andern jungen farren soltu zum Sündopffer nemen.
+8:9 Vnd solt die Leuiten für die Hütten des Stiffts bringen / vnd die gantze Gemeine der kinder Jsrael versamlen /
+8:10 vnd die Leuiten fur den HERRN bringen. Vnd die kinder Jsrael sollen jre hende auff die Leuiten legen /
+8:11 vnd Aaron sol die Leuiten fur dem HERRN Weben von den kindern Jsrael / Auff das sie dienen mügen an dem Ampt des HERRN.
+8:12 VND die Leuiten sollen jre hende auffs heubt der farren legen / vnd einer sol zum Sündopffer / der ander zum Brandopffer dem HERRN gemacht werden / die Leuiten zuuersünen.
+8:13 Vnd solt die Leuiten für Aaron vnd seine Söne stellen vnd fur dem HERRN Weben /
+8:14 vnd solt sie also sondern von den kindern Jsrael / das sie mein seien /
+8:15 Darnach sollen sie hin ein gehen / das sie dienen in der Hütten des Stiffts. Also soltu sie reinigen vnd Weben /
+8:16 denn sie sind mein Geschenck von den kindern Jsrael / vnd hab sie mir genomen fur alles das seine Mutter bricht / nemlich / fur die Erstengeburt aller kinder Jsrael.
+8:17 DEnn alle Erstegeburt vnter den kindern Jsrael ist mein / beide der Menschen vnd des Viehes / sint der zeit ich alle Erstegeburt in Egyptenland schlug vnd heiligete sie mir /
+8:18 Vnd nam die Leuiten an fur alle Erstegeburt vnter den kindern Jsrael /
+8:19 vnd gab sie zum geschencke Aaron vnd seinen Sönen aus den kindern Jsrael / das sie dienen am Ampt der kinder Jsrael in der Hütten des Stiffts / die kinder Jsrael zuuersünen / Auff das nicht vnter den kindern Jsrael sey eine Plage / so sie sich nahen wolten zum Heiligthum.
+XREF: Num. 3.; Exod. 13.
+8:20 VND Mose mit Aaron / sampt der gantzen Gemeine der kinder Jsrael theten mit den Leuiten alles / wie der HERR Mose geboten hatte.
+8:21 Vnd die Leuiten entsündigeten sich vnd wusschen jre Kleider / vnd Aaron Webet sie fur dem HERRN / vnd versünet sie / das sie rein wurden.
+8:22 Darnach giengen sie hin ein / das sie jr Ampt theten in der Hütten des Stiffts / fur Aaron vnd seinen Sönen / Wie der HERR Mose geboten hatte vber die Leuiten / also theten sie mit jnen.
+8:23 VND der HERR redet mit Mose / vnd sprach /
+8:24 Das ists / das den Leuiten gebürt / Von fünff vnd zwenzig jaren vnd drüber / tügen sie zum Heer vnd dienst in der Hütten des Stiffts.
+8:25 Aber von dem funffzigsten jar an sollen sie ledig sein vom Ampt des diensts / vnd sollen nicht mehr dienen /
+8:26 sondern auff den dienst jrer Brüder warten in der Hütten des Stiffts / Des Ampts aber sollen sie nicht pflegen. Also soltu mit den Leuiten thun / das ein jglicher seiner Hut warte.

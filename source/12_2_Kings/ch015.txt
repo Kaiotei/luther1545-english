@@ -1,0 +1,59 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 15
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 JM sieben vnd zwenzigsten jar Jerobeam des königs Jsrael ward könig Asarja der son Amazja des königs Juda.
+NOTE: Asaria 52. jar König in Juda.
+15:2 Vnd war sechzehen jar alt da er König ward / vnd regierte zwey vnd funffzig jar zu Jerusalem / Seine mutter hies Jechalja von Jerusalem.
+15:3 Vnd thet das dem HERRN wolgefiel / aller ding wie sein vater Amazja.
+15:4 On das sie die Höhen nicht abtheten / Denn das volck opfferte vnd reucherte noch auff den Höhen.
+15:5 Der HERR plagt aber den König / das er aussetzig war / bis an seinen tod / vnd wonet in einem sondern hause / Jotham aber des Königs son regiert das Haus / vnd richtet das volck im Lande.
+15:6 WAS aber mehr von Asarja zu sagen ist / vnd alles was er gethan hat / Sihe / das ist geschrieben in der Chronica der könige Juda.
+15:7 Vnd Asarja entschlieff mit seinen Vetern / vnd man begrub jn bey seine Veter in der stad Dauid / Vnd sein son Jotham ward König an seine stat.
+XREF: 2. Par. 26.
+15:8 JM acht vnd dreissigsten jar Asarja des königs Juda / ward König Sacharja der son Jerobeam vber Jsrael zu Samaria sechs monden.
+NOTE: Sacharja 6. monden König vber Jsrael.
+15:9 Vnd thet das dem HERRN vbel gefiel / wie seine Veter gethan hatten / Er lies nicht ab von den sünden Jerobeam des sons Nebat / der Jsrael sündigen machte.
+15:10 Vnd Sallum der son Jabes macht einen Bund wider jn / vnd schlug jn fur dem volck / vnd tödtet jn / vnd ward König an seine stat.
+15:11 WAS aber mehr von Sacharja zu sagen ist / Sihe / das ist geschrieben in der Chronica der könige Jsrael.
+15:12 Vnd das ists / das der HERR Jehu geredt hatte / Dir sollen Kinder ins vierde gelied sitzen auff dem stuel Jsrael / Vnd ist also geschehen.
+XREF: Sup. 10.
+15:13 SAllum aber der son Jabes ward König im neun vnd dreissigsten jar Asarja des königs Juda / vnd regiert einen monden zu Samaria.
+NOTE: Sallum 1. monden König vber Jsrael.
+NOTE: Alij Vsia.
+15:14 Denn Menahem der son Gadi zoch er auff von Thirza vnd kam gen Samaria / vnd schlug Sallum den son Jabes zu Samaria vnd tödtet jn / vnd ward König an seine stat.
+15:15 WAS aber mehr von Sallum zusagen ist / vnd seinem Bund den er anrichtet / Sihe / das ist geschrieben in der Chronica der könige Jsrael.
+15:16 Da zu mal schlug Menahem Tiphsah / vnd alle die drinnen waren / vnd jre grentze von Thirza / Darumb / das sie jn nicht wolten einlassen / vnd schlug alle jre Schwangere vnd zureis sie.
+15:17 JM neun vnd dreissigsten jar Asarja des königs Juda ward könig Menahem der son Gadi vber Jsrael zehen jar zu Samaria.
+NOTE: Menahem 10. jar König vber Jsrael.
+15:18 Vnd thet das dem HERRN vbel gefiel / Er lies sein leben lang nicht von den sünden Jerobeam des sons Nebat / der Jsrael sündigen machte.
+15:19 Vnd es kam Phul der könig von Assyrien ins Land / Vnd Menahem gab dem Phul tausent Centner silber / das ers mit jm hielte / vnd bekrefftiget jm das Königreich.
+NOTE: Phul.
+15:20 Vnd Menahem satzt ein geld in Jsrael auff die reichesten funffzig sekel silbers auff einen jglichen Man / das er dem könige von Assyrien gebe / Also zoch der könig von Assyrien wider heim / vnd bleib nicht im Lande.
+15:21 WAS aber mehr von Menahem zu sagen ist / vnd alles was er gethan hat / Sihe / das ist geschrieben in der Chronica der könige Jsrael.
+15:22 Vnd Menahem entschlieff mit seinen Vetern / vnd Pekahja sein son ward König an seine stat.
+15:23 JM funffzigsten jar Asarja des königes Juda / ward könig Pekahja der son Menahem vber Jsrael zu Samaria zwey jar.
+NOTE: Pekahja 2. jar König vber Jsrael.
+15:24 Vnd thet das dem HERRN vbel gefiel / Denn er lies nicht von der sünde Jerobeam des sons Nebat / der Jsrael sündigen machte.
+15:25 Vnd es macht Pekah der son Remalja seins Ritters / einen Bund wider jn / vnd schlug jn zu Samaria im Pallast des Königs hause / mit Argob vnd Arie / vnd funffzig Man mit jm von den kindern Gilead / vnd tödtet jn / vnd ward König an seine stat.
+15:26 WAS aber mehr von Pekahja zu sagen ist / vnd alles was er gethan hat / Sihe / das ist geschrieben in der Chronica der könige Jsrael.
+15:27 JM zwey vnd funffzigsten jar Asarja des königs Juda / ward könig Pekah der son Remalja vber Jsrael zu Samaria zwenzig jar.
+NOTE: Pekah 20. jar König vber Jsrael.
+15:28 Vnd thet das dem HERRN vbel gefiel / Denn er lies nicht von der sünde Jerobeam des sons Nebat / der Jsrael sündigen machte.
+15:29 ZV den zeiten Pekah des königs Jsrael / kam Thiglath Pillesser / der könig zu Assyrien / vnd nam Hion / AbelBethMaecha / Janoha / Kedes / Hazor / Gilead / Galilea / vnd das gantze land Naphthali / vnd füret sie weg in Assyrien.
+NOTE: Thiglath Pillesser.
+15:30 VNd Hosea der son Ela macht einen Bund wider Pekah den son Remalja / vnd schluge jn tod / vnd ward König an seine stat / im zwenzigsten jar Jotham des sons Vsia.
+15:31 WAS aber mehr von Pekah zu sagen ist / vnd alles was er gethan hat / Sihe / das ist geschrieben in der Chronica der könige Jsrael.
+15:32 Jm andern jar pekah des sons remalja des königs Jsrael / ward könig Jotham der son Vsia des königs Juda.
+NOTE: Jotham 16. jar König in Juda.
+15:33 Vnd war fünff vnd zwenzig jar alt da er König ward / vnd regierte sechzehen jar zu Jerusalem / Seine mutter hies Jerusa / eine tochter Zadok.
+15:34 Vnd thet das dem HERRN wolgefiel aller dinge wie sein vater Vsia gethan hatte.
+15:35 On das sie die Höhen nicht abetheten / Denn das Volck opfferte vnd reucherte noch auff den Höhen / Er bawete das hohethor am Hause des HERRN.
+XREF: 2. Par. 27.
+15:36 WAS aber mehr von Jotham zu sagen ist / vnd alles was er gethan hat / Sihe / das ist geschrieben in der Chronica der könige Juda.
+15:37 Zv der Zeit hub der HERR an zu senden in Juda / Rezin den König zu Syrien / vnd Pekah den son Remalja.
+15:38 Vnd Jotham entschlieff mit seinen Vetern / vnd ward begraben bey seine Veter in der stad Dauid seines vaters / vnd Ahas sein son ward König an seine stat.

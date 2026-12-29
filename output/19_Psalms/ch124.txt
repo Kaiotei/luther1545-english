@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 124
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+124:1 A song of Dauid in the higher choir. If the LORD were not with us, let Jsrael say,
+124:2 if the LORD were not with us when humans set themselves against us,
+124:3 then they would swallow us alive when their wrath grows fierce over us;
+124:4 then water would drown us; streams would go over our soul;
+124:5 waters would go all too high over our soul.
+124:6 Praised be the LORD, that he does not give us as prey into their teeth.
+124:7 Our soul has escaped like a bird from the snare of the fowler; the snare is torn, and we are free.
+124:8 Our help stands in the name of the LORD, who made heaven and earth.

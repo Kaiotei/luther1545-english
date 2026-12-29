@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 10
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 So the harmful flies ruin good ointment. Therefore folly is at times better than wisdom and honor.
+10:2 For the wise man's heart is at his right, but the fool's heart is at his left.
+10:3 Also, though the fool himself is foolish in his doing, yet he holds everyone for fools.
+10:4 Therefore when the defiance of a mighty man goes forward against your will, do not let yourself be provoked; for yielding stills great misfortune.
+NOTE: To let things pass unheard and let them go, so that it stills itself, is a great art and virtue.
+10:5 There is a misfortune that I saw under the sun, namely, lack of understanding that is common among the mighty:
+10:6 that a fool sits in great dignity, and the rich sit down below.
+10:7 I saw servants on horses, and princes going on foot like servants.
+10:8 But whoever makes a pit will fall into it himself, and whoever tears down the fence, a serpent will sting him.
+10:9 Whoever rolls away stones will have trouble with them, and whoever splits wood will be hurt by it.
+NOTE: To make a new government stings badly in the end, for the rabble is unruly.
+10:10 When an iron becomes blunt and remains unground at the edge, one must sharpen it again with force; so too wisdom follows diligence.
+10:11 A babbler is no better than a serpent that stings uncharmed.
+10:12 The words from the mouth of a wise man are gracious, but the fool's lips swallow him up.
+10:13 The beginning of his words is folly, and the end is harmful foolishness.
+10:14 A fool makes many words; for the human does not know what has been, and who will tell him what will be after him?
+10:15 The labor of fools becomes hard for them, because they do not know how to go into the city.
+NOTE: He does not consider how it went for others before; he goes ahead, and yet does not know how it will go.
+10:16 Woe to you, land, whose king is a child, and whose princes eat early.
+10:17 Well for you, land, whose king is noble, and whose princes eat at the right time, for strength and not for pleasure.
+10:18 (For through laziness the beams sink, and through slack hands the house becomes leaky.)
+10:19 This is why: they make bread for laughter, and the wine must gladden the living, and the money must bring them everything.
+NOTE: These are those who live in carousing and spend with joy.
+10:20 Do not curse the king in your heart, and do not curse the rich man in your bedchamber; for the birds of heaven carry the voice, and those that have wings repeat it.

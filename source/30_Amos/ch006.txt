@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Amos (Amos) 6
+# German short name: Am
+# Folder: 30_Amos
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 WEh den stoltzen zu Zion / vnd denen die sich auff den berg Samaria verlassen / Die sich rhümen die furnemesten vber die Heiden / vnd gehen einher im hause Jsrael.
+6:2 Gehet hin gen Kalne vnd schawet / vnd von dannen gen Hemath / die grosse Stad / vnd ziehet hin ab gen Gath der Philister / welche bessere Königreiche gewesen sind / denn diese / vnd jre Grentze grösser denn ewre grentze.
+6:3 DJe jr euch weit vom bösen tag achtet / Vnd trachtet jmer nach freuel Regiment.
+6:4 Vnd schlafft auff Elffenbeinen Lagern / vnd treibt vberflus mit ewrn Betten / Jr esset die Lemmer aus der Herde / vnd die gemestete Kelber.
+6:5 Vnd spielet auff dem Psalter / vnd ertichtet euch Lieder / wie Dauid.
+6:6 Vnd trincket wein aus den Schalen / vnd salbet euch mit Balsam / vnd bekümert euch nichts vmb den schaden Joseph.
+6:7 Darumb sollen sie nu forn an gehen vnter denen / die gefangen weggefurt werden / vnd sol das schlemmen der Branger auffhören.
+6:8 DEnn der HErr HERR hat geschworen / bey seiner Seelen / spricht der HERR der Gott Zebaoth / Mich verdreusst die hoffart Jacob / vnd bin jren Pallasten gram / vnd ich wil auch die Stad vbergeben / mit allem das drinnen ist.
+6:9 Vnd wenn gleich zehen Menner in einem Hause vberblieben / sollen sie doch sterben.
+6:10 Das einen jglichen sein Vetter vnd sein Ohme nemen / vnd die gebeine aus dem hause tragen mus / vnd sagen zu dem / der in den gemachen des hauses ist / Jst jr auch noch mehr da? Vnd der wird antworten / Sie sind alle dahin. Vnd wird sagen. Sey zu frieden / Denn sie wolten nicht / das man des HERRN Namens gedencken solt.
+6:11 DEnn sihe / der HERR hat geboten / das man die grossen Heuser schlahen sol / das sie Ritze gewinnen / vnd die kleinen Heuser / das sie Lücken gewinnen.
+6:12 Wer kan mit Rossen rennen / oder mit Ochsen pflügen auff Felsen? Denn jr wandelt das Recht in Gallen / vnd die frucht der Gerechtigkeit in Wermut.
+6:13 Vnd tröstet euch des / das so gar nichts ist / vnd sprecht / Sind wir denn nicht starck gnug mit vnsern Hörnern?
+6:14 Darumb sihe / Jch wil vber euch vom hause Jsrael / ein Volck erwecken / spricht der HERR / der Gott Zebaoth / Das sol euch engsten von dem Ort an / da man gen Hemath gehet / bis an den Bach in der Wüsten.

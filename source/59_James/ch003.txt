@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — James (Jakobus) 3
+# German short name: Jak
+# Folder: 59_James
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 LJeben Brüder / Vnterwinde sich nicht jederman Lerer zu sein / Vnd wisset / das wir deste mehr vrteil empfahen werden.
+3:2 Denn wir feilen alle manchfeltiglich. Wer aber auch in keinem wort feilet / der ist ein volkomener Man / vnd kan auch den gantzen Leib im zaum halten.
+3:3 Sihe / die Pferde halten wir in zeumen / das sie vns gehorchen / vnd lencken den gantzen leib.
+3:4 Sihe / die Schiffe / ob sie wol so gros sind / vnd von starcken winden getrieben werden / werden sie doch gelenckt mit einem kleinen Ruder / wo der hin wil / der es regieret.
+3:5 Also ist auch die Zunge ein klein glied / vnd richtet gros ding an. Sihe / ein klein Fewer / welch ein wald zündets an?
+3:6 Vnd die Zunge ist auch ein Fewer / eine Welt vol vngerechtigkeit. Also ist die Zunge vnter vnsern gliedern / vnd befleckt den gantzen Leib vnd zündet an allen vnsern wandel / wenn sie von der Helle entzündet ist.
+3:7 DEnn alle natur / der Thier vnd der Vogel / vnd der Schlangen vnd der Meerwunder / werden gezemet / vnd sind gezemet von der menschlichen Natur.
+3:8 Aber die Zungen kan kein Mensch zemen / das vnrügige vbel / vol tödlicher gifft.
+3:9 Durch sie loben wir Gott den Vater / vnd durch sie fluchen wir den Menschen / nach dem bilde Gottes gemacht.
+3:10 Aus einem munde gehet loben vnd fluchen. Es sol nicht / lieben Brüder / also sein.
+3:11 Quillet auch ein Brun aus einem loch / süsse vnd bitter?
+3:12 Kan auch / lieben Brüder / ein Feigenbawm öle / oder ein Weinstock feigen tragen? Also kan auch ein Brun nicht saltzig vnd süsse Wasser geben.
+3:13 WEr ist weise vnd klug vnter euch? der erzeige mit seinem guten wandel seine werck / in der sanfftmut vnd weisheit.
+3:14 Habt jr aber bittern neid vnd zanck in ewern hertzen / So rhümet euch nicht / vnd lieget nicht wider die Warheit.
+3:15 Denn das ist nicht die weisheit / die von oben her ab kompt / Sondern jrdisch / menschlich vnd teufelisch.
+3:16 Denn wo neid vnd zanck ist / da ist vnordnung vnd eitel böse ding.
+3:17 Die Weisheit aber von oben her / ist auffs erst keusch / darnach friedsam / gelinde / lesst jr sagen / vol barmhertzigkeit vnd guter früchte / vnparteisch / on heucheley.
+3:18 Die frucht aber der Gerechtigkeit wird geseet im friede / denen / die den friede halten.

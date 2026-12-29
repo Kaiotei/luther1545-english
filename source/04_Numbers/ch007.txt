@@ -1,0 +1,114 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 7
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 VND da Mose die Wonung auffgerichtet hatte / vnd sie gesalbet vnd geheiliget mit alle jrem Gerete / dazu auch den Altar mit alle seinem gerete gesalbet vnd geheiliget.
+NOTE: Opffer der 12. Fürsten Jsrael.
+7:2 Da opfferten die Fürsten Jsrael / die Heubter waren in jrer Veter heuser / Denn sie waren die Obersten vnter den Stemmen / vnd stunden oben an vnter denen die gezelet waren.
+7:3 Vnd sie brachten jre Opffer fur den HERRN / sechs bedeckete wagen vnd zwelff rinder / ja ein wagen fur zween Fürsten / vnd ein Ochsen fur einen / vnd brachten sie fur die Wonung:
+XREF: Exod. 36.
+7:4 VND der HERR sprach zu Mose /
+7:5 Nims von jnen / das es diene zum dienst der Hütten des Stiffts / vnd gibs den Leuiten / einem jglichen nach seinem Amt.
+7:6 Da nam Mose die wagen vnd rinder / vnd gabe sie den Leuiten /
+7:7 Zween wagen vnd vier rinder gab er den kindern Gerson nach jrem Ampt /
+7:8 Vnd vier wagen vnd acht ochsen gab er den kindern Merari nach jrem Ampt / vnter der hand Jthamar Aarons des Priesters son.
+7:9 Den kindern aber Kahath gab er nichts / Darumb / das sie ein heilig Ampt auff jnen hatten / vnd auff jren achseln tragen musten.
+7:10 VND die Fürsten opfferten zur einweihung des Altars an dem tage da er geweihet ward / vnd opfferten jre Gabe fur dem Altar.
+7:11 Vnd der HERR sprach zu Mose / Las einen jglichen Fürsten an seinem tage sein Opffer bringen zur einweihung des Altars.
+7:12 AM ersten tage opfferte seine gabe Nahesson der son Amminadab des stams Juda.
+NOTE: Nahesson.
+7:13 Vnd seine Gabe war / eine silberne Schüssel / hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd / nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemenget zum Speisopffer.
+7:14 Dazu einen gülden Leffel / zehen sekel golds werd / vol Reuchwergs.
+NOTE: Leffel oder ein Köpfflin / oder sonst inwendig rund / wie die Saltzsirichen.
+7:15 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:16 einen zigenbock zum Sündopffer.
+7:17 Vnd zum Danckopffer zwey rinder / fünff widder / fünff böcke / vnd fünff jerige lemmer. Das ist die gabe Nahesson / des sons Amminadab.
+7:18 AM andern tage opfferte Nethaneel der son Zuar der Fürst Jsaschar.
+NOTE: Nethaneel.
+7:19 Seine gabe war / eine silberne Schüssel / hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd / nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemenget zum Speisopffer.
+7:20 Da zu einen gülden Leffel / zehen sekel golds werd / vol Reuchwergs.
+7:21 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:22 einen zigenbock zum Sündopffer.
+7:23 Vnd zum Danckopffer zwey rinder / fünff widder / fünff böcke / vnd fünff jerige lemmer. Das ist die gabe Nethaneel des sons Zuar.
+7:24 AM dritten tage der Fürst der kinder Sebulon / Eliab der son Helon.
+NOTE: Eliab.
+7:25 Seine gabe war eine silberne Schüssel / hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd / nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemenget zum Speisopffer.
+7:26 Einen gülden Leffel / zehen sekel golds werd / vol Reuchwergs.
+7:27 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:28 einen zigenbock zum Sündopffer.
+7:29 Vnd zum Danckopffer zwey rinder / fünff widder / fünff böcke / vnd fünff jerige lemmer. Das ist die gabe Eliab des sons Helon.
+7:30 AM vierden tage der Fürst der kinder Ruben / EliZur der son Sedeur.
+NOTE: Elizur.
+7:31 Seine gabe war / eine silberne Schüssel / hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd / nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemenget zum Speisopffer.
+7:32 Einen gülden Leffel / zehen sekel golds werd / vol Reuchwergs.
+7:33 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:34 einen zigenbock zum Sündopffer.
+7:35 Vnd zum Danckopffer zwey rinder / fünff widder / fünff böcke / vnd fünff jerige lemmer. Das ist die gabe EliZur des sons Sedeur.
+7:36 AM fünfften tage der Fürst der kinder Simeon / Selumiel der son ZuriSadai.
+NOTE: Selumiel.
+7:37 Seine gabe war / eine silberne Schüssel / hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd / nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemenget zum Speisopffer.
+7:38 Einen gülden Leffel zehen sekel golds werd vol Reuchwergs.
+7:39 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:40 einen zigenbock zum Sündopffer.
+7:41 Vnd zum Danckopffer zwey rinder / fünff widder / fünff böcke / vnd fünff jerige lemmer. Das ist die gabe Selumiel des sons HuriSadai.
+7:42 AM sechsten tage der Fürst der kinder Gad / Eliasaph der son Deguel.
+NOTE: Eliasaph.
+NOTE: Sup. 2. Reguel.
+7:43 Seine gabe war / eine silberne Schüssel / hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd / nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemenget zum Speisopffer.
+7:44 Einen gülden Leffel / zehen sekel golds werd vol Reuchwergs.
+7:45 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:46 einen zigenbock zum Sündopffer.
+7:47 Vnd zum Danckopffer zwey rindern / fünff widder / fünff böcke / fünff jerige lemmer. Das ist die gabe Eliasaph des sons Deguel.
+7:48 AM siebenden tage der Fürst der kinder Ephraim / Elisama der son Emihud.
+NOTE: Elisama.
+7:49 Seine gabe war / eine silberne Schüssel / hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd / nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemenget zum Speisopffer.
+7:50 Einen gülden Leffel / zehen sekel golds werd vol Reuchwergs.
+7:51 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:52 einen zigenbock zum Sündopffer.
+7:53 Vnd zum Danckopffer zwey rinder / fünff widder / fünff böcke / fünff jerige lemmer. Das ist die gabe Elisama des sons Amihud.
+7:54 AM achten tage der Fürst der kinder Manasse / Gamliel der son PedaZur.
+NOTE: Gamliel.
+7:55 Seine gabe war / eine silberne Schüssel / hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd / nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemenget zum Speisopffer.
+7:56 Einen gülden Leffel / zehen sekel golds werd vol Reuchwergs.
+7:57 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:58 einen zigenbock zum Sündopffer.
+7:59 Vnd zum Danckopffer zwey rinder / fünff widder / fünff böcke / fünff jerige lemmer. Das ist die gabe Gamliel des sons PedaZur.
+7:60 AM neunden tage der Fürst der kinder BenJamin / Abidan der son Gideoni.
+NOTE: Abidan.
+7:61 Seine gabe war / eine silberne Schüssel / hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemenget zum Speisopffer.
+7:62 Einen gülden Leffel / zehen sekel golds werd vol Reuchwergs.
+7:63 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:64 einen zigenbock zum Sündopffer.
+7:65 Vnd zum Danckopffer zwey rinder / fünff widder / fünff böcke / fünff jerige lemmer. Das ist die gabe Abidan des sons Gideoni.
+7:66 AM zehenden tage der Fürst der kinder Dan / AhiEser der son AmmiSadai.
+NOTE: Ahieser.
+7:67 Seine gabe war / eine silberne Schüssel hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd / nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemenget zum Speisopffer.
+7:68 Einen gülden Leffel / zehen sekel golds werd vol Reuchwergs.
+7:69 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:70 einen zigenbock zum Sündopffer.
+7:71 Vnd zum Danckopffer zwey rinder / fünff widder / fünff böcke / fünff jerige lemmer. Das ist die gabe AhiEser des sons AmmiSadai.
+7:72 AM eilfften tage der Fürst der kinder Asser / Pagiel der son Ochran.
+NOTE: Pagiel.
+7:73 Seine gabe war ein silbern Schüssel / hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd / nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemengt zum Speisopffer.
+7:74 Einen gülden Leffel / zehen sekel golds werd vol Reuchwergs.
+7:75 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:76 einen zigenbock zum Sündopffer.
+7:77 Vnd zum Danckopffer zwey rinder / fünff widder / fünff böcke / fünff jerige lemmer. Das ist die gabe Pagiel des sons Ochran.
+7:78 AM zwelfften tage der Fürst der kinder Naphthali / Ahira der son Enan.
+NOTE: Ahira.
+7:79 Seine gabe war / eine silberne Schüssel / hundert vnd dreissig sekel werd / eine silberne Schale / siebenzig sekel werd / nach dem sekel des Heiligthums / beide vol semelmelh mit öle gemenget / zum Speisopffer.
+7:80 Einen gülden Leffel / zehen sekel goldes werd vol Reuchwergs.
+7:81 Einen farren aus den rindern / einen widder / ein jerig lamb zum Brandopffer /
+7:82 einen zigenbock zum Sündopffer.
+7:83 Vnd zum Danckopffer zwey rinder / fünff widder / fünff böcke / fünff jerige lemmer. Das ist die gabe Ahira des sons Enan.
+7:84 DAs ist die Einweihung des Altars / zur zeit da er geweihet ward / Da zu die Fürsten Jsrael opfferten / diese zwelff silberne Schüssel / zwelff silberne Schalen / zwelff gülden Leffel.
+7:85 Also das ja eine Schüssel hundert vnd dreissig sekel silbers / vnd ja eine Schale siebenzig sekel hatte. Das die summa alles Silbers am gefess trug / zwey tausent / vier hundert sekel nach dem sekel des Heiligthums.
+7:86 Vnd der zwelff güldene Leffel vol Reuchwergs / hatte ja einer zehen sekel nach dem sekel des Heiligthums / Das die summa Golds an den Leffeln trug / hundert vnd zwenzig sekel.
+7:87 DJE summa der rinder zum Brandopffer war / zwelff farren / zwelff widder / zwelff jerige lemmer / sampt jren Speisopffern / vnd zwelff zigenböcke zum Sündopffer.
+7:88 Vnd die summa der rinder zum Danckopffer war / vier vnd zwenzig farren / sechzig widder / sechzig böcke / sechzig jerige lemmer. Das ist die Einweihung des Altars / da er geweihet ward.
+7:89 VND wenn Mose in die Hütten des Stiffts gieng / das mit jm geredt würde / So höret er die stimme mit jm reden von dem Gnadenstuel / der auff der Laden des Zeugnis war zwisschen den zweien Cherubim / von dannen ward mit jm geredt.
+XREF: Exod. 25.

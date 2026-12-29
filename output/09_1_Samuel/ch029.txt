@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 29
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 But the Philistines gathered all their armies at Aphek, and Jsrael camped at Ain in Jesreel.
+29:2 And the princes of the Philistines went along by hundreds and by thousands; but Dauid and his men went behind with Achis.
+29:3 Then the princes of the Philistines said: What are these Hebrews doing? Achis said to them: Is this not Dauid, the servant of Saul the king of Jsrael, who has now been with me a year and a day, and I have found nothing in him since the time he fell away until now?
+29:4 But the princes of the Philistines became angry with him and said to him: Let the man turn back and stay in his place where you have appointed him, so that he does not go down with us into the battle and become our adversary in the battle. For with what could he better do his lord a pleasure than with the heads of these men?
+29:5 Is he not the Dauid of whom they sang at the round dance: Saul has struck a thousand, but Dauid ten thousand?
+29:6 Then Achis called Dauid and said to him: As truly as the LORD lives, I hold you to be upright, and your going out and coming in with me in the army pleases me well, and I have noticed nothing bad in you since the time you came to me until now; but you do not please the princes.
+29:7 So turn back now and go in peace, so that you do no evil before the eyes of the princes of the Philistines.
+29:8 But Dauid said to Achis: What have I done, and what have you noticed in your servant since the time I have been before you until now, that I should not come and fight against the enemies of my lord the king?
+29:9 Achis answered and said to Dauid: I know well; for you please my eyes as an angel of God. But the princes of the Philistines have said: Do not let him go up with us into battle.
+29:10 So get up now early in the morning, and the servants of your lord who have come with you; and when you have got up early in the morning and it is light, then go.
+29:11 So Dauid and his men got up early, to go away in the morning and come back into the land of the Philistines. But the Philistines went up to Jesrael.

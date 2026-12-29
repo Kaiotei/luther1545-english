@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 4
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 So Salomo was king over all Jsrael.
+4:2 And these were his princes: AsarJa, the son of Zadok the priest.
+NOTE: Salomo's princes.
+4:3 Elihoreph and AhiJa, the sons of Sisa, were scribes. Josaphat the son of Ahilud was chancellor.
+4:4 Benaia the son of Joiada was field-headman. Zadok and AbJathar were priests.
+4:5 AsarJa the son of Nathan was over the officers. Sabud the son of Nathan the priest was the king's friend.
+4:6 Ahisar was court-master. Adoniram the son of Abda was rent-master.
+4:7 And Salomo had twelve officers over all Jsrael who provided for the king and his house; each one had a month a year to provide.
+NOTE: Twelve officials of Salomo.
+4:8 And they were called thus: The son of Hur, on the mountains of Ephraim.
+4:9 The son of Deker, at Makaz and at Saalbim and at BethSemes and at Elon and BethHanan.
+4:10 The son of Hesed, at Aruboth, and he had also Socho and the whole land of Hepher.
+4:11 The son of AbiNadab, the whole lordship at Dor, and he had Taphath, Salomo's daughter, as wife.
+NOTE: Taphath.
+4:12 Baena the son of Ahilud, at Thaenach and at Megiddo, and over all BethSean, which lies beside Zarthana below Jesreel, from BethSean to the plain Mehola, to beyond Jakmeam.
+4:13 The son of Geber, at Ramoth in Gilead, and he had the market towns of Jair the son of Manasse in Gilead, and had the region Argob that lies in Basan, sixty great cities walled and with bronze bars.
+4:14 AhiNadab the son of Jddo, at Mahanaim.
+4:15 Ahimaaz, in Naphthali; and he also took Salomo's daughter Basmath as wife.
+4:16 Baena the son of Husai, in Asser and at Aloth.
+4:17 Josaphat the son of Parnah, in Jsaschar.
+4:18 Simei the son of Ela, in BenJamin.
+4:19 Geber the son of Vri, in the land of Gilead, in the land of Sihon the king of the Amorites and of Og the king in Basan, was an officer in that same land.
+4:20 But of Juda and Jsrael there were many, like the sand by the sea, and they ate and drank and were joyful.

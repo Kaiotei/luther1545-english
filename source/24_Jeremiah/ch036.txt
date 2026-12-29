@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 36
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+36:1 JM vierden jar Joiakim des sons Josia des königes Juda / geschach dis wort zu Jeremia vom HERRN / vnd sprach /
+36:2 Nim ein Buch vnd schreibe drein alle Rede / die ich zu dir geredt habe / vber Jsrael / vber Juda vnd alle Völcker / Von der zeit an / da ich zu dir geredt habe / nemlich / von der zeit Josia an / bis auff diesen tag.
+36:3 Ob vieleicht das haus Juda / wo sie hören / alle das Vnglück / das ich jnen gedencke zu thun / sich bekeren wolten / ein jglicher von seinem bösen wesen / Damit ich jnen jre missethat vnd sunde vergeben kündte.
+36:4 DA rieff Jeremia Baruch dem son Neria / Derselbige Baruch schreib in ein Buch / aus dem munde Jeremia / alle Rede des HERRN / die er zu jm geredt hatte.
+36:5 Vnd Jeremia gebot Baruch / vnd sprach / Jch bin gefangen / das ich nicht kan in des HERRN Haus gehen.
+36:6 Du aber gehe hin ein / vnd liese das Buch / dar ein du des HERRN Rede aus meinem munde geschrieben hast / fur dem Volck im Hause des HERRN am Fasteltage / vnd solt sie auch lesen fur den ohren des gantzen Juda / die aus jren Stedten herein komen.
+36:7 Ob sie vieleicht sich mit beten fur dem HERRN demütigen wolten / vnd sich bekeren / ein jglicher von seinem bösen wesen / Denn der zorn vnd grim ist gros / dauon der HERR wider dis Volck geredt hat.
+36:8 Vnd Baruch der son Neria / thet alles wie jm der Prophet Jeremia befohlen hatte / das er die Rede des HERRN aus dem Buch lese im Hause des HERRN.
+36:9 ES begab sich aber im fünfften jar Joiakim des sons Josia des Königs Juda / im neunden monden / Das man eine Fasten verkündigt fur dem HERRN / allem Volck zu Jerusalem / vnd allem Volck das aus den stedten Juda gen Jerusalem kompt.
+36:10 Vnd Baruch las aus dem Buche die rede Jeremie im Hause des HERRN / in der Capellen Gemaria / des sons Saphan des Cantzelers / im obern Vorhofe / fur dem Newenthor am Hause des HERRN / fur dem gantzen Volck.
+36:11 DA nu Michaia der son Gemaria / des sons Saphan / alle Rede des HERRN gehöret hatte aus dem Buche /
+36:12 gieng er hinab ins Königes haus / in die Cantzeley / Vnd sihe / daselbst sassen alle Fürsten / Elisama der Cantzler / Delaia der son Semaia / Elnathan der son Achbor / Gemaria der son Saphan / vnd Zedekia der son Hanania / sampt allen Fürsten.
+36:13 Vnd Michaia zeigt jnen an alle Rede / die er gehöret hatte / da Baruch las aus dem Buche fur den ohren des Volcks.
+36:14 DA sandten alle Fürsten Judi den son Nathania / des sons Selemia des sons Chusi / nach Baruch / vnd liessen jm sagen / Nim das Buch daraus da fur dem Volck gelesen hast / mit dir vnd kome. Vnd Baruch der son Neria nam das Buch mit sich / vnd kam zu jnen.
+NOTE: Judi. Baruch.
+36:15 Vnd sie sprachen zu jm / Setze dich vnd liese / das wirs hören / Vnd Baruch las jnen fur jren ohren.
+36:16 Vnd da sie alle die Rede höreten / entsatzten sie sich / einer gegen den andern / vnd sprachen zu Baruch / Wir wollen alle diese Rede dem Könige anzeigen.
+36:17 Vnd fragten den Baruch / Sage vns / wie hastu alle diese Rede aus seinem munde geschrieben.
+36:18 Baruch sprach zu jnen / Er las mir alle diese Rede aus seinem Munde / vnd ich schreib sie mit tinten ins Buch.
+36:19 DA sprachen die Fürsten zu Baruch / Gehe hin vnd verbirge dich mit Jeremia / das niemand wisse / wo jr seid.
+36:20 Sie aber giengen hin ein zum Könige in den Vorhof / vnd liessen das Buch behalten in der kamer Elisama des Cantzlers / vnd sagten fur dem Könige an / alle diese Rede.
+36:21 Das sandte der König den Judi / das Buch zu holen / Derselbige nam es aus der kamer Elisama des Cantzlers. Vnd Judi las fur dem Könige vnd allen Fürsten die bey dem Könige stunden /
+36:22 Der König aber sas im Winterhause im neunden monden fur dem Camin.
+36:23 ALS aber Judi drey oder vier Blat gelesen hatte / zuschneit ers mit einem Schreibmesser / vnd warffs ins fewr das im Caminherde war / bis das Buch gantz verbrante im fewr.
+NOTE: Jeremie Buch verbrand.
+36:24 Vnd niemand entsatzt sich / noch zureis seine Kleider / weder König noch seine Knechte / So doch alle diese Rede gehöret hatten.
+36:25 Wiewol Elnathan / Delaia vnd Gemaria / baten / den König / Er wolte das Buch nicht verbrennen / Aber er gehorcht jnen nicht.
+36:26 Dazu gebot noch der König Jerahmeel dem son Hamelech / vnd Seraja dem son Asriel / vnd Selamia dem son Abdeel / sie solten Baruch den Schreiber / vnd Jeremia den Propheten greiffen / Aber der HERR hatte sie verborgen.
+36:27 DA geschach des HERRN wort zu Jeremia / nach dem der König das Buch vnd die Rede (so Baruch hatte geschrieben aus dem munde Jeremia) verbrand hatte / vnd sprach /
+36:28 Nim dir widerumb ein ander Buch / vnd schreib alle vorige Rede drein / die im ersten Buch stunden / welchs Joiakim der könig Juda verbrand hat.
+36:29 Vnd sage von Joiakim dem könige Juda / so spricht der HERR / Du hast dis Buch verbrand / vnd gesagt / Warumb hastu drein geschrieben / das der König von Babel werde komen / vnd dis Land verderben / vnd machen / das weder Leute noch Vieh drinnen mehr sein werden?
+36:30 DARumb spricht der HERR von Joiakim dem könige Juda / Es sol keiner von den seinen auff dem stuel Dauid sitzen / Vnd sein Leichnam / sol hingeworffen / des tages in der hitze / vnd des nachts in der frost ligen.
+36:31 Vnd ich wil jn vnd seinen Samen vnd seine Knechte heimsuchen / vmb jrer missethat willen / Vnd ich wil vber sie vnd vber die bürger zu Jerusalem / vnd vber die in Juda komen lassen / alle das vnglück / das ich jnen geredt habe / vnd sie doch nicht gehorchen.
+36:32 DA nam Jeremia ein ander Buch / vnd gabs Baruch dem son Neria dem Schreiber / Der schreib darein aus dem munde Jeremia / alle die Rede so in dem Buch stunden / das Joiakim der könig Juda / hatte mit fewer verbrennen lassen / Vnd vber die selbigen / wurden der Rede noch viel mehr / denn jener waren.

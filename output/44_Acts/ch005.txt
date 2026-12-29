@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 5
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 But a man named Ananias, together with his wife Saphira, sold his goods,
+NOTE: Saphira, Ananias' wife.
+NOTE: This piece applies to the false spiritual ones, who possess the church's goods out of greed, and do nothing for them.
+5:2 and withheld something of the money, with his wife's knowledge, and brought a part, and laid it at the apostles' feet.
+5:3 But Petrus said, Ananias, why has Satan filled your heart, that you lie to the Holy Spirit, and withhold something of the money of the field?
+5:4 You might well have kept it when you had it. And when it was sold, it was also in your power. Why then have you taken such in hand in your heart? You have not lied to humans, but to God.
+5:5 But when Ananias heard these words, he fell down, and gave up the spirit. And a great fear came over all who heard this.
+5:6 But the young men stood up, and set him aside, and carried him out, and buried him.
+5:7 And it happened, after a while, about three hours, his wife came in, and did not know what had happened.
+5:8 But Petrus answered her, Tell me, have you sold the field for so much? She said, Yes, for so much.
+5:9 But Petrus said to her, Why then have you agreed to try the Spirit of the Lord? See, the feet of those who have buried your husband are before the door, and will carry you out.
+5:10 And at once she fell at his feet, and gave up the spirit. Then the young men came, and found her dead, carried her out, and buried her by her husband.
+5:11 And a great fear came over the whole congregation, and over all who heard such.
+5:12 But many signs and wonders happened among the people through the apostles' hands. And they were all of one mind in the hall of Salomonis.
+5:13 But of the others none dared join himself to them, but the people held them great.
+5:14 But ever more were added who believed in the Lord, a multitude of men and of women,
+5:15 so that they carried the sick out into the streets, and laid them on beds and biers, so that when Petrus came, his shadow might overshadow some of them.
+5:16 Many also came there from the surrounding cities to Jerusalem, and brought the sick, and those who were tormented by unclean spirits, and they were all made healthy.
+5:17 But the high priest stood up, and all who were with him (which is the sect of the Sadducees), and became full of zeal.
+NOTE: Nota, Hannas is a Sadducee, who is high priest this year. Sup. 4.
+5:18 And they laid hands on the apostles, and threw them into the common prison.
+NOTE: Apostles thrown into prison, etc.
+5:19 But the angel of the LORD opened the door of the prison in the night, and led them out, and said,
+5:20 Go, and step up, and speak in the temple to the people all the words of this life.
+5:21 When they had heard that, they went early into the temple and taught. But the high priest came, and those who were with him, and called together the council and all the elders of the children of Jsrael, and sent to the prison to fetch them.
+5:22 But the servants came there, and did not find them in the prison, came back, and announced,
+5:23 and said, We found the prison shut with all diligence, and the keepers standing outside before the doors. But when we opened, we found no one inside.
+5:24 When the high priests and the head-man of the temple and other high priests heard this speech, they were troubled over them, what this yet would become.
+5:25 Then one came there who announced to them, See, the men whom you have thrown into the prison are in the temple, standing and teaching the people.
+5:26 Then the head-man went with the servants, and fetched them, not with force, for they feared the people, that they not be stoned.
+5:27 And when they brought them, they set them before the council. And the high priest asked them,
+5:28 and said, Have we not commanded you earnestly that you should not teach in this name? And see, you have filled Jerusalem with your teaching, and want to bring this human's blood over us.
+5:29 But Petrus answered, and the apostles, and said, One must obey God more than the humans.
+5:30 The God of our fathers has raised up Jhesum, whom you have slain, and hung on the wood.
+5:31 Him God has lifted up through his right hand to a prince and Savior, to give Jsrael repentance and forgiveness of sins.
+5:32 And we are his witnesses over these words, and the Holy Spirit, whom God has given to those who obey him.
+5:33 When they heard that, it went through their heart, and they thought to kill them.
+5:34 Then there stood up in the council a Pharisee named Gamaliel, a Scripture-learned one, well held before all the people, and he told them to put the apostles out a little,
+NOTE: Gamaliel's counsel.
+5:35 and said to them, You men of Jsrael, take heed to yourselves about these humans, what you should do.
+5:36 Before these days Theudas stood up, and gave out that he was something. And a number of men, about four hundred, hung on him. He was slain, and all who fell to him are scattered and have become nothing.
+NOTE: Theudas.
+5:37 After that Judas stood up out of Galilee, in the days of the assessment, and made much people fall away after him. And he also perished, and all who fell to him are scattered.
+NOTE: Judas from Galilee.
+5:38 And now I say to you, Let off from these humans, and let them go. If the counsel or the work is from the humans, it will go under.
+5:39 But if it is from God, you cannot damp it, so that you not be found as those who want to fight against God.
+5:40 Then they fell to him. And they called the apostles, beat them, and commanded them that they should not speak in the name of Jhesu, and let them go.
+5:41 But they went joyful from the face of the council, that they had been worthy to suffer disgrace for his name's sake.
+5:42 And they did not cease, every day in the temple and here and there in houses, to teach and to preach the Gospel of Jhesu Christo.

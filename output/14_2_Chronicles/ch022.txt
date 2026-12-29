@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 22
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 And those at Jerusalem made Ahasja, his youngest son, king in his place; for the war-people who came with the army out of the Arabs had slain all the first ones. Therefore Ahasja the son of Joram the king of Juda became king.
+22:2 Ahasja was forty-two years old when he became king, and reigned one year at Jerusalem. His mother was called Athalja, the daughter of Amri.
+NOTE: Ahasja king in Juda 1 year.
+22:3 And he also walked in the ways of the house of Ahab; for his mother held him to it, so that he was godless.
+22:4 Therefore he did what displeased the LORD, like the house of Ahab; for they were his counselors after his father's death, to his destruction,
+22:5 and he walked after their counsel. And he went with Joram the son of Ahab, the king of Jsrael, into battle to Ramoth in Gilead against Hasael the king of Syria. But the Syrians struck Joram,
+XREF: 4. Reg. 8.
+22:6 so that he turned back to let himself be healed at Jesreel; for he had wounds that had been struck on him at Rama, when he fought with Hasael the king of Syria. And Ahasja the son of Joram, the king of Juda, went down to visit Joram the son of Ahab at Jesreel, who lay sick.
+NOTE: Hasael. Ahasja.
+22:7 For the misfortune was brought upon Ahasja from God, that he came to Joram, and so went out with Joram against Jehu the son of Nimsi, whom the LORD had anointed to root out the house of Ahab.
+XREF: 4. Reg. 9.
+22:8 Now when Jehu was exercising punishment on the house of Ahab, he found some chiefs of Juda, and the children of the brothers of Ahasja, who served Ahasja, and slew them.
+22:9 And he sought Ahasja and caught him where he had hidden at Samaria; and he was brought to Jehu, who killed him. And one buried him; for they said: He is Josaphat's son, who sought after the LORD with his whole heart. And there was no one more of the house of Ahasja who could become king.
+22:10 But when Athalja, the mother of Ahasja, saw that her son was dead, she got up and destroyed all the royal seed in the house of Juda.
+NOTE: Athalja.
+22:11 But Josabeath, the king's sister, took Joas the son of Ahasja and stole him from among the children of the king who were killed, and put him with his nurse in a bedchamber. So Josabeath, the daughter of King Joram, the wife of the priest Joiada (for she was Ahasja's sister), hid him from Athalja, so that he was not killed.
+NOTE: Josabeath.
+22:12 And he was hidden with them in the house of God six years, while Athalja was queen in the land.
+XREF: 4. Reg. 11.

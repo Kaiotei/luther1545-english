@@ -1,0 +1,81 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 13
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 AN dem selbigen tage gieng Jhesus aus dem hause / vnd satzte sich an das Meer.
+13:2 Vnd es versamlet sich viel Volcks zu jm / also / das er in das Schiff trat / vnd sas / vnd alles Volck stund am vfer.
+13:3 Vnd er redet zu jnen mancherley / durch Gleichnisse / vnd sprach / Sihe / es gieng ein Seeman aus zu seen.
+13:4 Vnd in dem er seet / fiel etlichs an den Weg / Da kamen die Vögel vnd frassens auff.
+13:5 Etlichs fiel in das Steinichte / da es nicht viel Erden hatte / vnd gieng bald auff / darumb / das es nicht tieffe erden hatte.
+13:6 Als aber die Sonne auffgieng / verwelcket es / vnd dieweil es nicht Wurtzel hatte / ward es dürre.
+13:7 Etlichs fiel vnter die Dörnen / Vnd die dörnen wuchsen auff / vnd ersticktens.
+13:8 Etlichs fiel auff ein gut Land / vnd trug Frucht / Etlichs hundertfeltig / etlichs sechzigfeltig / etlichs dreissigfeltig.
+13:9 Wer ohren hat zu hören / der höre.
+XREF: Mar. 4; Luc. 8.
+13:10 VND die Jünger tratten zu jm / vnd sprachen / Warumb redestu zu jnen durch Gleichnisse?
+13:11 Er antwortet / vnd sprach / Euch ists gegeben / das jr das Geheimnis des Himelreichs vernemet / Diesen aber ists nicht gegeben.
+13:12 Denn wer da hat / dem wird gegeben / das er die fülle habe / Wer aber nicht hat / Von dem wird auch genomen / das er hat.
+NOTE: Wo das wort Gottes verstanden wird / da mehret es sich / vnd bessert den Menschen. Wo es aber nicht verstanden wird / da nimpt es ab / vnd ergert den Menschen.
+13:13 Darumb rede ich zu jnen durch Gleichnisse / Denn mit sehenden Augen / sehen sie nicht / vnd mit hörenden Ohren / hören sie nicht / denn sie verstehen es nicht.
+13:14 Vnd vber jnen wird die weissagung Jsaie erfüllet / die da sagt / Mit den Ohren werdet jr hören / vnd werdet es nicht verstehen / vnd mit sehenden Augen werdet jr sehen / vnd werdet es nicht vernemen.
+13:15 Denn dieses volcks Hertz ist verstockt / vnd jre Ohren hören vbel / vnd jre Augen schlummern / Auff das sie nicht der mal eins mit den Augen sehen / vnd mit den Ohren hören / vnd mit dem Hertzen verstehen / vnd sich bekeren / das ich jnen hülffe.
+XREF: Mar. 4; Luc. 8; Mat. 25; Jesa. 6; Joh. 12.
+13:16 ABer selig sind ewer Augen / das sie sehen / vnd ewr Ohren / das sie hören.
+13:17 Warlich ich sage euch / Viel Propheten vnd Gerechten haben begert zu sehen / das jr sehet / vnd habens nicht gesehen / Vnd zu hören / das jr höret / vnd habens nicht gehöret.
+XREF: Luc. 10.
+13:18 SO höret nu jr diese Gleichnis von dem Seeman.
+13:19 Wenn jemand das wort von dem Reich höret / vnd nicht verstehet / So kompt der Arge / vnd reisset es hin / was da geseet ist in sein hertz / Vnd der ists / der an dem Wege geseet ist.
+13:20 Der aber auff das Steinichte geseet ist / der ists / Wenn jemand das Wort höret / vnd das selbige bald auffnimpt mit freuden /
+13:21 Aber er hat nicht würtzeln in jm / sondern er ist wetterwendisch / Wenn sich trübsal vnd verfolgung erhebt vmb des Wortes willen / So ergert er sich balde.
+13:22 Der aber vnter die Dornen geseet ist / der ists / Wenn jemand das Wort höret / Vnd die sorge dieser Welt / vnd betrug des Reichthums / ersticket das Wort / vnd bringet nicht Frucht.
+13:23 Der aber in das gute Land geseet ist / der ists / Wenn jemand das Wort höret / vnd verstehet es / vnd denn auch Frucht bringet / Vnd etlicher tregt hundertfeltig / etlicher aber sechzigfeltig / etlicher dreissigfeltig.
+XREF: Luc. 10.
+13:24 ER leget jnen ein ander Gleichnis fur / vnd sprach. Das Himelreich ist gleich einem Menschen / der guten Samen auff seinen Acker seet.
+13:25 Da aber die Leute schlieffen / kam sein Feind / vnd seete Vnkraut zwisschen den Weitzen / vnd gieng dauon.
+13:26 Da nu das Kraut wuchs / vnd Frucht bracht / Da fand sich auch das Vnkraut.
+13:27 Da tratten die Knechte zu dem Hausvater / vnd sprachen / Herr / hastu nicht guten Samen auff deinen acker geseet? Wo her hat er denn das Vnkraut?
+13:28 Er sprach zu jnen / Das hat der Feind gethan. Da sprachen die knechte / Wiltu denn / das wir hin gehen / vnd es ausgetten?
+13:29 Er sprach / Nein / Auff das jr nicht zu gleich den Weitzen mit ausreuffet / so jr das Vnkraut ausgettet.
+13:30 Lasset beides mit einander wachsen / bis zu der Erndte. Vnd vmb der erndte zeit / wil ich zu den Schnittern sagen / Samlet zuuor das Vnkraut / vnd bindet es in Bündlin / das man es verbrenne / Aber den Weitzen samlet mir in meine Schewren.
+13:31 EJn ander Gleichnis leget er jnen fur / vnd sprach. Das Himelreich ist gleich einem Senffkorn / das ein Mensch nam / vnd seet auff seinen Acker /
+NOTE: Kein verachter wort ist / denn das Euangelium / vnd doch kein krefftigers / denn es machet gerecht / die / so dran gleuben. Gesetz vnd werck thun es nicht.
+13:32 Welches das kleinest ist vnter allem Samen / Wenn es aber erwechst / so ist es das grössest vnter dem Kol / vnd wird ein Bawm / das die Vögel vnter dem Himel komen / vnd wonen vnter seinen zweigen.
+XREF: Marc. 4; Luc. 13.
+13:33 EJn ander Gleichnis redet er zu jnen. Das Himelreich ist einem Sawerteig gleich / den ein Weib nam / vnd vermenget jn vnter drey scheffel Melhs / bis das es gar durchsewrt ward.
+NOTE: Jst auch das wort das den Menschen vernewet.
+XREF: Gen. 18.
+13:34 SOlchs alles redet Jhesus durch Gleichnis zu dem Volck / vnd on gleichnisse redet er nicht zu jnen.
+13:35 Auff das erfüllet würde / das gesagt ist durch den Propheten / der da spricht / Jch wil meinen mund auffthun in Gleichnissen / Vnd wil aussprechen die Heimligkeit von anfang der Welt.
+XREF: Psal. 78.
+13:36 DA lies Jhesus das Volck von sich / vnd kam heim. Vnd seine Jungere tratten zu jm / vnd sprachen / Deute vns die Gleichnisse vom Vnkraut auff dem acker.
+13:37 Er antwort / vnd sprach zu jnen / Des menschen Son ists / der da guten Samen seet.
+13:38 Der Acker ist die Welt. Der gute Same / sind die kinder des Reichs. Das Vnkraut / sind die kinder der bosheit.
+13:39 Der Feind der sie seet / ist der Teufel. Die Erndte / ist das ende der Welt. Die Schnitter / sind die Engel.
+13:40 Gleich wie man nu das Vnkraut ausgettet vnd mit fewr verbrennet / So wirds auch am ende dieser Welt gehen.
+13:41 Des menschen Son wird seine Engel senden / Vnd sie werden samlen aus seinem Reich alle Ergernisse / vnd die da vnrecht thun /
+13:42 Vnd werden sie in den Fewr ofen werffen / Da wird sein heulen vnd zeenklappen.
+13:43 Denn werden die Gerechten leuchten / wie die Sonne in jres Vaters reich. Wer ohren hat zu hören / der höre.
+13:44 ABermal ist gleich das Himelreich einem verborgen Schatz im Acker / welchen ein Mensch fand / vnd verbarg jn / Vnd gieng hin fur freuden vber dem selbigen / vnd verkaufft alles was er hatte / vnd kauffte den Acker.
+NOTE: Der verborgen Schatz ist das Euangelium / das vns gnade vnd gerechtigkeit gibt on vnser verdienst / Darumb wenn mans findet macht es freude / das ist / ein gut frölich Gewissen / welchs man mit keinen wercken zu wegen bringen kan. Dis Euangelium ist auch die Perlen.
+13:45 ABermal ist gleich das Himelreich einem Kauffman / der gute Perlen suchte.
+13:46 Vnd da er eine köstliche Perlen fand / gieng er hin / vnd verkauffte alles was er hatte / vnd kauffte die selbigen.
+13:47 Aber mal ist gleich das Himelreich einem Netze / das ins Meer geworffen ist / da mit man allerley Gattung fehet.
+13:48 Wenn es aber vol ist / so ziehen sie es eraus an das Vfer / sitzen vnd lesen die guten in ein Gefes zusamen / Aber die faulen werffen sie weg.
+13:49 Also wird es auch am ende der Welt gehen / Die Engel werden ausgehen / Vnd die Bösen von den Gerechten scheiden /
+13:50 vnd werden sie in den Fewr ofen werffen / Da wird heulen vnd zeenklappen sein.
+13:51 VND Jhesus sprach zu jnen / Habt jr das alles verstanden? Sie sprachen / Ja HErr.
+13:52 Da sprach er / Darumb ein jglicher Schrifftgelerter zum Himelreich gelert / ist gleich einem Hausuater / der aus seinem schatz / Newes vnd Altes erfür tregt.
+NOTE: Jst das Himelreich fordern / andere leren / vnd zum Himel bringen.
+NOTE: Das Euangelium.
+NOTE: Das Gesetz.
+13:53 VNd es begab sich / da Jhesus diese Gleichnisse volendet hatte / Gieng er von dannen /
+13:54 vnd kam in sein Vaterland / vnd leret sie in jren Schulen / also auch / das sie sich entsatzten / vnd sprachen / Wo her kompt diesem solche Weisheit vnd Thatten?
+13:55 Jst er nicht eines Zimmermans son? Heisst nicht seine mutter Maria? Vnd seine brüdere / Jacob vnd Joses / vnd Simon / vnd Judas /
+13:56 vnd seine Schwestern sind sie nicht alle bey vns? Wo her kompt jm denn das alles?
+13:57 Vnd ergerten sich an jm. Jhesus aber sprach zu jnen / Ein Prophet gilt nirgend weniger / denn in seinem Vaterland vnd in seinem Hause.
+13:58 Vnd er that daselbs nicht viel Zeichen / Vmb jres vnglaubens willen.
+XREF: Marc. 6; Luc. 4; Joh. 4.

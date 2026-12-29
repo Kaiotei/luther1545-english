@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 9
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 And all Jsrael was reckoned, and see, they are written down in the book of the kings of Jsrael and Juda, and are now led away to Babel for the sake of their misdeed,
+9:2 who before dwelt on their goods and cities, namely Jsrael, priests, Levites, and Nethinim.
+NOTE: It means the given or gifted ones. And they were the Levites who had given themselves in particular to the service of God, where God's tent and the ark were, among the priests.
+9:3 But at Jerusalem dwelt some of the children of Juda, some of the children of BenJamin, some of the children of Ephraim and Manasse.
+9:4 Namely, of the children of Perez the son of Juda, there was Vthai the son of Amihud, the son of Amri, the son of Jmri, the son of Bani.
+9:5 But of Silom, Asaja the first son and his other sons.
+9:6 Of the children of Serah, Jeguel and his brothers, six hundred and ninety.
+9:7 Of the children of BenJamin, Sallu the son of Mesullam, the son of Hodawja, the son of Hassnua.
+9:8 And Jebneja the son of Jeroham. And Ela the son of Vsi, the son of Michri. And Mesullam the son of Sephatja, the son of Reguel, the son of Jebneja.
+9:9 Besides their brothers in their lineages, nine hundred and fifty-six. All these men were heads of the fathers in the house of their fathers.
+9:10 But of the priests: Jedaia, Joiarib, Jachin,
+NOTE: Priests.
+9:11 and Asarja the son of Hilkia, the son of Mesullam, the son of Zadok, the son of Meraioth, the son of Ahitob, a prince in the house of God;
+9:12 and Adaia the son of Jeroham, the son of Pashur, the son of Malchia; and Maesai the son of Adiel, the son of Jahsera, the son of Mesullam, the son of Messimeleth, the son of Jmmer.
+9:13 Besides their brothers, heads in the house of their fathers, one thousand seven hundred and sixty, diligent people in the business of the office in the house of God.
+9:14 But of the Levites, of the children of Merari: Semaja the son of Hasub, the son of Asrikam, the son of Hasabja;
+NOTE: Leuites.
+9:15 and Bakbakar the carpenter, and Galal; and Mathanja the son of Micha, the son of Sichri, the son of Assaph;
+9:16 and Obadja the son of Semaja, the son of Galal, the son of Jeduthun; and Berechja the son of Assa, the son of Elkana, who dwelt in the villages of the Nethophathites.
+9:17 But the gatekeepers were Sallum, Akub, Talmon, Ahiman, with their brothers; and Sallum the chief.
+NOTE: Gatekeepers.
+9:18 For until now the children of Leui had waited at the gate of the king toward the rising, with camps.
+9:19 And Sallum the son of Kore, the son of Abiassaph, the son of Korah, and his brothers of the house of his father, the Korahites, were at the business of the office, that they waited at the threshold of the tent; and their fathers in the camp of the LORD, that they waited at the entrance.
+9:20 But Pinehas the son of Eleasar was prince over them, because the LORD had been with him before.
+9:21 But Sacharja the son of Meselemja was keeper at the gate of the hut of the foundation.
+9:22 All these were chosen as keepers at the threshold, two hundred and twelve. They were reckoned in their villages. And Dauid and Samuel the seer established them through their faith,
+NOTE: That is to say: such establishing they did not do out of human devotion and good intention, but out of God's command and their faith. For in God's matters no human establishment or work shall count.
+9:23 that they and their children should keep watch at the house of the LORD, namely at the house of the tent, that they might wait on it.
+9:24 But such gatewardens were set toward the four winds: toward morning, toward evening, toward midnight, toward midday.
+NOTE: Gatewardens.
+9:25 But their brothers were in their villages, that they should come in every seventh day, to be with them at all times.
+9:26 For to the Levites these four kinds of chief gatekeepers were entrusted. And they were over the chests and treasures in the house of God.
+9:27 They also stayed overnight around the house of God; for the watch belonged to them, that they should open up every morning.
+9:28 And some of them were over the vessels of the office; for they carried them in and out counted.
+9:29 And some of them were appointed over the vessels and over all the holy implements, over fine flour, over wine, over oil, over frankincense, over incense.
+9:30 But some of the priests' children made the incense.
+9:31 Mathithja, of the Levites, the first son of Sallum the Korahite, was entrusted with the pans.
+9:32 But of the Kohathites, their brothers, some were over the showbread, to prepare it, that they might make it ready every Sabbath.
+9:33 These are the singers, the heads among the fathers of the Levites, set apart over the chests; for day and night they were at the business of it.
+9:34 These are the heads of the fathers among the Levites in their lineages; these dwelt at Jerusalem.
+9:35 At Gibeon dwelt Jeiel the father of Gibeon; his wife was called Maecha,
+9:36 and his first son Abdon, Zur, Kis, Baal, Ner, Nadab,
+9:37 Gedor, Ahaio, Sacharja, Mikloth.
+9:38 But Mikloth begot Simeam, and they also dwelt around their brothers at Jerusalem among their own.
+9:39 But Ner begot Kis. Kis begot Saul. Saul begot Jonathan, Malchisua, AbiNadab, Esbaal.
+9:40 But the son of Jonathan was Meribaal. But Meribaal begot Micha.
+9:41 The children of Micha were Pithon, Melech, and Thaherea.
+XREF: 1. Reg. 14.
+9:42 Ahas begot Jaera. Jaera begot Alemeth, Asmaueth, and Simri. Simri begot Moza.
+9:43 Moza begot Binea; his son was Raphaja; his son was Eleasa; his son was Azel.
+9:44 But Azel had six sons, who were called Asrikam, Bochru, Jesmael, Searja, Obadja, Hanan. Those are the children of Azel.
+XREF: 1. Reg. 14.

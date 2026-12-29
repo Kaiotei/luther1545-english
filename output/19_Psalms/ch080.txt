@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 80
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+80:1 A Psalm of Assaph, of the clasp-roses, to sing before.
+NOTE: A jewel like a rose. And here it means the kingdom of Jsrael.
+80:2 You Shepherd of Jsrael, hear, you who tend Joseph like sheep; appear, you who sit above Cherubim.
+NOTE: That is, the kingdom of Jsrael.
+80:3 Arouse your power, you who are before Ephraim, BenJamin, and Manasse, and come to our help.
+NOTE: That is, on the mercy seat, behind which these tribes of Jsrael lay, Num. 2.
+80:4 God, comfort us, and let your face shine; then we recover.
+80:5 LORD God Zebaoth, how long will you be angry over the prayer of your people?
+80:6 You feed them with bread of tears, and give them to drink a great measure full of tears.
+80:7 You set us as a quarrel to our neighbors, and our enemies mock us.
+NOTE: That everyone seeks cause against us, pinches us, and fetches fire from us.
+80:8 God Zebaoth, comfort us; let your face shine; then we recover.
+80:9 You have fetched a vine out of Egypt, and have driven out the heathen and planted it.
+XREF: Jesa. 5.; Matth. 21.
+80:10 You have made the way before it, and let it take root, so that it has filled the land.
+80:11 Mountains are covered with its shadow, and the cedars of God with its branches.
+NOTE: That is, the kingdom extended as far as Libanon.
+80:12 You have spread out its growth to the sea, and its twigs to the water.
+NOTE: That is the water Phrath.
+80:13 Why then have you broken down its fence, so that everything that passes by tears at it?
+80:14 The wild sows have rooted it up, and the wild animals have destroyed it.
+80:15 God Zebaoth, turn now; look from heaven, and see and visit this vine,
+80:16 and keep it in cultivation, which your right hand has planted, and which you have firmly chosen for yourself.
+80:17 Look on it and rebuke, that the burning and tearing come to an end.
+80:18 Let your hand protect the people of your right hand, and the people whom you have firmly chosen for yourself.
+80:19 Then we will not depart from you; let us live, and we will call on your name.
+80:20 LORD God Zebaoth, comfort us; let your face shine; then we recover.

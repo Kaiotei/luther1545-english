@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 13
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 DA nu Josua alt war vnd wolbetaget / sprach der HERR zu jm / Du bist alt worden vnd wolbetaget / vnd des Lands ist noch fast viel vbrig einzunemen /
+13:2 nemlich / das gantze Galilea der Philister / vnd gantz Gessuri /
+13:3 von Sihor an / der fur Egypten fleust bis an die grentze Ekron gegen mitternacht / die den Cananitern zugerechnet wird / fünff Herrn der Philister / nemlich / der Gasiter / der Asdoditer / der Askloniter / der Gethiter / der Ekroniter vnd die Auiter.
+13:4 Von mittag an aber ist das gantz Land der Cananiter / vnd Meara der Zidonier bis gen Aphek / bis an die grentze der Amoriter.
+13:5 Da zu das Land der Gibliter / vnd der gantze Libanon / gegen der Sonnen auffgang / von BaalGad an / vnter dem berge Hermon / bis man kompt gen Hamath.
+13:6 Alle die auff dem Gebirge wonen / von Libanon an / bis an die Warmewasser / vnd alle Zidonier / Jch wil sie vertreiben fur den kindern Jsrael / Losse nu drumb sie aus zuteilen vnter Jsrael / wie ich dir geboten habe.
+13:7 SO teile nu dis Land zum Erbe vnter die neun Stemme / vnd vnter den halben stam Manasse.
+13:8 Denn die Rubeniter vnd Gadditer haben mit dem andern halben Manasse jr Erbteil empfangen / das jnen Mose gab jenseid dem Jordan gegen dem auffgang / wie jnen dasselb Mose der knecht des HERRN gegeben hat /
+13:9 von Aroer an / die am vfer des wassers bey Arnon ligt / vnd von der Stad mitten im wasser / vnd alle gegend Medba bis gen Dibon.
+13:10 Vnd alle stedte Sihon des königes der Amoriter / der zu Hesbon sas / bis an die grentze der kinder Ammon.
+13:11 Dazu Gilead vnd die grentze an Gessuri vnd Maachathi vnd den gantzen berg Hermon / vnd das gantze Basan / bis gen Salcha.
+13:12 Das gantze Reich Og zu Basan / der zu Astharoth vnd Edrej sas / welcher noch ein vberiger war von den Risen / Mose aber schlug sie vnd vertreib sie.
+XREF: Num. 32.; Deut. 3.; Josu. 1.; Josu. 18.
+13:13 DJe kinder Jsrael vertrieben aber die zu Gessur vnd zu Maachath nicht sondern es wonet beide Gessur vnd Maachath vnter den kindern Jsrael / bis auff diesen tag.
+13:14 Aber dem stam der Leuiten gab er kein Erbteil / Denn das Opffer des HERRN des Gottes Jsrael ist jr Erbteil / wie er jnen geredt hat. Num. 18.
+13:15 ALso gab Mose dem stam der kinder Ruben nach jren Geschlechten /
+NOTE: Erbteil der kinder Ruben.
+13:16 Das jre Grentze waren / von Aroet die am vfer des wassers bey Arnon ligt / vnd die Stad mitten im wasser / mit allem eben felde / bis gen Medba.
+13:17 Hesbon vnd alle jre Stedte die im eben felde ligen / Dibon / BamothBaal / vnd BethBaalMeon.
+13:18 Jahza / Kedemoth / Mephaath.
+13:19 Kiriathaim / Sibma / Zereth-Sahar / auff dem gebirge im tal
+13:20 BethPeor / die Beche am Pisga / vnd Beth Jesimoth /
+13:21 vnd alle Stedte auff der eben. Vnd das gantze Reich Sihon des königs der Amoriter / der zu Hesbon sass / den Mose schlug / sampt den Fürsten Midian / Eui / Rekem / Zur / Hur / vnd Reba / die gewaltigen des königes Sihon / die im Lande woneten.
+13:22 Dazu Bileam den son Beor / den Weissager erwürgeten die kinder Jsrael mit dem schwert / sampt den erschlagenen.
+NOTE: Bileam.
+13:23 Vnd die grentze der kinder Ruben war der Jordan. Das ist das Erbteil der kinder Ruben vnter jren Geschlechten / Stedten vnd Dörffern.
+XREF: Num. 31.
+13:24 DEM stam der kinder Gad vnter jren Geschlechten gab Mose
+13:25 das jre Grentze waren Jaeser vnd alle Stedte in Gilead / vnd das halbe Land der kinder Ammon / bis gen Aroer / welche ligt fur Rabbah.
+13:26 Vnd von Hesbon bis gen RamathMizpe vnd Betonim / vnd von Mahanaim bis an die grentze Debir.
+13:27 Jm tal aber Betharam / Beth-Nimra / Sucoth vnd Zaphon / die vbrig war von dem Reich Sihon des königes zu Hesbon / das der Jordan die grentze war / bis ans ende des meers Cinnereth / disseid des Jordans gegen dem auffgang.
+13:28 Das ist das Erbteil der kinder Gad in jren Geschlechten / Stedten vnd Dörffern.
+13:29 DEm halben stam der kinder Manasse nach jren Geschlechten gab Mose /
+NOTE: Manasse.
+13:30 das jr Grentze waren von Mahanaim an / das gantze Basan / das gantze Reich Og des königes zu Basan / vnd alle flecken Jair die in Basan ligen / nemlich sechzig Stedte.
+13:31 Vnd das halbe Gilead / Astharoth / Edrei / die stedte des königreichs Ogs zu Basan / gab er den kindern Machir des sons Manasse das ist / der helfft der kinder Machir nach jren Geschlechten.
+13:32 DAs ist / das Mose ausgeteilet hat in dem gefilde Moab jenseid des Jordans fur Jeriho / gegen dem auffgang.
+13:33 Aber dem stam Leui gab Mose kein Erbteil / Denn der HERR der Gott Jsrael ist jr Erbteil / wie er jnen geredt hat.

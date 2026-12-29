@@ -1,0 +1,69 @@
+# Luther 1545 (Letzte Hand) — John (Johannes) 1
+# German short name: Joh
+# Folder: 43_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 In the beginning was the Word, and the Word was with God, and God was the Word.
+1:2 The same was in the beginning with God.
+1:3 All things are made through the same, and without the same nothing is made that is made.
+1:4 In him was the life, and the life was the light of the humans,
+1:5 and the light shines in the darkness, and the darkness have not grasped it.
+XREF: Gen. 1.
+1:6 There was a human sent from God, who was called Johannes.
+1:7 The same came for a witness, that he witness of the light, so that they all believe through him.
+1:8 He was not the light, but that he witness of the light.
+1:9 That was the true light, which lights all humans who come into this world.
+NOTE: That is, Christus is the light of the world. That same one lights all humans through the Gospel. For it is preached to all creatures, and set before all who are humans and become so.
+1:10 It was in the world, and the world is made through the same, and the world did not know it.
+XREF: Matt. 3; Mar. 1; Luc. 3.
+1:11 He came into his own, and his own did not receive him.
+1:12 But as many as received him, to them he gave power to become God's children, who believe in his name,
+1:13 who are born not of the blood, nor of the will of the flesh, nor of the will of a man, but of God.
+1:14 And the Word became flesh, and dwelt among us, and we saw his glory, a glory as of the only-begotten Son from the Father, full of grace and truth.
+XREF: Matt. 1; Luc. 2.
+1:15 Johannes witnesses of him, calls, and says, This was he of whom I have said, After me will come one who has been before me, for he was before I was.
+1:16 And of his fullness we have all taken, grace for grace.
+NOTE: Our grace is given to us for Christus's grace, which is given to him, so that through him we fulfill the Law, and know the Father, so that hypocrisy cease, and we become true upright humans.
+1:17 For the Law is given through Mosen. Grace and truth have come to be through Jhesus Christ.
+1:18 No one has ever seen God. The only-begotten Son, who is in the Father's bosom, he has announced it to us.
+1:19 And this is the witness of Johannes, when the Jews sent priests and Levites from Jerusalem, that they ask him, Who are you?
+1:20 And he confessed, and did not deny, and he confessed, I am not Christus.
+1:21 And they asked him, What then? Are you Elias? He said, I am not he. Are you a prophet? And he answered, No.
+1:22 Then they said to him, What are you then, that we give an answer to those who have sent us? What do you say of yourself?
+1:23 He said, I am a voice of a preacher in the wilderness, Make right the way of the LORD, as the prophet Jsaias has said.
+XREF: Matt. 3; Mar. 1; Luc. 3; Jesa. 40.
+1:24 And those who were sent were of the Pharisees.
+1:25 And they asked him and said to him, Why then do you baptize, if you are not Christus, nor Elias, nor a prophet?
+1:26 Johannes answered them and said, I baptize with water. But he has stepped into the midst of you, whom you do not know.
+1:27 He it is who will come after me, who has been before me, whose shoe-straps I am not worthy to loose.
+1:28 This happened at Betharaba, beyond the Jordan, where Johannes baptized.
+NOTE: Or Bethbara, Jud. 7, so that the mystery agree.
+1:29 The next day Johannes sees Jhesum coming to him, and says, See, that is God's Lamb, which bears the world's sin.
+1:30 This is he of whom I have said to you, After me comes a man who has been before me, for he was before I was,
+1:31 and I did not know him. But so that he be revealed in Jsrael, therefore I have come to baptize with water.
+1:32 And Johannes witnessed and said, I saw that the Spirit went down like a dove from heaven, and remained on him,
+1:33 and I did not know him. But he who sent me to baptize with water, that same one said to me, On whomever you will see the Spirit go down, and remain on him, that same one is he who baptizes with the Holy Spirit.
+1:34 And I saw it, and witnessed that this is God's Son.
+XREF: Math. 3; Mar. 1; Luc. 3.
+1:35 The next day Johannes stood again, and two of his disciples.
+1:36 And when he saw Jhesum walking, he said, See, that is God's Lamb.
+1:37 And two of his disciples heard him speak, and followed after Jhesu.
+1:38 But Jhesus turned around, and saw them following after, and said to them, What do you seek? But they said to him, Rabbi (that is interpreted, Master), where do you lodge?
+1:39 He said to them, Come and see it. They came and saw it, and stayed that same day with him. But it was about the tenth hour.
+1:40 One of the two who heard from Johannes, and followed after Jhesu, was Andreas, the brother of Simonis Petri.
+1:41 That same one finds first his brother Simon, and says to him, We have found the Messias (which is interpreted, the Anointed).
+NOTE: Christus is Greek, Gesalbeter is German, and Messias is Hebrew. It is one thing.
+1:42 And he led him to Jhesu. When Jhesus saw him, he said, You are Simon, Jonas's son. You shall be called Kephas, which is interpreted, a rock.
+1:43 The next day Jhesus wanted to go again into Galilee, and finds Philippum, and says to him, Follow after me.
+1:44 But Philippus was from Bethsaida, out of the city of Andreas and Peter.
+1:45 Philippus finds Nathanael, and says to him, We have found him of whom Moses in the Law and the prophets have written, Jhesum, Joseph's son, of Nazareth.
+1:46 And Nathanael said to him, What good can come from Nazareth? Philippus says to him, Come and see it.
+1:47 Jhesus saw Nathanael coming to him, and says of him, See, a right Jsraelite, in whom there is no falsehood.
+1:48 Nathanael says to him, From where do you know me? Jhesus answered and said to him, Before Philippus called you, when you were under the fig-tree, I saw you.
+1:49 Nathanael answers and says to him, Rabbi, you are God's Son, you are the king of Jsrael.
+1:50 Jhesus answered and said to him, You believe because I have told you that I saw you under the fig-tree. You will yet see greater than that.
+1:51 And he says to him, Truly, truly, I say to you, from now on you will see heaven open, and the angels of God going up and down upon the son of man.
+XREF: Gen. 28.

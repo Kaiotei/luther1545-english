@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 14
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 And Hiram the king at Thyro sent messengers to Dauid, and cedar wood, masons and carpenters, that they might build him a house.
+14:2 And Dauid noticed that the LORD had confirmed him as king over Jsrael; for his kingdom rose up for the sake of his people Jsrael.
+14:3 And Dauid took still more wives at Jerusalem, and begot still more sons and daughters.
+14:4 And those who were born to him at Jerusalem were called thus: Sammua, Sobab, Nathan, Salomo,
+NOTE: Children of Dauid born at Jerusalem.
+14:5 Jebehar, Elisua, Elipalet,
+14:6 Noga, Nepheg, Japhia,
+14:7 Elisamma, BaelJada, Eliphalet.
+14:8 And when the Philistines heard that Dauid had been anointed king over all Jsrael, they all moved up to seek Dauid. When Dauid heard that, he went out against them.
+14:9 And the Philistines came and settled down in the valley Rephaim.
+14:10 But Dauid asked God and said: Shall I go up against the Philistines, and will you give them into my hand? The LORD said to him: Go up; I have given them into your hands.
+NOTE: Philistines struck by Dauid.
+14:11 And when they went up to BaalPrazim, Dauid struck them there. And Dauid said: God has broken my enemies apart through my hand, as the water breaks apart. From that they called the place BaalPrazim.
+NOTE: Baal means a householder or husband. Perez means a rip or breach. Therefore this place must be called BaalPrazim, because the Philistines were broken apart and torn apart there.
+14:12 And they left their gods there; then Dauid bade burn them with fire.
+XREF: Jesa. 28.
+14:13 But the Philistines set about it again and settled down in the valley.
+14:14 And Dauid asked God once more. And God said to him: You shall not go up behind them, but turn away from them, so that you come upon them opposite the mulberry trees.
+14:15 When you then hear the rushing going along up on the mulberry trees, then go out to battle; for God has gone out before you there to strike the army of the Philistines.
+14:16 And Dauid did as God had commanded him, and they struck the army of the Philistines from Gibeon to Gaser.
+14:17 And Dauid's name broke out in all lands, and the LORD let the fear of him come over all heathen.

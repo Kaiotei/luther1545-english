@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 5
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 WJr wissen aber / so vnser jrdisch Haus dieser Hütten zubrochen wird / das wir einen Baw haben von Gott erbawet / ein Haus / nicht mit henden gemacht / das ewig ist im Himel.
+5:2 Vnd vber demselbigen sehnen wir vns auch / nach vnser Behausung / die vom Himel ist / Vnd vns verlanget / das wir da mit vberkleidet werden /
+5:3 So doch wo wir bekleidet / vnd nicht blos erfunden werden.
+5:4 Denn dieweil wir in der Hütten sind / sehnen wir vns vnd sind beschweret / Sintemal wir wolten lieber nicht entkleidet / sondern vberkleidet werden / Auff das das sterbliche würde verschlungen von dem Leben.
+5:5 Der vns aber zu demselbigen bereitet / das ist Gott / der vns das pfand / den Geist / gegeben hat.
+5:6 WJr sind aber getrost alle zeit / vnd wissen / das / dieweil wir im Leibe wonen / so wallen wir dem HErrn /
+5:7 Denn wir wandeln im glauben / vnd nicht im schawen.
+5:8 Wir sind aber getrost / vnd haben viel mehr lust ausser dem Leibe zu wallen / vnd da heimen zu sein bey dem HErrn.
+5:9 Darumb vleissigen wir vns auch / wir sind da heim oder wallen / das wir jm wolgefallen.
+5:10 Denn wir müssen alle offenbar werden fur dem richtstuel Christi / Auff das ein jglicher empfahe nach dem er gehandelt hat / bey Leibes leben / es sey gut oder böse.
+5:11 DJeweil wir denn wissen / das der HErr zu fürchten ist / faren wir schon mit den Leuten / aber Gott sind wir offenbar. Jch hoffe aber / das wir auch in ewrem Gewissen offenbar sind.
+NOTE: Das ist / wir Tyrannisieren noch treiben die Leute nicht mit bannen vnd ander freuelen Regimenten / denn wir fürchten Gott. Sondern leren sie seuberlich / das wir niemand auffstützig machen.
+5:12 Das wir vns nicht abermal loben / sondern euch eine vrsache geben zu rhümen von vns / Auff das jr habt zu rhümen wider die / so sich nach dem ansehen rhümen / vnd nicht nach dem hertzen.
+5:13 Denn thun wir zu viel / so thun wirs Gotte / Sind wir messig / so sind wir euch messig.
+NOTE: Das ist / Ob wir gleich scharff mit den Leuten faren so dienen wir doch Gott dran. Thun wir aber seuberlich vnd messig mit jnen / so thun wirs den Leuten zu dienst / das allenthalben recht vnd wol gethan ist.
+5:14 Denn die liebe Christi dringet vns also / Sintemal wir halten / das so einer fur alle gestorben ist / so sind sie alle gestorben /
+5:15 Vnd er ist darumb fur sie alle gestorben / Auff das die / so da leben / hin fort nicht jnen selbs leben / sondern dem / der fur sie gestorben vnd aufferstanden ist.
+5:16 DArumb von nu an / kennen wir niemand nach dem Fleisch. Vnd ob wir auch Christum gekand haben nach dem fleisch / so kennen wir jn doch jtzt nicht mehr.
+NOTE: Christum nicht mehr erkennen nach dem Fleisch / ist nichts fleischlich am jm suchen / oder gewarten / wie die Jünger theten fur dem leiden / Sondern an seinem wort begnügen / darinnen sie eitel geistlich vnd ewiges Gut haben.
+5:17 Darumb ist jemand in Christo / so ist er eine newe Creatur / Das alte ist vergangen / sihe / es ist alles new worden.
+5:18 Aber das alles von Gott / der vns mit jm selber versönet hat / durch Jhesum Christ / vnd das ampt gegeben / das die Versönung prediget.
+5:19 Denn Gott war in Christo / vnd versönet die Welt mit jm selber / vnd rechnet jnen jre sünde nicht zu / vnd hat vnter vns auff gerichtet das Wort von der versönung.
+XREF: Gal. 6.
+5:20 So sind wir nu Botschafften an Christus stat / Denn Gott vermanet durch vns. So bitten wir nu an Christus stat / Lasset euch versönen mit Gott /
+5:21 Denn er hat denen / der von keiner sünde wuste / fur Vns zur sünde gemacht / Auff das wir würden in Jm die Gerechtigkeit / die fur Gott gilt.

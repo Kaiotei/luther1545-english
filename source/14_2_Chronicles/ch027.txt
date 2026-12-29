@@ -1,0 +1,19 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 27
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+27:1 JOtham war fünff vnd zwenzig jar alt / da er König ward / vnd regieret sechzehen jar zu Jerusalem / Seine mutter hies Jerusa / eine tochter Zadok.
+NOTE: Jotham 16. jar König in Juda.
+27:2 Vnd thet das dem HERRN wolgefiel / wie sein Vater Vsia gethan hatte / On das er nicht in den Tempel des HERRN gieng / vnd das volck sich noch verderbet.
+27:3 Er bawet das hohethor am Hause des HERRN / vnd an der mauren Ophel bawet er viel.
+27:4 Vnd bawet die Stedte auff dem gebirge Juda / vnd in den welden bawet er Schlösser vnd Thürne.
+XREF: 4. Reg. 15.
+27:5 VND er streit mit dem Könige der kinder Ammon / vnd er ward jr mechtig / das jm die kinder Ammon dasselb jar gaben hundert Centner silbers / zehen tausent Cor weitzen / vnd zehen tausent gersten / So viel gaben jm die kinder Ammon auch im andern vnd im dritten jar.
+27:6 Also ward Jotham mechtig / Denn er richtet seine wege fur dem HERRN seinem Gott.
+27:7 WAS aber mehr von Jotham zu sagen ist / vnd alle seine streite vnd seine wege / sihe / das ist geschrieben im Buch der könige Jsrael vnd Juda.
+27:8 Fünff vnd zwenzig jar alt war er / da er König ward / vnd regieret sechzehen jar zu Jerusalem.
+27:9 Vnd Jotham entschlieff mit seinen Vetern / vnd sie begruben jn in der stad Dauid / Vnd sein son Ahas ward König an seine stat.

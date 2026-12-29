@@ -1,0 +1,54 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 24
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+24:1 FOlge nicht bösen Leuten / Vnd wündsche nicht bey jnen zu sein.
+NOTE: Das ist / Las dich dein arm bös leben nicht verdries sen / das du den bösen in jrem guten leben wöllest folgen.
+24:2 Denn jr hertz trachtet nach schaden / Vnd jre lippen raten zu vnglück.
+24:3 DVrch Weisheit wird ein Haus gebawet / Vnd durch verstand erhalten.
+24:4 Durch ördentlich haushalten werden die Kamer vol / Aller köstlicher lieblicher Reichthum.
+NOTE: Wens ördentlich im hause gehalten wird das schafft mehr denn grosse erbeit. Als wenn man gibt / wo / wenn / wem man sol etc. Sic impetus non est fortis, sed consilium est potens.
+24:5 Ein weiser Man ist starck / Vnd ein vernünfftiger Man / ist mechtig von krefften.
+24:6 Denn mit Rat mus man krieg füren / Vnd wo viel Rat geben sind / da ist der Sieg.
+24:7 Weisheit ist dem Narren zu hoch / Er thar seinen mund im Thor nicht auffthun.
+24:8 Wer jm selbs schaden thut / Den heisst man billich einen Ertzbösewicht.
+NOTE: Etliche sind so boshafftig / das sie jn selbs gern schaden thun / da mit jr Nehester noch grösser schaden leiden müsse. Als der jm lies ein auge ausstechen / das dem andern zwey augen ausgestochen würden.
+24:9 Des Narren tücke ist sünde / Vnd der Spötter ist ein grewel fur den Leuten.
+24:10 Der ist nicht starck / Der in der not nicht fest ist.
+NOTE: Viel sind keck wenn es wol stehet / vnd fürchtet sich fur zehen nicht wenn er allein ist.
+24:11 ERrette die so man tödten wil / Vnd entzeuch dich nicht von denen / die man würgen wil.
+NOTE: Wie man die Christen vor zeiten vnd noch jmer erwürget / vnd lacht noch dazu. Oder spricht / wir verstehens nicht / Jch mus meines Herrn befehl gehen lassen vnd gehorsam sein.
+24:12 Sprichstu / sihe / Wir verstehens nicht / Meinstu nicht der die hertzen weiset / merckets? vnd der auff die seelen acht hat / kennets? Vnd vergilt dem Menschen nach seinem werck.
+24:13 JSs mein Son / honig / denn es ist gut / Vnd honig seim ist süss in deinem halse.
+NOTE: Das ist / Brauche der Güter / so dir Gott gibt / vnd spare jr nicht dir zu nachteil.
+24:14 Also lerne die Weisheit / Fur deine Seelen. Wenn du sie findest / So wirds hernach wolgehen / Vnd deine hoffnung wird nicht vmb sonst sein.
+24:15 Laure nicht als ein Gottloser auff das haus des Gerechten / Verstöre seine ruge nicht.
+NOTE: Als die der armen Heuser vnd Güter zu sich reissen / Oder sonst mit tücken ausbeissen.
+24:16 Denn ein Gerechter felt sieben mal vnd stehet wider auff / Aber die Gottlosen versincken in vnglück.
+NOTE: Gott hilfft jmer wider auff dem Gerechten / wie offt er verdirbt vnd vertrieben wird.
+24:17 FRewe dich des falles deines Feindes nicht / Vnd dein hertz sey nicht fro vber seinem Vnglück.
+24:18 Es möcht der HERR sehen vnd jm vbel gefallen / Vnd seinen zorn von jm wenden.
+24:19 ERzürne dich nicht vber den Bösen / Vnd eiuer nicht vber die Gottlosen.
+24:20 Denn der Böse hat nichts zu hoffen / Vnd die Leuchte der Gottlosen wird verlesschen.
+24:21 MEin kind / fürchte den HERRN vnd den König / Vnd menge dich nicht vnter die Auffrürischen.
+24:22 Denn jr Vnfal wird plötzlich entstehen / Vnd wer weis wenn beider vnglück kompt?
+24:23 DJs kompt auch von den Weisen / Der person ansehen im Gericht ist nicht gut.
+24:24 Wer zum Gottlosen spricht / du bist From / Dem fluchen die Leute / vnd hasset das Volck.
+24:25 Welche aber straffen / die gefallen wol / Vnd kompt ein reicher Segen auff sie.
+24:26 Ein richtiges antwort / Jst wie ein lieblicher Kuss.
+24:27 Richte draussen dein geschefft aus / Vnd erbeite deinen acker / Darnach bawe dein haus.
+24:28 Sey nicht Zeuge on vrsach wider deinen Nehesten / Vnd betreug nicht mit deinem munde.
+XREF: Sup. 14.
+24:29 Sprich nicht / Wie man mir thut / so wil ich wider thun / Vnd eim jglichen sein werck vergelten.
+XREF: Sup. 20.
+24:30 JCh gieng fur dem acker des Faulen / Vnd fur dem Weinberg des Narren.
+24:31 Vnd sihe / da waren eitel Nessel drauff vnd stund vol Disteln / Vnd die maur war eingefallen.
+24:32 Da ich das sahe / nam ichs zu hertzen / Vnd schawet vnd lernete dran.
+24:33 Du wilt ein wenig schlaffen vnd ein wenig schlummern / vnd ein wenig die hende zu samen thun / das du rugest.
+NOTE: Also verziehen die Faulen jre sachen / Morgen morgen etc. Ey es kompt noch wol etc. Jtem / Es ist bald geschehen etc.
+XREF: Sup. 6.
+24:34 Aber es wird dir dein armut komen wie ein Wanderer / vnd dein mangel / wie ein gewapneter Man.

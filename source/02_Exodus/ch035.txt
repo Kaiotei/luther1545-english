@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 35
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+35:1 VND Mose versamlet die gantze Gemeine der kinder Jsrael / vnd sprach zu jnen / Das ists das der HERR geboten hat / das jr thun solt.
+35:2 Sechs tage solt jr erbeiten / den siebenden tag aber solt jr heilig halten / ein Sabbath der ruge des HERRN / Wer drinnen erbeit / Sol sterben.
+35:3 Jr solt kein Fewr anzünden am Sabbath tag / in allen ewren Wonungen.
+XREF: Exo. 20.; Exo. 23.; Exo. 24.
+35:4 VND Mose sprach zu der gantzen Gemeine der kinder Jsrael / Das ists / das der HERR geboten hat.
+NOTE: Was Gott droben vom 25. Cap. an / bis auffs 32. Mose befolhen hat / von der Wonung vnd alle jrem Gerete zu machen / das helt Mose in diesem Capitel dem Volck fur etc.
+35:5 Gebt vnter euch Hebeopffer dem HERRN / also / das das Hebeopffer des HERRN ein jglicher williglich bringe / gold / silber / ertz /
+35:6 Gele seiden / scharlacken / rosinrot / weisse seiden / vnd zigenhar /
+35:7 Rötlich widderfell / dachsfell / vnd foern holtz /
+35:8 Ole zur Lampen / vnd specerey zur Salben / vnd zu gutem Reuchwerg /
+35:9 Onich vnd eingefasste Steine zum Leibrock / vnd zum Schiltlin.
+XREF: Exo. 25.
+35:10 VND wer vnter euch verstendig ist / der kom vnd mache / was der HERR geboten hat /
+35:11 nemlich / die Wonung mit jrer Hütten / vnd decken / rincken / bretter / rigel / seulen vnd füssen.
+35:12 Die Lade mit jren stangen / den Gnadenstuel vnd Furhang.
+35:13 Den Tisch mit seinen stangen / vnd alle seinem gerete / vnd die Schaubrot.
+35:14 Den Leuchter zu leuchten / vnd sein gerete / vnd seine Lampen / vnd das Ole zum liecht
+35:15 Den Reuchaltar mit seinen stangen / Die Salbe vnd specerey zum Reuchwerg / Das tuch fur der Wonunge thür.
+35:16 Den Brandopffersaltar mit seinem ehrne gitter / stangen vnd alle seinem gerete / Das Handfas mit seinem fusse.
+35:17 Den vmbhang des Vorhofs / mit seinen seulen vnd füssen / vnd das Tuch des thors am Vorhof.
+35:18 Die negel der Wonung vnd des Vorhofs mit jren seulen.
+35:19 Die Kleider des Ampts zum dienst im Heiligen / die heiligen kleider Aarons des Priesters / mit den kleidern seiner Söne zum Priesterthum.
+35:20 DA gieng die gantze Gemeine der kinder Jsrael aus von Mose.
+35:21 Vnd alle die es gerne vnd williglich gaben / kamen vnd brachten das Hebopffer dem HERRN / zum werck der Hütten des Stiffts / vnd zu alle seinem dienst / vnd zu den heiligen Kleidern.
+35:22 Es brachten aber beide Man vnd Weib wers williglich thet / heffte / ohrrincken / ringe vnd spangen / vnd allerley gülden gerete / Dazu bracht jederman gold zur Webe dem HERRN.
+NOTE: Heben / Weben. Diese zwey wort / Heben vnd Weben / müssen wir lernen brauchen vnd verstehen / Denn ein Opffer oder gabe zu Gottesdienst / heisst darumb ein Hebe oder Hebeopffer / das man es dem HERRN stracke empor hub. Webe aber heisst es / das mans hin vnd her zoch in vier örter / gegen morgen / abend / mittag / vnd mitternacht.
+35:23 Vnd wer bey jm fand gele seiden / scharlacken / rosinrot / weisse seiden / zigenhar / rötlicht widderfell / vnd dachsfell / der bracht es.
+35:24 Vnd wer silber vnd ertz hub / der brachts zur Hebe dem HERRN / Vnd wer foern holtz bey jm fand / der brachts zu allerley werck des Gottesdiensts.
+35:25 VNd welche verstendige Weiber waren / die wirckten mit jren henden vnd brachten jr werck von geler seiden / scharlacken / rosinrot / vnd weisser seiden /
+35:26 vnd welche Weiber solche erbeit kundten / vnd willig dazu waren / die wirckten zigenhar.
+35:27 Die Fürsten aber brachten Onych / vnd eingefasste Steine zum Leibrock vnd zum Schiltlin /
+35:28 Vnd Specerey vnd Ole zun Liechtern vnd zur Salbe / vnd zu gutem Reuchwerg.
+35:29 Also brachten die kinder Jsrael williglich / beide Man vnd Weib / zu allerley werck / das der HERR geboten hatte durch Mose / das mans machen solt.
+35:30 VND Mose sprach zu den kindern Jsrael / Sehet / der HERR hat mit namen beruffen den Bezaleel / den son Vri / des sons Hur / vom stam Juda /
+35:31 vnd hat jn erfüllet mit dem geist Gottes / das er weise / verstendig / geschickt sey zu allerley Werck /
+35:32 künstlich zu erbeiten am gold / silber vnd ertz /
+35:33 eddelstein schneiten vnd einsetzen / holtz zimmern / zu machen allerley künstlich erbeit.
+35:34 Vnd hat jm sein hertz vnterweiset / sampt Ahaliab dem son Ahisamach vom stam Dan.
+NOTE: Ahaliab.
+35:35 Er hat jr hertz mit weisheit erfüllet / zu machen allerley werck zu schneiten / wircken vnd zu sticken / mit geler seiden / scharlacken / rosinrot / vnd weisser seiden / vnd mit weben / das sie machen allerley werck / vnd künstliche erbeit erfinden.
+XREF: Exo. 31.

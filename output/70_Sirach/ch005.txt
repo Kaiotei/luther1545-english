@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 5
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 Do not rely on your riches, and do not think, I have enough for myself.
+5:2 Do not follow your wantonness, even if you are able, and do not do what you desire.
+5:3 And do not think, Who will hinder me? For the LORD, the highest avenger, will avenge it.
+5:4 Do not think, I have indeed sinned more, and nothing evil has befallen me. For the LORD is indeed patient, but he will not let you go unpunished.
+5:5 And do not be so secure, if your sin is not yet punished, that you would therefore sin on and on.
+5:6 Do not think either, God is very merciful. He will not punish me, however much I will sin.
+5:7 He can soon become as angry as he is gracious, and his wrath over the godless has no ceasing.
+5:8 Therefore do not delay to turn to the LORD, and do not put it off from one day to another.
+5:9 For his wrath comes suddenly, and will avenge it, and destroy you.
+5:10 Do not rely on wrongful goods; for they do not help you when the spiritual trials come.
+5:11 Do not let yourself be led by every wind, and do not follow every way, as the unsteady hearts do,
+5:12 but be constant in your word, and remain with one and the same speech.
+5:13 Be ready to hear, and answer what is right, and do not hurry yourself.
+5:14 If you understand the matter, instruct your neighbor. If not, hold your mouth shut.
+5:15 For speaking brings honor, and speaking also brings shame, and a human's own tongue fells him.
+5:16 Do not be an ear-blower, and do not slander with your tongue.
+5:17 A thief is a shameful thing, but a slanderer is much more shameful.
+5:18 Do not count it small, whether it be small or great.

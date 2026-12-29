@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 37
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+37:1 And Bezaleel made the ark of fir-wood, two and a half ells long, one and a half ells broad and high.
+37:2 And he overlaid it with fine gold, inside and outside, and made for it a golden wreath round about.
+37:3 And he cast four golden rings at its four corners, on each side two.
+37:4 And he made poles of fir-wood and overlaid them with gold,
+37:5 and put them into the rings at the sides of the ark, that one could carry it.
+XREF: Exo. 25.
+37:6 And he made the mercy seat of fine gold, two and a half ells long and one and a half ells broad,
+NOTE: Mercy seat.
+37:7 and he made two cherubim of solid gold at the two ends of the mercy seat,
+37:8 one cherub at this end, the other at that end.
+37:9 And the cherubim spread out their wings from above, and covered the mercy seat with them. And their faces stood toward each other, and looked on the mercy seat.
+37:10 And he made the table of fir-wood, two ells long, one ell broad, and one and a half ells high,
+NOTE: Table.
+37:11 and overlaid it with fine gold, and made for it a golden wreath round about.
+37:12 And he made for it a rim round about, a handbreadth high, and made a golden wreath around the rim.
+37:13 And he cast for it four golden rings, and put them at the four places, at its four feet,
+37:14 close to the rim, that the poles might be in them, with which one carried the table.
+37:15 And he made the poles of fir-wood, and overlaid them with gold, that one might carry the table with them.
+37:16 And he also made of fine gold the vessels on the table, dishes, cups, jugs, and bowls, with which one pours out and in.
+37:17 And he made the lampstand of fine solid gold; on it were the shaft with branches, bowls, knobs, and flowers.
+NOTE: Lampstand.
+37:18 Six branches went out at its sides, at each side three branches;
+37:19 three bowls were on each branch with knobs and flowers.
+37:20 But on the lampstand were four bowls with knobs and flowers,
+37:21 indeed a knob under two branches, so that six branches went out of it,
+37:22 and their knobs and branches on it; and it was all of solid fine gold.
+37:23 And he made the seven lamps with their light-snuffers and extinguishers of fine gold;
+NOTE: VII lamps.
+37:24 out of a hundredweight of fine gold he made it and all its vessels.
+37:25 He also made the incense altar of fir-wood, an ell long and broad, evenly four-cornered, and two ells high, with its horns.
+NOTE: Incense altar.
+37:26 And he overlaid it with fine gold, its roof and its walls round about, and its horns. And he made for it a wreath round about of gold,
+37:27 and two golden rings under the wreath on both sides, that one might put poles in them and carry it with them;
+37:28 but the poles he made of fir-wood, and overlaid them with gold.
+37:29 And he made the holy ointment and incense of pure spices according to the apothecary's art.
+XREF: Exo. 30.

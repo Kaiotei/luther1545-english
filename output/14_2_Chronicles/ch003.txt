@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 3
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 And Salomo began to build the house of the LORD at Jerusalem on the mountain Morija, which had been shown to Dauid his father, which Dauid had prepared as the room on the place of Arnan the Jebusite.
+3:2 But he began to build in the second month, on the second day, in the fourth year of his kingdom.
+3:3 And thus Salomo laid the foundation to build the house of God: first the length, sixty ells; the breadth twenty ells.
+3:4 And the porch before the breadth of the house was twenty ells long; but the height was a hundred and twenty ells. And he overlaid it inside with pure gold.
+XREF: 3. Reg. 6.
+3:5 But the great house he boarded with fir wood, and overlaid it with the best gold, and made palms and chainwork on it.
+3:6 And he overlaid the house with precious stones for adornment; but the gold was Parwaim-gold.
+3:7 And he overlaid the beams above, and the walls, and the doors with gold, and had Cherubim carved on the walls.
+3:8 He also made the house of the Most Holy, whose length was twenty ells according to the breadth of the house, and its breadth was also twenty ells; and he overlaid it with the best gold, about six hundred hundredweight.
+NOTE: House of the most holy.
+3:9 And he also gave for nails fifty shekels of gold by weight, and overlaid the upper rooms with gold.
+3:10 He also made in the house of the Most Holy two Cherubim after the image-carver's art, and overlaid them with gold.
+NOTE: Two cherubim.
+3:11 And the length of the wings on the Cherubim was twenty ells, so that one wing had five ells and touched the wall of the house, and the other wing also had five ells and touched the wing of the other Cherub.
+3:12 So also one wing of the other Cherub had five ells and touched the wall of the house, and its other wing also five ells and hung on the wing of the other Cherub,
+3:13 so that these wings of the Cherubim were spread out twenty ells wide. And they stood on their feet, and their face was turned toward the house.
+3:14 He also made a curtain of yellow-work, scarlet, rose-red, and linen-work, and made Cherubim on it.
+NOTE: Curtain.
+3:15 And he made before the house two pillars, thirty-five ells long, and the knob on top of them five ells.
+NOTE: Two pillars.
+3:16 And he made chainwork for the choir, and put them on top of the pillars, and made a hundred pomegranates and put them on the chainwork.
+3:17 And he set up the pillars before the temple, one at the right and the other at the left; and called the one at the right Jachin and the one at the left Boas.
+XREF: 3. Reg. 7.

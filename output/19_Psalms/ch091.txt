@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 91
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+91:1 Whoever sits under the shelter of the Most High, and remains under the shadow of the Almighty,
+91:2 he says to the LORD: My confidence and my fortress, my God, in whom I hope.
+91:3 For he rescues me from the snare of the hunter, and from the harmful pestilence.
+91:4 He will cover you with his wings, and your confidence will be under his wings; his truth is shelter and shield.
+NOTE: The Word and promise of grace.
+91:5 That you need not be terrified of the horror of the night, of the arrows that fly by day,
+NOTE: With this he indicates every kind of misfortune, be it violence, wrong, cunning, treachery, outrage, etc.
+91:6 of the pestilence that creeps in the dark, of the plague that destroys at midday.
+91:7 Though a thousand fall at your side, and ten thousand at your right hand, yet it will not strike you.
+91:8 Yes, you will see your delight with your eyes, and behold how the godless are repaid.
+91:9 For the LORD is your confidence; the Most High is your refuge.
+91:10 No evil will meet you, and no plague will draw near to your hut.
+91:11 For he has commanded his angels over you, that they guard you in all your ways,
+XREF: Matth. 4.
+91:12 that they carry you on their hands, and you do not strike your foot against a stone.
+91:13 On the lion and adders you will walk, and tread on the young lion and dragon.
+91:14 He desires me, so I will help him out; he knows my name, therefore I will protect him.
+91:15 He calls on me, so I will hear him; I am with him in distress; I will tear him out and bring him to honor.
+91:16 I will satisfy him with long life, and will show him my salvation.

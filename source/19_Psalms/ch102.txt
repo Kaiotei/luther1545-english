@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 102
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+102:1 Ein Gebet des Elenden / so er betrübt ist / vnd seine Klage fur dem HERRN ausschütt.
+102:2 HERR höre mein Gebet / Vnd las mein schreien zu dir komen.
+102:3 Verbirge dein Andlitz nicht fur mir / Jn der Not neige deine Ohren zu mir / Wenn ich dich anruffe / so erhöre mich bald.
+102:4 DEnn meine Tage sind vergangen wie ein Rauch / Vnd meine Gebeine sind verbrand wie ein Brand.
+102:5 Mein Hertz ist geschlagen / vnd verdorret / wie Gras / Das ich auch vergesse mein Brot zu essen.
+102:6 Mein Gebein klebt an meinem fleisch / Fur heulen vnd seuffzen.
+102:7 Jch bin gleich wie ein Rhordomel in der wüsten / Jch bin gleich wie ein Kützlin in den verstöreten Stedten.
+102:8 Jch wache / Vnd bin / wie ein einsamer Vogel auff dem dache.
+102:9 Teglich schmehen mich meine Feinde / Vnd die mich spotten schweren bey mir.
+102:10 Denn ich esse asschen wie Brot / Vnd missche meinen Tranck mit weinen.
+102:11 Fur deinem drewen vnd zorn / Das du mich auffgehaben vnd zu boden gestossen hast.
+102:12 Meine tage sind dahin wie ein schatten / Vnd ich verdorre wie Gras.
+102:13 DV aber HERR bleibest ewiglich / vnd dein Gedechtnis fur vnd fur.
+102:14 DV woltest dich auffmachen vnd vber Zion erbarmen / Denn es ist zeit / das du jr gnedig seiest / vnd die stunde ist komen.
+102:15 DEnn deine Knechte wolten gerne / das sie gebawet würde / Vnd sehen gerne / das jre Steine vnd Kalck zugericht würde.
+102:16 Das die Heiden den Namen des HERRN fürchten / Vnd alle Könige auff Erden deine Ehre.
+102:17 Das der HERR Zion bawet / Vnd erscheinet in seiner Ehre.
+102:18 Er wendet sich zum gebet der verlassenen / Vnd verschmehet jr Gebet nicht.
+102:19 Das werde geschrieben auff die Nachkomenen / Vnd das Volck das geschaffen sol werden / wird den HERRN loben.
+NOTE: Auff das man es predige. Psal. 87.
+XREF: Psal. 87.
+102:20 DEnn er schawet von seiner heiligen Höhe / Vnd der HERR sihet vom Himel auff Erden.
+102:21 Das er das seuffzen des Gefangenen höre / Vnd los mache die Kinder des Todes.
+102:22 AVff das sie zu Zion predigen den Namen des HERRN / vnd sein Lob zu Jerusalem.
+102:23 Wenn die Völcker zusamen komen / Vnd die Königreiche dem HERRN zu dienen.
+102:24 Er demütigeit auff dem wege meine Krafft / Er verkürtzet meine Tage.
+102:25 Jch sage / mein Gott / Nim mich nicht weg / in der helfft meiner tage. Deine jare weren fur vnd fur /
+NOTE: Ehe ich michs versehe.
+XREF: Ebre. 1.
+102:26 Du hast vor hin die Erde gegründet / Vnd die Himel sind deiner Hende werck.
+102:27 Sie werden vergehen / Aber du bleibest / Sie werden alle veralten / wie ein Gewand / Sie werden verwandelt / wie ein Kleid / wenn du sie verwandeln wirst.
+102:28 Du aber bleibest wie du bist / Vnd deine jar nemen kein ende.
+102:29 Die Kinder deiner Knechte werden bleiben / Vnd jr Samen wird fur dir gedeien.

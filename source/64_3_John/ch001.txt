@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 3 John (3 Johannes) 1
+# German short name: 3Jo
+# Folder: 64_3_John
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DER Eltester: Gaio dem lieben / den ich lieb habe in der warheit.
+1:2 Mein lieber / Jch wündsche in allen stücken / das dirs wolgehe vnd gesund seiest / wie es denn deiner Seele wolgehet.
+1:3 Jch bin aber seer erfrewet / da die Brüder kamen / vnd zeugeten von deiner warheit / wie denn du wandelst / in der warheit.
+1:4 Jch habe keine grösser freude / denn die / das ich höre meine Kinder in der warheit wandeln.
+1:5 MEin lieber / Du thust trewlich / was du thust an den Brüdern vnd Gesten /
+1:6 die von deiner Liebe gezeuget haben / fur der Gemeine / vnd du hast wolgethan / das du sie abgefertiget hast wirdiglich / fur Gott.
+1:7 Denn vmb seines Namen willen sind sie ausgezogen / vnd haben von den Heiden nichts genomen.
+1:8 So sollen wir nu solche auffnemen / auff das wir der warheit Gehülffen werden.
+1:9 JCH habe der Gemeine geschrieben / Aber Diotrephes / der vnter jnen wil hoch gehalten sein / nimpt vns nicht an.
+1:10 Darumb wenn ich kome / wil ich jn erinnern seiner werck / die er thut / Vnd plaudert mit bösen worten wider vns / vnd lesset jm an dem nicht benögen. Er selbs nimpt die Brüder nicht an / vnd weret denen / die es thun wollen / vnd stösset sie aus der Gemeine.
+1:11 MEin lieber / Folge nicht nach dem bösen / sondern dem guten. Wer gutes thut / der ist von Gott / Wer böses thut / Der sihet Gott nicht.
+1:12 DEmetrius hat zeugnis von jederman / vnd von der warheit selbs / Vnd wir zeugen auch / vnd jr wisset / das vnser zeugnis war ist.
+NOTE: Demetrius.
+1:13 Jch hatte viel zuschreiben / Aber ich wolte nicht mit tinten vnd feddern zu dir schreiben.
+1:14 Jch hoffe aber dich balde zu sehen / So wollen wir mündlich mit einander reden.
+1:15 Friede sey mit dir. Es grüssen dich die Freunde. Grüsset die Freunde mit namen.

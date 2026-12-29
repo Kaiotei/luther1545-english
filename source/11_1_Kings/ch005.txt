@@ -1,0 +1,44 @@
+# Luther 1545 (Letzte Hand) — 1 Kings (1 Könige) 5
+# German short name: 1Kö
+# Folder: 11_1_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 Also war Salomo ein Herr vber alle Königreich / von dem wasser an in der Philisterlande / bis an die grentze Egypti / die jm geschencke zubrachten / vnd dieneten jm sein leben lang.
+5:2 VNd Salomo muste teglich zur speissung haben / dreissig Cor Semelmelh / sechzig Cor ander Melh /
+NOTE: Tegliche speissung fur Salomos Hofe.
+5:3 zehen gemeste Rinder / vnd zwenzig weide Rinder / vnd hundert Schaf / Ausgenomen Hirs vnd Rehe vnd Gemse / vnd gemestet Vieh.
+5:4 Denn er herrschete im gantzen Lande disseid des wassers / von Tiphsah bis gen Gasa / vber alle Könige disseid des wassers / Vnd hatte Friede von allen seinen Vnterthanen vmbher.
+5:5 Das Juda vnd Jsrael sicher woneten / ein jglicher vnter seinem Weinstock / vnd vnter seinem Feigenbawm / von Dan bis gen BerSeba / so lang Salomo lebt.
+5:6 VND Salomo hatte vierzig tausent Wagenpferde / vnd zwelff tausent Reisigen.
+5:7 Vnd die Amptleute versorgeten den könig Salomo / vnd alles was zum Tisch des Königs gehörte / ein jglicher in seinem monden / vnd liessen nichts feilen.
+5:8 Auch gersten vnd stro fur die Ros vnd Leuffer / brachten sie an den Ort da er war / ein jglicher nach seinem befelh.
+5:9 VND Gott gab Salomo seer grosse Weisheit vnd Verstand / vnd getrost hertz / wie sand der am vfer des Meers ligt.
+NOTE: Weisheit Salomonis.
+5:10 Das die Weisheit Salomo grösser war / denn aller Kinder gegen morgen / vnd aller Egypter weisheit /
+5:11 Vnd war weiser / denn alle Menschen / auch weiser denn die Tichter / Ethan der Esrahiter / Heman / Chalchal vnd Darda / Vnd war berümbt vnter allen Heiden vmbher.
+5:12 Vnd er redet drey tausent Sprüche / vnd seiner Liede waren tausent vnd fünff.
+5:13 Vnd er redet von Bewmen / vom Ceder an zu Libanon bis an den Jsop / der aus der wand wechst. Auch redet er von vieh / von vogeln / von gewürm / von fischen.
+5:14 Vnd es kamen aus allen Völckern zu hören die weisheit Salomo von allen Königen auff Erden / die von seiner weisheit gehöret hatten.
+XREF: Ecc. 47.
+5:15 VND Hiram der könig zu Tyro sandte seine knechte zu Salomo / denn er hatte gehöret / das sie jn zum Könige gesalbet hatten an seins Vaters stat / Denn Hiram liebte Dauid sein leben lang.
+5:16 VND Salomo sandte zu Hiram vnd lies jm sagen /
+5:17 Du weissest / das mein vater Dauid nicht kundte bawen ein Haus dem Namen des HERRN seines Gottes / vmb des Kriegs willen / der vmb jn her war / Bis sie der HERR vnter seiner fussolen gab.
+5:18 Nu aber hat mir der HERR mein Gott ruge gegeben vmbher / das kein Widersacher / noch böse hindernis mehr ist.
+5:19 Sihe / so hab ich gedacht ein Haus zu bawen dem Namen des HERRN meines Gottes / wie der HERR geredt hat zu meinem vater Dauid / vnd gesagt / Dein Son / den ich an deine stat setzen werde / auff deinen Stuel / der sol meinem Namen ein Haus bawen.
+5:20 So befilh nu / das man mir Cedern aus Libanon hawe / vnd das deine knechte mit meinen knechten seien / Vnd das Lohn deiner knechte wil ich dir geben alles wie du sagest / Denn du weissest / das bey vns niemand ist / der holtz zu hawen wisse wie die Zidonier.
+5:21 DA Hiram aber höret die wort Salomo / frewet er sich hoch / vnd sprach / Gelobet sey der HERR heute / der Dauid einen weisen Son gegeben hat vber dis grosse Volck.
+5:22 Vnd Hiram sandte zu Salomo vnd lies jm sagen / Jch habe gehöret / was du zu mir gesand hast / Jch wil thun nach alle deinem beger / mit Cedern vnd tennen holtz.
+5:23 Meine knechte sollen sie von Libanon hin ab bringen ans Meer / vnd wil sie in Flössen legen lassen auff dem meer / bis an den Ort / den du mir wirst ansagen lassen / vnd wil sie daselbs abbinden / vnd du solts holen lassen. Aber du solt auch mein beger thun / vnd Speise geben meinem Gesinde.
+5:24 ALso gab Hiram Salomo Cedern vnd tennen holtz nach alle seinem beger.
+5:25 Salomo aber gab Hiram zwenzig tausent Cor weitzen zu essen fur sein Gesinde / vnd zwenzig Cor gestossen öles / Solchs gab Salomo jerlich dem Hiram.
+5:26 Vnd der HERR gab Salomo Weisheit / wie er jm geredt hatte / Vnd war friede zwisschen Hiram vnd Salomo / vnd sie machten beide einen Bund mit ein ander.
+NOTE: Bund zwisschen Salomo vnd Hiram.
+5:27 VND Salomo legt einen anzal auff gantzes Jsrael / vnd der anzal war dreissig tausent Man.
+5:28 Vnd sandte sie auff den Libanon / ja einen monden zehen tausent / das sie einen monden auff dem Libanon waren / vnd zween monden da heime / Vnd Adoniram war vber solchen anzal.
+5:29 VND Salomo hatte siebenzig tausent die last trugen / vnd achzig tausent die da zimmerten auff dem berge /
+5:30 On die öbersten Amptleute Salomo / die vber das werck gesetzt waren / nemlich / drey tausent vnd drey hundert / welche vber das Volck herrscheten / das da am werck erbeitet.
+5:31 Vnd der König gebot / das sie grosse vnd köstliche Steine ausbrechen / nemlich gehawene Steine zum grund des Hauses.
+5:32 Vnd die Bawleute Salomo vnd die Bawleute Hiram / vnd die Giblim hieben aus / vnd bereiten zu Holtz vnd Steine zu bawen das Haus.

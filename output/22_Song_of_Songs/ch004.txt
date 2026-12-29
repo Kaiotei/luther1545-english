@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 4
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 See, my friend, you are beautiful; see, beautiful are you. Your eyes are like doves' eyes between your braids. Your hair is like the flock of goats that are shorn on the mountain Gilead.
+NOTE: He means the locks of hair, which, after the natural old manner, unbraided and turned back, become women very well, when they look out with full face and reddish cheeks, and the hair hangs down on both sides over the ears and shoulders.
+4:2 Your teeth are like the flock with shorn wool that comes up from the washing, which all bear twins, and none among them is barren.
+4:3 Your lips are like a scarlet cord, and your speech lovely. Your cheeks are like the slit in the pomegranate, between your braids.
+4:4 Your neck is like the tower of Dauid, built with a breastwork, on which hang a thousand shields and all kinds of weapons of the strong.
+4:5 Your two breasts are like two young twin roes that pasture among the roses,
+4:6 until the day becomes cool and the shadow departs. I will go to the mountain of myrrh and to the hill of frankincense.
+4:7 You are beautiful in every way, my friend, and there is no spot on you.
+4:8 Come, my bride, from Libanon; come from Libanon; come in; step here from the height of Amana, from the height of Senir and Hermon, from the dwellings of the lions, from the mountains of the leopards.
+4:9 You have taken my heart, my sister, dear bride, with one of your eyes, and with one chain of your necklace.
+4:10 How beautiful are your breasts, my sister, dear bride; your breasts are lovelier than wine, and the fragrance of your ointments surpasses all spices.
+4:11 Your lips, my bride, are like dripping honeycomb; honey and milk are under your tongue; and the fragrance of your clothes is like the fragrance of Libanon.
+4:12 My sister, dear bride, you are a locked garden, a locked spring, a sealed fountain.
+4:13 Your growth is like a pleasure-garden of pomegranates, with noble fruits, cypress with nard,
+4:14 nard with saffron, calamus and cinnamon, with all kinds of trees of frankincense, myrrh and aloes, with all the best spices;
+4:15 like a garden fountain, like a well of living waters that flow from Libano.
+4:16 Get up, north wind, and come, south wind, and blow through my garden, that its spices may drip.
+4:17 Let my friend come into his garden, and eat of his noble fruits.

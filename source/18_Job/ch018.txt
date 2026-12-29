@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 18
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+18:1 DA antwortet Bildad von Suah / vnd sprach /
+NOTE: Bildad.
+18:2 Wenn wolt jr der rede ein ende machen? Mercket doch / darnach wöllen wir reden.
+18:3 Warumb werden wir geachtet wie Vieh / vnd sind so vnrein fur ewren augen?
+18:4 Wiltu fur bosheit bersten? Meinstu / das vmb deinen willen die Erden verlassen werde / vnd der fels von seinem ort versetzt werde?
+NOTE: Das ist / Gott wirds mit dir nicht anders machen denn mit allen andern / vnd seine weise nicht lassen vmb deinet willen.
+18:5 Auch wird das Liecht der Gottlosen verlesschen / vnd der funcke seines fewrs wird nicht leuchten.
+18:6 Das Liecht wird finster werden in seiner Hütten / vnd seine Leuchte vber jm verlesschen.
+18:7 Die zugenge seiner Habe werden schmal werden / vnd sein Anschlag wird jn fellen.
+18:8 Denn er ist mit seinen füssen in strick bracht / vnd wandelt im Netze.
+18:9 Der strick wird seine fersen halten / vnd die Dürstigen werden jn erhasschen.
+18:10 Sein Strick ist gelegt in die erden / vnd seine Falle auff seinem gang.
+18:11 Vmb vnd vmb wird jn schrecken plötzliche furcht / das er nicht weis / wo er hin aus sol.
+18:12 HVnger wird seine habe sein / vnd vnglück wird jm bereit sein vnd anhangen.
+18:13 Die sterck seiner haut wird verzehret werden / vnd seine stercke wird verzehren der fürst des Tods.
+NOTE: Das ist / Die macht vnd gewalt des todtes. Also auch König des schreckens / ist die gewalt des schreckens / das er mus vnterliegen vnd nicht entrinnen kan.
+18:14 Seine hoffnung wird aus seiner Hütten gerottet werden / vnd sie werden jn treiben zum Könige des schreckens.
+18:15 Jn seiner Hütten wird nichts bleiben / vber sein Hütten wird schwefel gestrewet werden.
+18:16 Von vnten werden verdorren seine Wurtzel / vnd von oben abgeschnitten sein Erndte.
+NOTE: Wurtzel heisst er alles was in der Erden gepflantzet ist. Erndten alles was oben aus wechst / es sey korn / öle / wein etc.
+18:17 Sein gedechtnis wird vergehen in dem Lande / Vnd wird keinen namen haben auff der gassen.
+18:18 Er wird vom liecht ins finsternis vertrieben werden / vnd vom Erdboden verstossen werden.
+18:19 Er wird keine Kinder haben vnd keine Neffen vnter seinem volck / Es wird jm keiner vberbleiben in seinen Gütern.
+18:20 Die nach jm komen / werden sich vber seinen tag entsetzen / Vnd die vor jm sind / wird eine furcht ankomen.
+18:21 Das ist die wonung des Vngerechten / vnd dis ist die stete des / der Gott nicht achtet.

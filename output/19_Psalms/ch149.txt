@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 149
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+149:1 Halelu ia. Sing to the LORD a new song; the congregation of the saints shall praise him.
+149:2 Let Jsrael rejoice in him who made him; let the children of Zion be joyful over their King.
+149:3 They shall praise his name in the round dance; with timbrels and harps they shall play to him.
+149:4 For the LORD has pleasure in his people; he helps the miserable gloriously.
+149:5 The saints shall be joyful and praise, and boast on their couches.
+149:6 Their mouth shall exalt God, and they shall have sharp swords in their hands,
+149:7 that they may exercise vengeance among the heathen, punishment among the peoples,
+149:8 to bind their kings with chains, and their nobles with iron fetters,
+149:9 that they may do to them the judgment of which it is written. Such honor all his saints will have. Halelu ia.

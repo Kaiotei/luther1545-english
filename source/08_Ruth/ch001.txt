@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Ruth (Rut) 1
+# German short name: Rt
+# Folder: 08_Ruth
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 ZUr zeit da die Richter regierten / ward ein Tewrung im Lande. Vnd ein Man von Bethlehem Juda / zoch wallen in der Moabiter land / mit seinem Weibe vnd zween Sönen /
+NOTE: Thewrung.
+1:2 der hies EliMelech / vnd sein weib Naemi / vnd seine zweene söne Mahlon vnd ChilJon die waren Ephrater von Bethlehem Juda. Vnd da sie kamen ins land der Moabiter / blieben sie daselbs.
+NOTE: Elimelech.
+1:3 Vnd EliMelech der Naemi man starb / Vnd sie bleib vberig mit jren zween Sönen /
+1:4 die namen Moabitische weiber / Eine hies Arpa / die ander Ruth. Vnd da sie daselbs gewonet hatten / bey zehen jar /
+1:5 storben sie alle beide / Mahlon vnd ChilJon / das das Weib vberbleib beiden Sönen vnd jrem Man.
+1:6 DA macht sie sich auff mit jren zwo Schnüren / vnd zoch wider aus der Moabiter lande / Denn sie hatte erfaren im Moabiter lande / das der HERR sein Volck hatte heimgesucht / vnd jnen Brot gegeben.
+1:7 Vnd gieng aus von dem Ort da sie gewesen war / vnd jre beide Schnür mit jr. Vnd da sie gieng auff dem wege / das sie wider keme ins land Juda /
+1:8 sprach sie zu jren beiden Schnüren / Gehet hin / vnd keret vmb / eine jgliche zu jrer Mutter haus / Der HERR thue an euch Barmhertzigkeit / wie jr an den Todten / vnd an mir gethan habt.
+1:9 Der HERR gebe euch das jr ruge findet eine jgliche in jres Mans hause / Vnd küsset sie. DA huben sie jre stimme auff / vnd weineten /
+1:10 vnd sprachen zu jr / Wir wollen mit dir zu deinem volck gehen.
+1:11 Aber Naemi sprach / Keret vmb meine töchter / Warumb wolt jr mit mir gehen? Wie kan ich fürder Kinder in meinem Leib haben / die ewr Menner sein möchten?
+1:12 Keret vmb meine Töchter / vnd gehet hin / Denn ich bin nu zu alt das ich einen Man neme. Vnd wenn ich spreche / Es ist zu hoffen das ich diese nacht einen Man neme / vnd kinder gebere /
+1:13 Wie künd jr doch harren / bis sie gros würden? Wie wolt jr verziehen / das jr nicht Mener soltet nemen? Nicht meine töchter / Denn mich jamert ewr seer / Denn des HERRN hand ist vber mich ausgegangen.
+1:14 DA huben sie jre stimme auff / vnd weineten noch mehr / vnd Arpa küsset jre Schwiger / Ruth aber bleib bey jr.
+NOTE: Arpa.
+1:15 Sie aber sprach / Sihe / deine Schwegerin ist vmbgewand zu jrem Volck vnd zu jrem Gott / Kere du auch vmb deiner Schwegerin nach.
+1:16 Ruth antwortet / Rede mir nicht drein / das ich dich verlassen solt / vnd von dir vmbkeren. Wo du hin gehest da wil ich auch hingehen / Wo du bleibst / da bleibe ich auch / Dein Volck ist mein volck / vnd dein Gott ist mein Gott.
+1:17 Wo du stirbest / da sterbe ich auch / da wil ich auch begraben werden / Der HERR thue mir dis vnd das / Der Tod mus mich vnd dich scheiden.
+1:18 ALS sie nu sahe / das sie feste im sinn war mit jr zu gehen / lies sie ab mit jr dauon zu reden.
+1:19 Also giengen die beide mit einander / bis sie gen Bethlehem kamen. Vnd da sie zu Bethlehem einkamen / reget sich die gantze Stad vber jnen / vnd sprach / Jst das die Naemi?
+1:20 Sie aber sprach zu jnen / Heisst mich nicht Naemi / sondern Mara / denn der Allmechtige hat mich seer betrübt.
+NOTE: Heist meine lust.
+NOTE: Heisst bitter / oder betrübt.
+1:21 Vol zoch ich aus / Aber leer hat mich der HERR wider heim bracht. Warumb heisst jr mich denn Naemi? so mich doch der HERR gedemütiget / vnd der Allmechtige betrübt hat?
+1:22 Es war aber vmb die zeit / das die Gersten erndte angieng / da Naemi vnd jr Schnur Ruth die Moabitin widerkamen / vom Moabiter land gen Bethlehem.

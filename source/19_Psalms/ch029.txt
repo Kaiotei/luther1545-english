@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 29
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+29:1 Ein Psalm Dauids. BRinget her dem HERRN jr Gewaltigen / Bringet her dem HERRN ehre vnd stercke.
+29:2 Bringet dem HERRN ehre seines Namens / Betet an den HERRN in heiligem Schmuck.
+29:3 DJe stim des HERRN gehet auff den Wassern / der Gott der ehren donnert / Der HERR auff grossen Wassern.
+29:4 Die stim des HERRN gehet mit macht / Die stim des HERRN gehet herrlich.
+29:5 DJe stim des HERRN zubricht die Cedern / Der HERR zubricht die Cedern im Libanon.
+29:6 Vnd machet sie lecken wie ein Kalb / Libanon vnd Sirion / wie ein junges Einhorn.
+NOTE: Das ist / springen / hüpffen.
+29:7 Die stim des HERRN hewet / Wie fewr flammen.
+29:8 Die stim des HERRN erreget die Wüsten / Die stim des HERRN erreget die wüsten Kades.
+29:9 Die stim des HERRN erreget die Hinden / vnd entblöset die Welde / Vnd in seinem Tempel wird jm jederman Ehre sagen.
+29:10 DEr HERR sitzt eine Sintflut anzurichten / Vnd der HERR bleibt ein König in ewigkeit.
+29:11 DEr HERR wird seinem Volck krafft geben / Der HERR wird sein Volck segenen mit frieden.
+NOTE: Das ist / Das jm wolgehen wird.

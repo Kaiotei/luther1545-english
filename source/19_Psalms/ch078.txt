@@ -1,0 +1,98 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 78
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+78:1 Ein Vnterweisung Assaph. Höre mein Volck mein Gesetze / Neiget ewre ohren zu der rede meines mundes.
+78:2 JCh wil meinen mund auffthun zu Sprüchen / Vnd alte Geschichte aussprechen.
+XREF: Matth. 13.
+78:3 Die wir gehört haben vnd wissen / Vnd vnser Veter vns erzelet haben.
+78:4 Das wirs nicht verhalten sollen jren Kindern / die hernach komen / Vnd verkündigeten den Rhum des HERRN / vnd seine Macht vnd Wunder / die er gethan hat.
+78:5 ER richtet ein Zeugnis auff in Jacob / vnd gab ein Gesetz in Jsrael / Das er vnsern Vetern gebot zu leren jre Kinder.
+78:6 Auff das die Nachkomen lerneten / Vnd die Kinder die noch solten geborn werden.
+78:7 Wenn sie auffkemen / Das sie es auch jren Kindern verkündigeten. Das sie setzten auff Gott jre hoffnung / Vnd nicht vergessen der thatten Gottes / vnd seine Gebot hielten.
+78:8 Vnd nicht würden wie jre Veter / ein abtrünnige vnd vngehorsame Art / Welchen jr Hertz nicht fest war / vnd jr Geist nicht trewlich hielt an Gott.
+78:9 Wie die kinder Ephraim so geharnischt den Bogen füreten / Abfielen zur zeit des streits.
+NOTE: Vor den Königen stund das Regiment im stam Ephraim / Die füreten den harnisch vnd bogen / Aber sie waren stoltz vnd traweten Gott nicht / Darumb ward es von jnen genomen / vnd Silo verstöret vnd ward in Juda auffgericht.
+NOTE: Streit heisst hie anfechtung fahr vnd not.
+78:10 Sie hielten den bund Gottes nicht / Vnd wolten nicht in seinem Gesetz wandeln.
+78:11 Vnd vergassen seiner Thatten / Vnd seiner Wunder / die er jnen erzeiget hatte.
+78:12 FVr jren Vetern thet er Wunder in Egyptenland / Jm felde Zoan.
+78:13 Er zurteilet das Meer / vnd lies sie durch hin gehen / Vnd stellet das Wasser / wie eine Maur.
+XREF: Exod. 14.
+78:14 Er leitet sie des tages mit einer Wolcken / Vnd des nachts mit einem hellen Fewr.
+XREF: Exod. 13.; Psal. 105.
+78:15 Er reis die Felsen in der Wüsten / Vnd trencket sie mit Wasser die fülle.
+XREF: Exo. 17.; Num. 20.
+78:16 Vnd lies Beche aus den felsen fliessen / Das sie hin ab flossen wie Wasserströme.
+78:17 NOch sündigeten sie weiter wider jn / Vnd erzüneten den Höhesten in der Wüsten.
+78:18 Vnd versuchten Gott in jrem hertzen / Das sie Speise fodderten fur jre Seelen.
+XREF: Num. 11.
+78:19 Vnd redten wider Gott vnd sprachen / Ja Gott solt wol können einen Tisch bereiten in der Wüsten?
+78:20 SJhe / er hat wol den Felsen geschlagen / das Wasser flossen / Vnd beche sich ergossen. Aber wie kan er Brot geben / Vnd seinem volck Fleisch verschaffen?
+XREF: Num. 20.
+78:21 DA nu das der HERR höret / entbrand er / Vnd Fewr gieng an in Jacob / vnd zorn kam vber Jsrael.
+XREF: Num. 11.
+78:22 Das sie nicht gleubten an Gott / Vnd hoffeten nicht auff seine Hülffe.
+78:23 Vnd er gebot den Wolcken droben / Vnd thet auff die thüre des Himels.
+78:24 Vnd lies das Man auff sie regenen / zu essen / Vnd gab jnen Himelbrot.
+XREF: Exod. 16.; Joh. 6.; Sap. 16.
+78:25 Sie assen Engelbrot / Er sandte jnen Speise die fülle.
+78:26 ER lies weben den Ostwind vnter dem Himel / Vnd erregt durch seine stercke den Sudwind.
+78:27 Vnd lies Fleisch auff sie regenen wie staub / Vnd Vogel wie sand am Meer.
+78:28 Vnd lies sie fallen vnter jr Lager allenthalben / Da sie woneten.
+78:29 Da assen sie vnd wurden all zusat / Er lies sie jren Lust büssen.
+78:30 Da sie nu jren lust gebüsset hatten / Vnd sie noch dauon assen.
+XREF: Num. 11.
+78:31 Da kam der zorn Gottes vber sie / vnd erwürget die Fürnemesten vnter jnen / Vnd schlug darnider die Besten in Jsrael.
+78:32 Aber vber das alles sündigeten sie noch mehr / Vnd gleubten nicht an seine Wunder.
+78:33 Darumb lies er sie da hin sterben / das sie nichts erlangeten / Vnd musten jr lebenlang geplaget sein.
+NOTE: Das sie das verheissen land nicht kriegeten vnd vmbsonst gezogen waren aus Egypten.
+78:34 WEnn er sie erwürget / suchten sie jn / Vnd kereren sich früe zu Gott.
+78:35 Vnd gedachten / das Gott jr Hort ist / Vnd Gott der Höhest jr Erlöser ist.
+78:36 Vnd heuchelten jm mit jrem munde / vnd logen jm mit jrer zungen /
+78:37 Aber jr hertz war nicht feste an jm / vnd hielten nicht trewlich an seinem Bunde.
+78:38 ER aber war Barmhertzig / vnd vergab die Missethat / vnd vertilget sie nicht / Vnd wendet offt seinen Zorn ab / vnd lies nicht seinen gantzen zorn gehen.
+78:39 Denn er gedacht / das sie Fleisch sind / Ein wind der da hin feret / vnd nicht wider kompt.
+78:40 Sie erzürneten jn gar offt in der Wüsten / Vnd entrüsteten jn in der Einöde.
+78:41 Sie versuchten Gott jmer wider / Vnd meisterten den Heiligen in Jsrael.
+NOTE: Sie stelleten Gott jmerdar zeit vnd weise wenn vnd wie er flugs gegenwertig vnd greifflich helffen solt / vnd wolten nicht trawen / noch hoffen auffs zu künfftig. Jtzt wöllen sie Fleisch / jtzt Wasser / jtzt Brot haben / Aber so setzen vnd leren / wie es Gott machen sol / das heisst Gott versuchen.
+78:42 Sie dachten nicht an seine Hand / Des tages da er sie erlösete von den Feinden.
+78:43 WJe er denn seine Zeichen in Egypten gethan hatte / Vnd seine Wunder im lande Zoan.
+78:44 Da er jr wasser in Blut wandelt / Das sie jre Beche nicht trincken kundten.
+78:45 Da er Vnzifer vnter sie schickt / die sie frassen / Vnd Kröten die sie verderbeten.
+78:46 Vnd gab jre gewechse den Raupen / Vnd jre saat den Hewschrecken.
+78:47 Da er jre Weinstöcke mit Hagel schlug / Vnd jre Maulberbewme mit Schlosen.
+78:48 Da er jr Vieh schlug mit Hagel / Vnd jre Herde mit Stralen.
+78:49 Da er böse Engel vnter sie sandte / in seinem grimmigem zorn / Vnd lies sie toben vnd wüten / vnd leide thun.
+78:50 Da er seinen zorn lies fortgehen / vnd jrer Seelen fur dem Tode nicht verschonet / Vnd lies jr Vieh an der Pestilentz sterben.
+78:51 Da er alle Erstegeburt in Egypten schlug / Die ersten Erben in den hütten Ham.
+XREF: Exod. 12.
+78:52 VND lies sein Volck ausziehen wie Schafe / Vnd füret sie wie eine Herde in der Wüsten.
+78:53 Vnd er leitet sie sicher / das sie sich nicht furchten / Aber jre Feinde bedeckt das Meer.
+78:54 VND bracht sie in seine heilige Grentze / Zu diesem Berge / den seine Rechte erworben hat.
+78:55 Vnd vertreib fur jnen her die Völcker / Vnd lies jnen das Erbe austeilen / Vnd lies in jener Hütten die stemme Jsrael wonen.
+78:56 ABer sie versuchten vnd erzürneten Gott den Höhesten / Vnd hielten seine Zeugnis nicht.
+78:57 Vnd fielen zu rück / vnd verachteten alles / wie jre Veter / Vnd hielten nicht / Gleich wie ein loser Bogen.
+78:58 Vnd erzürneten jn mit jren Höhen / Vnd reitzeten jn mit jren Götzen.
+78:59 VND da das Gott höret / entbrand er / Vnd verwarff Jsrael seer.
+78:60 Das er seine Wonunge zu Silo lies faren / Die Hütten da er vnter Menschen wonet.
+XREF: 1. Reg. 4.
+78:61 Vnd gab jre Macht ins Gefengnis / Vnd jre Herrligkeit in die hand des Feindes.
+NOTE: Das ist / Die Lade des Bunds / darauff sie sich liessen etc.
+78:62 Vnd vbergab sein Volck ins schwert / Vnd entbrand vber sein Erbe.
+78:63 Jre junge Manschafft fras das Fewr / Vnd jre Jungfrawen musten vngefreiet bleiben.
+78:64 Jre Priester fielen durchs Schwert / Vnd waren keine Widwen / die da weinen solten.
+78:65 VND der HERR erwachet wie ein Schlaffender / Wie ein Starcker jauchzet / der vom wein kompt.
+78:66 Vnd schlug seine Feinde im Hindern / Vnd henget jnen eine ewige Schande an.
+XREF: 1. Reg. 5.
+78:67 VND verwarff die hütten Joseph / Vnd erwelet nicht den stam Ephraim.
+78:68 SOndern erwelet den stam Juda / Den berg Zion / welchen er liebet.
+78:69 Vnd bawet sein Heiligthum hoch / Wie ein Land / das ewiglich fest stehen sol.
+78:70 VND erwelet seinen knecht Dauid / Vnd nam jn von den Schafstellen.
+XREF: 1. Reg. 16.
+78:71 Von den saugenden Schafen holet er jn / Das er sein volck Jacob weiden solt / vnd sein Erbe Jsrael.
+78:72 Vnd er weidet sie auch mit aller trew / Vnd regiert sie mit allem vleis.

@@ -1,0 +1,53 @@
+# Luther 1545 (Letzte Hand) — Acts (Apostelgeschichte) 8
+# German short name: Apg
+# Folder: 44_Acts
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 But Saulus had pleasure in his death. But at that time a persecution arose over the congregation at Jerusalem, and they all scattered themselves into the lands of Judea and Samaria, except the apostles.
+8:2 But God-fearing men buried Stephanus, and held a great lament over him.
+8:3 But Saulus ruined the congregation, went here and there into the houses, and dragged out men and women, and handed them over into the prison.
+8:4 Those who were now scattered went about, and preached the word.
+8:5 But Philippus came down into a city in Samaria, and preached to them of Christ.
+8:6 But the people listened of one mind and diligently to what Philippus said, and saw the signs that he did.
+8:7 For the unclean spirits went out of many possessed ones with a great cry. Also many gout-broken and lame were made healthy.
+8:8 And there was a great joy in that same city.
+8:9 But there was a man named Simon, who before in that same city drove sorcery, and bewitched the Samaritan people, and gave out that he was something great.
+8:10 And they all looked to him, both small and great, and said, This is the power of God, which is great.
+8:11 But they looked to him because he had long bewitched them with his sorcery.
+8:12 But when they believed Philippus's preaching of the kingdom of God, and of the name of Jhesu Christi, they let themselves be baptized, both men and women.
+8:13 Then Simon also became believing, and let himself be baptized, and held to Philippus. And when he saw the signs and deeds that happened, he wondered.
+8:14 But when the apostles heard at Jerusalem that Samaria had received the word of God, they sent to them Petrum and Johannem.
+8:15 Who, when they came down, prayed over them, that they receive the Holy Spirit.
+8:16 For he had not yet fallen on any of them, but they were baptized alone in the name of Christi Jhesu.
+8:17 Then they laid the hands on them, and they received the Holy Spirit.
+8:18 But when Simon saw that the Holy Spirit was given when the apostles laid the hands on, he offered them money,
+8:19 and said, Give me also the power, that whomever I lay the hands on, that same one receive the Holy Spirit.
+8:20 But Petrus said to him, That you be condemned with your money, that you mean God's gift is obtained through money.
+NOTE: The manner of the papacy sells everything for money.
+8:21 You will have neither part nor falling-share in this word, for your heart is not upright before God.
+8:22 Therefore do repentance for this your wickedness, and ask God whether the deceit of your heart might be forgiven you.
+8:23 For I see that you are full of bitter gall, and knotted with unrighteousness.
+8:24 Then Simon answered and said, Ask the Lord for me, that none of this come over me of which you have spoken.
+8:25 But they, when they had witnessed and spoken the word of the Lord, turned again to Jersalem, and preached the Gospel to many Samaritan villages.
+XREF: Deut. 29.
+8:26 But the angel of the LORD spoke to Philippus, and said, Stand up, and go toward midday, onto the road that goes down from Jerusalem to Gaza, which is waste.
+8:27 And he stood up, and went. And see, a man from Moor-land, a chamberlain and mighty one of the queen Candace in Moor-land, who was over all her treasure-chamber, had come to Jerusalem to worship,
+NOTE: Chamberlain from Moor-land.
+8:28 and went home again, and sat on his wagon, and read the prophet Jsaias.
+8:29 But the Spirit said to Philippus, Go up, and join yourself to this wagon.
+8:30 Then Philippus ran up, and heard that he read the prophet Jsaias, and said, Do you also understand what you read?
+8:31 But he said, How can I, if no one guides me? And he urged Philippus that he step up, and sat himself by him.
+8:32 But the content of the Scripture that he read was this, He is led like a sheep to the slaughter, and still like a lamb before his shearer, so he has not opened his mouth.
+8:33 In his lowliness his judgment is lifted up. But who will speak out the length of his life? For his life is taken away from the earth.
+NOTE: That is, how long he shall rule, that is, eternally. Philippus preaches the Gospel to the chamberlain, and so on.
+8:34 Then the chamberlain answered Philippus and said, I ask you, of whom does the prophet speak such? Of himself, or of someone else?
+8:35 But Philippus opened his mouth, and began from this Scripture, and preached to him the Gospel of Jhesu.
+XREF: Jesa. 53.
+8:36 And as they went along the road, they came to a water. And the chamberlain said, See, there is water. What hinders that I let myself be baptized?
+8:37 But Philippus said, If you believe from the whole heart, it may well be. He answered and said, I believe that Jhesus Christus is God's Son.
+8:38 And he had the wagon halt, and they both went down into the water, Philippus and the chamberlain, and he baptized him.
+8:39 But when they came up out of the water, the Spirit of the Lord snatched Philippus away, and the chamberlain saw him no more. But he went his road joyful.
+8:40 But Philippus was found at Asdod, and walked about, and preached the Gospel to all the cities, until he came to Cesarea.

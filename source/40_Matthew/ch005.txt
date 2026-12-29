@@ -1,0 +1,80 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 5
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 DA er aber das Volck sahe / gieng er auff einen Berg / vnd satzte sich / vnd seine Jünger tratten zu jm /
+NOTE: Jn diesem Capitel redet Christus nicht von dem Ampt oder Regiment weltlicher Oberkeit / sondern leret seine Christen ein recht leben fur Gott im geist.
+5:2 vnd er that seinen Mund auff leret sie / vnd sprach.
+5:3 Selig sind / die da geistlich arm sind / Denn das Himelreich ist jr.
+5:4 Selig sind / die da leide tragen / Denn sie sollen getröstet werden.
+5:5 Selig sind die Senfftmütigen / Denn sie werden das Erdreich besitzen.
+NOTE: Die Welt vermeinet die Erden zubesitzen / vnd das jre zu schutzen / wenn sie gewalt vbet. Aber Chri stus leret / Das man die Erden mit senffmütigkeit besitze.
+5:6 Selig sind die da hungert vnd dürstet nach der Gerechtigkeit / Denn sie sollen sat werden.
+5:7 Selig sind die Barmhertzigen / Denn sie werden barmhertzigkeit erlangen.
+5:8 Selig sind die reines hertzen sind / Denn sie werden Gott schawen.
+5:9 Selig sind die Friedfertigen / Denn sie werden Gottes kinder heissen.
+NOTE: Die Friedfertigen sind mehr denn Friedsamen / nemlich / die den friede machen / fordern vnd erhalten vnter andern. Wie Christus vns bey Gott hat friede gemacht.
+5:10 Selig sind / die vmb Gerechtigkeit willen verfolget werden / Denn das Himelreich ist jr.
+5:11 Selig seid jr / wenn euch die Menschen vmb Meinen willen schmehen vnd verfolgen / vnd reden allerley vbels wider euch / so sie daran liegen.
+5:12 Seid frölich vnd getrost / Es wird euch im Himel wol belohnet werden. Denn also haben sie verfolget die Propheten / die vor euch gewesen sind.
+5:13 JR seid das Saltz der Erden. Wo nu das Saltz thum wird / wo mit sol man saltzen? Es ist zu nicht hin furt nütze / denn das man es hin aus schütte / vnd las die Leute zutretten.
+NOTE: Wenn die Lerer auffhören Gottes wort zu leren / müssen sie von menschen gesetzen vberfallen vnd zu tretten werden.
+5:14 Jr seid das Liecht der Welt. Es mag die Stad die auff einem Berge ligt / nicht verborgen sein.
+5:15 Man zündet auch nicht ein Liecht an / vnd setzt es vnter einen Scheffel / sondern auff einen Leuchter / So leuchtet es denn allen / die im Hause sind.
+5:16 Also lasst ewer Liecht leuchten fur den Leuten / Das sie ewre gute Werck sehen / vnd ewren Vater im Himel preisen.
+XREF: Mar. 9; Luc. 14; Mar. 4; Luc. 8; Luc. 11.
+5:17 JR solt nicht wehnen / das ich komen bin / das Gesetz oder die Propheten auffzulösen / Jch bin nicht komen auffzulösen / sondern zu erfüllen.
+5:18 Denn ich sage euch warlich / Bis das Himel vnd Erde zurgehe / wird nicht zurgehen der kleinest Buchstab / noch ein Tütel vom Gesetze / bis das es alles geschehe.
+5:19 Wer nu eines von diesen kleinesten Geboten aufflöset / vnd leret die Leute also / Der wird der kleinest heissen im Himelreich. Wer es aber thut vnd leret / Der wird gros heissen im Himelreich.
+NOTE: Also thut der Papisten hauff / sagen diese Gebot Christi seien nicht Gebot / sondern Rete.
+NOTE: Das ist / nichts sein vnd verworffen werden.
+NOTE: Das ist / gros vnd ausserlesen sein.
+XREF: Luc. 16.
+5:20 DEnn ich sage euch / Es sey denn ewer Gerechtigkeit besser / denn der Schrifftgelerten vnd Phariseer / So werdet jr nicht in das Himelreich komen.
+NOTE: Der Pharisser fromkeit / stehet allein in eusserlichen wercken vnd schein. Christus aber foddert des hertzen fromkeit.
+5:21 JR habt gehört / das zu den Alten gesagt ist / Du solt nicht tödten / Wer aber tödtet / Der sol des Gerichts schüldig sein.
+5:22 Jch aber sage euch / Wer mit seinem Bruder zörnet / Der ist des Gerichts schüldig / Wer aber zu seinem bruder sagt / Racha / der ist des Rats schüldig. Wer aber sagt / du Narr / der ist des hellischen Fewrs schüldig.
+NOTE: Racha begreifft alle zornige zeichen. Etliche meinen es kome her vom Ebreischen / Rik / id est / vanum et nihil / das nirgent zu taug. Aber Narr ist herter / der auch schedlich nicht allein vntüchtig ist.
+XREF: Exo. 20; Leui. 24.
+5:23 DARumb / wenn du deine Gabe auff den Altar opfferst / vnd wirst alda eindencken / Das dein Bruder etwas wider dich habe /
+5:24 So las alda fur dem Altar deine Gabe / vnd gehe zuuor hin / vnd versüne dich mit deinem Bruder / vnd als denn kom vnd opffer deine Gabe.
+5:25 Sey wilfertig deinem Widersacher bald / die weil du noch bey jm auff dem wege bist / Auff das dich der Widersacher nicht der mal eins vberantworte dem Richter / vnd der Richter vberantworte dich dem Diener / vnd werdest in den Kercker geworffen.
+NOTE: Gleich wie der schüldig ist zuuersünen / der dem andern leide gethan hat. Also ist der schüldig zuuergeben vnd gutwillig zu sein / dem leid geschehen ist / das kein zorn bleibe auff beiden seiten.
+5:26 Jch sage dir warlich / Du wirst nicht von dannen eraus komen / bis du auch den letzten heller bezallest.
+XREF: Luc. 12.
+5:27 JR habt gehört / das zu den Alten gesagt ist / Du solt nicht ehebrechen /
+5:28 Jch aber sage euch / Wer ein Weib ansihet jr zu begeren / Der hat schon mit jr die ehe gebrochen in seinem hertzen.
+XREF: Exo. 20.
+5:29 ERgert dich aber dein rechts Auge / So reis es aus / vnd wirffs von dir. Es ist dir besser / das eins deiner Gelied verderbe / vnd nicht der gantze Leib in die Helle geworffen werde.
+NOTE: Geistlich ausreissen ist hie geboten / das ist / wenn der Augen lust getödtet wird im hertzen / vnd abge than.
+5:30 Ergert dich deine rechte Hand / So haw sie abe / vnd wirff sie von dir. Es ist dir besser / das eins deiner Gelied verderbe / vnd nicht der gantze Leib in die Helle geworffen werde.
+XREF: Jnfr. 18; Mar. 9.
+5:31 ES ist auch gesagt / Wer sich von seinem Weibe scheidet / der sol jr geben einen Scheidbrieff.
+5:32 Jch aber sage euch / Wer sich von seinem Weibe scheidet / (Es sey denn vmb ehebruch) der macht / das sie die Ehe bricht / Vnd wer ein Abgescheidete freiet / der bricht die Ehe.
+XREF: Deut. 24; Matt. 19; Mar. 10; Luc. 16.
+5:33 JR habt weiter gehört / das zu den Alten gesagt ist / Du solt keinen falschen Eid thun / vnd solt Gott deinen Eid halten.
+5:34 Jch aber sage euch / Das jr aller ding nicht schweren solt / weder bey dem Himel / denn er ist Gottes stuel.
+NOTE: Alles sweren vnd eiden ist hie verboten / das der Mensch von jm selber thut. Wens aber die liebe / gebot / not / nutz des Nehesten oder Gottes ehre foddert / ist es wolgethan. Gleich wie auch der Zorn verboten ist / vnd doch löblich / wenn er aus liebe vnd zu Gottes ehre erfoddert wird.
+5:35 Noch bey der Erden / denn sie ist seiner Füsse schemel / Noch bey Jerusalem denn sie ist eines grossen Königes stad.
+5:36 Auch soltu nicht bey deinem Heubt schweren / Denn du vermagst nicht ein einigs Har weis vnd schwartz zu machen.
+5:37 Ewer rede aber sey Ja / ja / Nein / nein / Was drüber ist / das ist vom vbel.
+XREF: Leui. 19.
+5:38 JR habt gehört / das da gesagt ist / Auge vmb auge / Zan vmb zan.
+5:39 Jch aber sage euch / Das jr nicht widerstreben solt dem vbel / Sondern so dir jemand einen streich gibt auff deinen rechten Backen / dem biete den andern auch dar.
+NOTE: Das ist / Niemand sol sich selbs rechen. Aber die Oberkeit des schwerts sol solchs thun / Rom. 13
+5:40 Vnd so jemand mit dir rechten wil / vnd deinen Rock nemen / dem las auch den Mantel /
+5:41 Vnd so dich jemand nötiget eine Meile / so gehe mit jm zwo.
+5:42 Gib dem der dich bittet / vnd wende dich nicht von dem / der dir abborgen wil.
+XREF: Exo. 21; Leui. 24; Deut. 19; Luc. 6.
+5:43 JR habt gehört / das gesagt ist / Du solt deinen Nehesten lieben / Vnd deinen Feind hassen.
+5:44 Jch aber sage euch / Liebet ewre Feinde. Segenet die euch fluchen. Thut wol denen die euch hassen. Bittet fur die / so euch beleidigen vnd verfolgen.
+5:45 Auff das jr Kinder seid ewrs Vaters im Himel / Denn er lesst seine Sonne auff gehen vber die Bösen vnd vber die Guten / vnd lesst regenen vber Gerechte vnd Vngerechte.
+5:46 Denn so jr liebet / die euch lieben / Was werdet jr fur Lohn haben? Thun nicht das selb auch die Zölner?
+NOTE: Heissen latinisch Publicani / vnd sind gewesen / die der Römer rendte vnd zol bestanden hatten / vnd waren gemeiniglich gottlose Heiden / dahin von den Römern gesetzt.
+5:47 Vnd so jr euch nur zu ewern Brüdern freundlich thut / Was thut jr sonderlichs? Thun nicht die Zölner auch also?
+5:48 Darumb solt jr volkomen sein / gleich wie ewer Vater im Himel volkomen ist.
+XREF: Leui. 19; Leui. 26.

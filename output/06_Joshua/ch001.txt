@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Joshua (Josua) 1
+# German short name: Jos
+# Folder: 06_Joshua
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 After the death of Mose, the servant of the LORD, the LORD said to Josua, the son of Nun, Mose's servant:
+1:2 My servant Mose has died. So now get up and go over this Jordan, you and this whole people, into the land that I have given to them, to the children of Jsrael.
+1:3 Every place on which the soles of your feet will tread I have given you, as I have spoken to Mose.
+1:4 From the wilderness and this Libano to the great water Phrath, the whole land of the Hittites, to the great sea toward the evening, shall be your borders.
+XREF: Deut. 11.
+1:5 No one shall withstand you all your life long. As I have been with Mose, so I will also be with you. I will not forsake you nor depart from you.
+1:6 Be of good courage and undaunted; for you shall divide to this people the land that I have sworn to their fathers, that I would give it to them.
+1:7 Only be of good courage and very bold, that you keep and do all things according to the law that Mose my servant has commanded you. Do not turn aside from it, neither to the right nor to the left, so that you may act wisely in all that you shall do.
+1:8 And do not let the book of this law depart from your mouth, but meditate on it day and night, so that you keep and do all things according to what stands written in it. Then you will succeed in all that you do, and will be able to act wisely.
+NOTE: Whoever directs himself by God's word acts wisely and fortunately. Whoever goes by his own head acts unwisely and in vain.
+1:9 See, I have commanded you that you be of good courage and bold. Do not let yourself dread, and do not be appalled; for the LORD your God is with you in all that you will do.
+XREF: Ebre. 13.
+1:10 Then Josua commanded the captains of the people and said:
+1:11 Go through the camp and command the people and say: Prepare provisions for yourselves; for in three days you will go over this Jordan, that you come in and take the land that the LORD your God will give you.
+1:12 And to the Reubenites, Gadites, and the half tribe of Manasse Josua said:
+1:13 Remember the word that Mose, the servant of the LORD, told you, and said: The LORD your God has brought you to rest and given this land.
+1:14 Let your wives and children and livestock remain in the land that Mose has given you on this side of the Jordan; but you shall go armed before your brothers, whoever are men fit for battle, and help them,
+1:15 until the LORD brings your brothers also to rest, as you, that they also take the land that the LORD your God will give them. Then you shall turn back into your land, which Mose, the servant of the LORD, has given you to possess, on this side of the Jordan toward the sunrise.
+XREF: Num. 32.
+1:16 And they answered Josua and said: All that you have commanded us, that we will do; and wherever you send us, there we will go.
+1:17 As we have been obedient to Mose, so we will also be obedient to you; alone that the LORD your God be with you, as he was with Mose.
+1:18 Whoever is disobedient to your mouth, and does not obey your words in all that you command us, he shall die. Only be of good courage and undaunted.

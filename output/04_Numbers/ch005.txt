@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 5
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 And the LORD spoke with Mose and said:
+5:2 Command the children of Jsrael that they put out of the camp all lepers, and all who have flows of pus, and who have become unclean on the dead;
+5:3 both man and woman they shall put out outside the camp, so that they do not defile their camps, in which I dwell among them.
+5:4 And the children of Jsrael did so, and put them out outside the camp, as the LORD had spoken to Mose.
+XREF: Leui. 13.
+5:5 And the LORD spoke with Mose and said:
+5:6 Say to the children of Jsrael and speak to them: When a man or woman does any sin against a human, and with it sins against the LORD, then the soul has a guilt on it.
+5:7 And they shall confess their sin that they have done, and shall reconcile their guilt with the principal sum, and add the fifth part over it, and give it to him against whom they have become guilty.
+5:8 But if there is no one there to whom one should pay it, then one shall give it to the LORD before the priest, over the ram of the reconciliation with which he is reconciled.
+5:9 Likewise every heave of all that the children of Jsrael sanctify and offer to the priest shall be his.
+5:10 And whatever anyone sanctifies shall also be his; and whatever anyone gives to the priest, that shall also be his.
+XREF: Leui. 5.
+5:11 And the LORD spoke with Mose and said:
+NOTE: Jealousy offering.
+5:12 Say to the children of Jsrael and speak to them: If any man's wife went astray and sinned against him,
+5:13 and someone lay with her carnally, and yet it were hidden from the man before his eyes, and were covered up that she has become unclean, and he cannot convict her, for she is not caught in it,
+5:14 and the spirit of jealousy kindles him, so that he is jealous over his wife, whether she be unclean or not unclean,
+5:15 then he shall bring her to the priest, and bring an offering for her, the tenth of an Epha of barley meal, and shall pour no oil on it nor put frankincense on it; for it is a jealousy offering and rebuke offering, which rebukes misdeed.
+5:16 Then the priest shall lead her near and set her before the LORD,
+5:17 and take of the holy water in an earthen vessel, and put dust from the floor of the dwelling into the water.
+5:18 And he shall set the woman before the LORD, and bare her head, and lay the rebuke offering, which is a jealousy offering, on her hand. And the priest shall have in his hand bitter, cursed water,
+5:19 and shall adjure the woman and say to her: If no man has lain with you, and you have not gone astray from your husband so that you have defiled yourself, then these bitter, cursed waters shall not harm you.
+5:20 But if you have gone astray from your husband so that you are unclean, and someone has lain with you besides your husband,
+5:21 then the priest shall adjure the woman with such a curse and shall say to her: The LORD make you a curse and an oath among your people, so that the LORD let your hip waste away and your belly swell.
+5:22 So now let the cursed water go into your body, so that your belly swell and your hip waste away. And the woman shall say, Amen, Amen.
+5:23 So the priest shall write these curses on a slip and wash them off with the bitter water,
+5:24 and shall give the woman of the bitter, cursed water to drink. And when the cursed, bitter water has gone into her,
+5:25 the priest shall take the jealousy offering from her hand and wave it as a food offering before the LORD, and offer it on the altar; namely,
+5:26 he shall take a hand full of the food offering for her rebuke offering and burn it on the altar, and after that give the woman the water to drink.
+5:27 And when she has drunk the water, if she is unclean and has sinned against her husband, then the cursed water will go into her and be bitter to her, so that her belly will swell and her hip waste away, and the woman will be a curse among her people.
+5:28 But if such a woman is not defiled, but clean, then it will not harm her, so that she can become pregnant.
+5:29 This is the jealousy law, when a woman goes astray from her husband and becomes unclean,
+5:30 or when the spirit of jealousy kindles a man, so that he is jealous over his wife: that he set her before the LORD, and the priest do with her all according to this law.
+5:31 And the man shall be guiltless of the misdeed, but the woman shall carry her misdeed.

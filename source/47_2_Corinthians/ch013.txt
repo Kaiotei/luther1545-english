@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 13
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 KOme ich zum dritten mal zu euch / so sol in zweier oder dreier mund bestehen allerley sache.
+13:2 Jch habs euch zuuor gesagt / vnd sage es euch zuuor / als gegenwertig / zum andermal / vnd schreibe es nu im abwesen / denen die zuuor gesündiget haben / vnd den andern allen / wenn ich abermal kome / so wil ich nicht schonen.
+13:3 Sintemal jr suchet / das jr ein mal gewar werdet / des / der in mir redet / nemlich Christus / welcher vnter euch nicht schwach ist / sondern ist mechtig vnter euch.
+13:4 Vnd ob er wol gecreutziget ist in der schwacheit / So lebet er doch in der krafft Gottes. Vnd ob wir auch schwach sind in jm / So leben wir doch mit jm in der krafft Gottes / vnter euch.
+NOTE: Das ist / Kome ich so wil ich wol beweisen / das ich lebe in Christo / Ob ewer etliche mich gleich fur nichts halten.
+XREF: Deut. 19; Mat. 18.
+13:5 VErsuchet euch selbs / ob jr im glauben seid / Prüfet euch selbs. Oder erkennet jr euch selbs nicht / das Jhesus Christus in euch ist? Es sey denn / das jr vntüchtig seid.
+13:6 Jch hoffe aber / jr erkennet / das wir nicht vntüchtig sind.
+13:7 Jch bitte aber Gott / das jr nichts vbels thut / Nicht auff das wir tüchtig gesehen werden / Sondern auff das jr das gute thut / vnd wir wie die vntüchtigen seien.
+13:8 Denn wir können nichts wider die warheit / sondern fur die warheit.
+13:9 Wir frewen vns aber / wenn wir schwach sind / vnd jr mechtig seid / vnd das selbige wündschen wir auch / nemlich / ewer volkomenheit.
+13:10 Derhalben ich auch solchs abwesend schreibe / Auff das ich nicht / wenn ich gegenwertig bin / scherffe brauchen müsse / Nach der macht / welche mir der HErr zu bessern / vnd nicht zu verderben / gegeben hat.
+XREF: Sup. 10.
+13:11 ZV letzt / lieben Brüder / Frewet euch / Seid volkomen / Tröstet euch. Habt einerley sinn. Seid friedsam / So wird Gott der Liebe vnd des Friedes mit euch sein.
+13:12 Grüsset euch vnternander / mit dem heiligen Kus. Es grüssen euch alle Heiligen.
+13:13 Die gnade vnsers HErrn Jhesu Christi / vnd die liebe Gottes / vnd die gemeinschafft des heiligen Geistes sey mit euch allen / AMEN. - Die ander an die Corinther. Gesand von Philippen in Macedonia / Durch Titum vnd Lucam.

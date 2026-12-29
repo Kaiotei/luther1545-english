@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 14
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 In the hundred and seventy-second year king Demetrius armed himself, and went into Meden for help against Tryphon.
+14:2 But when Arsaces the king in Persians and Meden learned that Demetrius had gone into his kingdom, he sent a captain out against him, and commanded that he should catch him, and bring him alive to him.
+NOTE: From this time on the Parthen have now become mighty in the East, and the Greken have lost these lands; for Arsaces was a Parthus.
+14:3 This captain struck the people of Demetrius, and caught him, and brought him to his king Arsaci. Then Arsaces held him captive, and had him guarded.
+14:4 Then the land of Juda came to rest, and good peace remained, so long as Simon lived. And Simon ruled very well, and did the land much good, so that they gladly had him as lord all his life long.
+14:5 He also conquered with great honor the city of Joppe, and the harbor by it, from where he could sail onto the sea into the islands.
+14:6 And he won his people more land, and made the border wider, and freed many who had before been pressed down and captive.
+14:7 He had Gaza in hand, and Bethzura, and the castle at Jerusalem, and has cleansed them again, and no one dared to set himself against him.
+14:8 Everyone built his field in good peace, and the land was fruitful, and the trees bore well.
+14:9 The elders sat in the government unhindered, and kept good order, and the citizens bettered themselves greatly in their nourishment, and provided weapons and store for war.
+14:10 Simon also provided in the cities a store of grain, so that they were sufficiently provided for the need, and was famed in all the world.
+14:11 He kept peace in the land, so that there was sheer joy in Jsrael,
+14:12 and each one possessed his vineyard and his garden with peace, and dared to worry about nothing; for no one dared to overrun them.
+14:13 And the kings in Syria could no more do them harm that time.
+14:14 And he kept the right in the land, and protected the poor among his people against violence, and punished all wrong, and wiped out the godless.
+14:15 He also set the sanctuary up gloriously again, and had more holy gear made for it.
+14:16 And when one heard at Rome and at Sparta how Jonathan had perished, it grieved everyone.
+14:17 But when the Romans heard that Simon his brother was high priest, and had the land in hand, and had driven away the enemies,
+14:18 they renewed the covenant that they had before made with Juda and Jonathan his brothers, and wrote it on a brass tablet, and sent it to him.
+14:19 This writing one read at Jerusalem, before the people.
+14:20 Those of Sparta also wrote to Simon thus: The council and citizens at Sparta send their greeting to the high priest Simon, and to the elders, and to the priests, and to the Jewish people, their brothers.
+14:21 Your messengers have come to us, and have spoken to us, and recounted that you have suppressed your enemies with great honor, and now have good peace. That is a great joy to us.
+14:22 We have also had written in our public city-book what they have sued, thus: The messengers of the Jews, Numenius the son of Antiochi, and Antipater the son of Jasonis, have come to us, to renew the friendship between the Jews and us.
+14:23 And we have resolved that one should receive these messengers honorably, and have their speech written in our city-book, for an eternal memorial. This answer they wrote to the high priest Simon.
+14:24 After that Simon sent Numenius again to Rome, to bring a great golden shield there, a thousand pounds heavy, and to renew the covenant.
+NOTE: A thousand minae make ten thousand crowns.
+14:25 Now when the Romans heard the message, they said, We should rightly do an honor to Simon and his children,
+14:26 for he and his brothers have held themselves knightly, and protected Jsrael, and driven away the enemies. Therefore the Romans consented that the Jews should be free, and this they had written on a brass tablet, so that one might fasten it on the pillars on the mountain Zion.
+14:27 This following writing one has set on the eighteenth day of the month Elul, in the hundred and seventy-second year, in the third year of the high priest Simon.
+NOTE: It is the month of August.
+14:28 at Saramel, in the great assembly of the elders, of the priests, and of the people out of the whole land of Juda. Let it be known and plain to everyone, that in the great hard wars that have been in our land,
+14:29 Simon the son of Matathie, of the family of Jarib, and his brothers, have wagered their life, and done resistance to the enemies of their people, so that the sanctuary and God's Law not be wiped out, and have obtained great honor for their people.
+14:30 For Jonathan brought the people together again, and took hold of the government, and became high priest. But when he afterward died,
+14:31 the enemies came again, and would ruin the land, and lay waste the sanctuary.
+14:32 Then Simon made himself up, and carried on the war against our enemies, and provided weapons for our army, and gave them pay from his own money and goods,
+14:33 and fortified the cities in the land of Juda, and Bethzura on the border, on which the enemies had before had their weapons and war-gear, and laid Jews in it, in the garrison.
+14:34 He also fortified Joppe toward the sea, and Gaza toward Asdod; for Gaza had before been the enemies' fortress. But Simon conquered it, and set Jews in it, and made a good government there.
+14:35 Now since the people had experienced the great faithfulness of Simon, and knew the good deed that he did the people, the people chose him as their prince and high priest, for the sake of his piety, and faithfulness, which he showed the whole people, and in every way applied diligence to do his people good.
+14:36 For in his time God gave good luck through his hands, so that the heathen were driven out of our land, and from Jerusalem, and out of the castle, on which they held themselves, and fell out, and laid waste the sanctuary, and destroyed the pure service of God.
+14:37 But Simon conquered the castle, and laid Jews in it, to protect the city of Jerusalem and the land, and built the walls at Jerusalem higher.
+14:38 And king Demetrius confirmed him in the high-priest's office,
+14:39 and held him for his friend, and did him great honor.
+14:40 For he learned that the Romans had heard the message of the Jews honorably, and had made a covenant with them, and taken them into their protection.
+14:41 And that the Jewish people and their priests had consented that Simon should be their prince and high priest, on and on, so long until God raised up for them the right prophet.
+14:42 That he should also be captain, and should guard the sanctuary, and set officers in the land, and have all war-gear and fortresses in his power.
+14:43 And everyone should be obedient to him, and all commandments should go out in his name, and he should wear purple and golden pieces.
+14:44 All this shall be kept faithfully and firmly by the whole people and all the priests, and no one shall set himself against it. No one shall also have power to summon the people together in the land, or wear purple and a golden belt, except he alone.
+14:45 But whoever would act against it, or undertake to disturb this order, or put it away, he shall be in the ban.
+14:46 So the whole people vowed to be obedient to Simon.
+14:47 And Simon consented to it, and became high priest and prince of the Jews.
+14:48 And the people commanded that one should write this writing on brass tablets, and should hang those same up on the walkway at the temple, in a public place,
+14:49 and lay a copy in the treasure-chest, so that Simon and all his descendants might always know where to find them.

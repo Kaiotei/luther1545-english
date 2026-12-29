@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 7
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 When the LORD your God brings you into the land into which you will come to take it, and roots out many peoples before you, the Hittites, Girgashites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites, seven peoples that are greater and stronger than you,
+7:2 and when the LORD your God gives them before you, that you strike them, then you shall ban them, so that you make no covenant with them nor show them favor.
+7:3 And you shall not become kin with them. Your daughters you shall not give to their sons, and their daughters you shall not take for your sons.
+7:4 For they will make your sons fall away from me, so that they serve other gods; then the LORD's wrath will grow fierce over you and soon destroy you.
+XREF: Exo. 23.; Exo. 34.; Josu. 23.
+7:5 But so you shall do with them: their altars you shall tear down, their pillars break, their groves hew down, and their idols burn with fire.
+7:6 For you are a holy people to God your LORD. God your LORD has chosen you to be the people of his own possession out of all peoples that are on earth.
+7:7 Not because there were more of you than all peoples has the LORD accepted you and chosen you; for you are the least among all peoples.
+7:8 But because he has loved you, and that he might keep his oath that he has sworn to your fathers, he has led you out with a mighty hand and has redeemed you from the house of service, out of the hand of Pharao, the king in Egypten.
+XREF: Exo. 19.
+7:9 So now you shall know that the LORD your God is a God, a faithful God, who keeps the covenant and mercy to those who love him and keep his commandments, into a thousand generations,
+NOTE: The law's promises.
+7:10 and repays those who hate him to his face, that he destroy them, and does not delay to repay to his face those who hate him.
+7:11 So now keep the commandments and laws and rights that I command you today, that you do according to them.
+XREF: Exo. 20.; Exo. 34.; Deut. 13.
+7:12 And when you hear these rights and keep them and do according to them, then the LORD your God will also keep the covenant and mercy that he has sworn to your fathers,
+7:13 and will love you and bless you and multiply you. And he will bless the fruit of your body and the fruit of your land, your grain, must, and oil, the fruit of your cows and the fruit of your sheep, in the land that he has sworn to your fathers to give you.
+7:14 Blessed you will be above all peoples. No one among you will be barren, nor among your livestock.
+7:15 The LORD will put away from you all sickness, and will lay on you none of the evil plagues of the Egyptians which you have known, and will lay them on all who hate you.
+7:16 You will devour all the peoples that the LORD your God will give you. You shall not spare them, and not serve their gods; for that would be a snare to you.
+XREF: Exo. 23.; Leui. 26.; Deut. 28.
+7:17 But if you will say in your heart, This people is more than I am; how can I drive them out?
+7:18 then do not fear them. Remember what the LORD your God has done to Pharao and to all the Egyptians,
+7:19 through great temptation which you have seen with your eyes, and through signs and wonders, through a mighty hand and outstretched arm, with which the LORD your God led you out. So the LORD your God will do to all the peoples of whom you are afraid.
+7:20 In addition the LORD your God will send hornets among them, until what remains and hides itself from you is destroyed.
+7:21 Do not let yourself dread them; for the LORD your God is among you, the great and terrible God.
+7:22 He, the LORD your God, will root out these people before you, one by one after another. You cannot destroy them quickly, so that the animals in the field do not multiply against you.
+7:23 The LORD your God will give them before you, and will slay them with a great slaughter, until he destroys them.
+7:24 And he will give their kings into your hands, and you shall destroy their name under heaven. No one will withstand you until you destroy them.
+XREF: Ex. 23.; Ex. 33.; Josu. 24.; Josu. 10.; Josu. 11.; Josu. 12.
+7:25 The images of their gods you shall burn with fire, and you shall not covet the silver or gold that is on them, or take it to yourself, so that you are not caught in it. For such is an abomination to the LORD your God.
+7:26 Therefore you shall not bring the abomination into your house, so that you not be banned as that same thing is; but you shall have a loathing and abomination of it, for it is banned.
+XREF: Deut. 13.

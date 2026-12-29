@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 34
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+34:1 VNweise Leute betriegen sich selbs / mit törichten hoffnungen / Vnd Narren verlassen sich auff Trewme.
+34:2 WEr auff Trewme helt / der greifft nach dem Schatten / vnd wil den Wind hasschen.
+34:3 Trewme sind nichts anders / den Bilde on wesen.
+34:4 WAs vnrein ist / wie kan das rein sein? Vnd was falsch ist / wie kan das war sein?
+NOTE: Die Trewme sind falsch vnd vnrein / Was solten sie denn heiligen / oder gut machen.
+34:5 EJgen Weissagung vnd deutung vnd trewme sind nichts / Vnd machen doch einem schwere gedancken.
+34:6 Vnd wo es nicht kompt durch eingebung des Höhesten / so halt nichts dauon /
+34:7 Denn trewme betriegen viel Leute / vnd feilet denen / die darauff bawen.
+34:8 MAn darff keiner Lügen dazu / das man das Gebot halte / Vnd man hat gnug am wort Gottes / wenn man recht leren wil.
+NOTE: Darffest nicht die Trewme fragen / was gut sey zuthun / Du hast Gottes wort.
+34:9 EJn wolgeübter Man verstehet viel / vnd ein wol erfarner kan von Weisheit reden.
+34:10 Wer aber nicht geübt ist / Der verstehet wenig /
+34:11 Vnd die jrrigen Geister stifften viel böses.
+34:12 DA ich noch im jrthum war / kund ich auch viel lerens / Vnd war so gelert / das ichs nicht alles sagen kund /
+34:13 Vnd bin offt in fahr des Tods drüber komen / Bis ich dauon erlöset worden bin.
+34:14 Nu sehe ich / das die Gottfürchtigen den rechten Geist haben /
+34:15 Denn jr Hoffnung stehet auff dem / der jnen helffen kan.
+34:16 WEr den HERRN fürchtet / der darff fur nichts erschrecken / noch sich entsetzen / Denn er ist seine Zuuersicht.
+34:17 WOl dem / der den HERRN fürchtet /
+34:18 Worauff verlesset er sich? Wer ist sein trotz?
+34:19 Die Augen des HERRN sehen auff die / so jn liebhaben. Er ist ein gewaltiger Schutz / eine grosse Stercke / ein Schirm wider die Hitze / eine Hütte wider den heissen mittag / eine Hut wider das straucheln / eine Hülffe wider den Fall.
+34:20 Der das hertz erfrewet / vnd das angesicht frölich macht / vnd gibt gesundheit leben vnd segen.
+34:21 WEr von vnrechtem Gut opffert / des Opffer ist ein gespöt /
+34:22 Aber solch gespöt der Gottlosen / gefellet Gott nichts vberall.
+34:23 DJe gaben der Gottlosen gefallen dem Höhesten gar nichts / Vnd sünde lassen sich nicht versünen mit viel opffern.
+34:24 WEr von des Armen gut opffert / Der thut eben / als der den Son fur des Vaters augen schlachtet.
+XREF: Jesa. 66.
+34:25 DEr Arme hat nichts / denn ein wenig Brots / Wer jn darumb bringet der ist ein Mörder.
+34:26 WEr einem seine Narung nimpt / Der tödtet seinen Nehesten.
+34:27 WEr dem Erbeiter seinen Lohn nicht gibt / der ist ein Bluthund.
+34:28 WEnn einer bawet / vnd widerumb zubricht / Was hat er dauon denn erbeit?
+NOTE: Sie wöllen opffern / vnd from sein / vnd lassen doch nicht von sünden / Das heisst zu gleich bawen vnd brechen / zu gleich beten vnd fluchen.
+34:29 WEnn einer betet / vnd widerumb flucht / Wie sol den der HERR erhören?
+34:30 WEr sich wesscht / wenn er einen Todten angerüret hat / vnd rüret jn wider an / Was hilfft den sein wasschen?
+34:31 Also ist der Mensch / der fur seine Sünde fastet / vnd sündiget jmer wider / Wer sol des Gebet erhören / vnd was hilfft jn sein fasten?

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Wisdom (Weisheit) 15
+# German short name: Weish
+# Folder: 68_Wisdom
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 But you, our God, are friendly and faithful, and patient, and rule everything with mercy.
+15:2 And even if we sin, we are yet yours, and know your might. Because we then know such, we do not sin; for we are reckoned for those who are yours.
+15:3 But to know you is a perfect righteousness, and to know your might is a root of eternal life.
+15:4 For the evil inventions of humans do not so seduce us, nor the painter's useless labor, namely a covenant-image with many colors,
+15:5 whose form offends the ununderstanding, and those who gladly do evil also have their pleasure in the lifeless and dead image.
+15:6 They are also worthy of such fruit, both those who make them, desire them, and honor them.
+15:7 And a potter, who labors the soft clay with toil, makes all kinds of vessels for our use. But out of one and the same clay he makes both vessels that serve for clean works, and at the same time those that serve for unclean works. But for what each of those same shall be used, that stands with the potter.
+15:8 But that is a miserable labor, when he makes a nothing-god out of that same clay, though he himself, not long before, is made of earth, and over a little while goes away again to that from which he is taken, when the soul that he has used is taken from him.
+15:9 But his care stands on this, not that he labors, nor that he has so short a life, but that he labor in competition with the goldsmiths and silversmiths, and that he may do after the brass-casters. And he holds it for a fame that he makes false work.
+15:10 For the thoughts of his heart are like ashes, and his hope scantier than earth, and his life more contemptible than clay,
+15:11 because he does not know him who made him, and poured into him the soul that works in him, and breathed in the living breath.
+XREF: Rom. 9; Gen. 2; Gen. 3.
+15:12 They also hold human life for a jest, and human walk for a fair. They give out that one must seek gain everywhere, even through evil pieces.
+15:13 These know before all that they sin, when they make such loose things and images out of earthly clay.
+15:14 But they are more foolish and miserable than a child (namely the enemies of your people, whom they oppress),
+15:15 that they hold all kinds of idols of the heathen for gods, whose eyes do not see, nor their noses draw air, nor the ears hear, nor the fingers on their hands can feel, and their feet are quite lazy to walk.
+15:16 For a human has made them, and he who has the breath from another has formed them.
+15:17 But a human can indeed not make that which is like him, and yet be a god. For because he is mortal, he surely makes a dead thing with his godless hands. He is indeed better than that to which he does service of God; for he yet lives, but those nevermore.
+XREF: Psal. 114.
+15:18 Besides they also honor the most hostile beasts, which, if one holds them against other unreasoning beasts, are much worse.
+15:19 For they are not lovely, like other beasts that are fine to look at, and are neither praised nor blessed by God.
+NOTE: These are the snakes, which in Gen. 3 are also cursed.

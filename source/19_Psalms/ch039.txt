@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 39
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+39:1 Ein Psalm Dauids / vor zu singen / fur Jeduthun.
+39:2 JCh habe mir furgesetzt ich wil mich hüten / Das ich nicht sündige mit meiner Zungen. Jch wil meinen Mund zeumen / Weil ich mus den Gottlosen so fur mir sehen.
+NOTE: Das ich nicht murre / weil es mir so vbel / vnd den Bösen so wol gehet.
+39:3 Jch bin verstummet vnd still / vnd schweige der freuden / Vnd mus mein Leid in mich fressen.
+NOTE: Es ist mir nicht lecherlich.
+39:4 Mein hertz ist entbrant in meinem Leibe / Vnd wenn ich dran gedencke / werde ich entzündet / Jch rede mit meiner zungen.
+39:5 Aber HERR lere doch mich / das ein Ende mit mir haben mus / Vnd mein Leben ein ziel hat / vnd ich dauon mus.
+NOTE: Das ich nicht so sicher lebe / wie die Gottlosen / die kein ander Leben hoffen.
+XREF: Psal. 90.
+39:6 Sihe / meine Tage sind einer hand breit bey dir / Vnd mein Leben ist wie nichts fur dir / Wie gar nichts sind alle Menschen / die doch so sicher leben / Sela.
+39:7 Sie gehen da her wie ein Schemen / vnd machen jnen viel vergeblicher vnruge / Sie samlen / vnd wissen nicht wer es kriegen wird.
+39:8 NV HERR / wes sol ich mich trösten? Jch hoffe auff dich.
+39:9 Errette mich von aller meiner sünde / Vnd las mich nicht den Narren ein spot werden.
+39:10 Jch wil schweigen vnd meinen mund nicht auffthun / Du wirsts wol machen.
+NOTE: Jch wil sie lassen faren vnd nicht murren wider dich.
+39:11 Wende deine Plage von mir / Denn ich bin verschmacht von der straffe deiner Hand.
+39:12 Wenn du einen züchtigest vmb der sünde willen / So wird seine schöne verzeret wie von Motten / Ah wie gar nichts sind doch alle Menschen / Sela.
+XREF: Psalm. 62.
+39:13 HOre mein gebet HERR / vnd vernim mein schreien / vnd schweige nicht vber meinen threnen / Denn ich bin beide dein Pilgerim / vnd dein Bürger / wie alle meine Veter.
+XREF: Ebre. 11.
+39:14 Las ab von mir / das ich mich erquicke / Ehe denn ich hinfare / vnd nicht mehr hie sey.

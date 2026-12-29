@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Daniel (Daniel) 1
+# German short name: Dan
+# Folder: 27_Daniel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 In the third year of the reign of Joiakim the king of Juda, NebucadNezar the king of Babel came before Jerusalem, and besieged it.
+1:2 And the LORD gave Joiakim the king of Juda over to him, and some vessels from the house of God; these he had brought into the land of Sinear, into the house of his god, and put the vessels into the treasury of his god.
+NOTE: Is the land of Babel. Gen. 10
+XREF: 4. Reg. 24; 2. Par. 36.
+1:3 And the king spoke to Aspenas his chief chamberlain, that he should choose out of the children of Jsrael, of royal stock and lords' children,
+NOTE: Aspenas.
+1:4 boys who were not defective, but handsome, reasonable, wise, clever and understanding, who were fit to serve in the king's court, and to learn Chaldean writing and language.
+1:5 For such the king provided what should be given them daily from his food and from the wine that he himself drank, so that they should be brought up thus three years, and afterward serve before the king.
+1:6 Among whom were Daniel, Hanania, Misael and Asaria, of the children of Juda.
+1:7 And the chief chamberlain gave them names, and called Daniel Beltsazer, and Hanania Sadrach, and Misael Misach, and Asaria AbedNego.
+1:8 But Daniel resolved in his heart that he would not defile himself with the king's food and with the wine that he himself drank; and he asked the chief chamberlain that he need not defile himself.
+1:9 And God granted Daniel that the chief chamberlain became favourable and gracious to him.
+1:10 He said to him, I am afraid of my lord the king, who has provided your food and drink for you; if he should see that your faces were more miserable than those of the other boys of your age, you would cost me my life with the king.
+1:11 Then Daniel said to Melzar, to whom the chief chamberlain had committed Daniel, Hanania, Misael, Asaria,
+1:12 Do try it with your servants ten days, and let us be given vegetables to eat and water to drink,
+1:13 and then let our appearance and that of the boys who eat of the king's food be examined before you; and according as you see, so deal with your servants.
+1:14 And he obeyed them in this, and tried it with them ten days.
+1:15 And after the ten days they were more handsome and better in body than all the boys who ate of the king's food.
+1:16 Then Melzar took away their appointed food and drink, and gave them vegetables.
+1:17 But the God of these four gave them skill and understanding in all kinds of writing and wisdom; but to Daniel he gave understanding in all visions and dreams.
+NOTE: That is, they learned all the arts that were written among the Chaldeans.
+1:18 And when the time was over that the king had appointed that they should be brought in, the chief chamberlain brought them in before NebucadNezar.
+1:19 And the king spoke with them, and among them all no one was found who was equal to Daniel, Hanania, Misael and Asaria; and they became the king's servants.
+1:20 And the king found them in all matters about which he asked them ten times wiser and more understanding than all the star-gazers and wise men in his whole kingdom.
+1:21 And Daniel lived until the first year of King Cores.

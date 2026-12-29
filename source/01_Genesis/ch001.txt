@@ -1,0 +1,58 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 1
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 AM anfang schuff Gott Himel vnd Erden.
+1:2 Vnd die Erde war wüst vnd leer / vnd es war finster auff der Tieffe / Vnd der Geist Gottes schwebet auff dem Wasser.
+NOTE: Wind ist da zumal noch nicht gewest / darumb mus es den heiligen Geist deuten.
+XREF: Joh. 1.; Col. 1.; Ebre. 11.; Psal. 33.
+1:3 VND Gott sprach / Es werde Liecht / Vnd es ward Liecht.
+NOTE: Liecht.
+1:4 Vnd Gott sahe / das das Liecht gut war / Da scheidet Gott das Liecht vom Finsternis /
+NOTE: Das ist / nütz / fein / köstlich.
+1:5 vnd nennet das liecht / Tag / vnd die finsternis / Nacht. Da ward aus abend vnd morgen der erste Tag.
+NOTE: I.
+1:6 VND Gott sprach / Es werde eine Feste zwischen den Wassern / vnd die sey ein Vnterscheid zwischen den Wassern.
+NOTE: Feste. Himel.
+1:7 Da machet Gott die Feste / vnd scheidet das wasser vnter der Festen / von dem wasser vber der Festen / Vnd es geschach also.
+1:8 Vnd Gott nennet die Festen / Himel. Da ward aus abend vnd morgen der ander Tag.
+NOTE: II.
+1:9 VND Gott sprach / Es samle sich das Wasser vnter dem Himel / an sondere Örter / das man das Trocken sehe / Vnd es geschach also.
+NOTE: Erde. Meer.
+1:10 Vnd Gott nennet das trocken / Erde / vnd die samlung der Wasser nennet er / Meer. Vnd Gott sahe das es gut war.
+1:11 VND Gott sprach / Es lasse die Erde auffgehen Gras vnd Kraut / das sich besame / vnd fruchtbare Bewme / da ein jglicher nach seiner art Frucht trage / vnd habe seinen eigen Samen bey jm selbs / auff Erden / Vnd es geschach also.
+NOTE: Gras. Kraut. Bewme.
+1:12 Vnd die Erde lies auffgehen / Gras vnd Kraut / das sich besamet / ein jglichs nach seiner art / vnd Bewme die da Frucht trugen / vnd jren eigen Samen bey sich selbs hatten / ein jglicher nach seiner art. Vnd Gott sahe das es gut war.
+1:13 Da ward aus abend vnd morgen der dritte Tag.
+NOTE: III.
+1:14 VND Gott sprach / Es werden Liechter an der Feste des Himels / vnd scheiden tag vnd nacht / vnd geben / Zeichen / Zeiten / Tage vnd Jare /
+NOTE: Sonn. Mond. Sterne.
+NOTE: Lentz / Sommer / Herbst / Winter.
+1:15 vnd seien Liechter an der Feste des Himels / das sie scheinen auff Erden / Vnd es geschach also.
+1:16 Vnd Gott machet zwey grosse Liechter / ein gros Liecht / das den Tag regiere / vnd ein klein Liecht / das die Nacht regiere / dazu auch Sternen.
+1:17 Vnd Gott setzt sie an die Feste des Himels / das sie schienen auff die Erde
+1:18 vnd den Tag vnd die Nacht regierten / vnd scheideten Liecht vnd Finsternis. Vnd Gott sahe das es gut war.
+1:19 Da ward aus abend vnd morgen der vierde Tag.
+NOTE: IIII.
+1:20 VND Gott sprach / Es errege sich das Wasser mit webenden vnd lebendigen Thieren / vnd mit Geuogel / das auff Erden vnter der Feste des Himels fleuget.
+NOTE: Fisch. Vogel.
+1:21 Vnd Gott schuff grosse Walfische vnd allerley Thier / das da lebt vnd webt / vnd vom Wasser erreget ward / ein jglichs nach seiner art / vnd allerley gefidderts Geuogel / ein jglichs nach seiner art / Vnd Gott sahe das es gut war.
+1:22 Vnd Gott segnet sie / vnd sprach / Seid fruchtbar vnd mehret euch vnd erfüllet das Wasser im Meer / Vnd das Geuogel mehre sich auff Erden.
+1:23 Da ward aus abend vnd morgen der fünffte Tag.
+NOTE: V.
+1:24 VND Gott sprach / Die Erde bringe erfür lebendige Thier / ein jglichs nach seiner art / Vieh / Gewürm vnd Thier auff Erden / ein jglichs nach seiner art / Vnd es geschach also.
+NOTE: Vieh. Gewürm. Thier auff Erden.
+1:25 Vnd Gott machet die Thier auff Erden / ein jglichs nach seiner art / vnd das Vieh nach seiner art / vnd allerley Gewürm auff Erden / nach seiner art. Vnd Gott sah das es gut war.
+1:26 VND Gott sprach / Lasst vns Menschen machen / ein Bild / das vns gleich sey / Die da herrschen vber die Fisch im Meer / vnd vber die Vogel vnter dem Himel / vnd vber das Vieh / vnd vber die gantzen Erde / vnd vber alles Gewürm das auff Erden kreucht.
+1:27 VND Gott schuff den Menschen jm zum Bilde / zum Bilde Gottes schuff er jn / Vnd schuff sie ein Menlin vnd Frewlin.
+1:28 Vnd Gott segnet sie / vnd sprach zu jnen / Seid fruchtbar vnd mehret euch vnd füllet die Erden / vnd macht sie euch vnterthan. Vnd herrschet vber Fisch im Meer / vnd vber Vogel vnter dem Himel / vnd vber alles Thier das auff Erden kreucht.
+NOTE: Was jr bawet vnd erbeitet auff dem Lande / das sol ewr eigen sein / vnd die Erde sol euch hierin dienen / tragen vnd geben.
+XREF: Matt. 19.
+1:29 VND Gott sprach / Sehet da / Jch hab euch gegeben allerley Kraut / das sich besamet auff der gantzen Erden / vnd allerley fruchtbare Bewme / vnd Bewme die sich besamen / zu ewr Speise /
+NOTE: Speise fur den Menschen vnd Thier etc.
+1:30 vnd aller Thiere auff Erden / vnd allen Vogeln vnter dem Himel / vnd allem Gewürm das das Leben hat auff Erden / das sie allerley grün Kraut essen / Vnd es geschach also
+1:31 Vnd Gott sahe an alles was er gemacht hatte / Vnd sihe da / es war seer gut. Da ward aus abend vnd morgen der sechste Tag.

@@ -1,0 +1,81 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 9
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 MJtler zeit da Demetrius vernam / das Nicanor mit seinem Heer geschlagen vnd vmbkomen war / sendet er widerumb in Judeam diese zween / Bacchiden vnd Alcimum / vnd mit jnen sein best Kriegsuolck / das in Schlachten pflegte auff der rechten seiten zu stehen.
+9:2 Diese zogen gegen Galgala / vnd belagerten vnd eröberten Masloth in Arbela / vnd tödten da viel Leute.
+9:3 DArnach im hundert vnd zwey vnd funffzigsten jar / im ersten monden zogen sie gen Jerusalem /
+9:4 vnd von dannen gen Berea / mit zwenzig tausent Man zu fuss / vnd zwey tausent zu ross.
+9:5 Vnd Judas lagert sich bey Laisa mit drey tausent Man.
+9:6 Da aber sein Volck sahe / das die Feinde eine solche grosse Macht hatten / erschracken sie / vnd flohen dauon / Das nicht mehr bey Juda blieben / denn acht hundert Man.
+9:7 DA Judas sahe / das sein Heer nicht bey einander bleib / vnd doch die Feinde auff jn drungen / ward jm bang. Vnd da er sahe / das er nicht raum hatte sein Volck zu trösten / vnd wider zusamen zu bringen /
+9:8 sprach er in dieser angst zu den vbrigen / Auff / vnd lasst vns versuchen / ob wir die Feinde angreiffen vnd schlahen möchten.
+9:9 Aber sie wolten nicht / vnd wereten jm / vnd sprachen / Es ist nicht müglich / das wir etwas schaffen / Sondern lasst vns auff dis mal weichen / vnd wider abziehen / vnd vnser Brüder / die von vns gelauffen sind / wider zusamen bringen / Denn wollen wir widerumb an die Feinde ziehen / vnd sie angreiffen / Jtzt ist vnser viel zu wenig.
+9:10 Aber Judas sprach / Das sey ferne / das wir fliehen solten / Jst vnser zeit komen / So wollen wir ritterlich sterben / vmb vnser Brüder willen / vnd vnser ehre nicht lassen zu schanden werden.
+9:11 VND die Feinde waren auff / vnd machten jre Ordnung also / Jm vorzug waren die Schützen / vnd die besten Krieger stunden forn an der spitzen. Der reisig Zeug war geteilet in zween Hauffen / auff jede seiten einen /
+9:12 Der Heubtman Bacchides war auff der rechten seiten / Mit dieser Ordnung zogen sie daher / mit grossem geschrey vnd Drometen.
+9:13 Da lies Judas auch drometen vnd zog an sie / vnd that eine Schlacht von Morgen an bis auff den Abend / das die Erde bebet von dem grossen getümel.
+9:14 DA nu Judas sahe / das auff der rechten seiten Bacchides selbs / sampt der grossen macht / war / Da greiff er daselbs an / er vnd die andern / die jr Leben wageten / vnd erschreckten sie /
+9:15 Vnd schlugen den selbigen Hauffen auff der rechten seiten in die Flucht / vnd jageten jnen nach / bis an den Berg bey Asdod.
+9:16 Da aber die auff der lincken seiten / solchs sahen / das Judas jenen nachiaget / eileten sie dem Juda auch nach.
+9:17 Da must sich Judas gegen diese keren / vnd wehret sich lang / vnd geschach da eine harte Schlacht / das viel verwundet wurden vnd vmbkamen auff beiden seiten /
+9:18 Bis Judas auch zuletzt vmbkam / Da flohen die vbrigen.
+9:19 Vnd Jonathas vnd Simon namen den Leichnam jres bruders Jude / vnd begruben jn in seiner Veter grabe.
+9:20 Vnd alles volck Jsrael trawret vmb Juda lange zeit / vnd klaget jn seer / vnd sprachen /
+9:21 Ah das der Held vmbkomen ist / der Jsrael geschützet vnd errettet hatte.
+9:22 DJS ist die Historia von Juda / Er hat aber sonst noch viel mehr grosser Thaten gethan / welche vmb der menge willen nicht alle beschrieben sind.
+9:23 NAch dem tod Juda worden die gottlosen vnd abtrünnige Leute wider gewaltig im gantzen land Jsrael.
+9:24 Vnd zu dieser zeit war grosser Hunger im Lande / das sich alles Volck Bacchidi ergab.
+9:25 Da erwelete Bacchides gottlose Menner / die machte er zu Amptleuten /
+9:26 vnd lies allenthalben des Juda anhang vnd Freunde suchen vnd fur sich bringen / das er sich an jnen rechet / vnd seinen mutwillen an jnen vbete.
+9:27 Vnd war in Jsrael solch trübsal vnd jamer / des gleichen nicht gewesen ist / sint das man keine Propheten gehabt hat.
+9:28 DARumb kam des Juda anhang zusamen / vnd sprachen zu Jonatha /
+9:29 Nach deines bruders Jude tod / haben wir niemand mehr seines gleichen / der vns schütze wider vnser Feinde vnd Bacchiden / die vns verfolgen.
+9:30 Darumb welen wir dich an seine stat / zum Fürsten vnd Heubtman / diesen Krieg zufüren.
+9:31 Also ward Jonathas jr Fürst / vnd regiert an seins Bruders stat.
+9:32 Da solchs Bacchides innen ward / lies er jn suchen / das er jn vmbbrecht.
+9:33 Als aber Jonathas vnd Simon sein bruder solchs merckten / flohen sie vnd alle so bey jnen waren / in die wüste Thecoe / vnd schlugen ein Lager am see Aspar.
+9:34 Solchs vernam Bacchides / vnd machet sich auff vnd zog wider sie.
+9:35 NV hatte Jonathas seinen bruder Johannem einen Heubtman zu seinen Freunden den Nabatheern gesand / sie zu bitten / Das sie jre habe vnd güter in jre Stad nemen vnd bewaren wolten.
+9:36 Aber die kinder Jambri zogen aus Madaba / vnd vberfielen den Johannem vnd fiengen jn / vnd namen alles das er mit sich füret / vnd brachtens in jre Stad.
+9:37 DArnach ward Jonathe vnd Simon seinem bruder verkundschafft / Das die kinder Jambri eine grosse Hochzeit anrichten / vnd würden die Braut holen von Nadabath mit grosser Pracht / Denn sie war eines Fürsten tochter aus Canaan.
+9:38 Nu gedachten Jonathas vnd Simon / das diese jren bruder Johannem getödtet hatten / Darumb zogen sie hin auff / vnd versteckten sich neben den Berg / vnd laureten auff die kinder Jambri.
+9:39 Da nu der Breutigam daher zog mit seinen Freunden / vnd mit viel Volcks vnd Gütern / mit Bancken vnd Pfeiffen / vnd köstlichem Geschmuck /
+9:40 Da fielen Jonathas vnd Simon aus dem Gebirg eraus / vnd griffen sie an / vnd schlugen viel tod / das die vbrigen ins Gebirg entrinnen musten / vnd raubten alle jre Güter.
+9:41 Da ward aus der Hochzeit ein Hertzeleid / vnd aus dem pfeiffen ward ein heulen /
+9:42 Also recheten diese den mord an jrem Bruder begangen / vnd kereten wider vmb vnd zogen an den Jordan.
+9:43 NV kam Bacchides auch an Jordan mit einem grossen Heer am Sabbath.
+9:44 Da sprach Jonathas zu seinem volck / Auff / vnd rüstet euch zur Schlacht / denn jtzt künd jr nicht still hie ligen / wie zuuor /
+9:45 Denn die Feinde sind da / vnd wir müssen vns wehren / dieweil wir doch nicht entrinnen können / Denn wir haben Feinde vor vns vnd hinder vns / So ist der Jordan auff einer seiten / auff der andern sind Lachen vnd Gebirg /
+9:46 Darumb solt jr schreien gen Himel / das jr von den Feinden errettet werdet.
+9:47 Vnd sie grieffen an / vnd Jonathas schlug nach Bacchide / Aber Bacchides weich zurück.
+9:48 Da sprang Jonathas vnd sein Volck in Jordan / vnd kamen vber das wasser / Vnd Bacchidis Volck war nicht so küne / das sie sich ins wasser begeben hetten.
+9:49 Vnd sind auff diesen tag vmbkomen aus dem Heer Bacchidis tausent Man.
+9:50 DArumb zog Bacchides wider abe vnd kam gen Jerusalem / vnd fieng an die Stedte im Lande zu befestigen / Er lies Thor vnd hohe Mauren bawen vmb Jericho / Amao / Bethoron / Bethel / Thamnata / Phara / Topo /
+9:51 vnd leget Kriegsuolck darein / in die besetzung / die Jsrael solten plagen.
+9:52 Der gleichen lies er befestigen / Bethzura / Gaza / vnd die Burg zu Jerusalem / vnd leget auch Kriegsuolck darein / vnd versorget sie mit speis.
+9:53 Vnd nam der furnemesten Leute kinder zu Geisel / vnd behielt sie auff der Burg zu Jerusalem.
+9:54 JM hundert drey vnd funfftzigsten jar / im andern monden / gebot Alcimus auch die inwendigsten mauren des Vorhoffs / die nehesten fur dem Tempel / welche die heiligen Propheten hatten bawen lassen / einzureissen.
+9:55 Vnd da man solchs anfieng / straffet Gott den Alcimum / das das angefangen Werck wider verhindert ward / Denn der Schlag rüret jn / das er nicht mehr reden kund / oder etwas ordnen vnd schaffen von seinen Sachen /
+9:56 vnd starb also mit grossem schmertzen.
+9:57 Da aber Bacchides sahe / das Alcimus tod war / zog er wider weg zum Könige / Da ward fried vnd ruge im Lande zwey jar.
+9:58 ABer die Abtrünnigen im Lande hielten Rat / vnd sprachen / Jonathas vnd sein Anhang sitzen still / vnd haben frieden vnd sind sicher / Lasst vns Bacchidem wider foddern / der künd sie jtzt in einer nacht alle fahen.
+9:59 Also zogen sie zu Bacchide / vnd sagten jm jren Rat.
+9:60 Da machte sich Bacchides auff / mit einem grossen Heer / vnd schickte Brieue heimlich zu seinem Anhang im lande Juda / das sie Jonathan vnd alle so bey jm waren / fahen solten. Aber dieser anschlag ward Jonatha verkundschafft / Darumb schafften sie nichts /
+9:61 Sondern Jonathas fieng bey funffzig / die furnemesten des abtrünnigen vnd gottlosen Hauffens / vnd lies sie tödten.
+9:62 DARnach wichen Jonathas vnd Simon vnd jr Volck / in die Wüste in einen zerstöreten flecken Bethbesen / den bawet er widerumb / vnd machte jn fest.
+9:63 Da nu Bacchides solchs vernam / war er auff mit seinem gantzen Heer / vnd lies den Jüden auch auffgebieten /
+9:64 vnd zog fur Bethbesen / vnd belegerts lange / vnd stürmet es vnd machet Geschütz vnd Kriegsrüstung da vor.
+9:65 ABer Jonathas befalh die Stad seinem bruder Simon / vnd er zog mit einem Hauffen eraus /
+9:66 vnd schlug Odaren vnd desselbigen Bruder / vnd die kinder Phaseron in jren Hütten. Dieweil es jm aber also glückt / lieffen mehr Leute zu jm / das er stercker ward.
+9:67 Mitler zeit fiel Simon auch aus der Stad in der Feinde lager / vnd verbrennet die Kriegsrüstung /
+9:68 vnd schlug den Bacchiden in die flucht. Vnd Bacchides hermet sich seer / das sein anschlag vnd zug vergeblich war /
+9:69 Vnd ergrimmet seer vber die abtrünnigen Jüden / die jm geraten hatten / wider in das Land zu komen / vnd lies jr viel tödten / Vnd rüstet sich wider weg in sein Land zu ziehen.
+9:70 DA Jonathas solchs vernam / schickt er Boten zu jm / einen Frieden mit jm zu machen / vnd bat jn / das er den Raub vnd die Gefangen wider ledig geben wolt.
+9:71 Das williget Bacchides gern / vnd that solchs / wie Jonathas begert / vnd schwur jm einen Eid / Das er jn sein lebenlang nicht mehr beleidigen wolte.
+9:72 Vnd gab jm den Raub vnd die Gefangenen aus Juda wider ledig / vnd keret vmb vnd zog in sein Land / vnd kam nicht wider in das land Juda.
+9:73 Also ward wider frieden in Jsrael / vnd Jonathas wonet zu Machmas / vnd regiert da vber das Volck / vnd vertilget die Abtrünnigen aus Jsrael.

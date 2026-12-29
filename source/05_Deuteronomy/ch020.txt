@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 20
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 WEnn du in einen Krieg zeuchst wider deine Feinde / vnd sihest ross vnd wagen des Volcks / das grösser sey / denn du / So fürchte dich nicht fur jnen / Denn der HERR dein Gott / der dich aus Egyptenland gefüret hat / ist mit dir.
+NOTE: Weltlich Rechte.
+20:2 Wenn jr nu hin zu komet zum streit / So sol der Priester herzu tretten / vnd mit dem Volck reden /
+20:3 vnd zu jnen sprechen / Jsrael höre zu / Jr gehet heut in den streit wider ewr Feinde / Ewr hertze verzage nicht / fürchtet euch nicht / vnd erschreckt nicht / vnd last euch nicht grawen fur jnen /
+20:4 Denn der HERR ewr Gott gehet mit euch / das er fur euch streite mit ewren Feinden / euch zu helffen.
+20:5 ABer die Amptleute sollen mit dem Volck reden vnd sagen / Welcher ein new Haus gebawet hat / vnd hats noch nicht eingeweihet / Der gehe hin vnd bleib in seinem hause / Auff das er nicht sterbe im krieg / vnd ein ander weihe es ein.
+20:6 Welcher einen Weinberg gepflantzt hat / vnd hat jn noch nicht gemein gemacht / Der gehe hin vnd bleibe da heime / das er nicht im kriege sterbe / vnd ein ander mache jn gemeine.
+20:7 Welcher ein Weib jm vertrawet hat / vnd hat sie noch nicht heim geholet / Der gehe hin vnd bleibe daheime / das er nicht im kriege sterbe / vnd ein ander hole sie heim.
+20:8 VND die Amptleute sollen weiter mit dem Volck reden / vnd sprechen / Welcher sich fürchtet vnd ein verzagts hertz hat / der gehe hin vnd bleib da heime / Auff das er nicht auch seiner Brüder hertz feige mache / wie sein hertz ist.
+20:9 Vnd wenn die Amptleute ausgeredt haben mit dem Volck / So sollen sie die Heubtleute fur das Volck an die spitzen stellen.
+XREF: Jud. 7.
+20:10 WEnn du fur eine Stad zeuchst sie zu bestreiten / so soltu jr den friede anbieten.
+20:11 Antwortet sie dir friedlich vnd thut dir auff / So sol alle das Volck / das drinnen finden wird / dir zinsbar vnd vnterthan sein.
+20:12 Wil sie aber nicht friedlich mit dir handeln / vnd wil mit dir kriegen / So belegere sie.
+20:13 Vnd wenn sie der HERR dein Gott dir in die hand gibt / So soltu alles was menlich drinnen ist / mit des schwerts scherffe schlahen.
+20:14 On die Weiber / Kinder vnd Vieh / vnd alles was in der Stad ist / vnd allen Raub soltu vnter dich aus teilen / Vnd solt essen von der Ausbeut deiner Feinde / die dir der HERR dein Gott gegeben hat.
+20:15 Also soltu allen Stedten thun / die seer ferne von dir ligen / vnd nicht hie vor den Stedten sind dieser Völcker.
+XREF: Num. 21.
+20:16 ABer in den Stedten dieser Völcker / die dir der HERR dein Gott zum Erbe geben wird / soltu nichts leben lassen / was den odem hat.
+20:17 Sondern solt sie verbannen / nemlich / die Hethiter / Amoriter / Cananiter / Pheresiter / Heuiter vnd Jebusiter / wie dir der HERR dein Gott geboten hat.
+20:18 Auff das sie euch nicht leren thun alle die Grewel / die sie jren Göttern thun / vnd jr euch versündigt an dem HERRN ewrem Gott.
+20:19 WEnn du fur einer Stad lange zeit ligen must / wider die du streitest sie zu erobern / So soltu die Bewme nicht verderben / das du mit Exten dran farest / Denn du kanst dauon essen / darumb soltu sie nicht ausrotten / Jsts doch holtz auff dem felde / vnd nicht Mensch / das es fur dir ein Bolwerg sein müge.
+NOTE: Was wiltu dich wider die bewme legen vnd hawen als wer es ein Mensch oder Bolwerg fur dir / Es ist holtz auff dem felde / vnd nicht in der Stad / Es thut dir nichts / vnd ist dir nütz. Hic sensus congruit Allegoriae / Non esse pugnandum contra eos / qui non sunt contra nos / sed pro nobis.
+20:20 Welchs aber Bewme sind / die du weist das man nicht dauon isset / Die soltu verderben vnd ausrotten / vnd Bolwerg draus bawen wider die Stad / die mit dir krieget / bis das du jr mechtig werdest.

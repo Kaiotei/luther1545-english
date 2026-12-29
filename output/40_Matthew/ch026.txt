@@ -1,0 +1,104 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 26
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 And it happened, when Jhesus had finished all this speech, he said to his disciples,
+26:2 You know that after two days it will be Passover, and the son of man will be handed over, that he be crucified.
+XREF: Mar. 14; Luc. 22.
+26:3 Then the high priests and Scripture-learned, and the elders among the people, gathered in the palace of the high priest, who was called Caiphas,
+26:4 and held council, how they might seize Jhesum with cunning and kill him.
+26:5 But they said, Only not at the feast, so that there not be an uproar among the people.
+XREF: Joh. 12.
+26:6 When Jhesus was now at Bethanien, in the house of Simon the set-out one,
+26:7 a woman stepped to him who had a glass of precious water, and poured it on his head while he sat at table.
+26:8 When his disciples saw that, they became unwilling, and said, What is this waste for?
+26:9 This water might have been sold dear, and given to the poor.
+26:10 When Jhesus marked that, he said to them, Why do you trouble the woman? She has done a good work on me.
+NOTE: There one sees that faith alone makes the work good. For all reason would have condemned this work, as the apostles themselves also did. For the works are the best that one does not know how good they are.
+26:11 You have the poor with you at all times. But me you do not have at all times.
+26:12 That she has poured this water on my body, she has done because I will be buried.
+NOTE: Let it go. It is the last that she gives me, for I must indeed die.
+26:13 Truly I say to you, wherever this Gospel is preached in the whole world, there one will also say, for her remembrance, what she has done.
+26:14 Then one of the twelve went, named Judas Jscharioth, to the high priests,
+26:15 and said, What will you give me? I will betray him to you. And they offered him thirty silver-pieces.
+26:16 And from then on he sought an opportunity to betray him.
+XREF: Mar. 14; Luc. 22.
+26:17 But on the first day of the sweet-bread, the disciples stepped to Jhesu, and said to him, Where do you want us to prepare for you the Passover-lamb to eat?
+NOTE: I. The old Easter lamb.
+26:18 He said, Go into the city, to a certain one, and say to him, The master lets you be told, my time is here. I will keep the Passover with you, with my disciples.
+26:19 And the disciples did as Jhesus had commanded them, and prepared the Passover-lamb.
+26:20 And in the evening he sat at table with the twelve.
+26:21 And while they ate, he said, Truly I say to you, one among you will betray me.
+26:22 And they became very grieved, and began, each one among them, and said to him, Lord, is it I?
+26:23 He answered and said, The one who dips his hand with me in the dish, he will betray me.
+26:24 The son of man indeed goes there, as it stands written of him. Yet woe to the human through whom the son of man is betrayed. It would be better for him that that human had never been born.
+26:25 Then Judas, who betrayed him, answered and said, Is it I, Rabbi? He said to him, You say it.
+26:26 But while they ate, Jhesus took the bread, thanked, and broke it, and gave it to the disciples, and said, Take, eat. This is my body.
+NOTE: The Supper of the LORD.
+26:27 And he took the cup, and thanked, gave it to them, and said, Drink all of you from it.
+26:28 This is my blood of the new testament, which is poured out for many, for the forgiveness of sins.
+26:29 I say to you, from now on I will not drink of this growth of the vine, until the day when I drink it new with you in my Father's kingdom.
+NOTE: That is, from now on we will have no bodily way of life with one another, and this shall be the farewell.
+XREF: Mar. 14; Luc. 22; 1. Cor. 11.
+26:30 And when they had spoken the song of praise, they went out to the oil-mountain.
+NOTE: II. Mount of Olives.
+26:31 Then Jhesus said to them, In this night you will all be offended at me. For it stands written, I will strike the herdsman, and the sheep of the herd will scatter.
+26:32 But when I rise, I will go before you into Galilee.
+26:33 But Petrus answered and said to him, Even if they all are offended at you, I will never be offended.
+26:34 Jhesus said to him, Truly I say to you, in this night, before the cock crows, you will deny me three times.
+26:35 Petrus said to him, Even if I had to die with you, I will not deny you. All the disciples said the same.
+XREF: Zach. 13.
+26:36 Then Jhesus came with them to a court that was called Gethsemane, and said to his disciples, Sit here, until I go there and pray.
+26:37 And he took to himself Petrus, and the two sons of Zebedeus, and began to mourn and to be dismayed.
+NOTE: Christ's spiritual suffering in the garden.
+26:38 Then Jhesus said to them, My soul is grieved unto death. Stay here, and watch with me.
+NOTE: Christ's bodily suffering in the garden.
+26:39 And he went in a little, fell down on his face, and prayed, and said, My Father, if it is possible, let this cup go from me. Yet not as I will, but as you will.
+26:40 And he came to his disciples, and found them sleeping, and said to Petrus, Can you not watch one hour with me?
+26:41 Watch and pray, that you not fall into spiritual trial. The spirit is willing, but the flesh is weak.
+26:42 The second time he went again, prayed, and said, My Father, if it is not possible that this cup go from me unless I drink it, then let your will be done.
+26:43 And he came and found them sleeping again, and their eyes were full of sleep.
+26:44 And he left them, and went again, and prayed the third time, and spoke those same words.
+26:45 Then he came to his disciples, and said to them, Ah, will you now sleep and rest? See, the hour is here, that the son of man is handed over into the hands of sinners.
+26:46 Stand up, let us go. See, he is there who betrays me.
+26:47 And while he was still speaking, see, Judas, one of the twelve, came, and with him a great crowd, with swords and with staves, from the high priests and elders of the people.
+26:48 And the betrayer had given them a sign, and said, The one whom I kiss, that is he. Seize him.
+26:49 And at once he stepped to Jhesu, and said, Be greeted, Rabbi, and kissed him.
+NOTE: That is bad German. We greet thus in German: Good evening, good fortune, and so on.
+26:50 But Jhesus said to him, My friend, why have you come? Then they stepped up, and laid hands on Jhesum, and seized him.
+XREF: Mar. 14; Luc. 22; Joh. 18.
+26:51 And see, one of those who were with Jhesu stretched out his hand, and drew his sword, and struck the high priest's servant, and cut off his ear.
+26:52 Then Jhesus said to him, Put your sword in its place. For whoever takes the sword shall perish by the sword.
+NOTE: Taking the sword means those who use it without orderly power.
+NOTE: That is, he has fallen under the sword's judgment, even if at times those who hold the sword's power do not carry out that judgment, because of his repentance or another cause. Thus Christ confirms the sword.
+26:53 Or do you think that I could not ask my Father, that he send me more than twelve legions of angels?
+NOTE: A legion is a number of about six thousand.
+26:54 But how would the Scripture be fulfilled? It must go thus.
+26:55 At that hour Jhesus said to the crowds, You have gone out, as against a murderer, with swords and with staves, to seize me. Yet I have sat daily with you, and have taught in the temple, and you have not seized me.
+26:56 But all this has happened, that the Scriptures of the prophets might be fulfilled. Then all the disciples left him, and fled.
+26:57 But those who had seized Jhesum led him to the high priest Caiphas, where the Scripture-learned and elders had gathered.
+NOTE: III. Caiphas' house.
+26:58 But Petrus followed after him from a distance, into the palace of the high priest, and went in, and sat by the servants, so that he might see where it would end.
+26:59 But the high priests and elders, and the whole council, sought false witness against Jhesum, so that they might kill him,
+26:60 and found none. And although many false witnesses stepped up, they still found none. At last two false witnesses stepped up,
+26:61 and said, He has said, I can break down the temple of God, and build it in three days.
+26:62 And the high priest stood up, and said to him, Do you answer nothing to what these witness against you?
+26:63 But Jhesus kept silent. And the high priest answered and said to him, I adjure you by the living God, that you tell us whether you are Christus, the son of God.
+26:64 Jhesus said, You say it. Yet I say to you, from now on it will happen that you will see the son of man sitting at the right of the Power, and coming in the clouds of heaven.
+26:65 Then the high priest tore his clothes, and said, He has blasphemed God. What further witness do we need? See, now you have heard his blasphemy of God.
+26:66 What do you think? They answered and said, He is guilty of death.
+26:67 Then they spat in his face, and struck him with fists. But some struck him in the face,
+26:68 and said, Prophesy to us, Christe, who is it that struck you?
+26:69 But Petrus sat outside in the palace. And a maidservant stepped to him, and said, You also were with the Jhesu from Galilee.
+NOTE: Petrus denies Christ, etc.
+26:70 But he denied before them all, and said, I do not know what you say.
+26:71 But when he went out at the door, another saw him, and said to those who were there, This one was also with the Jhesu of Nazareth.
+26:72 And he denied again, and swore besides, I do not know the human.
+26:73 And after a little while those who stood there stepped up, and said to Petrus, Truly, you are also one of them, for your speech betrays you.
+26:74 Then he began to curse himself and to swear, I do not know the human. And at once the cock crowed.
+26:75 Then Petrus remembered the words of Jhesu, when he said to him, Before the cock crows, you will deny me three times. And he went out, and wept bitterly.
+XREF: Mar. 14; Luc. 22; Joh. 18.

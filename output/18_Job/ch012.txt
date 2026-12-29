@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 12
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 Then Hiob answered and said:
+NOTE: Hiob.
+12:2 Yes, you are the people; with you wisdom will die.
+12:3 I have a heart as well as you, and am not less than you; and who is there who does not know such things?
+12:4 Whoever is laughed at by his neighbor will call on God, and he will hear him; the righteous and pious must be laughed at.
+12:5 And he is a despised little light before the thoughts of the proud, but it stands so that they take offense at it.
+NOTE: That is, a glimmering wick.
+12:6 The huts of the destroyers have the fullness, and they rage against God daringly, although God has given it into their hands.
+12:7 Ask the beasts, they will teach it to you; and the birds under heaven, they will tell it to you.
+12:8 Or speak with the earth, it will teach it to you; and the fish in the sea will recount it to you.
+12:9 Who does not know all this, that the hand of the LORD has made it,
+12:10 that in his hand is the soul of all that lives, and the spirit of all flesh, of each one?
+12:11 Does not the ear test speech, and the mouth taste food?
+12:12 Yes, with the grandfathers is wisdom, and understanding with the old.
+NOTE: That is, you say wisdom is with the grandfathers. But I say it is with God, who alone brings to nothing the power, skill, and holiness of all kings, priests, and judges.
+12:13 With him is wisdom and power, counsel and understanding.
+12:14 See, when he breaks down, no building helps. When he shuts someone in, no one can open.
+12:15 See, when he shuts up the water, everything becomes dry; and when he lets it out, it overturns the land.
+12:16 He is strong and carries it out; his is the one who errs and the one who leads astray.
+12:17 He leads the clever away like plunder, and makes the judges mad.
+12:18 He loosens the bond of the kings, and girds their loins with a girdle.
+12:19 He leads the priests away like plunder, and lets the steadfast fail.
+12:20 He turns away the lips of the truthful, and takes away the manners of the old.
+12:21 He pours contempt on the princes, and loosens the bond of the mighty.
+12:22 He opens the dark depths, and brings the gloom out into the light.
+12:23 He makes some into a great people, and brings them to ruin again. He spreads out a people, and drives it away again.
+12:24 He takes away the courage of the chiefs of the people in the land, and makes them go astray on a pathless way where there is no way,
+12:25 so that they grope in the darkness without light; and he makes them stagger like the drunken.

@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 99
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+99:1 DER HERR ist König / Darumb toben die Völcker / Er sitzet auff Cherubim / Darumb reget sich die Welt.
+99:2 Der HERR ist gros zu Zion / Vnd hoch vber alle Völcker.
+99:3 MAn dancke deinem grossen vnd wunderbarlichem Namen / Der da heilig ist.
+99:4 Jm Reich dieses Königs hat man das Recht lieb / Du gibst frömkeit / Du schaffest Gericht vnd Gerechtigkeit in Jacob.
+99:5 ERhebet den HERRN vnsern Gott / Betet an zu seinem fusschemel / Denn er ist heilig.
+99:6 MOse vnd Aaron vnter seinen Priestern / Vnd Samuel vnter denen die seinen Namen anruffen / Sie rieffen an den HERRN / Vnd er erhöret sie.
+99:7 Er redet mit jnen durch eine Wolckenseulen / Sie hielten seine Zeugnis vnd Gebot / die er jnen gab.
+99:8 HERR du bist vnser Gott / du erhöretest sie / Du Gott vergabest jnen / vnd straffetest jr thun.
+99:9 ERhöhet den HERRN vnsern Gott / vnd betet an zu seinem heiligen Berge / Denn der HERR vnser Gott ist heilig.

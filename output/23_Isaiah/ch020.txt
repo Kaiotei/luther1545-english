@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 20
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 In the year that Tharthan came to Asdod, when Sargon the king of Assyria had sent him, and fought against Asdod and won it,
+NOTE: Sargon. Tharthan.
+20:2 at that same time the LORD spoke through Jesaia the son of Amoz and said: Go and take off the sack from your loins, and take your shoes off your feet. And he did so, went naked and barefoot.
+NOTE: Coarse coat, workday garment.
+20:3 Then the LORD said: Just as my servant Jesaia goes naked and barefoot, for a sign and wonder of three years over Egypt and Moor-land,
+NOTE: Egypt. Moor-land.
+20:4 so will the king of Assyria drive off captive Egypt and expelled Moor-land, both young and old, naked and barefoot with bare shame, to the shame of Egypt.
+20:5 And they will be terrified and stand in shame over Moor-land, on which they relied, and again over the Egyptians, of whom they boasted.
+20:6 And the inhabitants of these islands will say at that same time: Is this our confidence, to which we fled for help, that we might be rescued from the king of Assyria? How finely have we escaped?

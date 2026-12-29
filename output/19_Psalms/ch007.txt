@@ -1,0 +1,28 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 7
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+7:1 The innocence of Dauid, of which he sang to the LORD, because of the words of the Moor, the Jeminiter.
+7:2 In you, LORD, I trust, my God; help me from all my persecutors and rescue me,
+7:3 that they not seize my soul like lions and tear it apart, since there is no rescuer.
+7:4 LORD my God, if I have done such a thing, and there is wrong in my hands;
+7:5 if I have repaid evil to those who lived peaceably with me, or harmed those who were hostile to me without cause;
+7:6 then let my enemy pursue my soul and seize it, and trample my life to the ground, and lay my honor in the dust. Sela.
+7:7 Arise, LORD, in your wrath; lift yourself up over the fury of my enemies, and help me back into the office that you have commanded me,
+7:8 that the people may gather to you again; and for their sake come back up on high.
+7:9 The LORD is judge over the people; judge me, LORD, according to my righteousness and piety.
+NOTE: That is, not I nor anyone, but God himself alone rules over us.
+7:10 Let the wickedness of the godless come to an end, and further the righteous; for you, righteous God, test hearts and kidneys.
+7:11 My shield is with God, who helps the pious hearts.
+7:12 God is a right judge, and a God who threatens daily.
+7:13 If one will not turn, he has whetted his sword and bent his bow and aims,
+7:14 and has laid deadly missiles on it; his arrows he has prepared to ruin.
+7:15 See, that one has evil in mind; with misfortune he is pregnant; but he will give birth to a failure.
+XREF: Jesa. 59.; Hiob. 15.
+7:16 He has dug a pit and carried it out, and has fallen into the pit that he made.
+7:17 His misfortune will come on his own head, and his outrage fall on his own crown.
+7:18 I thank the LORD for the sake of his righteousness, and will praise the name of the LORD, the Most High.

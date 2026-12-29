@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 20
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 JM jar / da Tharthan gen Asdod kam / als jn gesand hatte Sargon / der könig zu Assyrien / vnd streit / wider Asdod vnd gewan sie /
+NOTE: Sargon. Tharthan.
+20:2 Zur selbigen zeit redet der HERR durch Jesaia den son Amoz / vnd sprach. Gehe hin vnd zeuch ab den Sack von deinen Lenden / vnd zeuch deine Schuch aus von deinen Füssen. Vnd er thet also / gieng nacket vnd barfus.
+NOTE: Groben rock / werckeltagskleid.
+20:3 DA sprach der HERR / Gleich wie mein knecht Jesaia nacket vnd barfus gehet / zum Zeichen vnd Wunder dreier jar / vber Egypten vnd Morenland.
+NOTE: Egypten. Morenland.
+20:4 Also wird der König zu Assyrien hin treiben das gefangen Egypten vnd vertrieben Morenland / beide jung vnd alt / nacket vnd barfus mit blosser scham / zu schanden Egypten.
+20:5 Vnd sie werden erschrecken / vnd mit schanden bestehen vber dem Morenland / dar auff sie sich verliessen / vnd widerumb das Morenland vber den Egyptern / welcher sie sich rhümeten.
+20:6 Vnd die Einwoner dieser Jnsulen werden sagen zur selbigen zeit / Jst das vnser zuuersicht / da wir hin flohen vmb hülffe / das wir errettet würden von dem könig zu Assyrien? Wie fein sind wir entrunnen?

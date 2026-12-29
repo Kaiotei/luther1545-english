@@ -1,0 +1,83 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 28
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+28:1 And if you will obey the voice of the LORD your God, that you keep and do all his commandments that I command you today, then the LORD your God will make you the highest above all peoples on earth.
+28:2 And all these blessings will come over you and will meet you, because you have been obedient to the voice of the LORD your God.
+28:3 Blessed you will be in the city, blessed in the field.
+28:4 Blessed will be the fruit of your body, the fruit of your land, and the fruit of your livestock, and the fruits of your oxen, and the fruits of your sheep.
+28:5 Blessed will be your basket and your remainder.
+NOTE: That is, all that you use at present, and what you lay aside to keep.
+28:6 Blessed you will be when you go in, blessed when you go out.
+28:7 And the LORD will strike your enemies who rise up against you before you. By one way they shall go out against you, and by seven ways flee before you.
+28:8 The LORD will command the blessing that it be with you in your cellar and in all that you undertake, and he will bless you in the land that the LORD your God has given you.
+28:9 The LORD will set you up for himself as a holy people, as he has sworn to you, because you keep the commandments of the LORD your God and walk in his ways,
+28:10 so that all peoples on earth will see that you are called after the name of the LORD, and will be afraid of you.
+28:11 And the LORD will make you have abundance of goods, of the fruit of your body, of the fruit of your livestock, and of the fruit of your field, in the land that the LORD has sworn to your fathers to give you.
+28:12 And the LORD will open to you his good treasure, the heaven, that he give your land rain at its time, and that he bless all the works of your hands. And you will lend to many peoples, but you will borrow from no one.
+28:13 And the LORD will make you the head and not the tail, and you will hover above and not lie below, because you are obedient to the commandments of the LORD your God, which I command you today to keep and to do,
+28:14 and that you do not turn aside from any word that I command you today, neither to the right nor to the left, so as to walk after other gods to serve them.
+28:15 But if you will not obey the voice of the LORD your God, that you keep and do all his commandments and rights that I command you today, then all these curses will come over you and meet you.
+28:16 Cursed you will be in the city, cursed in the field.
+28:17 Cursed will be your basket and your remainder.
+28:18 Cursed will be the fruit of your body, the fruit of your land, the fruit of your oxen, and the fruit of your sheep.
+28:19 Cursed you will be when you go in, cursed when you go out.
+XREF: Leui. 26.
+28:20 The LORD will send among you mishap, trouble, and misfortune in all that you take in hand to do, until you are destroyed and soon go under, because of your evil being, that you have forsaken me.
+28:21 The LORD will hang the death-boil on you, until he destroys you in the land into which you come to take it.
+28:22 The LORD will strike you with swelling, fever, heat, burning, drought, poisonous air, and jaundice, and will pursue you until he destroys you.
+28:23 Your heaven that is over your head will be brass, and the earth under you iron.
+28:24 The LORD will give your land dust and ashes instead of rain from heaven upon you, until you are destroyed.
+28:25 The LORD will strike you before your enemies. By one way you will go out to them, and by seven ways you will flee before them, and you will be scattered among all kingdoms on earth.
+28:26 Your corpse will be food for all the birds of heaven and all the animals on earth, and there will be no one who frightens them away.
+28:27 The LORD will strike you with the boils of Egypti, with fig-warts, with scurf and scabies, so that you cannot become whole.
+28:28 The LORD will strike you with madness, blindness, and raging of the heart,
+28:29 and you will grope at midday as a blind man gropes in the dark, and you will have no fortune on your way. And you will have to suffer force and wrong your life long, and no one will help you.
+XREF: Exod. 9.; Rom. 1.
+28:30 A wife you will have betrothed to you, but another will sleep with her. A house you will build, but you will not dwell in it. A vineyard you will plant, but you will not make it common.
+28:31 Your ox will be slaughtered before your eyes, but you will not eat of it. Your donkey will be taken by force before your face and not given back to you. Your sheep will be given to your enemies, and no one will help you.
+28:32 Your sons and your daughters will be given to another people, so that your eyes look on and waste away over them daily, and there will be no strength in your hands.
+28:33 The fruits of your land and all your labor a people will consume that you do not know, and you will suffer wrong and be crushed your life long,
+28:34 and you will become mad because of what your eyes must see.
+28:35 The LORD will strike you with an evil boil on the knees and calves, so that you cannot be healed, from the soles of the feet up to the crown.
+28:36 The LORD will drive you and your king whom you have set over you among a people that you do not know, nor your fathers; and there you will serve other gods, wood and stones.
+28:37 And you will be a horror and a proverb and a mockery among all peoples to which the LORD has driven you.
+28:38 You will carry out much seed to the field and gather in little, for the locusts will eat it off.
+28:39 Vineyards you will plant and tend, but drink no wine nor gather it, for the worms will consume it.
+28:40 Olive trees you will have in all your borders, but you will not anoint yourself with oil, for your olive tree will be torn out.
+28:41 Sons and daughters you will beget, and yet not have them, for they will be led away captive.
+28:42 All your trees and the fruits of your land the pests will devour.
+XREF: Mich. 6.; Hag. 2.
+28:43 The stranger who is with you will climb over you and always hover above; but you will climb down and always lie under.
+28:44 He will lend to you, but you will not lend to him. He will be the head, and you will be the tail.
+28:45 And all these curses will come over you and pursue you and meet you, until you are destroyed, because you have not obeyed the voice of the LORD your God, that you kept his commandments and rights that he has commanded you.
+28:46 Therefore signs and wonders will be on you and on your seed forever,
+28:47 because you have not served the LORD your God with joy and delight of your heart when you had enough of everything.
+28:48 And you will serve your enemy, whom the LORD will send to you, in hunger and thirst, in nakedness and every kind of lack; and he will lay an iron yoke on your neck until he destroys you.
+28:49 The LORD will send a people over you from afar, from the end of the world, as an eagle flies, whose language you do not understand,
+28:50 a bold people that does not regard the person of the old, nor spares the young men.
+28:51 And it will consume the fruit of your livestock and the fruit of your land until you are destroyed, and will leave you nothing of grain, must, oil, of the fruits of the oxen and sheep, until it destroys you.
+28:52 And it will besiege you in all your gates, until it throws down your high and fortified walls on which you rely, in all your land; and you will be besieged in all your gates, in your whole land that the LORD your God has given you.
+28:53 You will devour the fruit of your body, the flesh of your sons and of your daughters whom the LORD your God has given you, in the anguish and distress with which your enemy will press you,
+28:54 so that a man who before has lived very tenderly and in pleasures among you will begrudge his brother, and the wife in his arms, and the son who still remains of his sons,
+28:55 to give anyone among them of the flesh of his sons that he devours, since nothing remains to him of all goods, in the anguish and distress with which your enemy will press you in all your gates.
+XREF: 4. Reg. 6.; 1. Thre. 4.
+28:56 A woman among you who before has lived tenderly and in pleasures, so that she has not tried to set the soles of her feet on the earth for tenderness and luxury, she will begrudge the husband in her arms, and her son and her daughter,
+28:57 the afterbirth that has gone out from between her own legs, and besides her sons whom she has borne; for they will eat them secretly for every kind of lack, in the anguish and distress with which your enemy will press you in your gates.
+NOTE: Others: infants, newly born.
+28:58 If you will not keep it, that you do all the words of this law that are written in this book, that you fear this glorious and terrible name, the LORD your God,
+28:59 then the LORD will deal wondrously with you, with plagues on you and your seed, with great and long-lasting plagues, with evil and long-lasting sicknesses.
+28:60 And he will turn on you all the plagues of Egypti, of which you are afraid, and they will cling to you.
+28:61 In addition every sickness and every plague that is not written in the book of this law the LORD will let come over you, until you are destroyed.
+28:62 And a little rabble of you will remain, who before were like the stars in heaven in number, because you did not obey the voice of the LORD your God.
+28:63 And as the LORD rejoiced over you before, that he did you good and multiplied you, so he will rejoice over you, that he destroy you and wipe you out; and you will be torn away from the land into which you are now moving to take it.
+28:64 For the LORD will scatter you among all peoples, from one end of the world to the other; and there you will serve other gods that you do not know, nor your fathers, wood and stones.
+28:65 In addition, among these same peoples you will have no abiding being, and the soles of your feet will have no rest. For there the LORD will give you a trembling heart, and wasting eyes, and a withered soul,
+28:66 so that your life will hang before you. Night and day you will be afraid and not be sure of your life.
+28:67 In the morning you will say, Ah, that I might live to see the evening! In the evening you will say, Ah, that I might live to see the morning! for fear of your heart that will terrify you, and for what you will see with your eyes.
+28:68 And the LORD will lead you back into Egypten with ships full, by the way of which I have said, You shall see it no more. And there you will be sold to your enemies as servants and maids, and there will be no buyer.
+28:69 These are the words of the covenant that the LORD commanded Mose to make with the children of Jsrael in the land of the Moabites, the second time, after he had made the same with them at Horeb.

@@ -1,0 +1,48 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 3
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 Dear children, obey me, your father,
+3:2 and live so, that it go well with you.
+NOTE: Exposition of the fourth commandment.
+3:3 For the LORD will have the father honored by the children, and what a mother tells the children, he will have it kept.
+XREF: Exo. 20; Matt. 15; Ephe. 6; Jnfr. 7.
+3:4 Whoever honors his father, God will not punish his sin,
+3:5 and whoever honors his mother gathers a good treasure.
+3:6 Whoever honors his father will also have joy in his children, and when he prays he will be heard.
+3:7 Whoever honors his father will live the longer, and whoever is obedient for the LORD's sake, in him the mother has a comfort.
+3:8 Whoever fears the LORD also honors the father, and serves his parents, and holds them for his lords.
+3:9 Honor father and mother, with deed, with words, and patience,
+3:10 so that their blessing come over you.
+3:11 For the father's blessing builds the children houses, but the mother's curse tears them down.
+3:12 Do not mock your father's failings; for it is no honor to you.
+3:13 For to honor the father is your own honor, and to despise your mother is your own shame.
+3:14 Dear child, care for your father in age, and do not trouble him indeed, so long as he lives,
+3:15 and hold it to his good, if he becomes childish, and do not despise him indeed, because you are more skilled.
+3:16 For the good deed shown to the father will nevermore be forgotten. And good will happen to you, even if you are indeed a sinner.
+3:17 And you will be remembered in the need, and your sins will pass away, like the ice from the sun.
+3:18 Whoever forsakes his father will be shamed, and whoever troubles his mother is cursed by the LORD.
+3:19 Dear child, remain gladly in a low estate. That is better than everything that the world strives after.
+3:20 The higher you are, the more humble yourself. So the LORD will be kind to you.
+NOTE: Flee, where you can, becoming high, as the world does.
+3:21 For the LORD is the All-highest, and yet does great things through the humble.
+3:22 Do not strive after a higher estate, and do not think beyond your ability,
+3:23 but what God has commanded you, of that take hold always. For it profits you nothing that you gape after what is not commanded you.
+3:24 And what is not of your office, there leave your meddlesomeness.
+3:25 For more is commanded you beforehand than you can carry out.
+3:26 Such conceit has deceived many more, and their presumption has hurled them down.
+3:27 For whoever gladly gives himself into danger perishes in it,
+3:28 and it goes ill at last with a presumptuous human.
+NOTE: Those who press in where they are unfit or uncalled, there at last nothing good can come of it.
+3:29 A presumptuous human makes himself much misfortune, and sets up one woe after another.
+3:30 For haughtiness never does good, and nothing but evil can grow out of it.
+XREF: Jnfr. 7.
+3:31 An understanding human gladly learns God's word,
+3:32 And whoever has wisdom dear, he gladly listens to it.
+3:33 As water quenches a burning fire, so alms blot out sin,
+3:34 and the highest Repayer will remember it afterward, and will uphold him in the mishap.
+XREF: Deut. 4.

@@ -1,0 +1,47 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 11
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 DJe Weisheit des geringen bringet jn zu ehren / Vnd setzet jn bey die Fürsten.
+XREF: Psal. 113.
+11:2 DV solt niemand rhümen vmb seines grossen Ansehens willen / Noch jemand verachten / vmb seines geringen Ansehens willen.
+11:3 Denn die Biene ist ein kleins Vögelin / vnd gibt doch die allersüsseste Frucht.
+11:4 ERheb dich nicht deiner Kleider / vnd sey nicht stoltz in deinen ehren / Denn der HERR ist wünderbarlich in seinen wercken / vnd niemand weis / was er thun wil.
+NOTE: Wenn du in deiner Maiestet vnd Gewalt prangen must.
+11:5 Viel Tyrannen haben müssen herunter auff die Erden sitzen / Vnd ist dem die Kron auffgesetzt / auff den man nicht gedacht hette.
+11:6 Viel grosser Herrn sind zu boden gangen / vnd gewaltige Könige sind andern in die hende komen.
+11:7 VErdamne niemand / ehe du die Sache zuuor erkennest / Erkenne es zuuor / vnd straffe es denn.
+11:8 DV solt nicht vrteilen / ehe du die Sache hörest / Vnd las die Leute zuuor ausreden.
+11:9 MEnge dich nicht in frembde Sache / Vnd sitze nicht bey vnrechtem vrteil.
+11:10 MEin Kind / Stecke dich nicht in mancherley Hendel / Denn wo du dir mancherley fürnimpst / wirstu nicht viel dran gewinnen. Wenn du gleich fast darnach ringest / So erlangestu es doch nicht / Vnd wenn du gleich hie vnd da flickest / So kompstu doch nicht eraus.
+11:11 MAncher lessts jm sawr werden / vnd eilet zum Reichthum / Vnd hindert sich nur selber damit.
+11:12 DAgegen thut mancher gemach / der wol Hülffe bedürffte / ist dazu schwach vnd arm /
+11:13 Den sihet Gott an mit gnaden / vnd hilfft jm aus dem Elend / vnd bringt jn zu Ehren / das sich sein viel verwundern.
+11:14 ES kompt alles von Gott / Glück vnd Vnglück / Leben vnd Tod / Armut vnd Reichthum.
+11:15 DEn fromen gibt Gott güter die da bleiben /
+11:16 Vnd was er bescheret / das gedeiet jmerdar.
+11:17 MAncher karget vnd sparet / vnd wird da durch Reich /
+11:18 vnd dencket / Er habe etwas fur sich bracht.
+11:19 Vnd spricht / Nu wil ich gut Leben haben / essen vnd trincken von meinen Gütern / Vnd er weis nicht / das sein Stündlin so nahe ist / vnd mus alles andern lassen vnd sterben.
+XREF: Luc. 12.
+11:20 BLeibe in Gottes wort / vnd vbe dich drinnen / vnd beharre in deinem Beruff / Vnd las dich nicht jrren / wie die Gottlosen nach Gut trachten.
+11:21 Vertrawe du Gott / vnd bleibe in deinem beruff /
+11:22 Denn es ist dem HERRN gar leicht / einen Armen Reich zu machen.
+11:23 GOtt segnet den Fromen jre güter / vnd wenn die zeit kompt / gedeien sie balde.
+11:24 Sprich nicht / Was hilfft michs / vnd was hab ich die weil?
+NOTE: Ein Armer sol nicht verzagen. Ein Reicher / sol sich nicht vermessen.
+11:25 Sprich nicht / Jch habe gnug / wie kan mirs feilen?
+11:26 WEnn dirs wolgehet / so gedencke / Das dirs wider vbel gehen kan / Vnd wenn dirs vbel gehet / so gedencke / Das dirs wider wol gehen kan /
+11:27 Denn der HERR kan einem jglichen leichtlich vergelten im Tod / wie ers verdienet hat.
+11:28 Ein böse stunde machet / das man aller Freude vergisset / Vnd wenn der Mensch stirbet / so wird er innen / wie er gelebt hat.
+11:29 Darumb soltu niemand rhümen fur seinem ende / Denn was einer fur ein Man gewest sey / das findet sich an seinen Nachkomen.
+11:30 HErberge nicht einen iglichen in deinem Hause / Denn die Welt ist vol vntrew vnd list.
+11:31 Ein falsch Hertz ist / wie ein Lockvogel auff dem Kloben / vnd lauret / wie er dich fahen müge.
+11:32 Denn was er guts sihet / deutet er auffs ergest / vnd das allerbeste schendet er auffs höhest.
+11:33 Aus einem funcken / wird ein gros Fewr / vnd der Gottlose höret nicht auff / bis er Blut vergiesse.
+11:34 Hüt dich fur solchen Buben / sie haben nichts guts im sinn / das sie dir nicht ein ewige schande anhengen.
+11:35 Nimpstu einen Frembden zu dir ein / so wird er dir vnruge machen / vnd dich aus deinem Eigenthum treiben.

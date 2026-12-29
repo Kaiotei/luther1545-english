@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — 1 Peter (1 Petrus) 4
+# German short name: 1Petr
+# Folder: 60_1_Peter
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 WEil nu Christus im Fleisch fur vns gelidden hat / So wapent euch auch mit demselbigen sinn / Denn wer am Fleisch leidet / der höret auff von sunden /
+4:2 das er hinfurt / was noch hinderstelliger zeit im fleisch ist / nicht der Menschen lüsten / sondern dem willen Gottes lebe.
+4:3 Denn es ist gnug / das wir die vergangen zeit des Lebens zubracht haben nach Heidnischem willen / da wir wandelten in vnzucht / lüsten / trunckenheit / fresserey / seufferey / vnd grewlichen Abgöttereien.
+4:4 DAs befrembdet sie / das jr nicht mit jnen lauffet / in dasselbige wüste vnordig wesen / vnd lestern /
+4:5 Welche werden rechenschafft geben dem / der bereit ist zu richten die Lebendigen vnd die Todten.
+4:6 Denn dazu ist auch den Todten das Euangelium verkündiget / auff das sie gerichtet werden nach dem Menschen am fleisch / aber im geist Gottes leben.
+4:7 Es ist aber nahe komen das ende aller dinge.
+XREF: Act. 10.
+4:8 SO seid nu messig vnd nüchtern zum Gebet. Fur allen dingen aber habt vnternander eine brünstige Liebe / Denn die Liebe deckt auch der sunden menge.
+NOTE: Wer seinen Nehesten liebet / der lesset sich nicht erzürnen / sondern vertreget alles / wie viel an jm gesundiget wird. Das heisst hie der sunde menge decken / j. Corin. 13 Die liebe vertreget alles.
+4:9 Seid gastfrey vnternander on murmeln.
+4:10 Vnd dienet einander / ein jglicher mit der gabe / die er empfangen hat / als die guten Haushalter der mancherley gnaden Gottes.
+4:11 So jemand redet / das ers rede als Gottes wort. So jemand ein Ampt hat / das ers thu als aus dem vermügen / das Gott darreichet / Auff das in allen dingen Gott gepreiset werde / durch Jhesum Christ / Welchem sey ehre vnd gewalt von ewigkeit zu ewigkeit / Amen.
+XREF: Pro. 10.
+4:12 JR lieben / Lasset euch die hitze so euch begegnet nicht befrembden (die euch widerferet / das jr versucht werdet) als widerfüre euch etwas seltzams /
+NOTE: Das ist verfolgung / die vns bewerd / wie fewer das Gold.
+4:13 sondern frewet euch / das jr mit Christo leidet / Auff das jr auch zur zeit der offenbarung seiner Herrligkeit freude vnd wonne haben möget.
+4:14 Selig seid jr / wenn jr geschmecht werdet vber dem namen Christi / Denn der Geist / der ein geist der herrligkeit vnd Gottes ist / ruget auff euch. Bey jnen ist er verlestert / Aber bey euch ist er gepreiset.
+4:15 NJemand aber vnter euch leide als ein Mörder oder Dieb / oder Vbeltheter / oder der in ein frembd Ampt greiffet.
+NOTE: Das laster treibet der Teufel allermeist in den falschen Christen / die wollen jmer viel zuschaffen haben vnd regieren / da jnen nichts befolhen ist. Wie die Bisschoue vnd Geistlichen thun / regieren die welt. Jtem die Auffrhürischen vnd furwitzigen Prediger schedliche vnd ferliche Leute.
+4:16 Leidet er aber als ein Christen / so scheme er sich nicht / er ehre aber Gott in solchem fall.
+4:17 Denn es ist zeit / das an fahe das Gerichte an dem hause Gottes. So aber zu erst an vns / Was wils fur ein ende werden mit denen / die dem Euangelio Gottes nicht gleuben?
+4:18 Vnd so der Gerechte kaum erhalten wird / Wo wil der Gottlose vnd Sünder erscheinen.
+4:19 Darumb / welche da leiden nach Gottes willen / die sollen jm jre Seelen befelhen / als dem trewen Schepffer in guten wercken.

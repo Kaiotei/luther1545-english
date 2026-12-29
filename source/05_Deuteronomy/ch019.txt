@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5 Mose) 19
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 WEnn der HERR dein Gott die Völcker ausgerottet hat / welcher Land dir der HERR dein Gott geben wird / das du sie einnemest / vnd in jren Stedten vnd Heusern wonest /
+NOTE: Freystedte.
+19:2 Soltu dir drey Stedte aussondern im Lande / das dir der HERR dein Gott geben wird einzunemen.
+19:3 Vnd solt gelegene Ort welen / vnd die grentze deins Lands / das dir der HERR dein Gott austeilen wird / in drey Kreis scheiden / Das da hin fliehe / wer einen Todschlag gethan hat.
+19:4 Vnd das sol die sache sein / das da hin fliehe der einen Todschlag gethan hat / das er lebendig bleibe. WEnn jemand seinen Nehesten schlegt / nicht fürsetzlich / vnd hat vor hin keinen hass auff jn gehabt /
+NOTE: Todschleger.
+XREF: Deut. 4.; Josu. 20.; Num. 35.
+19:5 Sondern / als wenn jemand mit seinem Nehesten in den wald gienge / holtz zu hawen / vnd holet mit der hand die Axt aus / das holtz abzuhawen / vnd das Eisen füre vom stiel / vnd treffe seinen Nehesten / vnd er stürbe. Der sol in dieser Stedte eine fliehen / das er lebendig bleibe /
+19:6 Auff das nicht der Blutrecher dem Todschleger nachiage / weil sein hertz erhitzt ist / vnd ergreiffe jn / weil der weg so ferne ist / vnd schlage jm seine Seele / So doch kein vrteil des tods an jm ist / weil er keinen hass vor hin zu jm getragen hat.
+19:7 Darumb gebiete ich dir / das du drey Stedte aussonderst.
+19:8 VND so der HERR dein Gott deine Grentze weitern wird / wie er deinen Vetern geschworen hat / vnd gibt dir alles Land / das er geredt hat deinen Vetern zu geben
+19:9 (So du anders alle diese Gebot halten wirst / das du darnach thust / die ich dir heute gebiete / das du den HERRN deinen Gott liebest / vnd in seinen wegen wandelst / dein leben lang) So soltu noch drey Stedte thun zu diesen dreien /
+19:10 Auff das nicht vnschüldig blut in deinem Lande vergossen werde / das dir der HERR dein Gott gibt zum Erbe / vnd kome Blutschulden auff dich.
+19:11 WEnn aber jemand hass tregt wider seinen Nehesten / vnd lauret auff jn / vnd macht sich vber jn / vnd schlegt jm seine Seele tod / vnd fleucht in dieser Stedte eine /
+19:12 So sollen die Eltesten in seiner Stad hin schicken / vnd von dannen holen lassen / vnd jn in die hende des Blutrechers geben / das er sterbe.
+19:13 Dein augen sollen sein nicht verschonen / vnd solt das vnschüldig blut aus Jsrael thun / das dirs wolgehe.
+19:14 DV solt deines Nehesten grentze nicht zu rücke treiben / die die vorigen gesetzt haben in deinem Erbteil / das du erbest im Lande / das dir der HERR dein Gott gegeben hat einzunemen.
+19:15 ES sol kein einzeler Zeuge wider jemand aufftretten / vber jrgend einer missethat oder sünde / es sey welcherley sünde es sey / die man thun kan / Sondern in dem Mund zweier oder dreier Zeugen sol die sache bestehen.
+XREF: Deut. 17.; Matt. 18.; 2. Cor. 13.
+19:16 WEnn ein freueler Zeuge wider jemand aufftritt / vber jn zu bezeugen eine vbertrettung.
+NOTE: Falscher Zeuge.
+19:17 So sollen die beide Menner / die eine sach mit einander haben / fur dem HERRN / fur den Priestern vnd Richtern stehen / die zur selben zeit sein werden.
+19:18 Vnd die Richter sollen wol forschen / Vnd wenn der falsche Zeuge hat ein falsch zeugnis wider seinen Bruder gegeben /
+19:19 So sollet jr jm thun wie er gedacht seinem Bruder zu thun / das du den Bösen von dir weg thust.
+19:20 Auff das die andern hören / sich fürchten vnd nicht mehr solche böse stück furnemen zu thun vnter dir.
+19:21 Dein auge sol sein nicht schonen / Seel vmb seel / Auge vmb auge / Zan vmb zan / Hand vmb hand / Fus vmb fus.
+XREF: Exo. 21.; Leuit. 24.; Matt. 9.

@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 90
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+90:1 Ein Gebet Mose / des mans Gottes. HERR Gott / du bist vnser Zuflucht / Fur vnd fur.
+90:2 Ehe denn die Berge worden / vnd die Erde / vnd die Welt geschaffen wurden / Bistu Gott von ewigkeit in ewigkeit.
+90:3 DEr du die Menschen lessest sterben / vnd sprichst / Kompt wider Menschen kinder.
+NOTE: Es sterben jmer die Leute hin / vnd komen ander wider durch Gottes wort / Darumb ist vnser Leben gegen im als nichts.
+90:4 Denn tausent jar sind fur dir / wie der Tag der gestern vergangen ist / Vnd wie eine Nachtwache.
+90:5 Du lessest sie da hin faren wie einen Strom / Vnd sind wie ein Schlaff / Gleich wie ein Gras / das doch bald welck wird.
+90:6 Das da früe blüet / vnd bald welck wird / Vnd des abends abgehawen wird vnd verdorret.
+90:7 DAs machet dein Zorn / das wir so vergehen / Vnd dein Grim / das wir so plötzlich da hin müssen.
+90:8 Denn vnser Missethat stellestu fur dich / Vnser vnerkandte Sünde ins liecht fur deinem Angesichte.
+NOTE: Das ist / Adams sünde Rom. 5. da mit der Tod verdienet ist / Vnd doch die Welt solches nicht weis.
+90:9 Darumb faren alle vnser Tage da hin durch deinen zorn / Wir bringen vnser Jare zu / wie ein Geschwetz.
+90:10 Vnser Leben wehret siebenzig Jar / wens hoch kompt so sinds achtzig jar / Vnd wens köstlich gewesen ist / so ists Mühe vnd Erbeit gewesen / Denn es feret schnell da hin / als flögen wir dauon.
+XREF: Eccl. 18.
+90:11 Wer gleubts aber / das du so seer zörnest? Vnd wer furcht sich fur solchem deinem Grim?
+NOTE: Das ist / Das solches dein Zorn ist / vnd vnser sünde so gros ist / die solchen zorn verdienet.
+90:12 LEre vns bedencken / das wir sterben müssen / Auff das wir klug werden.
+90:13 HERR kere dich doch wider zu vns / Vnd sey deinen Knechten gnedig.
+90:14 Fülle vns früe mit deiner Gnade / So wöllen wir rhümen vnd frölich sein vnser Leben lang.
+90:15 ERfrewe vns nu wider / nach dem du vns so lange plagest / Nach dem wir so lange vnglück leiden.
+90:16 Zeige deinen Knechten deine Wercke / Vnd deine Ehre jren Kindern.
+NOTE: Das ist / leben vnd hülffe / vnd alles guts.
+90:17 Vnd der HERR vnser Gott sey vns freundlich / Vnd fordere das werck vnser hende bey vns / Ja das werck vnser hende wolt er fordern.
+NOTE: Das ist / geistlich vnd weltlich Regiment.

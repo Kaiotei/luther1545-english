@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 132
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+132:1 Ein Lied im höhern Chor. Gedencke HERR an Dauid / Vnd an alle sein Leiden.
+132:2 Der dem HERRN schwur / Vnd gelobet dem Mechtigen Jacob.
+XREF: 2. Reg. 7.
+132:3 Jch wil nicht in die Hütten meines Hauses gehen / Noch mich auffs Lager meines bettes legen.
+132:4 Jch wil meine augen nicht schlaffen lassen / Noch meine augenliede schlummen.
+132:5 Bis ich eine Stete finde fur den HERRN / Zur wonung dem Mechtigen Jacob.
+132:6 Sihe / wir hören von jr in Ephrata / Wir haben sie funden auff dem felde des waldes.
+NOTE: Das ist von der selbigen Stete.
+132:7 Wir wöllen in sein Wonunge gehen / Vnd anbeten fur seinem Fusschemel.
+132:8 HERR mach dich auff zu deiner Ruge / Du vnd die Lade deiner Macht.
+NOTE: Das ist deiner Herrschafft.
+XREF: 2. Par. 6.
+132:9 Deine Priester las sich kleiden mit Gerechtigkeit / Vnd deine Heiligen sich frewen.
+132:10 Nim nicht weg das Regiment deines Gesalbeten / Vmb deines knechts Dauids willen.
+132:11 DEr HERR hat Dauid einen waren Eid geschworen / dauon wird er sich nicht wenden / Jch wil dir auff deinen Stuel setzen die Frucht deines Leibes.
+XREF: Psal. 89.; Psal. 110.
+132:12 Werden deine Kinder meinen Bund halten / vnd mein Zeugnis / das ich sie leren werde / So sollen auch jre Kinder auff deinem Stuel sitzen ewiglich.
+132:13 Denn der HERR hat Zion erwelet / Vnd hat lust daselbs zu wonen.
+132:14 Dis ist meine Ruge ewiglich / Hie wil ich wonen / Denn es gefellet mir wol.
+132:15 Jch wil jr Speise segenen / Vnd jren Armen brots gnug geben.
+132:16 Jre Priester wil ich mit Heil kleiden / Vnd jre Heiligen sollen frölich sein.
+132:17 Daselbs sol auffgehen das horn Dauid / Jch habe meinem Gesalbten eine Leuchte zugerichtet.
+XREF: Luc. 1.
+132:18 Seine Feinde wil ich mit schanden kleiden / Aber vber jm sol blühen seine Krone.
+NOTE: Das ist / Das Königreich.

@@ -1,0 +1,34 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 42
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+42:1 ABer dieser stücke scheme dich keines / vnd vmb niemands willen thu vnrecht / nemlich / Des gesetzes vnd bundes des Höhesten.
+42:2 Den Gottfürchtigen bey Recht zu erhalten.
+42:3 Trewlich handeln gegen dem Nehesten vnd Gesellen. Den Freunden das Erbteil zu zuwenden.
+42:4 Vleissig sein / rechte Mas vnd Gewichte zu halten. Zu frieden sein / du gewinnest viel oder wenig.
+42:5 Recht handeln mit zeitlichem Gut / in keuffen vnd verkeuffen. Die Kinder mit vleis ziehen. Den bösen Knecht wol steupen.
+42:6 Fur einem bösen Weib das deine wol bewaren. Wo viel zugreiffens ist / alles wol verschliessen.
+42:7 Was man jnen mus vnter die hende geben / alles zelen vnd abwegen. Alle ausgabe vnd einname anschreiben.
+42:8 Die Vnuerstendigen vnd Thoren vnterweisen. Auch die gar alten Leute / das sie sich nicht mit den Jungen haddern. Also wirstu ein recht wol geschickter Mensch / vnd bey allen Leuten gelobt.
+42:9 EJn Tochter die noch vnberaten ist / macht dem Vater viel wachens / Vnd das sorgen fur sie / nimpt jm viel schlaffs. Weil sie jung ist / Das sie möcht veralten. Oder wenn sie einen Man krieget / Das er jr möcht gram werden.
+42:10 Oder weil sie noch Jungfraw ist / Das sie möcht geschendet / vnd ins Vaters hause schwanger werden. Oder wenn sie bey dem Man ist / Das sie sich nicht recht halten / oder er kein Kind mit jr haben möcht.
+42:11 WEnn deine Tochter nicht schamhafftig ist / so halt sie hart / das sie dich nicht deinen Feinden zum spot mache / vnd die gantze Stad von dir sage / Vnd du von einem jeden schande hören / vnd dich fur allen Leuten schemen müssest.
+42:12 SJhe dich nicht vmb nach schönen Menschen / vnd sey nicht so gern vmb die Weiber.
+42:13 Denn gleich wie aus den Kleidern Motten komen / Also kompt von Weibern viel böses.
+42:14 Es ist sicherer bey einem bösen Man zu sein / denn bey eim freundlichen Weibe / die jn zu hohn vnd spot macht.
+42:15 JCH wil nu preisen des HERRN werck / Aus der heiligen Schrifft / seine Werck verkündigen / wie ichs gelesen hab.
+42:16 DJe Sonne gibt aller Welt liecht / vnd jr Liecht ist das allerhellest liecht.
+42:17 ES ist auch den Heiligen von dem HERRN noch nie gegeben / das sie alle seine Wunder aussprechen künden / Denn der allmechtige HERR / hat sie zu gros gemacht / vnd alle ding sind zu gros nach wirden zu loben.
+42:18 Er allein erforschet den abgrund / vnd der Menschen hertzen / vnd weis was / sie gedencken.
+42:19 Denn der HERR weis alle ding / vnd sihet / zu welcher zeit ein jglichs geschehen werde.
+42:20 Er verkündigt / was vergangen vnd was zukünfftig ist / vnd offenbart was verborgen ist / Er verstehet alle Heimligkeit / vnd ist jm keine Sache verborgen.
+42:21 Er beweiset seine grosse Weisheit herrlich / vnd er ist von ewigkeit bis in ewigkeit /
+42:22 Man kan jn weder grösser noch geringer machen / vnd er bedarff keines Rats.
+42:23 WJe lieblich sind alle seine Werck / wiewol man kaum ein füncklin dauon erkennen kan.
+42:24 Es lebt alles / vnd bleibet für vnd für / Vnd wozu er jr bedarff / sind sie alle gehorsam.
+42:25 Es ist jmer zwey gegen zwey / vnd eins gegen eins / Vnd was er macht / daran ist kein feil /
+42:26 Vnd hat ein jglichs geordent / wo zu es sonderlich nütze sein sol.

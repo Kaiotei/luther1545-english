@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 8
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 VND es begab sich darnach / Das Dauid die Philister schlug / vnd schwechet sie / vnd nam den Dienstzaum von der Philister hand.
+NOTE: Das sind alles grosse Krieg gewest / aber zu mal kurtz beschrieben.
+XREF: 1. Par. 18.
+8:2 ER schlug auch die Moabiter also zu boden / das er zwey teil zum tod bracht / vnd ein teil beim leben lies / Also wurden die Moabiter Dauid vnterthenig / das sie jm Geschenck zutrugen.
+8:3 DAuid schlug auch HadadEser den son Rehob könig zu Zoba / da er hin zoch / seine macht wider zuholen an dem wasser Phrath.
+NOTE: HadadEser von Dauid geschlagen.
+8:4 Vnd Dauid fieng aus jnen tausent vnd sieben hundert Reuter / vnd zwenzig tausent Fusuolcks / vnd verlehmet alle Wagen / vnd behielt vbrig hundert wagen.
+8:5 Es kamen aber die Syrer von Damasco zu helffen HadadEser dem könige zu Zoba / vnd Dauid schlug der Syrer zwey vnd zwenzig tausent man.
+8:6 Vnd legt volck gen Damascon in Syria / Also ward Syria Dauid vnterthenig / das sie jm Geschenck zutrugen / Denn der HERR halff Dauid wo er hin zoch.
+8:7 Vnd Dauid nam die gülden Schilde / die HadadEsers knechte waren / vnd bracht sie gen Jerusalem.
+8:8 Aber von Betah vnd Berothai den stedten HadadEser nam der könig Dauid fast viel ertzs.
+8:9 DA aber Thoi der könig zu Hemath höret / das Dauid hatte alle macht des HadadEsers geschlagen /
+8:10 sandte er Joram seinen Son / zu Dauid / jn freundlich zu grüssen / vnd jn zu segenen / das er wider HadadEser gestritten / vnd jn geschlagen hatte (Denn Thoi hatte einen streit mit HadadEser) Vnd er hatte mit sich silberne / güldene vnd ehrne Kleinod /
+8:11 welche der könig Dauid auch dem HERRN heiliget / sampt dem silber vnd golde / das er dem HERRN heiligete von allen Heiden / die er vnter sich bracht
+8:12 von Syria / von Moab / von den kindern Ammon / von den Philistern / von Amalek / vom raub HadadEser des sons Rehob königs zu Zoba.
+8:13 AVch macht jm Dauid einen namen / da er widerkam / vnd die Syrer schlug im Saltztal / achzehen tausent.
+8:14 Vnd er leget volck in gantz Edomea / vnd gantz Edom war Dauid vnterworffen / Denn der HERR halff Dauid / wo er hin zoch.
+8:15 ALso war Dauid könig vber gantz Jsrael / vnd er schafft Recht vnd Gerechtigkeit allem volck.
+8:16 Joab der son ZeruJa war vber das Heer / Josaphat aber der son Ahilud war Cantzler.
+8:17 Zadok der son Ahitob vnd Ahimelech der son AbJathar waren Priester. Seraia war Schreiber.
+8:18 Banaia der son Joiada war vber die Crethi vnd Plethi / vnd die söne Dauid waren Priester.
+XREF: 2. Samu. 20.

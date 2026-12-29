@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — 2 Samuel (2 Samuel) 12
+# German short name: 2Sam
+# Folder: 10_2_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 VND der HERR sandte Nathan zu Dauid / Da der zu jm kam / sprach er zu jm / Es waren zween Menner in einer Stad / Einer reich / der ander arm.
+12:2 Der Reiche hatte seer viel schafe vnd rinder /
+12:3 Aber der Arme hatte nichts / denn ein einiges kleins Scheflin / das er gekaufft hatte / vnd er meret es / das es gros ward / bey jm vnd bey seinen Kindern zu gleich / Es ass von seinem Bissen / vnd tranck von seinem Becher / vnd schlieff in seinem Schos / vnd er hielts wie eine Tochter.
+12:4 Da aber dem reichen Man ein Gast kam / schonet er zu nemen von seinen schafen vnd rindern / das er dem Gast etwas zurichtet / der zu jm komen war / vnd nam das schaf des armen Mans / vnd richtet zu dem Man der zu jm komen war.
+12:5 DA ergrimmet Dauid mit grossem zorn wider den Man / vnd sprach zu Nathan / So war der HERR lebt / der Man ist ein kind des tods / der das gethan hat.
+12:6 Da zu sol er das schaf vierfeltig bezalen / darumb das er solchs gethan vnd nicht geschonet hat.
+12:7 DA sprach Nathan zu Dauid / Du bist der Man. So spricht der HERR der Gott Jsrael / Jch habe dich zum Könige gesalbet vber Jsrael / vnd hab dich errettet aus der hand Saul /
+12:8 vnd hab dir deines Herrn Haus gegeben / dazu seine Weiber in deinen schos / vnd hab dir das haus Jsrael vnd Juda gegeben / Vnd ist das zu wenig / wil ich noch dis vnd das dazu thun.
+12:9 Warumb hastu denn das Wort des HERRN verachtet / Das du solches vbel fur seinen Augen thetest? Vriam den Hethiter hastu erschlagen mit dem Schwert / sein Weib hastu dir zum weib genomen / Jn aber hastu erwürget mit dem Schwert der kinder Ammon.
+12:10 NV so sol von deinem Hause das Schwert nicht lassen ewiglich / Darumb das du mich verachtet hast / vnd das weib Vria des Hethiters genomen hast / das sie dein weib sey.
+12:11 So spricht der HERR / Sihe / Jch wil Vnglück vber dich erwecken aus deinem eigen Hause / Vnd wil deine Weiber nemen fur deinen augen / vnd wil sie deinem Nehesten geben / das er bey deinen Weibern schlaffen sol / an der liechten Sonnen /
+12:12 Denn du hasts heimlich gethan / Jch aber wil dis thun fur dem gantzen Jsrael vnd an der Sonnen.
+XREF: 2. Samu. 13.; 2. Samu. 16.
+12:13 DA sprach Dauid zu Nathan / Jch hab gesündiget wider den HERRN. Nathan sprach zu Dauid / So hat auch der HERR deine sünde weggenomen / Du wirst nicht sterben.
+12:14 Aber weil du die Feinde des HERRN hast durch diese Geschicht lestern gemacht / wird der Son der dir geboren ist / des tods sterben.
+12:15 Vnd Nathan gieng heim. Vnd der HERR schlug das Kind / das Vrias weib Dauid geborn hatte / das es tod kranck ward.
+XREF: Eccl. 47.
+12:16 Vnd Dauid ersuchte Gott vmb das Kneblin / vnd fastet / vnd gieng hin ein vnd lag vber nacht auff der erden.
+12:17 Da stunden auff die Eltesten seins Hauses vnd wolten jn auffrichten von der erden / Er wolt aber nicht / vnd ass auch nicht mit jnen.
+12:18 Am siebenden tage aber starb das Kind / Vnd die knechte Dauid furchten sich jm anzusagen / das das Kind tod were / Denn sie gedachten / Sihe / Da das Kind noch lebendig war / redten wir mit jm / vnd er gehorcht vnser stimme nicht / Wie viel mehr wird er jm wehthun / so wir sagen das Kind ist tod.
+12:19 Da aber Dauid sahe / das seine Knechte leise redten / vnd mercket / das das Kind tod were / sprach er zu seinen Knechten / Jst das Kind tod? Sie sprachen / Ja.
+12:20 DA stund Dauid auff von der erden / vnd wussch sich vnd salbet sich / vnd thet andere Kleider an / vnd gieng in das Haus des HERRN / vnd betet an / Vnd da er wider heim kam / hies er jm Brot aufftragen / vnd ass.
+12:21 Da sprachen seine Knechte zu jm / Was ist das fur ein ding / das du thust? Da das Kind lebt / fastestu vnd weinetest / Nu es aber gestorben ist / stehestu auff vnd issest?
+12:22 Er sprach / Vmb das Kind fastet ich vnd weinet da es lebt / Denn ich gedacht / Wer weis / ob mir der HERR gnedig wird / das das Kind lebendig bleibe.
+12:23 Nu es aber tod ist / was sol ich fasten? Kan ich jn auch widerumb holen? Jch werde wol zu jm fahren / Es kompt aber nicht wider zu mir.
+12:24 VND da Dauid sein weib BathSeba getröstet hatte / gieng er zu jr hinein / vnd schlieff bey jr / Vnd sie gebar einen Son / den hies er Salomo / vnd der HERR liebet jn.
+NOTE: Salomo wird geborn.
+12:25 Vnd er thet jn vnter die hand Nathan des Propheten / der hies jn JedidJa / vmb des HERRN willen.
+NOTE: Heisst lieblich dem HERRN.
+12:26 SO streit nu joab wider rabba der kinder Ammon / vnd gewan die Königliche Stad.
+12:27 Vnd sandte Boten zu Dauid / vnd lies jm sagen / Jch hab gestritten wider Rabba / vnd hab auch gewonnen die Wasserstad.
+12:28 So nim nu zuhauff das vbrige Volck / vnd belagere die Stad vnd gewinne sie / Auff das ich sie nicht gewinne / vnd ich den namen dauon habe.
+12:29 Also nam Dauid alles Volck zuhauffe / vnd zoch hin vnd streit wider Rabba / vnd gewan sie.
+12:30 Vnd nam die krone jres Königs von seinem Heubt / die am gewicht ein Centner goldes hatte / vnd Edelgesteine / vnd ward Dauid auff sein heubt gesetzt. Vnd füret aus der Stad seer viel Raubs /
+12:31 Aber das Volck drinnen füret er eraus / vnd legt sie vnter eisern segen vnd zacken / vnd eisern keile / vnd verbrand sie in Zigelöfen / So thet er allen Stedten der kinder Ammon. Da keret Dauid vnd alles Volck wider gen Jerusalem.

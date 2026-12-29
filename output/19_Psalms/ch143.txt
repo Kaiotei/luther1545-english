@@ -1,0 +1,21 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 143
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+143:1 A Psalm of Dauid. LORD, hear my prayer; perceive my pleading for the sake of your truth; hear me for the sake of your righteousness.
+143:2 And do not go into judgment with your servant, for before you no living one is righteous.
+143:3 For the enemy persecutes my soul, and smashes my life to the ground; he lays me in the dark like the dead in the world.
+143:4 And my spirit is in anguish within me; my heart is consumed in my body.
+143:5 I remember the former times; I speak of all your deeds, and tell of the works of your hands.
+143:6 I spread out my hands to you; my soul thirsts for you like a parched land. Sela.
+143:7 LORD, hear me soon, my spirit fails; do not hide your face from me, so that I not become like those who go down into the pit.
+143:8 Let me hear your grace early, for I hope in you; make known to me the way on which I shall go, for I long for you.
+NOTE: That is, soon and in good time, not late or slowly.
+143:9 Rescue me, my God, from my enemies; to you I have refuge.
+143:10 Teach me to do according to your good pleasure, for you are my God; let your good Spirit lead me on a level path.
+143:11 LORD, refresh me for your name's sake; lead my soul out of distress for the sake of your righteousness.
+143:12 And destroy my enemies for the sake of your goodness, and destroy all who put my soul in anguish; for I am your servant.

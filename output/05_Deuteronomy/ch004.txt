@@ -1,0 +1,76 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 4
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 And now hear, Jsrael, the commandments and rights that I teach you, that you shall do them, so that you live and come in and take the land that the LORD, the God of your fathers, gives you.
+NOTE: Exhortation to keep the law, etc.
+4:2 You shall add nothing to what I command you, and you shall also take nothing from it, so that you may keep the commandments of the LORD your God that I command you.
+NOTE: For human teaching hinders God's commandment and leads away from the truth. Titus 1.
+4:3 Your eyes have seen what the LORD has done against the BaalPeor; for all who followed the BaalPeor the LORD your God has destroyed among you.
+NOTE: Baal Peor.
+4:4 But you who clung to the LORD your God are all alive today.
+4:5 See, I have taught you commandments and rights, as the LORD my God has commanded me, that you shall do so in the land into which you will come to take it.
+XREF: Num. 25.
+4:6 So keep them now and do them. For that will be your wisdom and understanding among all peoples, when they hear all these commandments, so that they must say: Ey, what wise and understanding people these are, and a glorious people!
+4:7 For where is such a glorious people to whom gods come so near as the LORD our God, as often as we call on him?
+4:8 And where is such a glorious people that has such righteous customs and commandments as all this law that I lay before you today?
+XREF: Titum. 1.; Psal. 147.
+4:9 Guard yourself now, and keep your soul well, that you do not forget the history that your eyes have seen, and that it does not depart from your heart all your life long. And you shall make known to your children and children's children
+4:10 the day when you stood before the LORD your God at the mountain Horeb, when the LORD said to me: Gather the people to me, that they hear my words and learn to fear me all their life-days on earth, and teach their children.
+XREF: Exod. 19.
+4:11 And you stepped near and stood below at the mountain. But the mountain burned up to the midst of heaven, and there was darkness, clouds, and gloom.
+4:12 And the LORD spoke with you out of the midst of the fire. The voice of his words you heard, but no likeness you saw, only the voice.
+4:13 And he proclaimed to you his covenant, which he commanded you to do, namely the ten words, and wrote them on two stone tablets.
+4:14 And the LORD commanded me at that same time that I should teach you commandments and rights, that you do according to them in the land into which you move to take it.
+XREF: Exod. 19.; Exo. 34.
+4:15 So now keep your souls well; for you saw no likeness on the day when the LORD spoke with you out of the fire on the mountain Horeb,
+NOTE: Forbidden to make images that one worships, etc.
+4:16 so that you do not corrupt yourselves and make yourselves any image that is like a man or woman,
+4:17 or livestock on earth, or bird under heaven,
+4:18 or vermin on the land, or fish in the water under the earth;
+4:19 that you also do not lift up your eyes to heaven and see the sun and the moon and the stars, the whole host of heaven, and fall away and worship them and serve them, which the LORD your God has appointed to all peoples under the whole heaven.
+XREF: Exod. 20.
+4:20 But you the LORD has accepted, and led you out of the iron furnace, namely out of Egypten, that you should be his inheritance-people, as it is on this day.
+4:21 And the LORD was so angered at me because of your doing that he swore I should not go over the Jordan, nor come into the good land that the LORD your God will give you as an inheritance,
+4:22 but I must die in this land and will not go over the Jordan; but you will go over and take such good land.
+XREF: Deut. 1.; Deut. 3.; Num. 20.; Deut. 34.
+4:23 So now guard yourselves, that you do not forget the covenant of the LORD your God, which he has made with you, and do not make images of any likeness, as the LORD your God has commanded.
+4:24 For the LORD your God is a consuming fire and a zealous God.
+XREF: Ebre. 12.
+4:25 Now when you beget children and children's children, and dwell in the land, and corrupt yourselves, and make yourselves images of any kind of likeness, so that you do evil before the LORD your God and anger him,
+4:26 then I call heaven and earth as witnesses over you today that you will soon perish from the land into which you go over the Jordan to take it. You will not remain in it long, but will be destroyed.
+4:27 And the LORD will scatter you among the peoples, and you will be left a small rabble among the heathen to which the LORD will drive you.
+4:28 There you will serve the gods that are the work of human hands, wood and stone, which neither see nor hear, nor eat, nor smell.
+XREF: Leui. 26.; Deut. 28.
+4:29 But if there you will seek the LORD your God, then you will find him, if you will seek him with your whole heart and with your whole soul.
+4:30 When you will be distressed, and all these things will meet you in the last days, then you will turn to the LORD your God and obey his voice.
+4:31 For the LORD your God is a merciful God. He will not leave you nor ruin you, will also not forget the covenant that he has sworn to your fathers.
+4:32 For ask after the former times that have been before you, from the day on when God created the human on earth, from one end of heaven to the other, whether ever such a great thing has happened, or the like of it has ever been heard,
+4:33 that a people has heard God's voice speaking out of the fire, as you have heard, and yet lives?
+4:34 Or whether God has tried to go in and take for himself a people out of the midst of a people, through temptation, through signs, through wonders, through battle, and through a mighty hand and through an outstretched arm, and through very terrible deeds, as the LORD your God has done all this for you in Egypten before your eyes?
+NOTE: That is, for your sake.
+XREF: Exo. 19.
+4:35 You have seen it, so that you know that the LORD alone is God, and none more.
+4:36 From heaven he has let you hear his voice, that he discipline you; and on earth he has shown you his great fire, and his words you have heard out of the fire,
+4:37 because he loved your fathers and chose their seed after them. And he has led you out with his face, through his great power, out of Egypten,
+NOTE: With his faces, namely the cloud and the pillar.
+4:38 that he drive out before you great peoples, and stronger than you are, and bring you in, that he give you their land as an inheritance, as it stands today.
+XREF: Exo. 19.
+4:39 So now you shall know today and take to heart that the LORD is a God above in heaven and below on earth, and none more,
+4:40 that you keep his rights and commandments that I command you today; so it will go well with you and your children after you, that your life may last long in the land that the LORD your God gives you forever.
+4:41 Then Mose set apart three cities beyond the Jordan toward the sunrise,
+NOTE: Three free cities.
+4:42 that whoever strikes his neighbor dead unexpectedly, and has not been his enemy before, may flee there; he shall flee into one of the cities, that he remain alive:
+4:43 Bezer in the wilderness, in the level land, among the Reubenites; and Ramoth in Gilead among the Gadites; and Golan in Basan among the Manassites.
+XREF: Num. 35.; Deut. 19.; Josu. 20.
+4:44 This is the law that Mose laid before the children of Jsrael.
+4:45 This is the testimony and commandments and rights that Mose told the children of Jsrael when they had moved out of Egypten,
+4:46 beyond the Jordan, in the valley opposite the house of Peor, in the land of Sihon, the king of the Amorites, who sat at Hesbon, whom Mose and the children of Jsrael struck when they had moved out of Egypten,
+4:47 and took his land; in addition the land of Og, the king of Basan, the two kings of the Amorites who were beyond the Jordan toward the sunrise,
+4:48 from Aroer on, which lies on the bank of the brook at Arnon, to the mountain Sion, that is the Hermon,
+4:49 and all the flat field beyond the Jordan toward the rising of the sun, as far as the sea in the flat field below the mountain Pisga.
+XREF: Num. 21.

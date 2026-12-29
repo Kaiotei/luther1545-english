@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 25
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 Ein Psalm Dauids. NAch dir HERR verlanget mich.
+25:2 Mein Gott ich hoffe auff dich / Las mich nicht zu schanden werden / Das sich meine Feinde nicht frewen vber mich.
+25:3 DEnn keiner wird zu schanden / der dein harret / Aber zu schanden müssen sie werden / die losen Verechter.
+NOTE: Die grosse vnd doch nichtige vrsache haben zu verachten. Als gewalt / kunst / weisheit / reichthum.
+25:4 HERR zeige mir deine Wege / Vnd lere mich deine Steige.
+25:5 Leite mich in deiner Warheit / vnd lere mich / Denn du bist der Gott der mir hilfft / Teglich harre ich dein.
+25:6 GEdenck HERR an deine Barmhertzigkeit vnd an deine Güte / Die von der welt her gewesen ist.
+25:7 Gedenck nicht der sünde meiner Jugent / vnd meiner Vbertrettung / Gedenck aber mein nach deiner Barmhertzigkeit / vmb deiner Güte willen.
+25:8 Der HERR ist Gut vnd From / Darumb vnterweiset er die Sünder auff dem wege.
+25:9 Er leitet die Elenden recht / Vnd leret die Elenden seinen weg.
+25:10 Die wege des HERRN sind eitel Güte vnd Warheit / Denen die seinen Bund vnd Zeugnis halten.
+25:11 VMb deines Namen willen HERR sey gnedig meiner Missethat / Die da gros ist.
+25:12 Wer ist der / der den HERRN fürchtet? Er wird jn vnterweisen den besten weg.
+25:13 Seine Seele wird im guten wonen / Vnd sein Same wird das Land besitzen.
+25:14 Das Geheimnis des HERRN ist vnter denen die jn füchten / Vnd seinen Bund lesst er sie wissen.
+25:15 MEine augen sehen stets zu dem HERRN / Denn er wird meinen fus aus dem Netze zihen.
+25:16 Wende dich zu mir / vnd sey mir gnedig / Denn ich bin einsam vnd elend.
+25:17 Die angst meines hertzen ist gros / Füre mich aus meinen Nöten.
+25:18 Sihe an meinen jamer vnd elend / Vnd vergib mir alle meine sünde.
+25:19 Sihe / das meiner Feinde so viel ist / Vnd hassen mich aus freuel.
+25:20 BEware meine Seele vnd errette mich / Las mich nicht zu schanden werden / Denn ich trawe auff dich.
+25:21 Schlecht vnd recht das behüte mich / Denn ich harre dein.
+25:22 Gott erlöse Jsrael / Aus aller seiner not.

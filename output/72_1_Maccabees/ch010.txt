@@ -1,0 +1,97 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 10
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 In the hundred and sixtieth year Alexander, the son of Antiochus the Noble, came, and took in the city Ptolemais, and ruled there.
+10:2 But when Demetrius learned such, he brought a great army together, and went against Alexander, to drive him away.
+10:3 Therefore Demetrius wrote to Jonathan, and promised him, he would keep peace with him, and would do him all good.
+10:4 For he thought, It is better that I bring him to me beforehand, before he joins himself to Alexander against me,
+10:5 for this, that I have killed his brother, and besides have done him and his people much harm.
+10:6 And Demetrius wrote to Jonathan, and allowed him to take on and keep war-people, and to make war-gear, and that he should be his covenant-companion. And he commanded that one should give the hostages on the castle free again to Jonathan.
+10:7 Therefore Jonathan came to Jerusalem, and had these letters read before all the people, and before those in the castle.
+10:8 Now when they heard that the king allowed him to take on war-people, and to make war-gear, and that the king held him for a covenant-companion, they feared him greatly,
+10:9 and gave him the hostages free. And Jonathan gave them back to their parents.
+10:10 So Jonathan began to dwell at Jerusalem, and to build and better the city again,
+10:11 and had the walls set up again, and the mountain Zion fortified again, with good strong walls of sheer hewn work-stones.
+10:12 So Jerusalem was built firm again.
+10:13 And the heathen in the villages, which Bacchides had had made firm, fled away from there into their land.
+10:14 Alone Bethzura they kept in hand, and the apostates ran there; for there they had their stay.
+10:15 Now when Alexander learned that Demetrius sought friendship with Jonathan, and heard the praiseworthy deeds that Jonathan and his brother had done, he said,
+10:16 One does not find the like of the honest man. Therefore we will write to him, that he become our friend and covenant-companion,
+10:17 and wrote to him thus:
+10:18 King Alexander sends his greeting to his brother Jonathan.
+10:19 We hear you praised for an excellent man, and worthy that you be our friend.
+10:20 Therefore we set you as high priest over your people, and you shall be called the king's friend. And we send you herewith a purple and a golden crown. Therefore you would hold yourself faithfully to us, and remain our friend.
+10:21 So Jonathan put on the priestly garment, in the hundred and sixtieth year, in the seventh month, on the leaf-hut feast, and brought an army together, and had much war-gear made.
+10:22 But when Demetrius learned such, he was greatly troubled,
+10:23 that Alexander turned the Jews from him to himself, and thereby became stronger, and considered,
+10:24 he would also write to them kindly, and promise honor and goods, so that they promised him help,
+10:25 and wrote to them thus: King Demetrius sends the Jews his greeting.
+10:26 We have gladly heard, and it is a great joy to us, that you do not fall away from us to our enemies, but hold to us with all faithfulness.
+10:27 Therefore we ask, you would so hold faithfully to me henceforth, and not let yourselves be turned from me.
+10:28 This your faithfulness we will repay, and release you from many burdens, and give more freedom, and do grace.
+10:29 And I now release all Jews from the tax, the rent from the salt, the crown-tax, the third bushel from the grain, the half that is due me from the fruit.
+10:30 From these burdens the land of Juda, and the three bailiwicks that belong to it, in the lands of Samaria and Galilee, shall henceforth be freed at all times,
+10:31 and Jerusalem shall be holy and free from all burdens, tax, and tithe.
+10:32 I will also have the castle at Jerusalem cleared again, and given over to the high priest, so that he take it in, and lay people on it, whom he will, to guard it.
+10:33 And all captive Jews in my kingdom shall be let free, and be free, and they and their cattle shall be freed from the tax.
+10:34 Also they shall have freedom in all my kingdom, to keep their Sabbath, new moon, and other appointed feasts,
+10:35 and three days before and after the feast, be unhindered by everyone in their service of God.
+10:36 And one shall choose thirty thousand men in Judea. Those I will give pay, as to my other war-people, and they shall be appointed into the fortified cities of the king.
+10:37 And out of them some shall be chosen, whom the king will use in his highest dealings, as trusted counselors. The Jews shall also not have foreign, but their own captains, chosen out of them, so that they may keep their Law, as in the land of Juda.
+10:38 And the three bailiwicks in the land of Samaria and Galilee, which belong to Judea, shall be subject to no one except the high priest alone, so that one know that he alone is lord over it.
+10:39 The city Ptolemais, and the country that belongs to it, I give to the temple at Jerusalem, for the cost that goes on the offering.
+10:40 I will also yearly provide fifteen thousand shekels of silver from my own income, for the building of the temple,
+10:41 and what I have from of old been owing, out of my offices, to give to the temple, that shall henceforth be handed to them.
+10:42 And the five thousand shekels of silver, which my officers have taken away from the temple's income, shall yearly follow to the priests again.
+10:43 The temple shall also have this freedom: whoever in my whole kingdom has incurred a punishment, and flees into the temple, he shall be secure there, with body and with goods.
+10:44 For the building and bettering of the temple, and of the walls and towers at Jerusalem,
+10:45 and otherwise in the land, the king will also lay the cost from his own income.
+10:46 But when one read this letter to Jonathan and the people, they would not trust him, and did not take it on; for they knew well what unfaithfulness and gruesome tyranny he had before practised against Jsrael.
+10:47 And they resolved to do help to Alexander, who had before sought friendship with them, and promised peace. To this one they did help all his life long.
+10:48 Now when Alexander and Demetrius went against one another,
+10:49 and attacked, the army of Demetrius fled. And Alexander hurried after him,
+10:50 and they made a gruesome battle from morning on until evening. And Demetrius was struck dead that same day.
+10:51 After that Alexander sent messengers to Ptolemeo the king in Egypto, with this suit.
+10:52 After I have come back into my kingdom, and sit on the royal throne, and have brought the government back to me, and have driven Demetrius away, and conquered my inherited land again,
+10:53 I desire to make friendship with you, and ask you, you would give me your daughter in marriage.
+10:54 So I will hold myself toward you as your son-in-law, and be thankful, and appoint her a royal jointure.
+10:55 To that Ptolemeus answered, and wished Alexander good luck, that he had come back into his fatherland, and conquered his kingdom,
+10:56 and promised him to do that, as he had desired. And he desired, he would come to him to Ptolemais. There they would speak to one another themselves, and complete the marriage.
+10:57 In the hundred and sixty-second year Ptolemeus went out with his daughter Cleopatra from Egypto, and they came to Ptolemais.
+10:58 King Alexander also came there. And Cleopatra was married to Alexander, and the wedding was kept with great royal pomp.
+10:59 And king Alexander wrote to Jonathan, and summoned him to himself.
+10:60 Then Jonathan came with great glory to Ptolemais, to both kings, and gave them and their friends precious gifts of gold and silver, and found grace with them.
+10:61 And some apostates out of Jsrael came there, to accuse Jonathan. But the king would not hear them.
+10:62 But he commanded that Jonathan should lay off his clothes, and put on a purple. Which so happened.
+10:63 And the king set him beside himself, and commanded his princes that they should go about with him in the city, and have it cried out, that no one should accuse him, or otherwise injure him.
+10:64 But when his accusers saw that the king honored him so highly, that he had told him to put on a purple, and had such cried out of him, they all fled away.
+10:65 And the king did him great honor, and had him written among his foremost friends, and made him captain, and the nearest counselor.
+10:66 After that Jonathan went back to Jerusalem with joy, and in good peace.
+10:67 In the hundred and sixty-fifth year king Demetrius, the son of the former Demetrius, came out of Crete into his inherited kingdom.
+10:68 Then Alexander was greatly terrified, and laid himself at Antiochien.
+10:69 But Demetrius hung Apollonius on himself, the captain in Lower Syria. He brought him a war-people together, and camped at Jamnia. And he sent to Jonathan the high priest, and had him told,
+10:70 No one does us resistance except you alone, and you make it so that one despises me. You do swagger in the mountain,
+10:71 but if you will do an honest deed, come down into the plain field, and let us try with one another.
+10:72 If you will ask how strong we are, I and the others who draw to me and help, one will tell you, You will not be able to remain before these people, by whom your fathers were twice struck in your own land.
+10:73 Much less can you stand in the plain field before such a great people on horse and on foot, where there are no mountains and rocks, where one could flee.
+10:74 When Jonathan heard such boasting, he became angry, and chose ten thousand men, and went out from Jerusalem. And his brother Simon came to him, to help him, and they camped before Joppe.
+10:75 But those in the city of Joppe did not let him in; for Apollonius had laid people in it, in the garrison. Therefore Jonathan stormed it.
+10:76 Then those in the city were terrified, and opened the gates. So Jonathan conquered the city of Joppe.
+10:77 When Apollonius learned this, he laid himself before Joppe with three thousand horsemen, and with a great foot-people, and set himself as if he would go away to Asdod, so that he lured Jonathan out onto the plain field; for he had a great horsemen's gear, on which he comforted himself.
+10:78 Jonathan hurried after him to Asdod, and came along carefully in his order, armed for battle.
+10:79 But Apollonius had secretly left a thousand horsemen behind in the camp.
+10:80 Now Jonathan marked that people were secretly hidden behind him. Therefore, when they came at his people, Jonathan held in his order.
+10:81 Then the horsemen shot the whole day, from morning on until evening, at the people, until their horses became tired.
+10:82 After that Simon took his army, and attacked the enemies. Then the horsemen fled, for they were tired,
+10:83 and were scattered here and there in the field, and fled to Asdod, and hurried into the temple of the idol Dagon, to rescue their life there.
+10:84 But Jonathan plundered the city of Asdod and the villages round about, and kindled them. He also burned the idol-temple, with all who had fled into it.
+10:85 And the sum of the slain and the burned together was about eight thousand men.
+10:86 After that Jonathan went with the army before Ascalon. Then the citizens went out of the city to meet him, and gave themselves over, and received him with great pomp.
+10:87 So Jonathan went back to Jerusalem with his army and plunder.
+10:88 And when Alexander heard such, he honored Jonathan yet higher,
+10:89 and sent him a golden belt, as one gives alone to a king's born friends. Besides he gave him Accaron, which belongs to it, for a property.

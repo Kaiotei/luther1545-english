@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — 1 Samuel (1 Samuel) 8
+# German short name: 1Sam
+# Folder: 09_1_Samuel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+8:1 But when Samuel became old, he set his sons as judges over Jsrael.
+NOTE: Samuel's sons. Joel. Abia.
+8:2 His firstborn son was called Joel, and the other Abia, and they were judges at Bersaba.
+8:3 But his sons did not walk in his way, but inclined toward greed, and took gifts, and bent the right.
+XREF: 1. Par. 2.
+8:4 Then all the elders in Jsrael gathered and came to Ramath to Samuel,
+8:5 and said to him: See, you have become old, and your sons do not walk in your ways. So now set a king over us who may judge us, as all the heathen have.
+NOTE: Jsrael demands a king, etc.
+8:6 That displeased Samuel, that they said: Give us a king who may judge us. And Samuel prayed before the LORD.
+8:7 But the LORD said to Samuel: Obey the voice of the people in all that they have said to you; for they have not rejected you, but me, that I shall not be king over them.
+8:8 They do to you as they have always done, from the day when I led them out of Egypt until this day, and have forsaken me and served other gods.
+8:9 So now obey their voice. Yet testify to them and proclaim to them the right of the king who will rule over them.
+XREF: Act. 13.
+8:10 And Samuel told all the words of the LORD to the people that demanded a king of him.
+8:11 This will be the king's right who will rule over you: your sons he will take for his wagon and horsemen, who trot before his wagon,
+NOTE: Right of the king.
+8:12 and for captains over thousands and over fifty, and for plowmen who till his field for him, and for reapers in his harvest, and that they make his armor and what belongs to his wagons.
+8:13 But your daughters he will take, that they be apothecaries, cooks, and bakers.
+XREF: Act. 13.
+8:14 Your best fields and vineyards and olive gardens he will take and give to his servants.
+8:15 In addition, of your seed and vineyards he will take the tenth and give it to his chamberlains and servants.
+8:16 And your menservants and maids, and your finest young men, and your donkeys he will take and do his business with them.
+8:17 Of your herds he will take the tenth, and you must be his servants.
+8:18 When you then cry out at that time over your king whom you have chosen for yourselves, then the LORD will not hear you at that same time.
+8:19 But the people refused to obey the voice of Samuel, and said: By no means, but there shall be a king over us,
+8:20 that we also may be like all other heathen, that our king may judge us, and go out before us when we wage our wars.
+8:21 Then Samuel listened to all that the people said, and said it before the ears of the LORD.
+8:22 But the LORD said to Samuel: Obey their voice and make them a king. And Samuel said to the men of Jsrael: Go, each one into his city.

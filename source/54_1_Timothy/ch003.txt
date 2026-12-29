@@ -1,0 +1,26 @@
+# Luther 1545 (Letzte Hand) — 1 Timothy (1 Timotheus) 3
+# German short name: 1Tim
+# Folder: 54_1_Timothy
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 DAS ist je gewislich war. So jemand ein Bischoffs ampt begert / der begert ein köstlich werck.
+3:2 Es sol aber ein Bischoff vnstrefflich sein / Eines weibes Man / nüchtern / messig / sittig / gastfrey / Lerhafftig /
+3:3 nicht ein Weinseuffer / nicht bochen / nicht vnehrliche Hantierung treiben / Sondern gelinde / nicht Hadderhafftig / nicht geitzig /
+3:4 Der seinem eigen Hause wol furstehe / Der gehorsame Kinder habe mit aller erbarkeit
+3:5 (So aber jemand seinem eigen Hause nicht weis furzustehen / wie wird er die gemeine Gottes versorgen?)
+3:6 Nicht ein Newling / Auff das er sich nicht auffblase / vnd dem Lesterer ins vrteil falle.
+3:7 Er mus aber auch ein gut zeugnis haben / von denen die draussen sind / Auff das er nicht falle dem Lesterer in die schmach vnd strick.
+3:8 DEsselbigen gleichen / die Diener sollen erbar sein / nicht Zweyzüngig / nicht Weinseuffer / nicht vnehrliche Hantierung treiben /
+3:9 Die das geheimnis des glaubens in reinem Gewissen haben.
+3:10 Vnd dieselbigen lasse man zuuor versuchen / darnach lasse man sie dienen / wenn sie vnstrefflich sind.
+XREF: Tit. 1.
+3:11 DEsselbigen gleichen jre Weiber sollen erbar sein / nicht Lesterinne / nüchtern / trew in allen dingen.
+3:12 Die Diener las einen jglichen sein eines weibs Man / die jren Kindern wol furstehen / vnd jren eigen Heusern.
+3:13 Welche aber wol dienen / die erwerben jnen selbs eine gute stuffen / vnd eine grosse freidigkeit im Glauben / in Christo Jhesu.
+3:14 SOlches schreibe ich dir / vnd hoffe auffs schirst zu dir zu komen.
+3:15 So ich aber verzöge / Das du wissest / wie du wandeln solt in dem hause Gottes / welchs ist die gemeine des lebendigen Gottes / ein Pfeiler vnd Grundfeste der warheit.
+3:16 Vnd kündlich gros ist das gottselige geheimnis / Gott ist offenbaret im Fleisch / gerechtfertiget im Geist / erschienen den Engeln / geprediget den Heiden / gegleubet von der Welt / auffgenomen in die Herrligkeit.
+NOTE: Der heilige Geist preiset Christum im Euangelio vnd Glauben / Welchen sonst alle Welt verdampt vnd lestert.

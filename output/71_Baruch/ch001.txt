@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — Baruch (Baruch) 1
+# German short name: Bar
+# Folder: 71_Baruch
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 These are the speeches which Baruch the son of Nerie, the son of Mahasie, the son of Sedechie, the son of Sedei, the son of Helchie, has written in a book, at Babel,
+1:2 in the fifth year, on the seventh day of the month, at the time when the Chaldeans had won Jerusalem, and burned it with fire.
+1:3 And Baruch read this book before JechanJa the son of Joiakim, the king of Juda,
+1:4 and before the ears of all the people who came there, and before the ears of the princes, and of the kings' sons, and of the elders, and before all the people, both small and great, who dwelt at Babel by the water Sud.
+1:5 And they wept, fasted, and prayed in earnest before the LORD,
+1:6 and laid together what each one could,
+1:7 and sent it to Jerusalem to Joiakim the son of Helchie, the son of Salom, the priest, and to the (other) priests, and to all the people who were with him at Jerusalem,
+1:8 that he might bring them into the land of Juda the vessels of the house of the LORD, which had once been taken away out of the temple, on the tenth day of the month Siban, namely the silver vessels which Zedechia the son of Josia, the king of Juda, had made,
+1:9 when NebucadNezar the king at Babel had led away JechanJa, and the princes, and the captives, and the mighty, and the land-people from Jerusalem, and had brought them to Babel.
+1:10 And they wrote to them thus: Behold, we send you money. For that buy burnt offerings, sin offerings, incense, and meal offerings, and offer it on the altar of the LORD our God.
+1:11 And pray for the life of NebucadNezar the king at Babel, and for the life of Belsazer his son, that their days on earth may be as long as the days of heaven last.
+1:12 So the LORD will make us enough and good days, and we will live under the shadow of NebucadNezar the king at Babel, and under the shadow of Belsazer his son, and serve them a long time, and find grace before them.
+1:13 Also pray for us to the LORD our God; for we have sinned ourselves against the LORD our God, and his fury and wrath is not turned from us, until this present day.
+1:14 And read this book; for we have sent it to you for this, that you should read it in the house of the LORD, on the feast-days and seasons.
+1:15 And say, The LORD our God is righteous, but we rightly bear our shame, as it now goes with those of Juda, and those of Jerusalem,
+1:16 and our kings, and our princes, and our priests, and our prophets,
+1:17 for this, that we have sinned before the LORD, and have not believed him,
+1:18 and have not obeyed the voice of the LORD our God, that we might have walked according to his commandments, which he has given us.
+1:19 Yes, from the time when the LORD led our fathers out of the land of Egypt, until this present day, we have been disobedient to the LORD our God, and have despised obeying his voice.
+1:20 Therefore the punishment and the curse have now come over us, which the LORD proclaimed through Mosen his servant, when the LORD led our fathers out of the land of Egypt, that he might give us a land in which milk and honey flow.
+1:21 And we did not obey the voice of the LORD our God, as the prophets told us, whom he sent to us.
+1:22 But each one went according to the thinking of his evil heart, and served foreign gods, and did evil before the LORD our God.
+XREF: Deut. 28.

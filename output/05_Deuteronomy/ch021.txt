@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 21
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 When one finds a slain man in the land that the LORD your God will give you to take, and he lies in the field, and one does not know who has struck him,
+21:2 then your elders and judges shall go out and measure from the slain man to the cities that lie round about.
+21:3 Whichever city is the nearest, its elders shall take a young cow from the cattle, with which one has not worked nor which has drawn in the yoke,
+21:4 and they shall lead her down into a gravelly valley that is neither worked nor sown, and there in the valley hew off her neck.
+21:5 Then the priests, the children of Leui, shall come near (for the LORD your God has chosen them, that they serve him and praise his name, and according to their mouth all matters and all injuries shall be dealt with).
+21:6 And all the elders of that same city shall step near to the slain man and wash their hands over the young cow whose neck was hewn off in the valley,
+21:7 and shall answer and say: Our hands have not shed this blood, nor have our eyes seen it.
+21:8 Be gracious to your people Jsrael, whom you, the LORD, have redeemed; do not lay the innocent blood on your people Jsrael. So they will be reconciled over the blood.
+21:9 So you shall put the innocent blood away from you, that you do what is right before the eyes of the LORD.
+21:10 When you go into a battle against your enemies, and the LORD your God gives them into your hands, that you lead away their captives,
+21:11 and you see among the captives a beautiful woman and have desire for her, that you take her as wife,
+21:12 then lead her into your house, and have her hair shaved off and her nails cut,
+21:13 and the garments laid off in which she was captured, and let her sit in your house and bewail her father and her mother a month long. After that sleep with her and take her in marriage, and let her be your wife.
+21:14 But if you have no desire for her, then you shall let her go where she will, and not sell her for money nor pawn her, because you have humbled her.
+21:15 When anyone has two wives, one whom he loves and one whom he hates, and they bear him children, both the loved and the hated one, so that the firstborn is the hated one's,
+21:16 and the time comes that he divide the inheritance to his children, then he cannot make the son of the dearest the firstborn son before the firstborn son of the hated one,
+21:17 but he shall acknowledge the son of the hated one as the first son, that he give him double of all that is at hand; for that same one is his first strength, and the right of the firstborn is his.
+21:18 When anyone has a self-willed and disobedient son, who does not obey the voice of his father and mother, and when they discipline him, will not obey them,
+21:19 then his father and mother shall seize him and lead him to the elders of the city and to the gate of that place,
+21:20 and say to the elders of the city: This our son is self-willed and disobedient and does not obey our voice, and is a glutton and drunkard.
+21:21 Then all the people of that same city shall stone him, that he die; and so you shall put the evil one away from you, that all Jsrael hear it and be afraid.
+21:22 When anyone has done a sin that is worthy of death, and is so put to death that one hangs him on a wood,
+21:23 then his corpse shall not remain overnight on the wood, but you shall bury him on that same day; for one hanged is cursed with God; so that you do not defile your land that the LORD your God gives you as an inheritance.
+XREF: Gal. 3.

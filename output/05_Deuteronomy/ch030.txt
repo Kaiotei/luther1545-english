@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 30
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+30:1 Now when all this comes over you, whether it be the blessing or the curse that I have laid before you, and you go into your heart, wherever you are among the heathen to which the LORD your God has thrust you,
+30:2 and turn to the LORD your God, that you obey his voice, you and your children, with your whole heart and with your whole soul, in all that I command you today,
+30:3 then the LORD your God will turn your captivity and have mercy on you, and will gather you again out of all peoples to which the LORD your God has scattered you.
+XREF: Psal. 106.
+30:4 If you were thrust out to the end of heaven, yet the LORD your God will gather you from there and fetch you from there.
+30:5 And he will bring you into the land that your fathers have possessed, and you will take it; and he will do you good and multiply you beyond your fathers.
+30:6 And the LORD your God will circumcise your heart and the heart of your seed, that you love the LORD your God with your whole heart and with your whole soul, so that you may live.
+30:7 But all these curses the LORD your God will lay on your enemies and on those who hate and persecute you.
+XREF: Rom. 2.; Jere. 4.
+30:8 But you will turn and obey the voice of the LORD, that you do all his commandments that I command you today.
+30:9 And the LORD your God will give you fortune in all the works of your hands, in the fruit of your body, in the fruit of your livestock, in the fruit of your land, that it come to your good. For the LORD will turn, that he rejoice over you for your good, as he has rejoiced over your fathers,
+NOTE: For the godless also have honor and goods well enough, often more than the saints, but to their own and others' ruin, etc.
+30:10 because you obey the voice of the LORD your God, to keep his commandments and rights that stand written in the book of this law, if you will turn to the LORD your God with your whole heart and with your whole soul.
+30:11 For the commandment that I command you today is not hidden from you, nor too far,
+30:12 nor in heaven, that you might say, Who will go up to heaven for us and fetch it for us, that we hear it and do it?
+30:13 It is also not beyond the sea, that you might say, Who will go over the sea for us and fetch it for us, that we hear it and do it?
+30:14 For the word is very near you, in your mouth and in your heart, that you do it.
+XREF: Rom. 10.
+30:15 See, I have laid before you today life and good, death and evil,
+30:16 in that I command you today that you love the LORD your God and walk in his ways, and keep his commandments, laws, and rights, and may live and be multiplied, and the LORD your God bless you in the land into which you move to take it.
+30:17 But if you turn your heart and do not obey, but let yourself be led astray, so that you worship other gods and serve them,
+30:18 then I proclaim to you today that you will perish and not remain long in the land into which you move over the Jordan to take it.
+30:19 I take heaven and earth as witnesses over you today: I have laid before you life and death, blessing and curse, that you choose life, and you and your seed may live,
+30:20 that you love the LORD your God and obey his voice and cling to him. For that is your life and your long age, that you dwell in the land that the LORD has sworn to your fathers Abraham, Jsaac, and Jacob to give them.

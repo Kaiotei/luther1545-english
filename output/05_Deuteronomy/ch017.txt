@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 17
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 You shall offer to the LORD your God no ox or sheep that has a defect or anything evil on it; for it is an abomination to the LORD your God.
+XREF: Deut. 15.; Leui. 22.
+17:2 When among you, within one of the gates that the LORD your God will give you, a man or woman is found who does evil before the eyes of the LORD your God, so that he transgresses his covenant,
+17:3 and goes and serves other gods and worships them, whether it be sun or moon or any host of heaven, which I have not commanded,
+17:4 and it is told to you and you hear it, then you shall ask well after it. And if you find that it is certainly true that such an abomination has happened in Jsrael,
+17:5 then you shall lead out that same man or that same woman who have done such evil to your gate, and you shall stone them to death.
+17:6 At the mouth of two or three witnesses whoever is worthy of death shall die; but at the mouth of one witness he shall not die.
+17:7 The hand of the witnesses shall be the first to kill him, and after that the hand of all the people, so that you put the evil one away from you.
+XREF: Deut. 19.; Num. 35.; Deut. 21.
+17:8 When a matter in judgment will be too hard for you, between blood and blood, between dealing and dealing, between harm and harm, and whatever quarrelsome matters there are within your gates, then you shall get up and go up to the place that the LORD your God will choose for you,
+17:9 and come to the priests, the Levites, and to the judge who will be at the time, and ask; they shall pronounce the verdict for you.
+17:10 And you shall do according to what they tell you at the place that the LORD has chosen, and keep it, that you do according to all that they will teach you.
+17:11 According to the law that they teach you, and according to the right that they tell you, you shall hold yourself, that you do not turn aside from it, neither to the right nor to the left.
+17:12 And if anyone would act presumptuously, so that he does not obey the priest who stands there in the office of the LORD your God, or the judge, he shall die, and you shall put the evil one away from Jsrael,
+17:13 so that all the people hear and be afraid, and no longer be presumptuous.
+17:14 When you come into the land that the LORD your God will give you, and take it and dwell in it, and will say, I will set a king over me, as all the peoples round about me have,
+NOTE: Choosing of a king, etc.
+17:15 then you shall set him as king over you whom the LORD your God will choose. But from among your brothers you shall set one as king over you; you cannot set any foreigner over you who is not your brother.
+17:16 Alone, that he not keep many horses, and not lead the people back into Egypten for the sake of the multitude of horses, since the LORD has told you that you shall henceforth not come back by this way.
+17:17 He shall also not take many wives, so that his heart not be turned away; and he shall also not gather much silver and gold.
+XREF: 1. Reg. 8.
+17:18 And when he will now sit on the throne of his kingdom, he shall take this second law from the priests, the Levites, and have it written in a book.
+17:19 That shall be with him, and he shall read in it his life long, so that he learn to fear the LORD his God, that he keep all the words of this law and these rights, that he do according to them.
+17:20 He shall not lift up his heart over his brothers, and shall not turn aside from the commandment, neither to the right nor to the left, so that he prolong his days in his kingdom, he and his children in Jsrael.

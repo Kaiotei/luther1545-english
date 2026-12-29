@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 5
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 When a soul would sin, so that he hears a curse and he is witness of it, whether he has seen or come to know it, and has not declared it, he is guilty of a misdeed.
+5:2 Or when a soul touches anything unclean, whether it be a carcass of an unclean animal or livestock, or of vermin, and did not know it, he is unclean and has become guilty.
+5:3 Or when he touches an unclean human, in whatever kind of uncleanness the human can become unclean, and did not know it, and becomes aware of it, he has become guilty.
+5:4 Or when a soul swears, so that it slips out of his mouth, to do harm or good, as indeed an oath may slip from a human before he considers it, and becomes aware of it, he has become guilty in one of these.
+5:5 Now if it happens that he has become guilty in one of these, and acknowledges that he has sinned in it,
+5:6 then he shall bring for his guilt, for this his sin that he has done, to the LORD from the herd, a sheep or mother-goat, as a sin offering. So the priest shall reconcile his sin for him.
+5:7 But if he is not able for a sheep, then let him bring to the LORD for his guilt that he has done two turtledoves or two young doves, the first as a sin offering, the other as a burnt offering.
+5:8 And let him bring them to the priest. He shall make the first a sin offering, and pinch off its head behind the neck, and not break it off,
+5:9 and sprinkle with the blood of the sin offering on the side of the altar, and let the rest of the blood bleed out at the bottom of the altar. That is the sin offering.
+5:10 But the other he shall make a burnt offering, according to its right. And so the priest shall reconcile for him his sin that he has done, so it will be forgiven him.
+5:11 But if he is not able for two turtledoves or two young doves, then let him bring for his sin his offering, a tenth part of an Ephi of fine flour as a sin offering. But he shall lay no oil on it nor put frankincense on it, for it is a sin offering.
+5:12 And he shall bring it to the priest. But the priest shall take a hand full of it as a remembrance, and burn it on the altar as a fire to the LORD; that is a sin offering.
+5:13 And so the priest shall reconcile for him his sin that he has done, so it will be forgiven him. And it shall be the priest's, like a food offering.
+5:14 And the LORD spoke with Mose and said,
+5:15 When a soul trespasses, so that it errs by oversight and sins against what is consecrated to the LORD, it shall bring its guilt offering to the LORD, a ram without blemish from the herd, which is worth two shekels of silver according to the shekel of the sanctuary, as a guilt offering.
+5:16 In addition, what he has sinned against the consecrated thing he shall give back, and give the fifth part over and above it, and give it to the priest. He shall reconcile him with the ram of the guilt offering, so it will be forgiven him.
+5:17 When a soul sins and does against any commandment of the LORD what it should not do, and has not known it, it has become guilty and is guilty of a misdeed.
+5:18 And he shall bring a ram from the herd without blemish, which is worth a guilt offering, to the priest. He shall reconcile for him his ignorance that he has done and did not know, so it will be forgiven him.
+5:19 That is the guilt offering that he owes as forfeit to the LORD.
+5:20 And the LORD spoke with Mose and said,
+5:21 When a soul would sin and trespass against the LORD, so that he denies to his fellow human what he entrusted to him, or what was put into his faithful hand, or what he has taken by force, or brought to himself with wrong,
+5:22 or has found what was lost, and denies such with a false oath, as it is any one of these in which a human sins against his neighbor;
+5:23 now if it happens that he so sins and becomes guilty, then he shall give back what he took by force, or brought to himself with wrong, or what was entrusted to him, or what he has found,
+5:24 or about which he swore the false oath; that he shall give all back whole, and in addition give the fifth part over it, to him whose it was, on the day when he gives his guilt offering.
+5:25 But for his guilt he shall bring to the LORD, to the priest, a ram from the herd without blemish, which is worth a guilt offering.
+5:26 So the priest shall reconcile him before the LORD, so it will be forgiven him, all that he has done in which he has become guilty.
+XREF: Num. 5.

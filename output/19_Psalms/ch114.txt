@@ -1,0 +1,17 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 114
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+114:1 When Jsrael went out of Egypt, the house of Jacob out of the strange people,
+XREF: Exo. 13.
+114:2 then Juda became his sanctuary, Jsrael his dominion.
+114:3 The sea saw and fled; the Jordan turned back.
+114:4 The mountains leaped like the rams, the hills like the young sheep.
+114:5 What ailed you, you sea, that you fled? And you Jordan, that you turned back?
+114:6 You mountains, that you leaped like the rams, you hills, like the young sheep?
+114:7 Before the LORD the earth quaked, before the God of Jacob,
+114:8 who turns the rock into a water-lake, and the stones into springs of water.

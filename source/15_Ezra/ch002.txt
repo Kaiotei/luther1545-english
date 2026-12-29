@@ -1,0 +1,79 @@
+# Luther 1545 (Letzte Hand) — Ezra (Esra) 2
+# German short name: Esr
+# Folder: 15_Ezra
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 DJS sind die Kinder aus den Landen / die er auff zogen aus dem Gefengnis / die NebucadNezar der könig zu Babel hatte gen Babel gefürt / vnd wider gen Jerusalem vnd in Juda kamen / ein jglicher in seine Stad.
+NOTE: Summa der / so nach den 70. jaren aus dem Gefengnis zu Babel erauff gezogen sind etc.
+2:2 Vnd kamen mit Serubabel / Jesua / Nehemja / Seraja / Reelja / Mardochai / Bilsan / Mispar / Bigeuai / Rehum vnd Baena. Dis ist nu die zal der Menner des volcks Jsrael.
+2:3 Der kinder Parees / zwey tausent / hundert vnd zwey vnd siebenzig.
+2:4 Der kinder Sephatja / drey hundert vnd zwey vnd siebenzig.
+2:5 Der kinder Arah / sieben hundert vnd fünff vnd siebenzig.
+2:6 Der kinder PahathMoab vnter der kindern Jesua / Joab / zwey tausent / acht hundert vnd zwelffe.
+2:7 Der kinder Elam / tausent zwey hundert vnd vier vnd funffzig.
+2:8 Der kinder Sathu / neunhundert vnd fünff vnd vierzig.
+2:9 Der kinder Sacai / sieben hundert vnd sechzig.
+2:10 Die kinder Bani / sechs hundert vnd zwey vnd vierzig.
+2:11 Der kinder Bebai / sechs hundert vnd drey vnd zwenzig.
+2:12 Der kinder Asgad / tausent zwey hundert vnd zwey vnd zwenzig.
+2:13 Der kinder Adonikam / sechs hundert vnd sechs vnd sechzig.
+2:14 Der kinder Bigeuai / zwey tausent vnd sechs vnd funffzig.
+2:15 Der kinder Adin / vier hundert vnd vier vnd funffzig.
+2:16 Der kinder Ater von Hiskia / acht vnd neuntzig.
+2:17 Der kinder Bezai / drey hundert vnd drey vnd zwenzig.
+2:18 Der kinder Jorah / hundert vnd zwelffe.
+2:19 Der kinder Hasum / zwey hundert vnd drey vnd zwenzig.
+2:20 Der kinder Gibbar / fünff vnd neunzig.
+2:21 DER kinder Bethlehem / hundert vnd drey vnd zwenzig.
+2:22 Der menner Nethopha / sechs vnd funffzig.
+2:23 Der menner von Anathoth / hundert vnd acht vnd zwenzig.
+2:24 Der kinder Asmaueth / zwey vnd vierzig.
+2:25 Der kinder von KiriathArim / Caphira vnd Beeroth / sieben hundert vnd drey vnd vierzig.
+2:26 Der kinder von Rama vnd Gaba / sechs hundert vnd ein vnd zwenzig.
+2:27 Der menner von Michmas / hundert vnd zwey vnd zwenzig.
+2:28 Der menner von BethEl vnd Ai / zwey hundert vnd drey zwenzig.
+2:29 Der kinder Nebo / zwey vnd funffzig.
+2:30 Der menner von Magbis / hundert vnd sechs vnd funffzig.
+2:31 Der kinder des andern Elam / tausent zwey hundert vnd vier vnd funffzig.
+2:32 Der kinder Harim / drey hundert vnd zwenzig.
+2:33 Der kinder LodHadid vnd Ono / sieben hundert vnd fünff vnd zwenzig.
+2:34 Der kinder Jereho / drey hundert vnd fünff vnd vierzig.
+2:35 Der kinder Senaa / drey tausent / sechs hundert vnd dreissig.
+2:36 DEr Priester. Der kinder Jedaia vom hause Jesua / neun hundert vnd drey vnd siebenzig.
+2:37 Der kinder Jmmer / tausent vnd zwey vnd funffzig.
+2:38 Der kinder Pashur / tausent zwey hundert vnd sieben vnd vierzig.
+2:39 Der kinder Harim / tausent vnd siebenzehen.
+2:40 Der Leuiten. Der kinder Jesua vnd Kadmiel von den kindern Hodauja / vier vnd siebenzig.
+2:41 Der Senger. Der kinder Assaph / hundert vnd acht vnd zwenzig.
+2:42 Der kinder der Thorhüter / die kinder Sallum / die kinder Ater / die kinder Talmon / die kinder Akub / die kinder Hatita / vnd die kinder Sobai / aller sampt hundert vnd neun vnd dreissig.
+2:43 DEr Nethinim. Die kinder Ziha / die kinder Hasupha / die kinder Tabaoth /
+2:44 die kinder Keros / die kinder Siehha / die kinder Padon /
+2:45 die kinder Lebana /
+2:46 die kinder Hagaba / die kinder Akub / die kinder Hagab / die kinder Samlai / die kinder Hanan /
+2:47 die kinder Giddel / die kinder Gahar / die kinder Reaia /
+2:48 die kinder Rezin / die kinder Nekoda / die kinder Gasam /
+2:49 die kinder Vsa / die kinder Passeah / die kinder Bessai /
+2:50 die kinder Asna / die kinder Meunim / die kinder Nephussim /
+2:51 die kinder Bakbuk / die kinder Hakupha / die kinder Harhur /
+2:52 die kinder Bazeluth / die kinder Mehira / die kinder Harsa /
+2:53 die kinder Barkom / die kinder Sissera / die kinder Thamah /
+2:54 die kinder Neziah / die kinder Hatipha.
+2:55 DJE kinder der knechte Salomo. Die kinder Sotai / die kinder Sophereth / die kinder Pruda /
+2:56 die kinder Jaela / die kinder Darkon / die kinder Giddel /
+2:57 die kinder Sephatja / die kinder Hattil / die kinder Pochereth von Zebaim / die kinder Ami.
+2:58 Aller Nethinim / vnd kinder der knechte Salomo waren zu samen drey hundert vnd zwey vnd neunzig.
+2:59 VND diese zogen auch mit er auff / Mithel / Melah / Thel / Harsa / Cherub / Addon vnd Jmmer / Aber sie kundten nicht anzeigen jrer Veter haus noch jren Samen / ob sie aus Jsrael weren.
+2:60 Die kinder Delaia / die kinder Tobia / die kinder Nekoda / sechs hundert vnd zwey vnd funffzig.
+2:61 Vnd von den kindern der Priester / die kinder Habaja / die kinder Hakoz / die kinder Barsillai / der aus den töchtern Barsillai des Gileaditers ein weib nam / vnd ward vnter derselben namen genennet.
+2:62 Die selben suchten jre geburt Register / vnd funden keine / darumb wurden sie vom Priesterthum los.
+2:63 Vnd Hathirsatha sprach zu jnen / Sie solten nicht essen vom Allerheiligsten / bis ein Priester stünde mit dem Liecht vnd Recht. Exod. 28.
+2:64 DER gantzen Gemeine / wie ein man / war zwey vnd vierzig tausent / drey hundert vnd sechzig.
+2:65 Ausgenomen jre Knechte vnd Megde / der waren sieben tausent / drey hundert vnd sieben vnd dreissig / Vnd hatten zwey hundert Senger vnd Sengerin /
+2:66 Sieben hundert vnd sechs vnd dreissig Ros / zwey hundert vnd fünff vnd vierzig Meuler /
+2:67 vier hundert vnd fünff vnd dreissig Kamelen / vnd sechs tausent / sieben hundert vnd zwenzig Esel.
+2:68 VND etliche der öbersten Veter / da sie kamen zum Hause des HERRN zu Jerusalem / wurden sie freiwillig zum hause Gottes / das mans setzte auff seine Stet /
+2:69 vnd gaben nach jrem vermügen zum Schatz ans werck / ein vnd sechzig tausent Gülden / vnd fünff tausent pfund Silbers / vnd hundert Priesterröcke.
+2:70 Also setzten sich die Priester vnd die Leuiten / vnd etliche des Volcks / vnd die Senger vnd die Thorhüter vnd die Nethinim in jre Stedte / vnd alles Jsrael in seine Stedte.

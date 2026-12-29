@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 6
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 Take heed of your alms, that you not give them before the people, that you be seen by them. Otherwise you have no reward with your Father in heaven.
+6:2 When you now give alms, you shall not have it trumpeted before you, as the hypocrites do, in the schools and on the streets, so that they be praised by the people. Truly I say to you, they have their reward away.
+6:3 But when you give alms, let not your left hand know what the right does,
+6:4 so that your alms be hidden, and your Father, who sees into the hidden, will repay you openly.
+6:5 And when you pray, you shall not be like the hypocrites, who like to stand and pray in the schools, and at the corners, and on the streets, so that they be seen by the people. Truly I say to you, they have their reward away.
+6:6 But when you pray, go into your little chamber, and shut the door, and pray to your Father in the hidden, and your Father, who sees into the hidden, will repay you openly.
+6:7 And when you pray, you shall not babble much, like the heathen. For they think they will be heard if they make many words.
+6:8 Therefore you shall not make yourselves like them. Your Father knows what you need, before you ask him.
+6:9 Therefore you shall pray thus: Our Father in heaven. Your name be sanctified.
+6:10 Your kingdom come. Your will be done, on earth as in heaven.
+6:11 Give us our daily bread today.
+6:12 And forgive us our debts, as we forgive our debtors.
+6:13 And lead us not into temptation. But redeem us from the evil. For yours is the kingdom, and the power, and the glory, into eternity. Amen.
+6:14 For if you forgive humans their failings, then your heavenly Father will also forgive you.
+6:15 But if you do not forgive humans their failings, then your Father will also not forgive you your failings.
+XREF: Luc. 11; Mar. 11.
+6:16 When you fast, you shall not look sour, like the hypocrites. For they distort their faces, so that they appear before the people with their fasting. Truly I say to you, they have their reward away.
+NOTE: Fasting.
+6:17 But when you fast, anoint your head, and wash your face,
+6:18 so that you not appear before the people with your fasting, but before your Father, who is hidden, and your Father, who sees into the hidden, will repay you openly.
+6:19 You shall not gather treasures for yourselves on earth, where the moths and the rust eat them, and where the thieves dig after them and steal.
+NOTE: Gathering treasures.
+6:20 But gather for yourselves treasures in heaven, where neither moths nor rust eat them, and where the thieves do not dig after them, nor steal.
+6:21 For where your treasure is, there your heart is also.
+XREF: Luc. 12.
+6:22 The eye is the body's light. If your eye is single, then your whole body will be light.
+6:23 But if your eye is a rogue, then your whole body will be dark. But if the light that is in you is darkness, how great then will the darkness itself be?
+XREF: Luc. 11.
+6:24 No one can serve two lords. Either he will hate the one and love the other, or he will hang on to one and despise the other. You cannot serve God and Mammon.
+6:25 Therefore I say to you, do not worry for your life, what you will eat and drink, nor for your body, what you will put on. Is not the life more than the food, and the body more than the clothing?
+6:26 Look at the birds under the heaven. They do not sow, they do not harvest, they do not gather into the barns. And your heavenly Father still feeds them. Are you not then much more than they?
+6:27 Who among you can add one ell to his length, even if he worries about it?
+XREF: Luc. 16; Luc. 12.
+6:28 And why do you worry for the clothing? Look at the lilies on the field, how they grow. They do not work, nor do they spin.
+6:29 I say to you, that even Salomon in all his glory was not clothed as one of these.
+6:30 If then God thus clothes the grass on the field, which yet stands today and tomorrow is thrown into the oven, should he not do that much more for you, you little-believers?
+6:31 Therefore you shall not worry and say, What will we eat? What will we drink? With what will we clothe ourselves?
+6:32 After all such things the heathen strive. For your heavenly Father knows that you need all of it.
+6:33 Strive first after the kingdom of God, and after his righteousness. Then all such things will fall to you.
+6:34 Therefore do not worry for the next morning. For the morning day will worry for what is its own. It is enough that each day have its own plague.
+NOTE: That is, daily work. And he means, it is enough that we work daily. We shall not worry further.

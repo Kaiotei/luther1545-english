@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Deuteronomy (5. Mose) 6
+# German short name: 5Mo
+# Folder: 05_Deuteronomy
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 But these are the laws and commandments and rights that the LORD your God has commanded, that you shall learn them and do them in the land to which you move to take it,
+6:2 that you fear the LORD your God and keep all his rights and commandments that I command you, you and your children and your children's children, all your life-days, so that you live long.
+6:3 Jsrael, you shall hear and keep it, that you do it, so that it go well with you and you be greatly multiplied, as the LORD, the God of your fathers, has spoken to you: a land in which milk and honey flow.
+6:4 Hear, Jsrael, the LORD our God is a single LORD.
+6:5 And you shall love the LORD your God with your whole heart, with your whole soul, with all your strength.
+6:6 And these words that I command you today you shall take to heart,
+6:7 and you shall sharpen them into your children, and speak of them when you sit in your house, or go on the way, when you lie down or get up.
+NOTE: Always drive and practice them, that they do not rust nor grow dark, but always remain new and bright in memory and word. For the more one handles God's word, the brighter and newer it becomes, and it is rightly said, the longer the dearer. But where one does not drive it, it is soon forgotten and powerless, etc.
+6:8 And you shall bind them as a sign on your hand, and they shall be a memorial before your eyes.
+6:9 And you shall write them over the posts of your house and on the gates.
+XREF: Matt. 4.; Matt. 22.; Deut. 11.
+6:10 Now when the LORD your God will bring you into the land that he has sworn to your fathers Abraham, Jsaac, and Jacob to give you, great and fine cities that you have not built,
+6:11 and houses full of all good things that you have not filled, and hewn-out wells that you have not hewn out, and vineyards and olive groves that you have not planted, so that you eat and become full,
+6:12 then guard yourself, that you do not forget the LORD, who has led you out of Egypt-land, out of the house of service,
+6:13 but you shall fear the LORD your God and serve him, and swear by his name.
+6:14 And you shall not follow other gods of the peoples who are round about you.
+6:15 For the LORD your God is a zealous God among you, so that the wrath of the LORD your God not grow fierce over you and destroy you from the earth.
+XREF: Josu. 24.; Matt. 4.
+6:16 You shall not tempt the LORD your God, as you tempted him at Massa,
+6:17 but you shall keep the commandments of the LORD your God, and his testimonies and his rights that he has commanded,
+6:18 that you do what is right and good before the eyes of the LORD, so that it go well with you, and you go in and take the good land that the LORD has sworn to your fathers,
+6:19 that he chase away all your enemies before you, as the LORD has spoken.
+6:20 Now when your son will ask you today or tomorrow and say: What kind of testimonies, commandments, and rights are these that the LORD our God has commanded you?
+6:21 then you shall say to your son: We were servants of Pharao in Egypten, and the LORD led us out of Egypten with a mighty hand,
+6:22 and the LORD did great and evil signs and wonders over Egypten and Pharao and all his house before our eyes,
+6:23 and led us out from there, so that he lead us in and give us the land that he had sworn to our fathers.
+6:24 And the LORD has commanded us to do according to all these rights, that we fear the LORD our God, so that it go well with us all our life-days, as it goes today.
+6:25 And it will be our righteousness before the LORD our God if we keep and do all these commandments as he has commanded us.

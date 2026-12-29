@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Exodus (2 Mose) 34
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+34:1 VND der HERR sprach zu Mose / Hawe dir zwo steinern Tafeln / wie die ersten waren / das ich die wort darauff schreibe / die in den ersten Tafeln waren / welche du zubrochen hast.
+NOTE: II. steinern Tafeln.
+34:2 Vnd sey morgen bereit / das du früe auff den berg Sinai steigest / vnd daselbs zu mir tretest auff des Berges spitzen.
+34:3 Vnd las niemand mit dir hin auff steigen / das niemand gesehen werde vmb den gantzen Berg her / Auch kein schaf noch rind las weiden gegen diesem Berg.
+XREF: Deut. 10.
+34:4 VND Mose hieb zwo steinern Tafeln / wie die ersten waren. Vnd stund des morgens früe auff / vnd steig auff den berg Sinai / wie jm der HERR geboten hatte / vnd nam die zwo steinern Tafeln in seine hand.
+34:5 Da kam der HERR ernider in einer Wolcken / vnd trat daselbs bey jn / vnd prediget von des HERRN Namen.
+NOTE: Mose beschreibet hie das Geheimnis / Das Christus der HERR sey / der fur jm (das ist fur dem Volck des Gesetzes) werde vbergehen / vnd predigen / das alle Welt sündig / allein aus gnaden selig müsse werden / wie er droben Ca. 33. sagt / Wem ich gnedig bin / dem bin ich gnedig / das ist / Es sol mir keiner mit wercken abuerdienen / Es sol gnade sein vnd kein anders etc. Wie denn des Euangelij predigt gleich also leret.
+34:6 Vnd da der HERR fur seinem angesicht vbergieng / rieff er / HERR / HERR / Gott barmhertzig vnd gnedig / vnd gedültig / vnd von grosser gnad vnd trew /
+NOTE: Mose Gebet.
+34:7 Der du beweisest gnade in tausent Gelied / vnd vergibst missethat / vbertretung vnd sünde. Vnd fur welchem niemand vnschüldig ist / Der du die missethat der Veter heimsuchest auff Kinder vnd Kinds kinder / bis ins dritte vnd vierde Gelied.
+XREF: Psal. 86.; Psal. 103.; Psal. 145.; Psal. 143.
+34:8 VND Mose neiget sich eilend zu der erden / vnd betet jn an /
+34:9 vnd sprach / Hab ich HERR gnade fur deinen augen funden / So gehe der HERR mit vns / Denn es ist ein halsstarrig Volck / Das du vnser missethat vnd sünden gnedig seiest / vnd lassest vns dein Erbe sein.
+34:10 VND er sprach / Sihe / Jch wil einen Bund machen fur alle deinem Volck / vnd wil Wunder thun / der gleichen nicht geschaffen sind in allen Landen / vnd vnter allen Völckern / vnd alles Volck / dar vnter du bist / sol sehen des HERRN werck / Denn wunderbarlich sols sein / das ich bey dir thun werde.
+34:11 HAlt / was ich dir heute gebiete / Sihe / Jch wil fur dir her ausstossen die Amoriter / Cananiter / Hethiter / Pheresiter / Heuiter / vnd Jebusiter.
+NOTE: Kirchen Rechte.
+34:12 Hüt dich / das du nicht einen Bund machest mit den Einwonern des Lands / da du ein kompst / das sie dir nicht ein Ergernis vnter dir werden.
+34:13 Sondern jre Altar soltu vmbstürtzen / vnd jre Götzen zubrechen / vnd jre Haine ausrotten.
+34:14 Denn du solt kein andern Gott anbeten / Denn der HERR heisst ein Eiuerer / darumb das er ein eiueriger Gott ist /
+34:15 Auff das / wo du ein Bund mit des landes Einwonern machest / vnd wenn sie huren jren Göttern nach / vnd opffern jren Göttern / das sie dich nicht laden / vnd du von jrem Opffer essest /
+34:16 vnd nemest deinen Sönen jre Töchter zu Weibern / vnd dieselben denn huren jren Göttern nach / vnd machen deine Söne auch jren Göttern nachhuren.
+XREF: Exo. 23.; Deut. 7.; Num. 25.
+34:17 DV solt dir keine gegossen Götter machen.
+34:18 Das Fest der vngesewrten Brot soltu halten / Sieben tage soltu vngesewrt Brot essen / wie ich dir geboten habe / vmb die zeit des monds Abib / Denn in dem mond Abib / bistu aus Egypten gezogen.
+XREF: Ex. 21.; Ex. 23.
+34:19 ALles was seine Mutter am ersten bricht / ist mein / Was menlich sein wird / in deinem Vieh das seine mutter bricht / es sey Ochsen oder Schaf.
+34:20 Aber den Erstling des esels / soltu mit eim schaf lösen / Wo du es aber nicht lösest / so brich jm das genick. Alle Erstegeburt deiner Söne soltu lösen / Vnd das niemand fur mir lehr erscheine.
+XREF: Ex. 13.; Ex. 22.; Num. 18.
+34:21 SEchs tage soltu erbeiten / am siebenden tage soltu feiren / beide mit pflügen vnd mit erndten.
+34:22 Das Fest der wochen soltu halten mit den Erstlingen der Weitzenerndte / Vnd das Fest der Einsamlung / wenn das jar vmb ist.
+XREF: Exo. 20.; Exo. 23.; Exo. 35.
+34:23 DRey mal im jar sol alle Mansnamen erscheinen fur dem Herrscher / dem HERRN vnd Gott Jsrael.
+34:24 Wenn ich die Heiden fur dir ausstossen / vnd deine Grentze weitern werde / sol niemand deines Landes begeren / die weil du hin auff gehest drey mal im jar zu erscheinen fur dem HERRN deinem Gott.
+34:25 DV solt das blut meines Opffers nicht opffern auff dem gesewrten brot / Vnd das opffer des Osterfests / sol nicht vber nacht bleiben bis an den morgen.
+XREF: Exo. 23.
+34:26 DAs Erstling von den ersten Früchten deines Ackers soltu in das Haus des HERRN deines Gottes bringen. Du solt das Bröcklin nicht kochen / wens noch an seiner mutter milch ist.
+XREF: Exo. 23.; Deut. 14.; Deut. 26.
+34:27 VND der HERR sprach zu Mose / Schreib diese wort / Denn nach diesen worten / hab ich mit dir vnd mit Jsrael einen Bund gemacht.
+34:28 Vnd er war alda bey dem HERRN vierzig tage vnd vierzig nacht / vnd ass kein brot / vnd tranck kein wasser. Vnd er schreib auff die Tafeln solchen Bund / die zehen wort.
+XREF: Exo. 24.
+34:29 Da nu mose vom berge sinai gieng / hatte er die zwo Tafeln des Zeugnis in seiner hand / vnd wuste nicht das die haut seines Angesichts glentzet / dauon das er mit jm geredt hatte.
+34:30 Vnd da Aaron vnd alle kinder Jsrael sahen / das die haut seines Angesichts glentzet / furchten sie sich zu jm zu nahen.
+34:31 Da rieff jnen Mose / Vnd sie wandten sich zu jm / beide Aaron vnd alle Obersten der gemeine / vnd er redte mit jnen.
+34:32 Darnach naheten alle kinder Jsrael zu jm / Vnd er gebot jnen alles / was der HERR mit jm geredt hatte auff dem berge Sinai.
+34:33 Vnd wenn er solchs alles mit jnen redte / legt er eine Decke auff sein angesicht.
+34:34 Vnd wenn er hin ein gieng fur den HERRN / mit jm zu reden / thet er die Decke abe / bis er wider eraus gieng / Vnd wenn er eraus kam / vnd redet mit den kindern Jsrael was jm geboten war /
+34:35 so sahen denn die kinder Jsrael sein angesicht an / wie das die haut seines Angesichts glentzet / So thet er die Decke wider auff sein angesicht / bis er wider hin ein gieng / mit jm zu reden.
+XREF: 2. Cor. 3.

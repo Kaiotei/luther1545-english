@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — Luke (Lukas) 17
+# German short name: Lk
+# Folder: 42_Luke
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+17:1 But he said to his disciples, It is impossible that offenses not come. But woe to the one through whom they come.
+17:2 It would be more useful for him that one hang a millstone on his neck, and throw him into the sea, than that he offend one of these little ones.
+17:3 Guard yourselves. If your brother sins against you, then punish him. And if he betters himself, forgive him.
+17:4 And if he would sin against you seven times in the day, and seven times in the day come back to you, and say, I regret it, then you shall forgive him.
+XREF: Mat. 24; Mar. 13.
+17:5 And the apostles said to the Lord, Strengthen the faith for us.
+17:6 But the Lord said, If you have faith as a mustard-seed, and say to this mulberry-tree, Tear yourself out, and set yourself into the sea, then it will be obedient to you.
+XREF: Mat. 17; Mar. 11.
+17:7 Which is among you, who has a servant who plows for him, or pastures the livestock, that, when he comes home from the field, he say to him, Go quickly, and set yourself at table?
+17:8 Is it not thus, that he says to him, Prepare, that I eat at evening. Gird yourself, and serve me, until I eat and drink. After that you also shall eat and drink.
+17:9 Does he also thank that same servant, that he has done what was commanded him? I do not think so.
+17:10 So also you. When you have done everything that is commanded you, then say, We are useless servants. We have done what we were bound to do.
+NOTE: Here Christ speaks in the most simple way of outward works, in a human manner. For otherwise no one can do before God as much as he owes, who does not let himself be content with works before him.
+17:11 And it happened, when he traveled toward Jerusalem, he went through the midst of Samaria and Galilean.
+17:12 And when he came into a market-town, ten men with the setting-out met him, who stood from afar,
+17:13 and lifted their voice, and said, Jhesu, dear master, have mercy on us.
+17:14 And when he saw them, he said to them, Go, and show yourselves to the priests. And it happened, as they went, they became clean.
+17:15 But one among them, when he saw that he had become healthy, turned back, and praised God with a loud voice,
+17:16 and fell on his face at his feet, and thanked him. And that one was a Samaritan.
+17:17 But Jhesus answered and said, Were not ten of you made clean? But where are the nine?
+17:18 Has no one else been found who turned back, and gave God the honor, except this foreigner?
+17:19 And he said to him, Stand up, go. Your faith has helped you.
+17:20 But when he was asked by the Pharisees, When does the kingdom of God come? he answered them and said, The kingdom of God does not come with outward gestures.
+NOTE: That is, God's kingdom does not stand in works that are bound to place, food, clothes, time, person, but free in faith and love.
+17:21 One will also not say, See, here, or there it is. For see, the kingdom of God is inwardly in you.
+17:22 But he said to the disciples, The time will come that you will desire to see one day of the son of man, and you will not see it.
+17:23 And they will say to you, See here, see there. Do not go there, and do not follow either.
+17:24 For as the lightning flashes above from heaven, and lights over everything that is under heaven, so the son of man will be on his day.
+17:25 But first he must suffer much, and be rejected by this generation.
+XREF: Mat. 24; Mar. 13.
+17:26 And as it happened in the times of Noe, so it will also happen in the days of the son of man.
+17:27 They ate, they drank, they courted, they let themselves be courted, until the day when Noe went into the chest, and the sin-flood came, and brought them all to ruin.
+17:28 Likewise, as it happened in the times of Lot. They ate, they drank, they bought, they sold, they planted, they built.
+17:29 But on the day when Lot went out of Sodoma, it rained fire and sulfur from heaven, and brought them all to ruin.
+17:30 In this manner it will also go on the day when the son of man shall be revealed.
+XREF: Mat. 24; Gen. 7; Gen. 19.
+17:31 On that same day, whoever is on the roof, and his household goods are in the house, let him not climb down to fetch the same. Likewise, whoever is on the field, let him not turn back after what is behind him.
+17:32 Remember Lot's wife.
+17:33 Whoever seeks to keep his soul will lose it. And whoever will lose it, he will help it to life.
+XREF: Gen. 19; Matt. 10; Mar. 8; Mat. 24.
+17:34 I say to you, in that same night two will lie on one bed. One will be taken. The other will be left.
+17:35 Two will grind together. One will be taken. The other will be left.
+17:36 Missing, because this verse was not present in Luther's Greek sources.
+17:37 And they answered and said to him, Lord, where then? But he said to them, Where the carcass is, there the eagles also gather.

@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Jeremiah (Jeremia) 39
+# German short name: Jer
+# Folder: 24_Jeremiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+39:1 And it came to pass that Jerusalem was taken. For in the ninth year of Zedekia the king of Juda, in the tenth month, NebucadNezar the king of Babel and all his army came before Jerusalem and besieged it.
+39:2 And in the eleventh year of Zedekia, on the ninth day of the fourth month, they broke into the city,
+NOTE: Jerusalem conquered in the 11th year of Zedekia etc.
+39:3 and all the princes of the king of Babel went in and halted at the Middle Gate, namely, NergalSarEzer, SangarNebo, Sarssechim the chief chamberlain, NergalSarEzer the steward, and all the other princes of the king of Babel.
+XREF: 4. Re. 25; Jere. 52.
+39:4 Now when Zedekia the king of Juda saw them, together with his soldiers, they fled by night out of the city, by the king's garden, through the gate between two walls, and went out through the field.
+39:5 But the army of the Chaldeans pursued them, and overtook Zedekia in the field by Jeriho, and caught him, and brought him to NebucadNezar the king of Babel at Riblath, which lies in the land of Hemath; he pronounced a sentence on him.
+39:6 And the king of Babel had the children of Zedekia killed before his eyes at Riblath, and killed all the princes of Juda.
+39:7 But he had Zedekia's eyes put out, and bound him with chains, to carry him to Babel.
+39:8 And the Chaldeans burned both the king's house and the citizens' houses, and broke down the walls of Jerusalem.
+39:9 But what was still left of the people in the city, and what else had defected to them, NebusarAdan the steward carried away captive to Babel all together.
+39:10 But of the lowly people who had nothing, NebusarAdan the captain left some at that time in the land of Juda, and gave them vineyards and little villages.
+39:11 But NebucadNezar the king of Babel had given NebusarAdan the captain charge concerning Jeremia, and said,
+39:12 Take him, and let him be committed to you, and do him no harm; but as he asks of you, so do with him.
+39:13 Then NebusarAdan the captain, and NebuSasban the chief chamberlain, NergalSarEzer the steward, and all the princes of the king of Babel sent,
+39:14 and had Jeremia fetched out of the court of the prison, and committed him to Gedalja the son of Ahikam, the son of Saphan, that he should lead him out into his house, and he remained among the people.
+NOTE: Gedalja.
+39:15 The word of the LORD had also come to Jeremia while he still lay captive in the court of the prison, and said,
+39:16 Go and tell EbedMelech the Moor, Thus says the LORD Zebaoth, the God of Jsrael, Behold, I will let my words come upon this city for calamity and for no good, and you shall see it at that time.
+NOTE: Ebed Melech
+39:17 But you I will deliver at that time, says the LORD, and you shall not fall to the people of whom you are afraid.
+39:18 For I will help you out of it, so that you do not fall by the sword, but shall carry off your life as a booty, because you have trusted in me, says the LORD.

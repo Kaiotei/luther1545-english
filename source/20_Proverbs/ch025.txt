@@ -1,0 +1,45 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 25
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 DJs sind auch Sprüche Salomo / Die hin zu gesetzt haben die menner Hiskia / des königes Juda.
+25:2 Es ist Gottes ehre / eine sache verbergen / Aber der Könige ehre ist ein sache erforschen.
+NOTE: Jn Gottes Regiment sollen wir nicht klug sein / vnd wissen wöllen / warumb? sondern alles gleuben. Aber im weltlichen Reich / sol ein Herr wissen vnd fragen / warumb? vnd niemand nichts vertrawen.
+25:3 DER Himel ist hoch vnd die Erden tieff / Aber der Könige hertz ist vnerforschlich.
+25:4 Man thu den Schawm vom silber / So wird ein rein Gefess draus.
+25:5 Man thu Gottlos wesen vom Könige / So wird sein thron mit Gerechtigkeit bestetiget.
+25:6 PRange nicht fur dem Könige / Vnd trit nicht an den ort der Grossen.
+25:7 Denn es ist dir besser das man zu dir sage / Trit hie er auff / Denn das du fur dem Fürsten genidrigt wirst / das deine augen sehen müssen.
+XREF: Luc. 14.
+25:8 FAre nicht bald er aus zu zancken / Denn was wiltu hernach machen / wenn du deinen Nehesten geschendet hast?
+25:9 Handel deine Sache mit deim Nehesten / Vnd offenbar nicht eins andern heimligkeit /
+25:10 Auff das dirs nicht vbel spreche / der es höret / vnd dein böse Gerücht nimer ablasse.
+25:11 EJn wort geredt zu seiner zeit / Jst wie gülden Epffel in silbern Schalen.
+NOTE: Als Pomerantzen und Citrin.
+25:12 WEr einen Weisen strafft der jm gehorcht / Das ist wie ein gülden Stirnband vnd gülden Halsband.
+25:13 WJe die külde des schnees zur zeit der Erndte / So ist ein getrewer Bote dem der jn gesand hat / vnd erquickt seines Herrn seele.
+NOTE: Ein trewer Diener oder Vnterthan ist nicht zu bezalen.
+25:14 Wer viel geredt vnd helt nicht / Der ist wie wolcken vnd wind on regen.
+NOTE: Wie die welt thut. Gute wort / vnd nichts da hinden.
+XREF: Sup. 15.
+25:15 DVrch gedult wird ein Fürst versünet / Vnd eine linde Zunge bricht die hertigkeit.
+25:16 Finstu Honig / so iss sein gnug / Das du nicht zu sat werdest / vnd speiest es aus.
+25:17 Entzeuch deinen fus vom hause deines Nehesten / Er möcht dein vberdrüssig vnd dir gram werden.
+25:18 Wer wider seinen Nehesten falsch Zeugnis redet / Der ist ein Spies / Schwert vnd scharffe Pfeil.
+XREF: Sup. 19.
+25:19 Die hoffnung des Verachters zur zeit der not / Jst wie ein fauler Zan vnd gleitender fus.
+25:20 Wer eim bösen hertzen Lieder singet / Das ist wie ein zurissen Kleid im winter / vnd Essig auff der kreiten.
+NOTE: Denn er wird doch erger oder stöltzer dadurch. Vnd mit solchen Leuten ists (wie man sagt) Der erste zorn der beste / Denn er höret doch nicht auff bis er zu letzt einen zorn anrichte.
+25:21 HVngert deinen Feind / so speise jn mit Brot / Dürstet jn / so trencke jn mit wasser.
+XREF: Rom. 12.
+25:22 Denn du wirst kolen auff sein Heubt heuffen / Vnd der HERR wird dirs vergelten.
+25:23 Der Nordwind vertreibt Regen / Vnd sawer sehen heimliche Zungen.
+25:24 Es ist besser im Winckel auff dem dache sitzen / Denn bey eim zenckischen Weibe in einem hause beysamen.
+25:25 EJn gut Gerücht aus fernen Landen / Jst wie kalt wasser einer dürstigen Seele.
+25:26 Ein Gerechter der fur eim Gottlosen fellt / Jst wie ein betrübt brun vnd verderbete quell.
+25:27 Wer zu viel Honig isset / Das ist nicht gut / Vnd wer schweer ding forschet / dem wirds zu schweer.
+25:28 Ein Man der seinen geist nicht haiten kan / Jst wie eine offene Stad on mauren.

@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Romans (Römer) 10
+# German short name: Röm
+# Folder: 45_Romans
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 LIeben Brüder / meines hertzen wundsch ist / vnd flehe auch Gott fur Jsrael / das sie selig werden.
+10:2 Denn ich gebe jnen des zeugnis / das sie eiuern vmb Gott / Aber mit vnuerstand.
+10:3 Denn sie erkennen die Gerechtigkeit nicht / die fur Gott gilt / vnd trachten jre eigene Gerechtigkeit auffzurichten / vnd sind also der gerechtigkeit die fur Gott gilt / nicht vnterthan.
+10:4 Denn Christus ist des Gesetzes ende / Wer an Den gleubet / der ist gerecht.
+10:5 MOses schreibt wol von der gerechtigkeit / die aus dem Gesetz kompt / Welcher Mensch dis thut / der wird drinnen Leben.
+NOTE: Das ist / Er meidet durch eusserliche werck die eusserliche straffe des Gesetzes. Aber das ist nichts fur Gott.
+10:6 Aber die Gerechtigkeit aus dem glauben / spricht also / Sprich nicht in deinem Hertzen / Wer wil hin auff gen Himel faren(Das ist nicht anders / denn Christum her ab holen)
+NOTE: Wer nicht gleubt das Christus gestorben vnd aufferstanden ist / vns von sünden gerecht zu machen / der pricht / Wer ist gen Himel gefaren / vnd in die Tieffe gefaren? Das thun aber die so mit wercken vnd nicht mit glauben wollen gerecht werden / ob sie wol mit dem munde auch also sagen / aber nicht im hertzen. Emphasis est in verbo / im hertzen.
+10:7 Oder / wer wil hin ab in die Tieffe faren? (Das ist nicht anders / denn Christum von den Todten holen)
+10:8 Aber was sagt sie? Das wort ist dir nahe / nemlich in deinem Munde / vnd in deinem Hertzen. Dis ist das wort vom glauben / das wir predigen.
+XREF: Leu. 18; Deut. 30.
+10:9 DEnn so du mit deinem munde bekennest Jhesum / das Er der HErr sey / vnd gleubest in deinem hertzen / das Jn Gott von den Todten aufferwecket hat / so wirstu selig.
+10:10 Denn so man von Hertzen gleubet / so wird man gerecht / Vnd so man mit dem Munde bekennet / so wird man selig.
+10:11 Denn die Schrifft spricht / Wer an Jn gleubet / wird nicht zu schanden werden.
+10:12 Es ist hie kein vnterscheid vnter Jüden vnd Griechen / Es ist aller zu mal ein HERR / reich vber alle / die jn anruffen.
+10:13 Denn wer den Namen des HERRN wird anruffen / sol selig werden.
+XREF: Jesa. 28; Joel. 2.
+10:14 WJe sollen sie aber anruffen / an den sie nicht gleuben? Wie sollen sie aber gleuben / von dem sie nichts gehört haben? Wie sollen sie aber hören on Prediger?
+10:15 Wie sollen sie aber predigen / wo sie nicht gesand werden? Wie denn geschrieben stehet / Wie lieblich sind die Füsse dere / die den Friede verkündigen / die das Gute verkündigen.
+10:16 Aber sie sind nicht alle dem Euangelio gehorsam. Denn Jsaias spricht / HERR / Wer gleubet vnserm predigen?
+10:17 So kompt der glaube aus der predigt / Das predigen aber durch das wort Gottes.
+10:18 Jch sage aber / Haben sie es nicht gehöret? Zwar es ist je in alle Land ausgegangen jrer schall / vnd in alle Welt jre wort.
+XREF: Jesa. 52; Jesa. 53; Psal. 19.
+10:19 JCh sage aber / Hat es Jsrael nicht erkand? Der erste Moses spricht / Jch wil euch eiuern machen vber dem / das nicht mein Volck ist / vnd vber einem vnuerstendigen volck wil ich euch erzürnen.
+10:20 Jsaias aber darff wol so sagen / Jch bin erfünden von denen / die mich nicht gesucht haben / vnd bin erschienen denen / die nicht nach mir gefragt haben.
+10:21 Zu Jsrael aber spricht er / Den gantzen tag habe ich meine Hende ausgestrecket / zu dem Volck / das jm nicht sagen lesset / vnd widerspricht.
+XREF: Deut. 32; Jesa. 65.

@@ -1,0 +1,13 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 133
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+133:1 Ein Lied Dauids im höhern Chor. Sihe / wie fein vnd lieblich ists / Das Brüder eintrechtig bey einander wonen.
+NOTE: Das ist / Wenn die reichen grossen / heiligen / weisen sich der armen kleinen sünderthören annemen.
+XREF: Rom. 14.
+133:2 Wie der köstlich Balsam ist / der vom heubt Aaron herab fleust in seinen gantzen Bart / Der erab fleusst in sein Kleid.
+133:3 Wie der Taw der von Hermon erab felt auff die berge Zion / Denn daselbs verheisst der HERR Segen vnd Leben jmer vnd ewiglich.

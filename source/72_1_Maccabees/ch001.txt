@@ -1,0 +1,75 @@
+# Luther 1545 (Letzte Hand) — 1 Maccabees (1 Makkabäer) 1
+# German short name: 1Makk
+# Folder: 72_1_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 ALexander der Son Philippi / König zu Macedonia / der erst Monarcha aus Grecia / ist ausgezogen aus dem lande Chithim / vnd hat grosse Krieg gefürt / Die feste Stedte eröbert / vnd der Perser könig Darium geschlagen /
+1:2 Hernach andere Könige in allen Landen vnter sich bracht.
+1:3 Vnd ist jmer fort gezogen / vnd hat alle Land vnd Königreich eingenomen /
+1:4 Vnd hat sich niemand wider jn setzen dürffen / Vnd hatte ein gewaltig gut Kriegsuolck.
+1:5 DA er nu die Königreich innen hatte / ward er stoltz / vnd fiel in kranckheit.
+1:6 Da er aber mercket / das er sterben würde /
+1:7 Foddert er zu sich seine Fürsten die mit jm von Jugent auff erzogen waren / vnd setzet sie zu Heubtleuten vber die Lender bey seinem leben.
+1:8 Hernach ist Alexander gestorben / als er regiert hatte zwelff jar.
+1:9 NAch seinem tod ist das Reich auff seine Fürsten komen / Die namen die Lender ein / ein jglicher Heubtman seinen Ort /
+1:10 vnd machten sich alle zu Königen / vnd regierten sie vnd jre Nachkomen lange zeit. Vnd sind grosse Krieg zwischen jnen gewesen / Vnd ist allenthalben in der gantzen Welt viel jamers worden.
+1:11 VOn dieser Fürsten einem ist geborn / eine schedliche böse wurtzel / Antiochus genant der Edel / der zu Rom ein Geisel gewesen ist / fur seinen Vater den grossen Antiochum. Vnd dieser Antiochus der Edel / fieng an zu regieren / im hundert vnd sieben vnd dreissigsten jar / des Grekischen reichs.
+1:12 ZV dieser zeit / waren in Jsrael böse Leute / die hielten an bey dem Volck / vnd sprachen / Lasst vns einen Bund machen mit den Heiden vmbher / vnd jre Gottesdienst annemen / Denn wir haben viel leiden müssen / sint der zeit / da wir vns wider die Heiden gesetzt haben.
+1:13 Diese meinung gefiel jnen wol /
+1:14 Vnd wurden etliche vom Volck zum König gesand / der befalh jnen heidnische Weise an zufahen.
+1:15 Da richten sie zu Jerusalem heidnische Spielheuser an /
+1:16 vnd hielten die Beschneittung nicht mehr / vnd fielen ab vom heiligen Bund / vnd hielten sich als Heiden / Vnd wurden gantz verstockt / alle schande vnd laster zu treiben.
+1:17 ALs nu Antiochus sein Reich gewaltig inne hatte / vnterstund er sich das Königreich Egypten auch an sich zubringen / das er beide Königreiche hette.
+1:18 Vnd zog in Egypten wol gerüst / mit Wagen / Elephanten / Reisigen / vnd viel Schiffen /
+1:19 vnd kriegt mit Ptolemeo dem könig Egypti. Aber Ptolemeus furchte sich vnd flohe / Vnd sind viel Egypter vmbkomen.
+1:20 Vnd Antiochus hat die festen Stedte in Egypten eingenomen / vnd gros Gut da geraubet vnd dauon bracht.
+1:21 ALs aber Antiochus in Egypto gesieget hatte / vnd wider heim zog / im hundert vnd drei vnd vierzigsten jar / reiset er durch Jsrael /
+1:22 vnd kam gen Jerusalem / mit einem grossen Volck.
+1:23 Vnd gieng trötziglich in das Heiligthum / vnd lies wegnemen / den gülden Altar / Leuchter / vnd was da zu gehört. Den Tisch darauff die Schawbrot lagen / die Becher / Schalen / die gulden Kellen / den Vorhang / die Kronen vnd gülden Schmuck am Tempel / Vnd zerschlugs alles.
+1:24 Vnd nam das Silber vnd Gold / vnd köstliche Gefess / vnd die verborgen Schetze / so viel er fand / vnd fürets mit sich in sein Land.
+1:25 Vnd lies viel Leute tödten / vnd lesterliche Gebot ausruffen.
+1:26 Da war in gantzem Jsrael / vnd wo sie woneten / gros hertzeleid /
+1:27 Die Fürsten trawreten / die Eltesten / Jungfrawen vnd Frawen / sahen jemerlich /
+1:28 Man vnd Weib klagten /
+1:29 vnd das gantze Land ward betrübet / Von wegen der wüterey die darin geschach / Vnd das gantze haus Jacob war vol jamers.
+1:30 VND nach zweien jaren / sandte der König einen Heubtman in Juda / der kam mit einem grossen Kriegsuolck gen Jerusalem /
+1:31 vnd begerte / Man solte jn einlassen / so wolt er keinen schaden thun / Aber es war eitel betrug.
+1:32 Da sie jm nu gleubten / vnd liessen jn ein / vberfiel er die Stad verrheterlich / vnd erschlug viel Leute von Jsrael /
+1:33 Vnd plündert die Stad / vnd verbrand die Heuser / reis die Mauren nider /
+1:34 vnd füret Weib vnd Kind vnd Vieh weg.
+1:35 Vnd befestiget die burg Dauid mit starcken Mauren vnd Thürnen /
+1:36 vnd besetzt sie mit einem gottlosen Hauffen / der allen mutwillen drauff vbet.
+1:37 Vnd raubeten Woffen vnd speise aus der stad Jerusalem / vnd schafftens auff die Burg.
+1:38 Vnd belagerten da das Heiligthum / vnd laureten auff die Leute / die in Tempel giengen / vnd fielen er aus aus der Burg in das Heiligthum / den Gottesdienst zu wehren /
+1:39 Vnd vergossen viel vnschüldigs Bluts bey dem Heiligthum / vnd entheiligeten es.
+1:40 VND die Bürger zu Jerusalem flohen weg / vnd die Frembden blieben zu Jerusalem / vnd die / so daselbs geboren waren / musten weichen.
+1:41 Das Heiligthum ward wüste / die Feiertage wurden eitel Trawrtage / die Sabbath eitel jamer / vnd alle jre Herrligkeit ward zu nicht.
+1:42 Als herrlich vnd hoch Jerusalem zuuor gewesen war / So jemerlich vnd elend muste es da zumal sein.
+1:43 VND Antiochus lies Gebot ausgehen / durch sein gantz Königreich / Das alle Völcker zu gleich einerley Gottesdienst halten solten.
+1:44 Da verliessen alle Völcker jre Gesetze / vnd willigeten in die weise Antiochi.
+1:45 Vnd viel aus Jsrael willigten auch dar ein / vnd opfferten den Götzen / vnd entheiligten den Sabbath.
+1:46 ANtiochus sandte auch Brieue gen Jerusalem / vnd in alle stedte Juda / Darin er gebot / Das sie der Heiden Gottesdienst annemen solten /
+1:47 vnd die Brandopffer / Speisopffer / Sündopffer im Heiligthum /
+1:48 Sabbath vnd andere Fest abthun /
+1:49 Vnd befalh / Das man das Heiligthum vnd das heilige volck Jsrael entheiligen solt.
+1:50 Vnd lies Altar / Tempel vnd Götzen auffrichten / vnd Sewfleisch opffern / vnd andere vnreine Thier.
+1:51 Vnd die Beschneittung verbot er / vnd gebot die Leute zu gewenen zu allen Greweln / das sie Gottes gesetz vnd Recht vergessen / Vnd ander weise annemen solten.
+1:52 Vnd wer Antiocho nicht gehorsam sein würde / den solt man tödten.
+1:53 DJs Gebot lies er ausgehen / durch sein gantz Königreich / vnd verordenet Heubtleute / die das Volck zwingen solten / solches zu halten.
+1:54 Diese richten in Juda Opffer an / vnd geboten die zu halten.
+1:55 Vnd viel vom Volck / fielen ab von Gottes gesetz zu jnen.
+1:56 Allen mutwillen trieben sie im Lande / vnd veriagten volck Jsrael / das es sich verbergen vnd verstecken must in die Hölen / als die flüchtigen.
+1:57 JM hundert vnd fünff vnd vierzigsten jar / am funffzehenden tage / des monats Casleu / lies der könig Antiochus den Grewel der verwüstung auff Gottes altar setzen / vnd lies in allen stedten Juda / Altar auffrichten /
+1:58 das man öffentlich in gassen / vnd ein jeder fur seinem Haus reuchert vnd opffert.
+1:59 Vnd lies die Bücher des gesetzes Gottes zureissen vnd verbrennen / vnd
+1:60 alle bey denen man die Bücher des bundes Gottes fand / vnd alle so Gottes gesetz hielten / todschlahen.
+1:61 Vnd das thaten sie mit jrem Kriegsuolck alle Monat wenn das Volck zusamen kam in die Stedte.
+1:62 Am fünff vnd zwenzigsten tage des monats / opfferten sie auff dem Altar / den sie hatten auffgericht / gegen dem Altar des HERRN.
+1:63 DJe Weiber / welche jre Kinder beschnitten / wurden getödtet / wie Antiochus geboten hatte.
+1:64 Die Eltern wurden in jren Heusern erwürget / vnd die Kinder drinnen auffgehengt.
+1:65 Aber viel vom volck Jsrael waren bestendig / vnd wolten nichts Vnreins essen /
+1:66 vnd liessen sich lieber tödten / denn das sie sich verunreinigeten /
+1:67 Vnd wolten nicht vom heiligen gesetz Gottes abfallen / Darumb wurden sie vmbbracht.

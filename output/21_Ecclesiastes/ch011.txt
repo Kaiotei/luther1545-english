@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 11
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 Let your bread go over the water, and you will find it after a long time.
+NOTE: That is, give freely away to everyone what you can; for the time might come when you would gladly do it and will not be able.
+11:2 Distribute among seven and among eight; for you do not know what misfortune will come on earth.
+11:3 When the clouds are full, they give rain on the earth; and when the tree falls, whether it falls toward midday or midnight, in whatever place it falls, there it will lie.
+11:4 Whoever heeds the wind does not sow, and whoever looks at the clouds does not reap.
+11:5 Just as you do not know the way of the wind, and how the bones are prepared in the mother's womb, so too you cannot know the work of God that he does everywhere.
+NOTE: For everything future is hidden from us. Therefore everything in bodily life must be ventured.
+11:6 Sow your seed early, and do not let your hand rest in the evening; for you do not know whether this or that will prosper; and if both prospered, it would be all the better.
+11:7 The light is sweet, and it is lovely to the eyes to see the sun.
+11:8 When a human lives a long time and is joyful in all things, yet he thinks only of the evil days, that there are so many of them; for all that has befallen him is vain.
+11:9 So rejoice, young man, in your youth, and let your heart be of good cheer in your youth. Do what your heart lusts after and what pleases your eyes; and know that for all this God will bring you to judgment.
+11:10 Put sadness out of your heart, and put evil away from your body; for childhood and youth are vain.

@@ -1,0 +1,22 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 31
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+31:1 Woe to those who go down into Egypt for help, and rely on horses, and hope in chariots because they are many, and in horsemen because they are very strong; and do not hold to the Holy One in Jsrael, and care nothing for the LORD.
+31:2 But he is wise and brings on misfortune, and does not turn back his words, but will rise up against the house of the evil, and against the help of the evildoers.
+NOTE: That is, of the Jews, who seek such help.
+31:3 For Egypt is human and not God, and their horses are flesh and not spirit. And the LORD will stretch out his hand, so that the helper stumbles, and he who is helped falls, and all perish together.
+31:4 For thus the LORD says to me: Just as a lion and a young lion roars over its prey, when the multitude of shepherds cries out at it, it is not terrified at their cry, nor is it troubled at their multitude; so will the LORD Zebaoth come down to fight on mount Zion and on its hill.
+31:5 And the LORD Zebaoth will shelter Jerusalem (as the birds do with wings), protect, rescue, go about in it and help out.
+31:6 Turn back, you children of Jsrael, who have greatly gone astray.
+31:7 For at that time each one will cast away his silver and golden idols, which your hands had made for you for sin.
+31:8 And Assur shall fall, not by a man's sword, and shall be consumed, not by a human sword; and yet will flee before the sword, and his young men will become tributary.
+NOTE: Assur.
+31:9 And their rock will depart for fear, and his princes will take flight before the banner, says the LORD, who has fire at Zion and a hearth at Jerusalem.
+NOTE: That is, their king.
+NOTE: That is, who keeps house at Jerusalem and is at home there.
+XREF: Jnf. 37.

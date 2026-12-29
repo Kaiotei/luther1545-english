@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 2
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 And after some days he went again to Capernaum. And it became known that he was in the house.
+2:2 And at once many gathered, so that they had no room, even outside before the door. And he told them the word.
+XREF: Mat. 9; Luc. 5.
+2:3 And some came to him who brought a gout-broken man, carried by four.
+2:4 And when they could not come near him because of the people, they uncovered the roof where he was, and dug it open, and let down the bed in which the gout-broken man lay.
+2:5 But when Jhesus saw their faith, he said to the gout-broken man, My son, your sins are forgiven you.
+2:6 But there were some Scripture-learned who sat there, and thought in their hearts,
+2:7 How does this one speak such blasphemy of God? Who can forgive sins except God alone?
+2:8 And Jhesus soon recognized in his spirit that they thought thus among themselves, and said to them, Why do you think this in your hearts?
+2:9 Which is easier, to say to the gout-broken man, Your sins are forgiven you, or, Stand up, take your bed, and walk?
+2:10 But that you may know that the son of man has power to forgive sins on earth, he said to the gout-broken man,
+2:11 I say to you, stand up, take your bed, and go home.
+2:12 And at once he stood up, took his bed, and went out before them all, so that they were all dismayed, and praised God, and said, We have never yet seen such a thing.
+2:13 And he went out again to the sea, and all the people came to him, and he taught them.
+2:14 And when Jhesus went past, he saw Levi, the son of Alpheus, sitting at the toll, and said to him, Follow after me. And he stood up, and followed after him.
+2:15 And it happened, when he sat at table in his house, many toll-collectors and sinners sat at table with Jhesu and his disciples. For there were many of them who followed after him.
+2:16 And the Scripture-learned and Pharisees, when they saw that he ate with the toll-collectors and sinners, said to his disciples, Why does he eat and drink with the toll-collectors and sinners?
+2:17 When Jhesus heard that, he said to them, The strong do not need a physician, but the sick. I have come to call the sinners to repentance, and not the righteous.
+XREF: 1. Tim. 1.
+2:18 And the disciples of Johannes and of the Pharisees fasted much. And some came who said to him, Why do the disciples of Johannes and of the Pharisees fast, and your disciples do not fast?
+2:19 And Jhesus said to them, How can the wedding-people fast while the bridegroom is with them? As long as the bridegroom is with them, they cannot fast.
+2:20 But the time will come that the bridegroom is taken from them. Then they will fast.
+XREF: Mat. 9; Luc. 5.
+2:21 No one patches a patch of new cloth onto an old garment. For the new patch tears away from the old, and the tear becomes worse.
+2:22 And no one puts must into old skins. Otherwise the must tears the skins, and the wine is spilled, and the skins are lost. Rather, one shall put must into new skins.
+2:23 And it happened, when he walked on the Sabbath through the crop, and his disciples began, as they went, to pluck ears.
+2:24 And the Pharisees said to him, See, what do your disciples do on the Sabbath that is not right?
+2:25 And he said to them, Have you never read what Dauid did, when it was need for him, and he hungered, together with those who were with him?
+2:26 How he went into the house of God, in the time of Abiathar the high priest, and ate the show-bread, which no one dared to eat except the priests. And he also gave it to those who were with him.
+NOTE: Abiathar is Ahimelech's son. Therefore the Scripture says it happened under Ahimelech, because they were priests at one time.
+NOTE: That is called in Hebrew bread of the faces, bread that shall always be before the eyes, as the word of God shall always be before our heart day and night. Psalm 23, You have prepared a table before my face.
+2:27 And he said to them, The Sabbath is made for the human's sake, and not the human for the Sabbath's sake.
+2:28 So the son of man is a LORD also of the Sabbath.
+XREF: Mat. 12; Luc. 6; 1. Reg. 21.

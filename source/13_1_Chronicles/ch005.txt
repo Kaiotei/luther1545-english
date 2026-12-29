@@ -1,0 +1,63 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 5
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 DJE kinder Ruben des ersten sons Jsrael / denn er war der erste son / Aber damit das er seins Vaters bette verunreiniget / ward seine Erstegeburt gegeben den kindern Joseph / des sons Jsrael / vnd er ward nicht gerechnet zur Erstengeburt.
+5:2 Denn Juda der mechtig war vnter seinen Brüdern / dem ward das Fürstenthum fur jm gegeben / vnd Joseph die Erstegeburt.
+5:3 So sind nu die kinder Ruben des ersten sons Jsrael / Hanoch / Pallu / Hezron vnd Charmi.
+XREF: Ge. 35.; Ge. 49.; Num. 26.
+5:4 DJe kinder aber Joel waren / Semaia / des son war Gog / des son war Simei /
+5:5 des son war Micha / des son war Reaia / des son war Baal /
+5:6 des son war Beera / welchen füret weg gefangen ThiglathPilnesser der könig von Assyrien / Er aber war ein Fürst vnter den Rubenitern.
+NOTE: Thiglathpilesser.
+5:7 Aber seine Brüder vnter seinen Geschlechten / da sie vnter jre geburt gerechnet wurden hatten zu Heubtern Jeiel vnd Sacharja.
+5:8 Vnd Bela der son Asan / des sons Sema / des sons Joel / der wonete zu Aroer / vnd bis gen Nebo vnd BaalMeon /
+5:9 vnd wonet gegen dem auffgang / bis man kompt an die wüsten ans wasser Phrath / Denn jres viehs war viel im lande Gilead.
+5:10 Vnd zur zeit Saul füreten sie Krieg wider die Hagariter / das jene fielen durch jre hand / vnd woneten in jener Hütten gegen dem gantzen Morgen ort Gilead.
+NOTE: Saul.
+5:11 DJe kinder Gad aber woneten gegen jnen im lande Basan bis gen Salcha.
+NOTE: Kinder Gad.
+5:12 Joel der fürnemest / vnd Sapham der ander / Jaenai / vnd Saphat zu Basan.
+5:13 Vnd jre brüder des hauses jrer Veter waren / Michael / Mesullam / Seba / Jorai / Jaecan / Sia vnd Eber / die sieben.
+5:14 Dis sind die kinder Abihail / des sons Huri / des sons Jaroah / des sons Gilead / des sons Michael / des sons Jesisai / des sons Jahdo / des sons Bus.
+5:15 Ahi der son Abdiel / des sons Guni war ein Oberster im hause jrer Veter /
+5:16 vnd woneten zu Gilead in Basan / vnd in jren Töchtern / vnd in allen vorstedten Saron bis an jr ende.
+5:17 Diese wurden alle gerechnet zur zeit Jotham des königs Juda vnd Jerobeam des königes Jsrael.
+5:18 DEr kinder Ruben / der Gadditer / vnd des halben stams Manasse / was streitbar Menner waren / die Schild vnd Schwert füren / vnd Bogen spannen kundten / vnd streitkündig waren / der war vier vnd vierzig tausent vnd sieben hundert vnd sechzig / die ins Heer zogen.
+5:19 Vnd da sie stritten mit den Hagaritern / hulffen jnen Jetur / Naphes vnd Nodab /
+5:20 vnd die Hagariter wurden gegeben in jre hende / vnd alles das mit jnen war / Denn sie schrien zu Gott im streit / vnd er lies sich erbitten / denn sie vertraweten jm.
+NOTE: Sihe / wie der glaube alles vermag / wie Christus spricht.
+5:21 Vnd sie füreten weg / jr Vieh / fünff tausent Camel / zwey hundert vnd funffzig tausent Schaf / zwey tausent Esel / vnd hundert tausent Menschen seelen /
+5:22 Denn es fielen viel verwundten / denn der streit war von Gott. Vnd sie woneten an jrer stat bis zur zeit / da sie gefangen wurden.
+NOTE: Nemlich / durch Salmanesser.
+5:23 DJe kinder aber des halben stams Manasse woneten im Lande / von Basan an bis gen Baal Hermon vnd Senir / vnd den berg Hermon / vnd jr war viel.
+NOTE: Halbe stam Manasse.
+5:24 Vnd diese waren die Heubter des hauses jrer Veter / Epher / Jesei / Eliel / Asriel / Jeremia / Hodawia / Jahdiel / gewaltige redliche Menner vnd berümbte Heubter im haus jrer Veter.
+5:25 Vnd da sie sich an dem Gott jrer Veter versündigten / vnd hureten den Götzen nach der Völcker im Lande / die Gott fur jnen vertilget hatte /
+5:26 erweckt der Gott Jsrael den geist Phul des königs von Assyrien / vnd den geist ThiglathPilnesser des königs von Assyrien / vnd füret weg die Rubeniten / Gadditen / vnd den halben stam Manasse / Vnd bracht sie gen Halah vnd Habor vnd Hara / vnd ans wasser Gosan / bis auff diesen tag.
+NOTE: Phul. Tiglathpilesser.
+NOTE: Rubeniter Gadditer vnd der halbe stam Manasse in Assyrien weggefurt etc.
+5:27 DJE kinder Leui waren Gerson / Kahath / vnd Merari.
+NOTE: Kinder Leui.
+5:28 Die kinder aber Kahath waren / Amram / Jezehar / Hebron vnd Vsiel.
+5:29 Die kinder Amram waren / Aaron / Mose vnd MirJam. DJe kinder Aaron waren / Nadab / Abihu / Eleaser vnd Jthamar.
+NOTE: Kinder Aaron.
+XREF: Gen. 46.; Jnf. 23.
+5:30 Eleaser zeuget Pinehas. Pinehas zeuget Abisua.
+NOTE: Eleasar.
+5:31 Abisua zeuget Buki. Buki zeuget Vsi.
+5:32 Vsi zeuget Seraja. Seraja zeuget Merajoth.
+5:33 Merajoth zeuget Amarja. Amarja zeuget Ahitob.
+5:34 Ahitob zeuget Zadok. Zadok zeuget Ahimaaz.
+5:35 Ahimaaz zeuget Asarja. Asarja zeuget Johanan.
+5:36 Johanan zeuget Asarja / den / der Priester war im Hause das Salomo bawete zu Jerusalem.
+NOTE: Asarja.
+5:37 Asarja zeuget Amarja. Amarja zeuget Ahitob.
+5:38 Ahitob zeuget Zadok. Zadok zeuget Sallum.
+5:39 Sallum zeuget Hilkija. Hilkija zeuget Asarja.
+5:40 Asarja zeuget Seraja. Seraja zeuget Jozadak.
+5:41 Jozadak aber ward mit weggefürt / da der HERR Juda vnd Jerusalem durch NebucadNezar lies gefangen wegfüren.

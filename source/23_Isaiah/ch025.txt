@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Isaiah (Jesaja) 25
+# German short name: Jes
+# Folder: 23_Isaiah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+25:1 HERR du bist mein Gott / Dich preise ich / Jch lobe deinen Namen / Denn du thust Wunder / deine furnemen von altem her sind trew vnd warhafftig.
+25:2 Denn du machest die Stad zum Steinhauffen / die feste Stad / das sie auff eim Hauffen ligt / der frembden Pallast / Das nicht mehr eine Stad sey / vnd nimer mehr gebawet werde.
+25:3 DARumb ehret dich ein mechtig Volck / die Stedte gewaltiger Heiden furchten dich.
+25:4 Denn du bist der Geringen stercke / der Armen stercke im trübsal / eine Zuflucht fur dem vngewitter / eine Schatte fur der hitze / Wenn die Tyrannen wüten / wie ein vngewitter wider eine wand..
+25:5 Du demütigest der Frembden vngestüm / wie die Hitze in einem dürren ort / Das die hitze den reben der Tyrannen verderbe / Vnd die Wolcke dennoch schatten gebe.
+25:6 Vnd der HERR zebaoth wird allen völckern machen auff diesem Berge ein fett Mal / ein mal von reinem Wein / von fett / von marck / von wein darinne keine hefen ist.
+25:7 Vnd er wird auff diesem Berge das Hüllen wegthun / damit alle Völcker verhüllet sind / vnd die Decke / damit alle Heiden zugedeckt sind.
+NOTE: Wie die Todten verhüllet werden. Das ist / Er wird die Todten lebendig machen.
+25:8 Denn er wird den Tod verschlingen ewiglich / Vnd der HErr HERR wird die threnen von allen angesichten abwisschen / vnd wird auffheben die schmach seines Volcks / in allen Landen / Denn der HERR hats gesagt.
+NOTE: S. Paulus. j. Cor. 15 dolmetscht hie also / Der Tod ist verschlungen in den Sieg / Das ist / Der Tood ligt darnider / vnd hat nu kein Macht mehr / Sondern das Leben ligt oben / vnd spricht / Hie gewonnen / Wo bistu nu Tod?
+XREF: 1. Cor. 15.
+25:9 Zv der zeit wird man sagen / sihe / das ist vnser Gott / auff den wir harren / vnd er wird vns helffen. Das ist der HERR / auff den wir harren / das wir vns frewen vnd frölich seien in seinem Heil /
+25:10 Denn die Hand des HERRN ruget auff diesem Berge. Moab aber wird vnter jm zudrosschen werden / wie stroh zudrosschen wird / vnd wie kot.
+25:11 Vnd er wird seine Hende ausbreiten mitten vnter sie / wie sie ein Schwimmer ausbreitet / zu schwimmen. Vnd wird jren Pracht nidrigen mit den Armen seiner Hende /
+25:12 vnd die hohe Festunge ewer mauren beugen / nidrigen vnd in den staub zu boden werffen.

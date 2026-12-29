@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 73
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+73:1 Ein Psalm Assaph. JSrael hat dennoch Gott zum trost / Wer nur reines hertzen ist.
+NOTE: Jst das sich helt an Gottes wort rein vnd lauter.
+73:2 Jch aber hette schier gestrauchelt mit meinen füssen / Mein tritt hette viel nahe geglitten.
+73:3 Denn es verdros mich auff die Rhumrettigen / Da ich sahe / das den Gottlosen so wol gieng.
+73:4 Denn sie sind in keiner fahr des Todes / Sondern stehen fest wie ein Pallast.
+73:5 Sie sind nicht in vnglück wie andere Leute / Vnd werden nicht wie ander Menschen geplagt.
+73:6 Darumb mus jr trotzen köstlich ding sein / Vnd jr freuel mus wol gethan heissen.
+73:7 Jr Person brüstet sich wie ein fetter wanst / Sie thun was sie nur gedencken.
+NOTE: Das ist / Sie sind fett / das ist / reich / mechtig / in ehren / Darumb brüsten sie sich / vnd wöllen forn vnd oben an sein / vnd fur allen gesehen sein / Was sie thun / das mus recht vnd fein sein. Was sie reden / das ist köstlich. Das jr pracht vnd hoffart gleich eine ehre vnd zierde gehalten wird. Was aber ander reden vnd thun / das mus stincken / vnd nichts sein. Jr Zunge regiert im Himel vnd Erden.
+73:8 Sie vernichten alles / vnd reden vbel dauon / Vnd reden vnd lestern hoch her.
+73:9 Was sie reden / das mus vom Himel her ab geredt sein / Was sie sagen / das mus gelten auff Erden.
+73:10 Darumb fellet jnen jr Pöbel zu / Vnd lauffen jnen zu mit hauffen / wie wasser.
+73:11 Vnd sprechen / Was solt Gott nach jenen fragen / Was solt der Höhest jr achten?
+73:12 Sihe / das sind die Gottlosen / Die sind glückselig in der Welt / vnd werden Reich.
+73:13 SOls denn vmb sonst sein / das mein Hertz vnstrefflich lebt / Vnd ich meine Hende in vnschuld wassche?
+73:14 Vnd bin geplagt teglich / Vnd meine straffe ist alle morgen da?
+XREF: Psal. 38.
+73:15 Jch hatte auch schier so gesaget / wie sie / Aber sihe / da mit hette ich verdampt alle deine Kinder / die je gewesen sind.
+73:16 JCh gedacht jm nach / das ichs begreiffen möchte / Aber es war mir zu schweer.
+73:17 Bis das ich gieng in das Heiligthum Gottes / Vnd mercket auff jr ende.
+NOTE: Da man Gottes wort höret / vnd solche sache recht lernet verstehen.
+73:18 Aber du setzest sie auffs schlipfferige / Vnd störtzest sie zu boden.
+73:19 Wie werden sie so plötzlich zu nichte / Sie gehen vnter / vnd nemen ein ende mit schrecken.
+73:20 Wie ein Trawm / wenn einer erwacht / So machstu HERR jr Bilde in der Stad verschmecht.
+NOTE: Das ist / Jr zeitlich wesen / welchs nur ein schein vnd bild ist.
+73:21 ABer es thut mir wehe im Hertzen / Vnd sticht mich in meinen Nieren.
+73:22 Das ich mus ein Narr sein / vnd nichts wissen / Vnd mus wie ein Thier sein fur dir.
+73:23 DEnnoch bleibe ich stets an dir / Denn du heltest mich bey meiner rechten Hand.
+73:24 Du leitest mich nach deinem Rat / Vnd nimpst mich endlich mit ehren an.
+73:25 Wenn ich nur dich habe / so frage ich nichts nach Himel vnd Erden.
+73:26 Wenn mir gleich Leib vnd Seele verschmacht / So bistu doch Gott alle zeit meines hertzen Trost / vnd mein Teil.
+73:27 Denn sihe / Die von dir weichen / werden vmbkomen / Du bringest vmb alle die wider dich huren.
+73:28 ABer das ist meine Freude / das ich mich zu Gott halte / vnd meine zuuersicht setze auff den HErrn HERRN / Das ich verkündige allein dein Thun.

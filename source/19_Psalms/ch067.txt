@@ -1,0 +1,18 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 67
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+67:1 Ein Psalmlied vor zu singen / auff Seitenspiel.
+67:2 GOtt sey vns gnedig / vnd segene vns / Er las vns sein Andlitz leuchten / Sela.
+NOTE: Jst fröhlich vnd gnedig an sehen / sich freundlich erzeigen.
+67:3 Das wir auff Erden erkennen seinen Weg / Vnter allen Heiden sein Heil.
+67:4 ES dancken dir Gott die Völcker / Es dancken dir alle Völcker.
+67:5 Die Völcker frewen sich vnd jauchzen / Das du die Leute recht richtest / Vnd regierest die Leute auff erden / Sela.
+NOTE: Verteidigest vnd regierest.
+67:6 Es dancken dir Gott die Völcker / Es dancken dir alle Völcker.
+67:7 Das Land gibt sein gewechs / Es segene vns Gott / vnser Gott.
+67:8 Es segene vns Gott / Vnd alle Welt fürchte jn.

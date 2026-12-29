@@ -1,0 +1,49 @@
+# Luther 1545 (Letzte Hand) — 2 Maccabees (2 Makkabäer) 15
+# German short name: 2Makk
+# Folder: 73_2_Maccabees
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+15:1 DA aber Nicanor höret / Das Judas mit den seinen in Samarien sich enthielt / gedachte er / er wolte sie des Sabbaths on alle fahr angreiffen.
+15:2 Vnd da jn die Jüden / so er genötigt hatte mit zu ziehen / vermaneten / Er wolte sie nicht so jemerlich vmbbringen / sondern des heiligen tages dran verschonen / den Gott selbs geehret vnd geheiliget hette /
+15:3 Fraget sie der Ertzbösewicht / Der den Sabbath geboten hat / ist der HERR im Himel?
+15:4 Vnd da sie jm antworten / Ja / es ist der lebendige HERR / Er ist der HERR im Himel / der den siebenden tag zu feiren geboten hat.
+15:5 Sprach er drauff / So bin ich der Herr auff Erden / vnd gebiete euch / Jr solt euch rüsten / vnd des Königs befelh ausrichten /
+15:6 Aber er kundte sein furnemen gleichwol nicht erhalten. Vnd Nicanor rhümet vnd trotzet / vnd war gewis / das er wolt grosse ehre einlegen wider den Judam.
+15:7 ABer Maccabeus hatte eine stete zuuersicht vnd hoffnung / der HERR würde jm beystehen.
+15:8 Vnd tröstet die / so vmb jn waren / Sie wolten sich fur den Heiden / so wider sie zögen / nichts fürchten / Sondern gedencken an die Hülffe / die jnen vormals offt von Himel herab geschehen were / Vnd jtzt auch auff den künfftigen Sieg vnd Hülffe / die jnen der HERR schicken würde / hoffen.
+15:9 Also tröstet er sie aus dem Gesetz vnd den Propheten / vnd erinneret sie der glückseligen Schlachten / die sie vor gethan hatten / vnd macht jnen also ein Hertz.
+15:10 Vnd da er sie also ermanet hatte / erzelet er jnen auch / wie die Heiden sich verwirckt hetten / vnd wider jr Eides pflicht theten /
+15:11 Vnd rüstet sie also nicht mit trotz auff spies oder schilt / sondern mit trost auff Gottes wort. ER saget jnen auch ein Gesicht / das gleublich war / das er gesehen hatte / dauon alle einen mut kriegten /
+15:12 Vnd das war dis Gesicht. Onias der Hohepriester / ein trefflicher / ehrlicher / gütiger / wolberedter Man / der sich von Jugent auff aller Tugent gevlissen hatte / der recket seine Hende aus / vnd betet fur das gantze Volck der Jüden.
+15:13 Darnach erschein jm ein ander alter herrlicher Man / in köstlichen Kleidern / vnd in einer gantzen herrlichen Gestalt.
+15:14 Vnd Onias sprach zu Juda / Dieser ist Jeremias der Prophet Gottes / der deine Brüder seer lieb hat / vnd betet stets fur das Volck / vnd die heilige Stad.
+15:15 Darnach gab Jeremias mit seinen henden dem Juda ein gülden Schwert /
+15:16 vnd sprach zu jm / Nim hin das heilige Schwert / das dir Gott schencket / Damit soltu die Feinde schlahen.
+XREF: Sup. 3.
+15:17 DA sie nu Judas mit solchen schönen worten / die einem ein hertz vnd mut machen / getröstet hatte / Beschlossen sie / sie wolten kein Leger machen / sondern stracks an die Feinde ziehen / vnd sie menlich angreiffen / vnd der sache ein ende machen / Denn es stund die Stad / der Gottesdienst vnd der Tempel in fahr.
+15:18 Vnd zwar / Weiber vnd Kinder / Brüder vnd Freunde fahr achteten sie nicht so hoch / Sondern jr höheste sorge war für den heiligen Tempel /
+15:19 Vnd die in der Stad blieben / waren in grosser sorge fur jr Kriegsvolck.
+15:20 DA es nu gelten solt zum treffen / vnd die Feinde sich versamlet vnd jre Ordnung gemacht / vnd die Elephanten an jr Ort verordnet / vnd den reisigen Zeug zu beiden seiten angehangen hatten /
+15:21 Vnd Maccabeus die Feinde sahe / vnd jr mancherley Rüstung / vnd die schrecklichen Thier / Recket er seine hende gen Himel / vnd bat den wunderbarlichen Gott / der alles sihet / Denn er wuste wol / das der Sieg nicht keme durch Harnisch / sondern Gott gebe jn / wem ers gönnet /
+15:22 Vnd betet also. HERR / du hast deinen Engel zur zeit Ezechie / der Jüden könig / gesand / vnd derselb erschlug in des Senacheribs Lager hundert vnd fünff vnd achzig tausent man.
+15:23 So schicke nu auch (Du HERR im Himel) einen guten Engel fur vns her / die Feinde zu erschrecken /
+15:24 Las die erschrecken fur deinem starcken Arm / die mit Gotteslesterung wider dein heiliges Volck ziehen / Vnd damit höret Judas auff.
+15:25 ALso zog Nicanor vnd sein Hauff her mit drometen vnd grossem geschrey.
+15:26 Judas aber vnd die seinen griffen die Feinde an mit dem Gebet / vnd ruffen zu Gott / Vnd mit den Henden schlugen sie /
+15:27 mit dem Hertzen aber schrien sie zu Gott / Vnd erschlugen in die fünff vnd dreissig tausent Man / Vnd freweten sich seer / das sich Gott so gnedig erzeigt hatte.
+15:28 DA nu die Schlacht volendet war / vnd wider abzogen / kenneten sie Nicanor am Harnisch / das er auch erschlagen war /
+15:29 Da erhub sich ein gros geschrey vnd jauchzen / vnd lobten Gott auff jre sprach.
+15:30 Vnd Judas / der leib vnd gut fur sein Volck dargestreckt / vnd von jugent auff seim Volck viel guts gethan hatte / gebot / Man solt dem Nicanor den Kopff vnd die Hand sampt der Schulder abhawen / vnd mit gen Jerusalem füren.
+15:31 Als er nu hin kam / rieff er sein Volck zu hauff / vnd stellet die Priester fur den Altar / vnd schicket nach den Feinden auff die Burg /
+15:32 vnd zeiget des Nicanors kopff / vnd des Lesterers hand / welche er gegen das heilige haus des Allmechtigen ausgereckt / vnd sich hoch vermessen hatte.
+15:33 Er schneit auch dem Gottlosen Nicanor die Zungen ab / vnd hies sie zustücken fur die Vogel zuhawen. Vnd die Hand / damit er die vnsinnigkeit geübt hatte / gegen dem Tempel vber auffhengen.
+15:34 VNd das gantze Volck lobte Gott im Himel / vnd sprachen / Gelobt sey der / der seine Stad bewaret hat / das sie nicht ist verunreinigt worden.
+15:35 Vnd er steckt des Nicanors Kopff auff / das es jederman aus der Burg sehen kundte / zu eim öffentlichen Zeichen / das jnen der HERR geholffen hatte.
+15:36 Es ward auch eintrechtig von allen beschlossen / Man solt den tag nicht vergessen /
+15:37 sondern feiren / nemlich / den dreizehenden tag des zwelfften monden / der Adar auff Syrisch heisst / einen tag vor des Mardochei fest.
+15:38 SO wil ich nu hie mit jtzt dis Buch beschliessen / nach dem Nicanor vmbkomen / vnd die Jüden die Stad wider eröbert haben.
+15:39 Vnd hette ichs lieblich gemacht / das wolte ich gerne / Jsts aber zu geringe / so habe ich doch gethan / so viel ich vermocht.
+15:40 Denn alle zeit wein oder wasser trincken ist nicht lustig / Sondern zu weilen wein / zu weilen wasser trincken / das ist lustig. Also ists auch lustig / so man mancherley lieset / Das sey das ende. - Ende des Andern Buchs der Maccab.

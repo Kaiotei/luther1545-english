@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — 2 Timothy (2 Timotheus) 4
+# German short name: 2Tim
+# Folder: 55_2_Timothy
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 SO bezeuge ich nu fur Gott vnd dem HErrn Jhesu Christo / der da zukünfftig ist zu richten die Lebendigen vnd die Todten / mit seiner Erscheinung vnd mit seinem Reich /
+4:2 Predige das wort / halt an / es sey zu rechter zeit / oder zur vnzeit / straffe / drawe / ermane / mit aller gedult vnd lere.
+4:3 Denn es wird eine zeit sein / da sie die heilsame Lere nicht leiden werden / Sondern nach jren eigen Lüsten werden sie jnen selbs Lerer auffladen / nach dem jnen die Ohren jücken /
+4:4 Vnd werden die ohren von der Warheit wenden / vnd sich zu den Fabeln keren.
+XREF: Act. 10; 2. Thes. 2.
+4:5 DV aber sey nüchtern allenthalben / Leide dich / thu das werck eines Euangelischen Predigers / richte dein Ampt redlich aus.
+4:6 Denn ich werde schon geopffert / vnd die zeit meines abscheidens ist furhanden.
+4:7 Jch hab einen guten Kampff gekempffet / Jch hab den Laufft volendet / ich hab glauben gehalten.
+4:8 Hinfurt ist mir beygelegt die Kron der gerechtigkeit / welche mir der HErr an jenem tage / der gerechte Richter / geben wird / Nicht mir aber allein / sondern auch allen die seine Erscheinung lieb haben.
+4:9 VLeissige dich / das du bald zu mir komest.
+4:10 Denn Demas hat mich verlassen / vnd diese welt lieb gewonnen / vnd ist gen Thessalonich gezogen / Crescens in Galatian / Titus in Dalmatian.
+NOTE: Demas. Crescen. Titus. Lucas. Marcus. Tychi.
+4:11 Lucas ist allein bey mir. Marcum nim zu dir / vnd bringe jn mit dir / denn er ist mir nützlich zum Dienst.
+4:12 Tychicum habe ich gen Ephesum gesand.
+4:13 Den Mantel / den ich zu Troada lies bey Carpo / bringe mit / wenn du komest / vnd die Bücher / sonderlich aber das Pergamen.
+4:14 Alexander der Schmid hat mir viel böses beweiset / Der HErr bezale jm nach seinen wercken /
+4:15 Fur welchem hüte du dich auch / Denn er hat vnsern worten seer widerstanden.
+4:16 Jn meiner ersten Verantwortung stund niemand bey mir / Sondern sie verliessen mich alle / Es sey jnen nicht zugerechnet.
+4:17 Der HErr aber stund mir bey / vnd stercket mich / Auff das durch mich die Predigt bestetigt würde / vnd alle Heiden höreten / Vnd ich bin erlöset von des Lewens rachen.
+4:18 Der HErr aber wird mich erlösen von allem Vbel / vnd aushelffen zu seinem himlischen Reich / Welchem sey Ehre von ewigkeit zu ewigkeit / Amen.
+4:19 Grüsse Priscan vnd Aquilan / vnd das haus Onesiphori.
+NOTE: Prisca. Aquila. Onesi.
+4:20 Erastus bleib zu Corintho. Trophimum aber lies ich zu Mileto kranck.
+NOTE: Erastus. Trophi.
+4:21 Thue vleis / das du vor dem winter komest. Es grüsset dich Eubulus vnd Pudens / vnd Linus vnd Claudia / vnd alle Brüder.
+NOTE: Eubulu. Pudens. Linus. Claudia.
+4:22 Der HErr Jhesus Christus sey mit deinem geiste. Die gnade sey mit euch / AMEN. - Geschrieben von Rom die ander Epistel an Timotheum / Da Paulus zum andern mal fur dem Keiser Nero ward dargestellet.

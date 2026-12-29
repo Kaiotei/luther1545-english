@@ -1,0 +1,25 @@
+# Luther 1545 (Letzte Hand) — Song of Songs (Hohelied) 5
+# German short name: Hl
+# Folder: 22_Song_of_Songs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 I come, my sister, dear bride, into my garden. I have broken off my myrrh together with my spices; I have eaten my comb together with my honey; I have drunk my wine together with my milk. Eat, my dear ones, and drink, my friends, and become drunk.
+5:2 I sleep, but my heart wakes. There is the voice of my friend, who knocks: Open to me, dear friend, my sister, my dove, my pious one; for my head is full of dew, and my locks full of night-drops.
+5:3 I have taken off my coat; how shall I put it on again? I have washed my feet; how shall I soil them again?
+5:4 But my friend puts his hand through the hole, and my body trembles at it.
+5:5 Then I got up to open to my friend; my hands dripped with myrrh, and myrrh ran over my fingers at the bolt on the lock.
+5:6 And when I had opened to my friend, he was away and gone. Then my soul went out after his word. I sought him, but I did not find him; I called, but he did not answer me.
+5:7 The keepers who go about in the city found me; they struck me and wounded me; the keepers on the walls took my veil from me.
+5:8 I adjure you, you daughters of Jerusalem: if you find my friend, tell him that I lie sick with love.
+5:9 What is your friend beyond other friends, O you fairest among women? What is your friend beyond other friends, that you have so adjured us?
+5:10 My friend is white and red, chosen among many thousands.
+5:11 His head is the finest gold. His locks are curly, black as a raven.
+5:12 His eyes are like doves' eyes by the water-brooks, washed with milk, and set in fullness.
+NOTE: Full face and eyes, not sunken or wrinkled.
+5:13 His cheeks are like the growing spice-beds of the apothecaries. His lips are like roses that drip with flowing myrrh.
+5:14 His hands are like golden rings full of turquoises. His body is like pure ivory adorned with sapphires.
+5:15 His legs are like marble pillars, founded on golden feet. His form is like Libanon, choice as cedars.
+5:16 His throat is sweet and altogether lovely. Such is my friend; my friend is such, you daughters of Jerusalem.

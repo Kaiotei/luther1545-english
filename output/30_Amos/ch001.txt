@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Amos (Amos) 1
+# German short name: Am
+# Folder: 30_Amos
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 This is it: what Amos, who was among the shepherds at Thekoa, has seen concerning Jsrael, in the time of Vsia the king of Juda, and of Jerobeam the son of Joas, the king of Jsrael, two years before the earthquake.
+1:2 And he said, The LORD will roar out of Zion, and let his voice be heard out of Jerusalem, so that the pastures of the shepherds will stand miserably, and the Chermel above will wither.
+XREF: Zach. 14.
+1:3 Thus says the LORD, For the sake of three and four vices of Damasci, will I not spare her? Because they have threshed Gilead with iron prongs.
+1:4 But I will send a fire into the house of Hasael; that shall consume the palaces of Benhadad.
+1:5 And I will break the bars at Damasco, and root out the inhabitants on the field of Auen, together with him who holds the scepter, out of the pleasure-house, so that the people in Syria shall be led away to Kir, says the LORD.
+1:6 Thus says the LORD, For the sake of three and four vices of Gasa, I will not spare her, because they have taken the captives captive further, and driven them into the land of Edom.
+1:7 But I will send a fire into the walls at Gasa; that shall consume their palaces.
+1:8 And I will root out the inhabitants at Asdod, together with him who holds the scepter, out of Ascalon, and turn my hand against Akron, so that what is still left of the Philistines shall perish, says the Lord LORD.
+1:9 Thus says the LORD, For the sake of three and four vices of the city of Zor, I will not spare her, because they have driven the captives further into the land of Edom, and have not remembered the covenant of the brothers.
+1:10 But I will send a fire into the walls at Zor; that shall consume their palaces.
+1:11 Thus says the LORD, For the sake of three and four vices of Edom, I will not spare him, because he has pursued his brother with the sword, and because he has killed their pregnant women, and always torn in his wrath, and holds his fury forever.
+1:12 But I will send a fire to Theman; that shall consume the palaces at Bazra.
+1:13 Thus says the LORD, For the sake of three and four vices of the children of Ammon, I will not spare them, because they have torn the pregnant women in Gilead, so that they might make their border wider.
+1:14 But I will kindle a fire in the walls of Rabba; that shall consume their palaces, when one will cry at the time of the battle, and when the storm will come at the time of the tempest.
+1:15 Then their king, together with his princes, will be led away captive, says the LORD.

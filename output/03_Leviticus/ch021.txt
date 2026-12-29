@@ -1,0 +1,36 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 21
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 And the LORD said to Mose: Say to the priests, Aaron's sons, and speak to them: A priest shall not defile himself on any dead person of his people,
+21:2 except on his blood-relative who belongs to him most nearly, such as on his mother, on his father, on his son, on his daughter, on his brother,
+21:3 and on his sister who is still a virgin and still with him, and has been no man's wife; on her he may defile himself.
+21:4 Otherwise he shall not defile himself on anyone who belongs to him among his people, so that he profanes himself.
+21:5 He shall also make no bald plate on his head, nor shave off his beard, and prick no mark on their body.
+21:6 They shall be holy to their God, and not profane the name of their God. For they offer the LORD's offering, the bread of their God; therefore they shall be holy.
+21:7 They shall take no whore, nor any weakened one, or one who is cast out by her husband; for he is holy to his God.
+21:8 Therefore you shall hold him holy, for he offers the bread of your God. He shall be holy to you; for I am holy, the LORD, who sanctifies you.
+21:9 When a priest's daughter begins to whore, one shall burn her with fire; for she has disgraced her father.
+21:10 Whoever is high priest among his brothers, on whose head the anointing oil is poured and whose hand is filled, that he be clothed with the garments, he shall not bare his head, and not cut his garments apart.
+21:11 And he shall come to no dead person, and shall defile himself neither over father nor over mother.
+21:12 From the sanctuary he shall not go, so that he does not profane the sanctuary of his God; for the holy crown, the anointing oil of his God, is on him. I am the LORD.
+NOTE: In Hebrew Nezer. From this the Nazarei are named, because they abstained and separated themselves from certain food, Nu. 6. And Samson is called a Nazareus from his mother's womb, Jud. 13. And our LORD Christ is also from this called the true Nazareus, from Nazareth, Mat. 2, as the one who is pure and holy from all sin, and nothing unholy nor unconsecrated is in him. Although the Jews out of envy and wickedness call him not Nazri but Notzri, that is, the ruined or destroyed one, like a robber, they themselves are the true Notzrim, scattered and destroyed in all the world. And it seems to me that when St. Paul, Rom. 1, calls himself a Nazareum, he boasts himself as one separated for the Gospel, from the Law, etc.
+XREF: Num. 6.
+21:13 A virgin he shall take as wife,
+21:14 but no widow, nor one cast out, nor a weakened one, nor a whore, but a virgin of his people he shall take as wife,
+21:15 so that he does not profane his seed among his people; for I am the LORD who sanctifies him.
+21:16 And the LORD spoke with Mose and said,
+21:17 Speak with Aaron and say: When there is a defect on anyone of your seed in your generations, he shall not step near to offer the bread of his God.
+21:18 For no one on whom there is a defect shall step near, whether he be blind, lame, with a strange nose, with an unusual limb,
+NOTE: Unusual and strange: these are all kinds of deformity, as when the nose is too large, too small, too crooked, broad; likewise the mouth crooked, notched, bare-toothed, etc., which disfigure one before others.
+21:19 or who is crippled in a foot or hand,
+21:20 or is hunchbacked, or has a film on the eye, or is squint-eyed, or scurfy, or scabby, or who is ruptured.
+XREF: 1. Tim. 3.; Tit. 1.
+21:21 Whoever now of the seed of Aaron the priest has a defect on him shall not step near to offer the offerings of the LORD. For he has a defect; therefore he shall not come near to the bread of his God to offer it.
+21:22 Yet he shall eat the bread of his God, both of the holy and of the most holy.
+21:23 But yet he shall not come to the curtain, nor come near to the altar, because the defect is on him, so that he does not profane my sanctuary; for I am the LORD who sanctifies them.
+21:24 And Mose spoke such to Aaron and to his sons and to all the children of Jsrael.

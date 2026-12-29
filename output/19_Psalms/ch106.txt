@@ -1,0 +1,68 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 106
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+106:1 Halelu ia. Thank the LORD, for he is friendly, and his goodness lasts forever.
+106:2 Who can tell out the great deeds of the LORD, and praise all his praiseworthy works?
+106:3 Well for those who keep the commandment, and always do right.
+106:4 LORD, remember me according to the grace that you have promised your people; show us your help,
+106:5 that we may see the welfare of your chosen, and rejoice that it goes well with your people, and boast with your inheritance.
+106:6 We have sinned together with our fathers; we have done wrong and have been godless.
+106:7 Our fathers in Egypt would not understand your wonders; they did not remember your great goodness, and were disobedient at the sea, namely at the Reed Sea.
+106:8 But he helped them for his name's sake, that he might show his might.
+106:9 And he rebuked the Reed Sea, then it became dry, and he led them through the depths as through a wilderness,
+XREF: Exod. 14.
+106:10 and helped them from the hand of him who hated them, and redeemed them from the hand of the enemy.
+106:11 And the waters drowned their adversaries, so that not one remained.
+106:12 Then they believed his words and sang his praise.
+XREF: Exod. 15.
+106:13 But they soon forgot his works; they did not wait for his counsel.
+106:14 And they became lustful in the wilderness, and tested God in the desert.
+106:15 But he gave them their request, and sent them enough, until they were disgusted by it.
+XREF: Num. 11.
+106:16 And they rebelled against Mosen in the camp, against Aaron, the holy one of the LORD.
+XREF: Num. 16.
+106:17 The earth opened and swallowed Dathan, and covered over the band of Abiram.
+106:18 And fire was kindled among their band; the flame burned up the godless.
+106:19 They made a calf in Horeb, and worshiped the cast image,
+XREF: Exod. 32.
+106:20 and changed their honor into the likeness of an ox that eats grass.
+NOTE: That is, God. Rom. 1.
+XREF: Das ist Gott. Rom. 1.
+106:21 They forgot God their Savior, who had done such great things in Egypt,
+106:22 wonders in the land of Ham, and terrible works at the Reed Sea.
+106:23 And he said he would exterminate them, had not Mose his chosen one stood in the breach, to turn away his fury, so that he did not destroy them entirely.
+XREF: Exo. 32.; Exo. 34.
+106:24 And they despised the dear land; they did not believe his word,
+XREF: Num. 14.
+106:25 and grumbled in their huts; they did not obey the voice of the LORD.
+106:26 And he lifted up his hand against them, to strike them down in the wilderness,
+106:27 and throw their seed among the heathen, and scatter them into the lands.
+106:28 And they attached themselves to Baal Peor, and ate of the offerings of the dead idols,
+XREF: Num. 25.
+106:29 and angered him with their doing; then the plague also broke in among them.
+106:30 Then Pinehas stepped up and settled the matter; then the plague was stopped.
+106:31 And it was reckoned to him for righteousness, on and on forever.
+106:32 And they angered him at the quarrel-water, and they plagued Mose badly.
+XREF: Exo. 17.; Num. 20.
+106:33 For they troubled his heart, so that some words escaped him.
+106:34 Nor did they exterminate the peoples, as the LORD had bidden them,
+XREF: Deut. 7.; Deut. 12.
+106:35 but they mingled among the heathen and learned their works,
+106:36 and served their idols, which became an offense to them.
+106:37 And they offered their sons and their daughters to the devils,
+106:38 and shed innocent blood, the blood of their sons and their daughters, whom they offered to the idols of Canaan, so that the land was stained with blood-guilt.
+106:39 And they defiled themselves with their works, and whored with their doing.
+106:40 Then the wrath of the LORD grew fierce over his people, and he took an abomination at his inheritance,
+106:41 and gave them into the hand of the heathen, so that those who were hostile to them ruled over them.
+106:42 And their enemies put them in anguish, and they were humbled under their hands.
+106:43 He rescued them many times, but they angered him with their purposes, and became few because of their misdeed.
+106:44 And he looked on their distress when he heard their lament,
+106:45 and remembered his covenant made with them, and it rued him according to his great goodness,
+106:46 and he let them come to mercy before all who had taken them captive.
+106:47 Help us, LORD our God, and gather us from among the heathen, that we may thank your holy name and boast of your praise.
+106:48 Praised be the LORD, the God of Jsrael, from eternity to eternity, and let all the people say: Amen. Halelu ia.

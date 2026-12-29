@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 11
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+11:1 And the LORD said to Mose, I will let one more plague come over Pharao and Egypten; after that he will let you go from here, and will not alone let everything go, but also drive you from here.
+11:2 So now say before the people that each man ask of his neighbor, and each woman of her neighbor, silver and golden vessels.
+11:3 For the LORD will give the people grace before the Egyptians. And Mose was a very great man in Egypt-land, before the servants of Pharao and before the people.
+NOTE: He says this because it is a wonder how he was not killed by the Egyptians. They had to fear something worse and an uprising.
+XREF: Exo. 3.; Exo. 12.
+11:4 And Mose said, So says the LORD: At midnight I will go out into Egypt-land,
+11:5 and every firstborn in Egypt-land shall die, from the first son of Pharao, who sits on his throne, to the first son of the maidservant who is behind the mill, and every firstborn among the cattle.
+11:6 And there will be a great cry in all Egypt-land, the like of which has never been, nor will be.
+11:7 But among all the children of Jsrael not a dog shall mutter, both among humans and cattle, so that you may learn how the LORD separates Egypten and Jsrael.
+11:8 Then all these your servants will come down to me and fall at my feet and say, Go out, you and all the people that is under you. After that I will go out. And he went from Pharao with fierce wrath.
+11:9 But the LORD said to Mose, Pharao does not hear you, so that many wonders may happen in Egypt-land.
+11:10 And Mose and Aaron have done all these wonders before Pharao, but the LORD hardened his heart, so that he would not let the children of Jsrael out of his land.

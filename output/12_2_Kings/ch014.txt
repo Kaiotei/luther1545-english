@@ -1,0 +1,43 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 14
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+14:1 In the second year of Joas the son of Joahas the king of Jsrael, Amazja became king, the son of Joas the king of Juda.
+NOTE: Amazja king over Juda 29 years.
+14:2 He was twenty-five years old when he became king, and reigned twenty-nine years at Jerusalem. His mother was called Joadan, of Jerusalem.
+14:3 And he did what pleased the LORD, yet not like his father Dauid; but as his father Joas did, he also did.
+14:4 For the high places were not taken away, but the people still offered and burned incense on the high places.
+XREF: 2. Par. 25.
+14:5 Now when he became master of the kingdom, he struck his servants who had struck his father the king.
+14:6 But the children of the killers he did not kill, as it then stands written in the law-book of Mose, where the LORD has commanded and said: The fathers shall not die for the sake of the children, and the children shall not die for the sake of the fathers, but each one shall die for the sake of his own sin.
+XREF: Deut. 24.; Ezech. 18.
+14:7 He also struck of the Edomites in the Salt Valley ten thousand, and won the city Sela in battle, and called it Jaktheel until this day.
+14:8 Then Amazja sent messengers to Joas the son of Joahas, the son of Jehu, the king of Jsrael, and had him told: Come here, let us look at each other.
+14:9 But Joas the king of Jsrael sent to Amazja the king of Juda and had him told: The thornbush that is in Libanon sent to the cedar in Libanon and had it told: Give your daughter to my son for a wife. But the wild beasts in the field in Libanon ran over the thornbush and trampled it.
+14:10 You have struck the Edomites; at that your heart exalts itself. Have the glory and stay at home. Why do you wrestle after misfortune, that you fall, and Juda with you?
+14:11 But Amazja did not obey. Then Joas the king of Jsrael moved up, and they looked at each other, he and Amazja the king of Juda, at BethSemes, which lies in Juda.
+14:12 But Juda was struck before Jsrael, so that each one fled into his hut.
+14:13 And Joas the king of Jsrael seized Amazja the king of Juda, the son of Jonas, the son of Ahasja, at BethSemes. And he came to Jerusalem and tore down the walls of Jerusalem from the gate Ephraim to the Corner Gate, four hundred ells long.
+14:14 And he took all the gold and silver and vessels that were found in the house of the LORD and in the treasury of the king's house, besides the children as pledges, and went back to Samaria.
+14:15 But what more is to be said of Joas, what he has done, and his might, and how he fought with Amazja the king of Juda, see, that is written in the Chronicle of the kings of Jsrael.
+14:16 And Joas fell asleep with his fathers and was buried at Samaria among the kings of Jsrael. And his son Jerobeam became king in his place.
+14:17 But Amazja the son of Joas the king of Juda lived after the death of Joas the son of Joahas the king of Jsrael fifteen years.
+14:18 But what more is to be said of Amazja, that is written in the Chronicle of the kings of Juda.
+14:19 And they made a covenant against him at Jerusalem; but he fled to Lachis. And they sent after him to Lachis and killed him there.
+NOTE: Amazja killed.
+14:20 And they brought him on horses, and he was buried at Jerusalem beside his fathers in the city of Dauid.
+14:21 And all the people of Juda took Asarja in his sixteenth year and made him king in place of his father Amazja.
+14:22 He built Elath and brought it back to Juda, after the king had fallen asleep with his fathers.
+XREF: 2. Par. 25.
+14:23 In the fifteenth year of Amazja the son of Joas the king of Juda, Jerobeam the son of Joas became king over Jsrael at Samaria, forty-one years.
+NOTE: Jerobeam king over Jsrael 41 years.
+14:24 And he did what displeased the LORD, and did not leave off from all the sins of Jerobeam the son of Nebat, who made Jsrael sin.
+14:25 But he brought back again the border of Jsrael, from Hemath to the sea that lies in the plain field, according to the word of the LORD the God of Jsrael that he had spoken through his servant Jona the son of Amithai, the prophet, who was from GathHepher.
+14:26 For the LORD looked on the wretched misery of Jsrael, that even the shut-up and the forsaken were gone, and there was no helper in Jsrael.
+14:27 And the LORD had not spoken that he would blot out the name of Jsrael under heaven; and he helped them through Jerobeam the son of Joas.
+14:28 But what more is to be said of Jerobeam, and all that he has done, and his might, how he fought, and how he brought back Damascon and Hemath to Juda in Jsrael, see, that is written in the Chronicle of the kings of Jsrael.
+14:29 And Jerobeam fell asleep with his fathers, with the kings of Jsrael. And his son Sacharja became king in his place.

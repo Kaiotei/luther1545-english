@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 22
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 JOsia war acht jar alt / da er könig ward / vnd regierte ein vnd dreissig jar zu Jerusalem / Seine Mutter hies Jedida eine tochter Adaia von Bazkath.
+22:2 Vnd thet das dem HERRN wolgefiel / vnd wandelt in allem wege seines vaters Dauids / vnd weich nicht weder zur rechten noch zur lincken.
+22:3 VND im achzehenden jar des königs Josia / sandte der König hin Saphan den son Azalja / des sons Mesulam den Schreiber / in das Haus des HERRN / vnd sprach.
+22:4 Gehe hin auff zu dem Hohenpriester Hilkia / das man jnen gebe das Geld / das zum Hause des HERRN gebracht ist / das die Hüter an der schwelle gesamlet haben vom Volck /
+22:5 Das sie es geben den Erbeitern / die bestellet sind im Hause des HERRN vnd gebens den Erbeitern am Hause des HERRN / das sie bessern / was bawfellig ist am Hause /
+22:6 nemlich / den Zimmerleuten / vnd Bawleuten / vnd Meurern / vnd die da Holtz vnd gehawen Stein keuffen sollen / das Haus zu bessern.
+22:7 Doch das man keine rechnung von jnen neme vom geld / das vnter jre hand gethan wird / sondern das sie es auff glauben handeln.
+XREF: Sup. 12.
+22:8 VND der Hohepriester Hilkia sprach zu dem Schreiber Saphan / Jch habe das Gesetzbuch gefunden im Hause des HERRN. Vnd Hilkia gab das buch Saphan / das ers lese.
+NOTE: Gesetzbuch gefunden.
+22:9 Vnd Saphan der Schreiber brachts dem Könige / vnd sagts jm wider / vnd sprach / Deine knechte haben das Geld zusamen gestoppelt / das im Hause gefunden ist / vnd habens den Erbeitern gegeben / die bestellet sind am Hause des HERRN.
+22:10 Auch sagt Saphan der Schreiber dem Könige / vnd sprach / Hilkia der Priester gab mir ein Buch / Vnd Saphan lase es fur dem Könige.
+22:11 DA aber der König höret die wort im Gesetzbuch / zureis er seine Kleider.
+22:12 Vnd der König gebot Hilkia dem Priester / vnd Ahikam dem son Saphan / vnd Achbor dem son Michaja / vnd Saphan dem Schreiber / vnd Asaja dem knecht des Königs / vnd sprach /
+22:13 Gehet hin / vnd fraget den HERRN fur mich / fur das Volck / vnd fur gantz Juda / vmb die wort dieses Buchs das gefunden ist / Denn es ist ein grosser grim des HERRN der vber vns entbrand ist / Darumb / das vnser Veter nicht gehorcht haben den worten dieses Buchs das sie theten alles was drinnen geschrieben ist.
+22:14 DA gieng hin Hilkia der Priester / Ahikam / Achbor / Saphan / vnd Asaja / zu der Prophetin Hulda / dem weibe Sallum des sons Thikwa / des sons Harham / des Hüters der kleider / vnd sie wonet zu Jerusalem im andern teil / vnd sie redeten mit jr.
+22:15 Sie aber sprach zu jnen / so spricht der HERR der Gott Jsrael / Sagt dem Man der euch zu mir gesand hat /
+22:16 so spricht der HERR. Sihe / Jch wil vnglück vber diese Stete vnd jre Einwoner bringen / alle wort des Gesetzs / die der könig Juda hat lassen lesen.
+22:17 Darumb / das sie mich verlassen / vnd andern Göttern gereuchert haben / das sie mich erzürneten mit allen wercken jrer hende / Darumb wird mein grim sich wider diese Stete an zünden / vnd nicht ausgelesschet werden.
+22:18 ABer dem könig Juda / der euch gesand hat den HERRN zufragen / solt jr so sagen / so spricht der HERR der Gott Jsrael /
+22:19 Darumb / das dein hertz erweicht ist vber den worten die du gehöret hast / vnd hast dich gedemütiget fur dem HERRN / da du hortest / was ich geredt habe wider diese Stete vnd jre Einwoner / das sie sollen ein verwüstung vnd fluch sein / vnd hast deine Kleider zurissen / vnd hast geweinet fur mir / So hab ichs auch erhöret / spricht der HERR.
+22:20 Darumb wil ich dich zu deinen Vetern samlen / das du mit frieden in dein Grab versamlest werdest / vnd deine augen nicht sehen alle das Vnglück / das ich vber diese stete bringen wil. Vnd sie sagten es dem Könige wider.

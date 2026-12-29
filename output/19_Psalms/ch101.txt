@@ -1,0 +1,16 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 101
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+101:1 A Psalm of Dauid. Of grace and right I will sing, and give praise to you, LORD.
+101:2 I deal prudently and honestly with those who belong to me, and walk faithfully in my house.
+101:3 I undertake no evil matter; I hate the transgressor, and do not let him remain with me.
+101:4 A perverse heart must depart from me; I do not tolerate the evil one.
+101:5 Whoever secretly slanders his neighbor, him I exterminate; I do not like the one who has proud bearing and a high spirit.
+101:6 My eyes look for the faithful in the land, that they may dwell with me, and I gladly have pious servants.
+101:7 False people I do not keep in my house; liars do not thrive with me.
+101:8 Early I exterminate all the godless in the land, that I may root out all evildoers from the city of the LORD.

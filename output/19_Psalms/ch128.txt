@@ -1,0 +1,14 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 128
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+128:1 A song in the higher choir. Well for him who fears the LORD and goes in his ways.
+128:2 You will feed yourself by the labor of your hands; well for you, you have it good.
+128:3 Your wife will be like a fruitful vine all around your house, your children like olive branches around your table.
+128:4 See, so is the man blessed who fears the LORD.
+128:5 The LORD will bless you out of Zion, so that you see the fortune of Jerusalem your life long,
+128:6 and see your children's children. Peace over Jsrael.

@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 20
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 One often punishes his neighbor at the wrong time, and would do more wisely to be silent.
+20:2 It is better to punish freely than to bear secret hate,
+20:3 and whoever takes it with thanks, it profits him.
+20:4 Whoever practises violence in judgment is just like a court-master who shames a virgin whom he shall guard.
+20:5 Some one is silent because he cannot answer for himself.
+20:6 But some one is silent, and waits for his time.
+20:7 A wise man is silent until he sees his time, but a hasty fool cannot wait for the time.
+20:8 Whoever chatters much makes himself hostile, and whoever presumes much power to himself, one becomes hostile to him.
+20:9 It succeeds for many a one in evil matters, but it thrives to his destruction.
+20:10 One often gives something that he lays out ill. Against that, one gives where he lays it out very well.
+20:11 Whoever shows off greatly perishes over it. But whoever presses himself down comes up.
+20:12 Many a one buys cheaply at first, but afterward he must pay for it dearly enough.
+20:13 A wise man makes his gift worthy with lovely words, but what the fools give, they make unworthy themselves.
+20:14 The fool's gift will not profit you much; for with one eye he gives, and with seven eyes he looks what he may get for it.
+20:15 He gives little, and throws much up at one, and cries it out like a wine-crier.
+20:16 Today he lends, tomorrow he will have it back. Those are hostile people.
+20:17 The fool laments, No one is faithful to me. No one thanks me for my good deed.
+NOTE: He cannot count his good deed great enough.
+20:18 Also those who eat my bread speak nothing good of me.
+20:19 O how often, and by many, he is mocked.
+20:20 He falls more dangerously through such speech than if he fell from the upper room. So it goes with the evil, that they yet at last must fall suddenly.
+20:21 A coarse untrained human chatters uncarefully, and babbles always on, as it falls into him.
+20:22 Even if a fool speaks something good, yet it is no use; for he does not speak it at the right time.
+20:23 Many a one's poverty hinders him from doing anything evil. From that he has the advantage that he has no evil conscience.
+20:24 Many a one would rather do the worst than lose his honor, and does it for the sake of godless people.
+20:25 Many a one serves the other in unrighteous matters, and just with that he gets him for an enemy.
+20:26 Lying is a hateful shame-spot on a human, and is common among untrained people.
+20:27 A thief is not so evil as a human who has accustomed himself to lying, but at last they both come to the gallows.
+20:28 Lying is a shameful thing to the human, and he can nevermore come to honor.
+20:29 A wise man brings himself to honor through his wise speech, and a clever man is dear and worthy with princes.
+20:30 Whoever diligently tills his field makes his heaps great, and whoever holds himself with princes so that he is dear and worthy can prevent much evil.
+20:31 Gifts and presents blind the wise, and lay a bridle in their mouth, so that they cannot punish.
+20:32 A wise man who does not let himself be used, and a buried treasure: what are they both useful for?
+20:33 It is better that the unwise creep away than the wise.

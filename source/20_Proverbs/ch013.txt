@@ -1,0 +1,38 @@
+# Luther 1545 (Letzte Hand) — Proverbs (Sprüche) 13
+# German short name: Spr
+# Folder: 20_Proverbs
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 EJn weiser Son lesst sich den Vater züchtigen / Aber ein Spötter gehorcht der straffe nicht.
+13:2 Der frucht des mundes geneust man / Aber die Verechter dencken nur zu freueln.
+13:3 Wer seinen mund bewaret / der bewaret sein leben / Wer aber mit seinem Maul her aus feret / Der kompt in schrecken.
+NOTE: Das ist / Fahr vnd straffe.
+13:4 Der Faule begerd vnd kriegts doch nicht / Aber die Vleissigen kriegen gnug.
+13:5 Der Gerechte ist der Lügen feind / Aber der Gottlose schendet vnd schmehet sich selbs.
+13:6 Die Gerechtigkeit behüt den Vnschüldigen / Aber das Gottlos wesen bringt einen zu der sünde.
+13:7 Mancher ist Arm bey grossem Gut / Vnd mancher ist Reich bey seim Armut.
+13:8 Mit Reichthum kan einer sein Leben erretten / Aber ein Armer höret das schelten nicht.
+NOTE: Ein Reichen schilt man / Aber gibt jn vmb gelt los. Ein Armer mus her halten / Wer nicht gelt hat / bezalet mit der haut.
+13:9 Das liecht der Gerechten macht frölich / Aber die leuchte der Gottlosen wird ausleschen.
+13:10 Vnter den Stoltzen ist jmer hadder / Aber Weisheit macht vernünfftige Leute.
+13:11 Reichthum wird wenig wo mans vergeudet / Was man aber zusamen helt / das wird gros.
+13:12 Die Hoffnung die sich verzeucht / engstet das hertz / Wens aber kompt das man begerd / das ist ein bawm des lebens.
+13:13 WEr das wort veracht / Der verderbet sich selbs / Wer aber das Gebot fürchtet / dem wirds vergolten.
+13:14 Die lere des Weisen ist ein Lebendige quelle / Zu meiden die stricke des Todes.
+13:15 Ein guter Rat thut sanfft / Aber der Verechter weg bringt wehe.
+13:16 Ein Kluger thut alles mit vernunfft / Ein Narr aber breitet narrheit aus.
+13:17 Ein gottloser Bote bringet vnglück / Aber ein trewer Werber ist heilsam.
+13:18 Wer zucht lesst faren / Der hat armut vnd schande / Wer sich gerne straffen lesst / wird zu ehren komen.
+13:19 Wens kompt / das man begerd / das thut dem hertzen wol / Aber der das Böse meidet / ist den Thoren ein grewel.
+13:20 Wer mit den Weisen vmbgehet / der wird weise / Wer aber der Narren geselle ist / Der wird vnglück haben.
+13:21 Vnglück verfolget die Sünder / Aber den Gerechten wird guts vergolten.
+13:22 Der gute wird erben auff Kinds kind / Aber des Sünders gut wird dem Gerechten furgespart.
+13:23 Es ist viel speise in den furchen der Armen / Aber die vnrecht thun verderben.
+NOTE: Gott gibt dem Armen gnug / wo sie from sind.
+XREF: Jnfr. 22.
+13:24 WEr seiner ruten schonet / der hasset seinen Son / Wer jn aber lieb hat / der züchtiget jn bald.
+13:25 Der Gerechte isset das seine Seele sat wird / Der Gottlosen bauch aber hat nimer gnug.
+NOTE: Lesst jm genügen.

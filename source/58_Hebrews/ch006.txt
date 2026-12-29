@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — Hebrews (Hebräer) 6
+# German short name: Heb
+# Folder: 58_Hebrews
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+6:1 DArumb wollen wir die Lere vom anfang Christlichs lebens jtzt lassen / vnd zur volkomenheit faren / Nicht abermal Grund legen von Busse der todten wercke / vom glauben an Gott /
+6:2 von der Tauffe / von der Lere / von Henden aufflegen / von der Todten aufferstehung / vnd vom ewigen Gerichte.
+6:3 Vnd das wollen wir thun / so es Gott anders zulesset.
+6:4 DEnn es ist vmmuglich / das die / so ein mal erleuchtet sind / vnd geschmeckt haben die himlische Gaben / vnd teilhafftig worden sind des heiligen Geistes /
+6:5 vnd geschmeckt haben das gütige wort Gottes / vnd die kreffte der zukünfftigen Welt /
+6:6 wo sie abfallen (vnd widerumb jnen selbs den Son Gottes creutzigen / vnd fur spot halten) das sie solten widerumb ernewert werden zur Busse.
+6:7 Denn die Erde die den Regen trincket / der offt vber sie kompt / vnd bequeme Kraut treget / denen die sie bawen / empfehet segen von Gott /
+6:8 Welche aber dornen vnd disteln treget / die ist vntüchtig / vnd dem Fluch nahe / welche man zu letzt verbrennet.
+6:9 WJr versehen vns aber / jr liebesten / bessers zu euch / vnd das die Seligkeit neher sey / ob wir wol also reden.
+6:10 Denn Gott ist nicht vngerecht / das er vergesse ewres wercks vnd erbeit der Liebe / die jr beweiset habt an seinem Namen / da jr den Heiligen dienetet / vnd noch dienet.
+6:11 Wir begern aber / Das ewer jglicher denselbigen vleis / beweise / die Hoffnung feste zu halten bis ans ende /
+6:12 Das jr nicht wanckel werdet / sondern Nachfolger dere / die durch den glauben vnd gedult ererben die Verheissungen.
+6:13 DEnn als Gott Abraham verhies / da er bey keinem Grössern zu schweren hatte / schwur er bey sich selbs /
+6:14 vnd sprach / Warlich / Jch wil dich segenen vnd vermehren.
+6:15 Vnd also trug er gedult / vnd erlanget die Verheissung.
+6:16 Die Menschen schweren wol bey einem Grössern / denn sie sind / vnd der Eid macht ein ende alles hadders / da bey es feste bleibt vnter jnen.
+6:17 ABer Gott / da er wolte den Erben der Verheissung vberschwenglich beweisen / das sein Rat nicht wancket / hat er einen Eid dazu gethan /
+6:18 Auff das wir durch zwey stück / die nicht wancken (Denn es ist vmmüglich / das Gott liege) einen starcken Trost haben / die wir zuflucht haben / vnd halten an der angeboten Hoffnung /
+6:19 welche wir haben als einen sichern vnd festen ancker vnser Seele / der auch hinein gehet in das inwendige des Vorhangs /
+6:20 dahin der Vorlauffer fur vns eingegangen / Jhesus / ein Hoherpriester worden in ewigkeit / nach der ordnung Melchisedech.
+NOTE: Melchisedech heisset auff Deudsch ein König der gerechtigkeit / Melchisalem heisset ein König des Friedes / Denn Christus gibt Gerechtigkeit vnd Friede vnd sein Reich ist Gerechtigkeit vnd friede fur Gott / durch den Glauben / Rom. 1 vnd. 5
+XREF: Gen. 22.

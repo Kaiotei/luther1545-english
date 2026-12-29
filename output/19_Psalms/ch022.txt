@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 22
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+22:1 A Psalm of Dauid, to sing before, of the hind that is hunted early.
+22:2 My God, my God, why have you forsaken me? I howl, but my help is far off.
+XREF: Matth. 27.; Marc. 15.
+22:3 My God, by day I call, and you do not answer; and by night too I do not keep silent.
+22:4 But you are holy, you who dwell amid the praise of Jsrael.
+NOTE: That is, in the holy people, where one praises you in Jsrael.
+22:5 Our fathers hoped in you, and when they hoped, you helped them out.
+22:6 To you they cried and were rescued; they hoped in you and were not put to shame.
+22:7 But I am a worm and no human, a mockery of the people and contempt of the people.
+22:8 All who see me mock me, open their mouth wide, and shake their head:
+22:9 Let him complain to the LORD; let him help him out and rescue him, if he has delight in him.
+22:10 For you drew me out of my mother's womb; you were my confidence when I was still at my mother's breasts.
+22:11 On you I was cast from the womb; you are my God from my mother's womb on.
+22:12 Do not be far from me, for anguish is near, for there is no helper here.
+22:13 Great bulls have surrounded me; fat oxen have encircled me.
+22:14 They open their jaws wide against me, like a roaring and tearing lion.
+22:15 I am poured out like water; all my bones have come apart; my heart is in my body like melted wax.
+22:16 My powers are dried up like a potsherd, and my tongue clings to my palate, and you lay me in the dust of death.
+22:17 For dogs have surrounded me, and the band of the evil has gathered around me; they have dug through my hands and feet.
+22:18 I could count all my bones; but they look and see their delight in me.
+NOTE: They cool their little spite on me.
+22:19 They divide my clothes among themselves, and cast the lot for my garment.
+XREF: Johan. 19.
+22:20 But you, LORD, do not be far; my strength, hurry to help me.
+22:21 Rescue my soul from the sword, my lonely one from the dogs.
+22:22 Help me out of the lion's jaws, and rescue me from the unicorns.
+22:23 I will preach your name to my brothers; I will praise you in the congregation.
+XREF: Johan. 20.
+22:24 Praise the LORD, you who fear him; let all the seed of Jacob honor him, and let all the seed of Jsrael stand in awe of him.
+22:25 For he has not despised nor disdained the misery of the poor, and has not hidden his face from him; and when he cried to him, he heard it.
+22:26 You I will praise in the great congregation; I will pay my vows before those who fear him.
+22:27 The miserable shall eat, so that they become full; and those who ask after the LORD will praise him. Your heart shall live forever.
+22:28 Let all the world's end be reminded, that they turn to the LORD, and let all the families of the heathen worship before him.
+22:29 For the LORD has a kingdom, and he rules among the heathen.
+22:30 All the fat ones on earth will eat and worship; before him all who lie in the dust will bend the knee, and those who live in hardship.
+NOTE: These are the rich and great. Those who lie in the dust are the poor and lowly. Those who live badly and in hardship, or are ready for death. All of them shall worship Christ.
+22:31 He will have a seed that serves him; of the LORD one will proclaim to children's children.
+22:32 They will come and preach his righteousness to the people that is born, that He does it.

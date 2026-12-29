@@ -1,0 +1,11 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 117
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+117:1 Praise the LORD, all heathen; praise him, all peoples.
+XREF: Rom. 15.
+117:2 For his grace and truth reign over us in eternity. Halelu ia.

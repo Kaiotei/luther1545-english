@@ -1,0 +1,41 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 26
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 Of the order of the gatekeepers. Among the Korahites was Meselemja the son of Kore, of the children of Assaph.
+26:2 But the children of Meselemja were these: the firstborn Sacharja, the second Jediael, the third Sebadja, the fourth Jathniel,
+26:3 the fifth Elam, the sixth Johanan, the seventh Elioenai.
+26:4 But the children of ObedEdom were these: the firstborn Semaja, the second Josabad, the third Joah, the fourth Sachar, the fifth Nethaneel,
+26:5 the sixth Ammiel, the seventh Jsaschar, the eighth Pegulthai; for God had blessed him.
+26:6 And to his son Semaja sons were also born, who ruled in the house of their fathers; for they were strong heroes.
+NOTE: For the priests had to be the foremost in the army in time of war, with the trumpets, etc.
+26:7 So now the children of Semaja were Athni, Rephael, Obed, and Elsabad, whose brothers were diligent people, Elihu and Samachja.
+26:8 These were all of the children of ObedEdom; they, together with their children and brothers, diligent people, skilled for offices, were sixty-two of ObedEdom.
+26:9 Meselemja had children and brothers, diligent men, eighteen.
+26:10 But Hossa, of the children of Merari, had children: the foremost Simri (for the firstborn was not there; therefore his father set him as the foremost),
+26:11 the second Hilkia, the third Tebalja, the fourth Sacharja. All the children and brothers of Hossa were thirteen.
+26:12 This is the order of the gatekeepers among the heads of the heroes at the office beside their brothers, to serve in the house of the LORD.
+26:13 And the lot was cast, for the small as for the great, among their fathers' house, for each gate.
+26:14 The lot toward the morning fell on Meselemja. But for his son Sacharja, who was a wise counselor, one cast the lot, and it fell to him toward midnight.
+26:15 But ObedEdom toward midday, and his sons by the house Esupim.
+26:16 And Supim and Hossa toward evening, by the gate where one goes on the road of the burnt offerings, where the watches stand beside one another.
+26:17 Toward the morning there were six of the Levites; toward midnight, for the day, four; toward midday, for the day, four; but by Esupim two and two each.
+26:18 But at Parbar toward evening, four at the road and two at Parbar.
+26:19 These are the order of the gatekeepers among the children of the Korahites and the children of Merari.
+26:20 But of the Levites, Ahia was over the treasures of the house of God, and over the treasures that were sanctified.
+26:21 Of the children of Laedan, of the children of the Gershonites: of Laedan there were heads of the fathers, namely the Jehieliter.
+26:22 The children of the Jehieliter were Setham and his brother Joel, over the treasures of the house of the LORD.
+26:23 Among the Amramiter, Jezehariter, Hebronites, and Vsieliter,
+26:24 Sebuel the son of Gersom, the son of Mose, was prince over the treasures.
+26:25 But his brother Elieser had a son Rehabja; his son was Jasaja; his son was Joram; his son was Sichri; his son was Selomith.
+26:26 That same Selomith and his brothers were over all the treasures of the sanctified things that King Dauid sanctified, and the chief fathers among the chiefs over thousands and over hundreds, and the chiefs in the army.
+26:27 From battles and plunder they had sanctified it, to repair the house of the LORD.
+26:28 Also all that Samuel the seer, and Saul the son of Kis, and Abner the son of Ner, and Joab the son of Zeruja had sanctified; all the sanctified things were under the hand of Selomith and his brothers.
+26:29 Among the Jezehariter was Chenanja with his sons, for the work outside over Jsrael, officers and judges.
+26:30 But among the Hebronites was Hasabja and his brothers, diligent people, one thousand seven hundred, over the offices of Jsrael on this side of the Jordan toward evening, for every kind of business of the LORD and to serve the king.
+26:31 Likewise, among the Hebronites Jeria was the foremost among the Hebronites of his lineage among the fathers. But in the fortieth year of the kingdom of Dauid there were sought and found among them diligent men at Jaeser in Gilead,
+26:32 and their brothers, diligent men, two thousand seven hundred chief fathers. And Dauid set them over the Reubenites, Gadites, and the half tribe of Manasse, for all the dealings of God and of the king.

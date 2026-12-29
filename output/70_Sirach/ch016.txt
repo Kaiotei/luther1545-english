@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — Sirach (Sirach) 16
+# German short name: Sir
+# Folder: 70_Sirach
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 Do not rejoice that you have many unthriving children, and do not swagger on it that you have many children, if they do not fear God.
+16:2 Do not rely on them, and do not trust in their ability.
+16:3 For one pious child is better than a thousand godless,
+16:4 and it is better to die without children than to have godless children.
+16:5 A pious man can help a city up, but even if the godless are many, yet it is laid waste through them.
+16:6 Of that I have seen much in my day, and heard yet much more.
+16:7 The fire burned the whole heap of the godless, and the wrath went on over the unbelieving.
+16:8 He did not spare the old giants, who went to the ground with their strength.
+16:9 He also does not spare those with whom Lot was a stranger, but condemned them for the sake of their haughtiness,
+16:10 and ruined the whole land without any mercy, which had overpowered it with sins.
+16:11 So he has swept away a good six hundred thousand, because they were disobedient. How then should a single disobedient one remain unpunished?
+16:12 For he is indeed merciful, but he is also angry. He lets himself be reconciled, and also punishes horribly. As great as his mercy is, so great also is his punishment, and he judges each one as he has deserved it.
+XREF: Gen. 19; Num. 14; Num. 26.
+16:13 The godless will not escape with his wrong, and the hope of the pious will not stay out.
+16:14 Every good deed will find its place, and it will befall each one as he has deserved it.
+16:15 Do not say, The LORD does not look after me. Who asks after me in heaven?
+16:16 Among so great a heap he does not think of me. What am I against so great a world?
+16:17 For behold, the whole heaven everywhere, the sea and earth quake,
+16:18 mountain and valley tremble when he visits. Should he then not see into your heart?
+16:19 But what he will do, no one sees that, and the storm that is at hand, no human marks,
+16:20 and he can do much of which no one expects himself. And who can tell it out, and bear it, when he judges?
+16:21 But such threatening is too far out of the eyes,
+16:22 and when a crude human hears it, yet he remains with his folly and with his error.
+16:23 My child, obey me, and learn wisdom, and mark my word in earnest.
+16:24 I will give you a sure teaching, and instruct you clearly.
+16:25 God has ordered his works well from the beginning,
+16:26 and given each one his own work.
+16:27 And he upholds them on and on in such order, so that they always carry out their office,
+16:28 and none hinder the other, but are always obedient to his command.
+16:29 Further, he has also looked on the earth, and filled it with his goods,
+16:30 and makes the earth full of beasts, which come back under the earth.
+XREF: Gen. 1; Gen. 2.

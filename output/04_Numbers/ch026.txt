@@ -1,0 +1,94 @@
+# Luther 1545 (Letzte Hand) — Numbers (4. Mose) 26
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+26:1 and the plague came afterward. And the LORD said to Mose and Eleasar, the son of Aaron the priest:
+26:2 Take the sum of the whole congregation of the children of Jsrael, from twenty years and over, according to their fathers' houses, all who are fit to go into the army in Jsrael.
+26:3 And Mose spoke with them, together with Eleasar the priest, in the plain of the Moabites, at the Jordan opposite Jeriho,
+26:4 those who were twenty years old and over, as the LORD had commanded Mose and the children of Jsrael who had moved out of Egypten.
+26:5 Ruben, the firstborn of Jsrael. But the children of Ruben were: Hanoch, from whom the family of the Hanochites comes; Pallu, from whom the family of the Palluites comes;
+26:6 Hezron, from whom the family of the Hezronites comes; Charmi, from whom the family of the Charmites comes.
+26:7 These are the families of Ruben, and their number was forty-three thousand, seven hundred and thirty.
+XREF: Gen. 46.; 1. Par. 5.; Num. 1.
+26:8 But of the children of Pallu was Eliab,
+26:9 and the children of Eliab were Nemuel and Dathan and Abiram. That is the Dathan and Abiram, the eminent ones in the congregation, who rose up against Mosen and Aaron in the faction of Korah, when they rose up against the LORD,
+26:10 and the earth opened its mouth and swallowed them with Korah, when the faction died, when the fire devoured two hundred and fifty men; and they became a sign.
+NOTE: A sign of terror, by which they remembered and guarded themselves against like sin.
+26:11 But the children of Korah did not die.
+XREF: Num. 16.
+26:12 The children of Simeon in their families were: Nemuel, from whom comes the family of the Nemuelites; Jamin, from whom comes the family of the Jaminites; Jachin, from whom the family of the Jachinites comes;
+NOTE: Simeon.
+26:13 Serah, from whom the family of the Serahites comes; Saul, from whom the family of the Saulites comes.
+26:14 These are the families of Simeon, twenty-two thousand and two hundred.
+26:15 The children of Gad in their families were: Ziphon, from whom the family of the Ziphonites comes; Haggi, from whom the family of the Haggites comes; Suni, from whom the family of the Sunites comes;
+NOTE: Gad.
+26:16 Osni, from whom the family of the Osnites comes; Eri, from whom the family of the Erites comes;
+26:17 Arod, from whom the family of the Arodites comes; Ariel, from whom the family of the Arielites comes.
+26:18 These are the families of the children of Gad, in their number forty thousand and five hundred.
+26:19 The children of Juda: Ger and Onan, who both died in the land of Canaan.
+NOTE: Juda.
+26:20 But the children of Juda in their families were: Sela, from whom the family of the Selanites comes; Perez, from whom the family of the Perezites comes; Serah, from whom the family of the Serahites comes.
+26:21 But the children of Perez were: Hezron, from whom the family of the Hezronites comes; Hamuel, from whom the family of the Hamulites comes.
+26:22 These are the families of Juda, in their number seventy-six thousand and five hundred.
+XREF: Gen. 38.
+26:23 The children of Jsaschar in their families were: Thola, from whom the family of the Tholaites comes; Phuua, from whom the family of the Phuuanites comes;
+NOTE: Jsaschar.
+26:24 Jasub, from whom the family of the Jasubites comes; Simron, from whom the family of the Simronites comes.
+26:25 These are the families of Jsaschar, in number sixty-four thousand three hundred.
+26:26 The children of Sebulon in their families were: Sered, from whom the family of the Sardites comes; Elon, from whom the family of the Elonites comes; Jahelel, from whom the family of the Jahelelites comes.
+NOTE: Sebulon.
+26:27 These are the families of Sebulon, in their number sixty thousand and five hundred.
+26:28 The children of Joseph in their families were Manasse and Ephraim.
+NOTE: Manasse.
+26:29 But the children of Manasse were: Machir, from whom comes the family of the Machirites. Machir begot Gilead, from whom comes the family of the Gileadites.
+26:30 But these are the children of Gilead: Hieser, from whom comes the family of the Hieserites; Helek, from whom comes the family of the Helekites;
+26:31 Asriel, from whom comes the family of the Asrielites; Sichem, from whom comes the family of the Sichimites;
+26:32 Smida, from whom comes the family of the Smidites; Hepher, from whom comes the family of the Hepherites.
+26:33 But Zelaphehad was Hepher's son and had no sons, but daughters, who were called Mahela, Noa, Hagla, Milca, and Thirza.
+26:34 These are the families of Manasse, in their number fifty-two thousand and seven hundred.
+XREF: Num. 27.
+26:35 The children of Ephraim in their families were: Suthelah, from whom comes the family of the Suthelahites; Becher, from whom comes the family of the Becherites; Thahan, from whom comes the family of the Thahanites.
+NOTE: Ephraim.
+26:36 But the children of Suthelah were: Eran, from whom comes the family of the Eranites.
+26:37 These are the families of the children of Ephraim, in their number thirty-two thousand and five hundred. These are the children of Joseph in their families.
+26:38 The children of BenJamin in their families were: Bela, from whom comes the family of the Belaites; Asbel, from whom comes the family of the Asbelites; Ahiram, from whom comes the family of the Ahiramites;
+NOTE: BenJamin.
+26:39 Supham, from whom comes the family of the Suphamites; Hupham, from whom comes the family of the Huphamites.
+26:40 But the children of Bela were Ard and Naeman, from whom comes the family of the Ardites and Naemanites.
+26:41 These are the children of BenJamin in their families, in number forty-five thousand and six hundred.
+26:42 The children of Dan in their families were: Suham, from whom comes the family of the Suhamites.
+NOTE: Dan.
+26:43 These are the families of Dan in their families, and they were all together in number sixty-four thousand and four hundred.
+26:44 The children of Asser in their families were: Jemna, from whom comes the family of the Jemnites; Jeswi, from whom comes the family of the Jeswites; Bria, from whom comes the family of the Brijtes.
+NOTE: Asser.
+26:45 But the children of Bria were: Heber, from whom comes the family of the Hebrites; Melchiel, from whom comes the family of the Melchielites.
+26:46 And the daughter of Asser was called Sarah.
+26:47 These are the families of the children of Asser, in their number fifty-three thousand and four hundred.
+26:48 The children of Naphthali in their families were: Jaheziel, from whom comes the family of the Jahezielites; Guni, from whom comes the family of the Gunites;
+NOTE: Naphthali.
+26:49 Jezer, from whom comes the family of the Jezerites; Sillem, from whom comes the family of the Sillemites.
+26:50 These are the families of Naphthali, in their number forty-five thousand and four hundred.
+26:51 That is the sum of the children of Jsrael: six times a hundred thousand, one thousand, seven hundred and thirty.
+NOTE: Sum of the children of Jsrael.
+XREF: Num. 1.
+26:52 And the LORD spoke with Mose and said:
+26:53 To these you shall divide the land as an inheritance, according to the number of the names.
+26:54 To many you shall give much as an inheritance, and to few little; to each one shall be given according to their number.
+26:55 Yet the land shall be divided by the lot; according to the names of the tribes of their fathers they shall take inheritance.
+26:56 For according to the lot you shall divide their inheritance, between the many and the few.
+26:57 And this is the sum of the Levites in their families: Gerson, from whom the family of the Gershonites; Kahath, from whom the family of the Kohathites; Merari, from whom the family of the Merarites.
+26:58 These are the families of Leui: the family of the Libnites, the family of the Hebronites, the family of the Mahelites, the family of the Musites, the family of the Korahites. Num. 3.; Exod. 6. Kahath begot Amram,
+26:59 and Amram's wife was called Jochebed, a daughter of Leui, who was born to him in Egypten. And she bore to Amram Aaron and Mosen and their sister MirJam.
+26:60 But to Aaron were born Nadab, Abihu, Eleasar, and Jthamar.
+26:61 But Nadab and Abihu died when they offered strange fire before the LORD.
+26:62 And their sum was twenty-three thousand, all males from one month on and over. For they were not counted among the children of Jsrael, for one gave them no inheritance among the children of Jsrael.
+NOTE: Sum of the Leuites.
+XREF: Leui. 10.; 1. Par. 24.
+26:63 That is the sum of the children of Jsrael whom Mose and Eleasar the priest counted in the plain of the Moabites at the Jordan opposite Jeriho,
+26:64 among whom there was none from the sum when Mose and Aaron the priest counted the children of Jsrael in the wilderness of Sinai.
+26:65 For the LORD had told them they should die the death in the wilderness; and none remained over except Caleb the son of Jephunne and Josua the son of Nun.
+XREF: Num. 14.

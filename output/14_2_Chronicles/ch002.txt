@@ -1,0 +1,31 @@
+# Luther 1545 (Letzte Hand) — 2 Chronicles (2 Chronik) 2
+# German short name: 2Chr
+# Folder: 14_2_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 And he counted off seventy thousand men for burdens, and eighty thousand carpenters on the mountain, and three thousand six hundred officers over them.
+XREF: 3. Reg. 5.
+2:2 And Salomo sent to Huram the king at Tyro and had him told: As you did with my father Dauid, and sent him cedars, that he might build himself a house in which he dwelt,
+2:3 see, I will build a house to the name of the LORD my God, that it may be sanctified to him, to burn good incense before him, and to prepare showbread always, and burnt offerings in the morning and in the evening, on the Sabbaths and new moons, and on the feasts of the LORD our God, forever for Jsrael.
+2:4 And the house that I will build shall be great; for our God is greater than all gods.
+2:5 But who is able to build him a house? For heaven and all the heavens of heaven cannot contain him. Who then should I be, that I should build a house, except that one may burn incense before him?
+NOTE: Act. 17. God is not one whom one must tend.
+XREF: 3. Reg. 8.
+2:6 So now send me a wise man to work with gold, silver, ore, iron, scarlet, rose-red, yellow silk, and who knows how to engrave, with the wise men who are with me in Juda and Jerusalem, whom my father Dauid provided.
+2:7 And send me cedars, firs, and ebony from Libanon; for I know that your servants know how to hew the wood on Libanon. And see, my servants shall be with your servants,
+NOTE: It is said to be a wood in Jndia; it is perhaps here what one now calls sandalwood.
+2:8 that one may prepare much wood for me; for the house that I will build shall be great and special.
+2:9 And see, I will give to the carpenters, your servants who hew the wood, twenty thousand cor of crushed wheat, and twenty thousand cor of barley, and twenty thousand bath of wine, and twenty thousand bath of oil.
+2:10 Then Huram the king at Tyro spoke by writing and sent to Salomo: Because the LORD loves his people, he has made you king over them.
+2:11 And Huram said further: Praised be the LORD the God of Jsrael, who has made heaven and earth, that he has given King Dauid a wise, prudent, and understanding son, who will build a house to the LORD and a house of his kingdom.
+2:12 So now I send a wise man who has understanding, Huram Abif,
+NOTE: Some books have Huram Abi.
+2:13 who is the son of a woman of the daughters of Dan, and his father was a Tyrian. He knows how to work in gold, silver, ore, iron, stone, wood, scarlet, yellow silk, linen, rose-red, and to engrave all kinds of things, and to make all kinds of things artfully, whatever is given him, with your wise men and with the wise men of my lord King Dauid your father.
+2:14 So now let my lord send wheat, barley, oil, and wine to his servants, as he has spoken.
+2:15 So we will hew the wood on Libanon, as much as is needed, and will bring it on rafts on the sea to Japho; from there you may bring it up to Jerusalem.
+2:16 And Salomo counted all the strangers in the land of Jsrael, according to the number by which Dauid his father had counted them; and there were found a hundred and fifty thousand, three thousand and six hundred.
+2:17 And he made of them seventy thousand carriers, and eighty thousand hewers on the mountain, and three thousand six hundred overseers who kept the people at service.
+NOTE: (Morija) On this mountain Abraham offered his son, Gen. 22. One holds that Arnan was the king of the Jebusites, and converted to the God of Abraham; of that it is for the commentaries to speak.

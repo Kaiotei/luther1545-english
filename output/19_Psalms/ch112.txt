@@ -1,0 +1,20 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 112
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+112:1 Halelu ia. Well for him who fears the LORD, who has great delight in his commandments.
+112:2 His seed will be mighty on earth; the family of the pious will be blessed.
+112:3 Riches and fullness will be in their house, and their righteousness remains forever.
+112:4 For the pious the light rises in the darkness, from the gracious, merciful, and righteous one.
+NOTE: That is, fortune and salvation in the midst of distress.
+112:5 Well for him who is merciful and lends gladly, and carries out his affairs so that he does no one wrong.
+112:6 For he will remain forever; the righteous will never be forgotten.
+112:7 When a plague is about to come, he does not fear; his heart hopes undaunted in the LORD.
+112:8 His heart is confident and does not fear, until he sees his delight on his enemies.
+112:9 He scatters abroad and gives to the poor; his righteousness remains forever; his horn is exalted with honor.
+XREF: 2. Cor. 9.
+112:10 The godless will see it, and it will vex him; he will bite his teeth together and pass away; for what the godless would gladly have is lost.

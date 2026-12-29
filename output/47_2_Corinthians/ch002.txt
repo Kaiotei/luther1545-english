@@ -1,0 +1,30 @@
+# Luther 1545 (Letzte Hand) — 2 Corinthians (2 Korinther) 2
+# German short name: 2Kor
+# Folder: 47_2_Corinthians
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+2:1 But I thought this within myself, that I would not come to you once again in sadness.
+2:2 For if I make you sad, who is there who makes me joyful, except he who is grieved by me?
+2:3 And that same thing I have written to you, that I, when I came, would not have to be sad over those over whom I should fairly rejoice, since I am confident of this toward you all, that my joy is the joy of you all.
+2:4 For I wrote to you in great tribulation and anguish of heart, with many tears, not that you should be grieved, but so that you might know the love that I have, especially toward you.
+2:5 But if anyone has brought about a grief, he has not grieved me, except in part, so that I do not burden you all.
+NOTE: That is, he has not grieved me over you, but you. For in that I have been grieved, that has not happened for my sake, but for your sake.
+2:6 But it is enough that that same one is so punished by many,
+NOTE: Here he speaks of him whom he punished above in the 1st Epistle, chapter 5, and wanted to give to the devil. He commands that one shall take him up again, after the punishment that has happened.
+2:7 That you now from here on forgive and comfort him all the more, so that he does not sink in all too great sadness.
+2:8 Therefore I admonish you that you show love to him.
+2:9 For to this end I have also written to you, that I might know whether you are upright, to be obedient in all pieces.
+2:10 But to whom you forgive something, to him I forgive too. For I also, if I forgive anyone something, I forgive it for your sake in Christus's place,
+2:11 So that we are not overreached by Satan. For it is not unknown to us what he has in mind.
+XREF: 1. Cor. 5.
+2:12 But when I came to Troas to preach the Gospel of Christi, and a door was opened to me in the Lord,
+2:13 I had no rest in my spirit when I did not find Titum my brother, but I took my leave of them and went out into Macedonia.
+NOTE: Titus.
+2:14 But God be thanked, who gives us victory at all times in Christo, and reveals the smell of his knowledge through us in all places.
+2:15 For we are to God a good smell of Christi, both among those who are saved and among those who are lost,
+2:16 To these a smell of death unto death, but to those a smell of life unto life. And who is fit for this?
+2:17 For we are not, as many a one, who falsify the word of God, but as out of purity, and as out of God before God, we speak in Christo.
+NOTE: For the sake of the belly and greed, as an innkeeper falsifies the wine.

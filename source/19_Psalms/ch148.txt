@@ -1,0 +1,23 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 148
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+148:1 Halelu ia. Lobet jr Himel den HERRN / Lobet jn in der Höhe.
+148:2 Lobet jn alle seine Engel / Lobet jn all sein Heer.
+148:3 Lobet jn Sonn vnd Mond / Lobet jn alle leuchtende Sterne
+148:4 Lobet jn jr Himel allenthalben / Vnd die Wasser die oben am Himel sind.
+148:5 Die sollen loben den Namen des HERRN / Denn er gebeut / so wirds geschaffen.
+148:6 Er helt sie jmer vnd ewiglich / Er ordent sie / das sie nicht anders gehen müssen.
+148:7 LObet den HERRN auff Erden / Jr Walfische vnd alle Tieffen.
+148:8 Fewr / Hagel / Schnee vnd Dampff / Sturmwind / die sein wort ausrichten.
+NOTE: Was er wil.
+148:9 Berge vnd alle Hügel / Fruchtbare bewme vnd alle Cedern.
+148:10 Thier vnd alles Vieh / Gewürm vnd Vögel.
+148:11 JR Könige auff Erden vnd alle Leute / Fürsten vnd alle Richter auff Erden.
+148:12 Jünglinge vnd Jungfrawen / Alten mit den Jungen.
+148:13 Sollen loben den Namen des HERRN / Denn sein Name allein ist hoch / Sein Lob gehet so weit Himel vnd Erden ist.
+148:14 Vnd er erhöhet das Horn seines Volcks / Alle seine Heiligen sollen loben / Die kinder Jsrael / Das Volck das jm dienet / Halelu ia.

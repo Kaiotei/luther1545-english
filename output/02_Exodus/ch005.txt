@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Exodus (2. Mose) 5
+# German short name: 2Mo
+# Folder: 02_Exodus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+5:1 After that Mose and Aaron went in and said to Pharao, So says the LORD, the God of Jsrael: Let my people go, that they may hold a feast to me in the wilderness.
+5:2 Pharao answered, Who is the LORD, whose voice I must hear and let Jsrael go? I know nothing of the LORD, and also will not let Jsrael go.
+5:3 They said, The God of the Hebrews has called us; so now let us go three days' journey into the wilderness and offer to the LORD our God, that pestilence or sword not befall us.
+5:4 Then the king in Egypten said to them, You, Mose and Aaron, why do you want to make the people free from their labor? Go to your services.
+5:5 Further Pharao said, See, there are already too many of the people in the land, and you want to bid them rest from their service.
+5:6 Therefore on that same day Pharao commanded the bailiffs of the people and their officers, and said,
+5:7 You shall no longer gather and give the people straw to burn bricks, as until now; let them go themselves and gather straw together.
+5:8 And the number of bricks that they have made until now you shall lay upon them all the same, and lessen nothing; for they go idle; therefore they cry and say, We want to go and offer to our God.
+5:9 Let one press the people with labor, that they have work to do, and do not turn to false talk.
+5:10 Then the bailiffs of the people and their officers went out and said to the people, So says Pharao: One will give you no straw;
+5:11 Go yourselves and gather straw for yourselves wherever you find it; but nothing shall be lessened of your labor.
+5:12 Then the people scattered through the whole land Egypten to gather stubble, so that they would have straw.
+5:13 And the bailiffs drove them and said, Fulfill your day's work just as when you had straw.
+5:14 And the officers of the children of Jsrael, whom the bailiffs of Pharao had set over them, were beaten, and it was said to them, Why have you neither today nor yesterday done your set day's work as before?
+5:15 Then the officers of the children of Jsrael went in and cried to Pharao, Why will you deal so with your servants?
+5:16 One gives your servants no straw, and they are to make the bricks that are appointed to us. And see, your servants are beaten, and your people must be sinners.
+NOTE: That is, your poor people must be in the wrong and be sinners; one seeks guilt in your people.
+5:17 Pharao said, You are idle, idle you are; therefore you say, We want to go and offer to the LORD.
+5:18 So go now and do forced labor; straw shall not be given you, but you shall deliver the number of bricks.
+5:19 Then the officers of the children of Jsrael saw that it became worse, since one said, You shall lessen nothing of the day's work at the bricks.
+5:20 And when they went from Pharao, they met Mose and Aaron, and stepped against them,
+5:21 and said to them, The LORD look upon you and judge it, that you have made our smell stink before Pharao and his servants, and have given the sword into their hands to kill us.
+5:22 But Mose came back to the LORD and said, LORD, why do you do so evilly to this people? Why have you sent me here?
+5:23 For since I have gone in to Pharao to speak with him in your name, he has plagued the people still harder, and you have not rescued your people.

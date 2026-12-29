@@ -1,0 +1,52 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 4
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+4:1 The children of Juda were: Perez, Hezron, Charmi, Hur, and Sobal.
+4:2 But Reaja the son of Sobal begot Jahath; Jahath begot Ahumai and Lahad. Those are the kindreds of the Zaregathites.
+4:3 And this is the stock of the father of Etam: Jesreel, Jesina, Jedbas; and their sister was called Hazlelponi.
+4:4 And Pnuel the father of Gedor, and Eser the father of Husa. Those are the children of Hur, the first son of Ephratha, the father of Bethlehem.
+4:5 But Ashur the father of Thekoa had two wives, Hellea and Naera.
+4:6 And Naera bore him Ahusam, Hepher, Themni, Ahastari; those are the children of Naera.
+4:7 But the children of Hellea were Zereth, Jezohar, and Ethnan.
+4:8 But Koz begot Anub and Hazobeba, and the kindred of Aharhel the son of Harum.
+4:9 But Jaebez was more glorious than his brothers, and his mother called him Jaebez, for she said: I have borne him with grief.
+4:10 And Jaebez called on the God of Jsrael and said: If you will bless me and increase my border, and your hand will be with me, and you will so deal with the evil that it does not grieve me. And God let come what he asked.
+4:11 But Chalub the brother of Suha begot Mehir; he is the father of Esthon.
+4:12 But Esthon begot Bethrapha, Passeah, and Thehinna the father of the city of Nahas. Those are the men of Recha.
+4:13 The children of Kenas were Athniel and Saraia. But the children of Athniel were Hathath.
+4:14 And Meonothai begot Ophra. And Saraia begot Joab, the father of the valley of the carpenters; for they were carpenters.
+4:15 But the children of Caleb the son of Jephunne were Jru, Ela, and Naam. The children of Ela were Kenas.
+4:16 But the children of Jehaleleel were Siph, Sipha, Thiria, and Asareel.
+4:17 But the children of Esra were Jether, Mered, Epher, and Jalon; and Thahar with MirJam, Samai, Jesbah the father of Esthemoa.
+4:18 And his wife JudiJa bore Jered the father of Gedor, Heber the father of Socho, Jekuthiel the father of Sanoah. Those are the children of Bithja the daughter of Pharao, whom Mared took.
+4:19 The children of the wife HodiJa, the sister of Naham the father of Kegila, were Garmi and Esthemoa the Maechathite.
+4:20 The children of Simon were: Ammon, Rinna, and Benhanan, Thilon. The children of Jesei were: Soheth and the BenSoheth.
+4:21 But the children of Sela the son of Juda were: Er the father of Lecha, Laeda the father of Maresa, and the kindred of the linen-weavers under the house of Asbea.
+4:22 Besides Jokim, and the men of Coseba, Joas, Saraph, who became house-fathers in Moab, and Jasubi at Lahem, as the old saying goes.
+4:23 They were potters, and dwelt among plantings and hedges with the king for his business, and came and stayed there.
+4:24 The children of Simeon were: Nemuel, Jamin, Jarib, Serah, Saul.
+4:25 His son was Sallum; his son was Mibsam; his son was Misma.
+4:26 But the children of Misma were Hamuel; his son was Zachur; his son was Simei.
+4:27 But Simei had sixteen sons and six daughters, and his brothers did not have many children; but all their kindred did not multiply like the children of Juda.
+4:28 But they dwelt at BerSeba, Molada, HazarSual,
+4:29 Bilha, Ezem, Tholad,
+4:30 Bethuel, Harma, Zigklag,
+4:31 BethMarchaboth, Hazarsussim, BethBieri, Saargim. These were their cities until King Dauid. Besides, their villages by
+4:32 Etam, Ain, Rimmon, Thochen, Asan, the five cities,
+4:33 and all the villages that were around these cities as far as Baal. That is their dwelling and their kinship among them.
+XREF: Gen. 46.
+4:34 And Mesobab, Jamlech, Josa the son of AmazJa,
+4:35 Joel, Jehu the son of JosibJa, the son of Seraja, the son of Asiel,
+4:36 Elioenai, Jaecoba, Jesohaia, Asaia, Adiel, Jsmeel, and Benaia,
+4:37 Sisa the son of Siphei, the son of Alon, the son of Jedaia, the son of Simri, the son of Semaja.
+4:38 These became renowned princes in their lineages of the house of their fathers, and spread out according to the multitude.
+4:39 And they went to come to Gedor, as far as the morning side of the valley, to seek pasture for their sheep.
+4:40 And they found fat and good pasture, and a land wide of room, quiet and rich; for formerly those of Ham dwelt there.
+4:41 And those who are now written by name came in the time of Hiskia the king of Juda, and struck the huts and dwellings of those who were found there, and banned them until this day, and dwelt in their place; for there was pasture there for sheep.
+4:42 Also out of them, out of the children of Simeon, five hundred men went to the mountains of Seir, with their chiefs Platja, Nearja, Rephaja, and Vsiel, the children of Jesei,
+4:43 and struck the remaining escaped ones of the Amalekites, and dwelt there until this day.

@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Genesis (1 Mose) 20
+# German short name: 1Mo
+# Folder: 01_Genesis
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+20:1 But Abraham moved from there into the land toward the midday, and lived between Kades and Sur, and became a stranger at Gerar.
+NOTE: Abraham a stranger at Gerar.
+20:2 And said of his wife Sara, She is my sister. Then Abimelech the king at Gerar sent for her, and had her fetched.
+NOTE: Abimelech.
+20:3 But God came to Abimelech at night in a dream, and said to him, See, you are of death, for the sake of the woman you have taken. For she is a man's wedded wife.
+20:4 But Abimelech had not touched her, and said, Lord, will you then also slay a righteous people?
+20:5 Did he not say to me, She is my sister? And she also said, He is my brother? I have indeed done this with a simple heart and innocent hands.
+20:6 And God said to him in the dream, I also know that you have done this with a simple heart. Therefore I have also guarded you, that you not sin against me, and have not granted you to touch her.
+20:7 So now give the man his wife back, for he is a prophet. And let him pray for you, then you will remain alive. But if you do not give her back, then know that you must die the death, and everything that is yours.
+XREF: Psal. 105.
+20:8 Then Abimelech got up early in the morning, and called all his servants, and told them all this before their ears. And the people feared greatly.
+20:9 And Abimelech also called Abraham, and said to him, Why have you done this to us? And what have I sinned against you, that you would bring so great a sin upon me and my kingdom? You have dealt with me not as one ought to deal.
+20:10 And Abimelech said further to Abraham, What have you seen, that you have done such a thing?
+NOTE: Because you are a prophet, you may have seen something, that I have deserved it with my sins.
+20:11 Abraham said, I thought, Perhaps there is no fear of God at these places, and they will slay me for my wife's sake.
+20:12 Also she is truly my sister, for she is my father's daughter, but not my mother's daughter, and has become my wife.
+20:13 But when God told me to wander out of my father's house, I said to her, Do this mercy to me, that wherever we come, you say of me, I am your brother.
+NOTE: God told me to go into the wandering, as if they were many, and yet one God.
+XREF: Gen. 12.
+20:14 Then Abimelech took sheep and cattle, servants and maidservants, and gave them to Abraham, and gave him his wife Sara back.
+20:15 And said, See, my land stands open to you. Live where it pleases you.
+20:16 And said to Sara, See, I have given your brother a thousand silver-pieces. See, that shall be a cover of the eyes for you, before all who are with you, and everywhere. And that was her chastisement.
+NOTE: The saints are chastised neatly and with gain. As here Sara is chastised, that she had called Abraham brother, and receives great benefit.
+20:17 But Abraham prays to God. Then God healed Abimelech and his wife and his maidservants, so that they bore children.
+20:18 For the LORD had previously shut hard all the mothers of Abimelech's house, for the sake of Sara, Abraham's wife.

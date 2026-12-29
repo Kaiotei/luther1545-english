@@ -1,0 +1,32 @@
+# Luther 1545 (Letzte Hand) — Tobit (Tobia) 12
+# German short name: Tob
+# Folder: 69_Tobit
+# Section: Apocrypha
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+12:1 DArnach rieff Tobias seinem Son zu jm / vnd sprach / Was sollen doch wir dem heiligen Manne / deinem Gesellen geben / der mit dir gezogen ist?
+12:2 Vnd Tobias antwortet seinem Vater / Wie können wir die grosse wolthat / die er mir gethan hat / vergelten?
+12:3 Er hat mich gesund hin vnd wider bracht / Hat das Geld selbs bey Gabel geholet / Hat mir zu diesem Weibe geholffen / Da zu hat er den bösen Geist vertrieben / vnd jre Eltern erfrewet /
+12:4 Ja mich selb hat er errettet / da mich der grosse Fisch fressen wolt / Vnd hat dir wider geholffen zu deinem Gesichte / vnd hat vns vber die masse viel guts gethan /
+12:5 Wie können wir jm denn solche grosse wolthat vergelten? Aber ich bitte dich mein Vater / beute jm an die helffte aller Habe / die wir mit vns bracht haben / das ers wolt annemen.
+12:6 VND beide Vater vnd Son / fodderten jn auff einen ort / vnd baten jn / das er wolt annemen die helffte aller Güter / die sie mit sich bracht hatten.
+12:7 Vnd er saget heimlich zu jnen / Lobet vnd dancket jr Gott von Himel bey jederman / das er euch solche gnade erzeiget hat.
+12:8 Der Könige vnd Fürsten rat vnd heimligkeit / sol man verschweigen / Aber Gottes werck sol man herrlich preisen vnd offenbaren.
+12:9 Ein solch Gebet mit fasten vnd almosen ist besser / denn viel Golds zum Schatz samlen / Denn die Almosen erlösen vom tode / tilgen die sünde / halten bey dem leben /
+12:10 Die Gottlosen aber bringen sich selber vmb jr leben.
+XREF: Sup. 4.
+12:11 SO wil ich nu die warheit offenbaren / vnd den heimlichen befelh euch nicht verbergen.
+12:12 Da du so heiss weinetest vnd betest / stundest von der Mahlzeit auff / vnd begrubest die Todten / hieltest die Leichen heimlich in deinem Hause / vnd begrubest sie bey der nacht / Da bracht ich dein Gebet fur den HERRN.
+12:13 Vnd weil du Gott lieb warest / so musts so sein / on Anfechtung mustestu nicht bleiben / Auff das du beweret wurdest.
+12:14 Vnd nu hat mich Gott geschickt / das ich dich solle heilen / vnd den bösen Geist vertreiben / der vmb Sara deines Sons weib war.
+12:15 Vnd ich bin Raphael / einer von den sieben Engeln / die wir fur dem HERRN stehen.
+XREF: Sup. 5; Sup. 8; Sup. 11.
+12:16 ALS sie das höreten / wurden sie betrübt / zitterten vnd fielen auff jr angesicht zur erden.
+12:17 Vnd der Engel sprach zu jnen / Seid getrost / vnd fürchtet euch nicht /
+12:18 Denn Gott hats so haben wöllen / das ich bey euch gewesen bin / den lobet vnd dancket.
+12:19 Es schein wol / als esse vnd trüncke ich mit euch / aber ich brauch vnsichtbar speise / die kein Mensch sehen kan.
+12:20 Vnd nu ists zeit / das ich zu dem wider hin gehe / der mich gesand hat / Dancket jr Gott / vnd verkündiget seine Wunder.
+12:21 VND als er das gesagt hatte / verschwand er fur jren augen / vnd sahen jn nimer.
+12:22 Vnd sie fielen nieder drey stunde lang / vnd danckten Gott / Vnd darnach stunden sie auff / vnd sagten solchs nach / vnd verkündigeten seine grosse Wunder.

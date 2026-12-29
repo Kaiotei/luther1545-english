@@ -1,0 +1,65 @@
+# Luther 1545 (Letzte Hand) — Mark (Markus) 1
+# German short name: Mk
+# Folder: 41_Mark
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+1:1 DJs ist der anfang des Euangeli / von Jhesu Christo / dem Son Gottes /
+1:2 als geschrieben stehet in den Propheten. Sihe / Jch sende meinen Engel fur dir her / der da bereite deinen weg fur dir.
+1:3 Es ist eine stimme eines Predigers in der Wüsten / Bereitet den weg des HERRN / machet seine steige richtig.
+XREF: Mal. 3; Jesa. 40; Joh. 1.
+1:4 JOhannes der war in der Wüsten / teuffet vnd prediget von der Tauffe der busse / zur Vergebung der sünde.
+1:5 Vnd es gieng zu jm hin aus das gantze Jüdischeland / vnd die von Jerusalem / vnd liessen sich alle von jm teuffen im Jordan / vnd bekenneten jre Sünde.
+XREF: Mat. 3; Luc. 3.
+1:6 JOhannes aber war bekleidet mit Kameelharen / vnd mit einem leddern Gürtel vmb seine Lenden / vnd ass Hewschrecken vnd Wildhonig.
+1:7 Vnd Prediget / vnd sprach / Es kompt einer nach mir / der ist stercker denn ich / Dem ich nicht gnugsam bin / das ich mich fur jm bücke / vnd die riemen seiner Schuch aufflöse.
+1:8 Jch teuffe euch mit Wasser / Aber er wird euch mit dem heiligen Geist teuffen.
+XREF: Joh. 1.
+1:9 VND es begab sich zu der selbigen zeit / das Jhesus aus Galilea von Nazareth kam / vnd lies sich teuffen von Johanne im Jordan.
+1:10 Vnd als bald steig er aus dem wasser / vnd sahe / das sich der Himel auffthat. Vnd den Geist / gleich wie ein Taube herab komen auff jn.
+1:11 Vnd da geschach eine stimme vom Himel / Du bist mein lieber Son / An dem ich wolgefallen habe.
+XREF: Mat. 3; Luc. 3; Joh. 1.
+1:12 VND bald treib jn der Geist in die Wüsten /
+1:13 vnd war alda in der Wüsten vierzig tage / Vnd ward versucht von dem Satan / vnd war bey den Thieren / Vnd die Engel dieneten jm.
+XREF: Mat. 4; Luc. 4.
+1:14 NAch dem aber Johannes vberantwortet ward / kam Jhesus in Galilea / vnd prediget das Euangelium vom reich Gottes /
+1:15 vnd sprach / Die zeit ist erfüllet / vnd das reich Gottes ist erbey komen / Thut busse / Vnd gleubt an das Euangelium.
+XREF: Matt. 4; Luc. 4.
+1:16 DA er aber an dem Galileischen meer gieng / Sahe er Simon vnd Andreas seinen bruder / das sie jre netze ins Meer worffen / denn sie waren Fischer.
+1:17 Vnd Jhesus sprach zu jnen / Folget mir nach / Jch wil euch zu Menschen fischer machen.
+1:18 Also bald verliessen sie jre netze vnd folgeten jm nach.
+1:19 Vnd da er von dannen ein wenig furbas gieng / sahe er Jacobum den son Zebedei / vnd Johannem seinen bruder / das sie die netze im schiff flickten / Vnd bald rieff er jnen.
+1:20 Vnd sie liessen jren vater Zebedeum im schiff mit den Taglönern / vnd folgeten jm nach.
+XREF: Matt. 4; Luc. 5.
+1:21 VND sie giengen gen Capernaum / vnd bald an den Sabbathen gieng er in die Schulen / vnd lerete.
+1:22 Vnd sie entsatzten sich vber seiner lere / Denn er leret gewaltiglich / vnd nicht wie die Schrifftgelerten.
+NOTE: Das ist / seine predigt war als eines der es mit ernst meinet / Vnd was er sagte / das hatte ein gewalt / vnd lebet / als hette es hende vnd füsse. Nicht wie die Lumpenprediger / die da her speien vnd gei fern / das man drüber vnlust vnd grewel gewinnet.
+XREF: Luc. 4; Matt. 7.
+1:23 VNd es war in jrer Schule ein Mensch / besessen mit einem vnsaubern Geist / der schrey /
+1:24 vnd sprach / Halt / was haben wir mit dir zuschaffen Jhesu von Nazareth? Du bist komen vns zu zuuerderben / Jch weis wer du bist / der heilige Gottes.
+1:25 Vnd Jhesus bedrawete jn / vnd sprach / verstumme / vnd fare aus von jm.
+1:26 Vnd der vnsauber Geist reis jn / vnd schrey laut / vnd fuhr aus von jm.
+1:27 Vnd sie entsatzten sich alle / also / das sie vnternander sich befragten / vnd sprachen / Was ist das? Was ist das fur eine newe Lere? Er gebeut mit gewalt den vnsaubern Geistern / vnd sie gehorchen jm.
+1:28 Vnd sein Gerücht erschal bald vmbher / in die grentze Galilee.
+1:29 VND sie giengen bald aus der Schulen / vnd kamen in das haus Simonis vnd Andreas mit Jacoben vnd Johannen.
+1:30 Vnd die schwiger Simonis lag vnd hatte das Fieber / vnd als bald sagten sie jm von jr.
+1:31 Vnd er trat zu jr / vnd richtet sie auff / vnd hielt sie bey der hand / vnd das Fieber verlies sie bald / Vnd sie dienet jnen.
+XREF: Matt. 8; Luc. 4.
+1:32 AM abend aber da die Sonne vntergangen war / brachten sie zu jm allerley Krancken vnd Besessene /
+1:33 Vnd die gantze Stad versamlet sich fur der thür.
+1:34 Vnd er halff vielen Krancken / die mit mancherley seuchen beladen waren / vnd treib viel Teufel aus / vnd lies die Teufel nicht reden / denn sie kenneten jn.
+1:35 VND des morgens vor tage stund er auff / vnd gieng hinaus. Vnd Jhesus gieng in eine wüste Stete / vnd betet daselbs.
+1:36 Vnd Petrus mit denen die bey jm waren / eileten jm nach /
+1:37 Vnd da sie jn funden / sprachen sie zu jm / Jederman suchet dich.
+1:38 Vnd er sprach zu jnen / Lasst vns in die neheste Stedte gehen / das ich daselbs auch predige / Denn dazu bin ich komen.
+1:39 Vnd er predigete in jren Schulen / in ganz Galilea / Vnd treib die Teufel aus.
+XREF: Luc. 4.
+1:40 VND es kam zu jm ein Aussetziger / der bat jn / kniet fur jm / vnd sprach zu jm / Wiltu / so kanstu mich wol reinigen.
+1:41 Vnd es jamerte Jhesum / Vnd recket die Hand aus / rüret jn an / vnd sprach / Jch wils thun / sey gereiniget.
+1:42 Vnd als er so sprach / gieng der Aussatz als bald von jm / vnd er ward rein.
+1:43 Vnd Jhesus bedrawet jn / vnd treib jn als balde von sich /
+1:44 vnd sprach zu jm / Sihe zu / das du niemand nichts sagest / Sondern gehe hin / vnd zeige dich dem Priester / vnd opffere fur deine Reinigung / was Moses geboten hat / zum zeugnis vber sie.
+1:45 Er aber / da er hin aus kam / hub er an / vnd saget viel dauon / vnd machet die Geschicht ruchtbar / Also / das er hinfurt nicht mehr kund öffentlich in der Stad gehen / sondern er war haussen in den wüsten örtern / Vnd sie kamen zu jm von allen Enden.
+XREF: Matt. 8; Luc. 5; Leui. 14.

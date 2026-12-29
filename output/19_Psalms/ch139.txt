@@ -1,0 +1,35 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 139
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+139:1 A Psalm of Dauid, to sing before. LORD, you search me and know me.
+139:2 Whether I sit or stand up, you know it; you understand my thoughts from afar.
+139:3 Whether I walk or lie down, you are around me, and see all my ways.
+139:4 For see, there is no word on my tongue that you, LORD, do not know entirely.
+139:5 You make it, what I do before or after, and hold your hand over me.
+139:6 Such knowledge is too wondrous and too high for me; I cannot grasp it.
+139:7 Where shall I go from your Spirit? And where shall I flee from your face?
+139:8 If I went up to heaven, you are there; if I made my bed in hell, see, you are there too.
+XREF: Amos 9.
+139:9 If I took the wings of the dawn, and remained at the uttermost sea,
+139:10 yet your hand would lead me there, and your right hand hold me.
+139:11 If I say: Let darkness cover me, then the night too must be light around me.
+139:12 For even darkness is not dark with you, and the night shines like the day; darkness is like the light.
+XREF: Jacob. 1.
+139:13 For you have my kidneys in your power; you were over me in my mother's womb.
+139:14 I thank you for this, that I am wondrously made; wondrous are your works, and my soul knows that well.
+139:15 My bones were not hidden from you when I was made in secret, when I was formed down in the earth.
+NOTE: That is, deep in the mother's womb. That is, how long I should live you knew before I began to live.
+139:16 Your eyes saw me when I was still unprepared, and all the days were written in your book that were yet to be, and none of them was there.
+139:17 But how precious to me, God, are your thoughts! How great a sum of them there is!
+139:18 Should I count them, they would be more than the sand. When I wake, I am still with you.
+139:19 Ah God, that you would kill the godless, and that the bloodthirsty would have to depart from me.
+139:20 For they speak blasphemously of you, and your enemies exalt themselves without cause.
+139:21 Indeed I hate, LORD, those who hate you, and it vexes me against them that they set themselves against you.
+139:22 I hate them in right earnest; therefore they are my enemies.
+139:23 Search me, God, and know my heart; test me and know how I mean it.
+139:24 And see whether I am on an evil way, and lead me on the everlasting way.

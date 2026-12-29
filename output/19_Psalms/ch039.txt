@@ -1,0 +1,29 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 39
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+39:1 A Psalm of Dauid, to sing before, for Jeduthun.
+39:2 I have resolved: I will guard myself, that I not sin with my tongue. I will bridle my mouth, since I must see the godless so before me.
+NOTE: That I not grumble, because it goes so ill with me and so well with the evil.
+39:3 I have become mute and still, and keep silent of joy, and must eat my sorrow into myself.
+NOTE: I do not feel like laughing.
+39:4 My heart is kindled in my body, and when I think of it, I am set on fire; I speak with my tongue.
+39:5 But LORD, teach me that there must be an end with me, and my life has a limit, and I must go from it.
+NOTE: That I not live so secure as the godless, who hope for no other life.
+XREF: Psal. 90.
+39:6 See, my days are a hand's breadth with you, and my life is as nothing before you. How entirely nothing are all humans, who yet live so securely. Sela.
+39:7 They go along like a phantom, and make themselves much vain unrest; they gather, and do not know who will get it.
+39:8 Now LORD, in what shall I comfort myself? I hope in you.
+39:9 Rescue me from all my sin, and let me not become a mockery to the fools.
+39:10 I will keep silent and not open my mouth; you will make it well.
+NOTE: I will let them go and not grumble against you.
+39:11 Turn your plague from me; for I have languished from the punishment of your hand.
+39:12 When you chasten someone for the sake of sin, his beauty is consumed as by moths. Ah, how entirely nothing are all humans. Sela.
+XREF: Psalm. 62.
+39:13 Hear my prayer, LORD, and perceive my crying, and do not keep silent over my tears; for I am both your pilgrim and your citizen, like all my fathers.
+XREF: Ebre. 11.
+39:14 Let off from me, that I may refresh myself, before I go away and am here no more.

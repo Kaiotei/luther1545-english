@@ -1,0 +1,60 @@
+# Luther 1545 (Letzte Hand) — Leviticus (3. Mose) 19
+# German short name: 3Mo
+# Folder: 03_Leviticus
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+19:1 And the LORD spoke with Mose and said,
+19:2 Speak with the whole congregation of the children of Jsrael and say to them: You shall be holy, for I am holy, the LORD your God.
+19:3 Let each one fear his mother and his father. Keep my rest-days; for I am the LORD your God.
+19:4 You shall not turn to the idols, and you shall make yourselves no cast gods; for I am the LORD your God.
+XREF: Leui. 11.; 1. Pet. 1.
+19:5 And when you will make thank offerings to the LORD, then you shall offer so that it can please him.
+NOTE: That is, do it as it commands, not as it seems to you or pleases you according to your own devotion. For he will have simply no self-chosen nor self-devised way. Therefore see to it that you so offer that it please him, and that he be not angered further by your own way, etc.
+19:6 But you shall eat it on the same day that you offer it, and on the next day. But what remains over to the third day one shall burn with fire.
+19:7 But if anyone will eat of it on the third day, then he is an abomination and will not be acceptable,
+19:8 and that same eater will carry his misdeed, because he profanes the sanctuary of the LORD; and such a soul will be rooted out from its people.
+19:9 When you reap your land, you shall not cut it at the ends round about, nor gather everything up closely.
+NOTE: Worldly rights.
+19:10 So also you shall not glean your vineyard closely, nor pick up the fallen berries, but you shall leave it to the poor and strangers; for I am the LORD your God.
+XREF: Le. 23.; Deut. 24.
+19:11 You shall not steal, nor lie, nor deal falsely one with another.
+19:12 You shall not swear falsely by my name and profane the name of your God; for I am the LORD.
+XREF: Exo. 20.; 1. The. 4.; Math. 5.
+19:13 You shall not do wrong to your neighbor, nor rob him. The day-laborer's wage shall not remain with you until the morning.
+XREF: Deut. 24.
+19:14 You shall not curse the deaf. You shall set no stumbling-block before the blind; for you shall fear your God; for I am the LORD.
+XREF: Exod. 23.
+19:15 You shall not deal wrongly in judgment, and you shall not prefer the lowly nor honor the great, but you shall judge your neighbor rightly.
+19:16 You shall be no slanderer among your people. You shall also not stand against your neighbor's blood; for I am the LORD.
+19:17 You shall not hate your brother in your heart, but you shall rebuke your neighbor, so that you need not carry guilt because of him.
+XREF: Math. 18.
+19:18 You shall not be revengeful, nor hold wrath against the children of your people. You shall love your neighbor as yourself; for I am the LORD.
+XREF: Rom. 13.; Gal. 5.
+19:19 My statutes you shall keep: that you do not let your livestock have to do with another kind of animal, and do not sow your field with various kinds of seed, and that no garment come upon you that is mixed of wool and linen.
+XREF: Deut. 22.
+19:20 When a man lies with a woman and sleeps with her, who is a bond-maid and despised by the man, yet not redeemed nor has obtained freedom, that shall be punished; but they shall not die, for she has not been free.
+19:21 But he shall bring for his guilt to the LORD, before the door of the hut of the foundation, a ram as a guilt offering.
+19:22 And the priest shall reconcile him with the guilt offering before the LORD over the sin that he has done; so God will be gracious to him over his sin that he has done.
+19:23 When you come into the land and plant every kind of tree from which one eats, you shall circumcise their foreskin and their fruits. Three years you shall consider them uncircumcised, so that you do not eat them.
+NOTE: To circumcise here is as much as to wait three years, as he himself interprets it and says, Three years you shall consider them as uncircumcised, etc.
+19:24 But in the fourth year all their fruits shall be holy and praised to the LORD.
+19:25 But in the fifth year you shall eat the fruits and gather them in; for I am the LORD your God.
+19:26 You shall eat nothing with blood. You shall not pay heed to the cry of birds, nor choose days.
+19:27 You shall not cut the hair on your head round about, nor shave your beard off entirely.
+XREF: Leui. 17.; Leui. 24.
+19:28 You shall tear no mark on your body for the sake of a dead person, nor prick letters on yourselves; for I am the LORD.
+19:29 You shall not hold your daughters to whoredom, so that the land does not practice whoredom and become full of vice.
+19:30 Keep my rest, and fear before my sanctuary; for I am the LORD.
+19:31 You shall not turn to the soothsayers, and do not inquire of the sign-interpreters, so that you are not defiled by them; for I am the LORD your God.
+XREF: Leui. 20.
+19:32 Before a gray head you shall stand up, and honor the old; for you shall fear your God; for I am the LORD.
+19:33 When a stranger will dwell with you in your land, you shall not flay him.
+19:34 He shall dwell with you like a native among you, and you shall love him as yourself; for you also have been strangers in Egypt-land. I am the LORD your God.
+XREF: Ex. 22.; Ex. 23.
+19:35 You shall not deal unequally in judgment, with the ell, with weight, with measure.
+19:36 Right scales, right pounds, right bushels, right cans shall be among you; for I am the LORD your God, who has led you out of Egypt-land,
+19:37 that you keep and do all my statutes and all my rights; for I am the LORD.
+XREF: Deut. 25.

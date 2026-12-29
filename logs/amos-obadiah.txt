@@ -1,0 +1,20 @@
+AMOS 1-9 AND OBADIAH 1
+2026-12-01. Checker passed: py check.py --book Amos --range 1-9 and --book Obadiah --range 1-1. No warn lines.
+
+RENDERINGS
+Laster = vice. schonen = spare. Pallast = palaces. Heiden = heathen.
+HErr HERR = Lord LORD. HErr Gott = Lord God (not LORD). HERR / HERRN = LORD.
+Kirche / Kirchen = church / churches, only where the German has it (3:12 note, 7:9 and note, 8:3).
+allein in 3:2 = alone. Heilande in Obadja 1:21 = Saviors.
+Nasarer / Nasaren kept. Place and personal names kept as printed: Thekoa, Damasci, Damasco, Gasa, Zor, Chermel, Charmel, Jsahac, Jsaac, ObadJa, Chapthor, Caphthorer, BenJamin, Zarphath, Sepharad.
+Glucken = the Hen; the note names the Pleiades. Orion kept.
+kirren = creak. sponden = couch. Grumet = aftermath. Bleischnur = lead-line.
+treuffeln = drip. maulbeer = mulberries. Mittage = midday. Woge = scales.
+ömet in 8:1 note read as echoes (he plays from one word to the other). redern = wheel.
+Latin notes put into English (9:8; Obadja 1:7). Ebre. = Hebr.
+Sihe = Behold. bekehren = turn. Busse in 4:12 note = repent. Gefengnis wenden = turn the captivity.
+
+PRINTED SLIPS, FOR REVIEW
+Amos 2:16 ends "zu der spricht der HERR." Kept as printed: "to her says the LORD." A missing "zeit" would make "at that time."
+Amos 8:12 prints "zum anden." Read as "to the other" (andern).
+Amos 8:1 note prints "ömet." Read as "echoes," not emended to "reimet."

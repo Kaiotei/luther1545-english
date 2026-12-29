@@ -1,0 +1,55 @@
+# Luther 1545 (Letzte Hand) — 1 Chronicles (1 Chronik) 16
+# German short name: 1Chr
+# Folder: 13_1_Chronicles
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+16:1 VND da sie die lade Gottes hin ein brachten / setzten sie sie in die Hütten / die jr Dauid auffgericht hatte / vnd opfferten Brandopffer vnd Danckopffer fur Gott.
+16:2 Vnd da Dauid die Brandopffer vnd Danckopffer ausgericht hatte / segenet er das volck im Namen des HERRN.
+16:3 Vnd teilet aus jederman in Jsrael / beide Man vnd Weibern / ein laib brots / vnd stück fleischs / vnd ein nössel weins.
+NOTE: Diese drey Ebreische wörter / Cicar / Espar / Asisa / heissen nicht allein die materia / als / brot / fleisch / wein / Sondern auch das mas oder gewicht / Als so ich auff deudsch spreche / Es gab ein lot Brots / ein pfund Fleisch / ein Nössel Weins.
+XREF: 2. Reg. 6.
+16:4 VND er stellet fur die laden des HERRN etliche Leuiten zu diener das sie preiseten / danckten / vnd lobten den HERRN den Gott Jsrael /
+16:5 nemlich / Assaph den ersten / Sacharja den andern. Jeiel / Semiramoth / Jehiel / Mathithja / Eliab / Benaja / ObedEdom / vnd Jeiel mit Psaltern vnd Harffen / Assaph aber mit hellen Cimbalen /
+16:6 Benaja aber vnd Jehasiel die Priester mit Drometen / allezeit fur der Laden des Bunds Gottes.
+16:7 ZV der zeit bestellet Dauid zum ersten dem HERRN zu dancken / durch Assaph vnd seine brüder.
+16:8 DAncket dem HERRN / predigt seinen Namen / Thut kund vnter den Völckern sein Thun.
+XREF: Psal. 105.
+16:9 Singet / spielet vnd tichtet jm / Von allen seinen Wundern.
+16:10 Rhümet seinen heiligen Namen / Es frewe sich das hertze dere die den HERRN suchen.
+16:11 Fraget nach dem HERRN vnd nach seiner Macht / Suchet sein Angesicht allezeit.
+16:12 Gedenckt seiner Wunder die er gethan hat / Seiner Wunder vnd seines Worts.
+16:13 Jr der samen Jsrael seines Knechts / Jr kinder Jacob seines Ausserweleten.
+16:14 Er ist der HERR vnser Gott / Er richtet in aller Welt.
+16:15 GEdenckt ewiglich seines Bunds / Was er verheissen hat jn tausent Geschlecht.
+16:16 DEn er gemacht hat mit Abraham / Vnd seines Eides mit Jsaac.
+16:17 Vnd stellet dasselb Jacob zum Recht / Vnd Jsrael zum ewigen Bund.
+16:18 Vnd sprach / Dir wil ich das land Canaan geben / Das Los ewers Erbteils.
+16:19 Da sie wenig vnd gering waren / Vnd Frembdlinge drinnen.
+16:20 VNd sie zogen von eim Volck zum andern / Vnd aus eim Königreich zum andern Volck.
+16:21 Er lies niemand jnen schaden thun / Vnd straffet Könige vmb jrer willen.
+16:22 Tastet meine Gesalbeten nicht an / Vnd thut meinen Propheten kein leid.
+16:23 SJnget dem HERRN alle Land / Verkündiget teglich sein Heil.
+XREF: Psal. 96.
+16:24 Erzelet vnter den Heiden seine Herrligkeit / Vnd vnter den Völckern seine Wunder.
+16:25 DEnn der HERR ist gros vnd fast löblich / Vnd herrlich vber alle ander Götter.
+16:26 DEnn aller Heiden Götter sind Götzen / Der HERR aber hat den Himel gemacht.
+16:27 Es stehet herrlich vnd prechtig fur jm / Vnd gehet gewaltiglich vnd frölich zu an seinem Ort.
+16:28 BRinget her dem HERRN jr Völcker / Bringet her dem HERRN Ehre vnd Macht.
+16:29 Bringet her des HERRN Namen die Ehre / Bringet Geschenck / vnd kompt fur jn / Vnd betet den HERRN an in heiligem Schmuck.
+16:30 Es fürchte jn alle Welt / Er hat den Erdboden bereit / das er nicht bewegt wird.
+16:31 ES frewe sich der Himel / vnd die Erden sey frölich / Vnd man sage vnter den Heiden / Das der HERR regieret.
+16:32 Das Meer brause / vnd was drinnen ist / Vnd das Feld sey frölich / vnd alles was drauff ist.
+16:33 Vnd lasset jauchtzen alle Bewme im Wald fur dem HERRN / Denn er kompt zu richten die Erden.
+16:34 DAncket dem HERRN / Denn er ist freundlich / Vnd seine Güte weret ewiglich.
+16:35 Vnd sprecht / Hilff vns Gott vnser Heiland / vnd samle vns vnd errette vns aus den Heiden / Das wir deinem heiligen Namen dancken / vnd dir Lob sagen.
+16:36 GElobt sey der HERR der Gott Jsrael / von ewigkeit zu ewigkeit / Vnd alles volck sage / Amen / Vnd lobe den HERRN.
+16:37 ALso lies er daselbs fur der laden des Bunds des HERRN / Assaph vnd seine brüder zu dienen fur der Laden allezeit / ein jglichen tag sein tagwerck.
+16:38 Aber ObedEdom vnd jre brüder / acht vnd sechzig / vnd ObedEdom den son Jedithun / vnd Hossa zu Thorhütern.
+16:39 VNd Zadok den Priester / vnd seine brüder die Priester / lies er fur der Wonung des HERRN auff der Höhe zu Gibeon /
+16:40 das sie dem HERRN teglich Brandopffer theten auff dem Brandopffers altar / des morgens vnd des abends / Wie geschrieben stehet im Gesetz des HERRN / das er an Jsrael geboten hat.
+16:41 Vnd mit jnen Heman vnd Jedithun / vnd die andern erweleten die mit namen benennet waren / zu dancken dem HERRN / das seine güte weret ewiglich.
+16:42 Vnd mit jnen Heman vnd Jedithun mit Drometen vnd Cymbaln zu klingen / vnd mit Seitenspielen Gottes / Die kinder aber Jedithun macht er zu Thorhütern.
+16:43 Also zoch alles Volck hin / ein jglicher in sein haus / Vnd Dauid keret auch hin sein haus zu segenen.

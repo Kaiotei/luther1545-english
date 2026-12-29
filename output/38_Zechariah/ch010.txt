@@ -1,0 +1,24 @@
+# Luther 1545 (Letzte Hand) — Zechariah (Sacharja) 10
+# German short name: Sach
+# Folder: 38_Zechariah
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+10:1 So ask now of the LORD late rain. Then the LORD will make clouds, and give you rain enough for all the growth on the field.
+10:2 For the idols speak sheer toil, and the soothsayers see sheer lies, and tell vain dreams, and their comfort is nothing. Therefore they go astray like a flock, and are languishing, because there is no shepherd.
+XREF: Mat. 9.
+10:3 My wrath is furious over the shepherds, and I will visit the goats; for the LORD Zebaoth will visit his flock, namely the house of Juda, and will fit them out like a decked horse for the battle.
+NOTE: These are the priests and prophets in the people, whom Christus afterward calls Phariseer.
+10:4 The corners, nails, battle-bows, and drivers shall all come away from them.
+10:5 And yet they shall be like the giants, who tread the dung on the lanes in the battle, and shall fight; for the LORD will be with them, so that the riders are put to shame.
+10:6 And I will strengthen the house of Juda, and rescue the house of Joseph, and will set them in again; for I have mercy on them. And they shall be as they were when I had not cast them off; for I, the LORD their God, will hear them.
+10:7 And Ephraim shall be like a giant, and their heart shall become glad as from wine. Also their children shall see it, and rejoice, that their heart be glad in the LORD.
+10:8 I will blow to them, and gather them; for I will redeem them. And they shall increase as they increased before.
+10:9 And I will sow them among the peoples, so that they remember me in far lands, and shall live with their children, and come back.
+10:10 For I will bring them back out of the land of Egypt, and will gather them out of Assyria, and will bring them into the land of Gilead and Libanon, so that one will not find them.
+10:11 And he will go through the sea of anguish, and strike the waves in the sea, so that all the deeps of the water dry up. Then the pomp at Assyria shall be brought low, and the scepter in Egypt shall cease.
+NOTE: That means the narrow sea, as they went through the Red Sea. Through such a narrow sea we must all go.
+10:12 I will strengthen them in the LORD, so that they shall walk in his name, says the LORD.
+XREF: Exod. 14.

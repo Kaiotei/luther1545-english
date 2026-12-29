@@ -1,0 +1,57 @@
+# Luther 1545 (Letzte Hand) — Matthew (Matthäus) 9
+# German short name: Mt
+# Folder: 40_Matthew
+# Section: New Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+9:1 Then he stepped into the ship, and crossed back over, and came into his city.
+NOTE: That is Capernaum.
+9:2 And see, they brought to him a gout-broken man, who lay on a bed. When Jhesus now saw their faith, he said to the gout-broken man, Be comforted, my son. Your sins are forgiven you.
+NOTE: The small or half stroke, the gout.
+XREF: Marc. 2; Luc. 5.
+9:3 And see, some among the Scripture-learned said among themselves, This one blasphemes God.
+9:4 But when Jhesus saw their thoughts, he said, Why do you think such bad things in your hearts?
+9:5 Which is easier to say, Your sins are forgiven you, or to say, Stand up and walk?
+9:6 But that you may know that the son of man has power on earth to forgive sins, he said to the gout-broken man, Stand up, take up your bed, and go home.
+9:7 And he stood up, and went home.
+9:8 When the people saw that, they wondered, and praised God, who has given such power to humans.
+9:9 And when Jhesus went from there, he saw a human sitting at the toll, who was called Mattheus, and said to him, Follow me. And he stood up and followed him.
+9:10 And it happened, when he sat at table in the house, see, many toll-collectors and sinners came, and sat at table with Jhesu and his disciples.
+9:11 When the Pharisees saw that, they said to his disciples, Why does your master eat with the toll-collectors and sinners?
+9:12 When Jhesus heard that, he said to them, The strong do not need the physician, but the sick.
+9:13 But go, and learn what this is: I have pleasure in mercy, and not in offering. I have come to call the sinners to repentance, and not the pious.
+NOTE: That is, all humans, for no one is pious. Romans 3. The Pharisees hold themselves for pious, but they are not. And 1 Timothy 1, Paul says Christ came into the world to save sinners.
+XREF: Osee. 6.
+9:14 Meanwhile the disciples of Johannes came to him, and said, Why do we and the Pharisees fast so much, and your disciples do not fast?
+9:15 Jhesus said to them, How can the wedding-people bear mourning, as long as the bridegroom is with them? But the time will come that the bridegroom is taken from them. Then they will fast.
+NOTE: There are two kinds of suffering. One taken on by one's own choice, as the monks' rules, and so on, as Baal's priests stabbed themselves. 1 Kings 18. All the world holds such suffering, and the Pharisees, also Johannes's disciples, held it for great. But God despises it. The other suffering, sent by God without our choice. To suffer this willingly is right, and pleasing to God. Therefore Christ says his disciples do not fast while the bridegroom is still with them. While God has not yet sent them suffering, and Christ was still with them and protected them, they set up no suffering for themselves, for it is nothing before God. But they had to fast and suffer when Christ was dead. With that Christ rejects the hypocrites' suffering and fasting, taken on by their own choice. Likewise, where Christ shows himself friendly as a bridegroom, there must be joy. But where he shows himself otherwise, there must be mourning.
+9:16 No one patches an old garment with a patch of new cloth. For the patch tears away again from the garment, and the tear becomes worse.
+NOTE: That is, one cannot grasp this new teaching with old fleshly hearts. And where one preaches it to fleshly people, it only becomes worse. As one now sees, that when one teaches spiritual freedom, the flesh takes the freedom upon itself, for its wantonness.
+9:17 One also does not put must into old skins. Otherwise the skins tear, and the must is spilled, and the skins are lost. Rather, one puts must into new skins, and then both are kept together.
+XREF: Marc. 2; Luc. 5.
+9:18 While he spoke this with them, see, one of the rulers came, and fell down before him, and said, Lord, my daughter has just died. But come and lay your hand on her, and she will become alive.
+9:19 Jhesus stood up, and followed after him, and his disciples.
+XREF: Mar. 5; Luc. 8.
+9:20 And see, a woman who had had the blood-flow twelve years stepped to him from behind, and touched the hem of his garment.
+9:21 For she said to herself, If I might only touch his garment, I would become healthy.
+9:22 Then Jhesus turned around, and saw her, and said, Be comforted, my daughter. Your faith has helped you. And the woman became healthy at that same hour.
+9:23 And when he came into the ruler's house, and saw the pipers, and the tumult of the people,
+NOTE: Whom one used for the corpse, as among us one tolls and sings the dead. It means that death is witnessed and felt through the Law.
+9:24 he said to them, Withdraw. For the little maid is not dead, but she sleeps. And they laughed at him.
+9:25 But when the people were driven out, he went in, and grasped her by the hand. Then the little maid stood up.
+9:26 And this report sounded into that whole land.
+9:27 And when Jhesus went on from there, two blind men followed after him, who cried and said, Ah, you son of Dauid, have mercy on us.
+9:28 And when he came home, the blind men stepped to him. And Jhesus said to them, Do you believe that I can do this for you? Then they said to him, Lord, yes.
+9:29 Then he touched their eyes, and said, Let it happen to you according to your faith.
+9:30 And their eyes were opened. And Jhesus threatened them, and said, See to it, that no one learn of it.
+9:31 But they went out, and made him known in that whole land.
+9:32 When these had now come out, see, they brought to him a human who was mute and possessed.
+9:33 And when the devil was driven out, the mute one spoke. And the people wondered, and said, Such a thing has never yet been seen in Jsrael.
+9:34 But the Pharisees said, He drives the devils out through the chief of the devils.
+9:35 And Jhesus went about in all cities and market-towns, taught in their schools, and preached the Gospel of the kingdom, and healed every kind of plague and every kind of sickness in the people.
+9:36 And when he saw the people, he pitied them, for they were languishing and scattered like the sheep that have no herdsman.
+9:37 Then he said to his disciples, The harvest is great, but few are the workers.
+9:38 Therefore ask the LORD of the harvest, that he send workers into his harvest.
+XREF: Mar. 6; Luc. 13; Luc. 10.

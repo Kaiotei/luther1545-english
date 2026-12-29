@@ -1,0 +1,46 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 13
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+13:1 VND der HERR redet mit Mose / vnd sprach /
+13:2 Sende Menner aus / die das land Canaan erkunden / das ich den kindern Jsrael geben wil / Aus jglichem stam jrer veter einen fürnemlichen Man.
+NOTE: XII. Menner erkunden das Land.
+13:3 Mose der sandte sie aus der wüste Paran nach dem wort des HERRN / die alle fürnemliche Menner waren vnter den kindern Jsrael /
+13:4 vnd hiessen also. SAmmua der son Zacur des stams Ruben.
+NOTE: Namen dere / so das Land erkunden sollen.
+XREF: Deut. 1.
+13:5 Saphat der son Hori des stams Simeon.
+13:6 Caleb der son Jephunne des stams Juda.
+13:7 Jgeal der son Joseph des stams Jsaschar.
+13:8 Hosea der son Nun des stams Ephraim.
+13:9 Palti der son Raphu des stams BenJamin.
+13:10 Gadiel der son Sodi des stams Sebulon.
+13:11 Gaddi der son Susi des stams Joseph von Manasse.
+13:12 Ammiel der son Gemalli des stams Dan.
+13:13 Sethur der son Michael des stams Asser.
+13:14 Nahebi der son Vaphsi des stams Naphthali.
+13:15 Guel der son Machi des stams Gad.
+13:16 Das sind die namen der Menner / die Mose aussand zu erkunden das Land / Aber den Hosea den son Nun nante Mose Josua.
+13:17 DA sie nu Mose sandte das land Canaan zu erkunden / sprach er zu jnen / Ziehet hin auff an den Mittag / vnd gehet auff das Gebirge
+13:18 vnd besehet das Land / wie es ist / vnd das Volck das drinnen wonet / obs starck oder schwach / wenig oder viel ist.
+13:19 Vnd was fur ein Land ist darinnen sie wonen / obs gut oder böse sey / vnd was fur Stedte sind darinnen sie wonen / ob sie in Gezelten oder Festungen wonen.
+13:20 Vnd was fur Land sey / obs fett oder mager sey / vnd ob Bewme drinne sind oder nicht / Seid getrost / vnd nemet der früchten des lands / Es war aber eben vmb die zeit der ersten weindrauben.
+13:21 SJe giengen hin auff vnd erkundeten das Land / von der wüsten Zin / bis gen Rehob / da man gen Hamath gehet.
+13:22 Sie giengen auch hin auff gegen dem Mittag / vnd kamen bis gen Hebron / da war Ahiman / Sesai vnd Thalmai / die kinder Enak / Hebron aber war sieben jar gebawet vor Zoan in Egypten.
+NOTE: Enaks kinder.
+13:23 Vnd sie kamen bis an bach Escol / vnd schnitten daselbs eine Reben ab mit einer Weindrauben / vnd liessen sie Zweene auff einem stecken tragen / dazu auch Granatepffel vnd Feigen.
+NOTE: Heisst eine Drauben / daraus wird der draubenbach.
+13:24 Der ort heisst bach Escol / vmb des Draubens willen / den die kinder Jsrael daselbs abschnitten.
+13:25 VND sie kereten vmb da sie das Land erkundet hatten nach vierzig tagen /
+13:26 giengen hin / vnd kamen zu Mose vnd Aaron vnd zu der gantzen Gemeine der kinder Jsrael in die wüsten Paran gen Kades / vnd sagten jnen wider vnd der gantzen Gemeine / wie es stünde / Vnd liessen sie die Früchte des Landes sehen.
+13:27 Vnd erzeleten jnen / vnd sprachen / Wir sind ins Land komen / da hin jr vns sandtet / da milch vnd honig innen fleusst / vnd dis ist jre Frucht.
+13:28 On das starck Volck drinnen wonet / vnd seer grosse vnd feste Stedte sind / vnd sahen auch Enaks kinder daselbs.
+13:29 So wonen die Amalekiter im Lande gegen mittag / die Hethiter vnd Jebusiter vnd Amoriter wonen auff dem Gebirge / die Cananiter aber wonen am Meer vnd vmb den Jordan.
+13:30 CAleb aber stillet das volck gegen Mose / vnd sprach / Lasst vns hin auff ziehen vnd das Land einnemen / denn wir mügen es vberweldigen.
+13:31 Aber die Menner / die mit jm waren hin auff gezogen / sprachen / Wir vermügen nicht hin auff zu ziehen gegen das Volck / denn sie sind vns zu starck.
+13:32 Vnd machten dem Lande das sie erkundet hatten / ein böse geschrey vnter den kindern Jsrael / vnd sprachen / Das Land da durch wir gegangen sind zu erkunden / frisset seine Einwoner / vnd alles Volck das wir drinnen sahen sind Leute von grosser lenge.
+13:33 Wir sahen auch Rysen daselbs / Enaks kinder von den Rysen / vnd wir waren fur vnsern augen als die Hewschrecken / vnd also waren wir auch fur jren augen.

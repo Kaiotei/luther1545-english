@@ -1,0 +1,39 @@
+# Luther 1545 (Letzte Hand) — Ezekiel (Hesekiel) 34
+# German short name: Hes
+# Folder: 26_Ezekiel
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+34:1 VND des HERRN wort geschach zu mir / vnd sprach /
+34:2 Du menschenkind / Weissage wider die Hirten Jsrael / weissage / vnd sprich zu jnen / So spricht der HErr HERR / Weh / den Hirten Jsrael / die sich selbs weiden / Sollen nicht die Hirten die Herd weiden?
+34:3 Aber jr fresset das Fette / vnd kleidet euch mit der Wolle / vnd schlachtet das Gemeste / Aber die Schafe wöllet jr nicht weiden.
+34:4 Der Schwachen wartet jr nicht / vnd die Krancken heilet jr nicht / das Verwundte verbindet jr nicht / das Verirrete holet jr nicht / vnd das Verlorne suchet jr nicht / Sondern streng vnd hart herrschet jr vber sie.
+34:5 Vnd meine Schafe sind zerstrewet / als die keinen Hirten haben / vnd allen wilden Thieren zur speise worden / vnd gar zerstrewet /
+34:6 vnd gehen jrr hin vnd wider auff den Bergen vnd auff den hohen Hügeln / vnd sind auff dem gantzen Land zerstrewet / Vnd ist niemand / der nach jnen frage / oder jr achte.
+34:7 DARumb höret jr Hirten des HERRN wort /
+34:8 So war ich lebe / spricht der HErr HERR / Weil jr meine Schafe lasset zum raub / vnd meine Herd allen wilden Thieren zur speise werden / weil sie keinen Hirten haben / vnd meine Hirten nach meiner Herd nicht fragen / Sondern sind solche Hirten / die sich selbs weiden / aber meine Schafe wöllen sie nicht weiden.
+34:9 Darumb jr Hirten / höret des HERRN wort /
+34:10 So spricht der HErr HERR / sihe / Jch wil an die Hirten / vnd wil meine Herd von jren henden foddern / vnd wils mit jnen ein ende machen / das sie nicht mehr sollen Hirten sein / vnd sollen sich nicht mehr selbs weiden. Jch wil meine Schafe erretten aus jrem maul / das sie sie furt hin nicht mehr fressen sollen.
+34:11 Denn so spricht der HErr HERR / sihe / jch wil mich meiner Herde selbs annemen / vnd sie suchen /
+34:12 wie ein Hirte seine Schafe suchet / wenn sie von seiner Herd verirret sind. Also wil ich meine Schafe suchen / vnd wil sie erretten von allen örtern / dahin sie zerstrewet waren / zur zeit / da es trüb vnd finster war.
+34:13 Jch wil sie von allen Völckern ausfüren / vnd aus allen Lendern versamlen / vnd wil sie in jr Land füren / vnd wil sie weiden auff den bergen Jsrael / vnd in allen Awen / vnd auff allen Angern des Landes.
+34:14 Jch wil sie auff die beste Weide füren / vnd jre Hürten werden auff den hohen Bergen in Jsrael stehen / Daselbs werden sie in sanfften Hürten ligen / vnd fette Weide haben / auff den bergen Jsrael.
+34:15 JCH wil selbs meine Schafe weiden / vnd ich wil sie lagern / spricht der HErr HERR.
+34:16 Jch wil das Verlorne wider suchen / vnd das Verirrete widerbringen / vnd das Verwundte verbinden / vnd des Schwachen warten / Vnd was fett vnd starck ist / wil ich behüten / vnd wil jr pflegen / wie es recht ist.
+34:17 ABer zu euch meine Herd / spricht der HErr HERR also / Sihe / Jch wil richten zwisschen Schaf vnd schaf / vnd zwisschen Widdern vnd Böcken.
+34:18 Jsts nicht gnug / das jr so gute Weide habt / vnd so vberflüssig / Das jrs mit füssen trettet / vnd so schöne Börne zu trincken / so vberflüssig / das jr drein trettet vnd sie trübe machet?
+34:19 Das meine Schafe essen müssen / was jr mit ewren füssen zutretten habt / vnd trincken was jr mit ewren füssen trüb gemacht habt.
+34:20 Darumb so spricht der HErr HERR zu jnen / Sihe / Jch wil richten zwisschen den fetten vnd magern Schafen /
+34:21 Darumb / das jr lecket mit den füssen / vnd die Schwachen von euch stosset / mit ewrn Hörnern / bis jr sie alle von euch zurstrewet.
+34:22 Vnd ich wil meiner Herd helffen / das sie nicht mehr sollen zum Raub werden / vnd wil richten zwisschen Schaf vnd schaf.
+34:23 VND ich wil jnen einen einigen hirten erwecken / der sie weiden sol / nemlich / meinen knecht Dauid / der wird sie weiden / vnd sol jr Hirte sein.
+34:24 Vnd ich der HERR wil jr Gott sein / Aber mein knecht Dauid / sol der Fürst vnter jnen sein / Das sage ich der HERR.
+34:25 Vnd ich wil einen Bund des friedes mit jnen machen / vnd alle böse Thier aus dem Lande ausrotten / das sie sicher wonen sollen in der wüsten / vnd in den welden schlaffen.
+34:26 Jch wil sie vnd alle meine Hügel vmbher segenen / vnd auff sie regen lassen zu rechter zeit / das sollen gnedige Regen sein.
+34:27 Das die Bewme auff dem felde jre Früchte bringen / vnd das Land sein Gewechs geben wird / vnd sie sollen sicher auff dem Lande wonen. Vnd sollen erfaren / das ich der HERR bin / wenn ich jr Joch zubrochen / vnd sie errettet habe von der hand dere / denen sie dienen musten.
+34:28 Vnd sie sollen nicht mehr den Heiden zum Raub werden / vnd kein Thier auff Erden sol sie mehr fressen / Sondern sollen sicher wonen / on alle furcht.
+34:29 VND ich wil jnen ein berhümete Pflantzen erwecken / das sie nicht mehr sollen hunger leiden im Lande / vnd jr schmach vnter den Heiden nicht mehr tragen sollen.
+34:30 Vnd sollen erfaren / das ich der HERR jr Gott bey jnen bin / vnd das sie vom haus Jsrael mein volck seien / spricht der HErr HERR.
+34:31 Ja jr Menschen solt die Herd meiner weide sein / vnd Jch wil ewer Gott sein / spricht der HErr HERR.

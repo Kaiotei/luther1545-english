@@ -1,0 +1,27 @@
+# Luther 1545 (Letzte Hand) — Job (Hiob) 42
+# German short name: Hi
+# Folder: 18_Job
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+42:1 VND Hiob antwortet dem HERRN / vnd sprach /
+NOTE: Hiob.
+42:2 Jch erkenne / das du alles vermagst / vnd kein gedancken ist dir verborgen.
+42:3 Es ist ein vnbesonnen Man / der seinen rat meinet zu verbergen. Darumb bekenne ich / das ich hab vnweislich geredt / das mir zu hoch ist vnd nicht verstehe.
+42:4 So erhöre nu / las mich reden / ich wil dich fragen / lere mich.
+42:5 Jch habe dich mit den ohren gehört / vnd mein auge sihet dich auch nu.
+42:6 Darumb schüldige ich mich / vnd thu busse in staub vnd asschen.
+42:7 DA nu der HERR diese wort mit Hiob geredt hatte / sprach er zu Eliphas von Theman / Mein zorn ist ergrimmet / vber dich vnd vber deine zween Freunde / Denn jr habt nicht recht von mir geredt / wie mein knecht Hiob.
+42:8 So nemet nu sieben farren vnd sieben widder / vnd gehet hin zu meinem knecht Hiob / vnd opffert Brandopffer fur euch / vnd lasst meinen knecht Hiob fur euch bitten. Denn jn wil ich ansehen / Das ich euch nicht sehen lasse / wie jr torheit begangen habt / Denn jr habt nicht recht von mir geredt / wie mein knecht Hiob.
+42:9 DA giengen hin Eliphas von Thema / Bildad von Suah / vnd Zophar von Naema / vnd theten wie der HERR jnen gesagt hatte / vnd der HERR sahe an Hiob.
+42:10 Vnd der HERR wendet das gefengnis Hiob / da er bat fur seine Freunde / Vnd der HERR gab Hiob zwifeltig so viel als er gehabt hatte.
+NOTE: Hiob kriegt zwifeltig wider was er vor verloren hat.
+42:11 VND es kamen zu jm alle seine Brüder vnd alle seine Schwester / vnd alle die jn vorhin kandten / vnd assen mit jm in seinem Hause / vnd kereten sich zu jm vnd trösteten jn / vber allem vbel / das der HERR vber jn hatte komen lassen. Vnd ein jglicher gab jm einen schönen Grosschen / vnd ein gülden Stirnband.
+42:12 Vnd der HERR segenet hernach Hiob mehr denn vorhin / das er kreig vierzehen tausent Schaf / vnd sechs tausent Kamel / vnd tausent joch Rinder / vnd tausent Esel.
+42:13 Vnd kreig sieben Söne vnd drey Töchter.
+42:14 Vnd hies die erste Jemima / die ander Kezia / vnd die dritte Kerenhapuch.
+42:15 Vnd worden nicht so schöne Weiber funden in allen Landen / als die töchter Hiob / Vnd jr Vater gab jnen erbteil vnter jren Brüdern.
+42:16 VND Hiob lebet nach diesem / hundert vnd vierzig jar / das er sahe Kinder vnd kindeskinder / bis in das vierde Gelied.
+42:17 Vnd Hiob starb alt vnd lebens sat. - Ende des Buchs Hiob.

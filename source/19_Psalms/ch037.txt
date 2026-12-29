@@ -1,0 +1,51 @@
+# Luther 1545 (Letzte Hand) — Psalms (Psalm) 37
+# German short name: Ps
+# Folder: 19_Psalms
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+37:1 Ein Psalm Dauids. ERzürne dich nicht vber die Bösen / Sey nicht neidisch vber die Vbel thetter.
+NOTE: Dieser spruch (Selig sind die Sanfftmütigen / Denn sie werden das Erdreich besitzen) Jst ein glose vnd auslegung dieses Psalms.
+37:2 Denn wie das Gras / werden sie bald abgehawen / Vnd wie das grüne Kraut werden sie verwelcken.
+37:3 HOffe auff den HERRN vnd thu guts / Bleibe im Lande / vnd neere dich redlich.
+NOTE: Mit Gott vnd mit ehren / Das du Gott fürchtest / vnd niemand vnrecht thust.
+37:4 Habe deine lust am HERRN / Der wird dir geben was dein hertz wündschet.
+37:5 Befelh dem HERRN deine wege / vnd hoffe auff jn / Er wirds wol machen.
+37:6 Vnd wird deine Gerechtigkeit erfur bringen / wie das liecht / Vnd dein Recht wie den mittag.
+37:7 Sey stille dem HERRN / vnd warte auff jn / Erzürne dich nicht vber den / Dem sein mutwille glücklich fort gehet.
+NOTE: Harre vnd tobe nicht.
+37:8 Stehe ab vom zorn / vnd las den grim / Erzürne dich nicht / das du auch vbel thust.
+37:9 Denn die Bösen werden ausgerottet / Die aber des HERRN harren / werden das Land erben.
+37:10 Es ist noch vmb ein kleines / so ist der Gottlose nimer / Vnd wenn du nach seiner Stete sehen wirst / wird er weg sein.
+37:11 ABer die Elenden werden das Land erben / Vnd lust haben in grossem Friede.
+37:12 Der Gottlose drewet dem Gerechten / Vnd beisset seine Zeene zusamen vber jn.
+37:13 Aber der HERR lachet sein / Denn er sihet / das sein tag kompt.
+37:14 DJe Gottlosen ziehen das Schwert aus / vnd spannen jren Bogen / Das sie fellen den Elenden vnd Armen / vnd schlachten die Fromen.
+37:15 Aber jr Schwert wird in jr hertz gehen / Vnd jr Bogen wird zubrechen.
+37:16 DAs wenige das ein Gerechter hat / ist besser / Denn das gros Got vieler Gottlosen.
+37:17 Denn der Gottlosen arm wird zubrechen / Aber der HERR enthelt die Gerechten.
+37:18 DEr HERR kennet die tage der Fromen / Vnd jr Gut wird ewiglich bleiben.
+37:19 Sie werden nicht zu schanden in der bösen zeit / Vnd in der Thewrung werden sie gnug haben.
+37:20 Denn die Gottlosen werden vmbkomen / Vnd die Feinde des HERRN. Wenn sie gleich sind wie eine köstliche Awe / werden sie doch vergehen / wie der Rauch vergehet.
+37:21 Der Gottlose borget vnd bezalet nicht. Der Gerecht aber ist barmhertzig vnd milde.
+37:22 Denn seine Gesegeneten erben das Land / Aber seine Verfluchten werden ausgerottet.
+37:23 VON dem HERRN wird solches Mans gang gefordert / Vnd hat lust an seinem wege.
+37:24 Fellet er / so wird er nicht weggeworffen / Denn der HERR erhelt jn bey der hand.
+37:25 JCh bin jung gewesen vnd alt worden / Vnd habe noch nie gesehen den Gerechten verlassen / Oder seinen Samen nach Brot gehen.
+37:26 Er ist alle zeit barmhertzig vnd leihet gerne / Vnd sein Same wird gesegnet sein.
+37:27 LAs vom bösen vnd thu gutes / Vnd bleibe jmerdar.
+37:28 Denn der HERR hat das Recht lieb vnd verlesst seine Heiligen nicht / Ewiglich werden sie bewaret / Aber der Gottlosen samen wird ausgerottet.
+37:29 Die Gerechten erben das Land / Vnd bleiben ewiglich drinnen.
+37:30 DEr mund des Gerechten redet die Weisheit / Vnd seine zunge leret das Recht.
+37:31 Das Gesetz seines Gottes ist in seinem hertzen / Seine trit gleitten nicht.
+37:32 Der Gottlose lauret auff den Gerechten / Vnd gedenckt jn zu tödten.
+37:33 Aber der HERR lesst jn nicht in seinen henden / Vnd verdampt jn nicht / wenn er verurteilt wird.
+37:34 HArre auff den HERRN vnd halt seinen weg / so wird er dich erhöhen / das du das Land erbest / Du wirsts sehen / das die Gottlosen ausgerottet werden.
+37:35 Jch hab gesehen einen Gottlosen / der war trötzig / Vnd breitet sich aus vnd grünet / wie ein Lorberbawm.
+37:36 Da man fur vbergieng / sihe / da war er da hin / Jch fragte nach jm / Da ward er nirgend funden.
+37:37 Bleibe From / vnd halt dich recht / Denn solchem wirds zu letzt wolgehen.
+37:38 DJe Vbertretter aber werden vertilget mit einander / Vnd die Gottlosen werden zu letzt ausgerottet.
+37:39 Aber der HERR hilfft den Gerechten / Der ist jre Stercke in der Not.
+37:40 Vnd der HERR wird jnen beystehen / vnd wird sie erretten / Er wird sie von den Gottlosen erretten / vnd jnen helffen / Denn sie trawen auff jn.

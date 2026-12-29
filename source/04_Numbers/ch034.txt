@@ -1,0 +1,42 @@
+# Luther 1545 (Letzte Hand) — Numbers (4 Mose) 34
+# German short name: 4Mo
+# Folder: 04_Numbers
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+34:1 VND der HERR redet mit Mose / vnd sprach /
+34:2 Gebeut den kindern Jsrael / vnd sprich zu jnen. Wenn jr ins lande Canaan kompt / so sol das Land das euch zum Erbteil fellet im lande Canaan / seine Grentze haben.
+NOTE: Grentze des lands Canaan.
+34:3 Die ecke gegen Mittag sol anfahen an der wüsten Zin bey Edom / das ewr grentze gegen Mittag sey vom ende des Saltzmeers / das gegen Morgen ligt.
+34:4 Vnd das dieselb grentze sich lende von Mittag hin auff gen Akrabbim / vnd gehe durch Zinna / vnd sein ende von Mittag bis gen KadesBarnea / vnd gelange am dorff Adar / vnd gehe durch Azmon /
+34:5 Vnd lende sich von Azmon an den bach Egypti / vnd sein ende sey an dem Meer.
+XREF: Josu. 15.
+34:6 ABer die grentze gegen dem Abend / sol diese sein / nemlich / Das grosse Meer / Das sey ewr grentze gegen dem Abend.
+34:7 DJe grentze gegen Mitternacht sol diese sein / Jr solt messen von dem grossen Meer / an den berg Hor /
+34:8 vnd von dem berge Hor messen bis man kompt gen Hamath / das sein ausgang sey die grentze Zedada /
+34:9 vnd desselben grentze ende gen Siphron / vnd sey sein ende am dorff Enan / Das sey ewr grentze gegen Mitternacht.
+34:10 VND solt euch messen die grentze gegen Morgen / vom dorff Enan gen Sepham /
+34:11 Vnd die grentze gehe erab von Sepham gen Ribla zu Ain von morgen werts / Darnach gehe sie erab vnd lencke sich auff die seiten des Meers Cinereth gegen dem Morgen /
+34:12 vnd kom erab an den Jordan / das sein ende sey das Saltzmeer / Das sey ewr Land mit seiner grentze vmb her.
+34:13 VND Mose gebot den kindern Jsrael / vnd sprach / Das ist das Land / das jr durchs Los vnter euch teilen solt / das der HERR geboten hat den neun Stemmen vnd dem halben stam zu geben.
+34:14 Denn der stam der kinder Ruben des hauses jres Vaters / vnd der stam der kinder Gad des hauses jrs Vaters / vnd der halbe stam Manasse haben jr Teil genomen.
+34:15 Also haben die zween stemme vnd der halbe stam jr Erbteil da hin / disseid des Jordans gegen Jeriho gegen dem morgen.
+XREF: Num. 38.
+34:16 VND der HERR redet mit Mose / vnd sprach /
+34:17 Das sind die namen der Menner / die das Land vnter euch teilen sollen / Der Priester Eleasar / vnd Josua der son Nun.
+NOTE: Namen dere / so das Land sollen austeilen etc.
+34:18 Da zu solt jr nemen eines jglichen stams Fürsten das Land aus zu teilen.
+34:19 Vnd das sind der Menner namen / Caleb der son Jephunne des stams Juda.
+34:20 Semuel der son Ammihud des stams Simeon.
+34:21 Elidad der son Chislon des stams BenJamin.
+34:22 Buki der son Jagli fürst des stams der kinder Dan.
+34:23 Haniel der son Ephod fürst des stams der kinder Manasse von den kindern Joseph.
+34:24 Kemuel der son Siphtan fürst des stams der kinder Ephraim.
+34:25 Elizaphan der son Parnach fürst des stams der kinder Sebulon.
+34:26 Paltiel der son Asan fürst des stams der kinder Jsaschar.
+34:27 Ahihud der son Selomi fürst des stams der kinder Asser.
+34:28 Pedahel der son Ammihud fürst des stams der kinder Naphthali.
+34:29 Dis sind sie / denen der HERR gebot / das sie den kindern Jsrael Erbe austeileten im lande Canaan.
+XREF: Josu. 14.

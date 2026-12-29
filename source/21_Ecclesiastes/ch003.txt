@@ -1,0 +1,33 @@
+# Luther 1545 (Letzte Hand) — Ecclesiastes (Prediger) 3
+# German short name: Pred
+# Folder: 21_Ecclesiastes
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the German text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+3:1 EJN jglichs hat seine zeit / Vnd alles fürnemen vnter dem Himel hat seine stund.
+3:2 Geborn werden / Sterben / Pflantzen / Ausrotten das gepflantzt ist /
+3:3 Würgen / Heilen / Brechen / Bawen
+3:4 Weinen / Lachen / Klagen /Tantzen
+3:5 Stein zestrewen / Stein samlen / Hertzen / Fernen von hertzen
+3:6 Suchen / Verlieren / Behalten /Wegwerffen
+3:7 Zureissen / Zuneen / Schweigen / Reden
+3:8 Lieben / Hassen / Streit / Fried / hat seine zeit.
+3:9 MAN erbeit wie man wil / So kan man nicht mehr ausrichten.
+NOTE: Wenn das stündlin nicht da ist / so richt man nichts aus / man thu wie man wil / Wens nicht sein sol / so wird nichts draus.
+3:10 Da her sahe ich die mühe / die Gott den Menschen gegeben hat / das sie drinnen geplagt werden
+3:11 Er aber thut alles fein zu seiner zeit / Vnd lesst jr Hertz sich engsten wie es gehen solle / in der Welt / Denn der Mensch kan doch nicht treffen das werck das Gott thut / weder anfang noch ende.
+3:12 Darumb merckt ich / das nichts bessers drinnen ist / denn frölich sein / vnd jm gütlich thun in seinem Leben.
+3:13 Denn ein jglicher Mensch der da isset vnd trinckt / vnd hat guten mut in alle seiner erbeit / Das ist eine gabe Gottes.
+3:14 JCH mercke / das alles was Gott thut / das bestehet jmer / man kan nichts da zu thun noch abthun / Vnd solchs thut Gott / das man sich fur jm fürchten sol.
+NOTE: Was er thut / das stehet / Was er wil / das gehet. Das ist / Er wanckt nicht / wird auch nicht verdrossen / wie ein Mensch / Er dringet durch.
+3:15 Was Gott thut / das stehet da / Vnd was er thun wil / das mus werden / Denn er tracht vnd jagt jm nach.
+3:16 WEiter sahe ich vnter der Sonnen stete des Gerichts / Da war ein Gottlos wesen / Vnd stete der Gerechtigkeit / da waren Gottlose.
+3:17 Da dacht ich in meinem hertzen / Gott mus richten den Gerechten vnd Gottlosen / Denn es hat alles furnemen seine zeit / vnd alle werck.
+3:18 JCH sprach in meinem hertzen von dem wesen der Menschen / darin Gott an zeigt / vnd lessts ansehen als weren sie vnter sie selbs wie das Vihe.
+3:19 Denn es gehet dem Menschen wie dem Vihe / Wie dis stirbt / so stirbt das auch / vnd haben alle einerley odem / vnd der Mensch hat nichts mehr denn das Vihe / Denn es ist alles eitel.
+3:20 Es feret alles an einen ort / Es ist alles von staub gemacht / vnd wird wider zu staub.
+NOTE: Das ist / Sorge nicht fur morgen / Denn du weissest nicht was werden wird. Las dir benügen heute / Morgen kompt auch tag vnd rat.
+3:21 Wer weis / ob der odem der Menschen auffwerts fare / vnd der odem des Vihes vnterwerts vnter die Erden fare?
+3:22 Darumb sage ich / das nichts bessers ist / Denn das ein Mensch frölich sey in seiner erbeit / Denn das ist sein Teil. Denn wer wil jn da hin bringen / das er sehe / was nach jm geschehen wird.

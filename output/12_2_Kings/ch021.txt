@@ -1,0 +1,40 @@
+# Luther 1545 (Letzte Hand) — 2 Kings (2 Könige) 21
+# German short name: 2Kö
+# Folder: 12_2_Kings
+# Section: Old Testament
+# Format: one verse per line, 'chapter:verse' then the English text.
+# NOTE: a study note by Luther that belongs to the preceding verse.
+# XREF: a scripture cross-reference from Luther's margin, left as-is.
+
+21:1 Manasse was twelve years old when he became king, and reigned fifty-five years at Jerusalem. His mother was called Hephziba.
+NOTE: Manasse king in Juda 55 years.
+21:2 And he did what displeased the LORD, after the abominations of the heathen whom the LORD had driven out before the children of Jsrael. And he turned himself about,
+21:3 and built the high places that his father Hiskia had brought down, and set up altars to Baal, and made groves, as Ahab the king of Jsrael had done, and worshiped all kinds of host in heaven and served them.
+21:4 And he built altars in the house of the LORD, of which the LORD had said: I will set my name at Jerusalem.
+21:5 And he built altars to all the hosts in heaven in both courts at the house of the LORD.
+21:6 And he let his son go through the fire, and heeded bird-cries and signs, and kept soothsayers and sign-interpreters, and did much of what displeased the LORD, with which he angered him.
+21:7 He also set a grove-idol that he had made in the house of which the LORD had said to Dauid and to Salomo his son: In this house and at Jerusalem, which I have chosen out of all the tribes of Jsrael, I will set my name forever.
+21:8 And I will not let the foot of Jsrael be moved any more from the land that I have given to their fathers, provided only that they keep and do according to all that I have commanded, and according to all the Law that my servant Mose has commanded them.
+21:9 But they did not obey, but Manasse misled them, so that they did worse than the heathen whom the LORD had destroyed before the children of Jsrael.
+XREF: 2. Reg. 7.
+21:10 Then the LORD spoke through his servants the prophets and said:
+NOTE: Prophecy against Jerusalem and Juda.
+21:11 Because Manasse the king of Juda has done these abominations, which are worse than all the abominations that the Amorites did who were before him, and has also made Juda sin with his idols,
+21:12 therefore thus says the LORD the God of Jsrael: See, I will bring misfortune over Jerusalem and Juda, so that whoever hears it, both his ears shall ring.
+21:13 And I will stretch over Jerusalem the measuring line of Samaria, and the weight of the house of Ahab, and will empty out Jerusalem as one empties out dishes, and will turn it upside down.
+21:14 And I will let some of my inheritance remain over, and give them into the hands of their enemies, so that they become a prey and a plunder of all their enemies,
+21:15 because they have done what displeases me, and have angered me from the day that their fathers moved out of Egypt until this day.
+XREF: Jere. 15.
+21:16 Manasse also shed very much innocent blood, until Jerusalem became full here and there, besides the sin with which he made Juda sin, so that they did what displeased the LORD.
+21:17 But what more is to be said of Manasse, and all that he has done, and his sin that he did, see, that is written in the Chronicle of the kings of Juda.
+21:18 And Manasse fell asleep with his fathers and was buried in the garden at his house, namely in the garden of Vsa. And his son Amon became king in his place.
+XREF: 2. Par. 33.
+21:19 Amon was twenty-two years old when he became king, and reigned two years at Jerusalem. His mother was called Mesulemeth, a daughter of Haruz of Jatba.
+NOTE: Amon king in Juda 2 years.
+21:20 And he did what displeased the LORD, as his father Manasse had done,
+21:21 and walked in all the way that his father had walked, and served the idols that his father had served, and worshiped them,
+21:22 and forsook the LORD, the God of his fathers, and did not walk in the way of the LORD.
+21:23 And his servants made a covenant against Amon and killed the king in his house.
+21:24 But the people in the land struck all who had made the covenant against King Amon. And the people in the land made Josia his son king in his place.
+21:25 But what more Amon has done, see, that is written in the Chronicle of the kings of Juda.
+21:26 And one buried him in his grave in the garden of Vsa. And his son Josia became king in his place.
