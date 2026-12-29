@@ -4,6 +4,8 @@ This is an ongoing project and I am inviting English speakers and German speaker
 
 *Soli Deo gloria.*
 
+— **[1333 Covenant](https://1333covenant.com)**
+
 ---
 
 To report issues, share independent audit findings, or submit corrections verified against Luther's 1545 German source and the Hans Lufft 1545 Wittenberg print scans, see [`CONTRIBUTING.md`](CONTRIBUTING.md).

@@ -4,6 +4,8 @@ A complete, direct modern-English translation of **Martin Luther's 1545 German B
 
 > **Core Rule (`USER_LAW.txt`):** Truth outranks readability. No English Bible is a source, a check, a model, or a target. Luther's printed 1545 German decides each line.
 
+> **Project Credit:** Published with **[1333 Covenant](https://1333covenant.com)**.
+
 > **Disclaimer:** This is an ongoing project and I am inviting English speakers and German speakers of many backgrounds to run independent audits, as well as religious leaders and organizations, as to keep improving to an acceptable end result at some point in the future. *Soli Deo gloria.* *(See [`DISCLAIMER.md`](DISCLAIMER.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md).)*
 
 ---
@@ -84,7 +86,8 @@ py compare_translations.py --json path\to\KJV.json --name KJV
 
 ---
 
-## License
+## License & Credits
 
+- **Project:** **[1333 Covenant](https://1333covenant.com)**
 - **English Translation, Scripts, Audit Tooling & Docs:** [MIT License](LICENSE) — Copyright (c) 2026 Kaiotei.
 - **1545 German Source Text (`source/`):** Public Domain — Zefania XML `LUT.1545.LH` / CrossWire `GerLut1545lh` (see [`SOURCE_AND_LICENSE.txt`](SOURCE_AND_LICENSE.txt)).
