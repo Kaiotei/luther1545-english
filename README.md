@@ -28,6 +28,7 @@ A complete, direct modern-English translation of **Martin Luther's 1545 German B
 
 Ready-to-read compiled editions (all 76 books, rebuilt after the final pre-publication audit):
 
+- **EPUB 3 E-Reader Edition (`.epub`, 2.03 MB, reflowable, hyperlinked pop-up footnotes):** [`compiled/Luther_1545_English.epub`](compiled/Luther_1545_English.epub) *(Kindle / Kobo / Apple Books / Calibre)*
 - **Whole Bible (`.pdf`, 1,909 pp., 6×9 trade layout, bookmarked):** [`compiled/Luther_1545_English.pdf`](compiled/Luther_1545_English.pdf)
 - **Luther’s 3,671 Study Notes Companion (`.pdf`, 197 pp., bookmarked):** [`compiled/Luther_1545_Notes_Only.pdf`](compiled/Luther_1545_Notes_Only.pdf)
 - **Whole Bible (`.txt`):** [`compiled/Luther_1545_English.txt`](compiled/Luther_1545_English.txt)
@@ -36,6 +37,29 @@ Ready-to-read compiled editions (all 76 books, rebuilt after the final pre-publi
 - **Individual Books (`.txt`, `.md`, `.docx`):** [`compiled/books/`](compiled/books/)
 
 Canonical and Apocryphal chapter-by-chapter files live in [`output/`](output/), paired 1-to-1 with the plain-text 1545 German source in [`source/`](source/).
+
+### Interactive Bilingual Web Reader (`1333covenant.com`)
+
+A self-contained static HTML/CSS/JS side-by-side reader in [`web_reader/`](web_reader/) — zero build step, zero external CDN dependencies:
+
+- Side-by-side **1545 German (`source/`) + Modern English (`output/`)** with Bilingual / English / German modes and Light / Sepia / Dark themes
+- Instant reference lookup (`Rom 3:28`, `Gen 1:2`, `Ps 23`, `1Mo 1:1`, etc.) and lazy-cached full-text search across English, 1545 German, and Luther’s notes
+- Hoverable & clickable **Luther marginal notes** (both English and 1545 German) and cross-references (`XREF`)
+- Direct links to each chapter and verse’s **Hans Lufft 1545 Wittenberg Archive.org scan** (`bibliagermanica10000vari`), badged *Verified* (`526` scan-anchored chapters) or *Estimated*
+
+Preview locally: `py -m http.server 8000 -d web_reader` (see [`web_reader/README.md`](web_reader/README.md) for deployment).
+
+### Open Bible-Software Data Formats
+
+Ready-to-use structured exports in [`exports/`](exports/) (see [`exports/README.md`](exports/README.md)):
+
+- **JSON (`scrollmapper/bible_databases` schema, 66 books):** [`exports/json/Luther1545_English_scrollmapper.json`](exports/json/Luther1545_English_scrollmapper.json)
+- **JSON (Full 76-book bilingual + notes & xrefs):** [`exports/json/Luther1545_English_full.json`](exports/json/Luther1545_English_full.json)
+- **CSV (66-book `scrollmapper`, 76-book bilingual verses, 3,671 Luther notes):** [`exports/csv/`](exports/csv/)
+- **SQLite + FTS5 full-text search (17.58 MB):** [`exports/sqlite/Luther1545_English.sqlite`](exports/sqlite/Luther1545_English.sqlite)
+- **OSIS 2.1.1 XML (76 books, milestoned):** [`exports/osis/Luther1545_English.osis.xml`](exports/osis/Luther1545_English.osis.xml)
+- **USFM 3.0 (76 per-book `.usfm` files):** [`exports/usfm/`](exports/usfm/)
+- **CrossWire SWORD Module Packaging (`osis2mod`):** [`exports/sword/`](exports/sword/) *(Xiphos, AndBible, PocketSword, BibleTime)*
 
 ---
 
@@ -82,6 +106,15 @@ py concord.py --english worship
 
 # Rebuild compiled/ (.txt, .md, .docx)
 py compile.py --all
+
+# Rebuild EPUB 3 edition (standard library only)
+py build_epub.py
+
+# Rebuild open Bible-software exports (JSON, CSV, SQLite+FTS5, OSIS, USFM, SWORD)
+py build_exports.py
+
+# Rebuild interactive bilingual web reader (web_reader/)
+py build_web_reader.py
 
 # Rebuild reader PDFs (requires reportlab; core kit remains stdlib-only)
 py build_pdfs.py

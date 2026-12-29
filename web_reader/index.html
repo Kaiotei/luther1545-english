@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luther 1545 (Letzte Hand) — Bilingual Reader | 1333 Covenant</title>
+  <meta name="description" content="Interactive side-by-side 1545 German and modern English reader for Martin Luther's Biblia Deudsch (Letzte Hand), with hoverable Luther marginal notes and direct Archive.org Hans Lufft 1545 scan links." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-group">
+      <a class="brand-title" href="#/01_Genesis/1" title="Luther 1545 Bilingual Reader">
+        <span class="brand-mark">1545</span>
+        <span>Luther <em>Letzte Hand</em></span>
+      </a>
+      <a class="brand-sub" href="https://1333covenant.com" target="_blank" rel="noopener">1333 Covenant</a>
+    </div>
+
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="Jump (Rom 3:28) or search EN / 1545 DE / notes…" aria-label="Reference lookup or full-text search" autocomplete="off" />
+      <button id="searchBtn" type="button" class="btn-primary" title="Go to reference or search">Go</button>
+    </div>
+
+    <div class="toolbar-actions">
+      <button id="themeBtn" type="button" class="btn-ghost" title="Cycle theme (Light / Sepia / Dark)">Sepia</button>
+      <button id="aboutBtn" type="button" class="btn-ghost" title="About &amp; Disclaimer">About</button>
+    </div>
+  </header>
+
+  <nav class="controlbar" aria-label="Chapter navigation">
+    <div class="nav-selectors">
+      <button id="prevChBtn" type="button" class="btn-icon" title="Previous chapter" aria-label="Previous chapter">‹</button>
+      <select id="bookSelect" aria-label="Select book"></select>
+      <select id="chapterSelect" aria-label="Select chapter"></select>
+      <button id="nextChBtn" type="button" class="btn-icon" title="Next chapter" aria-label="Next chapter">›</button>
+    </div>
+
+    <div class="mode-group" role="group" aria-label="Reading mode">
+      <button type="button" class="mode-btn active" data-mode="bilingual">Bilingual</button>
+      <button type="button" class="mode-btn" data-mode="en">English</button>
+      <button type="button" class="mode-btn" data-mode="de">1545 German</button>
+      <label class="inline-notes-toggle" title="Expand all Luther notes inline">
+        <input id="notesToggle" type="checkbox" />
+        <span>Notes Inline</span>
+      </label>
+    </div>
+
+    <div class="scan-chapter-wrap">
+      <a id="chapterScanLink" class="btn-scan" href="https://archive.org/details/bibliagermanica10000vari" target="_blank" rel="noopener">1545 Scan</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="searchResultsPanel" class="search-panel hidden" aria-live="polite">
+      <div class="search-panel-header">
+        <div>
+          <strong id="searchResultsTitle">Search Results</strong>
+          <span id="searchProgress" class="search-progress"></span>
+        </div>
+        <div class="search-filters">
+          <select id="searchScope" aria-label="Search testament filter">
+            <option value="all">All 76 Books</option>
+            <option value="Old Testament">Old Testament</option>
+            <option value="Apocrypha">Apocrypha</option>
+            <option value="New Testament">New Testament</option>
+          </select>
+          <button id="closeSearchBtn" type="button" class="btn-ghost">Close</button>
+        </div>
+      </div>
+      <div id="searchProgressBar" class="progress-bar hidden"><div class="progress-fill"></div></div>
+      <ul id="searchResultsList" class="search-results-list"></ul>
+    </section>
+
+    <article id="readerArticle" class="reader-article">
+      <header class="chapter-header">
+        <div>
+          <div id="chapterKicker" class="chapter-kicker">Loading…</div>
+          <h1 id="chapterHeading" class="chapter-heading">Luther 1545</h1>
+          <div id="chapterGermanSub" class="chapter-german-sub"></div>
+        </div>
+        <div id="chapterMetaBadge" class="chapter-meta-badge"></div>
+      </header>
+
+      <div id="colHeaders" class="col-headers">
+        <div>1545 German (<em>Biblia Deudsch</em>)</div>
+        <div>Modern English (Direct Translation)</div>
+      </div>
+
+      <div id="versesContainer" class="verses-container">
+        <p class="loading-msg">Loading text…</p>
+      </div>
+
+      <footer class="chapter-footer-nav">
+        <button id="prevChBtnBottom" type="button" class="btn-ghost">‹ Previous Chapter</button>
+        <a id="chapterScanLinkBottom" class="btn-scan-subtle" href="https://archive.org/details/bibliagermanica10000vari" target="_blank" rel="noopener">Open 1545 Wittenberg Scan</a>
+        <button id="nextChBtnBottom" type="button" class="btn-ghost">Next Chapter ›</button>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Published with <a href="https://1333covenant.com" target="_blank" rel="noopener"><strong>1333 Covenant</strong></a>
+      · <a href="https://github.com/Kaiotei/luther1545-english" target="_blank" rel="noopener">GitHub Repository</a>
+      · MIT License (1545 German source: Public Domain)
+    </p>
+    <p class="footer-disclaimer">
+      Ongoing project inviting independent audits by English and German speakers, leaders, and organizations. <em>Soli Deo gloria.</em>
+    </p>
+  </footer>
+
+  <!-- Hoverable Tooltip for Luther Notes & XREFs -->
+  <div id="noteTooltip" class="note-tooltip hidden" role="tooltip"></div>
+
+  <!-- About Modal -->
+  <div id="aboutModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="aboutTitle">About This Edition</h2>
+        <button id="closeAboutBtn" type="button" class="btn-icon" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Martin Luther’s 1545 Bible (<em>Letzte Hand</em>)</strong> — direct modern-English translation paired verse-by-verse with the printed 1545 Early New High German source, all 76 books (39 OT, 10 Apocrypha, 27 NT), 3,671 translated Luther marginal study notes, and 2,335 cross-references.</p>
+        <p><strong>Core Rule:</strong> No English Bible is a source, check, model, or target. Luther’s printed 1545 German decides each line.</p>
+        <p><strong>Hans Lufft 1545 Scan Links:</strong> Every chapter and verse links directly to Archive.org’s digitized 1545 Wittenberg Bible (<code>bibliagermanica10000vari</code>). Leaves marked <em>Verified</em> are anchored directly from 1545 print audit citations; leaves marked <em>Estimated</em> are interpolated proportionally by word count in Luther’s 1545 folio order.</p>
+        <p class="modal-disclaimer">“This is an ongoing project and I am inviting English speakers and German speakers of many backgrounds to run independent audits, as well as religious leaders and organizations, as to keep improving to an acceptable end result at some point in the future.”</p>
+        <p class="modal-motto">Soli Deo gloria.</p>
+        <p class="modal-links">
+          <a href="https://1333covenant.com" target="_blank" rel="noopener">1333 Covenant</a> ·
+          <a href="https://github.com/Kaiotei/luther1545-english" target="_blank" rel="noopener">GitHub Source &amp; Downloads</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
