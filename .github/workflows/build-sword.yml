@@ -26,53 +26,30 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y libsword-utils diatheke zip
 
-      - name: Test osis2mod configurations
+      - name: Build Luther1545En.zip SWORD module
         run: |
-          set +e
-          OSIS="$PWD/exports/osis/Luther1545_English.osis.xml"
-          echo "=== osis2mod version ==="
-          osis2mod 2>&1 | head -n 5
+          bash exports/sword/build_sword_module.sh
+          ls -lh exports/sword/Luther1545En.zip
+          unzip -l exports/sword/Luther1545En.zip
 
-          echo "=== Test 1: full OSIS, -v Luther, uncompressed ==="
-          rm -rf /tmp/t1 && mkdir -p /tmp/t1
-          timeout -k 5 20 osis2mod /tmp/t1 "$OSIS" -v Luther < /dev/null > /tmp/t1.log 2>&1
-          echo "Test 1 rc=$? lines=$(wc -l < /tmp/t1.log)"
-          tail -n 5 /tmp/t1.log
-          ls -lh /tmp/t1
+      - name: Smoke-test SWORD module with diatheke
+        run: |
+          SWORD_PATH="$PWD/exports/sword" diatheke -b Luther1545En -f plain -k "Rom 3:28" | tee /tmp/sword_rom.txt
+          grep -qi "faith alone" /tmp/sword_rom.txt
+          SWORD_PATH="$PWD/exports/sword" diatheke -b Luther1545En -f plain -k "Gen 1:1" | tee /tmp/sword_gen.txt
+          grep -qi "In the beginning" /tmp/sword_gen.txt
+          SWORD_PATH="$PWD/exports/sword" diatheke -b Luther1545En -f plain -k "PrMan 1:15" | tee /tmp/sword_prman.txt
+          grep -qi "1:16" /tmp/sword_prman.txt
 
-          echo "=== Test 2: full OSIS, -v KJVA, -z ==="
-          rm -rf /tmp/t2 && mkdir -p /tmp/t2
-          timeout -k 5 20 osis2mod /tmp/t2 "$OSIS" -z -b 3 -v KJVA < /dev/null > /tmp/t2.log 2>&1
-          echo "Test 2 rc=$? lines=$(wc -l < /tmp/t2.log)"
-          tail -n 5 /tmp/t2.log
-          ls -lh /tmp/t2
+      - name: Upload SWORD module workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Luther1545En-SWORD
+          path: exports/sword/Luther1545En.zip
 
-          echo "=== Test 3: without AddDan/AddEsth/PrMan, -v Luther, -z ==="
-          python3 -c "import re; t=open('$OSIS',encoding='utf-8').read(); t=re.sub(r'<div type=\"book\" osisID=\"(?:AddDan|AddEsth|PrMan)\".*?</div>','',t,flags=re.S); open('/tmp/no3.xml','w',encoding='utf-8').write(t)"
-          rm -rf /tmp/t3 && mkdir -p /tmp/t3
-          timeout -k 5 20 osis2mod /tmp/t3 /tmp/no3.xml -z -b 3 -v Luther < /dev/null > /tmp/t3.log 2>&1
-          echo "Test 3 rc=$? lines=$(wc -l < /tmp/t3.log)"
-          tail -n 5 /tmp/t3.log
-          ls -lh /tmp/t3
-
-          echo "=== Test 4: full OSIS, -v Luther, -z ==="
-          rm -rf /tmp/t4 && mkdir -p /tmp/t4
-          timeout -k 5 20 osis2mod /tmp/t4 "$OSIS" -z -b 3 -v Luther < /dev/null > /tmp/t4.log 2>&1
-          echo "Test 4 rc=$? lines=$(wc -l < /tmp/t4.log)"
-          tail -n 5 /tmp/t4.log
-          ls -lh /tmp/t4
-
-          echo "=== Test 5: full OSIS, -v NRSVA, -z ==="
-          rm -rf /tmp/t5 && mkdir -p /tmp/t5
-          timeout -k 5 20 osis2mod /tmp/t5 "$OSIS" -z -b 3 -v NRSVA < /dev/null > /tmp/t5.log 2>&1
-          echo "Test 5 rc=$? lines=$(wc -l < /tmp/t5.log)"
-          tail -n 5 /tmp/t5.log
-          ls -lh /tmp/t5
-
-          echo "=== Test 6: NT-only check (after Matt) ==="
-          python3 -c "t=open('$OSIS',encoding='utf-8').read(); a=t.find('<div type=\"bookGroup\">'); b=t.find('<div type=\"book\" osisID=\"Matt\"'); h=t[:t.find('</header>')+9]; tail=t[b:]; open('/tmp/nt.xml','w',encoding='utf-8').write(h+'\n<div type=\"bookGroup\">\n'+tail)"
-          rm -rf /tmp/t6 && mkdir -p /tmp/t6
-          timeout -k 5 20 osis2mod /tmp/t6 /tmp/nt.xml -z -b 3 -v Luther < /dev/null > /tmp/t6.log 2>&1
-          echo "Test 6 rc=$? lines=$(wc -l < /tmp/t6.log)"
-          tail -n 5 /tmp/t6.log
-          ls -lh /tmp/t6
+      - name: Attach Luther1545En.zip to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.release_tag }}
+        run: |
+          gh release upload "$TAG" exports/sword/Luther1545En.zip --clobber
