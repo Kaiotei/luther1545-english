@@ -28,6 +28,8 @@ A complete, direct modern-English translation of **Martin Luther's 1545 German B
 
 Ready-to-read compiled editions (all 76 books, rebuilt after the final pre-publication audit):
 
+- **Whole Bible (`.pdf`, 1,909 pp., 6×9 trade layout, bookmarked):** [`compiled/Luther_1545_English.pdf`](compiled/Luther_1545_English.pdf)
+- **Luther’s 3,671 Study Notes Companion (`.pdf`, 197 pp., bookmarked):** [`compiled/Luther_1545_Notes_Only.pdf`](compiled/Luther_1545_Notes_Only.pdf)
 - **Whole Bible (`.txt`):** [`compiled/Luther_1545_English.txt`](compiled/Luther_1545_English.txt)
 - **Whole Bible (`.md`):** [`compiled/Luther_1545_English.md`](compiled/Luther_1545_English.md)
 - **Whole Bible (`.docx`):** [`compiled/Luther_1545_English.docx`](compiled/Luther_1545_English.docx)
@@ -55,6 +57,7 @@ Canonical and Apocryphal chapter-by-chapter files live in [`output/`](output/), 
 | [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) | Translation process, source/print authority, AI models & tools used, custom `luther1545-accuracy-audit` skill, and automated guardrails |
 | [`docs/AUDIT_AND_ACCURACY.md`](docs/AUDIT_AND_ACCURACY.md) | Multi-pass audit architecture, 1545 scan verification log, before→after QA scorecard, and honest review scope |
 | [`docs/COMPARISON_REPORT.md`](docs/COMPARISON_REPORT.md) | Post-hoc textual similarity benchmark vs. KJV & BBE (plus instructions to run locally against NKJV & NIV) |
+| [`docs/LUTHER_1545_VS_KJV.md`](docs/LUTHER_1545_VS_KJV.md) | Summary & visual infographic of the 8 fundamental differences vs. KJV |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to spot-check chapters, verify 1545 scans, and submit issues or pull requests |
 | [`DISCLAIMER.md`](DISCLAIMER.md) | Project status & open invitation for independent audits |
 | [`USER_LAW.txt`](USER_LAW.txt) | The governing authority hierarchy for the translation |
@@ -80,9 +83,20 @@ py concord.py --english worship
 # Rebuild compiled/ (.txt, .md, .docx)
 py compile.py --all
 
+# Rebuild reader PDFs (requires reportlab; core kit remains stdlib-only)
+py build_pdfs.py
+
 # Compare canon post-hoc against an external translation JSON or TXT
 py compare_translations.py --json path\to\KJV.json --name KJV
 ```
+
+---
+
+## Luther 1545 vs. King James Version
+
+![Luther 1545 vs. King James Version Infographic](docs/luther_1545_vs_kjv.png)
+
+See [`docs/LUTHER_1545_VS_KJV.md`](docs/LUTHER_1545_VS_KJV.md) for the full 8-point summary.
 
 ---
 
