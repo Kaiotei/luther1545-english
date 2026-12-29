@@ -28,7 +28,24 @@ jobs:
 
       - name: Build Luther1545En.zip SWORD module
         run: |
-          bash exports/sword/build_sword_module.sh
+          osis2mod -h 2>&1 | head -n 5 || true
+          echo "--- Testing Luther v11n (30s cap) ---"
+          stdbuf -oL -eL timeout 30 bash exports/sword/build_sword_module.sh 2>&1 | tee /tmp/sword_build.log || {
+            RC=$?
+            echo "=== FAILED/TIMEOUT rc=$RC ==="
+            echo "=== Last 25 lines ==="
+            tail -n 25 /tmp/sword_build.log
+            echo "=== Testing without AddEsth/PrMan (30s cap) ==="
+            python3 -c "import re; t=open('exports/osis/Luther1545_English.osis.xml',encoding='utf-8').read(); t=re.sub(r'<div type=\"book\" osisID=\"(?:AddDan|AddEsth|PrMan)\".*?</div>','',t,flags=re.S); open('/tmp/test_no_add.xml','w',encoding='utf-8').write(t)"
+            mkdir -p /tmp/testmod
+            stdbuf -oL -eL timeout 30 osis2mod /tmp/testmod /tmp/test_no_add.xml -z -b 3 -v Luther -N < /dev/null 2>&1 | tail -n 20 || echo "test_no_add rc=$?"
+            ls -lh /tmp/testmod
+            echo "=== Testing full file with -v Luther, NO -N (30s cap) ==="
+            mkdir -p /tmp/testmod2
+            stdbuf -oL -eL timeout 30 osis2mod /tmp/testmod2 exports/osis/Luther1545_English.osis.xml -z -b 3 -v Luther < /dev/null 2>&1 | tail -n 20 || echo "test_no_N rc=$?"
+            ls -lh /tmp/testmod2
+            exit $RC
+          }
           ls -lh exports/sword/Luther1545En.zip
           unzip -l exports/sword/Luther1545En.zip
 
