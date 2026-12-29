@@ -4,15 +4,15 @@
 
 ## Revelation 1
 
-1:1 This is the revelation of Jhesu Christi, which God has given him, to show his servants what shall happen shortly; and he has signified it and sent it through his angel to his servant Johannes,
+1:1 This is the revelation of Jhesus Christ, which God has given him, to show his servants what shall happen shortly; and he has signified it and sent it through his angel to his servant Johannes,
 
-1:2 who has testified the word of God and the witness of Jhesu Christo, what he has seen.
+1:2 who has testified the word of God and the witness of Jhesus Christ, what he has seen.
 
 1:3 Blessed is he who reads, and those who hear the words of the prophecy, and keep what is written in it, for the time is near.
 
 1:4 Johannes, to the seven congregations in Asia. Grace be with you and peace, from him who is, and who was, and who comes, and from the seven spirits who are before his throne,
 
-1:5 and from Jhesu Christo, who is the faithful witness and firstborn from the dead, and a prince of the kings on earth. Who has loved us and washed us from the sins with his blood,
+1:5 and from Jhesus Christ, who is the faithful witness and firstborn from the dead, and a prince of the kings on earth. Who has loved us and washed us from the sins with his blood,
 
 1:6 and has made us kings and priests before God and his Father, to that same be honor and power from eternity to eternity, Amen.
 
@@ -20,7 +20,7 @@
 
 1:8 I am the A and the O, the beginning and the end, says the Lord, who is, and who was, and who comes, the Almighty.
 
-1:9 I, Johannes, who am also your brother and fellow partaker in the tribulation and in the kingdom and in the patience of Jhesu Christi, was on the island that is called Pathmos, for the sake of the word of God and the witness of Jhesu Christi.
+1:9 I, Johannes, who am also your brother and fellow partaker in the tribulation and in the kingdom and in the patience of Jhesus Christ, was on the island that is called Pathmos, for the sake of the word of God and the witness of Jhesus Christ.
 
 1:10 I was in the spirit on the Lord's day, and heard behind me a great voice, as of a trumpet,
 
@@ -202,7 +202,7 @@ XREF: Ezech. 1; Jesa. 6.
 
 5:1 And I saw in the right hand of him who sat on the throne a book written within and without, sealed with seven seals.
 
-NOTE: This book has in it the coming history, which is revealed through Christum.
+NOTE: This book has in it the coming history, which is revealed through Christ.
 
 5:2 And I saw a strong angel preaching with a great voice, Who is worthy to open the book and to break its seals?
 
@@ -535,7 +535,7 @@ NOTE: Here comes the worldly pope; but beforehand he comforts the Christians aga
 
 12:16 But the earth helped the woman, and opened its mouth and swallowed the stream that the dragon shot out of his mouth.
 
-12:17 And the dragon became angry over the woman, and went off to fight with the remnant of her seed, who keep God's commandments and have the witness of Jhesu Christi.
+12:17 And the dragon became angry over the woman, and went off to fight with the remnant of her seed, who keep God's commandments and have the witness of Jhesus Christ.
 
 
 ## Revelation 13
@@ -615,7 +615,7 @@ NOTE: Here he comforts the Christians that such woe and abomination shall be ove
 
 14:11 And the smoke of their torment will go up from eternity to eternity, and they have no rest day and night, who have worshiped the animal and its image, and whoever has taken the brand-mark of its name.
 
-14:12 Here is patience of the saints. Here are those who keep the commandments and the faith in Jhesu.
+14:12 Here is patience of the saints. Here are those who keep the commandments and the faith in Jhesus.
 
 14:13 And I heard a voice from heaven saying to me, Write: Blessed are the dead who die in the Lord from now on. Yes, the Spirit says, that they rest from their labor, for their works follow after them.
 
@@ -722,7 +722,7 @@ NOTE: Here he shows the Roman church in its form and being, which shall be conde
 
 NOTE: That is, the spiritual great Babylon, and so on.
 
-17:6 And I saw the woman drunk from the blood of the saints and from the blood of the witnesses of Jhesu. And I wondered greatly when I saw her.
+17:6 And I saw the woman drunk from the blood of the saints and from the blood of the witnesses of Jhesus. And I wondered greatly when I saw her.
 
 17:7 And the angel said to me, Why do you wonder? I will tell you the mystery of the woman and of the animal that carries her and has seven heads and ten horns.
 
@@ -842,7 +842,7 @@ NOTE: Wantonness.
 
 19:9 And he said to me, Blessed are those who are called to the evening meal of the lamb. And he said to me, These are true words of God.
 
-19:10 And I fell before him at his feet to worship him. And he said to me, See to it, do not do it. I am your fellow servant, and of your brothers, and of those who have the witness of Jhesu. Worship God. (But the witness of Jhesu is the spirit of prophecy.)
+19:10 And I fell before him at his feet to worship him. And he said to me, See to it, do not do it. I am your fellow servant, and of your brothers, and of those who have the witness of Jhesus. Worship God. (But the witness of Jhesus is the spirit of prophecy.)
 
 19:11 And I saw heaven opened, and see, a white horse, and he who sat on it was called Faithful and True, and judges and fights with righteousness.
 
@@ -879,11 +879,11 @@ NOTE: The thousand years must begin when this book was made. For the Turk has co
 
 20:3 and threw him into the abyss, and shut him in and sealed over him, that he should no more lead the Gentiles astray until the thousand years were completed; and after that he must be loosed a little time.
 
-20:4 And I saw thrones, and they sat on them, and judgment was given to them; and the souls of those beheaded for the sake of the witness of Jhesu and for the sake of the word of God, and who had not worshiped the animal nor its image, and had not taken its brand-mark on their forehead and on their hand; these lived and reigned with Christo a thousand years.
+20:4 And I saw thrones, and they sat on them, and judgment was given to them; and the souls of those beheaded for the sake of the witness of Jhesus and for the sake of the word of God, and who had not worshiped the animal nor its image, and had not taken its brand-mark on their forehead and on their hand; these lived and reigned with Christ a thousand years.
 
 20:5 But the other dead did not become alive again until the thousand years were completed. This is the first resurrection.
 
-20:6 Blessed and holy is he who has part in the first resurrection. Over such the second death has no power, but they will be priests of God and of Christi, and reign with him a thousand years.
+20:6 Blessed and holy is he who has part in the first resurrection. Over such the second death has no power, but they will be priests of God and of Christ, and reign with him a thousand years.
 
 20:7 And when the thousand years are completed, Satanas will be loosed out of his prison,
 
@@ -1007,6 +1007,6 @@ NOTE: That is the thickness of the walls.
 
 22:19 And if anyone takes away from the words of the book of this prophecy, God will take away his part from the book of life and from the holy city and from that which stands written in this book.
 
-22:20 He who testifies such things says, Yes, I come soon. Amen. Yes, come, Lord Jhesu.
+22:20 He who testifies such things says, Yes, I come soon. Amen. Yes, come, Lord Jhesus.
 
-22:21 The grace of our Lord Jhesu Christi be with you all. Amen.
+22:21 The grace of our Lord Jhesus Christ be with you all. Amen.

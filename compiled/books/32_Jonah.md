@@ -61,7 +61,7 @@ NOTE: In Hebrew it is a question, Whether or if I shall see the temple? This oug
 
 2:9 Those who hold to the nothing forsake their grace.
 
-NOTE: In German: work-saints and hypocrites forsake their God and Christum, for the sake of their nothing service of God.
+NOTE: In German: work-saints and hypocrites forsake their God and Christ, for the sake of their nothing service of God.
 
 2:10 But I will, with thank-offerings, pay my vows to the LORD, that he has helped me.
 

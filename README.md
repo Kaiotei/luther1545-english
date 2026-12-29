@@ -1,12 +1,12 @@
 # Luther 1545 (*Letzte Hand*) — Direct English Translation Kit
 
-A complete, direct modern-English translation of **Martin Luther's 1545 German Bible** (*Biblia Deudsch / Letzte Hand*), including Luther's marginal study notes and cross-references, built with strict automated guardrails and verified against 1545 Wittenberg print scans.
+A **complete 76-book first draft** — open for scholarly and community review — translated directly into modern English from **Martin Luther's 1545 German Bible** (*Biblia Deudsch / Letzte Hand*), including Luther's marginal study notes and cross-references. Every chapter passes automated structural and glossary checks (`0` failures across `1,338` chapters), and `41` chapters have been audited line-by-line against the German source and 1545 Wittenberg print scans.
 
 > **Core Rule (`USER_LAW.txt`):** Truth outranks readability. No English Bible is a source, a check, a model, or a target. Luther's printed 1545 German decides each line.
 
-> **Project Credit:** Published with **[1333 Covenant](https://1333covenant.com)**.
+> **Project Credit & Contact:** Initiated and published by **Kyle Steinkopf (Kaiotei)** with **[1333 Covenant](https://1333covenant.com)** · **`kyle@1333covenant.com`**
 
-> **Disclaimer:** This is an ongoing project and I am inviting English speakers and German speakers of many backgrounds to run independent audits, as well as religious leaders and organizations, as to keep improving to an acceptable end result at some point in the future. *Soli Deo gloria.* *(See [`DISCLAIMER.md`](DISCLAIMER.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md).)*
+> **Disclaimer:** This is an ongoing project and I am inviting English speakers and German speakers of many backgrounds to run independent audits, as well as religious leaders and organizations, as to keep improving to an acceptable end result at some point in the future. *Soli Deo gloria.* *(See [`DISCLAIMER.md`](DISCLAIMER.md), [`docs/REVIEWER_PACKET.md`](docs/REVIEWER_PACKET.md), and [`CONTRIBUTING.md`](CONTRIBUTING.md).)*
 
 ---
 
@@ -78,6 +78,7 @@ Ready-to-use structured exports in [`exports/`](exports/) (see [`exports/README.
 
 | Document | Contents |
 | :--- | :--- |
+| [`docs/REVIEWER_PACKET.md`](docs/REVIEWER_PACKET.md) | **Reviewer Packet:** 1-page summary, review priorities, email template, and 4 full side-by-side sample chapters (Genesis 1, Psalm 23, Isaiah 53, Romans 3); PDF at [`compiled/Luther_1545_Reviewer_Packet.pdf`](compiled/Luther_1545_Reviewer_Packet.pdf) |
 | [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) | Translation process, source/print authority, AI models & tools used, custom `luther1545-accuracy-audit` skill, and automated guardrails |
 | [`docs/AUDIT_AND_ACCURACY.md`](docs/AUDIT_AND_ACCURACY.md) | Multi-pass audit architecture, 1545 scan verification log, before→after QA scorecard, and honest review scope |
 | [`docs/COMPARISON_REPORT.md`](docs/COMPARISON_REPORT.md) | Post-hoc textual similarity benchmark vs. KJV & BBE (plus instructions to run locally against NKJV & NIV) |
@@ -134,8 +135,19 @@ See [`docs/LUTHER_1545_VS_KJV.md`](docs/LUTHER_1545_VS_KJV.md) for the full 8-po
 
 ---
 
+## About the Translator & Contact
+
+This project was conceived, built, and released as an open scholarly resource by **Kyle Steinkopf (Kaiotei)** through **[1333 Covenant](https://1333covenant.com)**. It is offered freely under the MIT License so pastors, Germanists, seminaries, and readers can read, test, fork, and improve it without friction.
+
+- **Email (feedback, scholarly review, partnerships, no GitHub required):** **`kyle@1333covenant.com`**
+- **GitHub Issues:** [Open an issue](https://github.com/Kaiotei/luther1545-english/issues)
+- **Reviewer Packet (start here):** [`docs/REVIEWER_PACKET.md`](docs/REVIEWER_PACKET.md) · [`compiled/Luther_1545_Reviewer_Packet.pdf`](compiled/Luther_1545_Reviewer_Packet.pdf)
+- **Citation:** [`CITATION.cff`](CITATION.cff) (tagged snapshot [`v1.0.0`](https://github.com/Kaiotei/luther1545-english/releases/tag/v1.0.0))
+
+---
+
 ## License & Credits
 
-- **Project:** **[1333 Covenant](https://1333covenant.com)**
-- **English Translation, Scripts, Audit Tooling & Docs:** [MIT License](LICENSE) — Copyright (c) 2026 Kaiotei.
+- **Project:** **[1333 Covenant](https://1333covenant.com)** · Kyle Steinkopf (Kaiotei) · `kyle@1333covenant.com`
+- **English Translation, Scripts, Audit Tooling & Docs:** [MIT License](LICENSE) — Copyright (c) 2026 Kyle Steinkopf (Kaiotei) / 1333 Covenant.
 - **1545 German Source Text (`source/`):** Public Domain — Zefania XML `LUT.1545.LH` / CrossWire `GerLut1545lh` (see [`SOURCE_AND_LICENSE.txt`](SOURCE_AND_LICENSE.txt)).

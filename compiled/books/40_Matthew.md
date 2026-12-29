@@ -4,7 +4,7 @@
 
 ## Matthew 1
 
-1:1 This is the book of the birth of Jhesu Christi, who is a son of Dauid, the son of Abraham.
+1:1 This is the book of the birth of Jhesus Christ, who is a son of Dauid, the son of Abraham.
 
 NOTE: Abraham and Dauid are chiefly drawn in, because Christ was specially promised to those same ones.
 
@@ -653,7 +653,7 @@ NOTE: Some put forward good works, so that they will not follow or believe. But 
 
 8:28 And he came to the far side of the sea, into the region of the Gergesenes. There two possessed ran to meet him, who came out of the graves of the dead, and were very grim, so that no one could walk that street.
 
-8:29 And see, they cried, and said, Ah, Jhesu, you son of God, what have we to do with you? Have you come here to torment us before it is time?
+8:29 And see, they cried, and said, Ah, Jhesus, you son of God, what have we to do with you? Have you come here to torment us before it is time?
 
 8:30 But there was, far from them, a great herd of sows at pasture.
 
@@ -663,7 +663,7 @@ NOTE: Some put forward good works, so that they will not follow or believe. But 
 
 8:33 And the herdsmen fled, and went into the city, and told all that, and how it had gone with the possessed.
 
-8:34 And see, the whole city went out to meet Jhesu. And when they saw him, they asked him that he would withdraw from their border.
+8:34 And see, the whole city went out to meet Jhesus. And when they saw him, they asked him that he would withdraw from their border.
 
 XREF: Marc. 2; Luc. 5.
 
@@ -694,7 +694,7 @@ XREF: Marc. 2; Luc. 5.
 
 9:9 And when Jhesus went from there, he saw a human sitting at the toll, who was called Mattheus, and said to him, Follow me. And he stood up and followed him.
 
-9:10 And it happened, when he sat at table in the house, see, many toll-collectors and sinners came, and sat at table with Jhesu and his disciples.
+9:10 And it happened, when he sat at table in the house, see, many toll-collectors and sinners came, and sat at table with Jhesus and his disciples.
 
 9:11 When the Pharisees saw that, they said to his disciples, Why does your master eat with the toll-collectors and sinners?
 
@@ -1251,7 +1251,7 @@ XREF: Marc. 6; Luc. 4; Joh. 4.
 
 ## Matthew 14
 
-14:1 At that time the report of Jhesu came before the four-prince Herodes.
+14:1 At that time the report of Jhesus came before the four-prince Herodes.
 
 NOTE: Judea with what belonged to it was divided into four lordships. Therefore one calls the lords tetrarchs, that is, four-princes.
 
@@ -1277,7 +1277,7 @@ XREF: Mar. 6; Luc. 3; Luc. 9.
 
 14:11 And his head was brought here in a platter, and given to the little maid, and she brought it to her mother.
 
-14:12 Then his disciples came, and took his body, and buried him, and came and announced it to Jhesu.
+14:12 Then his disciples came, and took his body, and buried him, and came and announced it to Jhesus.
 
 14:13 When Jhesus heard that, he withdrew from there on a ship into a wilderness alone. And when the people heard that, they followed after him on foot out of the cities.
 
@@ -1317,7 +1317,7 @@ XREF: Marc. 6; Joh. 6.
 
 14:28 But Petrus answered him, and said, Lord, if it is you, then tell me to come to you on the water.
 
-14:29 And he said, Come here. And Petrus stepped out of the ship, and walked on the water, that he might come to Jhesu.
+14:29 And he said, Come here. And Petrus stepped out of the ship, and walked on the water, that he might come to Jhesus.
 
 14:30 But he saw a strong wind. Then he was frightened, and began to sink, cried, and said, Lord, help me.
 
@@ -1406,7 +1406,7 @@ XREF: Mar. 7; Mat. 8.
 
 15:29 And Jhesus went on from there, and came to the Galilean sea, and went up onto a mountain, and sat himself there.
 
-15:30 And much people came to him. They had with them lame, blind, mute, cripples, and many others, and threw them before Jhesu's feet, and he healed them,
+15:30 And much people came to him. They had with them lame, blind, mute, cripples, and many others, and threw them before Jhesus's feet, and he healed them,
 
 15:31 so that the people wondered, when they saw that the mute spoke, the cripples were healthy, the lame walked, the blind saw, and they praised the God of Jsrael.
 
@@ -1514,7 +1514,7 @@ XREF: Sup. 10; Mar. 8; Luc. 9; Joh. 12.
 
 17:3 And see, Moses and Elias appeared to them, who spoke with him.
 
-17:4 But Petrus answered and said to Jhesu, Lord, it is good to be here. If you will, we will make three huts, one for you, one for Moses, and one for Elias.
+17:4 But Petrus answered and said to Jhesus, Lord, it is good to be here. If you will, we will make three huts, one for you, one for Moses, and one for Elias.
 
 17:5 While he was still speaking thus, see, a bright cloud overshadowed them. And see, a voice from the cloud said, This is my dear Son, in whom I am well pleased. Him you shall hear.
 
@@ -1577,7 +1577,7 @@ NOTE: It is a lot. When it is silver, it makes a half gulden.
 
 ## Matthew 18
 
-18:1 At that same hour the disciples stepped to Jhesu, and said, Who then is the greatest in the kingdom of heaven?
+18:1 At that same hour the disciples stepped to Jhesus, and said, Who then is the greatest in the kingdom of heaven?
 
 18:2 Jhesus called a child to himself, and set it in the midst of them,
 
@@ -1888,7 +1888,7 @@ XREF: Mar. 11; Sup. 7.
 
 21:26 But if we say it was from humans, then we must fear the people. For they all held Johannes for a prophet.
 
-21:27 And they answered Jhesu, and said, We do not know it. Then he said to them, Then I also will not tell you out of what power I do this.
+21:27 And they answered Jhesus, and said, We do not know it. Then he said to them, Then I also will not tell you out of what power I do this.
 
 XREF: Mar. 11; Luc. 20.
 
@@ -2393,7 +2393,7 @@ XREF: Mar. 14; Luc. 22.
 
 26:3 Then the high priests and Scripture-learned, and the elders among the people, gathered in the palace of the high priest, who was called Caiphas,
 
-26:4 and held council, how they might seize Jhesum with cunning and kill him.
+26:4 and held council, how they might seize Jhesus with cunning and kill him.
 
 26:5 But they said, Only not at the feast, so that there not be an uproar among the people.
 
@@ -2427,7 +2427,7 @@ NOTE: Let it go. It is the last that she gives me, for I must indeed die.
 
 XREF: Mar. 14; Luc. 22.
 
-26:17 But on the first day of the sweet-bread, the disciples stepped to Jhesu, and said to him, Where do you want us to prepare for you the Passover-lamb to eat?
+26:17 But on the first day of the sweet-bread, the disciples stepped to Jhesus, and said to him, Where do you want us to prepare for you the Passover-lamb to eat?
 
 NOTE: I. The old Easter lamb.
 
@@ -2507,15 +2507,15 @@ NOTE: Christ's bodily suffering in the garden.
 
 26:48 And the betrayer had given them a sign, and said, The one whom I kiss, that is he. Seize him.
 
-26:49 And at once he stepped to Jhesu, and said, Be greeted, Rabbi, and kissed him.
+26:49 And at once he stepped to Jhesus, and said, Be greeted, Rabbi, and kissed him.
 
 NOTE: That is bad German. We greet thus in German: Good evening, good fortune, and so on.
 
-26:50 But Jhesus said to him, My friend, why have you come? Then they stepped up, and laid hands on Jhesum, and seized him.
+26:50 But Jhesus said to him, My friend, why have you come? Then they stepped up, and laid hands on Jhesus, and seized him.
 
 XREF: Mar. 14; Luc. 22; Joh. 18.
 
-26:51 And see, one of those who were with Jhesu stretched out his hand, and drew his sword, and struck the high priest's servant, and cut off his ear.
+26:51 And see, one of those who were with Jhesus stretched out his hand, and drew his sword, and struck the high priest's servant, and cut off his ear.
 
 26:52 Then Jhesus said to him, Put your sword in its place. For whoever takes the sword shall perish by the sword.
 
@@ -2533,13 +2533,13 @@ NOTE: A legion is a number of about six thousand.
 
 26:56 But all this has happened, that the Scriptures of the prophets might be fulfilled. Then all the disciples left him, and fled.
 
-26:57 But those who had seized Jhesum led him to the high priest Caiphas, where the Scripture-learned and elders had gathered.
+26:57 But those who had seized Jhesus led him to the high priest Caiphas, where the Scripture-learned and elders had gathered.
 
 NOTE: III. Caiphas' house.
 
 26:58 But Petrus followed after him from a distance, into the palace of the high priest, and went in, and sat by the servants, so that he might see where it would end.
 
-26:59 But the high priests and elders, and the whole council, sought false witness against Jhesum, so that they might kill him,
+26:59 But the high priests and elders, and the whole council, sought false witness against Jhesus, so that they might kill him,
 
 26:60 and found none. And although many false witnesses stepped up, they still found none. At last two false witnesses stepped up,
 
@@ -2559,13 +2559,13 @@ NOTE: III. Caiphas' house.
 
 26:68 and said, Prophesy to us, Christe, who is it that struck you?
 
-26:69 But Petrus sat outside in the palace. And a maidservant stepped to him, and said, You also were with the Jhesu from Galilee.
+26:69 But Petrus sat outside in the palace. And a maidservant stepped to him, and said, You also were with the Jhesus from Galilee.
 
 NOTE: Petrus denies Christ, etc.
 
 26:70 But he denied before them all, and said, I do not know what you say.
 
-26:71 But when he went out at the door, another saw him, and said to those who were there, This one was also with the Jhesu of Nazareth.
+26:71 But when he went out at the door, another saw him, and said to those who were there, This one was also with the Jhesus of Nazareth.
 
 26:72 And he denied again, and swore besides, I do not know the human.
 
@@ -2573,14 +2573,14 @@ NOTE: Petrus denies Christ, etc.
 
 26:74 Then he began to curse himself and to swear, I do not know the human. And at once the cock crowed.
 
-26:75 Then Petrus remembered the words of Jhesu, when he said to him, Before the cock crows, you will deny me three times. And he went out, and wept bitterly.
+26:75 Then Petrus remembered the words of Jhesus, when he said to him, Before the cock crows, you will deny me three times. And he went out, and wept bitterly.
 
 XREF: Mar. 14; Luc. 22; Joh. 18.
 
 
 ## Matthew 27
 
-27:1 But in the morning all the high priests and the elders of the people held a council over Jhesum, that they kill him.
+27:1 But in the morning all the high priests and the elders of the people held a council over Jhesus, that they kill him.
 
 27:2 And they bound him, led him away, and handed him over to the governor Pontius Pilatus.
 
@@ -2622,7 +2622,7 @@ XREF: Mar. 15; Luc. 23; Joh. 18.
 
 NOTE: Matthew means to say that Pilatus wanted to propose the worst murderer, so that the Jews could not ask for him. But they would sooner have asked the devil himself to be released than have let God's Son be released. Thus it is done today also, and always.
 
-27:17 And when they were gathered, Pilatus said to them, Which do you want me to release to you, Barrabas, or Jhesum, of whom it is said that he is Christus?
+27:17 And when they were gathered, Pilatus said to them, Which do you want me to release to you, Barrabas, or Jhesus, of whom it is said that he is Christus?
 
 NOTE: Pilatus speaks mockingly to the Jews, and says, You say this one is Christus, that is, king, as you call it. But I see that he is a poor, innocent human. So also Mark 15.
 
@@ -2630,11 +2630,11 @@ NOTE: Pilatus speaks mockingly to the Jews, and says, You say this one is Christ
 
 27:19 And while he sat on the judgment-seat, his wife sent to him, and had him told, Have nothing to do with this righteous one. I have suffered much today in a dream because of him.
 
-27:20 But the high priests and elders persuaded the people that they should ask for Barrabas, and do away with Jhesum.
+27:20 But the high priests and elders persuaded the people that they should ask for Barrabas, and do away with Jhesus.
 
 27:21 Then the governor answered and said to them, Which of these two do you want me to release to you? They said, Barrabas.
 
-27:22 Pilatus said to them, What then shall I do with Jhesu, of whom it is said that he is Christus? They all said, Let him be crucified.
+27:22 Pilatus said to them, What then shall I do with Jhesus, of whom it is said that he is Christus? They all said, Let him be crucified.
 
 NOTE: John interprets these words thus: Shall I crucify your king?
 
@@ -2644,9 +2644,9 @@ NOTE: John interprets these words thus: Shall I crucify your king?
 
 27:25 Then the whole people answered and said, His blood come upon us and upon our children.
 
-27:26 Then he released Barrabas to them. But Jhesum he had scourged, and handed him over, that he be crucified.
+27:26 Then he released Barrabas to them. But Jhesus he had scourged, and handed him over, that he be crucified.
 
-27:27 Then the governor's war-servants took Jhesum to themselves into the judgment-house, and gathered the whole crowd over him.
+27:27 Then the governor's war-servants took Jhesus to themselves into the judgment-house, and gathered the whole crowd over him.
 
 27:28 And they stripped him, and put a purple cloak on him,
 
@@ -2712,17 +2712,17 @@ NOTE: Here it turns, and there becomes quite a new being, and so on. According t
 
 27:53 and went out of the graves after his resurrection, and came into the holy city, and appeared to many.
 
-27:54 But the head-man, and those who were with him and guarded Jhesum, when they saw the earthquake and what happened there, were very frightened, and said, Truly this one has been God's son.
+27:54 But the head-man, and those who were with him and guarded Jhesus, when they saw the earthquake and what happened there, were very frightened, and said, Truly this one has been God's son.
 
-27:55 And many women were there, who looked on from a distance, who had followed Jhesu out of Galilee, and had served him.
+27:55 And many women were there, who looked on from a distance, who had followed Jhesus out of Galilee, and had served him.
 
 27:56 Among whom was Maria Magdalena, and Maria the mother of Jacobus and Joses, and the mother of the children of Zebedeus.
 
-27:57 But in the evening a rich man from Arimathia came, who was called Joseph, who was also a disciple of Jhesu.
+27:57 But in the evening a rich man from Arimathia came, who was called Joseph, who was also a disciple of Jhesus.
 
 NOTE: VI. Christ buried.
 
-27:58 He went to Pilatus, and asked him for the body of Jhesu. Then Pilatus commanded that one should give it to him.
+27:58 He went to Pilatus, and asked him for the body of Jhesus. Then Pilatus commanded that one should give it to him.
 
 27:59 And Joseph took the body, and wrapped it in a clean linen,
 
@@ -2755,7 +2755,7 @@ NOTE: The Scripture begins the day on the past evening, and the end of that even
 
 XREF: Mar. 16; Luc. 24; Joh. 20.
 
-28:5 But the angel answered and said to the women, Do not fear. I know that you seek Jhesum, the crucified one.
+28:5 But the angel answered and said to the women, Do not fear. I know that you seek Jhesus, the crucified one.
 
 28:6 He is not here. He is risen, as he has said. Come here, and see the place where the Lord has lain.
 

@@ -12,7 +12,26 @@ Every proposed change must be judged strictly against **Luther's 1545 German tex
 
 ---
 
-## How to Report an Issue
+## No GitHub Account? Contribute by Email
+
+Many pastors, historians, German readers, and proofreaders do not use GitHub pull requests — you can send review notes directly to:
+
+- **Email:** **`kyle@1333covenant.com`**
+- **Subject:** `Luther 1545 Review — [Book Chapter]`
+
+Just paste this 3-line template (even one verse at a time helps):
+
+```text
+Reference: Romans 3:28 (or Genesis 1:2 NOTE#1)
+Issue / Proposed Fix: [describe the issue and suggested English]
+Source / Scan Note (optional): [1545 German wording or Archive.org n{N} page]
+```
+
+See the standalone [`docs/REVIEWER_PACKET.md`](docs/REVIEWER_PACKET.md) (or attachable PDF [`compiled/Luther_1545_Reviewer_Packet.pdf`](compiled/Luther_1545_Reviewer_Packet.pdf)) for a 1-page overview and four side-by-side sample chapters.
+
+---
+
+## How to Report an Issue (GitHub)
 
 Open a GitHub Issue with:
 1. **Reference:** Book, chapter, verse (or `NOTE#N`).

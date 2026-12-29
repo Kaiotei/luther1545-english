@@ -243,7 +243,7 @@ XREF: Exo. 13; Leui. 12.
 
 2:26 And an answer had come to him from the Holy Spirit, that he should not see death unless he had first seen the Christ of the LORD.
 
-2:27 And he came into the temple at the stirring of the Spirit. And when the parents brought the child Jhesum into the temple, that they do for him as one does according to the Law,
+2:27 And he came into the temple at the stirring of the Spirit. And when the parents brought the child Jhesus into the temple, that they do for him as one does according to the Law,
 
 2:28 he took him on his arms, and praised God, and said,
 
@@ -475,7 +475,7 @@ XREF: Matt. 7; Mar. 1.
 
 4:33 And there was a human in the school, possessed with an unclean devil. And he cried aloud,
 
-4:34 and said, Hold. What have we to do with you, Jhesu of Nazareth? Have you come to ruin us? I know who you are, namely, the holy one of God.
+4:34 and said, Hold. What have we to do with you, Jhesus of Nazareth? Have you come to ruin us? I know who you are, namely, the holy one of God.
 
 4:35 And Jhesus threatened him, and said, Be mute, and go out from him. And the devil threw him into the midst of them, and went out from him, and did him no harm.
 
@@ -522,7 +522,7 @@ XREF: Matt. 4; Mar. 1.
 
 5:7 And they beckoned to their fellows, who were in the other ship, that they come and help them draw. And they came, and filled both ships full, so that they sank.
 
-5:8 When Simon Petrus saw that, he fell at Jhesu's knees, and said, Lord, go out from me. I am a sinful human.
+5:8 When Simon Petrus saw that, he fell at Jhesus's knees, and said, Lord, go out from me. I am a sinful human.
 
 5:9 For a terror had come upon him, and all who were with him, over this catch of fish that they had made together.
 
@@ -530,7 +530,7 @@ XREF: Matt. 4; Mar. 1.
 
 5:11 And they led the ships to land, and left everything, and followed after him.
 
-5:12 And it happened, when he was in a city, see, there was a man full of the setting-out. When he saw Jhesum, he fell on his face, and asked him, and said, Lord, if you will, you can cleanse me.
+5:12 And it happened, when he was in a city, see, there was a man full of the setting-out. When he saw Jhesus, he fell on his face, and asked him, and said, Lord, if you will, you can cleanse me.
 
 5:13 And he stretched out his hand, and touched him, and said, I will do it. Be cleansed. And at once the setting-out went from him.
 
@@ -546,7 +546,7 @@ XREF: Matt. 8; Mar. 1; Leui. 14.
 
 5:18 And see, some men brought a human on a bed, who was gout-broken, and they sought how they might bring him in, and lay him before him.
 
-5:19 And when they found no place before the people where they might bring him in, they climbed onto the roof, and let him down through the tiles with the little bed, into the midst of them, before Jhesum.
+5:19 And when they found no place before the people where they might bring him in, they climbed onto the roof, and let him down through the tiles with the little bed, into the midst of them, before Jhesus.
 
 5:20 And when he saw their faith, he said to him, Human, your sins are forgiven you.
 
@@ -728,9 +728,9 @@ XREF: Matt. 7.
 
 7:2 And a head-man's servant lay sick to death, whom he held worthy.
 
-7:3 But when he heard of Jhesu, he sent the elders of the Jews to him, and asked him that he come and make his servant healthy.
+7:3 But when he heard of Jhesus, he sent the elders of the Jews to him, and asked him that he come and make his servant healthy.
 
-7:4 But when they came to Jhesu, they asked him carefully, and said, He is worthy that you show him this.
+7:4 But when they came to Jhesus, they asked him carefully, and said, He is worthy that you show him this.
 
 7:5 For he loves our people, and he has built the school for us.
 
@@ -760,7 +760,7 @@ XREF: Matt. 7.
 
 7:18 And his disciples announced all this to Johannes. And he called two of his disciples to himself,
 
-7:19 and sent them to Jhesu, and had him asked, Are you the one who is to come, or shall we wait for another?
+7:19 and sent them to Jhesus, and had him asked, Are you the one who is to come, or shall we wait for another?
 
 7:20 But when the men came to him, they said, Johannes the baptizer has sent us to you, and lets you be asked, Are you the one who is to come, or shall we wait for another?
 
@@ -899,7 +899,7 @@ XREF: Matt. 8; Mar. 4.
 
 8:27 And when he stepped out onto the land, a man from the city met him, who had had devils for a long time, and put on no clothes, and stayed in no house, but in the graves.
 
-8:28 But when he saw Jhesum, he cried, and fell down before him, and called aloud, and said, What have I to do with you, Jhesu, you Son of God the All-highest? I ask you that you not torment me.
+8:28 But when he saw Jhesus, he cried, and fell down before him, and called aloud, and said, What have I to do with you, Jhesus, you Son of God the All-highest? I ask you that you not torment me.
 
 8:29 For he commanded the unclean spirit that it go out from the human, for it had plagued him a long time. And he was bound with chains, and held with fetters, and tore the bonds, and was driven by the devil into the wilderness.
 
@@ -915,7 +915,7 @@ XREF: Matt. 8; Mar. 5.
 
 8:34 But when the herdsmen saw what happened, they fled, and announced it in the city and in the villages.
 
-8:35 Then they went out to see what had happened, and came to Jhesu, and found the human from whom the devils had gone out, sitting at the feet of Jhesu, clothed and in his right mind, and they were frightened.
+8:35 Then they went out to see what had happened, and came to Jhesus, and found the human from whom the devils had gone out, sitting at the feet of Jhesus, clothed and in his right mind, and they were frightened.
 
 8:36 And those who had seen it announced to them how the possessed one had become healthy.
 
@@ -927,7 +927,7 @@ XREF: Matt. 8; Mar. 5.
 
 8:40 And it happened, when Jhesus came back, the people received him, for they all waited for him.
 
-8:41 And see, a man came, named Jairus, who was a ruler of the school, and fell at Jhesu's feet, and asked him that he would come into his house,
+8:41 And see, a man came, named Jairus, who was a ruler of the school, and fell at Jhesus's feet, and asked him that he would come into his house,
 
 8:42 for he had an only daughter, about twelve years old, who lay in the last throes. And as he went, the people pressed him.
 
@@ -1044,7 +1044,7 @@ NOTE: That is, what kind of end he would take.
 
 XREF: Mat. 17; Mar. 9.
 
-9:33 And it happened, when they withdrew from him, Petrus said to Jhesu, Master, it is good to be here. Let us make three huts, one for you, one for Moses, and one for Elias. And he did not know what he said.
+9:33 And it happened, when they withdrew from him, Petrus said to Jhesus, Master, it is good to be here. Let us make three huts, one for you, one for Moses, and one for Elias. And he did not know what he said.
 
 9:34 But while he spoke this, a cloud came, and overshadowed them. And they were frightened when the cloud drew over them.
 
@@ -1191,7 +1191,7 @@ XREF: Matt. 13.
 
 XREF: Deut. 6.
 
-10:29 But he wanted to justify himself, and said to Jhesu, Who then is my neighbor?
+10:29 But he wanted to justify himself, and said to Jhesus, Who then is my neighbor?
 
 10:30 Then Jhesus answered and said, A human went down from Jerusalem to Jericho, and fell among the murderers. They stripped him, and struck him, and went away, and left him lying half dead.
 
@@ -1836,7 +1836,7 @@ NOTE: Here Christ speaks in the most simple way of outward works, in a human man
 
 17:12 And when he came into a market-town, ten men with the setting-out met him, who stood from afar,
 
-17:13 and lifted their voice, and said, Jhesu, dear master, have mercy on us.
+17:13 and lifted their voice, and said, Jhesus, dear master, have mercy on us.
 
 17:14 And when he saw them, he said to them, Go, and show yourselves to the priests. And it happened, as they went, they became clean.
 
@@ -1985,7 +1985,7 @@ XREF: Mat. 20; Mar. 10.
 
 18:37 Then they announced to him, Jhesus of Nazareth was going by.
 
-18:38 And he called and said, Jhesu, you son of Dauid, have mercy on me.
+18:38 And he called and said, Jhesus, you son of Dauid, have mercy on me.
 
 18:39 But those who went in front threatened him, that he should be silent. But he cried much more, You son of Dauid, have mercy on me.
 
@@ -2004,7 +2004,7 @@ XREF: Mat. 20; Mar. 10.
 
 19:2 And see, there was a man named Zacheus, who was a chief of the toll-collectors, and was rich.
 
-19:3 And he desired to see Jhesum, who he was, and could not for the people, for he was small of person.
+19:3 And he desired to see Jhesus, who he was, and could not for the people, for he was small of person.
 
 19:4 And he ran ahead, and climbed up a mulberry-tree, so that he might see him, for he was to come through there.
 
@@ -2072,7 +2072,7 @@ XREF: Mat. 25.
 
 19:34 But they said, The Lord needs it.
 
-19:35 And they brought it to Jhesu, and threw their clothes on the foal, and set Jhesum on it.
+19:35 And they brought it to Jhesus, and threw their clothes on the foal, and set Jhesus on it.
 
 19:36 When he now went on, they spread their clothes on the way.
 
@@ -2425,7 +2425,7 @@ XREF: Jesa. 53.
 
 XREF: Mat. 26; Mar. 14; Joh. 18.
 
-22:47 But while he was still speaking, see, the crowd, and one of the twelve, named Juda, went before them, and drew near to Jhesu, to kiss him.
+22:47 But while he was still speaking, see, the crowd, and one of the twelve, named Juda, went before them, and drew near to Jhesus, to kiss him.
 
 22:48 But Jhesus said to him, Juda, do you betray the son of man with a kiss?
 
@@ -2467,7 +2467,7 @@ NOTE: III. Jhesus brought into Caiphas' house.
 
 XREF: Mat. 27; Mar. 14; Joh. 18.
 
-22:63 But the men who held Jhesum mocked him and struck him,
+22:63 But the men who held Jhesus mocked him and struck him,
 
 22:64 covered him, and struck him in the face, and asked him, and said, Prophesy, who is it that struck you?
 
@@ -2506,7 +2506,7 @@ XREF: Mat. 27; Mar. 15; Joh. 19.
 
 23:7 And when he learned that he belonged under Herodes's authority, he sent him over to Herodes, who in those same days was also at Jerusalem.
 
-23:8 But when Herodes saw Jhesum, he became very glad. For he had long gladly wanted to see him, for he had heard much of him, and he hoped he would see a sign from him.
+23:8 But when Herodes saw Jhesus, he became very glad. For he had long gladly wanted to see him, for he had heard much of him, and he hoped he would see a sign from him.
 
 23:9 And he asked him many things. But he answered him nothing.
 
@@ -2530,7 +2530,7 @@ XREF: Mat. 27; Mar. 15; Joh. 19.
 
 23:19 who had been thrown into prison for an uprising that happened in the city, and for a murder.
 
-23:20 Then Pilatus called to them again, and wanted to let Jhesum loose.
+23:20 Then Pilatus called to them again, and wanted to let Jhesus loose.
 
 23:21 But they cried and said, Crucify, crucify him.
 
@@ -2540,11 +2540,11 @@ XREF: Mat. 27; Mar. 15; Joh. 19.
 
 23:24 But Pilatus judged that their request happen,
 
-23:25 and let loose the one who had been thrown into prison for the uprising and murder, for whom they asked. But Jhesum he gave over to their will.
+23:25 and let loose the one who had been thrown into prison for the uprising and murder, for whom they asked. But Jhesus he gave over to their will.
 
 XREF: Mat. 27; Mar. 15; Joh. 19.
 
-23:26 And as they led him away, they seized one, Simon of Kyrenen, who came from the field, and laid the cross on him, that he carry it after Jhesu.
+23:26 And as they led him away, they seized one, Simon of Kyrenen, who came from the field, and laid the cross on him, that he carry it after Jhesus.
 
 23:27 But a great crowd of people and women followed after him, who lamented and wept for him.
 
@@ -2582,7 +2582,7 @@ XREF: Mat. 27; Mar. 15; Joh. 18.
 
 23:41 And indeed we are rightly in it, for we receive what our deeds are worth. But this one has done nothing unfitting.
 
-23:42 And he said to Jhesu, Lord, remember me when you come into your kingdom.
+23:42 And he said to Jhesus, Lord, remember me when you come into your kingdom.
 
 23:43 And Jhesus said to him, Truly I say to you, today you will be with me in Paradise.
 
@@ -2604,7 +2604,7 @@ XREF: Mat. 27; Mar. 15; Psal. 31.
 
 23:51 who had not consented to their counsel and dealing, who was from Arimathia, the city of the Jews, who also waited for the kingdom of God.
 
-23:52 He went to Pilatus and asked for the body of Jhesu,
+23:52 He went to Pilatus and asked for the body of Jhesus,
 
 23:53 and took him down, wrapped him in linen, and laid him in a hewn grave, in which no one had ever yet lain.
 
@@ -2623,7 +2623,7 @@ XREF: Mat. 27; Mar. 15; Joh. 19.
 
 24:2 But they found the stone rolled away from the grave,
 
-24:3 and went in, and did not find the body of the Lord Jhesu.
+24:3 and went in, and did not find the body of the Lord Jhesus.
 
 24:4 And while they were troubled about it, see, two men in shining clothes stepped by them.
 
@@ -2659,7 +2659,7 @@ NOTE: Perhaps it is Hebrew Hemaos, little castle, fortress, burg.
 
 24:18 Then one named Cleophas answered and said to him, Are you alone among the foreigners at Jerusalem who does not know what has happened in it in these days?
 
-24:19 And he said to them, Which? But they said to him, That of Jhesu of Nazareth, who was a prophet, mighty in deeds and words, before God and all the people,
+24:19 And he said to them, Which? But they said to him, That of Jhesus of Nazareth, who was a prophet, mighty in deeds and words, before God and all the people,
 
 24:20 how our high priests and chiefs have handed him over to the damnation of death, and crucified him.
 

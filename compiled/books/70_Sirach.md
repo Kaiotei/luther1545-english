@@ -3610,4 +3610,4 @@ NOTE: Art now goes after bread. But bread will run after her again, and not find
 
 NOTE: To confess God's word is a shame before the world, yes, harm and all danger.
 
-51:38 Do what is commanded you, while you have the time. So he will reward it well to you at his time. - End of the book of Jesu, the son of Syrach.
+51:38 Do what is commanded you, while you have the time. So he will reward it well to you at his time. - End of the book of Jesus, the son of Syrach.

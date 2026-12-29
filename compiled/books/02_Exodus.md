@@ -321,7 +321,7 @@ XREF: Exod. 12.
 
 6:3 and have appeared to Abraham, Jsaac, and Jacob, that I would be their almighty God; but my name, LORD, has not been revealed to them.
 
-NOTE: The patriarchs indeed knew God, but such an open, common preaching had not yet gone up from God at that time, as has happened through Mose and Christum.
+NOTE: The patriarchs indeed knew God, but such an open, common preaching had not yet gone up from God at that time, as has happened through Mose and Christ.
 
 6:4 I have also set up my covenant with them, that I will give them the land Canaan, the land of their pilgrimage, in which they have been strangers.
 
@@ -872,7 +872,7 @@ NOTE: Abib is the month that we call April. For the Hebrews begin their new year
 
 13:6 Seven days you shall eat unleavened bread, and on the seventh day is the LORD's feast.
 
-NOTE: So hard is sourdough forbidden, so that one shall indeed preach the pure Gospel and God's grace, not our works and law, after the resurrection of Christi. As St. Paulus also shows, 1 Cor. 5. And such eating is nothing other than believing in Christum.
+NOTE: So hard is sourdough forbidden, so that one shall indeed preach the pure Gospel and God's grace, not our works and law, after the resurrection of Christ. As St. Paulus also shows, 1 Cor. 5. And such eating is nothing other than believing in Christ.
 
 13:7 Therefore you shall eat unleavened bread seven days, that no sourdough nor leavened bread be seen with you in all your places.
 
@@ -1066,7 +1066,7 @@ NOTE: Here, right after such a great, glorious, and wonderful redemption, the mu
 
 NOTE: Mara.
 
-NOTE: It means bitter, and signifies suffering and spiritual trial, which through the cross of Christi in faith also become sweet, Matth. 11: My yoke is sweet.
+NOTE: It means bitter, and signifies suffering and spiritual trial, which through the cross of Christ in faith also become sweet, Matth. 11: My yoke is sweet.
 
 15:24 Then the people murmured against Mose and said, What shall we drink?
 
@@ -1770,7 +1770,7 @@ XREF: Ex. 34.; Ex. 35.
 
 25:9 As I will show you a pattern of the dwelling and of all its vessels, so you shall make it.
 
-NOTE: This is one of the chief sayings in which Mose testifies that his government shall cease, and not be the right final being, but a pattern and fore-play of the kingdom of Christi. And without any doubt Christus spoke of this with the two disciples at Emaus, Luke 24.
+NOTE: This is one of the chief sayings in which Mose testifies that his government shall cease, and not be the right final being, but a pattern and fore-play of the kingdom of Christ. And without any doubt Christus spoke of this with the two disciples at Emaus, Luke 24.
 
 25:10 Make an ark of fir-wood; two and a half ells shall be the length, one and a half ells the breadth, and one and a half ells the height.
 

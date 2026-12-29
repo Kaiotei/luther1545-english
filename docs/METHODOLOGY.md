@@ -25,8 +25,10 @@ Every translation and audit decision follows a strict four-tier hierarchy:
 
 ### Post-Audit Consistency Policies
 During community-readiness review, the project owner approved four corpus-wide policies:
-- **Nominative Latin endings (Policy #6b):** Oblique Latin proper-name endings in narrative prose (e.g., `Paulus`, `Barnabas`, `Silas`, `Judas`, `Johannes`, `Marcus`, `Moses` for Latin genitive `Mosi`, `Antiochus`) stay readable in nominative form; printed `Mose` strictly stays **`Mose`**.
+- **Nominative Latin endings (Policy #6b):** Oblique Latin proper-name endings in narrative prose (e.g., `Paulus`, `Barnabas`, `Silas`, `Judas`, `Johannes`, `Marcus`, `Moses` for Latin genitive `Mosi`, `Antiochus`, **`Jhesus`** for `Jhesu`/`Jhesum`, and **`Christ`** for `Christi`/`Christum`/`Christo`) are normalized to nominative/base form across all 76 books; printed `Mose` strictly stays **`Mose`**, and printed `Jesus` / Latin genitive `Jesu` (e.g., Col 4:11, Sir 51:38) stays **`Jesus`**.
 - **Anglicized demonyms (Policy #7b):** German demonyms are anglicized cleanly while preserving singular vs. plural accuracy (`Philistine`/`Philistines`, `Levite`/`Levites`, `Egyptian`/`Egyptians`, `Syrian`/`Syrians`, etc.).
+- **Retained 1545 German place names (intentional):** **`Egypten`** (`90` chapters / `245` occurrences) and **`Moren` / `Morenland`** (`3` chapters) are deliberately kept in Luther's printed 1545 forms pending scholarly review.
+- **Literal German subjunctives (intentional):** Faithful literal renderings of Luther's German subjunctive are preserved over smoothed paraphrases (for example, `Romans 3:28`: *"that a human become righteous"* for *"Das der Mensch gerecht werde"*).
 - **Humanity vs. male/husband (Policy #8):** ENHG `Mensch` / `Menschen` is rendered **`human` / `humans`** to preserve Luther's distinction from `Man` / `Menner` (`man` / `men` / `husband`), keeping exempt set phrases (`des menschen Son` → `"the son of man"`).
 - **Retained 1545 print forms:** Genuine 1545 print quirks verified on Archive.org scans are preserved verbatim rather than "corrected" (e.g., `1 Corinthians 15:3` `"Christs"`, `Genesis 22:14 NOTE` `"is much more"` for printed *`sit plus valde`*, `Revelation 13:5` `"with it"` for printed *`mit jm`*, and 4 source-printed unmatched parentheses).
 

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "Martin Luther's 1545 Bible (Letzte Hand) — Direct Modern-English Translation"
+message: "If you cite or review this translation draft, please cite this exact snapshot."
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+authors:
+  - family-names: "Steinkopf"
+    given-names: "Kyle"
+    alias: "Kaiotei"
+    affiliation: "1333 Covenant"
+    email: "kyle@1333covenant.com"
+    website: "https://1333covenant.com"
+repository-code: "https://github.com/Kaiotei/luther1545-english"
+url: "https://1333covenant.com/bible/luther1545/"
+abstract: >-
+  A complete 76-book first draft (39 Old Testament, 27 New Testament, 10 Apocrypha;
+  1,338 chapters; 35,764 verses; 3,671 translated Luther marginal study notes;
+  2,335 cross-references) translated directly into modern English from Martin Luther's
+  1545 Early New High German Bible (Biblia Deudsch / Letzte Hand, Zefania XML
+  LUT.1545.LH / CrossWire GerLut1545lh) and visually spot-verified against Archive.org
+  Wittenberg 1545 print scans.
+keywords:
+  - martin-luther
+  - luther-bible-1545
+  - letzte-hand
+  - bible-translation
+  - early-new-high-german
+  - reformation
+  - open-source

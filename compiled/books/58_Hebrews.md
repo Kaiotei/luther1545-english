@@ -88,7 +88,7 @@ XREF: Psal. 22; Psal. 18; Jesa. 8.
 
 ## Hebrews 3
 
-3:1 For this reason, you holy brothers, who are called with us through the heavenly calling, take heed of the apostle and high priest whom we confess, Christi Jhesu,
+3:1 For this reason, you holy brothers, who are called with us through the heavenly calling, take heed of the apostle and high priest whom we confess, Christ Jhesus,
 
 3:2 who is faithful to him who has made him (as Moses also) in his whole house.
 
@@ -161,7 +161,7 @@ XREF: Psal. 95.
 
 4:13 and no creature is invisible before him, but everything is bare and uncovered before his eyes. Of him we speak.
 
-4:14 Since then we have a great high priest, Jhesum the Son of God, who has gone up to heaven, let us hold to the confession.
+4:14 Since then we have a great high priest, Jhesus the Son of God, who has gone up to heaven, let us hold to the confession.
 
 4:15 For we do not have a high priest who could not have compassion with our weakness, but who is tempted in every way just as we, yet without sin.
 
@@ -386,7 +386,7 @@ XREF: Leui. 16.
 
 9:13 For if the blood of oxen and of goats, and the ash of the cow sprinkled, sanctifies the unclean to bodily purity,
 
-9:14 How much more will the blood of Christi, who through the Holy Spirit has offered himself to God without any blemish, cleanse our conscience from the dead works, to serve the living God?
+9:14 How much more will the blood of Christ, who through the Holy Spirit has offered himself to God without any blemish, cleanse our conscience from the dead works, to serve the living God?
 
 9:15 And therefore he is also a mediator of the new testament, so that through the death that has happened for redemption from the transgressions (which were under the first testament), those who are called may receive the promised eternal inheritance.
 
@@ -441,7 +441,7 @@ XREF: Exod. 24.
 
 10:9 Then he said, See, I come to do, God, your will. There he abolishes the first, that he may establish the second.
 
-10:10 In which will we are sanctified, done once, through the offering of the body of Jhesu Christi.
+10:10 In which will we are sanctified, done once, through the offering of the body of Jhesus Christ.
 
 XREF: Psal. 40.
 
@@ -465,7 +465,7 @@ XREF: Psal. 110.
 
 XREF: Jere. 31.
 
-10:19 Now since we have, dear brothers, the boldness for the entrance into the Holy through the blood of Jhesu,
+10:19 Now since we have, dear brothers, the boldness for the entrance into the Holy through the blood of Jhesus,
 
 10:20 which he has prepared for us as a new and living way through the curtain, that is, through his flesh,
 
@@ -606,7 +606,7 @@ XREF: Exod. 2.
 
 11:25 And chose much rather to suffer hardship with the people of God than to have the temporal delight of sins,
 
-11:26 And regarded the reproach of Christi as greater riches than the treasures of Egypti, for he looked at the reward.
+11:26 And regarded the reproach of Christ as greater riches than the treasures of Egypti, for he looked at the reward.
 
 11:27 Through faith he left Egypt, and did not fear the king's fury. For he held himself to him whom he did not see, as if he saw him.
 
@@ -651,7 +651,7 @@ NOTE: In suffering they have become more powerful, 2 Cor. 12: My power becomes s
 
 12:1 Therefore we also, since we have such a crowd of witnesses around us, let us lay off the sin that always clings to us and makes us sluggish, and let us run through patience in the fight that is ordained for us,
 
-12:2 And look up to Jhesum, the beginner and finisher of faith, who, when he could well have had joy, endured the cross and did not regard the shame, and has sat down at the right hand on the throne of God.
+12:2 And look up to Jhesus, the beginner and finisher of faith, who, when he could well have had joy, endured the cross and did not regard the shame, and has sat down at the right hand on the throne of God.
 
 12:3 Think of him who has endured such contradiction from the sinners against himself, that you do not become faint in your courage and leave off.
 
@@ -701,7 +701,7 @@ XREF: Exod. 19.
 
 12:23 and to the congregation of the firstborn, who are written down in heaven, and to God the judge over all, and to the spirits of the perfected righteous,
 
-12:24 and to the mediator of the new testament, Jhesu, and to the blood and the sprinkling that speaks better than Habel's.
+12:24 and to the mediator of the new testament, Jhesus, and to the blood and the sprinkling that speaks better than Habel's.
 
 XREF: Gen. 4.
 
@@ -768,9 +768,9 @@ XREF: Num. 18.
 
 13:19 But I admonish you the more abundantly to do such, so that I may come again to you very soon.
 
-13:20 But the God of peace, who has led out from the dead the great shepherd of the sheep through the blood of the eternal testament, our Lord Jhesum,
+13:20 But the God of peace, who has led out from the dead the great shepherd of the sheep through the blood of the eternal testament, our Lord Jhesus,
 
-13:21 make you ready in every good work to do his will, and work in you what is pleasing before him, through Jhesum Christ, to whom be honor from eternity to eternity, Amen.
+13:21 make you ready in every good work to do his will, and work in you what is pleasing before him, through Jhesus Christ, to whom be honor from eternity to eternity, Amen.
 
 13:22 But I admonish you, dear brothers, take the word of admonition for good, for I have written to you briefly.
 

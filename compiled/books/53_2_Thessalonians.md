@@ -4,11 +4,11 @@
 
 ## 2 Thessalonians 1
 
-1:1 Paulus and Siluanus and Timotheus. To the congregation at Thessalonica, in God our Father and the Lord Jhesu Christo.
+1:1 Paulus and Siluanus and Timotheus. To the congregation at Thessalonica, in God our Father and the Lord Jhesus Christ.
 
 NOTE: Siluanus. Timotheus.
 
-1:2 Grace be with you and peace from God our Father and the Lord Jhesu Christo.
+1:2 Grace be with you and peace from God our Father and the Lord Jhesus Christ.
 
 1:3 We ought to thank God at all times for you, dear brothers, as is fair. For your faith grows greatly, and the love of each one among you all increases toward one another,
 
@@ -20,7 +20,7 @@ NOTE: Siluanus. Timotheus.
 
 1:7 But to you who suffer tribulation, rest with us, when now the Lord Jhesus will be revealed from heaven together with the angels of his power,
 
-1:8 and with flames of fire, to give vengeance upon those who do not know God, and upon those who are not obedient to the Gospel of our Lord Jhesu Christi.
+1:8 and with flames of fire, to give vengeance upon those who do not know God, and upon those who are not obedient to the Gospel of our Lord Jhesus Christ.
 
 1:9 Who will suffer torment, the eternal ruin from the face of the Lord and from his glorious might,
 
@@ -28,14 +28,14 @@ NOTE: Siluanus. Timotheus.
 
 1:11 And for this reason we also pray at all times for you, that our God may make you worthy of the calling, and fulfill all good pleasure of goodness, and the work of faith in power,
 
-1:12 So that the name of our Lord Jhesu Christi may be praised in you, and you in him, according to the grace of God and of the Lord Jhesu Christi.
+1:12 So that the name of our Lord Jhesus Christ may be praised in you, and you in him, according to the grace of God and of the Lord Jhesus Christ.
 
 
 ## 2 Thessalonians 2
 
-2:1 But concerning the coming of our Lord Jhesu Christi, and our gathering to him, we ask you, dear brothers,
+2:1 But concerning the coming of our Lord Jhesus Christ, and our gathering to him, we ask you, dear brothers,
 
-2:2 That you do not let yourselves soon be moved from your mind, nor frightened, neither through spirit, nor through word, nor through letters as if sent from us, as though the day of Christi were at hand.
+2:2 That you do not let yourselves soon be moved from your mind, nor frightened, neither through spirit, nor through word, nor through letters as if sent from us, as though the day of Christ were at hand.
 
 2:3 Let no one lead you astray in any way. For he does not come unless first the falling-away comes, and the human of sin is revealed, and the child of ruin,
 
@@ -63,7 +63,7 @@ XREF: Jesa. 11.
 
 2:13 But we ought to thank God at all times for you, brothers beloved of the Lord, that God has elected you from the beginning to salvation, in the sanctification of the Spirit and in the faith of the truth,
 
-2:14 Into which he has called you through our Gospel, to the glorious possession of our Lord Jhesu Christi.
+2:14 Into which he has called you through our Gospel, to the glorious possession of our Lord Jhesus Christ.
 
 2:15 So now stand, dear brothers, and hold to the ordinances that you are taught, whether by our word or epistle.
 
@@ -84,9 +84,9 @@ NOTE: Those are the wild, stubborn, wondrous, heretical heads.
 
 3:4 But we are confident of you in the Lord that you do and will do what we command you.
 
-3:5 But may the Lord direct your hearts to the love of God and to the patience of Christi.
+3:5 But may the Lord direct your hearts to the love of God and to the patience of Christ.
 
-3:6 But we command you, dear brothers, in the name of our Lord Jhesu Christi, that you withdraw from every brother who walks disorderly, and not according to the ordinance that he has received from us.
+3:6 But we command you, dear brothers, in the name of our Lord Jhesus Christ, that you withdraw from every brother who walks disorderly, and not according to the ordinance that he has received from us.
 
 3:7 For you know how you ought to follow us. For we have not been disorderly among you,
 
@@ -100,7 +100,7 @@ XREF: 1. Thes. 3 Act. 20.
 
 3:11 For we hear that some among you walk disorderly, and labor at nothing, but practice meddling.
 
-3:12 But such we command and admonish through our Lord Jhesum Christ, that they labor with quiet being, and eat their own bread.
+3:12 But such we command and admonish through our Lord Jhesus Christ, that they labor with quiet being, and eat their own bread.
 
 3:13 But you, dear brothers, do not become weary of doing good.
 
@@ -112,4 +112,4 @@ XREF: 1. Thes. 3 Act. 20.
 
 3:17 The greeting with my hand, Pauli's: that is the sign in all letters; so I write.
 
-3:18 The grace of our Lord Jhesu Christi be with you all, Amen. - Written from Athens.
+3:18 The grace of our Lord Jhesus Christ be with you all, Amen. - Written from Athens.

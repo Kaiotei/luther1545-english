@@ -4361,7 +4361,7 @@ XREF: Exod. 12.
 
 6:3 and have appeared to Abraham, Jsaac, and Jacob, that I would be their almighty God; but my name, LORD, has not been revealed to them.
 
-NOTE: The patriarchs indeed knew God, but such an open, common preaching had not yet gone up from God at that time, as has happened through Mose and Christum.
+NOTE: The patriarchs indeed knew God, but such an open, common preaching had not yet gone up from God at that time, as has happened through Mose and Christ.
 
 6:4 I have also set up my covenant with them, that I will give them the land Canaan, the land of their pilgrimage, in which they have been strangers.
 
@@ -4912,7 +4912,7 @@ NOTE: Abib is the month that we call April. For the Hebrews begin their new year
 
 13:6 Seven days you shall eat unleavened bread, and on the seventh day is the LORD's feast.
 
-NOTE: So hard is sourdough forbidden, so that one shall indeed preach the pure Gospel and God's grace, not our works and law, after the resurrection of Christi. As St. Paulus also shows, 1 Cor. 5. And such eating is nothing other than believing in Christum.
+NOTE: So hard is sourdough forbidden, so that one shall indeed preach the pure Gospel and God's grace, not our works and law, after the resurrection of Christ. As St. Paulus also shows, 1 Cor. 5. And such eating is nothing other than believing in Christ.
 
 13:7 Therefore you shall eat unleavened bread seven days, that no sourdough nor leavened bread be seen with you in all your places.
 
@@ -5106,7 +5106,7 @@ NOTE: Here, right after such a great, glorious, and wonderful redemption, the mu
 
 NOTE: Mara.
 
-NOTE: It means bitter, and signifies suffering and spiritual trial, which through the cross of Christi in faith also become sweet, Matth. 11: My yoke is sweet.
+NOTE: It means bitter, and signifies suffering and spiritual trial, which through the cross of Christ in faith also become sweet, Matth. 11: My yoke is sweet.
 
 15:24 Then the people murmured against Mose and said, What shall we drink?
 
@@ -5810,7 +5810,7 @@ XREF: Ex. 34.; Ex. 35.
 
 25:9 As I will show you a pattern of the dwelling and of all its vessels, so you shall make it.
 
-NOTE: This is one of the chief sayings in which Mose testifies that his government shall cease, and not be the right final being, but a pattern and fore-play of the kingdom of Christi. And without any doubt Christus spoke of this with the two disciples at Emaus, Luke 24.
+NOTE: This is one of the chief sayings in which Mose testifies that his government shall cease, and not be the right final being, but a pattern and fore-play of the kingdom of Christ. And without any doubt Christus spoke of this with the two disciples at Emaus, Luke 24.
 
 25:10 Make an ark of fir-wood; two and a half ells shall be the length, one and a half ells the breadth, and one and a half ells the height.
 
@@ -56302,7 +56302,7 @@ XREF: Act. 15.
 
 9:13 Behold, the time comes, says the LORD, that one will plow and harvest at the same time, and tread the winepress and sow at the same time. And the mountains will drip with sweet wine, and all hills will be fruitful.
 
-NOTE: That is the time of the Gospel and of the kingdom of Christi.
+NOTE: That is the time of the Gospel and of the kingdom of Christ.
 
 9:14 For I will turn the captivity of my people Jsrael, so that they shall build the waste cities and inhabit them, plant vineyards and drink wine from them, make gardens and eat fruits out of them.
 
@@ -56429,7 +56429,7 @@ NOTE: In Hebrew it is a question, Whether or if I shall see the temple? This oug
 
 2:9 Those who hold to the nothing forsake their grace.
 
-NOTE: In German: work-saints and hypocrites forsake their God and Christum, for the sake of their nothing service of God.
+NOTE: In German: work-saints and hypocrites forsake their God and Christ, for the sake of their nothing service of God.
 
 2:10 But I will, with thank-offerings, pay my vows to the LORD, that he has helped me.
 
@@ -56563,7 +56563,7 @@ NOTE: Idolatry.
 
 2:12 But I will gather you, Jacob, entire, and bring the remnant in Jsrael together. I will put them together, like a flock, into a firm stall, and like a flock into its folds, so that it shall resound with humans.
 
-NOTE: Here he speaks of the kingdom of Christi. He is our hero, who has broken through before us, and makes the path through death, sin, devil, and all evil. After him, briskly, and so on.
+NOTE: Here he speaks of the kingdom of Christ. He is our hero, who has broken through before us, and makes the path through death, sin, devil, and all evil. After him, briskly, and so on.
 
 2:13 A breaker-through will go up before them. They will break through, and go in and out at the gate. And their king will go before them, and the LORD at the front.
 
@@ -56623,7 +56623,7 @@ NOTE: God's word will come into all the world.
 
 4:8 And you, tower Eder, a fortress of the daughter of Zion, your golden rose will come, the former lordship, the kingdom of the daughter of Jerusalem.
 
-NOTE: Your kingdom, though it goes weakly, yet it shall and must come. Therefore hold fast and suffer. The cross must give birth to the church of Christi.
+NOTE: Your kingdom, though it goes weakly, yet it shall and must come. Therefore hold fast and suffer. The cross must give birth to the church of Christ.
 
 NOTE: Others thus: It will come as far as you.
 
@@ -57481,7 +57481,7 @@ NOTE: That is just as the letter above shows, also said of false teachers, who m
 
 6:12 and say to him, Thus says the LORD Zebaoth, Behold, there is a man whose name is Zemah; for under him it will grow, and he will build the temple of the LORD.
 
-NOTE: It means a growth, and is a prophecy of Christo, who is signified through Josua and SeruBabel.
+NOTE: It means a growth, and is a prophecy of Christ, who is signified through Josua and SeruBabel.
 
 6:13 Yes, he will build the temple of the LORD, and will wear the adornment, and will sit and rule on his throne, will also be priest on his throne, and there will be peace between the two.
 
@@ -57993,7 +57993,7 @@ XREF: Math. 11; Mar. 1; Luc. 1.
 
 ## Matthew 1
 
-1:1 This is the book of the birth of Jhesu Christi, who is a son of Dauid, the son of Abraham.
+1:1 This is the book of the birth of Jhesus Christ, who is a son of Dauid, the son of Abraham.
 
 NOTE: Abraham and Dauid are chiefly drawn in, because Christ was specially promised to those same ones.
 
@@ -58642,7 +58642,7 @@ NOTE: Some put forward good works, so that they will not follow or believe. But 
 
 8:28 And he came to the far side of the sea, into the region of the Gergesenes. There two possessed ran to meet him, who came out of the graves of the dead, and were very grim, so that no one could walk that street.
 
-8:29 And see, they cried, and said, Ah, Jhesu, you son of God, what have we to do with you? Have you come here to torment us before it is time?
+8:29 And see, they cried, and said, Ah, Jhesus, you son of God, what have we to do with you? Have you come here to torment us before it is time?
 
 8:30 But there was, far from them, a great herd of sows at pasture.
 
@@ -58652,7 +58652,7 @@ NOTE: Some put forward good works, so that they will not follow or believe. But 
 
 8:33 And the herdsmen fled, and went into the city, and told all that, and how it had gone with the possessed.
 
-8:34 And see, the whole city went out to meet Jhesu. And when they saw him, they asked him that he would withdraw from their border.
+8:34 And see, the whole city went out to meet Jhesus. And when they saw him, they asked him that he would withdraw from their border.
 
 XREF: Marc. 2; Luc. 5.
 
@@ -58683,7 +58683,7 @@ XREF: Marc. 2; Luc. 5.
 
 9:9 And when Jhesus went from there, he saw a human sitting at the toll, who was called Mattheus, and said to him, Follow me. And he stood up and followed him.
 
-9:10 And it happened, when he sat at table in the house, see, many toll-collectors and sinners came, and sat at table with Jhesu and his disciples.
+9:10 And it happened, when he sat at table in the house, see, many toll-collectors and sinners came, and sat at table with Jhesus and his disciples.
 
 9:11 When the Pharisees saw that, they said to his disciples, Why does your master eat with the toll-collectors and sinners?
 
@@ -59240,7 +59240,7 @@ XREF: Marc. 6; Luc. 4; Joh. 4.
 
 ## Matthew 14
 
-14:1 At that time the report of Jhesu came before the four-prince Herodes.
+14:1 At that time the report of Jhesus came before the four-prince Herodes.
 
 NOTE: Judea with what belonged to it was divided into four lordships. Therefore one calls the lords tetrarchs, that is, four-princes.
 
@@ -59266,7 +59266,7 @@ XREF: Mar. 6; Luc. 3; Luc. 9.
 
 14:11 And his head was brought here in a platter, and given to the little maid, and she brought it to her mother.
 
-14:12 Then his disciples came, and took his body, and buried him, and came and announced it to Jhesu.
+14:12 Then his disciples came, and took his body, and buried him, and came and announced it to Jhesus.
 
 14:13 When Jhesus heard that, he withdrew from there on a ship into a wilderness alone. And when the people heard that, they followed after him on foot out of the cities.
 
@@ -59306,7 +59306,7 @@ XREF: Marc. 6; Joh. 6.
 
 14:28 But Petrus answered him, and said, Lord, if it is you, then tell me to come to you on the water.
 
-14:29 And he said, Come here. And Petrus stepped out of the ship, and walked on the water, that he might come to Jhesu.
+14:29 And he said, Come here. And Petrus stepped out of the ship, and walked on the water, that he might come to Jhesus.
 
 14:30 But he saw a strong wind. Then he was frightened, and began to sink, cried, and said, Lord, help me.
 
@@ -59395,7 +59395,7 @@ XREF: Mar. 7; Mat. 8.
 
 15:29 And Jhesus went on from there, and came to the Galilean sea, and went up onto a mountain, and sat himself there.
 
-15:30 And much people came to him. They had with them lame, blind, mute, cripples, and many others, and threw them before Jhesu's feet, and he healed them,
+15:30 And much people came to him. They had with them lame, blind, mute, cripples, and many others, and threw them before Jhesus's feet, and he healed them,
 
 15:31 so that the people wondered, when they saw that the mute spoke, the cripples were healthy, the lame walked, the blind saw, and they praised the God of Jsrael.
 
@@ -59503,7 +59503,7 @@ XREF: Sup. 10; Mar. 8; Luc. 9; Joh. 12.
 
 17:3 And see, Moses and Elias appeared to them, who spoke with him.
 
-17:4 But Petrus answered and said to Jhesu, Lord, it is good to be here. If you will, we will make three huts, one for you, one for Moses, and one for Elias.
+17:4 But Petrus answered and said to Jhesus, Lord, it is good to be here. If you will, we will make three huts, one for you, one for Moses, and one for Elias.
 
 17:5 While he was still speaking thus, see, a bright cloud overshadowed them. And see, a voice from the cloud said, This is my dear Son, in whom I am well pleased. Him you shall hear.
 
@@ -59566,7 +59566,7 @@ NOTE: It is a lot. When it is silver, it makes a half gulden.
 
 ## Matthew 18
 
-18:1 At that same hour the disciples stepped to Jhesu, and said, Who then is the greatest in the kingdom of heaven?
+18:1 At that same hour the disciples stepped to Jhesus, and said, Who then is the greatest in the kingdom of heaven?
 
 18:2 Jhesus called a child to himself, and set it in the midst of them,
 
@@ -59877,7 +59877,7 @@ XREF: Mar. 11; Sup. 7.
 
 21:26 But if we say it was from humans, then we must fear the people. For they all held Johannes for a prophet.
 
-21:27 And they answered Jhesu, and said, We do not know it. Then he said to them, Then I also will not tell you out of what power I do this.
+21:27 And they answered Jhesus, and said, We do not know it. Then he said to them, Then I also will not tell you out of what power I do this.
 
 XREF: Mar. 11; Luc. 20.
 
@@ -60382,7 +60382,7 @@ XREF: Mar. 14; Luc. 22.
 
 26:3 Then the high priests and Scripture-learned, and the elders among the people, gathered in the palace of the high priest, who was called Caiphas,
 
-26:4 and held council, how they might seize Jhesum with cunning and kill him.
+26:4 and held council, how they might seize Jhesus with cunning and kill him.
 
 26:5 But they said, Only not at the feast, so that there not be an uproar among the people.
 
@@ -60416,7 +60416,7 @@ NOTE: Let it go. It is the last that she gives me, for I must indeed die.
 
 XREF: Mar. 14; Luc. 22.
 
-26:17 But on the first day of the sweet-bread, the disciples stepped to Jhesu, and said to him, Where do you want us to prepare for you the Passover-lamb to eat?
+26:17 But on the first day of the sweet-bread, the disciples stepped to Jhesus, and said to him, Where do you want us to prepare for you the Passover-lamb to eat?
 
 NOTE: I. The old Easter lamb.
 
@@ -60496,15 +60496,15 @@ NOTE: Christ's bodily suffering in the garden.
 
 26:48 And the betrayer had given them a sign, and said, The one whom I kiss, that is he. Seize him.
 
-26:49 And at once he stepped to Jhesu, and said, Be greeted, Rabbi, and kissed him.
+26:49 And at once he stepped to Jhesus, and said, Be greeted, Rabbi, and kissed him.
 
 NOTE: That is bad German. We greet thus in German: Good evening, good fortune, and so on.
 
-26:50 But Jhesus said to him, My friend, why have you come? Then they stepped up, and laid hands on Jhesum, and seized him.
+26:50 But Jhesus said to him, My friend, why have you come? Then they stepped up, and laid hands on Jhesus, and seized him.
 
 XREF: Mar. 14; Luc. 22; Joh. 18.
 
-26:51 And see, one of those who were with Jhesu stretched out his hand, and drew his sword, and struck the high priest's servant, and cut off his ear.
+26:51 And see, one of those who were with Jhesus stretched out his hand, and drew his sword, and struck the high priest's servant, and cut off his ear.
 
 26:52 Then Jhesus said to him, Put your sword in its place. For whoever takes the sword shall perish by the sword.
 
@@ -60522,13 +60522,13 @@ NOTE: A legion is a number of about six thousand.
 
 26:56 But all this has happened, that the Scriptures of the prophets might be fulfilled. Then all the disciples left him, and fled.
 
-26:57 But those who had seized Jhesum led him to the high priest Caiphas, where the Scripture-learned and elders had gathered.
+26:57 But those who had seized Jhesus led him to the high priest Caiphas, where the Scripture-learned and elders had gathered.
 
 NOTE: III. Caiphas' house.
 
 26:58 But Petrus followed after him from a distance, into the palace of the high priest, and went in, and sat by the servants, so that he might see where it would end.
 
-26:59 But the high priests and elders, and the whole council, sought false witness against Jhesum, so that they might kill him,
+26:59 But the high priests and elders, and the whole council, sought false witness against Jhesus, so that they might kill him,
 
 26:60 and found none. And although many false witnesses stepped up, they still found none. At last two false witnesses stepped up,
 
@@ -60548,13 +60548,13 @@ NOTE: III. Caiphas' house.
 
 26:68 and said, Prophesy to us, Christe, who is it that struck you?
 
-26:69 But Petrus sat outside in the palace. And a maidservant stepped to him, and said, You also were with the Jhesu from Galilee.
+26:69 But Petrus sat outside in the palace. And a maidservant stepped to him, and said, You also were with the Jhesus from Galilee.
 
 NOTE: Petrus denies Christ, etc.
 
 26:70 But he denied before them all, and said, I do not know what you say.
 
-26:71 But when he went out at the door, another saw him, and said to those who were there, This one was also with the Jhesu of Nazareth.
+26:71 But when he went out at the door, another saw him, and said to those who were there, This one was also with the Jhesus of Nazareth.
 
 26:72 And he denied again, and swore besides, I do not know the human.
 
@@ -60562,14 +60562,14 @@ NOTE: Petrus denies Christ, etc.
 
 26:74 Then he began to curse himself and to swear, I do not know the human. And at once the cock crowed.
 
-26:75 Then Petrus remembered the words of Jhesu, when he said to him, Before the cock crows, you will deny me three times. And he went out, and wept bitterly.
+26:75 Then Petrus remembered the words of Jhesus, when he said to him, Before the cock crows, you will deny me three times. And he went out, and wept bitterly.
 
 XREF: Mar. 14; Luc. 22; Joh. 18.
 
 
 ## Matthew 27
 
-27:1 But in the morning all the high priests and the elders of the people held a council over Jhesum, that they kill him.
+27:1 But in the morning all the high priests and the elders of the people held a council over Jhesus, that they kill him.
 
 27:2 And they bound him, led him away, and handed him over to the governor Pontius Pilatus.
 
@@ -60611,7 +60611,7 @@ XREF: Mar. 15; Luc. 23; Joh. 18.
 
 NOTE: Matthew means to say that Pilatus wanted to propose the worst murderer, so that the Jews could not ask for him. But they would sooner have asked the devil himself to be released than have let God's Son be released. Thus it is done today also, and always.
 
-27:17 And when they were gathered, Pilatus said to them, Which do you want me to release to you, Barrabas, or Jhesum, of whom it is said that he is Christus?
+27:17 And when they were gathered, Pilatus said to them, Which do you want me to release to you, Barrabas, or Jhesus, of whom it is said that he is Christus?
 
 NOTE: Pilatus speaks mockingly to the Jews, and says, You say this one is Christus, that is, king, as you call it. But I see that he is a poor, innocent human. So also Mark 15.
 
@@ -60619,11 +60619,11 @@ NOTE: Pilatus speaks mockingly to the Jews, and says, You say this one is Christ
 
 27:19 And while he sat on the judgment-seat, his wife sent to him, and had him told, Have nothing to do with this righteous one. I have suffered much today in a dream because of him.
 
-27:20 But the high priests and elders persuaded the people that they should ask for Barrabas, and do away with Jhesum.
+27:20 But the high priests and elders persuaded the people that they should ask for Barrabas, and do away with Jhesus.
 
 27:21 Then the governor answered and said to them, Which of these two do you want me to release to you? They said, Barrabas.
 
-27:22 Pilatus said to them, What then shall I do with Jhesu, of whom it is said that he is Christus? They all said, Let him be crucified.
+27:22 Pilatus said to them, What then shall I do with Jhesus, of whom it is said that he is Christus? They all said, Let him be crucified.
 
 NOTE: John interprets these words thus: Shall I crucify your king?
 
@@ -60633,9 +60633,9 @@ NOTE: John interprets these words thus: Shall I crucify your king?
 
 27:25 Then the whole people answered and said, His blood come upon us and upon our children.
 
-27:26 Then he released Barrabas to them. But Jhesum he had scourged, and handed him over, that he be crucified.
+27:26 Then he released Barrabas to them. But Jhesus he had scourged, and handed him over, that he be crucified.
 
-27:27 Then the governor's war-servants took Jhesum to themselves into the judgment-house, and gathered the whole crowd over him.
+27:27 Then the governor's war-servants took Jhesus to themselves into the judgment-house, and gathered the whole crowd over him.
 
 27:28 And they stripped him, and put a purple cloak on him,
 
@@ -60701,17 +60701,17 @@ NOTE: Here it turns, and there becomes quite a new being, and so on. According t
 
 27:53 and went out of the graves after his resurrection, and came into the holy city, and appeared to many.
 
-27:54 But the head-man, and those who were with him and guarded Jhesum, when they saw the earthquake and what happened there, were very frightened, and said, Truly this one has been God's son.
+27:54 But the head-man, and those who were with him and guarded Jhesus, when they saw the earthquake and what happened there, were very frightened, and said, Truly this one has been God's son.
 
-27:55 And many women were there, who looked on from a distance, who had followed Jhesu out of Galilee, and had served him.
+27:55 And many women were there, who looked on from a distance, who had followed Jhesus out of Galilee, and had served him.
 
 27:56 Among whom was Maria Magdalena, and Maria the mother of Jacobus and Joses, and the mother of the children of Zebedeus.
 
-27:57 But in the evening a rich man from Arimathia came, who was called Joseph, who was also a disciple of Jhesu.
+27:57 But in the evening a rich man from Arimathia came, who was called Joseph, who was also a disciple of Jhesus.
 
 NOTE: VI. Christ buried.
 
-27:58 He went to Pilatus, and asked him for the body of Jhesu. Then Pilatus commanded that one should give it to him.
+27:58 He went to Pilatus, and asked him for the body of Jhesus. Then Pilatus commanded that one should give it to him.
 
 27:59 And Joseph took the body, and wrapped it in a clean linen,
 
@@ -60744,7 +60744,7 @@ NOTE: The Scripture begins the day on the past evening, and the end of that even
 
 XREF: Mar. 16; Luc. 24; Joh. 20.
 
-28:5 But the angel answered and said to the women, Do not fear. I know that you seek Jhesum, the crucified one.
+28:5 But the angel answered and said to the women, Do not fear. I know that you seek Jhesus, the crucified one.
 
 28:6 He is not here. He is risen, as he has said. Come here, and see the place where the Lord has lain.
 
@@ -60783,7 +60783,7 @@ XREF: Mar. 16; Luc. 24; Joh. 20.
 
 ## Mark 1
 
-1:1 This is the beginning of the Gospel of Jhesu Christo, the Son of God,
+1:1 This is the beginning of the Gospel of Jhesus Christ, the Son of God,
 
 1:2 as it stands written in the prophets, See, I send my angel before you, who shall prepare your way before you.
 
@@ -60847,7 +60847,7 @@ XREF: Luc. 4; Matt. 7.
 
 1:23 And there was in their school a human, possessed with an unclean spirit, who cried,
 
-1:24 and said, Hold. What have we to do with you, Jhesu of Nazareth? Have you come to ruin us? I know who you are, the holy one of God.
+1:24 and said, Hold. What have we to do with you, Jhesus of Nazareth? Have you come to ruin us? I know who you are, the holy one of God.
 
 1:25 And Jhesus threatened him, and said, Be mute, and go out from him.
 
@@ -60930,7 +60930,7 @@ XREF: Mat. 9; Luc. 5.
 
 2:14 And when Jhesus went past, he saw Levi, the son of Alpheus, sitting at the toll, and said to him, Follow after me. And he stood up, and followed after him.
 
-2:15 And it happened, when he sat at table in his house, many toll-collectors and sinners sat at table with Jhesu and his disciples. For there were many of them who followed after him.
+2:15 And it happened, when he sat at table in his house, many toll-collectors and sinners sat at table with Jhesus and his disciples. For there were many of them who followed after him.
 
 2:16 And the Scripture-learned and Pharisees, when they saw that he ate with the toll-collectors and sinners, said to his disciples, Why does he eat and drink with the toll-collectors and sinners?
 
@@ -61171,9 +61171,9 @@ XREF: Mat. 8; Luc. 8.
 
 XREF: Mat. 8; Luc. 8.
 
-5:6 But when he saw Jhesum from a distance, he ran up, and fell down before him, cried aloud, and said,
+5:6 But when he saw Jhesus from a distance, he ran up, and fell down before him, cried aloud, and said,
 
-5:7 What have I to do with you, O Jhesu, you Son of God the All-highest? I adjure you by God, that you not torment me.
+5:7 What have I to do with you, O Jhesus, you Son of God the All-highest? I adjure you by God, that you not torment me.
 
 5:8 But he said to him, Go out, you unclean spirit, from the human.
 
@@ -61189,7 +61189,7 @@ XREF: Mat. 8; Luc. 8.
 
 5:14 And the sow-herdsmen fled, and announced it in the city and in the country. And they went out to see what had happened there,
 
-5:15 and came to Jhesu, and saw the one who had been possessed by the devils, that he sat, and was clothed, and in his right mind, and they feared.
+5:15 and came to Jhesus, and saw the one who had been possessed by the devils, that he sat, and was clothed, and in his right mind, and they feared.
 
 5:16 And those who had seen it told them what had happened to the possessed one, and about the sows.
 
@@ -61215,7 +61215,7 @@ XREF: Mat. 9; Luc. 8.
 
 5:26 and had suffered much from many physicians, and had consumed all her goods on it. And it helped her nothing, but it became much worse with her.
 
-5:27 When she heard of Jhesu, she came in the people from behind, and touched his garment.
+5:27 When she heard of Jhesus, she came in the people from behind, and touched his garment.
 
 5:28 For she said, If I might only touch his garment, I would become healthy.
 
@@ -61318,7 +61318,7 @@ XREF: Matt. 14; Luc. 9.
 
 6:29 And when his disciples heard that, they came, and took his body, and laid him in a grave.
 
-6:30 And the apostles came together to Jhesu, and announced to him all that, and what they had done and taught.
+6:30 And the apostles came together to Jhesus, and announced to him all that, and what they had done and taught.
 
 6:31 And he said to them, Let us go apart into a wilderness, and rest a little. For there were many who went away and came, and they did not have time enough to eat.
 
@@ -61579,9 +61579,9 @@ XREF: Mat. 10.
 
 9:3 And his clothes became bright and very white, like the snow, so that no dyer on earth can make them so white.
 
-9:4 And Elias appeared to them with Mose, and they had a speech with Jhesu.
+9:4 And Elias appeared to them with Mose, and they had a speech with Jhesus.
 
-9:5 And Petrus answered and said to Jhesu, Rabbi, it is good to be here. Let us make three huts, one for you, one for Moses, and one for Elias.
+9:5 And Petrus answered and said to Jhesus, Rabbi, it is good to be here. Let us make three huts, one for you, one for Moses, and one for Elias.
 
 9:6 But he did not know what he said, for they were dismayed.
 
@@ -61804,13 +61804,13 @@ XREF: Mat. 20; Luc. 22.
 
 10:46 And they came to Jericho. And when he went out of Jericho, he and his disciples, and a great people, a blind man, Bartimeus, the son of Timeus, sat by the way and begged.
 
-10:47 And when he heard that it was Jhesus of Nazareth, he began to cry, and say, Jhesu, you son of Dauid, have mercy on me.
+10:47 And when he heard that it was Jhesus of Nazareth, he began to cry, and say, Jhesus, you son of Dauid, have mercy on me.
 
 10:48 And many threatened him, that he should be silent. But he cried much more, You son of Dauid, have mercy on me.
 
 10:49 And Jhesus stood still, and had him called. And they called the blind man, and said to him, Be comforted, stand up, he calls you.
 
-10:50 And he threw his garment from himself, stood up, and came to Jhesu.
+10:50 And he threw his garment from himself, stood up, and came to Jhesus.
 
 10:51 And Jhesus answered and said to him, What do you want me to do for you? The blind man said to him, Rabboni, that I become seeing.
 
@@ -61835,7 +61835,7 @@ XREF: Mat. 20; Luc. 18.
 
 XREF: Matt. 21; Luc. 19.
 
-11:7 And they led the foal to Jhesu, and laid their clothes on it, and he sat himself on it.
+11:7 And they led the foal to Jhesus, and laid their clothes on it, and he sat himself on it.
 
 11:8 But many spread their clothes on the way. Some cut May-branches from the trees, and strewed them on the way.
 
@@ -61895,7 +61895,7 @@ XREF: Matt. 21; Matt. 6.
 
 11:32 If we say it was from heaven, then he will say, Why then did you not believe him? But if we say it was from humans, then we fear the people. For they all held that Johannes was a right prophet.
 
-11:33 And they answered and said to Jhesu, We do not know it. And Jhesus answered and said to them, Then I also will not tell you out of what power I do this.
+11:33 And they answered and said to Jhesus, We do not know it. And Jhesus answered and said to them, Then I also will not tell you out of what power I do this.
 
 XREF: Matt. 21; Luc. 20.
 
@@ -62232,7 +62232,7 @@ XREF: Mat. 26; Luc. 22; Joh. 18.
 
 14:52 But he let the linen go, and fled bare from them.
 
-14:53 And they led Jhesum to the high priest, where all the high priests and elders and Scripture-learned had come together.
+14:53 And they led Jhesus to the high priest, where all the high priests and elders and Scripture-learned had come together.
 
 NOTE: III. Caiphas.
 
@@ -62240,7 +62240,7 @@ NOTE: III. Caiphas.
 
 XREF: Mat. 26; Luc. 22; Joh. 18.
 
-14:55 But the high priests and the whole council sought witness against Jhesum, so that they might bring him to death, and found nothing.
+14:55 But the high priests and the whole council sought witness against Jhesus, so that they might bring him to death, and found nothing.
 
 14:56 Many gave false witness against him, but their witness did not agree together.
 
@@ -62252,7 +62252,7 @@ XREF: Mat. 26; Luc. 22; Joh. 18.
 
 XREF: Joh. 2.
 
-14:60 And the high priest stood up among them, and asked Jhesum, and said, Do you answer nothing to what these witness against you?
+14:60 And the high priest stood up among them, and asked Jhesus, and said, Do you answer nothing to what these witness against you?
 
 14:61 But he kept silent, and answered nothing. Then the high priest asked him again, and said to him, Are you Christus, the Son of the Highly Praised?
 
@@ -62266,7 +62266,7 @@ XREF: Joh. 2.
 
 14:66 And Petrus was there below in the palace. Then one of the high priest's maidservants came,
 
-14:67 and when she saw Petrus warming himself, she looked at him, and said, You also were with Jhesu of Nazareth.
+14:67 and when she saw Petrus warming himself, she looked at him, and said, You also were with Jhesus of Nazareth.
 
 14:68 But he denied, and said, I do not know him, and also do not know what you say. And he went out into the forecourt, and the cock crowed.
 
@@ -62283,7 +62283,7 @@ XREF: Mat. 26; Luc. 22; Joh. 18.
 
 ## Mark 15
 
-15:1 And soon in the morning the high priests held a council with the elders and Scripture-learned, and the whole council besides. And they bound Jhesum, and led him away, and handed him over to Pilatus.
+15:1 And soon in the morning the high priests held a council with the elders and Scripture-learned, and the whole council besides. And they bound Jhesus, and led him away, and handed him over to Pilatus.
 
 NOTE: IIII. Christ handed over to Pilatus.
 
@@ -62317,7 +62317,7 @@ NOTE: Pilatus speaks mockingly, as if he would say, Do you complain that this po
 
 15:14 But Pilatus said to them, What evil has he done? But they cried still much more, Crucify him.
 
-15:15 But Pilatus thought to do enough for the people, and released Barrabas to them, and handed Jhesum over to them, that he be scourged and crucified.
+15:15 But Pilatus thought to do enough for the people, and released Barrabas to them, and handed Jhesus over to them, that he be scourged and crucified.
 
 15:16 But the war-servants led him in into the judgment-house, and called the whole crowd together.
 
@@ -62387,7 +62387,7 @@ XREF: Mat. 27; Mat. 23; Joh. 19.
 
 NOTE: VI. Christ buried.
 
-15:43 Joseph of Arimathia came, an honorable council-man, who also waited for the kingdom of God. He dared it, and went in to Pilatus, and asked for the corpse of Jhesu.
+15:43 Joseph of Arimathia came, an honorable council-man, who also waited for the kingdom of God. He dared it, and went in to Pilatus, and asked for the corpse of Jhesus.
 
 15:44 But Pilatus wondered that he was already dead. And he called the head-man, and asked him whether he had been dead long.
 
@@ -62412,7 +62412,7 @@ XREF: Mat. 28; Luc. 24; Joh. 20.
 
 16:5 And they went in into the grave, and saw a young man sitting at the right hand, who had a long white garment on, and they were dismayed.
 
-16:6 But he said to them, Do not be dismayed. You seek Jhesum of Nazareth, the crucified one. He is risen, and is not here. See, the place where they laid him.
+16:6 But he said to them, Do not be dismayed. You seek Jhesus of Nazareth, the crucified one. He is risen, and is not here. See, the place where they laid him.
 
 16:7 But go, and tell his disciples, and Petrus, that he will go before you into Galilee. There you will see him, as he has told you.
 
@@ -62690,7 +62690,7 @@ XREF: Exo. 13; Leui. 12.
 
 2:26 And an answer had come to him from the Holy Spirit, that he should not see death unless he had first seen the Christ of the LORD.
 
-2:27 And he came into the temple at the stirring of the Spirit. And when the parents brought the child Jhesum into the temple, that they do for him as one does according to the Law,
+2:27 And he came into the temple at the stirring of the Spirit. And when the parents brought the child Jhesus into the temple, that they do for him as one does according to the Law,
 
 2:28 he took him on his arms, and praised God, and said,
 
@@ -62922,7 +62922,7 @@ XREF: Matt. 7; Mar. 1.
 
 4:33 And there was a human in the school, possessed with an unclean devil. And he cried aloud,
 
-4:34 and said, Hold. What have we to do with you, Jhesu of Nazareth? Have you come to ruin us? I know who you are, namely, the holy one of God.
+4:34 and said, Hold. What have we to do with you, Jhesus of Nazareth? Have you come to ruin us? I know who you are, namely, the holy one of God.
 
 4:35 And Jhesus threatened him, and said, Be mute, and go out from him. And the devil threw him into the midst of them, and went out from him, and did him no harm.
 
@@ -62969,7 +62969,7 @@ XREF: Matt. 4; Mar. 1.
 
 5:7 And they beckoned to their fellows, who were in the other ship, that they come and help them draw. And they came, and filled both ships full, so that they sank.
 
-5:8 When Simon Petrus saw that, he fell at Jhesu's knees, and said, Lord, go out from me. I am a sinful human.
+5:8 When Simon Petrus saw that, he fell at Jhesus's knees, and said, Lord, go out from me. I am a sinful human.
 
 5:9 For a terror had come upon him, and all who were with him, over this catch of fish that they had made together.
 
@@ -62977,7 +62977,7 @@ XREF: Matt. 4; Mar. 1.
 
 5:11 And they led the ships to land, and left everything, and followed after him.
 
-5:12 And it happened, when he was in a city, see, there was a man full of the setting-out. When he saw Jhesum, he fell on his face, and asked him, and said, Lord, if you will, you can cleanse me.
+5:12 And it happened, when he was in a city, see, there was a man full of the setting-out. When he saw Jhesus, he fell on his face, and asked him, and said, Lord, if you will, you can cleanse me.
 
 5:13 And he stretched out his hand, and touched him, and said, I will do it. Be cleansed. And at once the setting-out went from him.
 
@@ -62993,7 +62993,7 @@ XREF: Matt. 8; Mar. 1; Leui. 14.
 
 5:18 And see, some men brought a human on a bed, who was gout-broken, and they sought how they might bring him in, and lay him before him.
 
-5:19 And when they found no place before the people where they might bring him in, they climbed onto the roof, and let him down through the tiles with the little bed, into the midst of them, before Jhesum.
+5:19 And when they found no place before the people where they might bring him in, they climbed onto the roof, and let him down through the tiles with the little bed, into the midst of them, before Jhesus.
 
 5:20 And when he saw their faith, he said to him, Human, your sins are forgiven you.
 
@@ -63175,9 +63175,9 @@ XREF: Matt. 7.
 
 7:2 And a head-man's servant lay sick to death, whom he held worthy.
 
-7:3 But when he heard of Jhesu, he sent the elders of the Jews to him, and asked him that he come and make his servant healthy.
+7:3 But when he heard of Jhesus, he sent the elders of the Jews to him, and asked him that he come and make his servant healthy.
 
-7:4 But when they came to Jhesu, they asked him carefully, and said, He is worthy that you show him this.
+7:4 But when they came to Jhesus, they asked him carefully, and said, He is worthy that you show him this.
 
 7:5 For he loves our people, and he has built the school for us.
 
@@ -63207,7 +63207,7 @@ XREF: Matt. 7.
 
 7:18 And his disciples announced all this to Johannes. And he called two of his disciples to himself,
 
-7:19 and sent them to Jhesu, and had him asked, Are you the one who is to come, or shall we wait for another?
+7:19 and sent them to Jhesus, and had him asked, Are you the one who is to come, or shall we wait for another?
 
 7:20 But when the men came to him, they said, Johannes the baptizer has sent us to you, and lets you be asked, Are you the one who is to come, or shall we wait for another?
 
@@ -63346,7 +63346,7 @@ XREF: Matt. 8; Mar. 4.
 
 8:27 And when he stepped out onto the land, a man from the city met him, who had had devils for a long time, and put on no clothes, and stayed in no house, but in the graves.
 
-8:28 But when he saw Jhesum, he cried, and fell down before him, and called aloud, and said, What have I to do with you, Jhesu, you Son of God the All-highest? I ask you that you not torment me.
+8:28 But when he saw Jhesus, he cried, and fell down before him, and called aloud, and said, What have I to do with you, Jhesus, you Son of God the All-highest? I ask you that you not torment me.
 
 8:29 For he commanded the unclean spirit that it go out from the human, for it had plagued him a long time. And he was bound with chains, and held with fetters, and tore the bonds, and was driven by the devil into the wilderness.
 
@@ -63362,7 +63362,7 @@ XREF: Matt. 8; Mar. 5.
 
 8:34 But when the herdsmen saw what happened, they fled, and announced it in the city and in the villages.
 
-8:35 Then they went out to see what had happened, and came to Jhesu, and found the human from whom the devils had gone out, sitting at the feet of Jhesu, clothed and in his right mind, and they were frightened.
+8:35 Then they went out to see what had happened, and came to Jhesus, and found the human from whom the devils had gone out, sitting at the feet of Jhesus, clothed and in his right mind, and they were frightened.
 
 8:36 And those who had seen it announced to them how the possessed one had become healthy.
 
@@ -63374,7 +63374,7 @@ XREF: Matt. 8; Mar. 5.
 
 8:40 And it happened, when Jhesus came back, the people received him, for they all waited for him.
 
-8:41 And see, a man came, named Jairus, who was a ruler of the school, and fell at Jhesu's feet, and asked him that he would come into his house,
+8:41 And see, a man came, named Jairus, who was a ruler of the school, and fell at Jhesus's feet, and asked him that he would come into his house,
 
 8:42 for he had an only daughter, about twelve years old, who lay in the last throes. And as he went, the people pressed him.
 
@@ -63491,7 +63491,7 @@ NOTE: That is, what kind of end he would take.
 
 XREF: Mat. 17; Mar. 9.
 
-9:33 And it happened, when they withdrew from him, Petrus said to Jhesu, Master, it is good to be here. Let us make three huts, one for you, one for Moses, and one for Elias. And he did not know what he said.
+9:33 And it happened, when they withdrew from him, Petrus said to Jhesus, Master, it is good to be here. Let us make three huts, one for you, one for Moses, and one for Elias. And he did not know what he said.
 
 9:34 But while he spoke this, a cloud came, and overshadowed them. And they were frightened when the cloud drew over them.
 
@@ -63638,7 +63638,7 @@ XREF: Matt. 13.
 
 XREF: Deut. 6.
 
-10:29 But he wanted to justify himself, and said to Jhesu, Who then is my neighbor?
+10:29 But he wanted to justify himself, and said to Jhesus, Who then is my neighbor?
 
 10:30 Then Jhesus answered and said, A human went down from Jerusalem to Jericho, and fell among the murderers. They stripped him, and struck him, and went away, and left him lying half dead.
 
@@ -64283,7 +64283,7 @@ NOTE: Here Christ speaks in the most simple way of outward works, in a human man
 
 17:12 And when he came into a market-town, ten men with the setting-out met him, who stood from afar,
 
-17:13 and lifted their voice, and said, Jhesu, dear master, have mercy on us.
+17:13 and lifted their voice, and said, Jhesus, dear master, have mercy on us.
 
 17:14 And when he saw them, he said to them, Go, and show yourselves to the priests. And it happened, as they went, they became clean.
 
@@ -64432,7 +64432,7 @@ XREF: Mat. 20; Mar. 10.
 
 18:37 Then they announced to him, Jhesus of Nazareth was going by.
 
-18:38 And he called and said, Jhesu, you son of Dauid, have mercy on me.
+18:38 And he called and said, Jhesus, you son of Dauid, have mercy on me.
 
 18:39 But those who went in front threatened him, that he should be silent. But he cried much more, You son of Dauid, have mercy on me.
 
@@ -64451,7 +64451,7 @@ XREF: Mat. 20; Mar. 10.
 
 19:2 And see, there was a man named Zacheus, who was a chief of the toll-collectors, and was rich.
 
-19:3 And he desired to see Jhesum, who he was, and could not for the people, for he was small of person.
+19:3 And he desired to see Jhesus, who he was, and could not for the people, for he was small of person.
 
 19:4 And he ran ahead, and climbed up a mulberry-tree, so that he might see him, for he was to come through there.
 
@@ -64519,7 +64519,7 @@ XREF: Mat. 25.
 
 19:34 But they said, The Lord needs it.
 
-19:35 And they brought it to Jhesu, and threw their clothes on the foal, and set Jhesum on it.
+19:35 And they brought it to Jhesus, and threw their clothes on the foal, and set Jhesus on it.
 
 19:36 When he now went on, they spread their clothes on the way.
 
@@ -64872,7 +64872,7 @@ XREF: Jesa. 53.
 
 XREF: Mat. 26; Mar. 14; Joh. 18.
 
-22:47 But while he was still speaking, see, the crowd, and one of the twelve, named Juda, went before them, and drew near to Jhesu, to kiss him.
+22:47 But while he was still speaking, see, the crowd, and one of the twelve, named Juda, went before them, and drew near to Jhesus, to kiss him.
 
 22:48 But Jhesus said to him, Juda, do you betray the son of man with a kiss?
 
@@ -64914,7 +64914,7 @@ NOTE: III. Jhesus brought into Caiphas' house.
 
 XREF: Mat. 27; Mar. 14; Joh. 18.
 
-22:63 But the men who held Jhesum mocked him and struck him,
+22:63 But the men who held Jhesus mocked him and struck him,
 
 22:64 covered him, and struck him in the face, and asked him, and said, Prophesy, who is it that struck you?
 
@@ -64953,7 +64953,7 @@ XREF: Mat. 27; Mar. 15; Joh. 19.
 
 23:7 And when he learned that he belonged under Herodes's authority, he sent him over to Herodes, who in those same days was also at Jerusalem.
 
-23:8 But when Herodes saw Jhesum, he became very glad. For he had long gladly wanted to see him, for he had heard much of him, and he hoped he would see a sign from him.
+23:8 But when Herodes saw Jhesus, he became very glad. For he had long gladly wanted to see him, for he had heard much of him, and he hoped he would see a sign from him.
 
 23:9 And he asked him many things. But he answered him nothing.
 
@@ -64977,7 +64977,7 @@ XREF: Mat. 27; Mar. 15; Joh. 19.
 
 23:19 who had been thrown into prison for an uprising that happened in the city, and for a murder.
 
-23:20 Then Pilatus called to them again, and wanted to let Jhesum loose.
+23:20 Then Pilatus called to them again, and wanted to let Jhesus loose.
 
 23:21 But they cried and said, Crucify, crucify him.
 
@@ -64987,11 +64987,11 @@ XREF: Mat. 27; Mar. 15; Joh. 19.
 
 23:24 But Pilatus judged that their request happen,
 
-23:25 and let loose the one who had been thrown into prison for the uprising and murder, for whom they asked. But Jhesum he gave over to their will.
+23:25 and let loose the one who had been thrown into prison for the uprising and murder, for whom they asked. But Jhesus he gave over to their will.
 
 XREF: Mat. 27; Mar. 15; Joh. 19.
 
-23:26 And as they led him away, they seized one, Simon of Kyrenen, who came from the field, and laid the cross on him, that he carry it after Jhesu.
+23:26 And as they led him away, they seized one, Simon of Kyrenen, who came from the field, and laid the cross on him, that he carry it after Jhesus.
 
 23:27 But a great crowd of people and women followed after him, who lamented and wept for him.
 
@@ -65029,7 +65029,7 @@ XREF: Mat. 27; Mar. 15; Joh. 18.
 
 23:41 And indeed we are rightly in it, for we receive what our deeds are worth. But this one has done nothing unfitting.
 
-23:42 And he said to Jhesu, Lord, remember me when you come into your kingdom.
+23:42 And he said to Jhesus, Lord, remember me when you come into your kingdom.
 
 23:43 And Jhesus said to him, Truly I say to you, today you will be with me in Paradise.
 
@@ -65051,7 +65051,7 @@ XREF: Mat. 27; Mar. 15; Psal. 31.
 
 23:51 who had not consented to their counsel and dealing, who was from Arimathia, the city of the Jews, who also waited for the kingdom of God.
 
-23:52 He went to Pilatus and asked for the body of Jhesu,
+23:52 He went to Pilatus and asked for the body of Jhesus,
 
 23:53 and took him down, wrapped him in linen, and laid him in a hewn grave, in which no one had ever yet lain.
 
@@ -65070,7 +65070,7 @@ XREF: Mat. 27; Mar. 15; Joh. 19.
 
 24:2 But they found the stone rolled away from the grave,
 
-24:3 and went in, and did not find the body of the Lord Jhesu.
+24:3 and went in, and did not find the body of the Lord Jhesus.
 
 24:4 And while they were troubled about it, see, two men in shining clothes stepped by them.
 
@@ -65106,7 +65106,7 @@ NOTE: Perhaps it is Hebrew Hemaos, little castle, fortress, burg.
 
 24:18 Then one named Cleophas answered and said to him, Are you alone among the foreigners at Jerusalem who does not know what has happened in it in these days?
 
-24:19 And he said to them, Which? But they said to him, That of Jhesu of Nazareth, who was a prophet, mighty in deeds and words, before God and all the people,
+24:19 And he said to them, Which? But they said to him, That of Jhesus of Nazareth, who was a prophet, mighty in deeds and words, before God and all the people,
 
 24:20 how our high priests and chiefs have handed him over to the damnation of death, and crucified him.
 
@@ -65253,7 +65253,7 @@ XREF: Matt. 3; Mar. 1; Luc. 3; Jesa. 40.
 
 NOTE: Or Bethbara, Jud. 7, so that the mystery agree.
 
-1:29 The next day Johannes sees Jhesum coming to him, and says, See, that is God's Lamb, which bears the world's sin.
+1:29 The next day Johannes sees Jhesus coming to him, and says, See, that is God's Lamb, which bears the world's sin.
 
 1:30 This is he of whom I have said to you, After me comes a man who has been before me, for he was before I was,
 
@@ -65269,27 +65269,27 @@ XREF: Math. 3; Mar. 1; Luc. 3.
 
 1:35 The next day Johannes stood again, and two of his disciples.
 
-1:36 And when he saw Jhesum walking, he said, See, that is God's Lamb.
+1:36 And when he saw Jhesus walking, he said, See, that is God's Lamb.
 
-1:37 And two of his disciples heard him speak, and followed after Jhesu.
+1:37 And two of his disciples heard him speak, and followed after Jhesus.
 
 1:38 But Jhesus turned around, and saw them following after, and said to them, What do you seek? But they said to him, Rabbi (that is interpreted, Master), where do you lodge?
 
 1:39 He said to them, Come and see it. They came and saw it, and stayed that same day with him. But it was about the tenth hour.
 
-1:40 One of the two who heard from Johannes, and followed after Jhesu, was Andreas, the brother of Simonis Petri.
+1:40 One of the two who heard from Johannes, and followed after Jhesus, was Andreas, the brother of Simonis Petri.
 
 1:41 That same one finds first his brother Simon, and says to him, We have found the Messias (which is interpreted, the Anointed).
 
 NOTE: Christus is Greek, Gesalbeter is German, and Messias is Hebrew. It is one thing.
 
-1:42 And he led him to Jhesu. When Jhesus saw him, he said, You are Simon, Jonas's son. You shall be called Kephas, which is interpreted, a rock.
+1:42 And he led him to Jhesus. When Jhesus saw him, he said, You are Simon, Jonas's son. You shall be called Kephas, which is interpreted, a rock.
 
 1:43 The next day Jhesus wanted to go again into Galilee, and finds Philippum, and says to him, Follow after me.
 
 1:44 But Philippus was from Bethsaida, out of the city of Andreas and Peter.
 
-1:45 Philippus finds Nathanael, and says to him, We have found him of whom Moses in the Law and the prophets have written, Jhesum, Joseph's son, of Nazareth.
+1:45 Philippus finds Nathanael, and says to him, We have found him of whom Moses in the Law and the prophets have written, Jhesus, Joseph's son, of Nazareth.
 
 1:46 And Nathanael said to him, What good can come from Nazareth? Philippus says to him, Come and see it.
 
@@ -65308,11 +65308,11 @@ XREF: Gen. 28.
 
 ## John 2
 
-2:1 And on the third day there was a wedding at Cana in Galilee, and the mother of Jhesu was there.
+2:1 And on the third day there was a wedding at Cana in Galilee, and the mother of Jhesus was there.
 
 2:2 But Jhesus and his disciples were also invited to the wedding.
 
-2:3 And when the wine ran short, the mother of Jhesu says to him, They have no wine.
+2:3 And when the wine ran short, the mother of Jhesus says to him, They have no wine.
 
 2:4 Jhesus says to her, Woman, what have I to do with you? My hour has not yet come.
 
@@ -65369,7 +65369,7 @@ XREF: Psal. 69.
 
 3:1 But there was a human among the Pharisees, named Nicodemus, a chief among the Jews.
 
-3:2 The same came to Jhesu by night, and said to him, Master, we know that you are a teacher come from God. For no one can do the signs that you do, unless God be with him.
+3:2 The same came to Jhesus by night, and said to him, Master, we know that you are a teacher come from God. For no one can do the signs that you do, unless God be with him.
 
 NOTE: Reason, nature, free will, and so on, know nothing of God's grace and works. Yes, they shun it, say nothing of that they should desire it, as this text clearly proves.
 
@@ -65607,7 +65607,7 @@ NOTE: That means in German as much as a hospital, in which one does well to the 
 
 5:15 The human went, and announced it to the Jews, that it was Jhesus who had made him healthy.
 
-5:16 Therefore the Jews persecuted Jhesum, and sought to kill him, because he had done such on the Sabbath.
+5:16 Therefore the Jews persecuted Jhesus, and sought to kill him, because he had done such on the Sabbath.
 
 5:17 But Jhesus answers them, My Father works until now, and I also work.
 
@@ -65718,7 +65718,7 @@ XREF: Matt. 14; Mar. 6; Luc. 9.
 
 6:18 And the sea rose up from a great wind.
 
-6:19 When they had now rowed about twenty-five or thirty field-ways, they saw Jhesum walking along on the sea, and coming near by the ship. And they feared.
+6:19 When they had now rowed about twenty-five or thirty field-ways, they saw Jhesus walking along on the sea, and coming near by the ship. And they feared.
 
 6:20 But he said to them, I am he. Do not fear.
 
@@ -65728,7 +65728,7 @@ XREF: Matt. 14; Mar. 6; Luc. 9.
 
 6:23 But other ships came from Tiberias near to the place where they had eaten the bread, through the Lord's thanksgiving.
 
-6:24 When the people now saw that Jhesus was not there, nor his disciples, they also stepped into the ships, and came to Capernaum, and sought Jhesum.
+6:24 When the people now saw that Jhesus was not there, nor his disciples, they also stepped into the ships, and came to Capernaum, and sought Jhesus.
 
 6:25 And when they found him beyond the sea, they said to him, Rabbi, when have you come here?
 
@@ -66076,7 +66076,7 @@ NOTE: That is said of the word of faith, or the Gospel.
 
 8:56 Abraham, your father, became glad that he should see my day, and he saw it, and rejoiced.
 
-NOTE: All saints from the beginning of the world have had that same faith in Christum that we have, and are right Christians.
+NOTE: All saints from the beginning of the world have had that same faith in Christ that we have, and are right Christians.
 
 8:57 Then the Jews said to him, You are not yet fifty years old, and have seen Abraham?
 
@@ -66131,7 +66131,7 @@ NOTE: Some texts have it here thus, That he was blind.
 
 9:21 But how he is now seeing, we do not know. Or who has opened his eyes, we also do not know. He is old enough. Ask him. Let him speak for himself.
 
-9:22 His parents said such because they feared the Jews. For the Jews had already agreed that if someone confessed him as Christum, that same one would be put in the ban.
+9:22 His parents said such because they feared the Jews. For the Jews had already agreed that if someone confessed him as Christ, that same one would be put in the ban.
 
 9:23 Therefore his parents said, He is old enough. Ask him.
 
@@ -66157,7 +66157,7 @@ NOTE: Some texts have it here thus, That he was blind.
 
 9:34 They answered and said to him, You are born altogether in sins, and you teach us? And they thrust him out.
 
-9:35 It came before Jhesum that they had thrust him out. And when he found him, he said to him, Do you believe in the Son of God?
+9:35 It came before Jhesus that they had thrust him out. And when he found him, he said to him, Do you believe in the Son of God?
 
 9:36 He answered and said, Lord, which one is it, so that I believe in him?
 
@@ -66222,7 +66222,7 @@ NOTE: Some texts have it here thus, That he was blind.
 
 10:24 Then the Jews surrounded him, and said to him, How long do you hold up our souls? If you are Christ, say it freely out to us.
 
-NOTE: They say that out of a false heart, so that they might accuse him and do away with him, if he confessed himself Christum, against the prohibition.
+NOTE: They say that out of a false heart, so that they might accuse him and do away with him, if he confessed himself Christ, against the prohibition.
 
 10:25 Jhesus answers them, I have said it to you, and you do not believe. The works that I do in my Father's name, they witness of me.
 
@@ -66305,7 +66305,7 @@ XREF: Psal. 82.
 
 11:20 When Martha now hears that Jhesus comes, she goes to meet him. But Maria stayed sitting at home.
 
-11:21 Then Martha said to Jhesu, Lord, if you had been here, my brother would not have died.
+11:21 Then Martha said to Jhesus, Lord, if you had been here, my brother would not have died.
 
 11:22 But I also know still that what you ask of God, that God will give you.
 
@@ -66333,7 +66333,7 @@ XREF: Psal. 82.
 
 11:34 and said, Where have you laid him? They said to him, Lord, come and see it.
 
-11:35 And Jhesu's eyes went over.
+11:35 And Jhesus's eyes went over.
 
 11:36 Then the Jews said, See, how he has had him so dear.
 
@@ -66375,7 +66375,7 @@ XREF: Psal. 82.
 
 11:55 But the Jews' Passover was near, and many went up to Jerusalem out of the region, before the Passover, that they cleanse themselves.
 
-11:56 Then they stood and asked after Jhesu, and spoke with one another in the temple, What does it seem to you, that he does not come to the feast?
+11:56 Then they stood and asked after Jhesus, and spoke with one another in the temple, What does it seem to you, that he does not come to the feast?
 
 11:57 But the high priests and Pharisees had let a command go out, that if someone knew where he was, he should report it, that they seize him.
 
@@ -66388,7 +66388,7 @@ XREF: Psal. 82.
 
 XREF: Mat. 26; Mar. 14.
 
-12:3 Then Maria took a pound of salve, of unadulterated costly nard, and anointed the feet of Jhesu, and dried his feet with her hair. But the house became full of the smell of the salve.
+12:3 Then Maria took a pound of salve, of unadulterated costly nard, and anointed the feet of Jhesus, and dried his feet with her hair. But the house became full of the smell of the salve.
 
 12:4 Then one of his disciples, Judas, Simon's son, Jschariothes, who afterward betrayed him, said,
 
@@ -66406,7 +66406,7 @@ NOTE: A groschen at that time was worth almost 30 lion-pennies of our Meissen co
 
 12:10 But the high priests sought after that, that they also kill Lazarum.
 
-12:11 For for his sake many Jews went, and believed in Jhesum.
+12:11 For for his sake many Jews went, and believed in Jhesus.
 
 12:12 The next day, much people that had come to the feast, when it heard that Jhesus comes to Jerusalem,
 
@@ -66428,9 +66428,9 @@ XREF: Matt. 21; Mar. 11; Luc. 19; Psal. 118; Zach. 9.
 
 12:20 But there were some Greeks among those who had come up, that they worship at the feast.
 
-12:21 These stepped to Philippo, who was of Bethsaida out of Galilee, asked him, and said, Lord, we would gladly see Jhesum.
+12:21 These stepped to Philippo, who was of Bethsaida out of Galilee, asked him, and said, Lord, we would gladly see Jhesus.
 
-12:22 Philippus comes and tells it to Andreas, and Philippus and Andreas told it further to Jhesu.
+12:22 Philippus comes and tells it to Andreas, and Philippus and Andreas told it further to Jhesus.
 
 12:23 But Jhesus answered them and said, The time has come that the son of man be transfigured.
 
@@ -66547,11 +66547,11 @@ XREF: Psal. 41; Matt. 10; Luc. 10.
 
 13:22 Then the disciples looked at one another, and they became anxious, of whom he spoke.
 
-13:23 But there was one among his disciples who sat at table at the breast of Jhesu, whom Jhesus had dear.
+13:23 But there was one among his disciples who sat at table at the breast of Jhesus, whom Jhesus had dear.
 
 13:24 Simon Petrus beckoned to him, that he should inquire who it was of whom he said.
 
-13:25 For that same one lay at the breast of Jhesu, and said to him, Lord, who is it?
+13:25 For that same one lay at the breast of Jhesus, and said to him, Lord, who is it?
 
 13:26 Jhesus answered, It is he to whom I dip the bit and give it. And he dipped the bit, and gave it to Juda Simonis Jscharioth.
 
@@ -66703,7 +66703,7 @@ NOTE: That you feel how dear I have you. That happens where you remain in me, an
 
 15:22 If I had not come, and had not said it to them, they would have no sin. But now they can put forward nothing to excuse their sin.
 
-NOTE: That is said in the manner as Ezek. 18 says, that each one will die for the sake of his own sin. For through Christum the inherited sin is taken up, and after Christ's coming no one is condemned, except who will not let it go, that is, who will not believe.
+NOTE: That is said in the manner as Ezek. 18 says, that each one will die for the sake of his own sin. For through Christ the inherited sin is taken up, and after Christ's coming no one is condemned, except who will not let it go, that is, who will not believe.
 
 15:23 Whoever hates me also hates my Father.
 
@@ -66799,7 +66799,7 @@ NOTE: That is, one need not ask you, for you come beforehand with the answer, as
 
 17:2 Just as you have given him power over all flesh, so that he give eternal life to all whom you have given him.
 
-17:3 But this is eternal life, that they recognize you, that you alone are true God, and him whom you have sent, Jhesum Christ.
+17:3 But this is eternal life, that they recognize you, that you alone are true God, and him whom you have sent, Jhesus Christ.
 
 17:4 I have transfigured you on earth, and completed the work that you have given me, that I should do.
 
@@ -66862,11 +66862,11 @@ XREF: Mat. 26; Mar. 14; Luc. 22.
 
 18:4 When Jhesus now knew everything that was to meet him, he went out, and said to them, Whom do you seek?
 
-18:5 They answer him, Jhesum of Nazareth. Jhesus says to them, I am he. But Judas, who betrayed him, also stood by them.
+18:5 They answer him, Jhesus of Nazareth. Jhesus says to them, I am he. But Judas, who betrayed him, also stood by them.
 
 18:6 When Jhesus now said to them, I am he, they drew back, and fell to the ground.
 
-18:7 Then he asked them again, Whom do you seek? But they said, Jhesum of Nazareth.
+18:7 Then he asked them again, Whom do you seek? But they said, Jhesus of Nazareth.
 
 18:8 Jhesus answered, I have said to you that I am he. If you then seek me, let these go.
 
@@ -66878,7 +66878,7 @@ XREF: Joh. 17.
 
 18:11 Then Jhesus said to Petro, Stick your sword into the sheath. Shall I not drink the cup that my Father has given me?
 
-18:12 But the band, and the upper head-man, and the servants of the Jews took Jhesum, and bound him,
+18:12 But the band, and the upper head-man, and the servants of the Jews took Jhesus, and bound him,
 
 18:13 and led him first to Hannas. He was the father-in-law of Caiphas, who was high priest of the year.
 
@@ -66890,7 +66890,7 @@ NOTE: Here the verse should stand, And Hannas sent him bound to the high priest 
 
 XREF: Sup. 11; Mat. 26; Mar. 14; Luc. 22.
 
-18:15 But Simon Petrus followed after Jhesu, and another disciple. That same disciple was known to the high priest, and went in with Jhesu into the high priest's palace.
+18:15 But Simon Petrus followed after Jhesus, and another disciple. That same disciple was known to the high priest, and went in with Jhesus into the high priest's palace.
 
 18:16 But Petrus stood outside before the door. Then the other disciple, who was known to the high priest, went out, and spoke with the door-keeper, and led Petrus in.
 
@@ -66898,13 +66898,13 @@ XREF: Sup. 11; Mat. 26; Mar. 14; Luc. 22.
 
 18:18 But the servants and attendants stood, and had made a coal-fire, for it was cold, and warmed themselves. But Petrus stood by them, and warmed himself.
 
-18:19 But the high priest asked Jhesum about his disciples, and about his teaching.
+18:19 But the high priest asked Jhesus about his disciples, and about his teaching.
 
 18:20 Jhesus answers him, I have spoken freely, openly, before the world. I have at all times taught in the school and in the temple, where all the Jews come together, and have spoken nothing in secret.
 
 18:21 Why do you ask me about it? Ask those about it who have heard what I have spoken to them. See, those same ones know what I have said.
 
-18:22 But when he spoke such, one of the attendants who stood by gave Jhesu a cheek-stroke, and said, Should you answer the high priest thus?
+18:22 But when he spoke such, one of the attendants who stood by gave Jhesus a cheek-stroke, and said, Should you answer the high priest thus?
 
 18:23 Jhesus answered, If I have spoken evil, prove that it is evil. But if I have spoken right, why do you strike me?
 
@@ -66916,7 +66916,7 @@ XREF: Sup. 11; Mat. 26; Mar. 14; Luc. 22.
 
 18:27 Then Petrus denied again, and at once the cock crowed.
 
-18:28 Then they led Jhesum from Caiphas before the judgment-house. And it was early. And they did not go into the judgment-house, so that they not become unclean, but might eat the Passover.
+18:28 Then they led Jhesus from Caiphas before the judgment-house. And it was early. And they did not go into the judgment-house, so that they not become unclean, but might eat the Passover.
 
 NOTE: III. Jhesus led before the judgment hall, etc.
 
@@ -66928,9 +66928,9 @@ NOTE: It is a wonder what you can complain against such a pious, renowned man.
 
 18:31 Then Pilatus said to them, Then take him, and judge him according to your Law. Then the Jews said to him, We dare kill no one,
 
-18:32 so that the word of Jhesu be fulfilled, which he said when he indicated of which death he would die.
+18:32 so that the word of Jhesus be fulfilled, which he said when he indicated of which death he would die.
 
-18:33 Then Pilatus went in again into the judgment-house, and called Jhesu, and said to him, Are you the king of the Jews?
+18:33 Then Pilatus went in again into the judgment-house, and called Jhesus, and said to him, Are you the king of the Jews?
 
 18:34 Jhesus answered, Do you say that of yourself, or have others said it to you of me?
 
@@ -66951,7 +66951,7 @@ NOTE: Jronia est. If you will speak of truth, you are lost.
 
 ## John 19
 
-19:1 Then Pilatus took Jhesum, and scourged him.
+19:1 Then Pilatus took Jhesus, and scourged him.
 
 19:2 And the war-servants braided a crown of thorns, and set it on his head, and laid a purple-coat on him,
 
@@ -66969,7 +66969,7 @@ XREF: Mat. 27; Mar. 15; Luc. 23; Leui. 24; Joh. 5.
 
 19:8 When Pilatus heard that word, he feared yet more.
 
-19:9 And he went in again into the judgment-house, and says to Jhesu, From where are you? But Jhesus gave him no answer.
+19:9 And he went in again into the judgment-house, and says to Jhesus, From where are you? But Jhesus gave him no answer.
 
 19:10 Then Pilatus said to him, Do you not speak with me? Do you not know that I have power to crucify you, and power to release you?
 
@@ -66977,13 +66977,13 @@ XREF: Mat. 27; Mar. 15; Luc. 23; Leui. 24; Joh. 5.
 
 19:12 From that on Pilatus sought how he might release him. But the Jews cried and said, If you release this one, you are not the emperor's friend. For whoever makes himself king is against the emperor.
 
-19:13 When Pilatus heard that word, he led Jhesum out, and sat himself on the judgment-seat, at the place that is called high-pavement, but in Hebrew Gabbatha.
+19:13 When Pilatus heard that word, he led Jhesus out, and sat himself on the judgment-seat, at the place that is called high-pavement, but in Hebrew Gabbatha.
 
 19:14 But it was the preparation-day in the Passover, about the sixth hour. And he says to the Jews, See, that is your king.
 
 19:15 But they cried, Away, away with him. Crucify him. Pilatus says to them, Shall I crucify your king? The high priests answer, We have no king except the emperor.
 
-19:16 Then he handed him over to them, that he be crucified. But they took Jhesum, and led him away.
+19:16 Then he handed him over to them, that he be crucified. But they took Jhesus, and led him away.
 
 XREF: Mat. 27; Mar. 15; Luc. 23.
 
@@ -66991,7 +66991,7 @@ XREF: Mat. 27; Mar. 15; Luc. 23.
 
 NOTE: IIII. Jhesus crucified.
 
-19:18 There they crucified him, and two others with him, on both sides, but Jhesum in the midst.
+19:18 There they crucified him, and two others with him, on both sides, but Jhesus in the midst.
 
 19:19 But Pilatus wrote a superscription, and set it on the cross. And it was written, Jhesus of Nazareth, the king of the Jews.
 
@@ -67001,13 +67001,13 @@ NOTE: IIII. Jhesus crucified.
 
 19:22 Pilatus answered, What I have written, that I have written.
 
-19:23 But the war-servants, when they had crucified Jhesum, took his clothes, and made four parts, one part for each war-servant, and also the coat. But the coat was unsewn, worked from the top, through and through.
+19:23 But the war-servants, when they had crucified Jhesus, took his clothes, and made four parts, one part for each war-servant, and also the coat. But the coat was unsewn, worked from the top, through and through.
 
 19:24 Then they said among one another, Let us not part this, but cast lots for it, whose it shall be, so that the Scripture be fulfilled which says, They have parted my clothes among themselves, and have cast the lot over my coat. Such the war-servants did.
 
 XREF: Psal. 22.
 
-19:25 But there stood by the cross of Jhesu his mother, and his mother's sister, Maria, Cleophas's wife, and Maria Magdalene.
+19:25 But there stood by the cross of Jhesus his mother, and his mother's sister, Maria, Cleophas's wife, and Maria Magdalene.
 
 19:26 When Jhesus now saw his mother, and the disciple standing by, whom he had dear, he says to his mother, Woman, see, that is your son.
 
@@ -67025,7 +67025,7 @@ XREF: Psal. 69.
 
 19:32 Then the war-servants came, and broke the bones of the first, and of the other who was crucified with him.
 
-19:33 But when they came to Jhesu, and saw that he had already died, they did not break his bones,
+19:33 But when they came to Jhesus, and saw that he had already died, they did not break his bones,
 
 19:34 but one of the war-servants opened his side with a spear, and at once blood and water went out.
 
@@ -67037,17 +67037,17 @@ XREF: Psal. 69.
 
 XREF: Exod. 12; Zach. 12.
 
-19:38 After that Joseph of Arimathia, who was a disciple of Jhesu, yet secretly, for fear of the Jews, asked Pilatus that he might take down the corpse of Jhesu. And Pilatus allowed it.
+19:38 After that Joseph of Arimathia, who was a disciple of Jhesus, yet secretly, for fear of the Jews, asked Pilatus that he might take down the corpse of Jhesus. And Pilatus allowed it.
 
 NOTE: V. Jhesus buried.
 
-19:39 But Nicodemus also came, who had come to Jhesu by night before, and brought myrrh and aloes mixed together, about a hundred pounds.
+19:39 But Nicodemus also came, who had come to Jhesus by night before, and brought myrrh and aloes mixed together, about a hundred pounds.
 
-19:40 Then they took the corpse of Jhesu, and bound him in linen cloths with spices, as the Jews are accustomed to bury.
+19:40 Then they took the corpse of Jhesus, and bound him in linen cloths with spices, as the Jews are accustomed to bury.
 
 19:41 But at the place where he was crucified there was a garden, and in the garden a new grave, in which no one had ever been laid.
 
-19:42 There they laid Jhesum, for the sake of the Jews' preparation-day, because the grave was near.
+19:42 There they laid Jhesus, for the sake of the Jews' preparation-day, because the grave was near.
 
 XREF: Joh. 3.
 
@@ -67068,7 +67068,7 @@ XREF: Mat. 28; Mar. 16; Luc. 24.
 
 20:6 Then Simon Petrus came after him, and went into the grave, and sees the linens laid,
 
-20:7 and the sweat-cloth that was bound about Jhesu's head, not laid by the linens, but wrapped aside in a separate place.
+20:7 and the sweat-cloth that was bound about Jhesus's head, not laid by the linens, but wrapped aside in a separate place.
 
 20:8 Then the other disciple also went in, who came first to the grave, and saw, and believed it.
 
@@ -67080,11 +67080,11 @@ NOTE: That he had been taken away, as Magdalena had said to them.
 
 20:11 But Maria stood before the grave, and wept outside. As she now wept, she peeks into the grave,
 
-20:12 and sees two angels in white clothes sitting, one at the head, and the other at the feet, where they had laid the corpse of Jhesu.
+20:12 and sees two angels in white clothes sitting, one at the head, and the other at the feet, where they had laid the corpse of Jhesus.
 
 20:13 And those same ones said to her, Woman, why do you weep? She says to them, They have taken away my Lord, and I do not know where they have laid him.
 
-20:14 And when she said that, she turned back, and sees Jhesum standing, and does not know that it is Jhesus.
+20:14 And when she said that, she turned back, and sees Jhesus standing, and does not know that it is Jhesus.
 
 20:15 Jhesus says to her, Woman, why do you weep? Whom do you seek? She meant it was the gardener, and says to him, Lord, have you carried him away? Then tell me where you have laid him, and I will fetch him.
 
@@ -67167,7 +67167,7 @@ XREF: Luc. 24.
 
 21:20 But Petrus turned around, and saw the disciple following, whom Jhesus had dear, who also had lain at his breast at the evening eating, and had said, Lord, who is it who betrays you?
 
-21:21 When Petrus saw this one, he says to Jhesu, Lord, but what shall this one do?
+21:21 When Petrus saw this one, he says to Jhesus, Lord, but what shall this one do?
 
 21:22 Jhesus says to him, If I will that he remain until I come, what does it concern you? You follow after me.
 
@@ -67202,7 +67202,7 @@ NOTE: Had commanded what he would command, namely, that they should be his apost
 
 1:8 But you will receive the power of the Holy Spirit, who will come upon you. And you will be my witnesses at Jerusalem, and in all Judea and Samaria, and to the end of the earth.
 
-NOTE: Not witnesses of Moses, but of the grace alone in Christo.
+NOTE: Not witnesses of Moses, but of the grace alone in Christ.
 
 1:9 And when he had said such, he was lifted up as they looked, and a cloud took him up away before their eyes.
 
@@ -67214,11 +67214,11 @@ NOTE: Not witnesses of Moses, but of the grace alone in Christo.
 
 1:13 And when they came in, they went up to the upper room, where Petrus and Jacobus, Johannes and Andreas, Philippus and Thomas, Bartholomeus and Mattheus, Jacobus son of Alpheus, and Simon Zelotes, and Judas of Jacobus, kept themselves.
 
-1:14 These all were steadily together, of one mind, with prayer and supplication, together with the women, and Maria the mother of Jhesu, and his brothers.
+1:14 These all were steadily together, of one mind, with prayer and supplication, together with the women, and Maria the mother of Jhesus, and his brothers.
 
 1:15 And in those days Petrus stepped up among the disciples and spoke (but the crowd of the names together was about one hundred and twenty),
 
-1:16 You men and brothers, the Scripture had to be fulfilled, which the Holy Spirit said beforehand through the mouth of Dauid, of Juda, who was a fore-goer of those who seized Jhesum.
+1:16 You men and brothers, the Scripture had to be fulfilled, which the Holy Spirit said beforehand through the mouth of Dauid, of Juda, who was a fore-goer of those who seized Jhesus.
 
 1:17 For he was counted with us, and had received this office with us.
 
@@ -67287,7 +67287,7 @@ NOTE: St. Peter's sermon on Pentecost day, etc.
 
 2:17 And it shall happen in the last days, says God, I will pour out of my Spirit upon all flesh. And your sons and your daughters shall prophesy, and your young men shall see visions, and your elders shall have dreams.
 
-NOTE: Both in and outside the Law. For in Christo they are all equal, without any works and merit, called to grace.
+NOTE: Both in and outside the Law. For in Christ they are all equal, without any works and merit, called to grace.
 
 2:18 And upon my servants and upon my maidservants I will in those same days pour out of my Spirit, and they shall prophesy.
 
@@ -67297,7 +67297,7 @@ NOTE: Both in and outside the Law. For in Christo they are all equal, without an
 
 2:21 And it shall happen, whoever will call on the name of the LORD shall be saved.
 
-2:22 You men of Jsrael, hear these words. Jhesum of Nazareth, the man proved by God among you with deeds and wonders and signs, which God did through him among you (as you yourselves also know),
+2:22 You men of Jsrael, hear these words. Jhesus of Nazareth, the man proved by God among you with deeds and wonders and signs, which God did through him among you (as you yourselves also know),
 
 2:23 that same one (after he was given over from considered counsel and God's foreseeing) you have taken through the hands of the unrighteous, and fastened him on, and slain him.
 
@@ -67321,7 +67321,7 @@ XREF: Psal. 16.
 
 XREF: 3. Reg. 2; Jnf. 13; Psal. 132.
 
-2:32 This Jhesum God has raised, of which we are all witnesses.
+2:32 This Jhesus God has raised, of which we are all witnesses.
 
 2:33 Now that he is lifted up through the right hand of God, and has received the promise of the Holy Spirit from the Father, he has poured out this which you see and hear.
 
@@ -67329,13 +67329,13 @@ XREF: 3. Reg. 2; Jnf. 13; Psal. 132.
 
 2:35 until I lay your enemies as a stool for your feet.
 
-2:36 So let the whole house of Jsrael know for certain that God has made this Jhesum, whom you have crucified, a Lord and Christ.
+2:36 So let the whole house of Jsrael know for certain that God has made this Jhesus, whom you have crucified, a Lord and Christ.
 
 XREF: Psal. 110.
 
 2:37 But when they heard that, it went through their heart, and they said to Petro and to the other apostles, You men, dear brothers, what shall we do?
 
-2:38 Petrus said to them, Do repentance, and let each one be baptized in the name of Jhesu Christi, for forgiveness of sin, and you will receive the gift of the Holy Spirit.
+2:38 Petrus said to them, Do repentance, and let each one be baptized in the name of Jhesus Christ, for forgiveness of sin, and you will receive the gift of the Holy Spirit.
 
 NOTE: See, these become pious through the Word, without works. And there they must repent their former holiness.
 
@@ -67370,7 +67370,7 @@ NOTE: See, these become pious through the Word, without works. And there they mu
 
 3:5 And he looked at them, and waited that he receive something from them.
 
-3:6 But Petrus said, Silver and gold I do not have. But what I have, that I give you. In the name of Jhesu Christi of Nazareth, stand up, and walk.
+3:6 But Petrus said, Silver and gold I do not have. But what I have, that I give you. In the name of Jhesus Christ of Nazareth, stand up, and walk.
 
 3:7 And he grasped him by the right hand, and raised him up. At once his shanks and ankles stood firm.
 
@@ -67388,7 +67388,7 @@ NOTE: St. Peter's sermon.
 
 NOTE: Holiness or worthiness.
 
-3:13 The God of Abraham and Jsaac and Jacob, the God of our fathers, has transfigured his child Jhesum, whom you have handed over and denied before Pilatus, when that same one judged to release him.
+3:13 The God of Abraham and Jsaac and Jacob, the God of our fathers, has transfigured his child Jhesus, whom you have handed over and denied before Pilatus, when that same one judged to release him.
 
 3:14 But you denied the Holy One and the Righteous, and asked that one give you the murderer,
 
@@ -67398,7 +67398,7 @@ NOTE: He who is the head and the first, so raised from the dead, and through who
 
 3:16 And through faith in his name, he has confirmed his name on this one whom you see and know, and the faith through him has given this one this health before your eyes.
 
-NOTE: For through Christum we believe in God.
+NOTE: For through Christ we believe in God.
 
 3:17 Now, dear brothers, I know that you have done it through ignorance, as also your chiefs.
 
@@ -67406,7 +67406,7 @@ NOTE: For through Christum we believe in God.
 
 3:19 So now do repentance, and convert yourselves, that your sins be wiped out,
 
-3:20 so that the time of refreshment come before the face of the LORD, when he will send him who is now preached to you beforehand, Jhesum Christ,
+3:20 so that the time of refreshment come before the face of the LORD, when he will send him who is now preached to you beforehand, Jhesus Christ,
 
 NOTE: and not to frighten, or to shame.
 
@@ -67426,7 +67426,7 @@ XREF: Deut. 18.
 
 NOTE: He is silent about the covenant of Moses, and of the Law, and names the covenant of Abraham, which was a covenant of grace and not of works.
 
-3:26 To you first God has raised up his child Jhesum, and has sent him to you, to bless you, that each one convert himself from his wickedness.
+3:26 To you first God has raised up his child Jhesus, and has sent him to you, to bless you, that each one convert himself from his wickedness.
 
 NOTE: Outside the faith he calls all holiness sheer wickedness. For he speaks to all the Jews, both the pious and the wicked. Petrus and Johannes set in, and so on.
 
@@ -67437,7 +67437,7 @@ XREF: Gen. 12; Gen. 22.
 
 4:1 But as they spoke to the people, the priests stepped to them, and the head-man of the temple, and the Sadducees
 
-4:2 (whom it vexed that they taught the people, and announced in Jhesu the resurrection from the dead),
+4:2 (whom it vexed that they taught the people, and announced in Jhesus the resurrection from the dead),
 
 4:3 and laid hands on them, and set them in until the morning, for it was now evening.
 
@@ -67457,7 +67457,7 @@ NOTE: Defense and confession of St. Peter, etc.
 
 4:9 if we are judged today over this well-doing on the sick human, through which he has become healthy,
 
-4:10 let it be made known to you, and to all the people of Jsrael, that in the name of Jhesu Christi of Nazareth, whom you have crucified, whom God has raised from the dead, this one stands here before you healthy.
+4:10 let it be made known to you, and to all the people of Jsrael, that in the name of Jhesus Christ of Nazareth, whom you have crucified, whom God has raised from the dead, this one stands here before you healthy.
 
 4:11 This is the stone, rejected by you builders, which has become the corner-stone.
 
@@ -67467,7 +67467,7 @@ NOTE: That means the righteousness of works is cleanly and finely taken up.
 
 XREF: Psal. 118.
 
-4:13 But they looked at the boldness of Petrus and Johannes, and wondered. For they were certain that they were unlearned people and lay-people, and they also knew them well, that they had been with Jhesu.
+4:13 But they looked at the boldness of Petrus and Johannes, and wondered. For they were certain that they were unlearned people and lay-people, and they also knew them well, that they had been with Jhesus.
 
 4:14 But they saw the human who had become healthy standing by them, and had nothing to say against it.
 
@@ -67477,7 +67477,7 @@ XREF: Psal. 118.
 
 4:17 But so that it not break in further among the people, let us threaten them earnestly, that they henceforth say nothing to any human of this name.
 
-4:18 And they called them, and commanded them that they in no way let themselves be heard, nor teach in the name of Jhesu.
+4:18 And they called them, and commanded them that they in no way let themselves be heard, nor teach in the name of Jhesus.
 
 4:19 But Petrus and Johannes answered and said to them, Judge yourselves whether it is right before God that we obey you more than God.
 
@@ -67499,19 +67499,19 @@ NOTE: Prayer of the apostles.
 
 XREF: Psal. 2.
 
-4:27 Truly yes, they have gathered over your holy child Jhesu, whom you have anointed, Herodes and Pontius Pilatus, with the Gentiles and the people of Jsrael,
+4:27 Truly yes, they have gathered over your holy child Jhesus, whom you have anointed, Herodes and Pontius Pilatus, with the Gentiles and the people of Jsrael,
 
 4:28 to do what your hand and your counsel considered beforehand, that it should happen.
 
 4:29 And now, LORD, look at their threatening, and give your servants, with all kinds of boldness, to speak your Word,
 
-4:30 and stretch out your hand, that health and signs and wonders happen through the name of your holy child Jhesu.
+4:30 and stretch out your hand, that health and signs and wonders happen through the name of your holy child Jhesus.
 
 4:31 And when they had prayed, the place moved where they were gathered, and they were all full of the Holy Spirit, and spoke the word of God with boldness.
 
 4:32 But the multitude of the believers was one heart and one soul. Also none said of his goods that they were his, but everything was common to them.
 
-4:33 And with great power the apostles gave witness of the resurrection of the Lord Jhesu, and there was great grace with them all.
+4:33 And with great power the apostles gave witness of the resurrection of the Lord Jhesus, and there was great grace with them all.
 
 NOTE: With great courage, very boldly and freely.
 
@@ -67594,7 +67594,7 @@ NOTE: Apostles thrown into prison, etc.
 
 5:29 But Petrus answered, and the apostles, and said, One must obey God more than the humans.
 
-5:30 The God of our fathers has raised up Jhesum, whom you have slain, and hung on the wood.
+5:30 The God of our fathers has raised up Jhesus, whom you have slain, and hung on the wood.
 
 5:31 Him God has lifted up through his right hand to a prince and Savior, to give Jsrael repentance and forgiveness of sins.
 
@@ -67620,11 +67620,11 @@ NOTE: Judas from Galilee.
 
 5:39 But if it is from God, you cannot damp it, so that you not be found as those who want to fight against God.
 
-5:40 Then they fell to him. And they called the apostles, beat them, and commanded them that they should not speak in the name of Jhesu, and let them go.
+5:40 Then they fell to him. And they called the apostles, beat them, and commanded them that they should not speak in the name of Jhesus, and let them go.
 
 5:41 But they went joyful from the face of the council, that they had been worthy to suffer disgrace for his name's sake.
 
-5:42 And they did not cease, every day in the temple and here and there in houses, to teach and to preach the Gospel of Jhesu Christo.
+5:42 And they did not cease, every day in the temple and here and there in houses, to teach and to preach the Gospel of Jhesus Christ.
 
 
 ## Acts 6
@@ -67808,7 +67808,7 @@ XREF: Exod. 25.; Ebre. 8.; Josu. 3.; Psal. 132.; 3. Reg. 6.; Jesa. 66.
 
 7:54 When they heard such, it went through their heart, and they bit their teeth together over him.
 
-7:55 But as he was full of the Holy Spirit, he looked up to heaven, and saw the glory of God, and Jhesum standing at the right of God,
+7:55 But as he was full of the Holy Spirit, he looked up to heaven, and saw the glory of God, and Jhesus standing at the right of God,
 
 7:56 and said, See, I see heaven open, and the son of man standing at the right of God.
 
@@ -67816,7 +67816,7 @@ XREF: Exod. 25.; Ebre. 8.; Josu. 3.; Psal. 132.; 3. Reg. 6.; Jesa. 66.
 
 7:58 And the witnesses laid off their clothes at the feet of a young man who was called Saulus.
 
-7:59 And they stoned Stephanus, who called on and said, Lord Jhesu, take up my spirit.
+7:59 And they stoned Stephanus, who called on and said, Lord Jhesus, take up my spirit.
 
 7:60 But he knelt down, and cried aloud, Lord, do not retain this sin to them. And when he had said that, he fell asleep.
 
@@ -67847,7 +67847,7 @@ NOTE: Stephanus prays for his enemies who stone him.
 
 8:11 But they looked to him because he had long bewitched them with his sorcery.
 
-8:12 But when they believed Philippus's preaching of the kingdom of God, and of the name of Jhesu Christi, they let themselves be baptized, both men and women.
+8:12 But when they believed Philippus's preaching of the kingdom of God, and of the name of Jhesus Christ, they let themselves be baptized, both men and women.
 
 8:13 Then Simon also became believing, and let himself be baptized, and held to Philippus. And when he saw the signs and deeds that happened, he wondered.
 
@@ -67855,7 +67855,7 @@ NOTE: Stephanus prays for his enemies who stone him.
 
 8:15 Who, when they came down, prayed over them, that they receive the Holy Spirit.
 
-8:16 For he had not yet fallen on any of them, but they were baptized alone in the name of Christi Jhesu.
+8:16 For he had not yet fallen on any of them, but they were baptized alone in the name of Christ Jhesus.
 
 8:17 Then they laid the hands on them, and they received the Holy Spirit.
 
@@ -67901,7 +67901,7 @@ NOTE: That is, how long he shall rule, that is, eternally. Philippus preaches th
 
 8:34 Then the chamberlain answered Philippus and said, I ask you, of whom does the prophet speak such? Of himself, or of someone else?
 
-8:35 But Philippus opened his mouth, and began from this Scripture, and preached to him the Gospel of Jhesu.
+8:35 But Philippus opened his mouth, and began from this Scripture, and preached to him the Gospel of Jhesus.
 
 XREF: Jesa. 53.
 
@@ -67968,7 +67968,7 @@ NOTE: He is therefore not sent that he be called, but that he be healed.
 
 9:19 And he stood up, let himself be baptized, and took food to himself, and strengthened himself. But Saulus was some days with the disciples at Damascus,
 
-9:20 and at once he preached Christum in the schools, that that same one is God's Son.
+9:20 and at once he preached Christ in the schools, that that same one is God's Son.
 
 NOTE: Saulus preaches Christ soon after his conversion.
 
@@ -67986,11 +67986,11 @@ XREF: 2. Cor. 11.
 
 9:26 But when Saulus came to Jerusalem, he tried to join himself to the disciples. And they all feared him, and did not believe that he was a disciple.
 
-9:27 But Barnabas took him to himself, and led him to the apostles, and told them how he had seen the Lord on the road, and he had spoken with him, and how he had freely preached the name of Jhesu at Damascus.
+9:27 But Barnabas took him to himself, and led him to the apostles, and told them how he had seen the Lord on the road, and he had spoken with him, and how he had freely preached the name of Jhesus at Damascus.
 
 NOTE: One must have testimony because of false brothers.
 
-9:28 And he was with them, and went out and in at Jerusalem, and preached the name of the Lord Jhesu freely.
+9:28 And he was with them, and went out and in at Jerusalem, and preached the name of the Lord Jhesus freely.
 
 9:29 He also spoke and questioned with the Greeks. But they lay in wait for him, that they kill him.
 
@@ -68113,11 +68113,11 @@ NOTE: Petrus preaches to Cornelius.
 
 10:35 but in every kind of people, whoever fears him and does right is acceptable to him.
 
-10:36 You know well of the preaching that God has sent to the children of Jsrael, and has had the peace announced through Jhesum Christum (who is a Lord over all),
+10:36 You know well of the preaching that God has sent to the children of Jsrael, and has had the peace announced through Jhesus Christ (who is a Lord over all),
 
 10:37 which has happened through the whole Jewish land, and begun in Galilee after the baptism that Johannes preached,
 
-10:38 how God has anointed that same Jhesum of Nazareth with the Holy Spirit and power, who has gone about, and has done well, and made healthy all who were overpowered by the devil, for God was with him.
+10:38 how God has anointed that same Jhesus of Nazareth with the Holy Spirit and power, who has gone about, and has done well, and made healthy all who were overpowered by the devil, for God was with him.
 
 10:39 And we are witnesses of everything that he has done in the Jewish land and at Jerusalem. Him they have killed, and hung on a wood.
 
@@ -68176,13 +68176,13 @@ NOTE: Without distinction of merits, and without the Law.
 
 11:16 Then I thought of the word of the Lord, when he said, Johannes has baptized with water, but you shall be baptized with the Holy Spirit.
 
-11:17 If God now has given them equal gifts, as also to us who believe in the Lord Jhesum Christ, who was I, that I could refuse God?
+11:17 If God now has given them equal gifts, as also to us who believe in the Lord Jhesus Christ, who was I, that I could refuse God?
 
 11:18 When they heard that, they kept silent, and praised God, and said, So God has also given the Gentiles repentance to life.
 
 11:19 But those who were scattered in the trouble that arose over Stephanus went about as far as Phenicia and Cyprus and Antioch, and spoke the word to no one except to the Jews alone.
 
-11:20 But there were some among them, men of Cyprus and Cyrene, who came to Antioch, and also spoke to the Greeks, and preached the Gospel of the Lord Jhesu.
+11:20 But there were some among them, men of Cyprus and Cyrene, who came to Antioch, and also spoke to the Greeks, and preached the Gospel of the Lord Jhesus.
 
 11:21 And the hand of the Lord was with them, and a great number became believing, and converted themselves to the Lord.
 
@@ -68336,7 +68336,7 @@ XREF: Exod. 13; Josu. 13; 1. Reg. 8.
 
 13:22 And when he did that same one away, he raised up Dauid over them as king, of whom he witnessed, I have found Dauid, the son of Jesse, a man after my heart. He shall do all my will.
 
-13:23 Out of this one's seed God, as he has promised, has fathered Jhesum for the people of Jsrael as Savior.
+13:23 Out of this one's seed God, as he has promised, has fathered Jhesus for the people of Jsrael as Savior.
 
 13:24 As then Johannes beforehand preached to the people of Jsrael the baptism of repentance, before he began.
 
@@ -68360,7 +68360,7 @@ NOTE: See there, that one can well chatter much of Christ, and yet deny and kill
 
 13:32 And we also announce to you the promise that has happened to our fathers,
 
-13:33 that God has fulfilled that same one to us, their children, in that he has raised Jhesum, as it stands written in the first psalm, You are my Son. Today I have fathered you.
+13:33 that God has fulfilled that same one to us, their children, in that he has raised Jhesus, as it stands written in the first psalm, You are my Son. Today I have fathered you.
 
 13:34 But that he has raised him from the dead, that he shall decay no more, he speaks thus, I will promise you the grace of Dauid, and keep it faithfully.
 
@@ -68502,7 +68502,7 @@ NOTE: That means, become saved without Law and merit.
 
 15:10 Why then do you now try God, by laying the yoke on the disciples' necks, which neither our fathers nor we have been able to bear?
 
-15:11 But we believe that we will be saved through the grace of the Lord Jhesu Christi, in the same way as they also.
+15:11 But we believe that we will be saved through the grace of the Lord Jhesus Christ, in the same way as they also.
 
 15:12 Then the whole multitude kept silent, and listened to Paulus and Barnabas, who told what great signs and wonders God had done through them among the Gentiles.
 
@@ -68538,7 +68538,7 @@ NOTE: Mark, that the Holy Spirit does not send the works-teachers and Law-teache
 
 15:25 It has seemed good to us, gathered of one mind, to choose out men, and send them to you, with our dearest Barnabas and Paulus,
 
-15:26 which humans have given their souls for the name of our Lord Jhesu Christi.
+15:26 which humans have given their souls for the name of our Lord Jhesus Christ.
 
 15:27 So we have sent Judas and Silas, who will also announce that same thing with words.
 
@@ -68623,7 +68623,7 @@ NOTE: A maid with the spirit of soothsaying, etc.
 
 16:17 That same one followed after Paulus and us everywhere, cried, and said, These humans are servants of God the All-highest, who announce to you the way of salvation.
 
-16:18 Such she did many a day. But it grieved Paulus, and he turned around, and said to the spirit, I command you in the name of Jhesu Christi that you go out from her. And it went out at that same hour.
+16:18 Such she did many a day. But it grieved Paulus, and he turned around, and said to the spirit, I command you in the name of Jhesus Christ that you go out from her. And it went out at that same hour.
 
 16:19 But when her lords saw that the hope of their gain had gone out, they took Paulus and Silas, dragged them onto the market before the chiefs,
 
@@ -68651,7 +68651,7 @@ NOTE: Paulus and Silas scourged and thrown into prison.
 
 16:30 and led them out, and said, Dear lords, what shall I do, that I be saved?
 
-16:31 They said, Believe in the LORD Jhesum, and you and your house will be saved.
+16:31 They said, Believe in the LORD Jhesus, and you and your house will be saved.
 
 NOTE: This man too indeed becomes upright without works and law, through faith.
 
@@ -68714,7 +68714,7 @@ NOTE: Silas. Timotheus.
 
 17:17 And he spoke indeed to the Jews and the God-fearing in the school, also on the market every day, to those who found themselves there.
 
-17:18 But some of the Epicurean and Stoic philosophers quarreled with him. And some said, What will this vagabond say? But some, It looks as if he would announce new gods. That made it, that he had announced to them the Gospel of Jhesu, and of the resurrection.
+17:18 But some of the Epicurean and Stoic philosophers quarreled with him. And some said, What will this vagabond say? But some, It looks as if he would announce new gods. That made it, that he had announced to them the Gospel of Jhesus, and of the resurrection.
 
 NOTE: In the Greek, spermologos means vagabonds, theriac-peddlers, free ones, and the sort of crew that feeds itself here and there in the land with useless chatter.
 
@@ -68842,9 +68842,9 @@ NOTE: That one should not believe the creepers-in without letters.
 
 19:3 And he said to them, Onto what then are you baptized? They said, Onto Johannes's baptism.
 
-19:4 But Paulus said, Johannes has baptized with the baptism of repentance, and told the people that they should believe in him who was to come after him, that is, in Jhesum, that he is the Christus.
+19:4 But Paulus said, Johannes has baptized with the baptism of repentance, and told the people that they should believe in him who was to come after him, that is, in Jhesus, that he is the Christus.
 
-19:5 When they heard that, they let themselves be baptized in the name of the Lord Jhesu.
+19:5 When they heard that, they let themselves be baptized in the name of the Lord Jhesus.
 
 19:6 And when Paulus laid the hands on them, the Holy Spirit came on them, and they spoke with tongues, and prophesied.
 
@@ -68856,7 +68856,7 @@ NOTE: That one should not believe the creepers-in without letters.
 
 NOTE: Tyrannus.
 
-19:10 And that same thing happened two years long, so that all who dwelt in Asia heard the word of the Lord Jhesu, both Jews and Greeks.
+19:10 And that same thing happened two years long, so that all who dwelt in Asia heard the word of the Lord Jhesus, both Jews and Greeks.
 
 NOTE: Paulus preaches two years at Ephesus, etc.
 
@@ -68864,15 +68864,15 @@ NOTE: Paulus preaches two years at Ephesus, etc.
 
 19:12 so that they also held the sweat-cloths and collars from his skin over the sick, and the sicknesses departed from them, and the evil spirits went out from them.
 
-19:13 But some of the wandering Jews, who were exorcists, undertook to name the name of the Lord Jhesu over those who had evil spirits, and said, We adjure you by Jhesu, whom Paulus preaches.
+19:13 But some of the wandering Jews, who were exorcists, undertook to name the name of the Lord Jhesus over those who had evil spirits, and said, We adjure you by Jhesus, whom Paulus preaches.
 
 19:14 But there were seven sons of a Jew, Sceva the high priest, who did such.
 
-19:15 But the evil spirit answered and said, Jhesum I know well, and Paulus I know well. But who are you?
+19:15 But the evil spirit answered and said, Jhesus I know well, and Paulus I know well. But who are you?
 
 19:16 And the human in whom the evil spirit was sprang on them, and overpowered them, and threw them under himself, so that they fled naked and wounded out of that same house.
 
-19:17 But that same thing became known to all who dwelt at Ephesus, both Jews and Greeks, and a fear fell over them all. And the name of the Lord Jhesu was highly praised.
+19:17 But that same thing became known to all who dwelt at Ephesus, both Jews and Greeks, and a fear fell over them all. And the name of the Lord Jhesus was highly praised.
 
 19:18 There also came many of those who had become believing, and confessed, and announced what they had carried out.
 
@@ -68975,13 +68975,13 @@ NOTE: Paulus' exhortation to the elders, etc.
 
 20:20 how I have withheld nothing that is useful, that I would not have announced to you, and taught you publicly and apart,
 
-20:21 and have witnessed, both to the Jews and Greeks, the repentance to God, and the faith in our Lord Jhesu.
+20:21 and have witnessed, both to the Jews and Greeks, the repentance to God, and the faith in our Lord Jhesus.
 
 20:22 And now see, I, bound in the Spirit, go on to Jerusalem, and do not know what will meet me there,
 
 20:23 except that the Holy Spirit in all the cities witnesses and says, Bonds and trouble wait for me there.
 
-20:24 But I regard none of that. I also do not hold my life itself dear, so that I complete my course with joy, and the office that I have received from the Lord Jhesu, to witness the Gospel of the grace of God.
+20:24 But I regard none of that. I also do not hold my life itself dear, so that I complete my course with joy, and the office that I have received from the Lord Jhesus, to witness the Gospel of the grace of God.
 
 20:25 And now see, I know that you will see my face no more, all you through whom I have gone, and have preached the kingdom of God.
 
@@ -69003,7 +69003,7 @@ NOTE: Paulus' exhortation to the elders, etc.
 
 20:34 For you yourselves know that these hands have served for my need, and for those who have been with me.
 
-20:35 I have shown you everything, that one must work thus, and take up the weak, and think of the word of the Lord Jhesu, that he has said, Giving is more blessed than taking.
+20:35 I have shown you everything, that one must work thus, and take up the weak, and think of the word of the Lord Jhesus, that he has said, Giving is more blessed than taking.
 
 20:36 And when he had said such, he knelt down, and prayed with them all.
 
@@ -69040,7 +69040,7 @@ NOTE: Philippus.
 
 21:12 But when we heard such, we, and those who were of that same place, asked him that he not go up to Jerusalem.
 
-21:13 But Paulus answered, What are you doing, that you weep, and break my heart? For I am ready not to let myself be bound alone, but also to die at Jerusalem, for the sake of the name of the Lord Jhesu.
+21:13 But Paulus answered, What are you doing, that you weep, and break my heart? For I am ready not to let myself be bound alone, but also to die at Jerusalem, for the sake of the name of the Lord Jhesus.
 
 21:14 But when he would not let himself be persuaded, we kept silent, and said, The Lord's will be done.
 
@@ -69356,7 +69356,7 @@ NOTE: Agrippas.
 
 25:18 Of whom, when the accusers stepped up, they brought up no cause of which I had expected.
 
-25:19 But they had some questions against him, of their superstition, and of a deceased Jhesu, of whom Paulus said that he lived.
+25:19 But they had some questions against him, of their superstition, and of a deceased Jhesus, of whom Paulus said that he lived.
 
 25:20 But when I did not understand the question, I said whether he would travel to Jerusalem, and there let himself be judged over it.
 
@@ -69399,7 +69399,7 @@ NOTE: Sect of the Pharisees.
 
 26:8 Why is it judged unbelievable among you, that God raises the dead?
 
-26:9 Indeed I also meant within myself that I had to do much against the name of Jhesu of Nazareth,
+26:9 Indeed I also meant within myself that I had to do much against the name of Jhesus of Nazareth,
 
 26:10 as I have also done at Jerusalem, when I shut many saints into the prison, over which I received power from the high priests, and when they were slain, I helped speak the verdict.
 
@@ -69597,7 +69597,7 @@ NOTE: Who are now called a constellation in heaven, were held by the heathen as 
 
 28:22 Yet we will hear from you what you hold. For of this sect it is known to us that it is contradicted at all ends.
 
-28:23 And when they appointed him a day, many came to him in the lodging, to whom he laid out and witnessed the kingdom of God, and preached to them of Jhesu, out of the law of Moses and out of the prophets, from early morning until the evening.
+28:23 And when they appointed him a day, many came to him in the lodging, to whom he laid out and witnessed the kingdom of God, and preached to them of Jhesus, out of the law of Moses and out of the prophets, from early morning until the evening.
 
 28:24 And some fell to what he said. But some did not believe.
 
@@ -69613,7 +69613,7 @@ NOTE: Who are now called a constellation in heaven, were held by the heathen as 
 
 28:30 But Paulus stayed two years in his own hired lodging, and received all who came in to him,
 
-28:31 preached the kingdom of God, and taught of the Lord Jhesu, with all boldness, unforbidden. End of the Acts of the Apostles.
+28:31 preached the kingdom of God, and taught of the Lord Jhesus, with all boldness, unforbidden. End of the Acts of the Apostles.
 
 XREF: Jesa. 6.
 
@@ -69624,7 +69624,7 @@ XREF: Jesa. 6.
 
 ## Romans 1
 
-1:1 Paulus, a servant of Jhesu Christi, called to be an apostle, set apart to preach the Gospel of God,
+1:1 Paulus, a servant of Jhesus Christ, called to be an apostle, set apart to preach the Gospel of God,
 
 NOTE: Signature.
 
@@ -69634,17 +69634,17 @@ NOTE: Signature.
 
 1:4 and powerfully shown a Son of God according to the Spirit who sanctifies, since the time he is risen from the dead, namely, Jhesus Christ our Lord,
 
-NOTE: The Spirit of God is given after Christus's ascension. From then on he sanctifies the Christians and transfigures Christum in all the world, that he is God's Son with all power, in words, wonders, and signs.
+NOTE: The Spirit of God is given after Christus's ascension. From then on he sanctifies the Christians and transfigures Christ in all the world, that he is God's Son with all power, in words, wonders, and signs.
 
 1:5 Through whom we have received grace and apostle-office among all Gentiles, to set up the obedience of faith, under his name,
 
-1:6 Of whom you in part also are, who are called by Jhesu Christo.
+1:6 Of whom you in part also are, who are called by Jhesus Christ.
 
-1:7 To all who are at Rome, the dearest of God, and called saints. Grace be with you and peace, from God our Father, and the Lord Jhesu Christo.
+1:7 To all who are at Rome, the dearest of God, and called saints. Grace be with you and peace, from God our Father, and the Lord Jhesus Christ.
 
 NOTE: Address. Greeting.
 
-1:8 First of all, I thank my God through Jhesum Christ on behalf of you all, that one speaks of your faith in all the world.
+1:8 First of all, I thank my God through Jhesus Christ on behalf of you all, that one speaks of your faith in all the world.
 
 NOTE: Expression of respect.
 
@@ -69662,7 +69662,7 @@ NOTE: Expression of respect.
 
 1:15 Therefore, as much as is in me, I am inclined to preach the Gospel also to you at Rome.
 
-1:16 For I am not ashamed of the Gospel of Christo. For it is a power of God that saves all who believe in it, the Jews chiefly and also the Greeks.
+1:16 For I am not ashamed of the Gospel of Christ. For it is a power of God that saves all who believe in it, the Jews chiefly and also the Greeks.
 
 1:17 Since in it is revealed the righteousness that avails before God, which comes from faith into faith, as it is written, The righteous one shall live by his faith.
 
@@ -69755,7 +69755,7 @@ NOTE: The natural law is: What you want done to you and spared you by another, t
 
 2:15 in that they show that the work of the Law is written in their heart, since their conscience bears them witness, and also the thoughts, which accuse or excuse among one another,
 
-2:16 on the day when God will judge the hidden things of humans through Jhesum Christ, according to my Gospel.
+2:16 on the day when God will judge the hidden things of humans through Jhesus Christ, according to my Gospel.
 
 2:17 But see, you are called a Jew, and rely on the Law, and boast of God,
 
@@ -69840,19 +69840,19 @@ NOTE: Dauid says, Against you alone have I sinned and done evil before you, so t
 
 3:21 But now, without any adding of the Law, the righteousness that avails before God is revealed and witnessed, through the Law and the Prophets.
 
-3:22 But I speak of such righteousness before God, which comes through faith in Jhesum Christ, to all and upon all who believe.
+3:22 But I speak of such righteousness before God, which comes through faith in Jhesus Christ, to all and upon all who believe.
 
 3:23 For there is no distinction here. They are, all together, sinners, and lack the glory that they ought to have in God,
 
-NOTE: Mark this, where he says (They are all sinners, and so on). This is the chief piece and the center of this epistle and of the whole Scripture, namely, that everything is sin which is not redeemed through the blood of Christi and becomes righteous in faith. Therefore take hold of this text well, for here lies overthrown all merit and glory of works, as he himself says here, and there remains, alone, the pure grace and honor of God.
+NOTE: Mark this, where he says (They are all sinners, and so on). This is the chief piece and the center of this epistle and of the whole Scripture, namely, that everything is sin which is not redeemed through the blood of Christ and becomes righteous in faith. Therefore take hold of this text well, for here lies overthrown all merit and glory of works, as he himself says here, and there remains, alone, the pure grace and honor of God.
 
-3:24 and become righteous without merit by his grace, through the redemption that has come about through Christo Jhesu,
+3:24 and become righteous without merit by his grace, through the redemption that has come about through Christ Jhesus,
 
 3:25 whom God has set before as a throne of grace, through faith in his blood, so that he might present the righteousness that avails before him, in that he forgives sin, which until now had remained under divine patience,
 
 NOTE: Neither the Law nor any good work could take sin away. Christus and forgiveness had to do it.
 
-3:26 so that he might present, at these times, the righteousness that avails before him, so that he alone may be righteous, and make righteous the one who is of faith in Jhesu.
+3:26 so that he might present, at these times, the righteousness that avails before him, so that he alone may be righteous, and make righteous the one who is of faith in Jhesus.
 
 3:27 Where does the boast remain now? It is out. Through what Law? Through the law of works? Not so, but through the law of faith.
 
@@ -69929,14 +69929,14 @@ XREF: Gen. 15.
 
 4:23 But that is not written alone for his sake, that it is reckoned to him,
 
-4:24 But also for our sake, to whom it shall be reckoned, if we believe in him who has raised our Lord Jhesum from the dead,
+4:24 But also for our sake, to whom it shall be reckoned, if we believe in him who has raised our Lord Jhesus from the dead,
 
 4:25 Who is given over for the sake of our sins, and raised for the sake of our righteousness.
 
 
 ## Romans 5
 
-5:1 Now since we have become righteous through faith, we have peace with God through our Lord Jhesu Christ,
+5:1 Now since we have become righteous through faith, we have peace with God through our Lord Jhesus Christ,
 
 5:2 Through whom we also have an access in faith to this grace in which we stand, and boast of the hope of the coming glory that God shall give.
 
@@ -69958,7 +69958,7 @@ NOTE: Experience is when one is well tested, and can speak of it as one who has 
 
 5:10 For if we are reconciled to God through the death of his Son when we were still enemies, much more will we be saved through his life, now that we are reconciled?
 
-5:11 But not alone that, but we also boast of God through our Lord Jhesum Christ, through whom we have now received the reconciliation.
+5:11 But not alone that, but we also boast of God through our Lord Jhesus Christ, through whom we have now received the reconciliation.
 
 NOTE: That God is ours, and we are his, and have all goods in common from him and with him, in all confidence.
 
@@ -69970,13 +69970,13 @@ NOTE: That God is ours, and we are his, and have all goods in common from him an
 
 NOTE: As Adam has ruined us with another's sin, without our guilt, so Christus has saved us with another's grace, without our merit.
 
-5:15 But it does not hold with the gift as with the sin. For if through one's sin many have died, then much more has God's grace and gift befallen many richly, through Jhesum Christ, who was the one human in grace.
+5:15 But it does not hold with the gift as with the sin. For if through one's sin many have died, then much more has God's grace and gift befallen many richly, through Jhesus Christ, who was the one human in grace.
 
 NOTE: Grace.
 
 5:16 And the gift is not alone over one sin, as through the one sinner's one sin all ruin came. For the verdict has come out of one sin to damnation, but the gift helps also out of many sins to righteousness.
 
-5:17 For if for the sake of the one's sin death has reigned through the one, much more will those who receive the fullness of grace and of the gifts to righteousness reign in life, through one, Jhesu Christ.
+5:17 For if for the sake of the one's sin death has reigned through the one, much more will those who receive the fullness of grace and of the gifts to righteousness reign in life, through one, Jhesus Christ.
 
 NOTE: Mark that he speaks here of inherited sin, which has come from Adam's disobedience, from which everything that is in us is sinful.
 
@@ -69990,7 +69990,7 @@ NOTE: As Adam's sin has become our own, so Christus's righteousness has become o
 
 5:20 But the Law has come in beside, so that sin might become mightier. But where sin has become mighty, there grace has yet become much mightier,
 
-5:21 So that, just as sin has reigned unto death, so grace also may reign through righteousness unto eternal life, through Jhesum Christ.
+5:21 So that, just as sin has reigned unto death, so grace also may reign through righteousness unto eternal life, through Jhesus Christ.
 
 
 ## Romans 6
@@ -69999,7 +69999,7 @@ NOTE: As Adam's sin has become our own, so Christus's righteousness has become o
 
 6:2 Let that be far. How should we want to live in sins, we who have died away?
 
-6:3 Do you not know that all of us who are baptized into Jhesum Christ are baptized into his death?
+6:3 Do you not know that all of us who are baptized into Jhesus Christ are baptized into his death?
 
 NOTE: That we also (like him) die. For we do not die away from sin entirely unless the flesh also dies bodily.
 
@@ -70011,13 +70011,13 @@ NOTE: That we also (like him) die. For we do not die away from sin entirely unle
 
 6:7 For whoever has died is justified from sins.
 
-6:8 But if we have died with Christo, then we believe that we will also live with him.
+6:8 But if we have died with Christ, then we believe that we will also live with him.
 
 6:9 And know that Christus, raised from the dead, from now on does not die; death will from now on not reign over him.
 
 6:10 For that he has died, he has died to sin, once for all. But that he lives, he lives to God.
 
-6:11 So you too, hold yourselves for this, that you have died to sin, and live to God in Christo Jhesu our Lord.
+6:11 So you too, hold yourselves for this, that you have died to sin, and live to God in Christ Jhesus our Lord.
 
 6:12 So now do not let sin reign in your mortal body, to render obedience to it in its lusts.
 
@@ -70043,7 +70043,7 @@ NOTE: Mark: the saints still have evil lusts in the flesh, which they do not fol
 
 6:22 But now that you are free from sin, and have become God's servants, you have your fruit, that you become holy, but the end, eternal life.
 
-6:23 For death is the wages of sins, but the gift of God is eternal life in Christo Jhesu our Lord.
+6:23 For death is the wages of sins, but the gift of God is eternal life in Christ Jhesus our Lord.
 
 
 ## Romans 7
@@ -70054,7 +70054,7 @@ NOTE: Mark: the saints still have evil lusts in the flesh, which they do not fol
 
 7:3 Now if she is with another man while the husband lives, she is called an adulteress. But if the husband dies, she is free from the Law, so that she is not an adulteress if she is with another man.
 
-7:4 So also, my brothers, you are put to death to the Law through the body of Christi, that you are with another, namely with him who is raised from the dead, so that we may bring God fruit.
+7:4 So also, my brothers, you are put to death to the Law through the body of Christ, that you are with another, namely with him who is raised from the dead, so that we may bring God fruit.
 
 NOTE: The old human has the conscience as his own with sins, as a husband his wife. But when the old human dies through grace, the conscience becomes free from sins, so that the Law also can no longer reproach it with the sin and make it subject to the old human.
 
@@ -70104,16 +70104,16 @@ NOTE: Inward human means here the spirit born of grace, which in the saints figh
 
 NOTE: Death he calls here the misery and the toil in the fight with sin. As in Exo. 8 Pharao says, Take this death (that was the locusts) from me.
 
-7:25 I thank God through Jhesum Christ our Lord. So now I serve with the mind the law of God, but with the flesh the law of sins.
+7:25 I thank God through Jhesus Christ our Lord. So now I serve with the mind the law of God, but with the flesh the law of sins.
 
 
 ## Romans 8
 
-8:1 So now there is nothing damnable in those who are in Christo Jhesu, who do not walk according to the flesh, but according to the Spirit.
+8:1 So now there is nothing damnable in those who are in Christ Jhesus, who do not walk according to the flesh, but according to the Spirit.
 
 NOTE: Although sin still rages in the flesh, yet it does not condemn, because the Spirit is righteous and fights against it. Where that same Spirit is not, there the Law is weakened through the flesh and transgressed, so that it is impossible that the Law should help the human, except only to sin and death. Therefore God sent his Son, and loaded our sins upon him, and so helped us fulfill the Law, through his Spirit.
 
-8:2 For the law of the Spirit, who makes alive in Christo Jhesu, has made me free from the Law of sins and of death.
+8:2 For the law of the Spirit, who makes alive in Christ Jhesus, has made me free from the Law of sins and of death.
 
 8:3 For what was impossible for the Law (since it was weakened through the flesh), that God did, and sent his Son in the form of the sinful flesh, and condemned sin in the flesh through sin,
 
@@ -70133,7 +70133,7 @@ NOTE: To be fleshly minded is that one asks nothing after God, or does not heed 
 
 8:10 But if Christus is in you, then the body is indeed dead for the sake of sin, but the Spirit is the life for the sake of righteousness.
 
-8:11 Now if the Spirit of him who has raised Jhesum from the dead dwells in you, then that same one who has raised Christum from the dead will also make your mortal bodies alive, for the sake of this, that his Spirit dwells in you.
+8:11 Now if the Spirit of him who has raised Jhesus from the dead dwells in you, then that same one who has raised Christ from the dead will also make your mortal bodies alive, for the sake of this, that his Spirit dwells in you.
 
 8:12 So now, dear brothers, we are debtors, not to the flesh, that we should live according to the flesh.
 
@@ -70145,7 +70145,7 @@ NOTE: To be fleshly minded is that one asks nothing after God, or does not heed 
 
 8:16 That same Spirit gives witness to our spirit that we are God's children.
 
-8:17 But if we are children, then we are also heirs, namely, God's heirs, and co-heirs of Christi, if indeed we suffer with him, so that we may also be lifted up with him into the glory.
+8:17 But if we are children, then we are also heirs, namely, God's heirs, and co-heirs of Christ, if indeed we suffer with him, so that we may also be lifted up with him into the glory.
 
 8:18 For I hold it for this, that the suffering of this time is not worth the glory that shall be revealed in us.
 
@@ -70191,18 +70191,18 @@ NOTE: Like a woman in the pains of childbirth.
 
 8:38 For I am certain that neither death nor life, neither angels nor principality, nor power, neither things present nor things to come,
 
-8:39 neither high nor deep nor any other creature can separate us from the love of God that is in Christo Jhesu our Lord.
+8:39 neither high nor deep nor any other creature can separate us from the love of God that is in Christ Jhesus our Lord.
 
 XREF: Psal. 44.
 
 
 ## Romans 9
 
-9:1 I say the truth in Christo, and do not lie, of which my conscience gives me witness in the Holy Spirit,
+9:1 I say the truth in Christ, and do not lie, of which my conscience gives me witness in the Holy Spirit,
 
 9:2 That I have great sadness and pain without ceasing in my heart.
 
-9:3 I have wished to be banned from Christo, for my brothers, who are my kinsmen according to the flesh,
+9:3 I have wished to be banned from Christ, for my brothers, who are my kinsmen according to the flesh,
 
 9:4 who are of Jsrael, to whom belongs the childship, and the glory, and the covenant, and the Law, and the service of God, and the promise,
 
@@ -70295,17 +70295,17 @@ XREF: Jesa. 28.
 
 NOTE: That is, he avoids through outward works the outward punishment of the Law. But that is nothing before God.
 
-10:6 But the righteousness from faith speaks thus: Do not say in your heart, Who will go up to heaven? (That is nothing other than to fetch Christum down)
+10:6 But the righteousness from faith speaks thus: Do not say in your heart, Who will go up to heaven? (That is nothing other than to fetch Christ down)
 
 NOTE: Whoever does not believe that Christus has died and is risen, to make us righteous from sins, he speaks, Who has gone up to heaven, and gone down into the deep? But those do that who want to become righteous with works and not with faith, although they also say so with the mouth, but not in the heart. The emphasis is on the word, in the heart.
 
-10:7 Or, who will go down into the deep? (That is nothing other than to fetch Christum from the dead)
+10:7 Or, who will go down into the deep? (That is nothing other than to fetch Christ from the dead)
 
 10:8 But what does it say? The word is near you, namely in your mouth, and in your heart. This is the word of faith that we preach.
 
 XREF: Leu. 18; Deut. 30.
 
-10:9 For if you confess with your mouth Jhesum, that he is the Lord, and believe in your heart that God has raised him from the dead, then you will be saved.
+10:9 For if you confess with your mouth Jhesus, that he is the Lord, and believe in your heart that God has raised him from the dead, then you will be saved.
 
 10:10 For if one believes from the heart, then one becomes righteous. And if one confesses with the mouth, then one is saved.
 
@@ -70445,13 +70445,13 @@ NOTE: St. Paulus here calls all offerings, works, services of God unreasonable w
 
 12:4 For in the same manner as we have many members in one body, but all members do not have the same business,
 
-12:5 So we many are one body in Christo, but among one another each is the other's member,
+12:5 So we many are one body in Christ, but among one another each is the other's member,
 
 12:6 And have various gifts according to the grace that is given to us.
 
 12:7 If anyone has prophecy, let it be like faith. If anyone has an office, let him wait on the office. If anyone teaches, let him wait on the teaching.
 
-NOTE: All prophecy that leads to works, and not purely to Christum as the one comfort, however costly it is, is yet not like faith. Such as are the revelation of the poltergeists, the masses, pilgrimages, fasting, and seeking the service of saints.
+NOTE: All prophecy that leads to works, and not purely to Christ as the one comfort, however costly it is, is yet not like faith. Such as are the revelation of the poltergeists, the masses, pilgrimages, fasting, and seeking the service of saints.
 
 NOTE: One teaches those who do not know it, and admonishes those who know it beforehand.
 
@@ -70524,7 +70524,7 @@ XREF: Exod. 20; Leu. 19.
 
 13:13 Let us walk honorably, as in the day, not in gluttony and drunkenness, not in chambers and lewdness, not in quarreling and envy,
 
-13:14 But put on the Lord Jhesu Christ. And wait on the body, yet so that it does not become lustful.
+13:14 But put on the Lord Jhesus Christ. And wait on the body, yet so that it does not become lustful.
 
 NOTE: That is, do not torment the body beyond strength with unbearable holiness, of waking, fasting, freezing, as the hypocrites do.
 
@@ -70553,7 +70553,7 @@ NOTE: That is, let him not waver and doubt in his conscience, but be sure that b
 
 14:9 For to this end Christus also has died and risen, and become alive again, that he may be Lord over dead and living.
 
-14:10 But you, why do you judge your brother? Or you other, why do you despise your brother? We will all be presented before the judgment seat of Christi,
+14:10 But you, why do you judge your brother? Or you other, why do you despise your brother? We will all be presented before the judgment seat of Christ,
 
 14:11 According as it is written, As truly as I live, says the LORD, to me shall all knees be bowed, and all tongues shall confess God.
 
@@ -70563,7 +70563,7 @@ NOTE: So Christus must be right God, since such shall happen before his judgment
 
 14:13 Therefore let us no longer judge one another, but judge this much more, that no one set before his brother a stumbling or offense.
 
-14:14 I know and am certain of it in the Lord Jhesu that nothing is common in itself, except to him who reckons it for common, to that same one it is common.
+14:14 I know and am certain of it in the Lord Jhesus that nothing is common in itself, except to him who reckons it for common, to that same one it is common.
 
 NOTE: It is just as much as unclean, as that which is not consecrated or sanctified.
 
@@ -70575,7 +70575,7 @@ NOTE: The Gospel is our treasure. That this same is slandered is brought about b
 
 14:17 For the kingdom of God is not eating and drinking, but righteousness and peace and joy in the Holy Spirit.
 
-14:18 Whoever serves Christo in this is pleasing to God and worthy to humans.
+14:18 Whoever serves Christ in this is pleasing to God and worthy to humans.
 
 14:19 Therefore let us strive after that which serves for peace, and what serves for betterment among one another.
 
@@ -70602,9 +70602,9 @@ NOTE: This chapter speaks of those frail in life, such as those who fall into op
 
 15:4 But what is written beforehand is written for our teaching, so that through patience and comfort of the Scripture we may have hope.
 
-15:5 But may the God of patience and of comfort give you that you be of one mind among one another, according to Jhesu Christ,
+15:5 But may the God of patience and of comfort give you that you be of one mind among one another, according to Jhesus Christ,
 
-15:6 So that you with one accord, with one mouth, may praise God and the Father of our Lord Jhesu Christi.
+15:6 So that you with one accord, with one mouth, may praise God and the Father of our Lord Jhesus Christ.
 
 15:7 Therefore take one another up, just as Christus has taken you up to God's praise.
 
@@ -70634,15 +70634,15 @@ NOTE: That is, even if you do not need my writing, yet my office, which I have f
 
 15:15 But I have nevertheless dared it, and wanted to write you something, dear brothers, to remind you, for the sake of the grace that is given me by God,
 
-15:16 That I shall be a servant of Christi among the Gentiles, to offer the Gospel of God, so that the Gentiles may become an offering acceptable to God, sanctified through the Holy Spirit.
+15:16 That I shall be a servant of Christ among the Gentiles, to offer the Gospel of God, so that the Gentiles may become an offering acceptable to God, sanctified through the Holy Spirit.
 
-15:17 Therefore I can boast in Jhesu Christ that I serve God.
+15:17 Therefore I can boast in Jhesus Christ that I serve God.
 
 NOTE: That is, that I am his priest.
 
 15:18 For I would not dare to speak anything if Christus did not work that same thing through me, to bring the Gentiles to obedience, through word and work,
 
-15:19 through power of the signs and wonders, and through power of the Spirit of God, so that from Jerusalem on and round about as far as Illyricum I have filled everything with the Gospel of Christi.
+15:19 through power of the signs and wonders, and through power of the Spirit of God, so that from Jerusalem on and round about as far as Illyricum I have filled everything with the Gospel of Christ.
 
 15:20 And have made it my special effort to preach the Gospel where Christus's name was not known, so that I would not build on another's foundation,
 
@@ -70670,9 +70670,9 @@ NOTE: Mark the apostolic manner, how courteously and neatly St. Paulus seeks thi
 
 NOTE: That is, faithfully and well safeguarded, handed over.
 
-15:29 But I know that when I come to you, I will come with full blessing of the Gospel of Christi.
+15:29 But I know that when I come to you, I will come with full blessing of the Gospel of Christ.
 
-15:30 But I admonish you, dear brothers, through our Lord Jhesu Christ and through the love of the Spirit, that you help me fight, with praying for me to God,
+15:30 But I admonish you, dear brothers, through our Lord Jhesus Christ and through the love of the Spirit, that you help me fight, with praying for me to God,
 
 15:31 So that I may be rescued from the unbelievers in Judea, and that my service which I do toward Jerusalem may become acceptable to the saints,
 
@@ -70687,21 +70687,21 @@ NOTE: That is, faithfully and well safeguarded, handed over.
 
 16:2 That you take her up in the Lord, as is fitting for the saints, and give her assistance in every business in which she needs you. For she has also given assistance to many, also to me myself.
 
-16:3 Greet Priscan and Aquilan, my helpers in Christo Jhesu,
+16:3 Greet Priscan and Aquilan, my helpers in Christ Jhesus,
 
 16:4 who have given their necks for my life, whom not alone I thank, but all congregations among the Gentiles.
 
-16:5 Also greet the congregation in their house. Greet Epenetum, my dearest, who is the firstling among those of Achaia in Christo.
+16:5 Also greet the congregation in their house. Greet Epenetum, my dearest, who is the firstling among those of Achaia in Christ.
 
 16:6 Greet Mariam, who has had much toil and labor with us.
 
-16:7 Greet Andronicum and Junian, my kinsmen and my fellow prisoners, who are renowned apostles, and have been in Christo before me.
+16:7 Greet Andronicum and Junian, my kinsmen and my fellow prisoners, who are renowned apostles, and have been in Christ before me.
 
 16:8 Greet Amplian, my dear one in the Lord.
 
-16:9 Greet Vrban, our helper in Christo, and Stachyn, my dear one.
+16:9 Greet Vrban, our helper in Christ, and Stachyn, my dear one.
 
-16:10 Greet Apellen, the proven in Christo. Greet those who are of Aristobuli's household.
+16:10 Greet Apellen, the proven in Christ. Greet those who are of Aristobuli's household.
 
 16:11 Greet Herodionem, my kinsman. Greet those who are of Narcissus's household, in the Lord.
 
@@ -70713,17 +70713,17 @@ NOTE: That is, faithfully and well safeguarded, handed over.
 
 16:15 Greet Philologum and Julian, Nereum and his sister, and Olympan, and all the saints with them.
 
-16:16 Greet one another with the holy kiss. The congregations of Christi greet you.
+16:16 Greet one another with the holy kiss. The congregations of Christ greet you.
 
 16:17 But I admonish you, dear brothers, that you watch out for those who bring about division and offense beside the teaching that you have learned, and turn away from them.
 
 NOTE: That is said against all kinds of human teaching.
 
-16:18 For such do not serve the Lord Jhesu Christo, but their belly, and through sweet words and splendid speech they lead astray the innocent hearts.
+16:18 For such do not serve the Lord Jhesus Christ, but their belly, and through sweet words and splendid speech they lead astray the innocent hearts.
 
 16:19 For your obedience has gone out among everyone. Therefore I rejoice over you. But I want you to be wise toward the good, but simple toward the evil.
 
-16:20 But the God of peace tread Satan under your feet shortly. The grace of our Lord Jhesu Christi be with you.
+16:20 But the God of peace tread Satan under your feet shortly. The grace of our Lord Jhesus Christ be with you.
 
 16:21 Timotheus my helper greets you, and Lucius, and Jason, and Sosipater, my kinsmen.
 
@@ -70731,13 +70731,13 @@ NOTE: That is said against all kinds of human teaching.
 
 16:23 Gaius greets you, host of me and of the whole congregation. Erastus, the city's treasurer, greets you, and Quartus the brother.
 
-16:24 The grace of our Lord Jhesu Christi be with you all, Amen.
+16:24 The grace of our Lord Jhesus Christ be with you all, Amen.
 
-16:25 But to him who can strengthen you, according to my Gospel and preaching of Jhesu Christ, through which the mystery is revealed that has been kept silent from the world on,
+16:25 But to him who can strengthen you, according to my Gospel and preaching of Jhesus Christ, through which the mystery is revealed that has been kept silent from the world on,
 
 16:26 But now revealed, also made known through the writing of the prophets, out of command of the eternal God, to set up the obedience of faith among all Gentiles,
 
-16:27 To that same God, who alone is wise, be honor through Jhesu Christ in eternity, Amen. To the Romans. Sent from Corinth by Pheben, who was in the service of the congregation at Kenchrea.
+16:27 To that same God, who alone is wise, be honor through Jhesus Christ in eternity, Amen. To the Romans. Sent from Corinth by Pheben, who was in the service of the congregation at Kenchrea.
 
 
 # 1 Corinthians
@@ -70746,35 +70746,35 @@ NOTE: That is said against all kinds of human teaching.
 
 ## 1 Corinthians 1
 
-1:1 Paulus, called to be an apostle of Jhesu Christi through the will of God, and brother Sosthenes.
+1:1 Paulus, called to be an apostle of Jhesus Christ through the will of God, and brother Sosthenes.
 
 NOTE: Signature.
 
 NOTE: Sosthenes.
 
-1:2 To the congregation of God at Corinth, to the sanctified in Christo Jhesu, to the called saints, together with all those who call upon the name of our Lord Jhesu Christi in all their and our places.
+1:2 To the congregation of God at Corinth, to the sanctified in Christ Jhesus, to the called saints, together with all those who call upon the name of our Lord Jhesus Christ in all their and our places.
 
 NOTE: Address.
 
-1:3 Grace be with you and peace, from God our Father, and the Lord Jhesu Christo.
+1:3 Grace be with you and peace, from God our Father, and the Lord Jhesus Christ.
 
 NOTE: Greeting.
 
-1:4 I thank my God at all times on your behalf, for the grace of God that is given to you in Christo Jhesu,
+1:4 I thank my God at all times on your behalf, for the grace of God that is given to you in Christ Jhesus,
 
 1:5 That you are made rich through him in all pieces, in all teaching, and in all knowledge.
 
-1:6 As indeed the preaching of Christo has become powerful in you,
+1:6 As indeed the preaching of Christ has become powerful in you,
 
-1:7 So that you have no lack in any gift, and only wait for the revelation of our Lord Jhesu Christi,
+1:7 So that you have no lack in any gift, and only wait for the revelation of our Lord Jhesus Christ,
 
-1:8 who will also keep you firm until the end, that you be blameless on the day of our Lord Jhesu Christi.
+1:8 who will also keep you firm until the end, that you be blameless on the day of our Lord Jhesus Christ.
 
-1:9 For God is faithful, through whom you are called to the fellowship of his Son Jhesu Christi our Lord.
+1:9 For God is faithful, through whom you are called to the fellowship of his Son Jhesus Christ our Lord.
 
-NOTE: That is, you are co-heirs and co-partners of all the goods of Christi.
+NOTE: That is, you are co-heirs and co-partners of all the goods of Christ.
 
-1:10 But I admonish you, dear brothers, through the name of our Lord Jhesu Christi, that you all together carry on one speech, and do not let there be division among you, but hold firm to one another in one mind and in one opinion.
+1:10 But I admonish you, dear brothers, through the name of our Lord Jhesus Christ, that you all together carry on one speech, and do not let there be division among you, but hold firm to one another in one mind and in one opinion.
 
 NOTE: That you do not let yourselves be separated.
 
@@ -70790,7 +70790,7 @@ NOTE: That you do not let yourselves be separated.
 
 1:16 But I have also baptized Stephana's household. Beyond that I do not know whether I have baptized some others.
 
-1:17 For Christus has not sent me to baptize, but to preach the Gospel, not with clever words, so that the cross of Christi does not become nothing.
+1:17 For Christus has not sent me to baptize, but to preach the Gospel, not with clever words, so that the cross of Christ does not become nothing.
 
 1:18 For the word of the cross is a foolishness to those who are lost, but to us who are saved it is a power of God.
 
@@ -70806,7 +70806,7 @@ XREF: Jesa. 29; Jesa. 33.
 
 1:23 But we preach the crucified Christ, to the Jews an offense, and to the Greeks a foolishness,
 
-1:24 But to those who are called, both Jews and Greeks, we preach Christum, divine power and divine wisdom.
+1:24 But to those who are called, both Jews and Greeks, we preach Christ, divine power and divine wisdom.
 
 1:25 For the divine foolishness is wiser than humans are, and the divine weakness is stronger than humans are.
 
@@ -70820,7 +70820,7 @@ NOTE: Divine foolishness and weakness is the Gospel, which before the clever is 
 
 1:29 So that no flesh may boast before him.
 
-1:30 From whom you also come in Christo Jhesu, who is made for us by God into wisdom, and into righteousness, and into sanctification, and into redemption.
+1:30 From whom you also come in Christ Jhesus, who is made for us by God into wisdom, and into righteousness, and into sanctification, and into redemption.
 
 1:31 So that (as it is written) whoever boasts, let him boast of the LORD.
 
@@ -70831,7 +70831,7 @@ XREF: Jere. 9.
 
 2:1 And I, dear brothers, when I came to you, did not come with high words or high wisdom, to proclaim to you the divine preaching.
 
-2:2 For I did not hold myself to know anything among you except alone Jhesum Christum, the crucified.
+2:2 For I did not hold myself to know anything among you except alone Jhesus Christ, the crucified.
 
 2:3 And I was with you in weakness, and in fear, and in great trembling,
 
@@ -70878,7 +70878,7 @@ XREF: Jesa. 40.
 
 ## 1 Corinthians 3
 
-3:1 And I, dear brothers, could not speak with you as with spiritual ones, but as with fleshly ones, as with young children in Christo.
+3:1 And I, dear brothers, could not speak with you as with spiritual ones, but as with fleshly ones, as with young children in Christ.
 
 3:2 Milk I have given you to drink, and not food. For you could not yet, nor can you yet now,
 
@@ -70926,7 +70926,7 @@ NOTE: Therefore no human has power to make laws over the Christians, to bind the
 
 3:22 whether Paulus or Apollo, whether Kephas or the world, whether the life or the death, whether the present or the coming, everything is yours,
 
-3:23 But you are Christi's, but Christus is God's.
+3:23 But you are Christ's, but Christus is God's.
 
 XREF: 2. Cor. 6; Job. 5; Psal. 94.
 
@@ -70955,7 +70955,7 @@ NOTE: Irony. He mocks them, and means the opposite.
 
 4:9 But I hold that God has set us apostles forth as the very least, as given over to death. For we have become a spectacle to the world, and to the angels, and to humans.
 
-4:10 We are fools for Christus's sake, but you are clever in Christo. We weak, but you strong. You glorious, but we despised.
+4:10 We are fools for Christus's sake, but you are clever in Christ. We weak, but you strong. You glorious, but we despised.
 
 4:11 Up to this hour we suffer hunger and thirst, and are naked, and are beaten, and have no certain place,
 
@@ -70967,11 +70967,11 @@ NOTE: Curse, in Greek Katharma, sweeping-offering, Peripsema, in Latin piaculum,
 
 4:14 I do not write such things to shame you, but I admonish you as my dear children.
 
-4:15 For even if you had ten thousand tutors in Christo, yet you do not have many fathers. For I have begotten you in Christo Jhesu through the Gospel.
+4:15 For even if you had ten thousand tutors in Christ, yet you do not have many fathers. For I have begotten you in Christ Jhesus through the Gospel.
 
 4:16 Therefore I admonish you, be my followers.
 
-4:17 For that same reason I have sent Timotheum to you, who is my dear and faithful son in the Lord, that he may remind you of my ways that are in Christo, just as I teach at all ends in all congregations.
+4:17 For that same reason I have sent Timotheum to you, who is my dear and faithful son in the Lord, that he may remind you of my ways that are in Christ, just as I teach at all ends in all congregations.
 
 NOTE: Timotheus.
 
@@ -70992,9 +70992,9 @@ NOTE: Timotheus.
 
 5:3 I indeed, as one who is not there with the body, yet present with the spirit, have already, as present, resolved over him who has done such a thing thus,
 
-5:4 in the name of our Lord Jhesu Christi, in your assembly with my spirit, and with the power of our Lord Jhesu Christi,
+5:4 in the name of our Lord Jhesus Christ, in your assembly with my spirit, and with the power of our Lord Jhesus Christ,
 
-5:5 to give him over to Satan, to the ruin of the flesh, so that the spirit may be saved on the day of the Lord Jhesu.
+5:5 to give him over to Satan, to the ruin of the flesh, so that the spirit may be saved on the day of the Lord Jhesus.
 
 5:6 Your boasting is not fine. Do you not know that a little sourdough sours the whole dough?
 
@@ -71041,7 +71041,7 @@ NOTE: Those are the Gentiles, whom one does not admit with the Christians to Chr
 
 6:10 nor the thieves, nor the greedy, nor the drunkards, nor the slanderers, nor the robbers will inherit the kingdom of God.
 
-6:11 And such some of you have been. But you are washed off, you are sanctified, you have become righteous, through the name of the Lord Jhesu, and through the Spirit of our God.
+6:11 And such some of you have been. But you are washed off, you are sanctified, you have become righteous, through the name of the Lord Jhesus, and through the Spirit of our God.
 
 6:12 I have power for it all, but not all profits. I have power for it all, but nothing shall take me captive.
 
@@ -71049,7 +71049,7 @@ NOTE: Those are the Gentiles, whom one does not admit with the Christians to Chr
 
 6:14 But God has raised the Lord, and will also raise us up through his power.
 
-6:15 Do you not know that your bodies are Christi's members? Should I now take the members of Christi and make harlot-members out of them? Let that be far.
+6:15 Do you not know that your bodies are Christ's members? Should I now take the members of Christ and make harlot-members out of them? Let that be far.
 
 6:16 Or do you not know that whoever clings to the harlot is one body with her? For they will (he says) be two in one flesh.
 
@@ -71118,7 +71118,7 @@ NOTE: That is, let no one press that foreskin or circumcision is needful, but le
 
 7:21 If you are called a servant, do not worry yourself. Yet if you can become free, then use that much rather.
 
-7:22 For whoever is called a servant in the Lord is a freedman of the Lord. In the same way whoever is called a free man is a servant of Christi.
+7:22 For whoever is called a servant in the Lord is a freedman of the Lord. In the same way whoever is called a free man is a servant of Christ.
 
 7:23 You are dearly bought; do not become servants of humans.
 
@@ -71183,7 +71183,7 @@ NOTE: Here he begins to praise love toward the weak in faith.
 
 8:5 And although there are those who are named gods, whether in heaven or on earth (since there are many gods and many lords),
 
-8:6 Yet we have only one God, the Father, from whom are all things, and we in him, and one Lord Jhesu Christ, through whom are all things, and we through him.
+8:6 Yet we have only one God, the Father, from whom are all things, and we in him, and one Lord Jhesus Christ, through whom are all things, and we through him.
 
 8:7 But not everyone has the knowing. For some still make themselves a conscience over the idol, and eat it as idol-offering. By that their conscience, since it is so weak, is defiled.
 
@@ -71195,14 +71195,14 @@ NOTE: Here he begins to praise love toward the weak in faith.
 
 8:11 And so over your knowledge the weak brother will perish, for whose sake Christus has yet died.
 
-8:12 But when you sin thus against the brothers, and strike their weak conscience, you sin against Christo.
+8:12 But when you sin thus against the brothers, and strike their weak conscience, you sin against Christ.
 
 8:13 Therefore, if food offends my brother, I would never more eat meat, so that I would not offend my brother.
 
 
 ## 1 Corinthians 9
 
-9:1 Am I not an apostle? Am I not free? Have I not seen our Lord Jhesum Christum? Are you not my work in the Lord?
+9:1 Am I not an apostle? Am I not free? Have I not seen our Lord Jhesus Christ? Are you not my work in the Lord?
 
 9:2 If I am not an apostle to others, yet I am your apostle. For the seal of my apostle-office are you, in the Lord.
 
@@ -71228,7 +71228,7 @@ XREF: Deut. 25.
 
 9:11 If we sow for you the spiritual, is it a great thing if we reap your bodily?
 
-9:12 But if others are partakers of this power over you, why not much more we? But we have not used such power, but we endure all kinds of things, that we not make a hindrance to the Gospel of Christi.
+9:12 But if others are partakers of this power over you, why not much more we? But we have not used such power, but we endure all kinds of things, that we not make a hindrance to the Gospel of Christ.
 
 NOTE: See, the apostle spares the weakness in the others very much, so that he also restrains himself in everything for which he has power, as an apostle, and also the example of the other apostles for it.
 
@@ -71244,7 +71244,7 @@ XREF: Matt. 10.
 
 9:17 If I do it gladly, then I am rewarded. But if I do it ungladly, yet the office is commanded to me.
 
-9:18 What then now is my wage? Namely, that I preach the Gospel of Christi, and do that same freely for nothing, so that I do not misuse my freedom in the Gospel.
+9:18 What then now is my wage? Namely, that I preach the Gospel of Christ, and do that same freely for nothing, so that I do not misuse my freedom in the Gospel.
 
 NOTE: St. Paulus will not boast of his preaching, for that he owes. But that he preaches for nothing, without pay, that he holds for a special wage and boasting.
 
@@ -71252,7 +71252,7 @@ NOTE: St. Paulus will not boast of his preaching, for that he owes. But that he 
 
 9:20 To the Jews I have become as a Jew, so that I may win the Jews. To those who are under the Law I have become as under the Law, so that I may win those who are under the Law.
 
-9:21 To those who are without Law I have become as without Law (though I am yet not without Law before God, but am in the law of Christi), so that I may win those who are without Law.
+9:21 To those who are without Law I have become as without Law (though I am yet not without Law before God, but am in the law of Christ), so that I may win those who are without Law.
 
 9:22 To the weak I have become as a weak one, so that I may win the weak. I have become all kinds of things to everyone, so that everywhere I may indeed save some.
 
@@ -71289,7 +71289,7 @@ XREF: Exod. 17
 
 10:8 Also let us not commit fornication, as some among them committed fornication, and on one day twenty-three thousand fell.
 
-10:9 But also let us not tempt Christum, as some of them tempted him, and were destroyed by the serpents.
+10:9 But also let us not tempt Christ, as some of them tempted him, and were destroyed by the serpents.
 
 10:10 Also do not murmur, just as some of those murmured, and were destroyed by the destroyer.
 
@@ -71307,7 +71307,7 @@ NOTE: Therefore let no one despise the other, however strong or weak he is. Who 
 
 10:15 I speak as with the clever; judge what I say.
 
-10:16 The blessed cup that we bless, is that not the communion of the blood of Christi? The bread that we break, is that not the communion of the body of Christi?
+10:16 The blessed cup that we bless, is that not the communion of the blood of Christ? The bread that we break, is that not the communion of the body of Christ?
 
 10:17 For it is one bread, so we many are one body, since we are all partakers of one bread.
 
@@ -71352,7 +71352,7 @@ XREF: Psal. 24.
 
 ## 1 Corinthians 11
 
-11:1 Be my followers, just as I am of Christi.
+11:1 Be my followers, just as I am of Christ.
 
 11:2 I praise you, dear brothers, that you remember me in all pieces, and keep the manner just as I have given it to you.
 
@@ -71437,9 +71437,9 @@ NOTE: Who handles Christus's body and deals with it as if he regarded it no more
 
 12:2 You know that you have been Gentiles, and gone off to the dumb idols, as you were led.
 
-NOTE: That is, when you were Gentiles, you knew nothing, neither of Christo nor of the Holy Spirit. But now you should know the Spirit's gifts, without which no one knows Christum, but much rather curses him.
+NOTE: That is, when you were Gentiles, you knew nothing, neither of Christ nor of the Holy Spirit. But now you should know the Spirit's gifts, without which no one knows Christ, but much rather curses him.
 
-12:3 Therefore I make known to you that no one who speaks through the Spirit of God curses Jhesum. And no one can call Jhesum a Lord except through the Holy Spirit.
+12:3 Therefore I make known to you that no one who speaks through the Spirit of God curses Jhesus. And no one can call Jhesus a Lord except through the Holy Spirit.
 
 12:4 There are various gifts, but there is one Spirit.
 
@@ -71491,7 +71491,7 @@ NOTE: We drink one and the same sacrament, that we also receive one and the same
 
 12:26 And if one member suffers, then all members suffer with it. And if one member is held glorious, then all members rejoice with it.
 
-12:27 But you are the body of Christi and members, each one according to his part.
+12:27 But you are the body of Christ and members, each one according to his part.
 
 12:28 And God has set in the congregation first the apostles, second the prophets, third the teachers, after that the wonder-workers, after that the gifts to make healthy, helpers, governors, various tongues.
 
@@ -71672,23 +71672,23 @@ NOTE: For before reason, outside of Scripture, it is all foolish to hear.
 
 15:14 But if Christus is not risen, then our preaching is in vain, then your faith is also in vain.
 
-15:15 We would also be found false witnesses of God, that we had witnessed against God that he had raised Christum, whom he had not raised, since the dead do not rise.
+15:15 We would also be found false witnesses of God, that we had witnessed against God that he had raised Christ, whom he had not raised, since the dead do not rise.
 
 15:16 For if the dead do not rise, then Christus also is not risen.
 
 15:17 But if Christus is not risen, then your faith is vain; then you are still in your sins.
 
-15:18 Then also those who have fallen asleep in Christo are lost.
+15:18 Then also those who have fallen asleep in Christ are lost.
 
-15:19 If we hope in Christum in this life alone, then we are the most wretched among all humans.
+15:19 If we hope in Christ in this life alone, then we are the most wretched among all humans.
 
 15:20 But now Christus is risen from the dead, and has become the firstling among those who sleep.
 
 15:21 Since through one human death comes, and through one human the resurrection of the dead.
 
-15:22 For just as they all die in Adam, so will they all be made alive in Christo.
+15:22 For just as they all die in Adam, so will they all be made alive in Christ.
 
-15:23 But each one in his order: the firstling Christus, after that those who belong to Christum, when he will come.
+15:23 But each one in his order: the firstling Christus, after that those who belong to Christ, when he will come.
 
 15:24 After that the end, when he will hand over the kingdom to God and the Father, when he will abolish all lordship and all authority and power.
 
@@ -71708,7 +71708,7 @@ NOTE: To strengthen the resurrection, the Christians let themselves be baptized 
 
 15:30 And why do we stand in peril every hour?
 
-15:31 By our boasting, which I have in Christo Jhesu our Lord, I die daily.
+15:31 By our boasting, which I have in Christ Jhesus our Lord, I die daily.
 
 15:32 If I have fought with the wild animals at Ephesus in human opinion, what does it help me if the dead do not rise? Let us eat and drink, for tomorrow we are dead.
 
@@ -71772,7 +71772,7 @@ NOTE: That is, death lies down and now has no more power, but life lies on top, 
 
 15:56 But the sting of death is sin. But the power of sin is the Law.
 
-15:57 But thanks be to God, who has given us the victory through our Lord Jhesum Christum.
+15:57 But thanks be to God, who has given us the victory through our Lord Jhesus Christ.
 
 XREF: Jesa. 25.
 
@@ -71833,13 +71833,13 @@ NOTE: Aquilas, Priscilla.
 
 16:21 I, Paulus, greet you with my hand.
 
-16:22 If anyone does not hold the Lord Jhesu Christ dear, let him be Anathema Maharam Motha.
+16:22 If anyone does not hold the Lord Jhesus Christ dear, let him be Anathema Maharam Motha.
 
-NOTE: Ban in German, Anathema in Greek, Maharam in Hebrew, is one thing. But Moth means death. Now St. Paulus means to say: Whoever does not love Christum is banned to death. See Lev. 6.
+NOTE: Ban in German, Anathema in Greek, Maharam in Hebrew, is one thing. But Moth means death. Now St. Paulus means to say: Whoever does not love Christ is banned to death. See Lev. 6.
 
-16:23 The grace of the Lord Jhesu Christi be with you.
+16:23 The grace of the Lord Jhesus Christ be with you.
 
-16:24 My love be with you all in Christo Jhesu, Amen. - The first epistle to the Corinthians. Sent from Philippi by Stephanum and Fortunatum and Achaicum and Timotheum.
+16:24 My love be with you all in Christ Jhesus, Amen. - The first epistle to the Corinthians. Sent from Philippi by Stephanum and Fortunatum and Achaicum and Timotheum.
 
 
 # 2 Corinthians
@@ -71848,15 +71848,15 @@ NOTE: Ban in German, Anathema in Greek, Maharam in Hebrew, is one thing. But Mot
 
 ## 2 Corinthians 1
 
-1:1 Paulus, an apostle of Jhesu Christi through the will of God, and brother Timotheus. To the congregation of God at Corinth, together with all saints in all Achaia.
+1:1 Paulus, an apostle of Jhesus Christ through the will of God, and brother Timotheus. To the congregation of God at Corinth, together with all saints in all Achaia.
 
-1:2 Grace be with you, and peace, from God our Father, and the Lord Jhesu Christo.
+1:2 Grace be with you, and peace, from God our Father, and the Lord Jhesus Christ.
 
-1:3 Praised be God and the Father of our Lord Jhesu Christi, the Father of mercy, and God of all comfort,
+1:3 Praised be God and the Father of our Lord Jhesus Christ, the Father of mercy, and God of all comfort,
 
 1:4 who comforts us in all our tribulation, that we also can comfort those who are in all kinds of tribulation with the comfort with which we are comforted by God.
 
-1:5 For just as we have much of the suffering of Christi, so we are also richly comforted through Christum.
+1:5 For just as we have much of the suffering of Christ, so we are also richly comforted through Christ.
 
 1:6 But whether we have tribulation or comfort, it happens for your good. If it is tribulation, it happens for your comfort and salvation (which salvation shows itself when you suffer with patience in the measure that we suffer). If it is comfort, it also happens for your comfort and salvation.
 
@@ -71876,7 +71876,7 @@ XREF: Psal. 94.
 
 1:13 For we write you nothing other than what you read and also find. But I hope you will also find us so until the end, just as you have found us in part.
 
-1:14 For we are your boasting, just as you also are our boasting, on the day of the Lord Jhesu.
+1:14 For we are your boasting, just as you also are our boasting, on the day of the Lord Jhesus.
 
 1:15 And upon such trust I thought at that time to come to you, so that you might receive a good deed once again,
 
@@ -71894,7 +71894,7 @@ NOTE: Siluanus. Timotheus.
 
 NOTE: That is, certain and truthful.
 
-1:21 But it is God who makes us firm, together with you, into Christum, and has anointed us
+1:21 But it is God who makes us firm, together with you, into Christ, and has anointed us
 
 1:22 and sealed, and given the pledge, the Spirit, into our hearts.
 
@@ -71933,19 +71933,19 @@ NOTE: Here he speaks of him whom he punished above in the 1st Epistle, chapter 5
 
 XREF: 1. Cor. 5.
 
-2:12 But when I came to Troas to preach the Gospel of Christi, and a door was opened to me in the Lord,
+2:12 But when I came to Troas to preach the Gospel of Christ, and a door was opened to me in the Lord,
 
 2:13 I had no rest in my spirit when I did not find Titum my brother, but I took my leave of them and went out into Macedonia.
 
 NOTE: Titus.
 
-2:14 But God be thanked, who gives us victory at all times in Christo, and reveals the smell of his knowledge through us in all places.
+2:14 But God be thanked, who gives us victory at all times in Christ, and reveals the smell of his knowledge through us in all places.
 
-2:15 For we are to God a good smell of Christi, both among those who are saved and among those who are lost,
+2:15 For we are to God a good smell of Christ, both among those who are saved and among those who are lost,
 
 2:16 To these a smell of death unto death, but to those a smell of life unto life. And who is fit for this?
 
-2:17 For we are not, as many a one, who falsify the word of God, but as out of purity, and as out of God before God, we speak in Christo.
+2:17 For we are not, as many a one, who falsify the word of God, but as out of purity, and as out of God before God, we speak in Christ.
 
 NOTE: For the sake of the belly and greed, as an innkeeper falsifies the wine.
 
@@ -71956,9 +71956,9 @@ NOTE: For the sake of the belly and greed, as an innkeeper falsifies the wine.
 
 3:2 You are our letter, written in our heart, which is known and read by all humans,
 
-3:3 you who have become manifest, that you are a letter of Christi, prepared through the preaching-office, and written through us, not with ink, but with the Spirit of the living God, not in stone tablets, but in fleshly tablets of the heart.
+3:3 you who have become manifest, that you are a letter of Christ, prepared through the preaching-office, and written through us, not with ink, but with the Spirit of the living God, not in stone tablets, but in fleshly tablets of the heart.
 
-3:4 But such a trust we have through Christum toward God,
+3:4 But such a trust we have through Christ toward God,
 
 NOTE: That we have prepared you as a letter.
 
@@ -71988,7 +71988,7 @@ XREF: Exod. 34.
 
 NOTE: The covering of Mosi is not to know the letter and its teaching. The uncovered face of the Lord is clear knowledge of grace and of the Spirit, who makes us free from the Law, the letter, and its works, so that their clarity and works must cease.
 
-3:14 but their minds are hardened. For until this present day that same covering remains uncovered over the old testament when they read it, which ceases in Christo.
+3:14 but their minds are hardened. For until this present day that same covering remains uncovered over the old testament when they read it, which ceases in Christ.
 
 3:15 But until this present day, when Moses is read, the covering hangs before their heart.
 
@@ -72000,7 +72000,7 @@ NOTE: The heart.
 
 3:18 But now the Lord's clarity is mirrored in us all with uncovered face, and we are transfigured into that same image, from one clarity to the other, as from the Spirit of the Lord.
 
-NOTE: As the mirror catches an image, so our heart catches the knowledge of Christi.
+NOTE: As the mirror catches an image, so our heart catches the knowledge of Christ.
 
 
 ## 2 Corinthians 4
@@ -72013,17 +72013,17 @@ NOTE: He pricks the false apostles, who outwardly glisten beautifully, but inwar
 
 4:3 Now if our Gospel is covered, then it is covered in those who are lost,
 
-4:4 in whom the god of this world has blinded the unbelievers' mind, that they do not see the bright light of the Gospel of the clarity of Christi, who is the image of God.
+4:4 in whom the god of this world has blinded the unbelievers' mind, that they do not see the bright light of the Gospel of the clarity of Christ, who is the image of God.
 
 NOTE: The devil is the world's prince and god, for it serves him and is under him.
 
-4:5 For we do not preach ourselves, but Jhesum Christ, that he is the Lord, but we your servants for Jhesus's sake.
+4:5 For we do not preach ourselves, but Jhesus Christ, that he is the Lord, but we your servants for Jhesus's sake.
 
-4:6 For God, who commanded the light to shine forth out of the darkness, he has given a bright shining into our hearts, that through us might arise the enlightening of the knowledge of the clarity of God in the face of Jhesu Christi.
+4:6 For God, who commanded the light to shine forth out of the darkness, he has given a bright shining into our hearts, that through us might arise the enlightening of the knowledge of the clarity of God in the face of Jhesus Christ.
 
-NOTE: That is, we shall shine and preach how one shall know God's grace, shown to us in Christo. Others may shine works and law, and so on.
+NOTE: That is, we shall shine and preach how one shall know God's grace, shown to us in Christ. Others may shine works and law, and so on.
 
-NOTE: Knowledge of Christi, not the face of Mosi, which is knowledge of the Law. For through Christum we know God, John 6.
+NOTE: Knowledge of Christ, not the face of Mosi, which is knowledge of the Law. For through Christ we know God, John 6.
 
 XREF: Col. 1; Ebre. 1; Gen. 1.
 
@@ -72033,15 +72033,15 @@ XREF: Col. 1; Ebre. 1; Gen. 1.
 
 4:9 We suffer persecution, but we are not forsaken. We are pressed down, but we do not perish.
 
-4:10 And carry about at all times the dying of the Lord Jhesu, in our body, so that also the life of the Lord Jhesu may become manifest in our body.
+4:10 And carry about at all times the dying of the Lord Jhesus, in our body, so that also the life of the Lord Jhesus may become manifest in our body.
 
-4:11 For we who live are given into death evermore for Jhesus's sake, so that the life of Jhesu also may become manifest in our mortal flesh.
+4:11 For we who live are given into death evermore for Jhesus's sake, so that the life of Jhesus also may become manifest in our mortal flesh.
 
 4:12 Therefore now death is mighty in us, but life in you.
 
 4:13 But since we have the same spirit of faith, according as it is written, I believe, therefore I speak, so we also believe, therefore we also speak,
 
-4:14 and know that he who has raised the Lord Jhesum will also raise us through Jhesum, and will present us together with you.
+4:14 and know that he who has raised the Lord Jhesus will also raise us through Jhesus, and will present us together with you.
 
 4:15 For it all happens for your sake, so that the overflowing grace, through the thanksgiving of many, may richly praise God.
 
@@ -72074,7 +72074,7 @@ XREF: Psal. 116.
 
 5:9 Therefore we are also diligent, whether we are at home or on pilgrimage, that we be well-pleasing to him.
 
-5:10 For we must all become manifest before the judgment seat of Christi, so that each one may receive according to what he has dealt in bodily life, whether it be good or evil.
+5:10 For we must all become manifest before the judgment seat of Christ, so that each one may receive according to what he has dealt in bodily life, whether it be good or evil.
 
 5:11 Since then we know that the Lord is to be feared, we deal gently with the people, but to God we are manifest. But I hope that we are also manifest in your conscience.
 
@@ -72086,19 +72086,19 @@ NOTE: That is, we neither tyrannize nor drive the people with banning and other 
 
 NOTE: That is, even if we deal sharply with the people, yet we serve God in it. But if we deal gently and in measure with them, then we do it in service to the people, so that everywhere it is done rightly and well.
 
-5:14 For the love of Christi presses us thus, since we hold that if one has died for all, then they have all died,
+5:14 For the love of Christ presses us thus, since we hold that if one has died for all, then they have all died,
 
 5:15 And he has died for them all for this reason, so that those who live from now on do not live to themselves, but to him who has died and risen for them.
 
-5:16 Therefore from now on we know no one according to the flesh. And even if we have known Christum according to the flesh, yet we know him now no longer.
+5:16 Therefore from now on we know no one according to the flesh. And even if we have known Christ according to the flesh, yet we know him now no longer.
 
-NOTE: To know Christum no longer according to the flesh is to seek or await nothing fleshly in him, as the disciples did before the suffering, but to be content with his word, in which they have purely spiritual and eternal good.
+NOTE: To know Christ no longer according to the flesh is to seek or await nothing fleshly in him, as the disciples did before the suffering, but to be content with his word, in which they have purely spiritual and eternal good.
 
-5:17 Therefore, if anyone is in Christo, then he is a new creature. The old is passed away; see, it has all become new.
+5:17 Therefore, if anyone is in Christ, then he is a new creature. The old is passed away; see, it has all become new.
 
-5:18 But all this from God, who has reconciled us with himself through Jhesum Christ, and given the office that preaches the reconciliation.
+5:18 But all this from God, who has reconciled us with himself through Jhesus Christ, and given the office that preaches the reconciliation.
 
-5:19 For God was in Christo, and reconciled the world with himself, and did not reckon their sins to them, and has set up among us the Word of the reconciliation.
+5:19 For God was in Christ, and reconciled the world with himself, and did not reckon their sins to them, and has set up among us the Word of the reconciliation.
 
 XREF: Gal. 6.
 
@@ -72209,7 +72209,7 @@ NOTE: I cannot spoil it with you.
 
 8:8 I do not say that I command anything, but since others are so diligent, I also test your love, whether it is of the right sort.
 
-8:9 For you know the grace of our Lord Jhesu Christi, that, although he is rich, yet he became poor for your sake, so that you through his poverty might become rich.
+8:9 For you know the grace of our Lord Jhesus Christ, that, although he is rich, yet he became poor for your sake, so that you through his poverty might become rich.
 
 8:10 And my well-meaning in this I give, for such is useful to you, who have begun from the year before, not alone the doing, but also the willing.
 
@@ -72241,7 +72241,7 @@ XREF: Exod. 16.
 
 8:22 We have also sent with him our brother, whom we have often perceived in many pieces to be diligent, but now much more diligent.
 
-8:23 And we have great confidence toward you, whether on account of Titus (who is my companion and helper among you), or on account of our brothers (who are apostles of the congregations, and an honor of Christi).
+8:23 And we have great confidence toward you, whether on account of Titus (who is my companion and helper among you), or on account of our brothers (who are apostles of the congregations, and an honor of Christ).
 
 8:24 Now show the proof of your love and of our boasting of you on these, also openly before the congregations.
 
@@ -72278,7 +72278,7 @@ XREF: Psal. 112.
 
 9:12 For the handing-over of this contribution not alone fills the lack of the saints, but is also overflowing in this, that many thank God for this faithful service of ours,
 
-9:13 and praise God over your subject confession of the Gospel of Christi, and over your simple contribution to them and to all,
+9:13 and praise God over your subject confession of the Gospel of Christ, and over your simple contribution to them and to all,
 
 9:14 and over their prayer for you, who long for you for the sake of the overflowing grace of God in you.
 
@@ -72287,7 +72287,7 @@ XREF: Psal. 112.
 
 ## 2 Corinthians 10
 
-10:1 But I, Paulus, admonish you through the gentleness and mildness of Christi, I who when present among you am lowly, but in absence am bold toward you.
+10:1 But I, Paulus, admonish you through the gentleness and mildness of Christ, I who when present among you am lowly, but in absence am bold toward you.
 
 10:2 But I beg that it not be needful for me, when present, to act boldly and to use the daring that is ascribed to me against some who reckon us as if we walked in fleshly manner.
 
@@ -72295,11 +72295,11 @@ XREF: Psal. 112.
 
 10:4 For the weapons of our knighthood are not fleshly, but mighty before God, to destroy the fortifications,
 
-10:5 with which we destroy the schemes, and every height that lifts itself against the knowledge of God, and take captive all reason under the obedience of Christi,
+10:5 with which we destroy the schemes, and every height that lifts itself against the knowledge of God, and take captive all reason under the obedience of Christ,
 
 10:6 And are ready to avenge all disobedience, when your obedience is fulfilled.
 
-10:7 Do you judge according to the appearance? If anyone relies on this, that he belongs to Christum, let him also think this again within himself, that, just as he belongs to Christum, so we also belong to Christum.
+10:7 Do you judge according to the appearance? If anyone relies on this, that he belongs to Christ, let him also think this again within himself, that, just as he belongs to Christ, so we also belong to Christ.
 
 10:8 And even if I boasted somewhat further of our power, which the Lord has given us to better you and not to ruin you, I would not come to shame.
 
@@ -72315,7 +72315,7 @@ XREF: Jnf. 13.
 
 10:13 But we do not boast beyond the mark, but only according to the mark of the rule with which God has measured out to us the mark, to reach even as far as you.
 
-10:14 For we do not go too far, as if we had not reached as far as you. For we have indeed come even to you with the Gospel of Christi,
+10:14 For we do not go too far, as if we had not reached as far as you. For we have indeed come even to you with the Gospel of Christ,
 
 NOTE: We would not boast too far if we had not come as far as you, as those do, and boast of another's labor, which is ours.
 
@@ -72332,13 +72332,13 @@ NOTE: We would not boast too far if we had not come as far as you, as those do, 
 
 11:1 Would God you held a little foolishness of mine to my good. Yet you do hold it to my good.
 
-11:2 For I am zealous over you with divine zeal. For I have betrothed you to one man, that I might bring a pure virgin to Christo.
+11:2 For I am zealous over you with divine zeal. For I have betrothed you to one man, that I might bring a pure virgin to Christ.
 
-11:3 But I fear that, as the serpent led Heua astray with her roguery, so also your minds may be displaced from the simplicity in Christo.
+11:3 But I fear that, as the serpent led Heua astray with her roguery, so also your minds may be displaced from the simplicity in Christ.
 
 XREF: Gen. 3.
 
-11:4 For if he who comes to you preached another Jhesum, whom we have not preached, or you received another spirit, which you have not received, or another Gospel, which you have not accepted, then you would fairly bear with it.
+11:4 For if he who comes to you preached another Jhesus, whom we have not preached, or you received another spirit, which you have not received, or another Gospel, which you have not accepted, then you would fairly bear with it.
 
 11:5 For I reckon I am not less than the high apostles are.
 
@@ -72350,7 +72350,7 @@ XREF: Gen. 3.
 
 11:9 And when I was present with you and had lack, I was burdensome to no one. For the brothers who came from Macedonia made good my lack. And I have kept myself unburdensome to you in all pieces, and will still keep myself so.
 
-11:10 As certainly as the truth of Christi is in me, so this boasting shall not be stopped up for me in the lands of Achaia.
+11:10 As certainly as the truth of Christ is in me, so this boasting shall not be stopped up for me in the lands of Achaia.
 
 NOTE: Like a running water, so shall my boasting also run, and go forth unstopped.
 
@@ -72380,7 +72380,7 @@ NOTE: That is, we will now set ourselves as the weak, whom you would have to bea
 
 11:22 They are Hebrews; I also. They are Israelites; I also. They are Abrahams seed; I also.
 
-11:23 They are servants of Christi; I speak foolishly, I am well more. I have labored more, I have suffered more blows, I have been captive more often, often been in deadly needs.
+11:23 They are servants of Christ; I speak foolishly, I am well more. I have labored more, I have suffered more blows, I have been captive more often, often been in deadly needs.
 
 11:24 From the Jews I have five times received forty strokes, less one.
 
@@ -72398,7 +72398,7 @@ NOTE: With the weak in faith he did and left undone much for which he well had p
 
 11:30 If I must indeed boast, I will boast of my weakness.
 
-11:31 God and the Father of our Lord Jhesu Christi, who be praised in eternity, knows that I do not lie.
+11:31 God and the Father of our Lord Jhesus Christ, who be praised in eternity, knows that I do not lie.
 
 11:32 At Damasco the governor of king Aretha guarded the city of the Damascenes, and wanted to seize me,
 
@@ -72411,7 +72411,7 @@ XREF: Act. 9.
 
 12:1 Boasting is indeed of no use to me. Yet I will come to the visions and revelation of the Lord.
 
-12:2 I know a human in Christo, fourteen years ago. Whether he has been in the body, I do not know; or whether he has been outside the body, I do not know either; God knows it. That same one was caught away up into the third heaven.
+12:2 I know a human in Christ, fourteen years ago. Whether he has been in the body, I do not know; or whether he has been outside the body, I do not know either; God knows it. That same one was caught away up into the third heaven.
 
 12:3 And I know that same human. Whether he has been in the body or outside the body, I do not know; God knows it.
 
@@ -72427,7 +72427,7 @@ NOTE: It does not mean here the flesh's trial toward unchastity, but great plagu
 
 12:8 For which I have besought the Lord three times that it depart from me,
 
-12:9 And he has said to me, Let my grace be enough for you, for my power is mighty in the weak. Therefore I will most gladly of all boast of my weakness, so that the power of Christi may dwell with me.
+12:9 And he has said to me, Let my grace be enough for you, for my power is mighty in the weak. Therefore I will most gladly of all boast of my weakness, so that the power of Christ may dwell with me.
 
 NOTE: With this word Christus comforts all who are in weakness or suffering. For he cannot show his strength in us unless we are weak and suffer.
 
@@ -72449,7 +72449,7 @@ NOTE: With this word Christus comforts all who are in weakness or suffering. For
 
 12:18 I have admonished Titum, and sent a brother with him. Has Titus also overreached you? Have we not walked in one spirit? Have we not gone in the same footsteps?
 
-12:19 Do you let yourselves think once again that we are answering for ourselves? We speak in Christo, before God. But all this happens, my dearest, for your betterment.
+12:19 Do you let yourselves think once again that we are answering for ourselves? We speak in Christ, before God. But all this happens, my dearest, for your betterment.
 
 12:20 For I fear, when I come, that I may not find you as I want, and you may not find me as you want, that there may be quarreling, envy, anger, strife, backbiting, ear-blowing, puffing-up, uproar there.
 
@@ -72466,7 +72466,7 @@ NOTE: With this word Christus comforts all who are in weakness or suffering. For
 
 13:4 And although he is crucified in weakness, yet he lives in the power of God. And although we also are weak in him, yet we live with him in the power of God, among you.
 
-NOTE: That is, if I come, I will indeed show that I live in Christo, even if some of you hold me for nothing.
+NOTE: That is, if I come, I will indeed show that I live in Christ, even if some of you hold me for nothing.
 
 XREF: Deut. 19; Mat. 18.
 
@@ -72488,7 +72488,7 @@ XREF: Sup. 10.
 
 13:12 Greet one another with the holy kiss. All the saints greet you.
 
-13:13 The grace of our Lord Jhesu Christi, and the love of God, and the fellowship of the Holy Spirit be with you all, Amen. - The second to the Corinthians. Sent from Philippi in Macedonia by Titum and Lucam.
+13:13 The grace of our Lord Jhesus Christ, and the love of God, and the fellowship of the Holy Spirit be with you all, Amen. - The second to the Corinthians. Sent from Philippi in Macedonia by Titum and Lucam.
 
 
 # Galatians
@@ -72497,13 +72497,13 @@ XREF: Sup. 10.
 
 ## Galatians 1
 
-1:1 Paulus, an apostle: not from humans, nor through humans, but through Jhesum Christ, and God the Father, who has raised him from the dead,
+1:1 Paulus, an apostle: not from humans, nor through humans, but through Jhesus Christ, and God the Father, who has raised him from the dead,
 
 NOTE: See how he directs every word against one's own righteousness.
 
 1:2 And all the brothers who are with me. To the congregations in Galatia.
 
-1:3 Grace be with you, and peace from God the Father, and our Lord Jhesu Christ,
+1:3 Grace be with you, and peace from God the Father, and our Lord Jhesus Christ,
 
 1:4 Who has given himself for our sins, that he might rescue us from this present wicked world, according to the will of God and our Father,
 
@@ -72511,9 +72511,9 @@ NOTE: See how he aims every word against one's own righteousness.
 
 1:5 To whom be honor from eternity to eternity, Amen.
 
-1:6 I wonder that you let yourselves be turned so soon from him who has called you into the grace of Christi, to another Gospel.
+1:6 I wonder that you let yourselves be turned so soon from him who has called you into the grace of Christ, to another Gospel.
 
-1:7 Though there is no other, except that there are some who confuse you, and want to pervert the Gospel of Christi.
+1:7 Though there is no other, except that there are some who confuse you, and want to pervert the Gospel of Christ.
 
 1:8 But even if we, or an angel from heaven, were to preach Gospel to you other than that which we have preached to you, let him be cursed.
 
@@ -72523,7 +72523,7 @@ NOTE: See how he aims every word against one's own righteousness.
 
 1:11 But I make known to you, dear brothers, that the Gospel that is preached by me is not human.
 
-1:12 For I have not received it from any human, nor learned it, but through the revelation of Jhesu Christi.
+1:12 For I have not received it from any human, nor learned it, but through the revelation of Jhesus Christ.
 
 1:13 For you have indeed well heard of my conduct formerly in Jewry, how beyond measure I persecuted the congregation of God and destroyed it,
 
@@ -72558,7 +72558,7 @@ NOTE: See how he aims every word against one's own righteousness.
 
 2:3 But even Titus, who was with me, was not forced to be circumcised, although he was a Greek.
 
-2:4 For since some false brothers had pressed in alongside, and had crept in beside, to spy out our freedom which we have in Christo Jhesu, that they might take us captive,
+2:4 For since some false brothers had pressed in alongside, and had crept in beside, to spy out our freedom which we have in Christ Jhesus, that they might take us captive,
 
 2:5 We did not yield to them for one hour, to be subject, so that the truth of the Gospel might stand with you.
 
@@ -72566,7 +72566,7 @@ NOTE: For at that time it seemed to them a cause to yield to the stiff-necked, s
 
 2:6 But of those who had the standing, whatever sort they formerly have been, that matters nothing to me. For God does not regard the standing of humans. But those who had the standing have taught me nothing else.
 
-NOTE: The false apostles alleged that the twelve apostles had walked with Christo himself, therefore they counted for more than Paulus. St. Paul refutes that and says it does not matter how great or glorious they are; in the Gospel one preacher is as the other, 1 Cor. 3.
+NOTE: The false apostles alleged that the twelve apostles had walked with Christ himself, therefore they counted for more than Paulus. St. Paul refutes that and says it does not matter how great or glorious they are; in the Gospel one preacher is as the other, 1 Cor. 3.
 
 2:7 But on the contrary, when they saw that the Gospel to the foreskin was entrusted to me, just as the Gospel to the circumcision to Petro,
 
@@ -72588,17 +72588,17 @@ NOTE: He calls the Gentiles foreskin, because they are not circumcised.
 
 2:15 Although we are Jews by nature, and not sinners from the Gentiles,
 
-2:16 Yet since we know that a human does not become righteous through the works of the Law, but through faith in Jhesum Christ, so we also believe in Christum Jhesum, so that we may become righteous through faith in Christum, and not through the works of the Law. For through the works of the Law no flesh becomes righteous.
+2:16 Yet since we know that a human does not become righteous through the works of the Law, but through faith in Jhesus Christ, so we also believe in Christ Jhesus, so that we may become righteous through faith in Christ, and not through the works of the Law. For through the works of the Law no flesh becomes righteous.
 
 XREF: Rom. 3.
 
-2:17 But if we, who seek to become righteous through Christum, should still be found sinners ourselves, then Christus would be a servant of sin. Let that be far.
+2:17 But if we, who seek to become righteous through Christ, should still be found sinners ourselves, then Christus would be a servant of sin. Let that be far.
 
-NOTE: Whoever wants to become pious through works does just as if Christus, through his service, office, preaching, and suffering, first of all made us into sinners, who would have to become pious through the Law. That is to deny Christum, crucify him, slander him, and to build up again the sin that was done away before through the preaching of faith.
+NOTE: Whoever wants to become pious through works does just as if Christus, through his service, office, preaching, and suffering, first of all made us into sinners, who would have to become pious through the Law. That is to deny Christ, crucify him, slander him, and to build up again the sin that was done away before through the preaching of faith.
 
 2:18 But if I build again that which I have broken apart, then I make myself a transgressor.
 
-2:19 But I have through the Law died to the law, so that I may live to God. I am crucified with Christo.
+2:19 But I have through the Law died to the law, so that I may live to God. I am crucified with Christ.
 
 NOTE: Through faith, which is a spiritual, living Law, we have died to the Law of the letter, so that we no longer owe it anything, Rom. 7.
 
@@ -72639,7 +72639,7 @@ XREF: Gen. 12; Deut. 27.
 
 3:13 But Christus has redeemed us from the curse of the Law, when he became a curse for us (for it is written, Cursed is everyone who hangs on the wood),
 
-3:14 So that the blessing of Abrahe might come among the Gentiles in Christo Jhesu, and we so might receive the promised Spirit through faith.
+3:14 So that the blessing of Abrahe might come among the Gentiles in Christ Jhesus, and we so might receive the promised Spirit through faith.
 
 XREF: Aba. 2; Rom. 1; Leu. 18; Deut. 21.
 
@@ -72647,7 +72647,7 @@ XREF: Aba. 2; Rom. 1; Leu. 18; Deut. 21.
 
 3:16 Now indeed the promise is pledged to Abrahe and to his seed. He does not say, through the seeds, as through many, but as through one, Through your seed, which is Christus.
 
-3:17 But I say of this: the testament that is confirmed beforehand by God toward Christum is not abolished, that the promise should cease through the Law, which is given four hundred and thirty years afterward.
+3:17 But I say of this: the testament that is confirmed beforehand by God toward Christ is not abolished, that the promise should cease through the Law, which is given four hundred and thirty years afterward.
 
 3:18 For if the inheritance were acquired through the Law, then it would not be given through promise. But God has given it freely to Abraham through promise.
 
@@ -72663,23 +72663,23 @@ NOTE: Mosi, who was mediator between God and the people. But there would have be
 
 3:21 How? Is the Law then against God's promises? Let that be far. But if a Law were given that could make alive, then righteousness would truly come from the Law.
 
-3:22 But the Scripture has shut it all up under sin, so that the promise might come through faith in Jhesum Christum, given to those who believe.
+3:22 But the Scripture has shut it all up under sin, so that the promise might come through faith in Jhesus Christ, given to those who believe.
 
 XREF: Rom. 11.
 
 3:23 But before faith came, we were kept under the Law and shut up toward the faith that was to be revealed.
 
-3:24 So the Law has been our tutor toward Christum, that we might become righteous through faith.
+3:24 So the Law has been our tutor toward Christ, that we might become righteous through faith.
 
 3:25 But now that faith has come, we are no longer under the tutor.
 
-3:26 For you are all God's children through faith in Christo Jhesu.
+3:26 For you are all God's children through faith in Christ Jhesus.
 
-3:27 For as many of you as are baptized have put on Christum.
+3:27 For as many of you as are baptized have put on Christ.
 
-3:28 Here is neither Jew nor Greek, here is neither servant nor free, here is neither man nor woman. For you are all together one in Christo Jhesu.
+3:28 Here is neither Jew nor Greek, here is neither servant nor free, here is neither man nor woman. For you are all together one in Christ Jhesus.
 
-3:29 But if you are Christi, then you are indeed Abrahams seed, and heirs according to the promise.
+3:29 But if you are Christ, then you are indeed Abrahams seed, and heirs according to the promise.
 
 
 ## Galatians 4
@@ -72696,7 +72696,7 @@ XREF: Rom. 11.
 
 4:6 Because you are then children, God has sent the Spirit of his Son into your hearts, who cries, Abba, dear Father.
 
-4:7 So now there is here no servant any more, but purely children. But if they are children, then they are also heirs of God through Christum.
+4:7 So now there is here no servant any more, but purely children. But if they are children, then they are also heirs of God through Christ.
 
 XREF: Rom. 8.
 
@@ -72712,7 +72712,7 @@ XREF: Rom. 8.
 
 4:13 For you know that I have preached the Gospel to you in weakness according to the flesh, the first time,
 
-4:14 and my spiritual trials, which I suffer according to the flesh, you have not despised nor scorned, but you took me up as an angel of God, yes, as Christum Jhesum.
+4:14 and my spiritual trials, which I suffer according to the flesh, you have not despised nor scorned, but you took me up as an angel of God, yes, as Christ Jhesus.
 
 4:15 How were you at that time so blessed? I am your witness that, if it had been possible, you would have torn out your eyes and given them to me.
 
@@ -72763,11 +72763,11 @@ XREF: Jesa. 54; Rom. 9; Gen. 21.
 
 NOTE: For without faith no heart is pure; without purity of heart no work is right and pure.
 
-5:4 You have lost Christum, you who want to become righteous through the Law, and are fallen from grace.
+5:4 You have lost Christ, you who want to become righteous through the Law, and are fallen from grace.
 
 5:5 But we wait in the Spirit, through faith, for the righteousness for which one must hope.
 
-5:6 For in Christo Jhesu neither circumcision nor foreskin counts for anything, but faith that is active through love.
+5:6 For in Christ Jhesus neither circumcision nor foreskin counts for anything, but faith that is active through love.
 
 5:7 You were running finely. Who has held you up, not to obey the truth?
 
@@ -72805,7 +72805,7 @@ NOTE: Those do that who say, since faith does everything, we will do nothing goo
 
 5:23 Against such the Law is not.
 
-5:24 But those who belong to Christum crucify their flesh together with the lusts and desires.
+5:24 But those who belong to Christ crucify their flesh together with the lusts and desires.
 
 5:25 If we live in the Spirit, then let us also walk in the Spirit.
 
@@ -72816,7 +72816,7 @@ NOTE: Those do that who say, since faith does everything, we will do nothing goo
 
 6:1 Dear brothers, if a human were perhaps overtaken by a failing, then help him back to right with a gentle spirit, you who are spiritual, and look at yourself, that you are not also tempted.
 
-6:2 Let one bear the other's burden, so you will fulfill the law of Christi.
+6:2 Let one bear the other's burden, so you will fulfill the law of Christ.
 
 6:3 But if anyone lets himself think he is something, when yet he is nothing, he deceives himself.
 
@@ -72838,21 +72838,21 @@ NOTE: False teachers do not seek how they may become pious, but only that they h
 
 6:11 See with how many words I have written to you with my own hand.
 
-6:12 Those who want to make themselves acceptable according to the flesh force you to be circumcised, alone so that they are not persecuted with the cross of Christi.
+6:12 Those who want to make themselves acceptable according to the flesh force you to be circumcised, alone so that they are not persecuted with the cross of Christ.
 
 6:13 For even they themselves who let themselves be circumcised do not keep the Law, but they want you to let yourselves be circumcised, so that they may boast of your flesh.
 
-6:14 But let it be far from me to boast, except alone of the cross of our Lord Jhesu Christi, through whom the world is crucified to me, and I to the world.
+6:14 But let it be far from me to boast, except alone of the cross of our Lord Jhesus Christ, through whom the world is crucified to me, and I to the world.
 
-6:15 For in Christo Jhesu neither circumcision nor foreskin counts for anything, but a new creature.
+6:15 For in Christ Jhesus neither circumcision nor foreskin counts for anything, but a new creature.
 
 6:16 And as many as go along according to this rule, upon them be peace and mercy, and upon the Jsrael of God.
 
-NOTE: This rule is not of the teaching of men, but the Gospel and faith in Christo. And the brand-marks are not the scars on Christus body, but all kinds of suffering that we bear on the body for Christus sake.
+NOTE: This rule is not of the teaching of men, but the Gospel and faith in Christ. And the brand-marks are not the scars on Christus body, but all kinds of suffering that we bear on the body for Christus sake.
 
-6:17 From now on let no one make me further trouble. For I bear the brand-marks of the Lord Jhesu on my body.
+6:17 From now on let no one make me further trouble. For I bear the brand-marks of the Lord Jhesus on my body.
 
-6:18 The grace of our Lord Jhesu Christi be with your spirit, dear brothers, Amen. - To the Galatians, sent from Rome.
+6:18 The grace of our Lord Jhesus Christ be with your spirit, dear brothers, Amen. - To the Galatians, sent from Rome.
 
 
 # Ephesians
@@ -72861,15 +72861,15 @@ NOTE: This rule is not of the teaching of men, but the Gospel and faith in Chris
 
 ## Ephesians 1
 
-1:1 Paulus, an apostle of Jhesu Christi through the will of God. To the saints at Ephesus, and believers in Christo Jhesu.
+1:1 Paulus, an apostle of Jhesus Christ through the will of God. To the saints at Ephesus, and believers in Christ Jhesus.
 
-1:2 Grace be with you and peace, from God our Father, and the Lord Jhesu Christo.
+1:2 Grace be with you and peace, from God our Father, and the Lord Jhesus Christ.
 
-1:3 Praised be God and the Father of our Lord Jhesu Christi, who has blessed us with all kinds of spiritual blessing in heavenly goods through Christum,
+1:3 Praised be God and the Father of our Lord Jhesus Christ, who has blessed us with all kinds of spiritual blessing in heavenly goods through Christ,
 
 1:4 As he has indeed elected us through that same one before the world's foundation was laid, that we should be holy and blameless before him in love.
 
-1:5 And has ordained us to childship toward himself through Jhesum Christ, according to the good pleasure of his will,
+1:5 And has ordained us to childship toward himself through Jhesus Christ, according to the good pleasure of his will,
 
 1:6 To the praise of his glorious grace, through which he has made us acceptable in the Beloved,
 
@@ -72879,29 +72879,29 @@ NOTE: This rule is not of the teaching of men, but the Gospel and faith in Chris
 
 1:9 And has let us know the mystery of his will, according to his good pleasure, and has brought that same forth through him,
 
-1:10 that it might be preached when the time was fulfilled, so that all things might be gathered together in Christo, both what is in heaven and also on earth, through him himself.
+1:10 that it might be preached when the time was fulfilled, so that all things might be gathered together in Christ, both what is in heaven and also on earth, through him himself.
 
-NOTE: God wants all things to be subject to Christo, and him to be held for a Lord and head, Psalm 8, so that whoever does not have him shall have no God.
+NOTE: God wants all things to be subject to Christ, and him to be held for a Lord and head, Psalm 8, so that whoever does not have him shall have no God.
 
 1:11 Through whom we also have come to the inheritance, we who are ordained beforehand according to the purpose of him who works all things according to the counsel of his will,
 
-1:12 So that we may be something to the praise of his glory, we who hoped beforehand in Christo.
+1:12 So that we may be something to the praise of his glory, we who hoped beforehand in Christ.
 
 1:13 Through whom you also have heard the Word of truth, namely the Gospel of your salvation, through whom you also, when you believed, have been sealed with the Holy Spirit of the promise,
 
 1:14 who is the pledge of our inheritance, to our redemption, that we might become his property, to the praise of his glory.
 
-1:15 Therefore I also, since I have heard of the faith among you in the Lord Jhesum, and of your love toward all saints,
+1:15 Therefore I also, since I have heard of the faith among you in the Lord Jhesus, and of your love toward all saints,
 
 1:16 do not cease to give thanks for you, and remember you in my prayer,
 
-1:17 That the God of our Lord Jhesu Christi, the Father of glory, may give you the Spirit of wisdom and of revelation to the knowledge of himself,
+1:17 That the God of our Lord Jhesus Christ, the Father of glory, may give you the Spirit of wisdom and of revelation to the knowledge of himself,
 
 1:18 and enlightened eyes of your understanding, that you may know what is the hope of your calling, and what are the riches of his glorious inheritance in his saints,
 
 1:19 and what is the overflowing greatness of his power toward us who believe, according to the working of his mighty strength,
 
-1:20 which he has worked in Christo, when he raised him from the dead and set him at his right hand in heaven,
+1:20 which he has worked in Christ, when he raised him from the dead and set him at his right hand in heaven,
 
 1:21 over all principality, authority, might, lordship, and everything that may be named, not alone in this world, but also in the coming one.
 
@@ -72924,29 +72924,29 @@ NOTE: Christus is and works all works in all creatures. Therefore every creature
 
 2:4 But God, who is rich in mercy, through his great love with which he has loved us,
 
-2:5 When we were dead in sins, has made us alive together with Christo (for by grace you are saved),
+2:5 When we were dead in sins, has made us alive together with Christ (for by grace you are saved),
 
-2:6 and has raised us together with him, and set us together with him in the heavenly being, in Christo Jhesu,
+2:6 and has raised us together with him, and set us together with him in the heavenly being, in Christ Jhesus,
 
-2:7 So that he might show in the coming times the overflowing riches of his grace through his goodness toward us in Christo Jhesu.
+2:7 So that he might show in the coming times the overflowing riches of his grace through his goodness toward us in Christ Jhesus.
 
 2:8 For by grace you are saved, through faith, and that not of yourselves; it is God's gift,
 
 2:9 not of works, so that no one may boast.
 
-2:10 For we are his work, created in Christo Jhesu for good works, for which God has prepared us beforehand, that we should walk in them.
+2:10 For we are his work, created in Christ Jhesus for good works, for which God has prepared us beforehand, that we should walk in them.
 
 2:11 Therefore remember that you, who formerly were Gentiles according to the flesh, and were called the foreskin by those who are called the circumcision according to the flesh, which happens with the hand,
 
-2:12 That you at that same time were without Christo, strangers and outside the citizenship of Jsrael, and strangers to the testaments of the promise, from which you had no hope, and were without God in the world.
+2:12 That you at that same time were without Christ, strangers and outside the citizenship of Jsrael, and strangers to the testaments of the promise, from which you had no hope, and were without God in the world.
 
-2:13 But now you who are in Christo Jhesu, and formerly were far, have become near through the blood of Christi.
+2:13 But now you who are in Christ Jhesus, and formerly were far, have become near through the blood of Christ.
 
 2:14 For he is our peace, who has made one out of both, and has broken down the fence that was between, in that through his flesh he took away the enmity,
 
 2:15 namely the Law, which was set in commandments, so that out of two he might create in himself one new human, and make peace,
 
-NOTE: The Law was the enmity between Gentiles and Jews, for by it the Jews wanted to be better. But now that all together, without Law, have the Spirit through Christum, such enmity has an end, and one is as the other.
+NOTE: The Law was the enmity between Gentiles and Jews, for by it the Jews wanted to be better. But now that all together, without Law, have the Spirit through Christ, such enmity has an end, and one is as the other.
 
 2:16 and that he might reconcile both with God in one body through the cross, and has killed the enmity through himself.
 
@@ -72965,35 +72965,35 @@ NOTE: The Law was the enmity between Gentiles and Jews, for by it the Jews wante
 
 ## Ephesians 3
 
-3:1 For this reason I, Paulus, the prisoner of Christi Jhesu for you Gentiles,
+3:1 For this reason I, Paulus, the prisoner of Christ Jhesus for you Gentiles,
 
 3:2 since you have heard of the office of the grace of God that is given to me toward you,
 
 3:3 That this mystery has become known to me through revelation, as I have written above in the briefest,
 
-3:4 By which you, when you read it, can mark my understanding of the mystery of Christi,
+3:4 By which you, when you read it, can mark my understanding of the mystery of Christ,
 
 3:5 which was not made known in the former times to the children of humans, as it is now revealed to his holy apostles and prophets through the Spirit,
 
-3:6 namely, that the Gentiles are co-heirs, and incorporated with, and co-partners of his promise in Christo, through the Gospel,
+3:6 namely, that the Gentiles are co-heirs, and incorporated with, and co-partners of his promise in Christ, through the Gospel,
 
 3:7 of which I have become a servant, according to the gift out of the grace of God that is given to me according to his mighty power.
 
-3:8 To me, the very least among all saints, is given this grace, to proclaim among the Gentiles the unsearchable riches of Christi,
+3:8 To me, the very least among all saints, is given this grace, to proclaim among the Gentiles the unsearchable riches of Christ,
 
-3:9 and to enlighten everyone, what is the fellowship of the mystery that has been hidden from the world on in God, who has created all things through Jhesum Christ,
+3:9 and to enlighten everyone, what is the fellowship of the mystery that has been hidden from the world on in God, who has created all things through Jhesus Christ,
 
 3:10 So that now there might be made known to the principalities and lordships in heaven, through the congregation, the manifold wisdom of God,
 
 NOTE: The angels in heaven, although they are full of God, yet experience daily in Christendom new graces and gifts that God gives out daily. As Christus also says, Luc. 15, that the angels rejoice over one sinner who repents.
 
-3:11 according to the purpose from the world on, which he has shown in Christo Jhesu our Lord,
+3:11 according to the purpose from the world on, which he has shown in Christ Jhesus our Lord,
 
 3:12 Through whom we have boldness and access in all confidence through faith in him.
 
 3:13 Therefore I beg that you do not become weary for the sake of my tribulations that I suffer for you, which are an honor to you.
 
-3:14 For this reason I bow my knees toward the Father of our Lord Jhesu Christi,
+3:14 For this reason I bow my knees toward the Father of our Lord Jhesus Christ,
 
 3:15 who is the right Father over all that is called children, in heaven and on earth,
 
@@ -73001,21 +73001,21 @@ NOTE: All angels also, all Christians, yes, also all children of humans are God'
 
 3:16 That he may give you power, according to the riches of his glory, to become strong through his Spirit in the inward human,
 
-3:17 and that Christum may dwell through faith in your hearts, and that you be rooted and grounded through love,
+3:17 and that Christ may dwell through faith in your hearts, and that you be rooted and grounded through love,
 
 3:18 So that you may grasp with all saints what is the breadth, and the length, and the depth, and the height,
 
 NOTE: Love shows that faith is upright. That same faith grasps that nothing is so broad, long, deep, high, where Christus does not have power and could not help. And it fears neither sin, death, nor hell, be it broad, long, deep, and so on. As Psal. 139 also says, Where shall I go from your spirit?
 
-3:19 Also to know that to love Christum is much better than all knowing, so that you may be filled with all kinds of God's fullness.
+3:19 Also to know that to love Christ is much better than all knowing, so that you may be filled with all kinds of God's fullness.
 
-NOTE: It is a much greater thing to love Christum than to be able to preach much, 1 Cor. 3. Knowing puffs up, loving betters. Likewise, if anyone loves God, he is known by him. John 21, Petre, do you love me, and so on.
+NOTE: It is a much greater thing to love Christ than to be able to preach much, 1 Cor. 3. Knowing puffs up, loving betters. Likewise, if anyone loves God, he is known by him. John 21, Petre, do you love me, and so on.
 
 NOTE: That God alone may reign and work in you, and you be full of him.
 
 3:20 But to him who can do overflowingly above all that we ask or understand, according to the power that works in us,
 
-3:21 To him be honor in the congregation which is in Christo Jhesu, at all times, from eternity to eternity, Amen.
+3:21 To him be honor in the congregation which is in Christ Jhesus, at all times, from eternity to eternity, Amen.
 
 
 ## Ephesians 4
@@ -73032,7 +73032,7 @@ NOTE: That God alone may reign and work in you, and you be full of him.
 
 4:6 one God and Father of (us) all, who is above you all, and through you all, and in you all.
 
-4:7 But to each one among us is given the grace according to the measure of the gift of Christi.
+4:7 But to each one among us is given the grace according to the measure of the gift of Christ.
 
 4:8 Therefore he says, He has ascended on high, and has led captivity captive, and has given gifts to humans.
 
@@ -73046,11 +73046,11 @@ NOTE: That he works everything in all things, and without him nothing is done, s
 
 4:11 And he has set some as apostles, but some as prophets, some as evangelists, some as shepherds and teachers,
 
-4:12 that the saints may be fitted out for the work of the office, by which the body of Christi may be built up,
+4:12 that the saints may be fitted out for the work of the office, by which the body of Christ may be built up,
 
 NOTE: That is, well equipped, and provided for and prepared on all sides, so that nothing is lacking for the office of Christendom, and so on.
 
-4:13 Until we all come up to one faith and knowledge of the Son of God, and become a perfect man, who is in the measure of the perfect age of Christi,
+4:13 Until we all come up to one faith and knowledge of the Son of God, and become a perfect man, who is in the measure of the perfect age of Christ,
 
 4:14 So that we no longer are children and let ourselves be swayed and rocked by every wind of teaching, through the roguery of humans and trickery, with which they creep up on us to lead us astray.
 
@@ -73066,9 +73066,9 @@ NOTE: That is, as the rogues deal with the dice, so those deal with the Scriptur
 
 4:19 who are reckless, and give themselves over to lewdness, and practice all kinds of uncleanness together with greed.
 
-4:20 But you have not so learned Christum,
+4:20 But you have not so learned Christ,
 
-4:21 if indeed you have heard of him and are taught in him, as in Jhesu there is an upright being.
+4:21 if indeed you have heard of him and are taught in him, as in Jhesus there is an upright being.
 
 4:22 So now lay off from you, according to the former conduct, the old human, who ruins himself through lusts in error.
 
@@ -73092,7 +73092,7 @@ XREF: Psal. 4.
 
 4:31 Let all bitterness and fury and anger and shouting and slander be far from you, together with all wickedness.
 
-4:32 But be friendly toward one another, heartfelt, and forgive one another, just as God has forgiven you in Christo.
+4:32 But be friendly toward one another, heartfelt, and forgive one another, just as God has forgiven you in Christ.
 
 
 ## Ephesians 5
@@ -73105,7 +73105,7 @@ XREF: Psal. 4.
 
 5:4 Also shameful words and fools' talk, or jesting, which do not become you, but much more thanksgiving.
 
-5:5 For this you should know, that no fornicator or unclean one or greedy one (who is an idol-servant) has inheritance in the kingdom of Christi and of God.
+5:5 For this you should know, that no fornicator or unclean one or greedy one (who is an idol-servant) has inheritance in the kingdom of Christ and of God.
 
 5:6 Let no one lead you astray with vain words. For on account of these the wrath of God comes upon the children of unbelief.
 
@@ -73141,7 +73141,7 @@ NOTE: As we see that the drunkards are wild, bold, shameless, and wholly unmanne
 
 5:19 And speak among one another of psalms and songs of praise and spiritual songs; sing and play to the Lord in your hearts,
 
-5:20 And give thanks at all times for everything to God and the Father in the name of our Lord Jhesu Christi.
+5:20 And give thanks at all times for everything to God and the Father in the name of our Lord Jhesus Christ.
 
 5:21 And be subject to one another in the fear of God.
 
@@ -73149,7 +73149,7 @@ NOTE: As we see that the drunkards are wild, bold, shameless, and wholly unmanne
 
 5:23 For the husband is the wife's head, just as Christus also is the head of the congregation, and he is his body's Savior.
 
-5:24 But now as the congregation is subject to Christo, so also the wives to their husbands in all things.
+5:24 But now as the congregation is subject to Christ, so also the wives to their husbands in all things.
 
 5:25 You husbands, love your wives, just as Christus has loved the congregation, and has given himself for it,
 
@@ -73165,7 +73165,7 @@ NOTE: As we see that the drunkards are wild, bold, shameless, and wholly unmanne
 
 5:31 For this reason a human will leave father and mother, and cling to his wife, and the two will be one flesh.
 
-5:32 The mystery is great, but I speak of Christo and the congregation.
+5:32 The mystery is great, but I speak of Christ and the congregation.
 
 NOTE: Sacrament or mysterium means mystery, or a hidden thing, which yet has its meaning from outside. So Christus and his congregation are a mystery, a great holy hidden thing, which one can believe and not see. But it is signified through husband and wife, as through its outward sign. That just as husband and wife are one body, and have all goods in common, so the congregation also has all that Christus is and has.
 
@@ -73186,9 +73186,9 @@ XREF: Coloss. 3; Exod. 20.
 
 6:4 And you fathers, do not provoke your children to anger, but bring them up in the discipline and admonition toward the Lord.
 
-6:5 You servants, be obedient to your bodily masters with fear and trembling, in simplicity of your heart, as to Christo,
+6:5 You servants, be obedient to your bodily masters with fear and trembling, in simplicity of your heart, as to Christ,
 
-6:6 Not with service alone before the eyes, as to please humans, but as the servants of Christi, that you do such will of God from the heart, with good will.
+6:6 Not with service alone before the eyes, as to please humans, but as the servants of Christ, that you do such will of God from the heart, with good will.
 
 6:7 Let yourselves think that you serve the Lord and not humans,
 
@@ -73224,9 +73224,9 @@ NOTE: That is, to preach, confess, and do everything that belongs to the Gospel.
 
 6:22 Whom I have sent to you for that same reason, that you may learn how it stands with me, and that he may comfort your hearts.
 
-6:23 Peace be to the brothers, and love with faith, from God the Father and the Lord Jhesu Christo.
+6:23 Peace be to the brothers, and love with faith, from God the Father and the Lord Jhesus Christ.
 
-6:24 Grace be with all who hold our Lord Jhesum Christ dear unwaveringly, Amen. - Written from Rome to the Ephesians by Tychicum.
+6:24 Grace be with all who hold our Lord Jhesus Christ dear unwaveringly, Amen. - Written from Rome to the Ephesians by Tychicum.
 
 
 # Philippians
@@ -73235,11 +73235,11 @@ NOTE: That is, to preach, confess, and do everything that belongs to the Gospel.
 
 ## Philippians 1
 
-1:1 Paulus and Timotheus, servants of Jhesu Christi. To all saints in Christo Jhesu at Philippi, together with the bishops and servants.
+1:1 Paulus and Timotheus, servants of Jhesus Christ. To all saints in Christ Jhesus at Philippi, together with the bishops and servants.
 
 NOTE: Timotheus.
 
-1:2 Grace be with you and peace, from God our Father and the Lord Jhesu Christo.
+1:2 Grace be with you and peace, from God our Father and the Lord Jhesus Christ.
 
 1:3 I thank my God as often as I remember you
 
@@ -73247,33 +73247,33 @@ NOTE: Timotheus.
 
 1:5 over your fellowship in the Gospel, from the first day on until now,
 
-1:6 And am in good confidence of this same thing, that he who has begun the good work in you will also carry it through until the day of Jhesu Christi,
+1:6 And am in good confidence of this same thing, that he who has begun the good work in you will also carry it through until the day of Jhesus Christ,
 
 1:7 As indeed it is fair for me that I think in such measure of you all, because I have you in my heart, in this my imprisonment, in which I answer for and confirm the Gospel, as you who all with me are partakers of the grace.
 
-1:8 For God is my witness how I long after you all from the heart's ground in Jhesu Christo,
+1:8 For God is my witness how I long after you all from the heart's ground in Jhesus Christ,
 
 1:9 And for that very thing I pray, that your love may become ever more and more rich in all kinds of knowledge and experience,
 
-1:10 that you may test what is the best, so that you are pure and without offense until the day of Christi,
+1:10 that you may test what is the best, so that you are pure and without offense until the day of Christ,
 
-1:11 filled with fruits of righteousness that happen through Jhesum Christum (in you) to the honor and praise of God.
+1:11 filled with fruits of righteousness that happen through Jhesus Christ (in you) to the honor and praise of God.
 
 1:12 But I let you know, dear brothers, that how it stands with me has only turned out more to the furtherance of the Gospel,
 
-1:13 So that my bonds have become manifest in Christo in the whole judgment-house and among all the others,
+1:13 So that my bonds have become manifest in Christ in the whole judgment-house and among all the others,
 
 1:14 And many brothers in the Lord, having gained confidence from my bonds, have become all the bolder to speak the word without fear.
 
-1:15 Some indeed preach Christum also for the sake of hatred and quarreling, but some out of good intent.
+1:15 Some indeed preach Christ also for the sake of hatred and quarreling, but some out of good intent.
 
-1:16 Those proclaim Christum out of strife and not purely, for they think they will add a tribulation to my bonds.
+1:16 Those proclaim Christ out of strife and not purely, for they think they will add a tribulation to my bonds.
 
 1:17 But these out of love, for they know that I lie here for the answering of the Gospel.
 
 1:18 But what is it then? That only Christus be proclaimed in every way, whether it happen by chance or in the right way, so I rejoice in it nevertheless, and will also rejoice.
 
-1:19 For I know that this same thing will turn out for my salvation through your prayer and through the handing-over of the Spirit of Jhesu Christi,
+1:19 For I know that this same thing will turn out for my salvation through your prayer and through the handing-over of the Spirit of Jhesus Christ,
 
 1:20 As I finally wait and hope that I will come to shame in no piece, but that with all boldness, just as otherwise at all times, so also now, Christus will be highly praised in my body, whether it be through life or through death.
 
@@ -73281,15 +73281,15 @@ NOTE: Timotheus.
 
 1:22 But since living in the flesh serves to create more fruit, I do not know which I shall choose.
 
-1:23 For both press hard on me. I have desire to depart and to be with Christo, which also would be much better.
+1:23 For both press hard on me. I have desire to depart and to be with Christ, which also would be much better.
 
 1:24 But it is more needful to remain in the flesh for your sake.
 
 1:25 And in good confidence I know that I will remain and be with you all, for your furtherance and for the joy of faith,
 
-1:26 So that you may boast greatly in Christo Jhesu of me through my coming again to you.
+1:26 So that you may boast greatly in Christ Jhesus of me through my coming again to you.
 
-1:27 Only walk worthily of the Gospel of Christi, so that, whether I come and see you, or, absent, hear of you, that you stand in one spirit and one soul, and fight together with us for the faith of the Gospel.
+1:27 Only walk worthily of the Gospel of Christ, so that, whether I come and see you, or, absent, hear of you, that you stand in one spirit and one soul, and fight together with us for the faith of the Gospel.
 
 1:28 And do not let yourselves be frightened in any way by the adversaries, which is a sign to them of damnation, but to you of salvation, and that same from God.
 
@@ -73300,7 +73300,7 @@ NOTE: Timotheus.
 
 ## Philippians 2
 
-2:1 If there is now among you admonition in Christo, if there is comfort of love, if there is fellowship of the Spirit, if there is heartfelt love and mercy,
+2:1 If there is now among you admonition in Christ, if there is comfort of love, if there is fellowship of the Spirit, if there is heartfelt love and mercy,
 
 2:2 Then fulfill my joy, that you be of one mind, have like love, be of one accord and of one voice,
 
@@ -73318,7 +73318,7 @@ NOTE: Timotheus.
 
 2:9 Therefore God has also exalted him, and has given him a name that is above all names,
 
-2:10 That in the name of Jhesu all the knees shall bow, that are in heaven and on earth and under the earth,
+2:10 That in the name of Jhesus all the knees shall bow, that are in heaven and on earth and under the earth,
 
 2:11 and all tongues shall confess that Jhesus Christus is the Lord, to the honor of God the Father.
 
@@ -73332,7 +73332,7 @@ NOTE: That they do not murmur against God in impatience, nor waver in faith.
 
 2:15 So that you are without blame, and pure, and God's children, blameless in the midst of the ill-bred and perverted generation, among which you shine as lights in the world,
 
-2:16 in that you hold fast to the word of life, to my boasting on the day of Christi, as one who has not run in vain nor labored in vain.
+2:16 in that you hold fast to the word of life, to my boasting on the day of Christ, as one who has not run in vain nor labored in vain.
 
 2:17 And though I am offered over the offering and service of God of your faith, I rejoice, and rejoice with you all.
 
@@ -73340,13 +73340,13 @@ NOTE: That is, though I must die over this, that I have made you God's servants 
 
 2:18 Over that same thing you also shall rejoice, and shall rejoice with me.
 
-2:19 But I hope in the Lord Jhesu that I will soon send Timotheum to you, that I also may be refreshed when I learn how it stands with you.
+2:19 But I hope in the Lord Jhesus that I will soon send Timotheum to you, that I also may be refreshed when I learn how it stands with you.
 
 NOTE: Timotheus.
 
 2:20 For I have no one who is so wholly of my mind, who cares so heartily for you.
 
-2:21 For they all seek their own, not what is Christi Jhesu's.
+2:21 For they all seek their own, not what is Christ Jhesus's.
 
 2:22 But you know that he is upright. For as a child with the father, he has served with me in the Gospel.
 
@@ -73366,7 +73366,7 @@ NOTE: Epaphroditus.
 
 2:29 So now take him up in the Lord with all joy, and hold such in honor.
 
-2:30 For for the sake of the work of Christi he came so near to death, when he regarded his life lightly, so that he might serve me in your place.
+2:30 For for the sake of the work of Christ he came so near to death, when he regarded his life lightly, so that he might serve me in your place.
 
 
 ## Philippians 3
@@ -73377,7 +73377,7 @@ NOTE: Epaphroditus.
 
 NOTE: He calls the false preachers the cutting-apart because they taught circumcision as needful for salvation, by which the hearts are cut off from faith.
 
-3:3 For we are the circumcision, we who serve God in the spirit, and boast of Christo Jhesu, and do not rely on flesh,
+3:3 For we are the circumcision, we who serve God in the spirit, and boast of Christ Jhesus, and do not rely on flesh,
 
 3:4 although I also have that of which I might boast in flesh. If another lets himself think he may boast in flesh, I much more,
 
@@ -73387,21 +73387,21 @@ NOTE: He calls the false preachers the cutting-apart because they taught circumc
 
 3:7 But what was gain to me, that I have regarded as loss for Christus sake.
 
-3:8 For I regard everything as loss compared with the overflowing knowledge of Christi Jhesu my Lord, for whose sake I have reckoned everything as loss, and regard it as dung, so that I may gain Christum,
+3:8 For I regard everything as loss compared with the overflowing knowledge of Christ Jhesus my Lord, for whose sake I have reckoned everything as loss, and regard it as dung, so that I may gain Christ,
 
-3:9 and be found in him, that I do not have my righteousness, which is from the Law, but that which comes through faith in Christo, namely the righteousness that is reckoned by God to faith,
+3:9 and be found in him, that I do not have my righteousness, which is from the Law, but that which comes through faith in Christ, namely the righteousness that is reckoned by God to faith,
 
 3:10 to know him and the power of his resurrection, and the fellowship of his sufferings, that I may become like his death,
 
 3:11 so that I may come toward the resurrection of the dead.
 
-3:12 Not that I have already grasped it, or am already perfect, but I hunt after it, whether I too might grasp it, since I am grasped by Christo Jhesu.
+3:12 Not that I have already grasped it, or am already perfect, but I hunt after it, whether I too might grasp it, since I am grasped by Christ Jhesus.
 
 NOTE: That is, Christus has called me and so brought me to his grace; to that same one I would gladly do enough, and grasp it too.
 
 3:13 My brothers, I do not yet reckon myself to have grasped it. But one thing I say: I forget what is behind, and stretch myself toward that which is in front,
 
-3:14 and hunt after the set goal, after the prize which the heavenly calling of God in Christo Jhesu holds out.
+3:14 and hunt after the set goal, after the prize which the heavenly calling of God in Christ Jhesus holds out.
 
 3:15 Now as many of us as are perfect, let us be so minded. And should you hold anything otherwise, let God reveal that to you.
 
@@ -73411,11 +73411,11 @@ NOTE: That such revelation not be against faith and spiritual unity.
 
 3:17 Follow me, dear brothers, and look at those who walk so, as you have us for a pattern.
 
-3:18 For many walk, of whom I have often told you, but now I also tell you with weeping, the enemies of the cross of Christi,
+3:18 For many walk, of whom I have often told you, but now I also tell you with weeping, the enemies of the cross of Christ,
 
 3:19 whose end is damnation, whose belly is their God, and whose honor comes to shame, of those who are earthly minded.
 
-3:20 But our conduct is in heaven, from where we also wait for the Savior, Jhesu Christi the Lord,
+3:20 But our conduct is in heaven, from where we also wait for the Savior, Jhesus Christ the Lord,
 
 3:21 Who will transfigure our worthless body, that it may become like his transfigured body, according to the working by which he can also make all things subject to himself.
 
@@ -73436,7 +73436,7 @@ NOTE: That is, my especially faithful companion before others, who means it from
 
 4:6 Worry about nothing, but in all things let your request be made known before God in prayer and beseeching with thanksgiving.
 
-4:7 And the peace of God, which is higher than all reason, keep your hearts and minds in Christo Jhesu.
+4:7 And the peace of God, which is higher than all reason, keep your hearts and minds in Christ Jhesus.
 
 4:8 Further, dear brothers, whatever is truthful, whatever honorable, whatever righteous, whatever chaste, whatever lovely, whatever sounds well, if there is any virtue, if there is any praise, think on that.
 
@@ -73460,15 +73460,15 @@ NOTE: That is, my especially faithful companion before others, who means it from
 
 4:18 For I have everything and have overflowing. I am filled, since I received through Epaphroditum what came from you, a sweet smell, an acceptable offering, pleasing to God.
 
-4:19 But my God fill all your need, according to his riches, in the glory in Christo Jhesu.
+4:19 But my God fill all your need, according to his riches, in the glory in Christ Jhesus.
 
 4:20 But to God and our Father be honor from eternity to eternity, Amen.
 
-4:21 Greet all saints in Christo Jhesu. The brothers who are with me greet you.
+4:21 Greet all saints in Christ Jhesus. The brothers who are with me greet you.
 
 4:22 All the saints greet you, but especially those of the emperor's house.
 
-4:23 The grace of our Lord Jhesu Christi be with you all, Amen. - Written from Rome by Epaphroditum.
+4:23 The grace of our Lord Jhesus Christ be with you all, Amen. - Written from Rome by Epaphroditum.
 
 
 # Colossians
@@ -73477,21 +73477,21 @@ NOTE: That is, my especially faithful companion before others, who means it from
 
 ## Colossians 1
 
-1:1 Paulus, an apostle of Jhesu Christi through the will of God, and brother Timotheus.
+1:1 Paulus, an apostle of Jhesus Christ through the will of God, and brother Timotheus.
 
 NOTE: Timotheus.
 
-1:2 To the saints at Colossae, and the believing brothers in Christo. Grace be with you and peace from God our Father and the Lord Jhesu Christo.
+1:2 To the saints at Colossae, and the believing brothers in Christ. Grace be with you and peace from God our Father and the Lord Jhesus Christ.
 
-1:3 We thank God and the Father of our Lord Jhesu Christi, and pray at all times for you,
+1:3 We thank God and the Father of our Lord Jhesus Christ, and pray at all times for you,
 
-1:4 since we have heard of your faith in Christum Jhesum, and of the love toward all saints,
+1:4 since we have heard of your faith in Christ Jhesus, and of the love toward all saints,
 
 1:5 for the sake of the hope that is laid up for you in heaven, of which you have heard before through the Word of truth in the Gospel,
 
 1:6 Which has come to you, as also into all the world, and is fruitful, as also in you, from the day on when you heard it and knew the grace of God in truth.
 
-1:7 As you have then learned from Epaphra, our dear fellow servant, who is a faithful servant of Christi for you,
+1:7 As you have then learned from Epaphra, our dear fellow servant, who is a faithful servant of Christ for you,
 
 NOTE: Epaphras.
 
@@ -73527,7 +73527,7 @@ NOTE: Epaphras.
 
 1:23 If indeed you remain in the faith, grounded and firm and unmovable from the hope of the Gospel, which you have heard, which is preached among every creature that is under heaven, of which I, Paulus, have become a servant.
 
-1:24 Now I rejoice in my suffering that I suffer for you, and make up in my flesh what is still lacking of tribulations in Christo, for his body, which is the congregation,
+1:24 Now I rejoice in my suffering that I suffer for you, and make up in my flesh what is still lacking of tribulations in Christ, for his body, which is the congregation,
 
 1:25 of which I have become a servant, according to the divine preaching-office that is given to me among you, that I shall preach the word of God richly,
 
@@ -73535,7 +73535,7 @@ NOTE: Epaphras.
 
 1:27 to whom God has willed to make known what is the glorious riches of this mystery among the Gentiles (which is Christus in you), who is the hope of glory,
 
-1:28 whom we proclaim, and admonish all humans, and teach all humans with all wisdom, so that we may present every human perfect in Christo Jhesu,
+1:28 whom we proclaim, and admonish all humans, and teach all humans with all wisdom, so that we may present every human perfect in Christ Jhesus,
 
 1:29 For which I also labor and wrestle, according to the working of him who works powerfully in me.
 
@@ -73544,7 +73544,7 @@ NOTE: Epaphras.
 
 2:1 But I let you know what a fight I have for you and for those at Laodicea, and all who have not seen my person in the flesh,
 
-2:2 So that their hearts may be admonished and gathered together in love, to all riches of the certain understanding, to know the mystery of God and of the Father and of Christi,
+2:2 So that their hearts may be admonished and gathered together in love, to all riches of the certain understanding, to know the mystery of God and of the Father and of Christ,
 
 2:3 In whom lie hidden all treasures of wisdom and of knowledge.
 
@@ -73552,21 +73552,21 @@ NOTE: Epaphras.
 
 NOTE: Which are fitting and level to reason, such as the teaching of works, and so on.
 
-2:5 For although I am not there according to the flesh, yet I am with you in the spirit, rejoice and see your order and your firm faith in Christum.
+2:5 For although I am not there according to the flesh, yet I am with you in the spirit, rejoice and see your order and your firm faith in Christ.
 
-2:6 As you have now received the Lord Christum Jhesum, so walk in him,
+2:6 As you have now received the Lord Christ Jhesus, so walk in him,
 
 2:7 and be rooted and built up in him, and be firm in the faith as you are taught, and be richly thankful in that same.
 
-2:8 See to it that no one robs you through philosophy and loose seduction, according to the teaching of men and according to the world's ordinances, and not according to Christo.
+2:8 See to it that no one robs you through philosophy and loose seduction, according to the teaching of men and according to the world's ordinances, and not according to Christ.
 
 2:9 For in him dwells the whole fullness of the Godhead bodily,
 
 2:10 and you are complete in him, who is the head of all principality and authority,
 
-NOTE: That is, you have it wholly and fully when you have Christum; you need seek nothing further.
+NOTE: That is, you have it wholly and fully when you have Christ; you need seek nothing further.
 
-2:11 In whom you also are circumcised with the circumcision without hands, through laying off the sinful body in the flesh, namely with the circumcision of Christi,
+2:11 In whom you also are circumcised with the circumcision without hands, through laying off the sinful body in the flesh, namely with the circumcision of Christ,
 
 2:12 in that you are buried with him through baptism. In whom you also are risen through faith, which God works, who has raised him from the dead.
 
@@ -73580,13 +73580,13 @@ NOTE: Nothing is so hard against us as our own conscience, by which we are convi
 
 2:16 So now let no one make you conscience over food or over drink or over appointed feast days, or new moons, or Sabbaths,
 
-2:17 Which is the shadow of that which was to come, but the body itself is in Christo.
+2:17 Which is the shadow of that which was to come, but the body itself is in Christ.
 
 2:18 Let no one shift the goal for you, who goes along by his own choice, in humility and spirituality of the angels, of which he has never seen any, and is puffed up without cause in his fleshly mind,
 
 2:19 And does not hold to the head, from which the whole body, through joints and bonds, receives handing-over and holds itself together with one another, and so grows to divine greatness.
 
-2:20 If then you have now died away with Christo from the ordinances of the world, why then do you let yourselves be caught with ordinances, as if you still lived in the world? (who say)
+2:20 If then you have now died away with Christ from the ordinances of the world, why then do you let yourselves be caught with ordinances, as if you still lived in the world? (who say)
 
 2:21 You shall not take hold of that, you shall not taste that, you shall not touch that,
 
@@ -73599,11 +73599,11 @@ NOTE: God wants the body honored, that is, it shall have its food, clothes, and 
 
 ## Colossians 3
 
-3:1 If you are now risen with Christo, then seek what is above, where Christus is, sitting at the right hand of God.
+3:1 If you are now risen with Christ, then seek what is above, where Christus is, sitting at the right hand of God.
 
 3:2 Strive after that which is above, not after that which is on earth.
 
-3:3 For you have died, and your life is hidden with Christo in God.
+3:3 For you have died, and your life is hidden with Christ in God.
 
 3:4 But when Christus, your life, will reveal himself, then you also will become manifest with him in glory.
 
@@ -73631,11 +73631,11 @@ NOTE: God wants the body honored, that is, it shall have its food, clothes, and 
 
 NOTE: That is, let it be master and keep you in all spiritual trials, that you do not murmur against God, but may defy in God. In the world pressure, in me peace, and so on.
 
-3:16 Let the word of Christi dwell richly among you in all wisdom. Teach and admonish yourselves with psalms and songs of praise and spiritual lovely songs, and sing to the Lord in your heart.
+3:16 Let the word of Christ dwell richly among you in all wisdom. Teach and admonish yourselves with psalms and songs of praise and spiritual lovely songs, and sing to the Lord in your heart.
 
 NOTE: That is, comforting, gracious, grace-rich, and so on.
 
-3:17 And everything that you do, with words or with works, do it all in the name of the Lord Jhesu, and thank God and the Father through him.
+3:17 And everything that you do, with words or with works, do it all in the name of the Lord Jhesus, and thank God and the Father through him.
 
 3:18 You wives, be subject to your husbands in the Lord, as is fitting.
 
@@ -73649,7 +73649,7 @@ NOTE: That is, comforting, gracious, grace-rich, and so on.
 
 3:23 Everything that you do, do it from the heart, as to the Lord and not to humans,
 
-3:24 And know that from the Lord you will receive the repayment of the inheritance, for you serve the Lord Christo.
+3:24 And know that from the Lord you will receive the repayment of the inheritance, for you serve the Lord Christ.
 
 3:25 But whoever does wrong will receive what he has done wrong, and no respect of the person counts.
 
@@ -73660,7 +73660,7 @@ NOTE: That is, comforting, gracious, grace-rich, and so on.
 
 4:2 Hold on in prayer, and watch in that same with thanksgiving,
 
-4:3 And pray at the same time also for us, that God may open to us the door of the Word, to speak the mystery of Christi, for which I also am bound,
+4:3 And pray at the same time also for us, that God may open to us the door of the Word, to speak the mystery of Christ, for which I also am bound,
 
 4:4 so that I may reveal that same thing as I ought to speak.
 
@@ -73686,7 +73686,7 @@ NOTE: Aristarchus. Marcus. Jesus. Epaphras.
 
 4:11 and Jesus, who is called Just, who are of the circumcision. These alone are my helpers in the kingdom of God, who have become a comfort to me.
 
-4:12 Epaphras greets you, who is one of yours, a servant of Christi, and at all times wrestles for you with prayers, so that you may stand perfect and filled with all the will of God.
+4:12 Epaphras greets you, who is one of yours, a servant of Christ, and at all times wrestles for you with prayers, so that you may stand perfect and filled with all the will of God.
 
 4:13 I give him witness that he has great diligence for you and for those at Laodicea and at Hierapolis.
 
@@ -73713,7 +73713,7 @@ NOTE: Archippus.
 
 ## 1 Thessalonians 1
 
-1:1 Paulus and Siluanus and Timotheus. To the congregation at Thessalonica, in God the Father and the Lord Jhesu Christo. Grace be with you and peace from God our Father and the Lord Jhesu Christo.
+1:1 Paulus and Siluanus and Timotheus. To the congregation at Thessalonica, in God the Father and the Lord Jhesus Christ. Grace be with you and peace from God our Father and the Lord Jhesus Christ.
 
 NOTE: Siluanus. Timotheus.
 
@@ -73733,7 +73733,7 @@ NOTE: Siluanus. Timotheus.
 
 1:9 For they themselves proclaim of you what sort of entrance we have had to you, and how you are turned to God from the idols, to serve the living and true God,
 
-1:10 and to wait for his Son from heaven, whom he has raised from the dead, Jhesum, who has redeemed us from the coming wrath.
+1:10 and to wait for his Son from heaven, whom he has raised from the dead, Jhesus, who has redeemed us from the coming wrath.
 
 
 ## 1 Thessalonians 2
@@ -73752,7 +73752,7 @@ XREF: Act. 16.
 
 2:6 Nor have we sought honor from the people, neither from you nor from others,
 
-2:7 We could also have been heavy to you, as Christi apostles. But we have been motherly among you, just as a nurse cares for her children.
+2:7 We could also have been heavy to you, as Christ apostles. But we have been motherly among you, just as a nurse cares for her children.
 
 2:8 So we had heart's delight in you, and were willing to share with you not alone the Gospel of God, but also our life, because we have come to hold you dear.
 
@@ -73768,9 +73768,9 @@ XREF: 2. Thes. 3 Act. 20.
 
 2:13 Therefore we also thank God without ceasing that you, when you received from us the Word of divine preaching, took it up not as men's word, but (as it then truly is) as God's word, which also works in you who believe.
 
-2:14 For you have become followers, dear brothers, of the congregation of God in Judea in Christo Jhesu, in that you have suffered the very same from your blood-kin as those from the Jews,
+2:14 For you have become followers, dear brothers, of the congregation of God in Judea in Christ Jhesus, in that you have suffered the very same from your blood-kin as those from the Jews,
 
-2:15 Who also have killed the Lord Jhesum and their own prophets, and have persecuted us, and do not please God, and are against all humans,
+2:15 Who also have killed the Lord Jhesus and their own prophets, and have persecuted us, and do not please God, and are against all humans,
 
 2:16 hinder us from speaking to the Gentiles, that they might be saved, so that they fill up their sins always. For the wrath has already finally come upon them.
 
@@ -73778,7 +73778,7 @@ XREF: 2. Thes. 3 Act. 20.
 
 2:18 Therefore we wanted to come to you (I, Paulus) twice, and Satanas has hindered us.
 
-2:19 For who is our hope or joy, or crown of boasting? Are not you also it before our Lord Jhesu Christo at his coming?
+2:19 For who is our hope or joy, or crown of boasting? Are not you also it before our Lord Jhesus Christ at his coming?
 
 2:20 You are indeed our honor and joy.
 
@@ -73787,7 +73787,7 @@ XREF: 2. Thes. 3 Act. 20.
 
 3:1 Therefore we would bear it no further, and have let it please us that we be left at Athens alone,
 
-3:2 And have sent Timotheum, our brother and servant of God, and our helper in the Gospel of Christi, to strengthen you and to admonish you in your faith,
+3:2 And have sent Timotheum, our brother and servant of God, and our helper in the Gospel of Christ, to strengthen you and to admonish you in your faith,
 
 NOTE: Timotheus.
 
@@ -73815,14 +73815,14 @@ XREF: Act. 17.
 
 3:12 But may the Lord increase you, and let love become full among one another and toward everyone (as we also are toward you),
 
-3:13 that your hearts may be strengthened and blameless in holiness before God and our Father at the coming of our Lord Jhesu Christi together with all his saints.
+3:13 that your hearts may be strengthened and blameless in holiness before God and our Father at the coming of our Lord Jhesus Christ together with all his saints.
 
 
 ## 1 Thessalonians 4
 
-4:1 Further, dear brothers, we ask you and admonish in the Lord Jhesu: since you have received from us how you ought to walk and please God, that you become ever more complete.
+4:1 Further, dear brothers, we ask you and admonish in the Lord Jhesus: since you have received from us how you ought to walk and please God, that you become ever more complete.
 
-4:2 For you know what commandments we have given you through the Lord Jhesum.
+4:2 For you know what commandments we have given you through the Lord Jhesus.
 
 4:3 For this is the will of God, your sanctification, that you avoid fornication,
 
@@ -73848,11 +73848,11 @@ NOTE: That is, feed yourselves, and do not lie on people's necks, like the lazy 
 
 4:13 But we will not keep from you, dear brothers, concerning those who sleep, so that you are not sad like the others who have no hope.
 
-4:14 For if we believe that Jhesus has died and risen, so God will also bring with him those who have fallen asleep through Jhesum.
+4:14 For if we believe that Jhesus has died and risen, so God will also bring with him those who have fallen asleep through Jhesus.
 
 4:15 For this we say to you as a word of the Lord, that we who live and remain over until the coming of the Lord will not come before those who sleep.
 
-4:16 For he himself, the Lord, will come down from heaven with a field-cry and voice of the archangel and with the trumpet of God, and the dead in Christo will rise first.
+4:16 For he himself, the Lord, will come down from heaven with a field-cry and voice of the archangel and with the trumpet of God, and the dead in Christ will rise first.
 
 4:17 After that we who live and remain over will be caught away together with them in the clouds, to meet the Lord in the air, and will so be with the Lord at all times.
 
@@ -73877,7 +73877,7 @@ NOTE: That is, feed yourselves, and do not lie on people's necks, like the lazy 
 
 5:8 But we who are of the day shall be sober, clothed with the cuirass of faith and of love, and with the helmet of hope of salvation.
 
-5:9 For God has not set us for wrath, but to possess salvation through our Lord Jhesum Christ,
+5:9 For God has not set us for wrath, but to possess salvation through our Lord Jhesus Christ,
 
 5:10 who has died for us, so that, whether we watch or sleep, we shall live together with him.
 
@@ -73897,7 +73897,7 @@ NOTE: Do not offend them; do not judge and murmur against them; do not master th
 
 5:17 Pray without ceasing.
 
-5:18 Be thankful in all things, for that is the will of God in Christo Jhesu toward you.
+5:18 Be thankful in all things, for that is the will of God in Christ Jhesus toward you.
 
 5:19 Do not quench the Spirit.
 
@@ -73909,7 +73909,7 @@ NOTE: Although the spirits are to let themselves be judged by the congregation, 
 
 5:22 Avoid every evil appearance.
 
-5:23 But may he, the God of peace, sanctify you through and through, and may your spirit whole, together with soul and body, be kept blameless for the coming of our Lord Jhesu Christi.
+5:23 But may he, the God of peace, sanctify you through and through, and may your spirit whole, together with soul and body, be kept blameless for the coming of our Lord Jhesus Christ.
 
 NOTE: That is, in all pieces, as in faith, love, hope, word, works, and so on.
 
@@ -73921,7 +73921,7 @@ NOTE: That is, in all pieces, as in faith, love, hope, word, works, and so on.
 
 5:27 I adjure you by the Lord that you let this epistle be read to all the holy brothers.
 
-5:28 The grace of our Lord Jhesu Christi be with you, Amen. - To the Thessalonians the first, written from Athens.
+5:28 The grace of our Lord Jhesus Christ be with you, Amen. - To the Thessalonians the first, written from Athens.
 
 
 # 2 Thessalonians
@@ -73930,11 +73930,11 @@ NOTE: That is, in all pieces, as in faith, love, hope, word, works, and so on.
 
 ## 2 Thessalonians 1
 
-1:1 Paulus and Siluanus and Timotheus. To the congregation at Thessalonica, in God our Father and the Lord Jhesu Christo.
+1:1 Paulus and Siluanus and Timotheus. To the congregation at Thessalonica, in God our Father and the Lord Jhesus Christ.
 
 NOTE: Siluanus. Timotheus.
 
-1:2 Grace be with you and peace from God our Father and the Lord Jhesu Christo.
+1:2 Grace be with you and peace from God our Father and the Lord Jhesus Christ.
 
 1:3 We ought to thank God at all times for you, dear brothers, as is fair. For your faith grows greatly, and the love of each one among you all increases toward one another,
 
@@ -73946,7 +73946,7 @@ NOTE: Siluanus. Timotheus.
 
 1:7 But to you who suffer tribulation, rest with us, when now the Lord Jhesus will be revealed from heaven together with the angels of his power,
 
-1:8 and with flames of fire, to give vengeance upon those who do not know God, and upon those who are not obedient to the Gospel of our Lord Jhesu Christi.
+1:8 and with flames of fire, to give vengeance upon those who do not know God, and upon those who are not obedient to the Gospel of our Lord Jhesus Christ.
 
 1:9 Who will suffer torment, the eternal ruin from the face of the Lord and from his glorious might,
 
@@ -73954,14 +73954,14 @@ NOTE: Siluanus. Timotheus.
 
 1:11 And for this reason we also pray at all times for you, that our God may make you worthy of the calling, and fulfill all good pleasure of goodness, and the work of faith in power,
 
-1:12 So that the name of our Lord Jhesu Christi may be praised in you, and you in him, according to the grace of God and of the Lord Jhesu Christi.
+1:12 So that the name of our Lord Jhesus Christ may be praised in you, and you in him, according to the grace of God and of the Lord Jhesus Christ.
 
 
 ## 2 Thessalonians 2
 
-2:1 But concerning the coming of our Lord Jhesu Christi, and our gathering to him, we ask you, dear brothers,
+2:1 But concerning the coming of our Lord Jhesus Christ, and our gathering to him, we ask you, dear brothers,
 
-2:2 That you do not let yourselves soon be moved from your mind, nor frightened, neither through spirit, nor through word, nor through letters as if sent from us, as though the day of Christi were at hand.
+2:2 That you do not let yourselves soon be moved from your mind, nor frightened, neither through spirit, nor through word, nor through letters as if sent from us, as though the day of Christ were at hand.
 
 2:3 Let no one lead you astray in any way. For he does not come unless first the falling-away comes, and the human of sin is revealed, and the child of ruin,
 
@@ -73989,7 +73989,7 @@ XREF: Jesa. 11.
 
 2:13 But we ought to thank God at all times for you, brothers beloved of the Lord, that God has elected you from the beginning to salvation, in the sanctification of the Spirit and in the faith of the truth,
 
-2:14 Into which he has called you through our Gospel, to the glorious possession of our Lord Jhesu Christi.
+2:14 Into which he has called you through our Gospel, to the glorious possession of our Lord Jhesus Christ.
 
 2:15 So now stand, dear brothers, and hold to the ordinances that you are taught, whether by our word or epistle.
 
@@ -74010,9 +74010,9 @@ NOTE: Those are the wild, stubborn, wondrous, heretical heads.
 
 3:4 But we are confident of you in the Lord that you do and will do what we command you.
 
-3:5 But may the Lord direct your hearts to the love of God and to the patience of Christi.
+3:5 But may the Lord direct your hearts to the love of God and to the patience of Christ.
 
-3:6 But we command you, dear brothers, in the name of our Lord Jhesu Christi, that you withdraw from every brother who walks disorderly, and not according to the ordinance that he has received from us.
+3:6 But we command you, dear brothers, in the name of our Lord Jhesus Christ, that you withdraw from every brother who walks disorderly, and not according to the ordinance that he has received from us.
 
 3:7 For you know how you ought to follow us. For we have not been disorderly among you,
 
@@ -74026,7 +74026,7 @@ XREF: 1. Thes. 3 Act. 20.
 
 3:11 For we hear that some among you walk disorderly, and labor at nothing, but practice meddling.
 
-3:12 But such we command and admonish through our Lord Jhesum Christ, that they labor with quiet being, and eat their own bread.
+3:12 But such we command and admonish through our Lord Jhesus Christ, that they labor with quiet being, and eat their own bread.
 
 3:13 But you, dear brothers, do not become weary of doing good.
 
@@ -74038,7 +74038,7 @@ XREF: 1. Thes. 3 Act. 20.
 
 3:17 The greeting with my hand, Pauli's: that is the sign in all letters; so I write.
 
-3:18 The grace of our Lord Jhesu Christi be with you all, Amen. - Written from Athens.
+3:18 The grace of our Lord Jhesus Christ be with you all, Amen. - Written from Athens.
 
 
 # 1 Timothy
@@ -74047,9 +74047,9 @@ XREF: 1. Thes. 3 Act. 20.
 
 ## 1 Timothy 1
 
-1:1 Paulus, an apostle of Jhesu Christi according to the command of God our Savior, and of the Lord Jhesu Christi, who is our hope.
+1:1 Paulus, an apostle of Jhesus Christ according to the command of God our Savior, and of the Lord Jhesus Christ, who is our hope.
 
-1:2 To Timotheo, my upright son in the faith. Grace, mercy, peace from God our Father and our Lord Jhesu Christo.
+1:2 To Timotheo, my upright son in the faith. Grace, mercy, peace from God our Father and our Lord Jhesus Christ.
 
 1:3 As I admonished you to remain at Ephesus when I went into Macedonia, and to command some that they teach nothing otherwise,
 
@@ -74071,11 +74071,11 @@ XREF: 1. Thes. 3 Act. 20.
 
 XREF: Rom. 7.
 
-1:12 And I thank our Lord Christo Jhesu, who has made me strong and regarded me faithful, and set me in the office,
+1:12 And I thank our Lord Christ Jhesus, who has made me strong and regarded me faithful, and set me in the office,
 
 1:13 I who before was a slanderer and a persecutor and a reviler. But mercy has befallen me, for I did it ignorantly, in unbelief.
 
-1:14 But the grace of our Lord has been all the richer, together with the faith and the love that is in Christo Jhesu.
+1:14 But the grace of our Lord has been all the richer, together with the faith and the love that is in Christ Jhesus.
 
 1:15 For this is indeed certainly true, and a dear, worthy word, that Christus Jhesus has come into the world to save the sinners, among whom I am the foremost.
 
@@ -74085,7 +74085,7 @@ XREF: Rom. 7.
 
 1:18 This commandment I commend to you, my son Timothee, according to the former prophecies over you, that in them you practice a good knighthood,
 
-NOTE: That is, to preach of Christo, as he says here, that he has come into the world, and so on.
+NOTE: That is, to preach of Christ, as he says here, that he has come into the world, and so on.
 
 NOTE: That is, the teaching that you have received before, which stands written in the prophets.
 
@@ -74110,7 +74110,7 @@ NOTE: Hymeneus. Alexander.
 
 2:6 Who has given himself for all, as redemption, that such might be preached in its time.
 
-2:7 For which I am set as a preacher and apostle (I say the truth in Christo, and do not lie), a teacher of the Gentiles in faith and in truth.
+2:7 For which I am set as a preacher and apostle (I say the truth in Christ, and do not lie), a teacher of the Gentiles in faith and in truth.
 
 XREF: 2. Tim. 3.
 
@@ -74165,7 +74165,7 @@ XREF: Tit. 1.
 
 3:12 Let the servants each be husband of one wife, who preside well over their children and their own houses.
 
-3:13 But those who serve well acquire for themselves a good step, and a great boldness in faith in Christo Jhesu.
+3:13 But those who serve well acquire for themselves a good step, and a great boldness in faith in Christ Jhesus.
 
 3:14 Such things I write to you, and hope to come to you very soon.
 
@@ -74173,7 +74173,7 @@ XREF: Tit. 1.
 
 3:16 And manifestly great is the godly mystery: God is revealed in the flesh, justified in the Spirit, appeared to the angels, preached to the Gentiles, believed by the world, taken up into glory.
 
-NOTE: The Holy Spirit praises Christum in the Gospel and faith, whom otherwise all the world condemns and slanders.
+NOTE: The Holy Spirit praises Christ in the Gospel and faith, whom otherwise all the world condemns and slanders.
 
 
 ## 1 Timothy 4
@@ -74190,7 +74190,7 @@ NOTE: The Holy Spirit praises Christum in the Gospel and faith, whom otherwise a
 
 XREF: 2. Tim. 3; 2. Pet. 3.
 
-4:6 When you set such before the brothers, you will be a good servant of Jhesu Christi, brought up in the words of faith and of the good teaching, with which you have always been.
+4:6 When you set such before the brothers, you will be a good servant of Jhesus Christ, brought up in the words of faith and of the good teaching, with which you have always been.
 
 4:7 But reject the unspiritual and old-wives' fables. But practice yourself in godliness.
 
@@ -74243,7 +74243,7 @@ NOTE: That is, who has no one to provide for, and is alone.
 
 5:10 and who has a witness of good works: if she has brought up children, if she has been hospitable, if she has washed the saints' feet, if she has given handing-over to the afflicted, if she has followed every good work.
 
-5:11 But reject the young widows. For when they have become wanton against Christum, they want to marry,
+5:11 But reject the young widows. For when they have become wanton against Christ, they want to marry,
 
 NOTE: As those whom the fodder pricks, since they live well from the common alms, go idle and become lazy.
 
@@ -74267,7 +74267,7 @@ NOTE: As those whom the fodder pricks, since they live well from the common alms
 
 XREF: Deut. 25; 1. Cor. 9; Mat. 10; Luc. 10.
 
-5:21 I testify before God and the Lord Jhesu Christo and the elect angels that you keep such things without your own presumption, and do nothing according to favor.
+5:21 I testify before God and the Lord Jhesus Christ and the elect angels that you keep such things without your own presumption, and do nothing according to favor.
 
 NOTE: That you give way to no matter nor person for love, nor help it over, against such teaching and order. As when one wants to help over his own matter or presumption, deeds, or a person, against the right.
 
@@ -74288,7 +74288,7 @@ NOTE: The being of some heretics and evil people is so manifest that they can de
 
 6:2 But those who have believing masters shall not despise them (with the pretext) that they are brothers, but shall be much more serviceable, since they are believing and beloved and partakers of the good deed. Teach and admonish such things.
 
-6:3 If anyone teaches otherwise, and does not remain with the wholesome words of our Lord Jhesu Christi, and with the teaching of godliness,
+6:3 If anyone teaches otherwise, and does not remain with the wholesome words of our Lord Jhesus Christ, and with the teaching of godliness,
 
 6:4 he is darkened and knows nothing, but is sickly in questions and word-wars, from which spring envy, quarreling, slander, evil suspicion,
 
@@ -74320,9 +74320,9 @@ XREF: Hiob. 1.
 
 6:12 Fight the good fight of faith; take hold of eternal life, to which you also are called, and have confessed a good confession before many witnesses.
 
-6:13 I command you before God, who makes all things alive, and before Christo Jhesu, who under Pontio Pilato testified a good confession,
+6:13 I command you before God, who makes all things alive, and before Christ Jhesus, who under Pontio Pilato testified a good confession,
 
-6:14 that you keep the commandment without spot, beyond reproach, until the appearing of our Lord Jhesu Christi,
+6:14 that you keep the commandment without spot, beyond reproach, until the appearing of our Lord Jhesus Christ,
 
 6:15 which he will show in his time, the blessed and alone mighty one, the King of all kings and LORD of all lords,
 
@@ -74345,9 +74345,9 @@ XREF: Hiob. 1.
 
 ## 2 Timothy 1
 
-1:1 Paulus, an apostle of Jhesu Christi through the will of God, according to the promise of life in Christo Jhesu.
+1:1 Paulus, an apostle of Jhesus Christ through the will of God, according to the promise of life in Christ Jhesus.
 
-1:2 To my dear son Timotheo. Grace, mercy, peace from God the Father and Christo Jhesu our Lord.
+1:2 To my dear son Timotheo. Grace, mercy, peace from God the Father and Christ Jhesus our Lord.
 
 1:3 I thank God, whom I serve from my forefathers on, in pure conscience, that I remember you without ceasing in my prayer day and night,
 
@@ -74363,9 +74363,9 @@ NOTE: The little word discipline, which Paulus often uses, means what we say in 
 
 1:8 Therefore do not be ashamed of the witness of our Lord, nor of me, who am his bound one, but suffer with the Gospel, as I do, according to the power of God,
 
-1:9 Who has saved us and called us with a holy calling, not according to our works, but according to his purpose and grace, which is given to us in Christo Jhesu before the time of the world,
+1:9 Who has saved us and called us with a holy calling, not according to our works, but according to his purpose and grace, which is given to us in Christ Jhesus before the time of the world,
 
-1:10 But now revealed through the appearing of our Savior Jhesu Christi, who has taken the power from death, and brought life and an incorruptible being to light through the Gospel,
+1:10 But now revealed through the appearing of our Savior Jhesus Christ, who has taken the power from death, and brought life and an incorruptible being to light through the Gospel,
 
 1:11 For which I am set as a preacher and apostle and teacher of the Gentiles,
 
@@ -74373,7 +74373,7 @@ NOTE: The little word discipline, which Paulus often uses, means what we say in 
 
 XREF: Rom. 8; Jnf. 2; Tit. 3.
 
-1:13 Hold to the pattern of the wholesome words which you have heard from me, of faith and of love in Christo Jhesu.
+1:13 Hold to the pattern of the wholesome words which you have heard from me, of faith and of love in Christ Jhesus.
 
 1:14 This good deposit keep through the Holy Spirit, who dwells in us.
 
@@ -74394,11 +74394,11 @@ XREF: Jnf. 4.
 
 ## 2 Timothy 2
 
-2:1 So now be strong, my son, through the grace in Christo Jhesu,
+2:1 So now be strong, my son, through the grace in Christ Jhesus,
 
 2:2 And what you have heard from me through many witnesses, commit that to faithful humans who are fit to teach others also.
 
-2:3 Suffer as a good fighter of Jhesu Christi.
+2:3 Suffer as a good fighter of Jhesus Christ.
 
 2:4 No soldier entangles himself in dealings of livelihood, so that he may please him who has taken him on.
 
@@ -74408,11 +74408,11 @@ XREF: Jnf. 4.
 
 2:7 But the Lord will give you understanding in all things.
 
-2:8 Keep in remembrance Jhesum Christum, who is risen from the dead, of the seed of Dauid, according to my Gospel,
+2:8 Keep in remembrance Jhesus Christ, who is risen from the dead, of the seed of Dauid, according to my Gospel,
 
 2:9 over which I suffer even to the bonds, as an evildoer. But God's word is not bound.
 
-2:10 Therefore I endure it all for the sake of the elect, so that they also may attain salvation in Christo Jhesu with eternal glory.
+2:10 Therefore I endure it all for the sake of the elect, so that they also may attain salvation in Christ Jhesus with eternal glory.
 
 XREF: Sup. 1.
 
@@ -74436,7 +74436,7 @@ NOTE: That he not mix the Law and Gospel into one another, but drive the Law aga
 
 2:18 who have missed the truth, and say the resurrection has already happened, and have perverted the faith of some.
 
-2:19 But the firm foundation of God stands, and has this seal: the Lord knows his own; and let him step away from unrighteousness who names the name of Christi.
+2:19 But the firm foundation of God stands, and has this seal: the Lord knows his own; and let him step away from unrighteousness who names the name of Christ.
 
 NOTE: That is, preaches, boasts, calls upon.
 
@@ -74489,13 +74489,13 @@ XREF: Exod. 7.
 
 3:11 my persecution, my sufferings, which befell me at Antioch, at Iconium, at Lystra, which persecution I bore there; and out of all the Lord has redeemed me.
 
-3:12 And all who want to live godly in Christo Jhesu must suffer persecution.
+3:12 And all who want to live godly in Christ Jhesus must suffer persecution.
 
 3:13 But with the evil humans and seducers it becomes ever worse the longer it goes: they lead astray and are led astray.
 
 3:14 But you, remain in that which you have learned and which is entrusted to you, since you know from whom you have learned,
 
-3:15 And because from a child on you know the Holy Scripture, that same can instruct you to salvation through faith in Christo Jhesu.
+3:15 And because from a child on you know the Holy Scripture, that same can instruct you to salvation through faith in Christ Jhesus.
 
 3:16 For all Scripture given in by God is useful for teaching, for punishment, for betterment, for chastening in righteousness,
 
@@ -74506,7 +74506,7 @@ XREF: 2. Pet. 1.
 
 ## 2 Timothy 4
 
-4:1 So I now testify before God and the Lord Jhesu Christo, who is to come to judge the living and the dead, with his appearing and with his kingdom:
+4:1 So I now testify before God and the Lord Jhesus Christ, who is to come to judge the living and the dead, with his appearing and with his kingdom:
 
 4:2 Preach the word, hold on, whether it be in right time or out of time; punish, threaten, admonish, with all patience and teaching.
 
@@ -74567,13 +74567,13 @@ NOTE: Eubulus. Pudens. Linus. Claudia.
 
 ## Titus 1
 
-1:1 Paulus, a servant of God, but an apostle of Jhesu Christi, according to the faith of the elect of God, and the knowledge of the truth to godliness,
+1:1 Paulus, a servant of God, but an apostle of Jhesus Christ, according to the faith of the elect of God, and the knowledge of the truth to godliness,
 
 1:2 in the hope of eternal life, which God, who does not lie, has promised before the times of the world,
 
 1:3 but has revealed in his time his word through the preaching that is entrusted to me according to the command of God our Savior.
 
-1:4 To Tito, my upright son according to the faith of us both. Grace, mercy, peace from God the Father and the Lord Jhesu Christo, our Savior.
+1:4 To Tito, my upright son according to the faith of us both. Grace, mercy, peace from God the Father and the Lord Jhesus Christ, our Savior.
 
 1:5 For this reason I left you in Crete, that you should set in order completely what I have left, and fill the cities here and there with elders, as I have commanded you.
 
@@ -74640,7 +74640,7 @@ XREF: 1. Tim. 6.
 
 NOTE: That is, measured, reasonable, and so on.
 
-2:13 And wait for the blessed hope and appearing of the glory of the great God and of our Savior Jhesu Christi,
+2:13 And wait for the blessed hope and appearing of the glory of the great God and of our Savior Jhesus Christ,
 
 2:14 Who has given himself for us, so that he might redeem us from all unrighteousness and cleanse for himself a people as his own possession, that would be diligent toward good works.
 
@@ -74663,7 +74663,7 @@ NOTE: Those are they who turn everything to the best and interpret or take it so
 
 3:5 Not for the sake of the works of righteousness that we had done, but according to his mercy, he saved us, through the bath of rebirth and renewal of the Holy Spirit,
 
-3:6 Whom he has poured out over us richly through Jhesum Christ our Savior,
+3:6 Whom he has poured out over us richly through Jhesus Christ our Savior,
 
 3:7 So that through that same one's grace we may be righteous and heirs of eternal life, according to the hope.
 
@@ -74696,7 +74696,7 @@ XREF: 1. Tim. 1; 2. Tim. 2.
 
 ## Philemon 1
 
-1:1 Paulus, the bound one of Christi Jhesus, and Timotheus the brother. To Philemoni, the dear one and our helper,
+1:1 Paulus, the bound one of Christ Jhesus, and Timotheus the brother. To Philemoni, the dear one and our helper,
 
 NOTE: Timotheus.
 
@@ -74704,19 +74704,19 @@ NOTE: Timotheus.
 
 NOTE: Archippus.
 
-1:3 Grace be with you and peace from God our Father and the Lord Jhesu Christo.
+1:3 Grace be with you and peace from God our Father and the Lord Jhesus Christ.
 
 1:4 I thank my God, and remember you at all times in my prayer,
 
-1:5 Since I hear of the love and the faith which you have toward the Lord Jhesum and toward all saints,
+1:5 Since I hear of the love and the faith which you have toward the Lord Jhesus and toward all saints,
 
-1:6 That your faith, which we have together, may become powerful in you through knowledge of all the good that you have in Christo Jhesu.
+1:6 That your faith, which we have together, may become powerful in you through knowledge of all the good that you have in Christ Jhesus.
 
 1:7 But we have great joy and comfort in your love, for the hearts of the saints are refreshed through you, dear brother.
 
-1:8 Therefore, although I have great boldness in Christo to command you what is fitting for you,
+1:8 Therefore, although I have great boldness in Christ to command you what is fitting for you,
 
-1:9 Yet for love's sake I will only admonish, I who am such a one, namely an old Paulus, but now also a bound one of Jhesu Christi.
+1:9 Yet for love's sake I will only admonish, I who am such a one, namely an old Paulus, but now also a bound one of Jhesus Christ.
 
 1:10 So I admonish you for the sake of my son Onesimi, whom I have begotten in my bonds,
 
@@ -74748,13 +74748,13 @@ NOTE: Onesimos in Greek means useful in German. To that St. Pauli's word points 
 
 1:22 Besides, prepare me the lodging, for I hope that through your prayer I will be given to you.
 
-1:23 Epaphras greets you, my fellow prisoner in Christo Jhesu,
+1:23 Epaphras greets you, my fellow prisoner in Christ Jhesus,
 
 NOTE: Epaphras. Marcus. Aristarchus. Demas, Lucas.
 
 1:24 Marcus, Aristarchus, Demas, Lucas, my helpers.
 
-1:25 The grace of our Lord Jhesu Christi be with your spirit, Amen. - Written from Rome by Onesimum.
+1:25 The grace of our Lord Jhesus Christ be with your spirit, Amen. - Written from Rome by Onesimum.
 
 
 # Hebrews
@@ -74847,7 +74847,7 @@ XREF: Psal. 22; Psal. 18; Jesa. 8.
 
 ## Hebrews 3
 
-3:1 For this reason, you holy brothers, who are called with us through the heavenly calling, take heed of the apostle and high priest whom we confess, Christi Jhesu,
+3:1 For this reason, you holy brothers, who are called with us through the heavenly calling, take heed of the apostle and high priest whom we confess, Christ Jhesus,
 
 3:2 who is faithful to him who has made him (as Moses also) in his whole house.
 
@@ -74920,7 +74920,7 @@ XREF: Psal. 95.
 
 4:13 and no creature is invisible before him, but everything is bare and uncovered before his eyes. Of him we speak.
 
-4:14 Since then we have a great high priest, Jhesum the Son of God, who has gone up to heaven, let us hold to the confession.
+4:14 Since then we have a great high priest, Jhesus the Son of God, who has gone up to heaven, let us hold to the confession.
 
 4:15 For we do not have a high priest who could not have compassion with our weakness, but who is tempted in every way just as we, yet without sin.
 
@@ -75145,7 +75145,7 @@ XREF: Leui. 16.
 
 9:13 For if the blood of oxen and of goats, and the ash of the cow sprinkled, sanctifies the unclean to bodily purity,
 
-9:14 How much more will the blood of Christi, who through the Holy Spirit has offered himself to God without any blemish, cleanse our conscience from the dead works, to serve the living God?
+9:14 How much more will the blood of Christ, who through the Holy Spirit has offered himself to God without any blemish, cleanse our conscience from the dead works, to serve the living God?
 
 9:15 And therefore he is also a mediator of the new testament, so that through the death that has happened for redemption from the transgressions (which were under the first testament), those who are called may receive the promised eternal inheritance.
 
@@ -75200,7 +75200,7 @@ XREF: Exod. 24.
 
 10:9 Then he said, See, I come to do, God, your will. There he abolishes the first, that he may establish the second.
 
-10:10 In which will we are sanctified, done once, through the offering of the body of Jhesu Christi.
+10:10 In which will we are sanctified, done once, through the offering of the body of Jhesus Christ.
 
 XREF: Psal. 40.
 
@@ -75224,7 +75224,7 @@ XREF: Psal. 110.
 
 XREF: Jere. 31.
 
-10:19 Now since we have, dear brothers, the boldness for the entrance into the Holy through the blood of Jhesu,
+10:19 Now since we have, dear brothers, the boldness for the entrance into the Holy through the blood of Jhesus,
 
 10:20 which he has prepared for us as a new and living way through the curtain, that is, through his flesh,
 
@@ -75365,7 +75365,7 @@ XREF: Exod. 2.
 
 11:25 And chose much rather to suffer hardship with the people of God than to have the temporal delight of sins,
 
-11:26 And regarded the reproach of Christi as greater riches than the treasures of Egypti, for he looked at the reward.
+11:26 And regarded the reproach of Christ as greater riches than the treasures of Egypti, for he looked at the reward.
 
 11:27 Through faith he left Egypt, and did not fear the king's fury. For he held himself to him whom he did not see, as if he saw him.
 
@@ -75410,7 +75410,7 @@ NOTE: In suffering they have become more powerful, 2 Cor. 12: My power becomes s
 
 12:1 Therefore we also, since we have such a crowd of witnesses around us, let us lay off the sin that always clings to us and makes us sluggish, and let us run through patience in the fight that is ordained for us,
 
-12:2 And look up to Jhesum, the beginner and finisher of faith, who, when he could well have had joy, endured the cross and did not regard the shame, and has sat down at the right hand on the throne of God.
+12:2 And look up to Jhesus, the beginner and finisher of faith, who, when he could well have had joy, endured the cross and did not regard the shame, and has sat down at the right hand on the throne of God.
 
 12:3 Think of him who has endured such contradiction from the sinners against himself, that you do not become faint in your courage and leave off.
 
@@ -75460,7 +75460,7 @@ XREF: Exod. 19.
 
 12:23 and to the congregation of the firstborn, who are written down in heaven, and to God the judge over all, and to the spirits of the perfected righteous,
 
-12:24 and to the mediator of the new testament, Jhesu, and to the blood and the sprinkling that speaks better than Habel's.
+12:24 and to the mediator of the new testament, Jhesus, and to the blood and the sprinkling that speaks better than Habel's.
 
 XREF: Gen. 4.
 
@@ -75527,9 +75527,9 @@ XREF: Num. 18.
 
 13:19 But I admonish you the more abundantly to do such, so that I may come again to you very soon.
 
-13:20 But the God of peace, who has led out from the dead the great shepherd of the sheep through the blood of the eternal testament, our Lord Jhesum,
+13:20 But the God of peace, who has led out from the dead the great shepherd of the sheep through the blood of the eternal testament, our Lord Jhesus,
 
-13:21 make you ready in every good work to do his will, and work in you what is pleasing before him, through Jhesum Christ, to whom be honor from eternity to eternity, Amen.
+13:21 make you ready in every good work to do his will, and work in you what is pleasing before him, through Jhesus Christ, to whom be honor from eternity to eternity, Amen.
 
 13:22 But I admonish you, dear brothers, take the word of admonition for good, for I have written to you briefly.
 
@@ -75546,7 +75546,7 @@ XREF: Num. 18.
 
 ## James 1
 
-1:1 Jacobus, a servant of God and of the Lord Jhesu Christi. To the twelve tribes who are here and there. Joy beforehand.
+1:1 Jacobus, a servant of God and of the Lord Jhesus Christ. To the twelve tribes who are here and there. Joy beforehand.
 
 1:2 My dear brothers, count it pure joy when you fall into various spiritual trials,
 
@@ -75607,7 +75607,7 @@ XREF: Mat. 7; Mat. 12; Joh. 16.
 
 ## James 2
 
-2:1 Dear brothers, do not hold that the faith in Jhesum Christ, our Lord of glory, allows respect of the person.
+2:1 Dear brothers, do not hold that the faith in Jhesus Christ, our Lord of glory, allows respect of the person.
 
 2:2 For if there came into your assembly a man with a golden ring and with a splendid garment, but there came also a poor man in an unclean garment,
 
@@ -75801,11 +75801,11 @@ XREF: Luc. 4; 3. Reg. 17.
 
 ## 1 Peter 1
 
-1:1 Petrus, an apostle of Jhesu Christi, to the elect strangers here and there in Ponto, Galatia, Capadotia, Asia, and Bythinia,
+1:1 Petrus, an apostle of Jhesus Christ, to the elect strangers here and there in Ponto, Galatia, Capadotia, Asia, and Bythinia,
 
-1:2 according to the foreseeing of God the Father, through the sanctification of the Spirit, to obedience and to the sprinkling of the blood of Jhesu Christi. God give you much grace and peace.
+1:2 according to the foreseeing of God the Father, through the sanctification of the Spirit, to obedience and to the sprinkling of the blood of Jhesus Christ. God give you much grace and peace.
 
-1:3 Praised be God and the Father of our Lord Jhesu Christi, who according to his great mercy has begotten us again to a living hope through the resurrection of Jhesu Christi from the dead,
+1:3 Praised be God and the Father of our Lord Jhesus Christ, who according to his great mercy has begotten us again to a living hope through the resurrection of Jhesus Christ from the dead,
 
 1:4 to an incorruptible and undefiled and unwithering inheritance, which is kept in heaven,
 
@@ -75823,13 +75823,13 @@ NOTE: Where there is no fear nor worry that it may come to an end. Undefiled: wh
 
 1:10 After which salvation the prophets have sought and searched, who have prophesied of the coming grace upon you,
 
-1:11 And have searched for which and what sort of time the Spirit of Christi, who was in them, pointed to, and testified beforehand the sufferings that are in Christo, and the glory after them,
+1:11 And have searched for which and what sort of time the Spirit of Christ, who was in them, pointed to, and testified beforehand the sufferings that are in Christ, and the glory after them,
 
 1:12 to whom it is revealed. For they have set it forth not for themselves, but for us, which is now proclaimed to you through those who have proclaimed the Gospel to you through the Holy Spirit sent from heaven, which the angels also long to look upon.
 
 XREF: Dan. 9.
 
-1:13 Therefore gird up the loins of your mind, be sober, and set your hope wholly on the grace that is offered to you through the revelation of Jhesu Christi,
+1:13 Therefore gird up the loins of your mind, be sober, and set your hope wholly on the grace that is offered to you through the revelation of Jhesus Christ,
 
 1:14 as obedient children, and do not make yourselves like before, when you lived in ignorance according to the lusts,
 
@@ -75843,7 +75843,7 @@ XREF: Leu. 19.
 
 1:18 And know that you are not redeemed with perishable silver or gold from your vain conduct according to the fathers' manner,
 
-1:19 But with the dear blood of Christi, as of an innocent and undefiled lamb,
+1:19 But with the dear blood of Christ, as of an innocent and undefiled lamb,
 
 1:20 Who indeed was foreseen before the world's foundation was laid, but revealed in the last times for your sake,
 
@@ -75872,7 +75872,7 @@ NOTE: That is, spiritual milk, which is the Gospel when one grasps it with faith
 
 2:4 To whom you have come, as to the living stone, rejected by humans, but with God it is chosen and costly.
 
-2:5 And you also, as the living stones, build yourselves into a spiritual house and into a holy priesthood, to offer spiritual offerings acceptable to God through Jhesum Christum.
+2:5 And you also, as the living stones, build yourselves into a spiritual house and into a holy priesthood, to offer spiritual offerings acceptable to God through Jhesus Christ.
 
 XREF: Matt. 21.
 
@@ -75969,7 +75969,7 @@ XREF: Rom. 1; Psal. 34.
 
 3:15 But sanctify God the LORD in your heart. But be ready at all times for answering everyone who demands the ground of the hope that is in you,
 
-3:16 and that with gentleness and fear, and have a good conscience, so that those who backbite you as evildoers may come to shame, that they have reviled your good conduct in Christo.
+3:16 and that with gentleness and fear, and have a good conscience, so that those who backbite you as evildoers may come to shame, that they have reviled your good conduct in Christ.
 
 XREF: Jesa. 8.
 
@@ -75981,7 +75981,7 @@ XREF: Jesa. 8.
 
 3:20 who at one time did not believe, when God once waited and had patience in the times of Noe, when the ark was being prepared, in which few, that is, eight souls, were kept through the water.
 
-3:21 Which now also saves us in baptism, which is signified through that, not the putting off of filth on the flesh, but the covenant of a good conscience with God, through the resurrection of Jhesu Christi,
+3:21 Which now also saves us in baptism, which is signified through that, not the putting off of filth on the flesh, but the covenant of a good conscience with God, through the resurrection of Jhesus Christ,
 
 NOTE: Stipulation: that God binds himself to us with grace, and we accept it.
 
@@ -76016,7 +76016,7 @@ NOTE: Whoever loves his neighbor does not let himself be angered, but bears ever
 
 4:10 And serve one another, each one with the gift that he has received, as the good stewards of the manifold grace of God.
 
-4:11 If anyone speaks, let him speak it as God's word. If anyone has an office, let him do it as out of the ability that God hands over, so that in all things God may be praised through Jhesum Christ, to whom be honor and power from eternity to eternity, Amen.
+4:11 If anyone speaks, let him speak it as God's word. If anyone has an office, let him do it as out of the ability that God hands over, so that in all things God may be praised through Jhesus Christ, to whom be honor and power from eternity to eternity, Amen.
 
 XREF: Pro. 10.
 
@@ -76024,9 +76024,9 @@ XREF: Pro. 10.
 
 NOTE: That is persecution, which proves us as fire does gold.
 
-4:13 but rejoice that you suffer with Christo, so that also at the time of the revelation of his glory you may have joy and delight.
+4:13 but rejoice that you suffer with Christ, so that also at the time of the revelation of his glory you may have joy and delight.
 
-4:14 Blessed are you when you are reviled over the name of Christi. For the Spirit, who is a Spirit of glory and of God, rests upon you. With them he is slandered, but with you he is praised.
+4:14 Blessed are you when you are reviled over the name of Christ. For the Spirit, who is a Spirit of glory and of God, rests upon you. With them he is slandered, but with you he is praised.
 
 4:15 But let no one among you suffer as a murderer or thief or evildoer, or as one who grasps into another's office.
 
@@ -76043,9 +76043,9 @@ NOTE: That vice the devil drives most of all in the false Christians, who always
 
 ## 1 Peter 5
 
-5:1 The elders who are among you I admonish, I, the fellow elder and witness of the sufferings that are in Christo, and partaker of the glory that shall be revealed:
+5:1 The elders who are among you I admonish, I, the fellow elder and witness of the sufferings that are in Christ, and partaker of the glory that shall be revealed:
 
-5:2 Tend the flock of Christi which is commanded to you, and watch over it well, not forced but willingly, not for the sake of shameful gain but from the heart's ground,
+5:2 Tend the flock of Christ which is commanded to you, and watch over it well, not forced but willingly, not for the sake of shameful gain but from the heart's ground,
 
 5:3 Not as those who lord it over the people, but become patterns of the flock.
 
@@ -76065,7 +76065,7 @@ NOTE: That humility toward one another be knotted together and braided into one 
 
 5:9 Resist him firm in the faith, and know that the very same sufferings go over your brothers in the world.
 
-5:10 But the God of all grace, who has called us to his eternal glory in Christo Jhesu, that same one will, for you who suffer a little time, make ready, strengthen, empower, ground you.
+5:10 But the God of all grace, who has called us to his eternal glory in Christ Jhesus, that same one will, for you who suffer a little time, make ready, strengthen, empower, ground you.
 
 5:11 To that same one be honor and might from eternity to eternity, Amen.
 
@@ -76073,7 +76073,7 @@ NOTE: That humility toward one another be knotted together and braided into one 
 
 5:13 Those who are chosen together with you at Babylonia greet you, and my son Marcus.
 
-5:14 Greet one another with the kiss of love. Peace be with all who are in Christo Jhesu, Amen.
+5:14 Greet one another with the kiss of love. Peace be with all who are in Christ Jhesus, Amen.
 
 
 # 2 Peter
@@ -76082,9 +76082,9 @@ NOTE: That humility toward one another be knotted together and braided into one 
 
 ## 2 Peter 1
 
-1:1 Simon Petrus, a servant and apostle of Jhesu Christi. To those who with us have obtained the very same dear faith, in the righteousness that our God gives, and the Savior Jhesus Christ.
+1:1 Simon Petrus, a servant and apostle of Jhesus Christ. To those who with us have obtained the very same dear faith, in the righteousness that our God gives, and the Savior Jhesus Christ.
 
-1:2 God give you much grace and peace through the knowledge of God and of Jhesu Christi our Lord.
+1:2 God give you much grace and peace through the knowledge of God and of Jhesus Christ our Lord.
 
 1:3 Since every kind of his divine power (what serves for life and godly conduct) is given to us through the knowledge of him who has called us through his glory and virtue,
 
@@ -76096,13 +76096,13 @@ NOTE: That humility toward one another be knotted together and braided into one 
 
 1:7 and in godliness brotherly love, and in brotherly love common love.
 
-1:8 For where such is richly among you, it will not let you be idle nor unfruitful in the knowledge of our Lord Jhesu Christi.
+1:8 For where such is richly among you, it will not let you be idle nor unfruitful in the knowledge of our Lord Jhesus Christ.
 
 1:9 But whoever does not have such is blind, and gropes with the hand, and forgets the cleansing of his former sins.
 
 1:10 Therefore, dear brothers, be all the more diligent to make your calling and election firm. For if you do such things, you will not stumble,
 
-1:11 and so the entrance into the eternal kingdom of our Lord and Savior Jhesu Christi will be richly handed to you.
+1:11 and so the entrance into the eternal kingdom of our Lord and Savior Jhesus Christ will be richly handed to you.
 
 1:12 Therefore I will not leave off reminding you of such things at all times, although you know it and are strengthened in the present truth.
 
@@ -76112,7 +76112,7 @@ NOTE: That humility toward one another be knotted together and braided into one 
 
 1:15 But I will be diligent that you have it everywhere after my departure, to keep such things in remembrance.
 
-1:16 For we have not followed clever fables when we made known to you the power and coming of our Lord Jhesu Christi, but we have seen his glory ourselves,
+1:16 For we have not followed clever fables when we made known to you the power and coming of our Lord Jhesus Christ, but we have seen his glory ourselves,
 
 1:17 when he received from God the Father honor and praise through a voice that came to him from the great glory in this manner: This is my dear Son, in whom I have good pleasure.
 
@@ -76175,7 +76175,7 @@ NOTE: As the pope, through forbidding marriage, has filled the world with all wi
 
 2:19 And promise them freedom, while they themselves are servants of ruin. For by whom anyone is overcome, his servant he has become.
 
-2:20 For if they have escaped the filth of the world through the knowledge of the Lord and Savior Jhesu Christi, but are braided into the same again and overcome, the last has become worse with them than the first.
+2:20 For if they have escaped the filth of the world through the knowledge of the Lord and Savior Jhesus Christ, but are braided into the same again and overcome, the last has become worse with them than the first.
 
 2:21 For it would be better for them that they had not known the way of righteousness than that they know it and turn away from the holy commandment that is given to them.
 
@@ -76232,7 +76232,7 @@ NOTE: Paulus.
 
 3:17 But you, my dear ones, since you know this beforehand, guard yourselves that you not be led astray together with them through the error of the reckless people, and fall out of your own fortress.
 
-3:18 But grow in the grace and knowledge of our Lord and Savior Jhesu Christi. To that same be honor, now and to eternal times, Amen.
+3:18 But grow in the grace and knowledge of our Lord and Savior Jhesus Christ. To that same be honor, now and to eternal times, Amen.
 
 
 # 1 John
@@ -76245,7 +76245,7 @@ NOTE: Paulus.
 
 1:2 And the life has appeared, and we have seen, and testify and proclaim to you the life that is eternal, which was with the Father and has appeared to us.
 
-1:3 What we have seen and heard, that we proclaim to you, so that you also may have fellowship with us, and our fellowship may be with the Father and with his Son Jhesu Christo.
+1:3 What we have seen and heard, that we proclaim to you, so that you also may have fellowship with us, and our fellowship may be with the Father and with his Son Jhesus Christ.
 
 1:4 And such things we write to you, so that your joy may be full.
 
@@ -76253,7 +76253,7 @@ NOTE: Paulus.
 
 1:6 If we say that we have fellowship with him, and walk in darkness, then we lie and do not do the truth.
 
-1:7 But if we walk in the light, as he is in the light, then we have fellowship with one another, and the blood of Jhesu Christi, his Son, makes us clean from all sin.
+1:7 But if we walk in the light, as he is in the light, then we have fellowship with one another, and the blood of Jhesus Christ, his Son, makes us clean from all sin.
 
 1:8 If we say, We have no sin, then we lead ourselves astray, and the truth is not in us.
 
@@ -76264,7 +76264,7 @@ NOTE: Paulus.
 
 ## 1 John 2
 
-2:1 My little children, such things I write to you, so that you do not sin. And if anyone sins, we have an advocate with the Father, Jhesum Christ, who is righteous,
+2:1 My little children, such things I write to you, so that you do not sin. And if anyone sins, we have an advocate with the Father, Jhesus Christ, who is righteous,
 
 2:2 And that same one is the reconciliation for our sins; but not alone for ours, but also for the whole world's.
 
@@ -76379,7 +76379,7 @@ XREF: Gen. 4; Joh. 15; Matt. 5.
 
 3:22 and whatever we ask we will take from him, for we keep his commandments and do what is pleasing before him.
 
-3:23 And this is his commandment, that we believe in the name of his Son Jhesu Christi, and love one another, as he has given us a commandment.
+3:23 And this is his commandment, that we believe in the name of his Son Jhesus Christ, and love one another, as he has given us a commandment.
 
 3:24 And whoever keeps his commandments remains in him, and he in him. And by this we know that he remains in us, by the Spirit whom he has given us.
 
@@ -76475,7 +76475,7 @@ NOTE: That is, the sin against the Holy Spirit; of which read Matth. 12.
 
 5:19 We know that we are of God, and the whole world lies in the wicked.
 
-5:20 But we know that the Son of God has come, and has given us a mind, that we know the truthful one, and are in the truthful one, in his Son Jhesu Christo. This is the truthful God and eternal life.
+5:20 But we know that the Son of God has come, and has given us a mind, that we know the truthful one, and are in the truthful one, in his Son Jhesus Christ. This is the truthful God and eternal life.
 
 5:21 Little children, guard yourselves from the idols, Amen.
 
@@ -76490,7 +76490,7 @@ NOTE: That is, the sin against the Holy Spirit; of which read Matth. 12.
 
 1:2 for the sake of the truth that remains in us and will be with us in eternity.
 
-1:3 Grace, mercy, peace from God the Father and from the Lord Jhesu Christo, the Son of the Father, in the truth and in love, be with us.
+1:3 Grace, mercy, peace from God the Father and from the Lord Jhesus Christ, the Son of the Father, in the truth and in love, be with us.
 
 1:4 I am greatly rejoiced that I have found among your children those who walk in the truth, as indeed we have received a commandment from the Father.
 
@@ -76498,13 +76498,13 @@ NOTE: That is, the sin against the Holy Spirit; of which read Matth. 12.
 
 1:6 And this is love, that we walk according to his commandment. This is the commandment, as you have heard from the beginning, that you walk in it.
 
-1:7 For many seducers have come into the world, who do not confess Jhesum Christ, that he has come into the flesh. This is the seducer and Against-Christ.
+1:7 For many seducers have come into the world, who do not confess Jhesus Christ, that he has come into the flesh. This is the seducer and Against-Christ.
 
 1:8 Watch yourselves, that we do not lose what we have labored for, but receive full wage.
 
-1:9 Whoever steps over and does not remain in the teaching of Christi has no God. Whoever remains in the teaching of Christi has both the Father and the Son.
+1:9 Whoever steps over and does not remain in the teaching of Christ has no God. Whoever remains in the teaching of Christ has both the Father and the Son.
 
-NOTE: Mark that outside the faith of Christi all service of God in all the world is lost.
+NOTE: Mark that outside the faith of Christ all service of God in all the world is lost.
 
 1:10 If anyone comes to you and does not bring this teaching, do not take him into the house, and also do not greet him.
 
@@ -76560,13 +76560,13 @@ NOTE: Demetrius.
 
 ## Jude 1
 
-1:1 Judas, a servant of Jhesu Christi, but a brother of Jacobi. To the called, who are sanctified in God the Father and kept in Jhesu Christo.
+1:1 Judas, a servant of Jhesus Christ, but a brother of Jacobi. To the called, who are sanctified in God the Father and kept in Jhesus Christ.
 
 1:2 God give you much mercy and peace and love.
 
 1:3 You dear ones, since I purposed to write to you of the salvation of us all, I held it needful to admonish you with writings that you fight for the faith that is once delivered to the saints.
 
-1:4 For some humans have crept in beside, of whom it is written of old for such punishment; they are godless, and draw the grace of our God into wantonness, and deny God and our Lord Jhesum Christ, the one ruler.
+1:4 For some humans have crept in beside, of whom it is written of old for such punishment; they are godless, and draw the grace of our God into wantonness, and deny God and our Lord Jhesus Christ, the one ruler.
 
 XREF: 2. Pet. 2.
 
@@ -76604,7 +76604,7 @@ NOTE: It never goes as they want; they know how to put all things right, find fa
 
 XREF: 2. Pet. 2.
 
-1:17 But you, my dear ones, remember the words that are spoken before by the apostles of our Lord Jhesu Christi,
+1:17 But you, my dear ones, remember the words that are spoken before by the apostles of our Lord Jhesus Christ,
 
 1:18 when they told you that in the last time there will be mockers, who walk according to their own lusts of godless being.
 
@@ -76614,7 +76614,7 @@ XREF: 2. Tim. 3; 2. Pet. 3.
 
 1:20 But you, my dear ones, build yourselves up on your most holy faith through the Holy Spirit, and pray,
 
-1:21 and keep yourselves in the love of God, and wait for the mercy of our Lord Jhesu Christi to eternal life.
+1:21 and keep yourselves in the love of God, and wait for the mercy of our Lord Jhesus Christ to eternal life.
 
 1:22 And keep this distinction, that you have mercy on some,
 
@@ -76633,15 +76633,15 @@ NOTE: That is, comfort some, punish some, yet with fear, not with outrage, so th
 
 ## Revelation 1
 
-1:1 This is the revelation of Jhesu Christi, which God has given him, to show his servants what shall happen shortly; and he has signified it and sent it through his angel to his servant Johannes,
+1:1 This is the revelation of Jhesus Christ, which God has given him, to show his servants what shall happen shortly; and he has signified it and sent it through his angel to his servant Johannes,
 
-1:2 who has testified the word of God and the witness of Jhesu Christo, what he has seen.
+1:2 who has testified the word of God and the witness of Jhesus Christ, what he has seen.
 
 1:3 Blessed is he who reads, and those who hear the words of the prophecy, and keep what is written in it, for the time is near.
 
 1:4 Johannes, to the seven congregations in Asia. Grace be with you and peace, from him who is, and who was, and who comes, and from the seven spirits who are before his throne,
 
-1:5 and from Jhesu Christo, who is the faithful witness and firstborn from the dead, and a prince of the kings on earth. Who has loved us and washed us from the sins with his blood,
+1:5 and from Jhesus Christ, who is the faithful witness and firstborn from the dead, and a prince of the kings on earth. Who has loved us and washed us from the sins with his blood,
 
 1:6 and has made us kings and priests before God and his Father, to that same be honor and power from eternity to eternity, Amen.
 
@@ -76649,7 +76649,7 @@ NOTE: That is, comfort some, punish some, yet with fear, not with outrage, so th
 
 1:8 I am the A and the O, the beginning and the end, says the Lord, who is, and who was, and who comes, the Almighty.
 
-1:9 I, Johannes, who am also your brother and fellow partaker in the tribulation and in the kingdom and in the patience of Jhesu Christi, was on the island that is called Pathmos, for the sake of the word of God and the witness of Jhesu Christi.
+1:9 I, Johannes, who am also your brother and fellow partaker in the tribulation and in the kingdom and in the patience of Jhesus Christ, was on the island that is called Pathmos, for the sake of the word of God and the witness of Jhesus Christ.
 
 1:10 I was in the spirit on the Lord's day, and heard behind me a great voice, as of a trumpet,
 
@@ -76831,7 +76831,7 @@ XREF: Ezech. 1; Jesa. 6.
 
 5:1 And I saw in the right hand of him who sat on the throne a book written within and without, sealed with seven seals.
 
-NOTE: This book has in it the coming history, which is revealed through Christum.
+NOTE: This book has in it the coming history, which is revealed through Christ.
 
 5:2 And I saw a strong angel preaching with a great voice, Who is worthy to open the book and to break its seals?
 
@@ -77164,7 +77164,7 @@ NOTE: Here comes the worldly pope; but beforehand he comforts the Christians aga
 
 12:16 But the earth helped the woman, and opened its mouth and swallowed the stream that the dragon shot out of his mouth.
 
-12:17 And the dragon became angry over the woman, and went off to fight with the remnant of her seed, who keep God's commandments and have the witness of Jhesu Christi.
+12:17 And the dragon became angry over the woman, and went off to fight with the remnant of her seed, who keep God's commandments and have the witness of Jhesus Christ.
 
 
 ## Revelation 13
@@ -77244,7 +77244,7 @@ NOTE: Here he comforts the Christians that such woe and abomination shall be ove
 
 14:11 And the smoke of their torment will go up from eternity to eternity, and they have no rest day and night, who have worshiped the animal and its image, and whoever has taken the brand-mark of its name.
 
-14:12 Here is patience of the saints. Here are those who keep the commandments and the faith in Jhesu.
+14:12 Here is patience of the saints. Here are those who keep the commandments and the faith in Jhesus.
 
 14:13 And I heard a voice from heaven saying to me, Write: Blessed are the dead who die in the Lord from now on. Yes, the Spirit says, that they rest from their labor, for their works follow after them.
 
@@ -77351,7 +77351,7 @@ NOTE: Here he shows the Roman church in its form and being, which shall be conde
 
 NOTE: That is, the spiritual great Babylon, and so on.
 
-17:6 And I saw the woman drunk from the blood of the saints and from the blood of the witnesses of Jhesu. And I wondered greatly when I saw her.
+17:6 And I saw the woman drunk from the blood of the saints and from the blood of the witnesses of Jhesus. And I wondered greatly when I saw her.
 
 17:7 And the angel said to me, Why do you wonder? I will tell you the mystery of the woman and of the animal that carries her and has seven heads and ten horns.
 
@@ -77471,7 +77471,7 @@ NOTE: Wantonness.
 
 19:9 And he said to me, Blessed are those who are called to the evening meal of the lamb. And he said to me, These are true words of God.
 
-19:10 And I fell before him at his feet to worship him. And he said to me, See to it, do not do it. I am your fellow servant, and of your brothers, and of those who have the witness of Jhesu. Worship God. (But the witness of Jhesu is the spirit of prophecy.)
+19:10 And I fell before him at his feet to worship him. And he said to me, See to it, do not do it. I am your fellow servant, and of your brothers, and of those who have the witness of Jhesus. Worship God. (But the witness of Jhesus is the spirit of prophecy.)
 
 19:11 And I saw heaven opened, and see, a white horse, and he who sat on it was called Faithful and True, and judges and fights with righteousness.
 
@@ -77508,11 +77508,11 @@ NOTE: The thousand years must begin when this book was made. For the Turk has co
 
 20:3 and threw him into the abyss, and shut him in and sealed over him, that he should no more lead the Gentiles astray until the thousand years were completed; and after that he must be loosed a little time.
 
-20:4 And I saw thrones, and they sat on them, and judgment was given to them; and the souls of those beheaded for the sake of the witness of Jhesu and for the sake of the word of God, and who had not worshiped the animal nor its image, and had not taken its brand-mark on their forehead and on their hand; these lived and reigned with Christo a thousand years.
+20:4 And I saw thrones, and they sat on them, and judgment was given to them; and the souls of those beheaded for the sake of the witness of Jhesus and for the sake of the word of God, and who had not worshiped the animal nor its image, and had not taken its brand-mark on their forehead and on their hand; these lived and reigned with Christ a thousand years.
 
 20:5 But the other dead did not become alive again until the thousand years were completed. This is the first resurrection.
 
-20:6 Blessed and holy is he who has part in the first resurrection. Over such the second death has no power, but they will be priests of God and of Christi, and reign with him a thousand years.
+20:6 Blessed and holy is he who has part in the first resurrection. Over such the second death has no power, but they will be priests of God and of Christ, and reign with him a thousand years.
 
 20:7 And when the thousand years are completed, Satanas will be loosed out of his prison,
 
@@ -77636,9 +77636,9 @@ NOTE: That is the thickness of the walls.
 
 22:19 And if anyone takes away from the words of the book of this prophecy, God will take away his part from the book of life and from the holy city and from that which stands written in this book.
 
-22:20 He who testifies such things says, Yes, I come soon. Amen. Yes, come, Lord Jhesu.
+22:20 He who testifies such things says, Yes, I come soon. Amen. Yes, come, Lord Jhesus.
 
-22:21 The grace of our Lord Jhesu Christi be with you all. Amen.
+22:21 The grace of our Lord Jhesus Christ be with you all. Amen.
 
 
 # Apocrypha
@@ -83752,7 +83752,7 @@ NOTE: Art now goes after bread. But bread will run after her again, and not find
 
 NOTE: To confess God's word is a shame before the world, yes, harm and all danger.
 
-51:38 Do what is commanded you, while you have the time. So he will reward it well to you at his time. - End of the book of Jesu, the son of Syrach.
+51:38 Do what is commanded you, while you have the time. So he will reward it well to you at his time. - End of the book of Jesus, the son of Syrach.
 
 
 # Baruch

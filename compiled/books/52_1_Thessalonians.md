@@ -4,7 +4,7 @@
 
 ## 1 Thessalonians 1
 
-1:1 Paulus and Siluanus and Timotheus. To the congregation at Thessalonica, in God the Father and the Lord Jhesu Christo. Grace be with you and peace from God our Father and the Lord Jhesu Christo.
+1:1 Paulus and Siluanus and Timotheus. To the congregation at Thessalonica, in God the Father and the Lord Jhesus Christ. Grace be with you and peace from God our Father and the Lord Jhesus Christ.
 
 NOTE: Siluanus. Timotheus.
 
@@ -24,7 +24,7 @@ NOTE: Siluanus. Timotheus.
 
 1:9 For they themselves proclaim of you what sort of entrance we have had to you, and how you are turned to God from the idols, to serve the living and true God,
 
-1:10 and to wait for his Son from heaven, whom he has raised from the dead, Jhesum, who has redeemed us from the coming wrath.
+1:10 and to wait for his Son from heaven, whom he has raised from the dead, Jhesus, who has redeemed us from the coming wrath.
 
 
 ## 1 Thessalonians 2
@@ -43,7 +43,7 @@ XREF: Act. 16.
 
 2:6 Nor have we sought honor from the people, neither from you nor from others,
 
-2:7 We could also have been heavy to you, as Christi apostles. But we have been motherly among you, just as a nurse cares for her children.
+2:7 We could also have been heavy to you, as Christ apostles. But we have been motherly among you, just as a nurse cares for her children.
 
 2:8 So we had heart's delight in you, and were willing to share with you not alone the Gospel of God, but also our life, because we have come to hold you dear.
 
@@ -59,9 +59,9 @@ XREF: 2. Thes. 3 Act. 20.
 
 2:13 Therefore we also thank God without ceasing that you, when you received from us the Word of divine preaching, took it up not as men's word, but (as it then truly is) as God's word, which also works in you who believe.
 
-2:14 For you have become followers, dear brothers, of the congregation of God in Judea in Christo Jhesu, in that you have suffered the very same from your blood-kin as those from the Jews,
+2:14 For you have become followers, dear brothers, of the congregation of God in Judea in Christ Jhesus, in that you have suffered the very same from your blood-kin as those from the Jews,
 
-2:15 Who also have killed the Lord Jhesum and their own prophets, and have persecuted us, and do not please God, and are against all humans,
+2:15 Who also have killed the Lord Jhesus and their own prophets, and have persecuted us, and do not please God, and are against all humans,
 
 2:16 hinder us from speaking to the Gentiles, that they might be saved, so that they fill up their sins always. For the wrath has already finally come upon them.
 
@@ -69,7 +69,7 @@ XREF: 2. Thes. 3 Act. 20.
 
 2:18 Therefore we wanted to come to you (I, Paulus) twice, and Satanas has hindered us.
 
-2:19 For who is our hope or joy, or crown of boasting? Are not you also it before our Lord Jhesu Christo at his coming?
+2:19 For who is our hope or joy, or crown of boasting? Are not you also it before our Lord Jhesus Christ at his coming?
 
 2:20 You are indeed our honor and joy.
 
@@ -78,7 +78,7 @@ XREF: 2. Thes. 3 Act. 20.
 
 3:1 Therefore we would bear it no further, and have let it please us that we be left at Athens alone,
 
-3:2 And have sent Timotheum, our brother and servant of God, and our helper in the Gospel of Christi, to strengthen you and to admonish you in your faith,
+3:2 And have sent Timotheum, our brother and servant of God, and our helper in the Gospel of Christ, to strengthen you and to admonish you in your faith,
 
 NOTE: Timotheus.
 
@@ -106,14 +106,14 @@ XREF: Act. 17.
 
 3:12 But may the Lord increase you, and let love become full among one another and toward everyone (as we also are toward you),
 
-3:13 that your hearts may be strengthened and blameless in holiness before God and our Father at the coming of our Lord Jhesu Christi together with all his saints.
+3:13 that your hearts may be strengthened and blameless in holiness before God and our Father at the coming of our Lord Jhesus Christ together with all his saints.
 
 
 ## 1 Thessalonians 4
 
-4:1 Further, dear brothers, we ask you and admonish in the Lord Jhesu: since you have received from us how you ought to walk and please God, that you become ever more complete.
+4:1 Further, dear brothers, we ask you and admonish in the Lord Jhesus: since you have received from us how you ought to walk and please God, that you become ever more complete.
 
-4:2 For you know what commandments we have given you through the Lord Jhesum.
+4:2 For you know what commandments we have given you through the Lord Jhesus.
 
 4:3 For this is the will of God, your sanctification, that you avoid fornication,
 
@@ -139,11 +139,11 @@ NOTE: That is, feed yourselves, and do not lie on people's necks, like the lazy 
 
 4:13 But we will not keep from you, dear brothers, concerning those who sleep, so that you are not sad like the others who have no hope.
 
-4:14 For if we believe that Jhesus has died and risen, so God will also bring with him those who have fallen asleep through Jhesum.
+4:14 For if we believe that Jhesus has died and risen, so God will also bring with him those who have fallen asleep through Jhesus.
 
 4:15 For this we say to you as a word of the Lord, that we who live and remain over until the coming of the Lord will not come before those who sleep.
 
-4:16 For he himself, the Lord, will come down from heaven with a field-cry and voice of the archangel and with the trumpet of God, and the dead in Christo will rise first.
+4:16 For he himself, the Lord, will come down from heaven with a field-cry and voice of the archangel and with the trumpet of God, and the dead in Christ will rise first.
 
 4:17 After that we who live and remain over will be caught away together with them in the clouds, to meet the Lord in the air, and will so be with the Lord at all times.
 
@@ -168,7 +168,7 @@ NOTE: That is, feed yourselves, and do not lie on people's necks, like the lazy 
 
 5:8 But we who are of the day shall be sober, clothed with the cuirass of faith and of love, and with the helmet of hope of salvation.
 
-5:9 For God has not set us for wrath, but to possess salvation through our Lord Jhesum Christ,
+5:9 For God has not set us for wrath, but to possess salvation through our Lord Jhesus Christ,
 
 5:10 who has died for us, so that, whether we watch or sleep, we shall live together with him.
 
@@ -188,7 +188,7 @@ NOTE: Do not offend them; do not judge and murmur against them; do not master th
 
 5:17 Pray without ceasing.
 
-5:18 Be thankful in all things, for that is the will of God in Christo Jhesu toward you.
+5:18 Be thankful in all things, for that is the will of God in Christ Jhesus toward you.
 
 5:19 Do not quench the Spirit.
 
@@ -200,7 +200,7 @@ NOTE: Although the spirits are to let themselves be judged by the congregation, 
 
 5:22 Avoid every evil appearance.
 
-5:23 But may he, the God of peace, sanctify you through and through, and may your spirit whole, together with soul and body, be kept blameless for the coming of our Lord Jhesu Christi.
+5:23 But may he, the God of peace, sanctify you through and through, and may your spirit whole, together with soul and body, be kept blameless for the coming of our Lord Jhesus Christ.
 
 NOTE: That is, in all pieces, as in faith, love, hope, word, works, and so on.
 
@@ -212,4 +212,4 @@ NOTE: That is, in all pieces, as in faith, love, hope, word, works, and so on.
 
 5:27 I adjure you by the Lord that you let this epistle be read to all the holy brothers.
 
-5:28 The grace of our Lord Jhesu Christi be with you, Amen. - To the Thessalonians the first, written from Athens.
+5:28 The grace of our Lord Jhesus Christ be with you, Amen. - To the Thessalonians the first, written from Athens.

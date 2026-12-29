@@ -4,7 +4,7 @@
 
 ## James 1
 
-1:1 Jacobus, a servant of God and of the Lord Jhesu Christi. To the twelve tribes who are here and there. Joy beforehand.
+1:1 Jacobus, a servant of God and of the Lord Jhesus Christ. To the twelve tribes who are here and there. Joy beforehand.
 
 1:2 My dear brothers, count it pure joy when you fall into various spiritual trials,
 
@@ -65,7 +65,7 @@ XREF: Mat. 7; Mat. 12; Joh. 16.
 
 ## James 2
 
-2:1 Dear brothers, do not hold that the faith in Jhesum Christ, our Lord of glory, allows respect of the person.
+2:1 Dear brothers, do not hold that the faith in Jhesus Christ, our Lord of glory, allows respect of the person.
 
 2:2 For if there came into your assembly a man with a golden ring and with a splendid garment, but there came also a poor man in an unclean garment,
 

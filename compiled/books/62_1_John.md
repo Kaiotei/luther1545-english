@@ -8,7 +8,7 @@
 
 1:2 And the life has appeared, and we have seen, and testify and proclaim to you the life that is eternal, which was with the Father and has appeared to us.
 
-1:3 What we have seen and heard, that we proclaim to you, so that you also may have fellowship with us, and our fellowship may be with the Father and with his Son Jhesu Christo.
+1:3 What we have seen and heard, that we proclaim to you, so that you also may have fellowship with us, and our fellowship may be with the Father and with his Son Jhesus Christ.
 
 1:4 And such things we write to you, so that your joy may be full.
 
@@ -16,7 +16,7 @@
 
 1:6 If we say that we have fellowship with him, and walk in darkness, then we lie and do not do the truth.
 
-1:7 But if we walk in the light, as he is in the light, then we have fellowship with one another, and the blood of Jhesu Christi, his Son, makes us clean from all sin.
+1:7 But if we walk in the light, as he is in the light, then we have fellowship with one another, and the blood of Jhesus Christ, his Son, makes us clean from all sin.
 
 1:8 If we say, We have no sin, then we lead ourselves astray, and the truth is not in us.
 
@@ -27,7 +27,7 @@
 
 ## 1 John 2
 
-2:1 My little children, such things I write to you, so that you do not sin. And if anyone sins, we have an advocate with the Father, Jhesum Christ, who is righteous,
+2:1 My little children, such things I write to you, so that you do not sin. And if anyone sins, we have an advocate with the Father, Jhesus Christ, who is righteous,
 
 2:2 And that same one is the reconciliation for our sins; but not alone for ours, but also for the whole world's.
 
@@ -142,7 +142,7 @@ XREF: Gen. 4; Joh. 15; Matt. 5.
 
 3:22 and whatever we ask we will take from him, for we keep his commandments and do what is pleasing before him.
 
-3:23 And this is his commandment, that we believe in the name of his Son Jhesu Christi, and love one another, as he has given us a commandment.
+3:23 And this is his commandment, that we believe in the name of his Son Jhesus Christ, and love one another, as he has given us a commandment.
 
 3:24 And whoever keeps his commandments remains in him, and he in him. And by this we know that he remains in us, by the Spirit whom he has given us.
 
@@ -238,6 +238,6 @@ NOTE: That is, the sin against the Holy Spirit; of which read Matth. 12.
 
 5:19 We know that we are of God, and the whole world lies in the wicked.
 
-5:20 But we know that the Son of God has come, and has given us a mind, that we know the truthful one, and are in the truthful one, in his Son Jhesu Christo. This is the truthful God and eternal life.
+5:20 But we know that the Son of God has come, and has given us a mind, that we know the truthful one, and are in the truthful one, in his Son Jhesus Christ. This is the truthful God and eternal life.
 
 5:21 Little children, guard yourselves from the idols, Amen.

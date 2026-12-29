@@ -4,9 +4,9 @@
 
 ## 1 Timothy 1
 
-1:1 Paulus, an apostle of Jhesu Christi according to the command of God our Savior, and of the Lord Jhesu Christi, who is our hope.
+1:1 Paulus, an apostle of Jhesus Christ according to the command of God our Savior, and of the Lord Jhesus Christ, who is our hope.
 
-1:2 To Timotheo, my upright son in the faith. Grace, mercy, peace from God our Father and our Lord Jhesu Christo.
+1:2 To Timotheo, my upright son in the faith. Grace, mercy, peace from God our Father and our Lord Jhesus Christ.
 
 1:3 As I admonished you to remain at Ephesus when I went into Macedonia, and to command some that they teach nothing otherwise,
 
@@ -28,11 +28,11 @@
 
 XREF: Rom. 7.
 
-1:12 And I thank our Lord Christo Jhesu, who has made me strong and regarded me faithful, and set me in the office,
+1:12 And I thank our Lord Christ Jhesus, who has made me strong and regarded me faithful, and set me in the office,
 
 1:13 I who before was a slanderer and a persecutor and a reviler. But mercy has befallen me, for I did it ignorantly, in unbelief.
 
-1:14 But the grace of our Lord has been all the richer, together with the faith and the love that is in Christo Jhesu.
+1:14 But the grace of our Lord has been all the richer, together with the faith and the love that is in Christ Jhesus.
 
 1:15 For this is indeed certainly true, and a dear, worthy word, that Christus Jhesus has come into the world to save the sinners, among whom I am the foremost.
 
@@ -42,7 +42,7 @@ XREF: Rom. 7.
 
 1:18 This commandment I commend to you, my son Timothee, according to the former prophecies over you, that in them you practice a good knighthood,
 
-NOTE: That is, to preach of Christo, as he says here, that he has come into the world, and so on.
+NOTE: That is, to preach of Christ, as he says here, that he has come into the world, and so on.
 
 NOTE: That is, the teaching that you have received before, which stands written in the prophets.
 
@@ -67,7 +67,7 @@ NOTE: Hymeneus. Alexander.
 
 2:6 Who has given himself for all, as redemption, that such might be preached in its time.
 
-2:7 For which I am set as a preacher and apostle (I say the truth in Christo, and do not lie), a teacher of the Gentiles in faith and in truth.
+2:7 For which I am set as a preacher and apostle (I say the truth in Christ, and do not lie), a teacher of the Gentiles in faith and in truth.
 
 XREF: 2. Tim. 3.
 
@@ -122,7 +122,7 @@ XREF: Tit. 1.
 
 3:12 Let the servants each be husband of one wife, who preside well over their children and their own houses.
 
-3:13 But those who serve well acquire for themselves a good step, and a great boldness in faith in Christo Jhesu.
+3:13 But those who serve well acquire for themselves a good step, and a great boldness in faith in Christ Jhesus.
 
 3:14 Such things I write to you, and hope to come to you very soon.
 
@@ -130,7 +130,7 @@ XREF: Tit. 1.
 
 3:16 And manifestly great is the godly mystery: God is revealed in the flesh, justified in the Spirit, appeared to the angels, preached to the Gentiles, believed by the world, taken up into glory.
 
-NOTE: The Holy Spirit praises Christum in the Gospel and faith, whom otherwise all the world condemns and slanders.
+NOTE: The Holy Spirit praises Christ in the Gospel and faith, whom otherwise all the world condemns and slanders.
 
 
 ## 1 Timothy 4
@@ -147,7 +147,7 @@ NOTE: The Holy Spirit praises Christum in the Gospel and faith, whom otherwise a
 
 XREF: 2. Tim. 3; 2. Pet. 3.
 
-4:6 When you set such before the brothers, you will be a good servant of Jhesu Christi, brought up in the words of faith and of the good teaching, with which you have always been.
+4:6 When you set such before the brothers, you will be a good servant of Jhesus Christ, brought up in the words of faith and of the good teaching, with which you have always been.
 
 4:7 But reject the unspiritual and old-wives' fables. But practice yourself in godliness.
 
@@ -200,7 +200,7 @@ NOTE: That is, who has no one to provide for, and is alone.
 
 5:10 and who has a witness of good works: if she has brought up children, if she has been hospitable, if she has washed the saints' feet, if she has given handing-over to the afflicted, if she has followed every good work.
 
-5:11 But reject the young widows. For when they have become wanton against Christum, they want to marry,
+5:11 But reject the young widows. For when they have become wanton against Christ, they want to marry,
 
 NOTE: As those whom the fodder pricks, since they live well from the common alms, go idle and become lazy.
 
@@ -224,7 +224,7 @@ NOTE: As those whom the fodder pricks, since they live well from the common alms
 
 XREF: Deut. 25; 1. Cor. 9; Mat. 10; Luc. 10.
 
-5:21 I testify before God and the Lord Jhesu Christo and the elect angels that you keep such things without your own presumption, and do nothing according to favor.
+5:21 I testify before God and the Lord Jhesus Christ and the elect angels that you keep such things without your own presumption, and do nothing according to favor.
 
 NOTE: That you give way to no matter nor person for love, nor help it over, against such teaching and order. As when one wants to help over his own matter or presumption, deeds, or a person, against the right.
 
@@ -245,7 +245,7 @@ NOTE: The being of some heretics and evil people is so manifest that they can de
 
 6:2 But those who have believing masters shall not despise them (with the pretext) that they are brothers, but shall be much more serviceable, since they are believing and beloved and partakers of the good deed. Teach and admonish such things.
 
-6:3 If anyone teaches otherwise, and does not remain with the wholesome words of our Lord Jhesu Christi, and with the teaching of godliness,
+6:3 If anyone teaches otherwise, and does not remain with the wholesome words of our Lord Jhesus Christ, and with the teaching of godliness,
 
 6:4 he is darkened and knows nothing, but is sickly in questions and word-wars, from which spring envy, quarreling, slander, evil suspicion,
 
@@ -277,9 +277,9 @@ XREF: Hiob. 1.
 
 6:12 Fight the good fight of faith; take hold of eternal life, to which you also are called, and have confessed a good confession before many witnesses.
 
-6:13 I command you before God, who makes all things alive, and before Christo Jhesu, who under Pontio Pilato testified a good confession,
+6:13 I command you before God, who makes all things alive, and before Christ Jhesus, who under Pontio Pilato testified a good confession,
 
-6:14 that you keep the commandment without spot, beyond reproach, until the appearing of our Lord Jhesu Christi,
+6:14 that you keep the commandment without spot, beyond reproach, until the appearing of our Lord Jhesus Christ,
 
 6:15 which he will show in his time, the blessed and alone mighty one, the King of all kings and LORD of all lords,
 

@@ -4,7 +4,7 @@
 
 ## Mark 1
 
-1:1 This is the beginning of the Gospel of Jhesu Christo, the Son of God,
+1:1 This is the beginning of the Gospel of Jhesus Christ, the Son of God,
 
 1:2 as it stands written in the prophets, See, I send my angel before you, who shall prepare your way before you.
 
@@ -68,7 +68,7 @@ XREF: Luc. 4; Matt. 7.
 
 1:23 And there was in their school a human, possessed with an unclean spirit, who cried,
 
-1:24 and said, Hold. What have we to do with you, Jhesu of Nazareth? Have you come to ruin us? I know who you are, the holy one of God.
+1:24 and said, Hold. What have we to do with you, Jhesus of Nazareth? Have you come to ruin us? I know who you are, the holy one of God.
 
 1:25 And Jhesus threatened him, and said, Be mute, and go out from him.
 
@@ -151,7 +151,7 @@ XREF: Mat. 9; Luc. 5.
 
 2:14 And when Jhesus went past, he saw Levi, the son of Alpheus, sitting at the toll, and said to him, Follow after me. And he stood up, and followed after him.
 
-2:15 And it happened, when he sat at table in his house, many toll-collectors and sinners sat at table with Jhesu and his disciples. For there were many of them who followed after him.
+2:15 And it happened, when he sat at table in his house, many toll-collectors and sinners sat at table with Jhesus and his disciples. For there were many of them who followed after him.
 
 2:16 And the Scripture-learned and Pharisees, when they saw that he ate with the toll-collectors and sinners, said to his disciples, Why does he eat and drink with the toll-collectors and sinners?
 
@@ -392,9 +392,9 @@ XREF: Mat. 8; Luc. 8.
 
 XREF: Mat. 8; Luc. 8.
 
-5:6 But when he saw Jhesum from a distance, he ran up, and fell down before him, cried aloud, and said,
+5:6 But when he saw Jhesus from a distance, he ran up, and fell down before him, cried aloud, and said,
 
-5:7 What have I to do with you, O Jhesu, you Son of God the All-highest? I adjure you by God, that you not torment me.
+5:7 What have I to do with you, O Jhesus, you Son of God the All-highest? I adjure you by God, that you not torment me.
 
 5:8 But he said to him, Go out, you unclean spirit, from the human.
 
@@ -410,7 +410,7 @@ XREF: Mat. 8; Luc. 8.
 
 5:14 And the sow-herdsmen fled, and announced it in the city and in the country. And they went out to see what had happened there,
 
-5:15 and came to Jhesu, and saw the one who had been possessed by the devils, that he sat, and was clothed, and in his right mind, and they feared.
+5:15 and came to Jhesus, and saw the one who had been possessed by the devils, that he sat, and was clothed, and in his right mind, and they feared.
 
 5:16 And those who had seen it told them what had happened to the possessed one, and about the sows.
 
@@ -436,7 +436,7 @@ XREF: Mat. 9; Luc. 8.
 
 5:26 and had suffered much from many physicians, and had consumed all her goods on it. And it helped her nothing, but it became much worse with her.
 
-5:27 When she heard of Jhesu, she came in the people from behind, and touched his garment.
+5:27 When she heard of Jhesus, she came in the people from behind, and touched his garment.
 
 5:28 For she said, If I might only touch his garment, I would become healthy.
 
@@ -539,7 +539,7 @@ XREF: Matt. 14; Luc. 9.
 
 6:29 And when his disciples heard that, they came, and took his body, and laid him in a grave.
 
-6:30 And the apostles came together to Jhesu, and announced to him all that, and what they had done and taught.
+6:30 And the apostles came together to Jhesus, and announced to him all that, and what they had done and taught.
 
 6:31 And he said to them, Let us go apart into a wilderness, and rest a little. For there were many who went away and came, and they did not have time enough to eat.
 
@@ -800,9 +800,9 @@ XREF: Mat. 10.
 
 9:3 And his clothes became bright and very white, like the snow, so that no dyer on earth can make them so white.
 
-9:4 And Elias appeared to them with Mose, and they had a speech with Jhesu.
+9:4 And Elias appeared to them with Mose, and they had a speech with Jhesus.
 
-9:5 And Petrus answered and said to Jhesu, Rabbi, it is good to be here. Let us make three huts, one for you, one for Moses, and one for Elias.
+9:5 And Petrus answered and said to Jhesus, Rabbi, it is good to be here. Let us make three huts, one for you, one for Moses, and one for Elias.
 
 9:6 But he did not know what he said, for they were dismayed.
 
@@ -1025,13 +1025,13 @@ XREF: Mat. 20; Luc. 22.
 
 10:46 And they came to Jericho. And when he went out of Jericho, he and his disciples, and a great people, a blind man, Bartimeus, the son of Timeus, sat by the way and begged.
 
-10:47 And when he heard that it was Jhesus of Nazareth, he began to cry, and say, Jhesu, you son of Dauid, have mercy on me.
+10:47 And when he heard that it was Jhesus of Nazareth, he began to cry, and say, Jhesus, you son of Dauid, have mercy on me.
 
 10:48 And many threatened him, that he should be silent. But he cried much more, You son of Dauid, have mercy on me.
 
 10:49 And Jhesus stood still, and had him called. And they called the blind man, and said to him, Be comforted, stand up, he calls you.
 
-10:50 And he threw his garment from himself, stood up, and came to Jhesu.
+10:50 And he threw his garment from himself, stood up, and came to Jhesus.
 
 10:51 And Jhesus answered and said to him, What do you want me to do for you? The blind man said to him, Rabboni, that I become seeing.
 
@@ -1056,7 +1056,7 @@ XREF: Mat. 20; Luc. 18.
 
 XREF: Matt. 21; Luc. 19.
 
-11:7 And they led the foal to Jhesu, and laid their clothes on it, and he sat himself on it.
+11:7 And they led the foal to Jhesus, and laid their clothes on it, and he sat himself on it.
 
 11:8 But many spread their clothes on the way. Some cut May-branches from the trees, and strewed them on the way.
 
@@ -1116,7 +1116,7 @@ XREF: Matt. 21; Matt. 6.
 
 11:32 If we say it was from heaven, then he will say, Why then did you not believe him? But if we say it was from humans, then we fear the people. For they all held that Johannes was a right prophet.
 
-11:33 And they answered and said to Jhesu, We do not know it. And Jhesus answered and said to them, Then I also will not tell you out of what power I do this.
+11:33 And they answered and said to Jhesus, We do not know it. And Jhesus answered and said to them, Then I also will not tell you out of what power I do this.
 
 XREF: Matt. 21; Luc. 20.
 
@@ -1453,7 +1453,7 @@ XREF: Mat. 26; Luc. 22; Joh. 18.
 
 14:52 But he let the linen go, and fled bare from them.
 
-14:53 And they led Jhesum to the high priest, where all the high priests and elders and Scripture-learned had come together.
+14:53 And they led Jhesus to the high priest, where all the high priests and elders and Scripture-learned had come together.
 
 NOTE: III. Caiphas.
 
@@ -1461,7 +1461,7 @@ NOTE: III. Caiphas.
 
 XREF: Mat. 26; Luc. 22; Joh. 18.
 
-14:55 But the high priests and the whole council sought witness against Jhesum, so that they might bring him to death, and found nothing.
+14:55 But the high priests and the whole council sought witness against Jhesus, so that they might bring him to death, and found nothing.
 
 14:56 Many gave false witness against him, but their witness did not agree together.
 
@@ -1473,7 +1473,7 @@ XREF: Mat. 26; Luc. 22; Joh. 18.
 
 XREF: Joh. 2.
 
-14:60 And the high priest stood up among them, and asked Jhesum, and said, Do you answer nothing to what these witness against you?
+14:60 And the high priest stood up among them, and asked Jhesus, and said, Do you answer nothing to what these witness against you?
 
 14:61 But he kept silent, and answered nothing. Then the high priest asked him again, and said to him, Are you Christus, the Son of the Highly Praised?
 
@@ -1487,7 +1487,7 @@ XREF: Joh. 2.
 
 14:66 And Petrus was there below in the palace. Then one of the high priest's maidservants came,
 
-14:67 and when she saw Petrus warming himself, she looked at him, and said, You also were with Jhesu of Nazareth.
+14:67 and when she saw Petrus warming himself, she looked at him, and said, You also were with Jhesus of Nazareth.
 
 14:68 But he denied, and said, I do not know him, and also do not know what you say. And he went out into the forecourt, and the cock crowed.
 
@@ -1504,7 +1504,7 @@ XREF: Mat. 26; Luc. 22; Joh. 18.
 
 ## Mark 15
 
-15:1 And soon in the morning the high priests held a council with the elders and Scripture-learned, and the whole council besides. And they bound Jhesum, and led him away, and handed him over to Pilatus.
+15:1 And soon in the morning the high priests held a council with the elders and Scripture-learned, and the whole council besides. And they bound Jhesus, and led him away, and handed him over to Pilatus.
 
 NOTE: IIII. Christ handed over to Pilatus.
 
@@ -1538,7 +1538,7 @@ NOTE: Pilatus speaks mockingly, as if he would say, Do you complain that this po
 
 15:14 But Pilatus said to them, What evil has he done? But they cried still much more, Crucify him.
 
-15:15 But Pilatus thought to do enough for the people, and released Barrabas to them, and handed Jhesum over to them, that he be scourged and crucified.
+15:15 But Pilatus thought to do enough for the people, and released Barrabas to them, and handed Jhesus over to them, that he be scourged and crucified.
 
 15:16 But the war-servants led him in into the judgment-house, and called the whole crowd together.
 
@@ -1608,7 +1608,7 @@ XREF: Mat. 27; Mat. 23; Joh. 19.
 
 NOTE: VI. Christ buried.
 
-15:43 Joseph of Arimathia came, an honorable council-man, who also waited for the kingdom of God. He dared it, and went in to Pilatus, and asked for the corpse of Jhesu.
+15:43 Joseph of Arimathia came, an honorable council-man, who also waited for the kingdom of God. He dared it, and went in to Pilatus, and asked for the corpse of Jhesus.
 
 15:44 But Pilatus wondered that he was already dead. And he called the head-man, and asked him whether he had been dead long.
 
@@ -1633,7 +1633,7 @@ XREF: Mat. 28; Luc. 24; Joh. 20.
 
 16:5 And they went in into the grave, and saw a young man sitting at the right hand, who had a long white garment on, and they were dismayed.
 
-16:6 But he said to them, Do not be dismayed. You seek Jhesum of Nazareth, the crucified one. He is risen, and is not here. See, the place where they laid him.
+16:6 But he said to them, Do not be dismayed. You seek Jhesus of Nazareth, the crucified one. He is risen, and is not here. See, the place where they laid him.
 
 16:7 But go, and tell his disciples, and Petrus, that he will go before you into Galilee. There you will see him, as he has told you.
 

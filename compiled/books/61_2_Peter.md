@@ -4,9 +4,9 @@
 
 ## 2 Peter 1
 
-1:1 Simon Petrus, a servant and apostle of Jhesu Christi. To those who with us have obtained the very same dear faith, in the righteousness that our God gives, and the Savior Jhesus Christ.
+1:1 Simon Petrus, a servant and apostle of Jhesus Christ. To those who with us have obtained the very same dear faith, in the righteousness that our God gives, and the Savior Jhesus Christ.
 
-1:2 God give you much grace and peace through the knowledge of God and of Jhesu Christi our Lord.
+1:2 God give you much grace and peace through the knowledge of God and of Jhesus Christ our Lord.
 
 1:3 Since every kind of his divine power (what serves for life and godly conduct) is given to us through the knowledge of him who has called us through his glory and virtue,
 
@@ -18,13 +18,13 @@
 
 1:7 and in godliness brotherly love, and in brotherly love common love.
 
-1:8 For where such is richly among you, it will not let you be idle nor unfruitful in the knowledge of our Lord Jhesu Christi.
+1:8 For where such is richly among you, it will not let you be idle nor unfruitful in the knowledge of our Lord Jhesus Christ.
 
 1:9 But whoever does not have such is blind, and gropes with the hand, and forgets the cleansing of his former sins.
 
 1:10 Therefore, dear brothers, be all the more diligent to make your calling and election firm. For if you do such things, you will not stumble,
 
-1:11 and so the entrance into the eternal kingdom of our Lord and Savior Jhesu Christi will be richly handed to you.
+1:11 and so the entrance into the eternal kingdom of our Lord and Savior Jhesus Christ will be richly handed to you.
 
 1:12 Therefore I will not leave off reminding you of such things at all times, although you know it and are strengthened in the present truth.
 
@@ -34,7 +34,7 @@
 
 1:15 But I will be diligent that you have it everywhere after my departure, to keep such things in remembrance.
 
-1:16 For we have not followed clever fables when we made known to you the power and coming of our Lord Jhesu Christi, but we have seen his glory ourselves,
+1:16 For we have not followed clever fables when we made known to you the power and coming of our Lord Jhesus Christ, but we have seen his glory ourselves,
 
 1:17 when he received from God the Father honor and praise through a voice that came to him from the great glory in this manner: This is my dear Son, in whom I have good pleasure.
 
@@ -97,7 +97,7 @@ NOTE: As the pope, through forbidding marriage, has filled the world with all wi
 
 2:19 And promise them freedom, while they themselves are servants of ruin. For by whom anyone is overcome, his servant he has become.
 
-2:20 For if they have escaped the filth of the world through the knowledge of the Lord and Savior Jhesu Christi, but are braided into the same again and overcome, the last has become worse with them than the first.
+2:20 For if they have escaped the filth of the world through the knowledge of the Lord and Savior Jhesus Christ, but are braided into the same again and overcome, the last has become worse with them than the first.
 
 2:21 For it would be better for them that they had not known the way of righteousness than that they know it and turn away from the holy commandment that is given to them.
 
@@ -154,4 +154,4 @@ NOTE: Paulus.
 
 3:17 But you, my dear ones, since you know this beforehand, guard yourselves that you not be led astray together with them through the error of the reckless people, and fall out of your own fortress.
 
-3:18 But grow in the grace and knowledge of our Lord and Savior Jhesu Christi. To that same be honor, now and to eternal times, Amen.
+3:18 But grow in the grace and knowledge of our Lord and Savior Jhesus Christ. To that same be honor, now and to eternal times, Amen.

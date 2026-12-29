@@ -74,7 +74,7 @@ XREF: Matt. 3; Mar. 1; Luc. 3; Jesa. 40.
 
 NOTE: Or Bethbara, Jud. 7, so that the mystery agree.
 
-1:29 The next day Johannes sees Jhesum coming to him, and says, See, that is God's Lamb, which bears the world's sin.
+1:29 The next day Johannes sees Jhesus coming to him, and says, See, that is God's Lamb, which bears the world's sin.
 
 1:30 This is he of whom I have said to you, After me comes a man who has been before me, for he was before I was,
 
@@ -90,27 +90,27 @@ XREF: Math. 3; Mar. 1; Luc. 3.
 
 1:35 The next day Johannes stood again, and two of his disciples.
 
-1:36 And when he saw Jhesum walking, he said, See, that is God's Lamb.
+1:36 And when he saw Jhesus walking, he said, See, that is God's Lamb.
 
-1:37 And two of his disciples heard him speak, and followed after Jhesu.
+1:37 And two of his disciples heard him speak, and followed after Jhesus.
 
 1:38 But Jhesus turned around, and saw them following after, and said to them, What do you seek? But they said to him, Rabbi (that is interpreted, Master), where do you lodge?
 
 1:39 He said to them, Come and see it. They came and saw it, and stayed that same day with him. But it was about the tenth hour.
 
-1:40 One of the two who heard from Johannes, and followed after Jhesu, was Andreas, the brother of Simonis Petri.
+1:40 One of the two who heard from Johannes, and followed after Jhesus, was Andreas, the brother of Simonis Petri.
 
 1:41 That same one finds first his brother Simon, and says to him, We have found the Messias (which is interpreted, the Anointed).
 
 NOTE: Christus is Greek, Gesalbeter is German, and Messias is Hebrew. It is one thing.
 
-1:42 And he led him to Jhesu. When Jhesus saw him, he said, You are Simon, Jonas's son. You shall be called Kephas, which is interpreted, a rock.
+1:42 And he led him to Jhesus. When Jhesus saw him, he said, You are Simon, Jonas's son. You shall be called Kephas, which is interpreted, a rock.
 
 1:43 The next day Jhesus wanted to go again into Galilee, and finds Philippum, and says to him, Follow after me.
 
 1:44 But Philippus was from Bethsaida, out of the city of Andreas and Peter.
 
-1:45 Philippus finds Nathanael, and says to him, We have found him of whom Moses in the Law and the prophets have written, Jhesum, Joseph's son, of Nazareth.
+1:45 Philippus finds Nathanael, and says to him, We have found him of whom Moses in the Law and the prophets have written, Jhesus, Joseph's son, of Nazareth.
 
 1:46 And Nathanael said to him, What good can come from Nazareth? Philippus says to him, Come and see it.
 
@@ -129,11 +129,11 @@ XREF: Gen. 28.
 
 ## John 2
 
-2:1 And on the third day there was a wedding at Cana in Galilee, and the mother of Jhesu was there.
+2:1 And on the third day there was a wedding at Cana in Galilee, and the mother of Jhesus was there.
 
 2:2 But Jhesus and his disciples were also invited to the wedding.
 
-2:3 And when the wine ran short, the mother of Jhesu says to him, They have no wine.
+2:3 And when the wine ran short, the mother of Jhesus says to him, They have no wine.
 
 2:4 Jhesus says to her, Woman, what have I to do with you? My hour has not yet come.
 
@@ -190,7 +190,7 @@ XREF: Psal. 69.
 
 3:1 But there was a human among the Pharisees, named Nicodemus, a chief among the Jews.
 
-3:2 The same came to Jhesu by night, and said to him, Master, we know that you are a teacher come from God. For no one can do the signs that you do, unless God be with him.
+3:2 The same came to Jhesus by night, and said to him, Master, we know that you are a teacher come from God. For no one can do the signs that you do, unless God be with him.
 
 NOTE: Reason, nature, free will, and so on, know nothing of God's grace and works. Yes, they shun it, say nothing of that they should desire it, as this text clearly proves.
 
@@ -428,7 +428,7 @@ NOTE: That means in German as much as a hospital, in which one does well to the 
 
 5:15 The human went, and announced it to the Jews, that it was Jhesus who had made him healthy.
 
-5:16 Therefore the Jews persecuted Jhesum, and sought to kill him, because he had done such on the Sabbath.
+5:16 Therefore the Jews persecuted Jhesus, and sought to kill him, because he had done such on the Sabbath.
 
 5:17 But Jhesus answers them, My Father works until now, and I also work.
 
@@ -539,7 +539,7 @@ XREF: Matt. 14; Mar. 6; Luc. 9.
 
 6:18 And the sea rose up from a great wind.
 
-6:19 When they had now rowed about twenty-five or thirty field-ways, they saw Jhesum walking along on the sea, and coming near by the ship. And they feared.
+6:19 When they had now rowed about twenty-five or thirty field-ways, they saw Jhesus walking along on the sea, and coming near by the ship. And they feared.
 
 6:20 But he said to them, I am he. Do not fear.
 
@@ -549,7 +549,7 @@ XREF: Matt. 14; Mar. 6; Luc. 9.
 
 6:23 But other ships came from Tiberias near to the place where they had eaten the bread, through the Lord's thanksgiving.
 
-6:24 When the people now saw that Jhesus was not there, nor his disciples, they also stepped into the ships, and came to Capernaum, and sought Jhesum.
+6:24 When the people now saw that Jhesus was not there, nor his disciples, they also stepped into the ships, and came to Capernaum, and sought Jhesus.
 
 6:25 And when they found him beyond the sea, they said to him, Rabbi, when have you come here?
 
@@ -897,7 +897,7 @@ NOTE: That is said of the word of faith, or the Gospel.
 
 8:56 Abraham, your father, became glad that he should see my day, and he saw it, and rejoiced.
 
-NOTE: All saints from the beginning of the world have had that same faith in Christum that we have, and are right Christians.
+NOTE: All saints from the beginning of the world have had that same faith in Christ that we have, and are right Christians.
 
 8:57 Then the Jews said to him, You are not yet fifty years old, and have seen Abraham?
 
@@ -952,7 +952,7 @@ NOTE: Some texts have it here thus, That he was blind.
 
 9:21 But how he is now seeing, we do not know. Or who has opened his eyes, we also do not know. He is old enough. Ask him. Let him speak for himself.
 
-9:22 His parents said such because they feared the Jews. For the Jews had already agreed that if someone confessed him as Christum, that same one would be put in the ban.
+9:22 His parents said such because they feared the Jews. For the Jews had already agreed that if someone confessed him as Christ, that same one would be put in the ban.
 
 9:23 Therefore his parents said, He is old enough. Ask him.
 
@@ -978,7 +978,7 @@ NOTE: Some texts have it here thus, That he was blind.
 
 9:34 They answered and said to him, You are born altogether in sins, and you teach us? And they thrust him out.
 
-9:35 It came before Jhesum that they had thrust him out. And when he found him, he said to him, Do you believe in the Son of God?
+9:35 It came before Jhesus that they had thrust him out. And when he found him, he said to him, Do you believe in the Son of God?
 
 9:36 He answered and said, Lord, which one is it, so that I believe in him?
 
@@ -1043,7 +1043,7 @@ NOTE: Some texts have it here thus, That he was blind.
 
 10:24 Then the Jews surrounded him, and said to him, How long do you hold up our souls? If you are Christ, say it freely out to us.
 
-NOTE: They say that out of a false heart, so that they might accuse him and do away with him, if he confessed himself Christum, against the prohibition.
+NOTE: They say that out of a false heart, so that they might accuse him and do away with him, if he confessed himself Christ, against the prohibition.
 
 10:25 Jhesus answers them, I have said it to you, and you do not believe. The works that I do in my Father's name, they witness of me.
 
@@ -1126,7 +1126,7 @@ XREF: Psal. 82.
 
 11:20 When Martha now hears that Jhesus comes, she goes to meet him. But Maria stayed sitting at home.
 
-11:21 Then Martha said to Jhesu, Lord, if you had been here, my brother would not have died.
+11:21 Then Martha said to Jhesus, Lord, if you had been here, my brother would not have died.
 
 11:22 But I also know still that what you ask of God, that God will give you.
 
@@ -1154,7 +1154,7 @@ XREF: Psal. 82.
 
 11:34 and said, Where have you laid him? They said to him, Lord, come and see it.
 
-11:35 And Jhesu's eyes went over.
+11:35 And Jhesus's eyes went over.
 
 11:36 Then the Jews said, See, how he has had him so dear.
 
@@ -1196,7 +1196,7 @@ XREF: Psal. 82.
 
 11:55 But the Jews' Passover was near, and many went up to Jerusalem out of the region, before the Passover, that they cleanse themselves.
 
-11:56 Then they stood and asked after Jhesu, and spoke with one another in the temple, What does it seem to you, that he does not come to the feast?
+11:56 Then they stood and asked after Jhesus, and spoke with one another in the temple, What does it seem to you, that he does not come to the feast?
 
 11:57 But the high priests and Pharisees had let a command go out, that if someone knew where he was, he should report it, that they seize him.
 
@@ -1209,7 +1209,7 @@ XREF: Psal. 82.
 
 XREF: Mat. 26; Mar. 14.
 
-12:3 Then Maria took a pound of salve, of unadulterated costly nard, and anointed the feet of Jhesu, and dried his feet with her hair. But the house became full of the smell of the salve.
+12:3 Then Maria took a pound of salve, of unadulterated costly nard, and anointed the feet of Jhesus, and dried his feet with her hair. But the house became full of the smell of the salve.
 
 12:4 Then one of his disciples, Judas, Simon's son, Jschariothes, who afterward betrayed him, said,
 
@@ -1227,7 +1227,7 @@ NOTE: A groschen at that time was worth almost 30 lion-pennies of our Meissen co
 
 12:10 But the high priests sought after that, that they also kill Lazarum.
 
-12:11 For for his sake many Jews went, and believed in Jhesum.
+12:11 For for his sake many Jews went, and believed in Jhesus.
 
 12:12 The next day, much people that had come to the feast, when it heard that Jhesus comes to Jerusalem,
 
@@ -1249,9 +1249,9 @@ XREF: Matt. 21; Mar. 11; Luc. 19; Psal. 118; Zach. 9.
 
 12:20 But there were some Greeks among those who had come up, that they worship at the feast.
 
-12:21 These stepped to Philippo, who was of Bethsaida out of Galilee, asked him, and said, Lord, we would gladly see Jhesum.
+12:21 These stepped to Philippo, who was of Bethsaida out of Galilee, asked him, and said, Lord, we would gladly see Jhesus.
 
-12:22 Philippus comes and tells it to Andreas, and Philippus and Andreas told it further to Jhesu.
+12:22 Philippus comes and tells it to Andreas, and Philippus and Andreas told it further to Jhesus.
 
 12:23 But Jhesus answered them and said, The time has come that the son of man be transfigured.
 
@@ -1368,11 +1368,11 @@ XREF: Psal. 41; Matt. 10; Luc. 10.
 
 13:22 Then the disciples looked at one another, and they became anxious, of whom he spoke.
 
-13:23 But there was one among his disciples who sat at table at the breast of Jhesu, whom Jhesus had dear.
+13:23 But there was one among his disciples who sat at table at the breast of Jhesus, whom Jhesus had dear.
 
 13:24 Simon Petrus beckoned to him, that he should inquire who it was of whom he said.
 
-13:25 For that same one lay at the breast of Jhesu, and said to him, Lord, who is it?
+13:25 For that same one lay at the breast of Jhesus, and said to him, Lord, who is it?
 
 13:26 Jhesus answered, It is he to whom I dip the bit and give it. And he dipped the bit, and gave it to Juda Simonis Jscharioth.
 
@@ -1524,7 +1524,7 @@ NOTE: That you feel how dear I have you. That happens where you remain in me, an
 
 15:22 If I had not come, and had not said it to them, they would have no sin. But now they can put forward nothing to excuse their sin.
 
-NOTE: That is said in the manner as Ezek. 18 says, that each one will die for the sake of his own sin. For through Christum the inherited sin is taken up, and after Christ's coming no one is condemned, except who will not let it go, that is, who will not believe.
+NOTE: That is said in the manner as Ezek. 18 says, that each one will die for the sake of his own sin. For through Christ the inherited sin is taken up, and after Christ's coming no one is condemned, except who will not let it go, that is, who will not believe.
 
 15:23 Whoever hates me also hates my Father.
 
@@ -1620,7 +1620,7 @@ NOTE: That is, one need not ask you, for you come beforehand with the answer, as
 
 17:2 Just as you have given him power over all flesh, so that he give eternal life to all whom you have given him.
 
-17:3 But this is eternal life, that they recognize you, that you alone are true God, and him whom you have sent, Jhesum Christ.
+17:3 But this is eternal life, that they recognize you, that you alone are true God, and him whom you have sent, Jhesus Christ.
 
 17:4 I have transfigured you on earth, and completed the work that you have given me, that I should do.
 
@@ -1683,11 +1683,11 @@ XREF: Mat. 26; Mar. 14; Luc. 22.
 
 18:4 When Jhesus now knew everything that was to meet him, he went out, and said to them, Whom do you seek?
 
-18:5 They answer him, Jhesum of Nazareth. Jhesus says to them, I am he. But Judas, who betrayed him, also stood by them.
+18:5 They answer him, Jhesus of Nazareth. Jhesus says to them, I am he. But Judas, who betrayed him, also stood by them.
 
 18:6 When Jhesus now said to them, I am he, they drew back, and fell to the ground.
 
-18:7 Then he asked them again, Whom do you seek? But they said, Jhesum of Nazareth.
+18:7 Then he asked them again, Whom do you seek? But they said, Jhesus of Nazareth.
 
 18:8 Jhesus answered, I have said to you that I am he. If you then seek me, let these go.
 
@@ -1699,7 +1699,7 @@ XREF: Joh. 17.
 
 18:11 Then Jhesus said to Petro, Stick your sword into the sheath. Shall I not drink the cup that my Father has given me?
 
-18:12 But the band, and the upper head-man, and the servants of the Jews took Jhesum, and bound him,
+18:12 But the band, and the upper head-man, and the servants of the Jews took Jhesus, and bound him,
 
 18:13 and led him first to Hannas. He was the father-in-law of Caiphas, who was high priest of the year.
 
@@ -1711,7 +1711,7 @@ NOTE: Here the verse should stand, And Hannas sent him bound to the high priest 
 
 XREF: Sup. 11; Mat. 26; Mar. 14; Luc. 22.
 
-18:15 But Simon Petrus followed after Jhesu, and another disciple. That same disciple was known to the high priest, and went in with Jhesu into the high priest's palace.
+18:15 But Simon Petrus followed after Jhesus, and another disciple. That same disciple was known to the high priest, and went in with Jhesus into the high priest's palace.
 
 18:16 But Petrus stood outside before the door. Then the other disciple, who was known to the high priest, went out, and spoke with the door-keeper, and led Petrus in.
 
@@ -1719,13 +1719,13 @@ XREF: Sup. 11; Mat. 26; Mar. 14; Luc. 22.
 
 18:18 But the servants and attendants stood, and had made a coal-fire, for it was cold, and warmed themselves. But Petrus stood by them, and warmed himself.
 
-18:19 But the high priest asked Jhesum about his disciples, and about his teaching.
+18:19 But the high priest asked Jhesus about his disciples, and about his teaching.
 
 18:20 Jhesus answers him, I have spoken freely, openly, before the world. I have at all times taught in the school and in the temple, where all the Jews come together, and have spoken nothing in secret.
 
 18:21 Why do you ask me about it? Ask those about it who have heard what I have spoken to them. See, those same ones know what I have said.
 
-18:22 But when he spoke such, one of the attendants who stood by gave Jhesu a cheek-stroke, and said, Should you answer the high priest thus?
+18:22 But when he spoke such, one of the attendants who stood by gave Jhesus a cheek-stroke, and said, Should you answer the high priest thus?
 
 18:23 Jhesus answered, If I have spoken evil, prove that it is evil. But if I have spoken right, why do you strike me?
 
@@ -1737,7 +1737,7 @@ XREF: Sup. 11; Mat. 26; Mar. 14; Luc. 22.
 
 18:27 Then Petrus denied again, and at once the cock crowed.
 
-18:28 Then they led Jhesum from Caiphas before the judgment-house. And it was early. And they did not go into the judgment-house, so that they not become unclean, but might eat the Passover.
+18:28 Then they led Jhesus from Caiphas before the judgment-house. And it was early. And they did not go into the judgment-house, so that they not become unclean, but might eat the Passover.
 
 NOTE: III. Jhesus led before the judgment hall, etc.
 
@@ -1749,9 +1749,9 @@ NOTE: It is a wonder what you can complain against such a pious, renowned man.
 
 18:31 Then Pilatus said to them, Then take him, and judge him according to your Law. Then the Jews said to him, We dare kill no one,
 
-18:32 so that the word of Jhesu be fulfilled, which he said when he indicated of which death he would die.
+18:32 so that the word of Jhesus be fulfilled, which he said when he indicated of which death he would die.
 
-18:33 Then Pilatus went in again into the judgment-house, and called Jhesu, and said to him, Are you the king of the Jews?
+18:33 Then Pilatus went in again into the judgment-house, and called Jhesus, and said to him, Are you the king of the Jews?
 
 18:34 Jhesus answered, Do you say that of yourself, or have others said it to you of me?
 
@@ -1772,7 +1772,7 @@ NOTE: Jronia est. If you will speak of truth, you are lost.
 
 ## John 19
 
-19:1 Then Pilatus took Jhesum, and scourged him.
+19:1 Then Pilatus took Jhesus, and scourged him.
 
 19:2 And the war-servants braided a crown of thorns, and set it on his head, and laid a purple-coat on him,
 
@@ -1790,7 +1790,7 @@ XREF: Mat. 27; Mar. 15; Luc. 23; Leui. 24; Joh. 5.
 
 19:8 When Pilatus heard that word, he feared yet more.
 
-19:9 And he went in again into the judgment-house, and says to Jhesu, From where are you? But Jhesus gave him no answer.
+19:9 And he went in again into the judgment-house, and says to Jhesus, From where are you? But Jhesus gave him no answer.
 
 19:10 Then Pilatus said to him, Do you not speak with me? Do you not know that I have power to crucify you, and power to release you?
 
@@ -1798,13 +1798,13 @@ XREF: Mat. 27; Mar. 15; Luc. 23; Leui. 24; Joh. 5.
 
 19:12 From that on Pilatus sought how he might release him. But the Jews cried and said, If you release this one, you are not the emperor's friend. For whoever makes himself king is against the emperor.
 
-19:13 When Pilatus heard that word, he led Jhesum out, and sat himself on the judgment-seat, at the place that is called high-pavement, but in Hebrew Gabbatha.
+19:13 When Pilatus heard that word, he led Jhesus out, and sat himself on the judgment-seat, at the place that is called high-pavement, but in Hebrew Gabbatha.
 
 19:14 But it was the preparation-day in the Passover, about the sixth hour. And he says to the Jews, See, that is your king.
 
 19:15 But they cried, Away, away with him. Crucify him. Pilatus says to them, Shall I crucify your king? The high priests answer, We have no king except the emperor.
 
-19:16 Then he handed him over to them, that he be crucified. But they took Jhesum, and led him away.
+19:16 Then he handed him over to them, that he be crucified. But they took Jhesus, and led him away.
 
 XREF: Mat. 27; Mar. 15; Luc. 23.
 
@@ -1812,7 +1812,7 @@ XREF: Mat. 27; Mar. 15; Luc. 23.
 
 NOTE: IIII. Jhesus crucified.
 
-19:18 There they crucified him, and two others with him, on both sides, but Jhesum in the midst.
+19:18 There they crucified him, and two others with him, on both sides, but Jhesus in the midst.
 
 19:19 But Pilatus wrote a superscription, and set it on the cross. And it was written, Jhesus of Nazareth, the king of the Jews.
 
@@ -1822,13 +1822,13 @@ NOTE: IIII. Jhesus crucified.
 
 19:22 Pilatus answered, What I have written, that I have written.
 
-19:23 But the war-servants, when they had crucified Jhesum, took his clothes, and made four parts, one part for each war-servant, and also the coat. But the coat was unsewn, worked from the top, through and through.
+19:23 But the war-servants, when they had crucified Jhesus, took his clothes, and made four parts, one part for each war-servant, and also the coat. But the coat was unsewn, worked from the top, through and through.
 
 19:24 Then they said among one another, Let us not part this, but cast lots for it, whose it shall be, so that the Scripture be fulfilled which says, They have parted my clothes among themselves, and have cast the lot over my coat. Such the war-servants did.
 
 XREF: Psal. 22.
 
-19:25 But there stood by the cross of Jhesu his mother, and his mother's sister, Maria, Cleophas's wife, and Maria Magdalene.
+19:25 But there stood by the cross of Jhesus his mother, and his mother's sister, Maria, Cleophas's wife, and Maria Magdalene.
 
 19:26 When Jhesus now saw his mother, and the disciple standing by, whom he had dear, he says to his mother, Woman, see, that is your son.
 
@@ -1846,7 +1846,7 @@ XREF: Psal. 69.
 
 19:32 Then the war-servants came, and broke the bones of the first, and of the other who was crucified with him.
 
-19:33 But when they came to Jhesu, and saw that he had already died, they did not break his bones,
+19:33 But when they came to Jhesus, and saw that he had already died, they did not break his bones,
 
 19:34 but one of the war-servants opened his side with a spear, and at once blood and water went out.
 
@@ -1858,17 +1858,17 @@ XREF: Psal. 69.
 
 XREF: Exod. 12; Zach. 12.
 
-19:38 After that Joseph of Arimathia, who was a disciple of Jhesu, yet secretly, for fear of the Jews, asked Pilatus that he might take down the corpse of Jhesu. And Pilatus allowed it.
+19:38 After that Joseph of Arimathia, who was a disciple of Jhesus, yet secretly, for fear of the Jews, asked Pilatus that he might take down the corpse of Jhesus. And Pilatus allowed it.
 
 NOTE: V. Jhesus buried.
 
-19:39 But Nicodemus also came, who had come to Jhesu by night before, and brought myrrh and aloes mixed together, about a hundred pounds.
+19:39 But Nicodemus also came, who had come to Jhesus by night before, and brought myrrh and aloes mixed together, about a hundred pounds.
 
-19:40 Then they took the corpse of Jhesu, and bound him in linen cloths with spices, as the Jews are accustomed to bury.
+19:40 Then they took the corpse of Jhesus, and bound him in linen cloths with spices, as the Jews are accustomed to bury.
 
 19:41 But at the place where he was crucified there was a garden, and in the garden a new grave, in which no one had ever been laid.
 
-19:42 There they laid Jhesum, for the sake of the Jews' preparation-day, because the grave was near.
+19:42 There they laid Jhesus, for the sake of the Jews' preparation-day, because the grave was near.
 
 XREF: Joh. 3.
 
@@ -1889,7 +1889,7 @@ XREF: Mat. 28; Mar. 16; Luc. 24.
 
 20:6 Then Simon Petrus came after him, and went into the grave, and sees the linens laid,
 
-20:7 and the sweat-cloth that was bound about Jhesu's head, not laid by the linens, but wrapped aside in a separate place.
+20:7 and the sweat-cloth that was bound about Jhesus's head, not laid by the linens, but wrapped aside in a separate place.
 
 20:8 Then the other disciple also went in, who came first to the grave, and saw, and believed it.
 
@@ -1901,11 +1901,11 @@ NOTE: That he had been taken away, as Magdalena had said to them.
 
 20:11 But Maria stood before the grave, and wept outside. As she now wept, she peeks into the grave,
 
-20:12 and sees two angels in white clothes sitting, one at the head, and the other at the feet, where they had laid the corpse of Jhesu.
+20:12 and sees two angels in white clothes sitting, one at the head, and the other at the feet, where they had laid the corpse of Jhesus.
 
 20:13 And those same ones said to her, Woman, why do you weep? She says to them, They have taken away my Lord, and I do not know where they have laid him.
 
-20:14 And when she said that, she turned back, and sees Jhesum standing, and does not know that it is Jhesus.
+20:14 And when she said that, she turned back, and sees Jhesus standing, and does not know that it is Jhesus.
 
 20:15 Jhesus says to her, Woman, why do you weep? Whom do you seek? She meant it was the gardener, and says to him, Lord, have you carried him away? Then tell me where you have laid him, and I will fetch him.
 
@@ -1988,7 +1988,7 @@ XREF: Luc. 24.
 
 21:20 But Petrus turned around, and saw the disciple following, whom Jhesus had dear, who also had lain at his breast at the evening eating, and had said, Lord, who is it who betrays you?
 
-21:21 When Petrus saw this one, he says to Jhesu, Lord, but what shall this one do?
+21:21 When Petrus saw this one, he says to Jhesus, Lord, but what shall this one do?
 
 21:22 Jhesus says to him, If I will that he remain until I come, what does it concern you? You follow after me.
 

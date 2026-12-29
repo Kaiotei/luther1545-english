@@ -52,8 +52,8 @@
       "id": "names-as-printed-jhesus",
       "case_sensitive": true,
       "forbid_english": "\\bJesus\\b",
-      "unless_source": "\\bJesus\\b",
-      "message": "names stay as Luther printed them: Jhesus (Jesus only where the print has Jesus, e.g. Col 4:11)"
+      "unless_source": "\\b(?:Jesus|Jesu)\\b",
+      "message": "names stay as Luther printed them: Jhesus (Jesus only where the print has Jesus or Latin genitive Jesu, e.g. Col 4:11, Sir 51:38)"
     },
     {
       "id": "anbeten-worship-not-pray",

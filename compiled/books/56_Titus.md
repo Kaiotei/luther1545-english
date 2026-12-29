@@ -4,13 +4,13 @@
 
 ## Titus 1
 
-1:1 Paulus, a servant of God, but an apostle of Jhesu Christi, according to the faith of the elect of God, and the knowledge of the truth to godliness,
+1:1 Paulus, a servant of God, but an apostle of Jhesus Christ, according to the faith of the elect of God, and the knowledge of the truth to godliness,
 
 1:2 in the hope of eternal life, which God, who does not lie, has promised before the times of the world,
 
 1:3 but has revealed in his time his word through the preaching that is entrusted to me according to the command of God our Savior.
 
-1:4 To Tito, my upright son according to the faith of us both. Grace, mercy, peace from God the Father and the Lord Jhesu Christo, our Savior.
+1:4 To Tito, my upright son according to the faith of us both. Grace, mercy, peace from God the Father and the Lord Jhesus Christ, our Savior.
 
 1:5 For this reason I left you in Crete, that you should set in order completely what I have left, and fill the cities here and there with elders, as I have commanded you.
 
@@ -77,7 +77,7 @@ XREF: 1. Tim. 6.
 
 NOTE: That is, measured, reasonable, and so on.
 
-2:13 And wait for the blessed hope and appearing of the glory of the great God and of our Savior Jhesu Christi,
+2:13 And wait for the blessed hope and appearing of the glory of the great God and of our Savior Jhesus Christ,
 
 2:14 Who has given himself for us, so that he might redeem us from all unrighteousness and cleanse for himself a people as his own possession, that would be diligent toward good works.
 
@@ -100,7 +100,7 @@ NOTE: Those are they who turn everything to the best and interpret or take it so
 
 3:5 Not for the sake of the works of righteousness that we had done, but according to his mercy, he saved us, through the bath of rebirth and renewal of the Holy Spirit,
 
-3:6 Whom he has poured out over us richly through Jhesum Christ our Savior,
+3:6 Whom he has poured out over us richly through Jhesus Christ our Savior,
 
 3:7 So that through that same one's grace we may be righteous and heirs of eternal life, according to the hope.
 

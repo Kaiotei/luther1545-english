@@ -4,13 +4,13 @@
 
 ## Galatians 1
 
-1:1 Paulus, an apostle: not from humans, nor through humans, but through Jhesum Christ, and God the Father, who has raised him from the dead,
+1:1 Paulus, an apostle: not from humans, nor through humans, but through Jhesus Christ, and God the Father, who has raised him from the dead,
 
 NOTE: See how he directs every word against one's own righteousness.
 
 1:2 And all the brothers who are with me. To the congregations in Galatia.
 
-1:3 Grace be with you, and peace from God the Father, and our Lord Jhesu Christ,
+1:3 Grace be with you, and peace from God the Father, and our Lord Jhesus Christ,
 
 1:4 Who has given himself for our sins, that he might rescue us from this present wicked world, according to the will of God and our Father,
 
@@ -18,9 +18,9 @@ NOTE: See how he aims every word against one's own righteousness.
 
 1:5 To whom be honor from eternity to eternity, Amen.
 
-1:6 I wonder that you let yourselves be turned so soon from him who has called you into the grace of Christi, to another Gospel.
+1:6 I wonder that you let yourselves be turned so soon from him who has called you into the grace of Christ, to another Gospel.
 
-1:7 Though there is no other, except that there are some who confuse you, and want to pervert the Gospel of Christi.
+1:7 Though there is no other, except that there are some who confuse you, and want to pervert the Gospel of Christ.
 
 1:8 But even if we, or an angel from heaven, were to preach Gospel to you other than that which we have preached to you, let him be cursed.
 
@@ -30,7 +30,7 @@ NOTE: See how he aims every word against one's own righteousness.
 
 1:11 But I make known to you, dear brothers, that the Gospel that is preached by me is not human.
 
-1:12 For I have not received it from any human, nor learned it, but through the revelation of Jhesu Christi.
+1:12 For I have not received it from any human, nor learned it, but through the revelation of Jhesus Christ.
 
 1:13 For you have indeed well heard of my conduct formerly in Jewry, how beyond measure I persecuted the congregation of God and destroyed it,
 
@@ -65,7 +65,7 @@ NOTE: See how he aims every word against one's own righteousness.
 
 2:3 But even Titus, who was with me, was not forced to be circumcised, although he was a Greek.
 
-2:4 For since some false brothers had pressed in alongside, and had crept in beside, to spy out our freedom which we have in Christo Jhesu, that they might take us captive,
+2:4 For since some false brothers had pressed in alongside, and had crept in beside, to spy out our freedom which we have in Christ Jhesus, that they might take us captive,
 
 2:5 We did not yield to them for one hour, to be subject, so that the truth of the Gospel might stand with you.
 
@@ -73,7 +73,7 @@ NOTE: For at that time it seemed to them a cause to yield to the stiff-necked, s
 
 2:6 But of those who had the standing, whatever sort they formerly have been, that matters nothing to me. For God does not regard the standing of humans. But those who had the standing have taught me nothing else.
 
-NOTE: The false apostles alleged that the twelve apostles had walked with Christo himself, therefore they counted for more than Paulus. St. Paul refutes that and says it does not matter how great or glorious they are; in the Gospel one preacher is as the other, 1 Cor. 3.
+NOTE: The false apostles alleged that the twelve apostles had walked with Christ himself, therefore they counted for more than Paulus. St. Paul refutes that and says it does not matter how great or glorious they are; in the Gospel one preacher is as the other, 1 Cor. 3.
 
 2:7 But on the contrary, when they saw that the Gospel to the foreskin was entrusted to me, just as the Gospel to the circumcision to Petro,
 
@@ -95,17 +95,17 @@ NOTE: He calls the Gentiles foreskin, because they are not circumcised.
 
 2:15 Although we are Jews by nature, and not sinners from the Gentiles,
 
-2:16 Yet since we know that a human does not become righteous through the works of the Law, but through faith in Jhesum Christ, so we also believe in Christum Jhesum, so that we may become righteous through faith in Christum, and not through the works of the Law. For through the works of the Law no flesh becomes righteous.
+2:16 Yet since we know that a human does not become righteous through the works of the Law, but through faith in Jhesus Christ, so we also believe in Christ Jhesus, so that we may become righteous through faith in Christ, and not through the works of the Law. For through the works of the Law no flesh becomes righteous.
 
 XREF: Rom. 3.
 
-2:17 But if we, who seek to become righteous through Christum, should still be found sinners ourselves, then Christus would be a servant of sin. Let that be far.
+2:17 But if we, who seek to become righteous through Christ, should still be found sinners ourselves, then Christus would be a servant of sin. Let that be far.
 
-NOTE: Whoever wants to become pious through works does just as if Christus, through his service, office, preaching, and suffering, first of all made us into sinners, who would have to become pious through the Law. That is to deny Christum, crucify him, slander him, and to build up again the sin that was done away before through the preaching of faith.
+NOTE: Whoever wants to become pious through works does just as if Christus, through his service, office, preaching, and suffering, first of all made us into sinners, who would have to become pious through the Law. That is to deny Christ, crucify him, slander him, and to build up again the sin that was done away before through the preaching of faith.
 
 2:18 But if I build again that which I have broken apart, then I make myself a transgressor.
 
-2:19 But I have through the Law died to the law, so that I may live to God. I am crucified with Christo.
+2:19 But I have through the Law died to the law, so that I may live to God. I am crucified with Christ.
 
 NOTE: Through faith, which is a spiritual, living Law, we have died to the Law of the letter, so that we no longer owe it anything, Rom. 7.
 
@@ -146,7 +146,7 @@ XREF: Gen. 12; Deut. 27.
 
 3:13 But Christus has redeemed us from the curse of the Law, when he became a curse for us (for it is written, Cursed is everyone who hangs on the wood),
 
-3:14 So that the blessing of Abrahe might come among the Gentiles in Christo Jhesu, and we so might receive the promised Spirit through faith.
+3:14 So that the blessing of Abrahe might come among the Gentiles in Christ Jhesus, and we so might receive the promised Spirit through faith.
 
 XREF: Aba. 2; Rom. 1; Leu. 18; Deut. 21.
 
@@ -154,7 +154,7 @@ XREF: Aba. 2; Rom. 1; Leu. 18; Deut. 21.
 
 3:16 Now indeed the promise is pledged to Abrahe and to his seed. He does not say, through the seeds, as through many, but as through one, Through your seed, which is Christus.
 
-3:17 But I say of this: the testament that is confirmed beforehand by God toward Christum is not abolished, that the promise should cease through the Law, which is given four hundred and thirty years afterward.
+3:17 But I say of this: the testament that is confirmed beforehand by God toward Christ is not abolished, that the promise should cease through the Law, which is given four hundred and thirty years afterward.
 
 3:18 For if the inheritance were acquired through the Law, then it would not be given through promise. But God has given it freely to Abraham through promise.
 
@@ -170,23 +170,23 @@ NOTE: Mosi, who was mediator between God and the people. But there would have be
 
 3:21 How? Is the Law then against God's promises? Let that be far. But if a Law were given that could make alive, then righteousness would truly come from the Law.
 
-3:22 But the Scripture has shut it all up under sin, so that the promise might come through faith in Jhesum Christum, given to those who believe.
+3:22 But the Scripture has shut it all up under sin, so that the promise might come through faith in Jhesus Christ, given to those who believe.
 
 XREF: Rom. 11.
 
 3:23 But before faith came, we were kept under the Law and shut up toward the faith that was to be revealed.
 
-3:24 So the Law has been our tutor toward Christum, that we might become righteous through faith.
+3:24 So the Law has been our tutor toward Christ, that we might become righteous through faith.
 
 3:25 But now that faith has come, we are no longer under the tutor.
 
-3:26 For you are all God's children through faith in Christo Jhesu.
+3:26 For you are all God's children through faith in Christ Jhesus.
 
-3:27 For as many of you as are baptized have put on Christum.
+3:27 For as many of you as are baptized have put on Christ.
 
-3:28 Here is neither Jew nor Greek, here is neither servant nor free, here is neither man nor woman. For you are all together one in Christo Jhesu.
+3:28 Here is neither Jew nor Greek, here is neither servant nor free, here is neither man nor woman. For you are all together one in Christ Jhesus.
 
-3:29 But if you are Christi, then you are indeed Abrahams seed, and heirs according to the promise.
+3:29 But if you are Christ, then you are indeed Abrahams seed, and heirs according to the promise.
 
 
 ## Galatians 4
@@ -203,7 +203,7 @@ XREF: Rom. 11.
 
 4:6 Because you are then children, God has sent the Spirit of his Son into your hearts, who cries, Abba, dear Father.
 
-4:7 So now there is here no servant any more, but purely children. But if they are children, then they are also heirs of God through Christum.
+4:7 So now there is here no servant any more, but purely children. But if they are children, then they are also heirs of God through Christ.
 
 XREF: Rom. 8.
 
@@ -219,7 +219,7 @@ XREF: Rom. 8.
 
 4:13 For you know that I have preached the Gospel to you in weakness according to the flesh, the first time,
 
-4:14 and my spiritual trials, which I suffer according to the flesh, you have not despised nor scorned, but you took me up as an angel of God, yes, as Christum Jhesum.
+4:14 and my spiritual trials, which I suffer according to the flesh, you have not despised nor scorned, but you took me up as an angel of God, yes, as Christ Jhesus.
 
 4:15 How were you at that time so blessed? I am your witness that, if it had been possible, you would have torn out your eyes and given them to me.
 
@@ -270,11 +270,11 @@ XREF: Jesa. 54; Rom. 9; Gen. 21.
 
 NOTE: For without faith no heart is pure; without purity of heart no work is right and pure.
 
-5:4 You have lost Christum, you who want to become righteous through the Law, and are fallen from grace.
+5:4 You have lost Christ, you who want to become righteous through the Law, and are fallen from grace.
 
 5:5 But we wait in the Spirit, through faith, for the righteousness for which one must hope.
 
-5:6 For in Christo Jhesu neither circumcision nor foreskin counts for anything, but faith that is active through love.
+5:6 For in Christ Jhesus neither circumcision nor foreskin counts for anything, but faith that is active through love.
 
 5:7 You were running finely. Who has held you up, not to obey the truth?
 
@@ -312,7 +312,7 @@ NOTE: Those do that who say, since faith does everything, we will do nothing goo
 
 5:23 Against such the Law is not.
 
-5:24 But those who belong to Christum crucify their flesh together with the lusts and desires.
+5:24 But those who belong to Christ crucify their flesh together with the lusts and desires.
 
 5:25 If we live in the Spirit, then let us also walk in the Spirit.
 
@@ -323,7 +323,7 @@ NOTE: Those do that who say, since faith does everything, we will do nothing goo
 
 6:1 Dear brothers, if a human were perhaps overtaken by a failing, then help him back to right with a gentle spirit, you who are spiritual, and look at yourself, that you are not also tempted.
 
-6:2 Let one bear the other's burden, so you will fulfill the law of Christi.
+6:2 Let one bear the other's burden, so you will fulfill the law of Christ.
 
 6:3 But if anyone lets himself think he is something, when yet he is nothing, he deceives himself.
 
@@ -345,18 +345,18 @@ NOTE: False teachers do not seek how they may become pious, but only that they h
 
 6:11 See with how many words I have written to you with my own hand.
 
-6:12 Those who want to make themselves acceptable according to the flesh force you to be circumcised, alone so that they are not persecuted with the cross of Christi.
+6:12 Those who want to make themselves acceptable according to the flesh force you to be circumcised, alone so that they are not persecuted with the cross of Christ.
 
 6:13 For even they themselves who let themselves be circumcised do not keep the Law, but they want you to let yourselves be circumcised, so that they may boast of your flesh.
 
-6:14 But let it be far from me to boast, except alone of the cross of our Lord Jhesu Christi, through whom the world is crucified to me, and I to the world.
+6:14 But let it be far from me to boast, except alone of the cross of our Lord Jhesus Christ, through whom the world is crucified to me, and I to the world.
 
-6:15 For in Christo Jhesu neither circumcision nor foreskin counts for anything, but a new creature.
+6:15 For in Christ Jhesus neither circumcision nor foreskin counts for anything, but a new creature.
 
 6:16 And as many as go along according to this rule, upon them be peace and mercy, and upon the Jsrael of God.
 
-NOTE: This rule is not of the teaching of men, but the Gospel and faith in Christo. And the brand-marks are not the scars on Christus body, but all kinds of suffering that we bear on the body for Christus sake.
+NOTE: This rule is not of the teaching of men, but the Gospel and faith in Christ. And the brand-marks are not the scars on Christus body, but all kinds of suffering that we bear on the body for Christus sake.
 
-6:17 From now on let no one make me further trouble. For I bear the brand-marks of the Lord Jhesu on my body.
+6:17 From now on let no one make me further trouble. For I bear the brand-marks of the Lord Jhesus on my body.
 
-6:18 The grace of our Lord Jhesu Christi be with your spirit, dear brothers, Amen. - To the Galatians, sent from Rome.
+6:18 The grace of our Lord Jhesus Christ be with your spirit, dear brothers, Amen. - To the Galatians, sent from Rome.

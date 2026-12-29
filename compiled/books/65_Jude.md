@@ -4,13 +4,13 @@
 
 ## Jude 1
 
-1:1 Judas, a servant of Jhesu Christi, but a brother of Jacobi. To the called, who are sanctified in God the Father and kept in Jhesu Christo.
+1:1 Judas, a servant of Jhesus Christ, but a brother of Jacobi. To the called, who are sanctified in God the Father and kept in Jhesus Christ.
 
 1:2 God give you much mercy and peace and love.
 
 1:3 You dear ones, since I purposed to write to you of the salvation of us all, I held it needful to admonish you with writings that you fight for the faith that is once delivered to the saints.
 
-1:4 For some humans have crept in beside, of whom it is written of old for such punishment; they are godless, and draw the grace of our God into wantonness, and deny God and our Lord Jhesum Christ, the one ruler.
+1:4 For some humans have crept in beside, of whom it is written of old for such punishment; they are godless, and draw the grace of our God into wantonness, and deny God and our Lord Jhesus Christ, the one ruler.
 
 XREF: 2. Pet. 2.
 
@@ -48,7 +48,7 @@ NOTE: It never goes as they want; they know how to put all things right, find fa
 
 XREF: 2. Pet. 2.
 
-1:17 But you, my dear ones, remember the words that are spoken before by the apostles of our Lord Jhesu Christi,
+1:17 But you, my dear ones, remember the words that are spoken before by the apostles of our Lord Jhesus Christ,
 
 1:18 when they told you that in the last time there will be mockers, who walk according to their own lusts of godless being.
 
@@ -58,7 +58,7 @@ XREF: 2. Tim. 3; 2. Pet. 3.
 
 1:20 But you, my dear ones, build yourselves up on your most holy faith through the Holy Spirit, and pray,
 
-1:21 and keep yourselves in the love of God, and wait for the mercy of our Lord Jhesu Christi to eternal life.
+1:21 and keep yourselves in the love of God, and wait for the mercy of our Lord Jhesus Christ to eternal life.
 
 1:22 And keep this distinction, that you have mercy on some,
 

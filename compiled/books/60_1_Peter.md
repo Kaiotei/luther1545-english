@@ -4,11 +4,11 @@
 
 ## 1 Peter 1
 
-1:1 Petrus, an apostle of Jhesu Christi, to the elect strangers here and there in Ponto, Galatia, Capadotia, Asia, and Bythinia,
+1:1 Petrus, an apostle of Jhesus Christ, to the elect strangers here and there in Ponto, Galatia, Capadotia, Asia, and Bythinia,
 
-1:2 according to the foreseeing of God the Father, through the sanctification of the Spirit, to obedience and to the sprinkling of the blood of Jhesu Christi. God give you much grace and peace.
+1:2 according to the foreseeing of God the Father, through the sanctification of the Spirit, to obedience and to the sprinkling of the blood of Jhesus Christ. God give you much grace and peace.
 
-1:3 Praised be God and the Father of our Lord Jhesu Christi, who according to his great mercy has begotten us again to a living hope through the resurrection of Jhesu Christi from the dead,
+1:3 Praised be God and the Father of our Lord Jhesus Christ, who according to his great mercy has begotten us again to a living hope through the resurrection of Jhesus Christ from the dead,
 
 1:4 to an incorruptible and undefiled and unwithering inheritance, which is kept in heaven,
 
@@ -26,13 +26,13 @@ NOTE: Where there is no fear nor worry that it may come to an end. Undefiled: wh
 
 1:10 After which salvation the prophets have sought and searched, who have prophesied of the coming grace upon you,
 
-1:11 And have searched for which and what sort of time the Spirit of Christi, who was in them, pointed to, and testified beforehand the sufferings that are in Christo, and the glory after them,
+1:11 And have searched for which and what sort of time the Spirit of Christ, who was in them, pointed to, and testified beforehand the sufferings that are in Christ, and the glory after them,
 
 1:12 to whom it is revealed. For they have set it forth not for themselves, but for us, which is now proclaimed to you through those who have proclaimed the Gospel to you through the Holy Spirit sent from heaven, which the angels also long to look upon.
 
 XREF: Dan. 9.
 
-1:13 Therefore gird up the loins of your mind, be sober, and set your hope wholly on the grace that is offered to you through the revelation of Jhesu Christi,
+1:13 Therefore gird up the loins of your mind, be sober, and set your hope wholly on the grace that is offered to you through the revelation of Jhesus Christ,
 
 1:14 as obedient children, and do not make yourselves like before, when you lived in ignorance according to the lusts,
 
@@ -46,7 +46,7 @@ XREF: Leu. 19.
 
 1:18 And know that you are not redeemed with perishable silver or gold from your vain conduct according to the fathers' manner,
 
-1:19 But with the dear blood of Christi, as of an innocent and undefiled lamb,
+1:19 But with the dear blood of Christ, as of an innocent and undefiled lamb,
 
 1:20 Who indeed was foreseen before the world's foundation was laid, but revealed in the last times for your sake,
 
@@ -75,7 +75,7 @@ NOTE: That is, spiritual milk, which is the Gospel when one grasps it with faith
 
 2:4 To whom you have come, as to the living stone, rejected by humans, but with God it is chosen and costly.
 
-2:5 And you also, as the living stones, build yourselves into a spiritual house and into a holy priesthood, to offer spiritual offerings acceptable to God through Jhesum Christum.
+2:5 And you also, as the living stones, build yourselves into a spiritual house and into a holy priesthood, to offer spiritual offerings acceptable to God through Jhesus Christ.
 
 XREF: Matt. 21.
 
@@ -172,7 +172,7 @@ XREF: Rom. 1; Psal. 34.
 
 3:15 But sanctify God the LORD in your heart. But be ready at all times for answering everyone who demands the ground of the hope that is in you,
 
-3:16 and that with gentleness and fear, and have a good conscience, so that those who backbite you as evildoers may come to shame, that they have reviled your good conduct in Christo.
+3:16 and that with gentleness and fear, and have a good conscience, so that those who backbite you as evildoers may come to shame, that they have reviled your good conduct in Christ.
 
 XREF: Jesa. 8.
 
@@ -184,7 +184,7 @@ XREF: Jesa. 8.
 
 3:20 who at one time did not believe, when God once waited and had patience in the times of Noe, when the ark was being prepared, in which few, that is, eight souls, were kept through the water.
 
-3:21 Which now also saves us in baptism, which is signified through that, not the putting off of filth on the flesh, but the covenant of a good conscience with God, through the resurrection of Jhesu Christi,
+3:21 Which now also saves us in baptism, which is signified through that, not the putting off of filth on the flesh, but the covenant of a good conscience with God, through the resurrection of Jhesus Christ,
 
 NOTE: Stipulation: that God binds himself to us with grace, and we accept it.
 
@@ -219,7 +219,7 @@ NOTE: Whoever loves his neighbor does not let himself be angered, but bears ever
 
 4:10 And serve one another, each one with the gift that he has received, as the good stewards of the manifold grace of God.
 
-4:11 If anyone speaks, let him speak it as God's word. If anyone has an office, let him do it as out of the ability that God hands over, so that in all things God may be praised through Jhesum Christ, to whom be honor and power from eternity to eternity, Amen.
+4:11 If anyone speaks, let him speak it as God's word. If anyone has an office, let him do it as out of the ability that God hands over, so that in all things God may be praised through Jhesus Christ, to whom be honor and power from eternity to eternity, Amen.
 
 XREF: Pro. 10.
 
@@ -227,9 +227,9 @@ XREF: Pro. 10.
 
 NOTE: That is persecution, which proves us as fire does gold.
 
-4:13 but rejoice that you suffer with Christo, so that also at the time of the revelation of his glory you may have joy and delight.
+4:13 but rejoice that you suffer with Christ, so that also at the time of the revelation of his glory you may have joy and delight.
 
-4:14 Blessed are you when you are reviled over the name of Christi. For the Spirit, who is a Spirit of glory and of God, rests upon you. With them he is slandered, but with you he is praised.
+4:14 Blessed are you when you are reviled over the name of Christ. For the Spirit, who is a Spirit of glory and of God, rests upon you. With them he is slandered, but with you he is praised.
 
 4:15 But let no one among you suffer as a murderer or thief or evildoer, or as one who grasps into another's office.
 
@@ -246,9 +246,9 @@ NOTE: That vice the devil drives most of all in the false Christians, who always
 
 ## 1 Peter 5
 
-5:1 The elders who are among you I admonish, I, the fellow elder and witness of the sufferings that are in Christo, and partaker of the glory that shall be revealed:
+5:1 The elders who are among you I admonish, I, the fellow elder and witness of the sufferings that are in Christ, and partaker of the glory that shall be revealed:
 
-5:2 Tend the flock of Christi which is commanded to you, and watch over it well, not forced but willingly, not for the sake of shameful gain but from the heart's ground,
+5:2 Tend the flock of Christ which is commanded to you, and watch over it well, not forced but willingly, not for the sake of shameful gain but from the heart's ground,
 
 5:3 Not as those who lord it over the people, but become patterns of the flock.
 
@@ -268,7 +268,7 @@ NOTE: That humility toward one another be knotted together and braided into one 
 
 5:9 Resist him firm in the faith, and know that the very same sufferings go over your brothers in the world.
 
-5:10 But the God of all grace, who has called us to his eternal glory in Christo Jhesu, that same one will, for you who suffer a little time, make ready, strengthen, empower, ground you.
+5:10 But the God of all grace, who has called us to his eternal glory in Christ Jhesus, that same one will, for you who suffer a little time, make ready, strengthen, empower, ground you.
 
 5:11 To that same one be honor and might from eternity to eternity, Amen.
 
@@ -276,4 +276,4 @@ NOTE: That humility toward one another be knotted together and braided into one 
 
 5:13 Those who are chosen together with you at Babylonia greet you, and my son Marcus.
 
-5:14 Greet one another with the kiss of love. Peace be with all who are in Christo Jhesu, Amen.
+5:14 Greet one another with the kiss of love. Peace be with all who are in Christ Jhesus, Amen.

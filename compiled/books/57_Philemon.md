@@ -4,7 +4,7 @@
 
 ## Philemon 1
 
-1:1 Paulus, the bound one of Christi Jhesus, and Timotheus the brother. To Philemoni, the dear one and our helper,
+1:1 Paulus, the bound one of Christ Jhesus, and Timotheus the brother. To Philemoni, the dear one and our helper,
 
 NOTE: Timotheus.
 
@@ -12,19 +12,19 @@ NOTE: Timotheus.
 
 NOTE: Archippus.
 
-1:3 Grace be with you and peace from God our Father and the Lord Jhesu Christo.
+1:3 Grace be with you and peace from God our Father and the Lord Jhesus Christ.
 
 1:4 I thank my God, and remember you at all times in my prayer,
 
-1:5 Since I hear of the love and the faith which you have toward the Lord Jhesum and toward all saints,
+1:5 Since I hear of the love and the faith which you have toward the Lord Jhesus and toward all saints,
 
-1:6 That your faith, which we have together, may become powerful in you through knowledge of all the good that you have in Christo Jhesu.
+1:6 That your faith, which we have together, may become powerful in you through knowledge of all the good that you have in Christ Jhesus.
 
 1:7 But we have great joy and comfort in your love, for the hearts of the saints are refreshed through you, dear brother.
 
-1:8 Therefore, although I have great boldness in Christo to command you what is fitting for you,
+1:8 Therefore, although I have great boldness in Christ to command you what is fitting for you,
 
-1:9 Yet for love's sake I will only admonish, I who am such a one, namely an old Paulus, but now also a bound one of Jhesu Christi.
+1:9 Yet for love's sake I will only admonish, I who am such a one, namely an old Paulus, but now also a bound one of Jhesus Christ.
 
 1:10 So I admonish you for the sake of my son Onesimi, whom I have begotten in my bonds,
 
@@ -56,10 +56,10 @@ NOTE: Onesimos in Greek means useful in German. To that St. Pauli's word points 
 
 1:22 Besides, prepare me the lodging, for I hope that through your prayer I will be given to you.
 
-1:23 Epaphras greets you, my fellow prisoner in Christo Jhesu,
+1:23 Epaphras greets you, my fellow prisoner in Christ Jhesus,
 
 NOTE: Epaphras. Marcus. Aristarchus. Demas, Lucas.
 
 1:24 Marcus, Aristarchus, Demas, Lucas, my helpers.
 
-1:25 The grace of our Lord Jhesu Christi be with your spirit, Amen. - Written from Rome by Onesimum.
+1:25 The grace of our Lord Jhesus Christ be with your spirit, Amen. - Written from Rome by Onesimum.

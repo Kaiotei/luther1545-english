@@ -22,7 +22,7 @@ NOTE: Had commanded what he would command, namely, that they should be his apost
 
 1:8 But you will receive the power of the Holy Spirit, who will come upon you. And you will be my witnesses at Jerusalem, and in all Judea and Samaria, and to the end of the earth.
 
-NOTE: Not witnesses of Moses, but of the grace alone in Christo.
+NOTE: Not witnesses of Moses, but of the grace alone in Christ.
 
 1:9 And when he had said such, he was lifted up as they looked, and a cloud took him up away before their eyes.
 
@@ -34,11 +34,11 @@ NOTE: Not witnesses of Moses, but of the grace alone in Christo.
 
 1:13 And when they came in, they went up to the upper room, where Petrus and Jacobus, Johannes and Andreas, Philippus and Thomas, Bartholomeus and Mattheus, Jacobus son of Alpheus, and Simon Zelotes, and Judas of Jacobus, kept themselves.
 
-1:14 These all were steadily together, of one mind, with prayer and supplication, together with the women, and Maria the mother of Jhesu, and his brothers.
+1:14 These all were steadily together, of one mind, with prayer and supplication, together with the women, and Maria the mother of Jhesus, and his brothers.
 
 1:15 And in those days Petrus stepped up among the disciples and spoke (but the crowd of the names together was about one hundred and twenty),
 
-1:16 You men and brothers, the Scripture had to be fulfilled, which the Holy Spirit said beforehand through the mouth of Dauid, of Juda, who was a fore-goer of those who seized Jhesum.
+1:16 You men and brothers, the Scripture had to be fulfilled, which the Holy Spirit said beforehand through the mouth of Dauid, of Juda, who was a fore-goer of those who seized Jhesus.
 
 1:17 For he was counted with us, and had received this office with us.
 
@@ -107,7 +107,7 @@ NOTE: St. Peter's sermon on Pentecost day, etc.
 
 2:17 And it shall happen in the last days, says God, I will pour out of my Spirit upon all flesh. And your sons and your daughters shall prophesy, and your young men shall see visions, and your elders shall have dreams.
 
-NOTE: Both in and outside the Law. For in Christo they are all equal, without any works and merit, called to grace.
+NOTE: Both in and outside the Law. For in Christ they are all equal, without any works and merit, called to grace.
 
 2:18 And upon my servants and upon my maidservants I will in those same days pour out of my Spirit, and they shall prophesy.
 
@@ -117,7 +117,7 @@ NOTE: Both in and outside the Law. For in Christo they are all equal, without an
 
 2:21 And it shall happen, whoever will call on the name of the LORD shall be saved.
 
-2:22 You men of Jsrael, hear these words. Jhesum of Nazareth, the man proved by God among you with deeds and wonders and signs, which God did through him among you (as you yourselves also know),
+2:22 You men of Jsrael, hear these words. Jhesus of Nazareth, the man proved by God among you with deeds and wonders and signs, which God did through him among you (as you yourselves also know),
 
 2:23 that same one (after he was given over from considered counsel and God's foreseeing) you have taken through the hands of the unrighteous, and fastened him on, and slain him.
 
@@ -141,7 +141,7 @@ XREF: Psal. 16.
 
 XREF: 3. Reg. 2; Jnf. 13; Psal. 132.
 
-2:32 This Jhesum God has raised, of which we are all witnesses.
+2:32 This Jhesus God has raised, of which we are all witnesses.
 
 2:33 Now that he is lifted up through the right hand of God, and has received the promise of the Holy Spirit from the Father, he has poured out this which you see and hear.
 
@@ -149,13 +149,13 @@ XREF: 3. Reg. 2; Jnf. 13; Psal. 132.
 
 2:35 until I lay your enemies as a stool for your feet.
 
-2:36 So let the whole house of Jsrael know for certain that God has made this Jhesum, whom you have crucified, a Lord and Christ.
+2:36 So let the whole house of Jsrael know for certain that God has made this Jhesus, whom you have crucified, a Lord and Christ.
 
 XREF: Psal. 110.
 
 2:37 But when they heard that, it went through their heart, and they said to Petro and to the other apostles, You men, dear brothers, what shall we do?
 
-2:38 Petrus said to them, Do repentance, and let each one be baptized in the name of Jhesu Christi, for forgiveness of sin, and you will receive the gift of the Holy Spirit.
+2:38 Petrus said to them, Do repentance, and let each one be baptized in the name of Jhesus Christ, for forgiveness of sin, and you will receive the gift of the Holy Spirit.
 
 NOTE: See, these become pious through the Word, without works. And there they must repent their former holiness.
 
@@ -190,7 +190,7 @@ NOTE: See, these become pious through the Word, without works. And there they mu
 
 3:5 And he looked at them, and waited that he receive something from them.
 
-3:6 But Petrus said, Silver and gold I do not have. But what I have, that I give you. In the name of Jhesu Christi of Nazareth, stand up, and walk.
+3:6 But Petrus said, Silver and gold I do not have. But what I have, that I give you. In the name of Jhesus Christ of Nazareth, stand up, and walk.
 
 3:7 And he grasped him by the right hand, and raised him up. At once his shanks and ankles stood firm.
 
@@ -208,7 +208,7 @@ NOTE: St. Peter's sermon.
 
 NOTE: Holiness or worthiness.
 
-3:13 The God of Abraham and Jsaac and Jacob, the God of our fathers, has transfigured his child Jhesum, whom you have handed over and denied before Pilatus, when that same one judged to release him.
+3:13 The God of Abraham and Jsaac and Jacob, the God of our fathers, has transfigured his child Jhesus, whom you have handed over and denied before Pilatus, when that same one judged to release him.
 
 3:14 But you denied the Holy One and the Righteous, and asked that one give you the murderer,
 
@@ -218,7 +218,7 @@ NOTE: He who is the head and the first, so raised from the dead, and through who
 
 3:16 And through faith in his name, he has confirmed his name on this one whom you see and know, and the faith through him has given this one this health before your eyes.
 
-NOTE: For through Christum we believe in God.
+NOTE: For through Christ we believe in God.
 
 3:17 Now, dear brothers, I know that you have done it through ignorance, as also your chiefs.
 
@@ -226,7 +226,7 @@ NOTE: For through Christum we believe in God.
 
 3:19 So now do repentance, and convert yourselves, that your sins be wiped out,
 
-3:20 so that the time of refreshment come before the face of the LORD, when he will send him who is now preached to you beforehand, Jhesum Christ,
+3:20 so that the time of refreshment come before the face of the LORD, when he will send him who is now preached to you beforehand, Jhesus Christ,
 
 NOTE: and not to frighten, or to shame.
 
@@ -246,7 +246,7 @@ XREF: Deut. 18.
 
 NOTE: He is silent about the covenant of Moses, and of the Law, and names the covenant of Abraham, which was a covenant of grace and not of works.
 
-3:26 To you first God has raised up his child Jhesum, and has sent him to you, to bless you, that each one convert himself from his wickedness.
+3:26 To you first God has raised up his child Jhesus, and has sent him to you, to bless you, that each one convert himself from his wickedness.
 
 NOTE: Outside the faith he calls all holiness sheer wickedness. For he speaks to all the Jews, both the pious and the wicked. Petrus and Johannes set in, and so on.
 
@@ -257,7 +257,7 @@ XREF: Gen. 12; Gen. 22.
 
 4:1 But as they spoke to the people, the priests stepped to them, and the head-man of the temple, and the Sadducees
 
-4:2 (whom it vexed that they taught the people, and announced in Jhesu the resurrection from the dead),
+4:2 (whom it vexed that they taught the people, and announced in Jhesus the resurrection from the dead),
 
 4:3 and laid hands on them, and set them in until the morning, for it was now evening.
 
@@ -277,7 +277,7 @@ NOTE: Defense and confession of St. Peter, etc.
 
 4:9 if we are judged today over this well-doing on the sick human, through which he has become healthy,
 
-4:10 let it be made known to you, and to all the people of Jsrael, that in the name of Jhesu Christi of Nazareth, whom you have crucified, whom God has raised from the dead, this one stands here before you healthy.
+4:10 let it be made known to you, and to all the people of Jsrael, that in the name of Jhesus Christ of Nazareth, whom you have crucified, whom God has raised from the dead, this one stands here before you healthy.
 
 4:11 This is the stone, rejected by you builders, which has become the corner-stone.
 
@@ -287,7 +287,7 @@ NOTE: That means the righteousness of works is cleanly and finely taken up.
 
 XREF: Psal. 118.
 
-4:13 But they looked at the boldness of Petrus and Johannes, and wondered. For they were certain that they were unlearned people and lay-people, and they also knew them well, that they had been with Jhesu.
+4:13 But they looked at the boldness of Petrus and Johannes, and wondered. For they were certain that they were unlearned people and lay-people, and they also knew them well, that they had been with Jhesus.
 
 4:14 But they saw the human who had become healthy standing by them, and had nothing to say against it.
 
@@ -297,7 +297,7 @@ XREF: Psal. 118.
 
 4:17 But so that it not break in further among the people, let us threaten them earnestly, that they henceforth say nothing to any human of this name.
 
-4:18 And they called them, and commanded them that they in no way let themselves be heard, nor teach in the name of Jhesu.
+4:18 And they called them, and commanded them that they in no way let themselves be heard, nor teach in the name of Jhesus.
 
 4:19 But Petrus and Johannes answered and said to them, Judge yourselves whether it is right before God that we obey you more than God.
 
@@ -319,19 +319,19 @@ NOTE: Prayer of the apostles.
 
 XREF: Psal. 2.
 
-4:27 Truly yes, they have gathered over your holy child Jhesu, whom you have anointed, Herodes and Pontius Pilatus, with the Gentiles and the people of Jsrael,
+4:27 Truly yes, they have gathered over your holy child Jhesus, whom you have anointed, Herodes and Pontius Pilatus, with the Gentiles and the people of Jsrael,
 
 4:28 to do what your hand and your counsel considered beforehand, that it should happen.
 
 4:29 And now, LORD, look at their threatening, and give your servants, with all kinds of boldness, to speak your Word,
 
-4:30 and stretch out your hand, that health and signs and wonders happen through the name of your holy child Jhesu.
+4:30 and stretch out your hand, that health and signs and wonders happen through the name of your holy child Jhesus.
 
 4:31 And when they had prayed, the place moved where they were gathered, and they were all full of the Holy Spirit, and spoke the word of God with boldness.
 
 4:32 But the multitude of the believers was one heart and one soul. Also none said of his goods that they were his, but everything was common to them.
 
-4:33 And with great power the apostles gave witness of the resurrection of the Lord Jhesu, and there was great grace with them all.
+4:33 And with great power the apostles gave witness of the resurrection of the Lord Jhesus, and there was great grace with them all.
 
 NOTE: With great courage, very boldly and freely.
 
@@ -414,7 +414,7 @@ NOTE: Apostles thrown into prison, etc.
 
 5:29 But Petrus answered, and the apostles, and said, One must obey God more than the humans.
 
-5:30 The God of our fathers has raised up Jhesum, whom you have slain, and hung on the wood.
+5:30 The God of our fathers has raised up Jhesus, whom you have slain, and hung on the wood.
 
 5:31 Him God has lifted up through his right hand to a prince and Savior, to give Jsrael repentance and forgiveness of sins.
 
@@ -440,11 +440,11 @@ NOTE: Judas from Galilee.
 
 5:39 But if it is from God, you cannot damp it, so that you not be found as those who want to fight against God.
 
-5:40 Then they fell to him. And they called the apostles, beat them, and commanded them that they should not speak in the name of Jhesu, and let them go.
+5:40 Then they fell to him. And they called the apostles, beat them, and commanded them that they should not speak in the name of Jhesus, and let them go.
 
 5:41 But they went joyful from the face of the council, that they had been worthy to suffer disgrace for his name's sake.
 
-5:42 And they did not cease, every day in the temple and here and there in houses, to teach and to preach the Gospel of Jhesu Christo.
+5:42 And they did not cease, every day in the temple and here and there in houses, to teach and to preach the Gospel of Jhesus Christ.
 
 
 ## Acts 6
@@ -628,7 +628,7 @@ XREF: Exod. 25.; Ebre. 8.; Josu. 3.; Psal. 132.; 3. Reg. 6.; Jesa. 66.
 
 7:54 When they heard such, it went through their heart, and they bit their teeth together over him.
 
-7:55 But as he was full of the Holy Spirit, he looked up to heaven, and saw the glory of God, and Jhesum standing at the right of God,
+7:55 But as he was full of the Holy Spirit, he looked up to heaven, and saw the glory of God, and Jhesus standing at the right of God,
 
 7:56 and said, See, I see heaven open, and the son of man standing at the right of God.
 
@@ -636,7 +636,7 @@ XREF: Exod. 25.; Ebre. 8.; Josu. 3.; Psal. 132.; 3. Reg. 6.; Jesa. 66.
 
 7:58 And the witnesses laid off their clothes at the feet of a young man who was called Saulus.
 
-7:59 And they stoned Stephanus, who called on and said, Lord Jhesu, take up my spirit.
+7:59 And they stoned Stephanus, who called on and said, Lord Jhesus, take up my spirit.
 
 7:60 But he knelt down, and cried aloud, Lord, do not retain this sin to them. And when he had said that, he fell asleep.
 
@@ -667,7 +667,7 @@ NOTE: Stephanus prays for his enemies who stone him.
 
 8:11 But they looked to him because he had long bewitched them with his sorcery.
 
-8:12 But when they believed Philippus's preaching of the kingdom of God, and of the name of Jhesu Christi, they let themselves be baptized, both men and women.
+8:12 But when they believed Philippus's preaching of the kingdom of God, and of the name of Jhesus Christ, they let themselves be baptized, both men and women.
 
 8:13 Then Simon also became believing, and let himself be baptized, and held to Philippus. And when he saw the signs and deeds that happened, he wondered.
 
@@ -675,7 +675,7 @@ NOTE: Stephanus prays for his enemies who stone him.
 
 8:15 Who, when they came down, prayed over them, that they receive the Holy Spirit.
 
-8:16 For he had not yet fallen on any of them, but they were baptized alone in the name of Christi Jhesu.
+8:16 For he had not yet fallen on any of them, but they were baptized alone in the name of Christ Jhesus.
 
 8:17 Then they laid the hands on them, and they received the Holy Spirit.
 
@@ -721,7 +721,7 @@ NOTE: That is, how long he shall rule, that is, eternally. Philippus preaches th
 
 8:34 Then the chamberlain answered Philippus and said, I ask you, of whom does the prophet speak such? Of himself, or of someone else?
 
-8:35 But Philippus opened his mouth, and began from this Scripture, and preached to him the Gospel of Jhesu.
+8:35 But Philippus opened his mouth, and began from this Scripture, and preached to him the Gospel of Jhesus.
 
 XREF: Jesa. 53.
 
@@ -788,7 +788,7 @@ NOTE: He is therefore not sent that he be called, but that he be healed.
 
 9:19 And he stood up, let himself be baptized, and took food to himself, and strengthened himself. But Saulus was some days with the disciples at Damascus,
 
-9:20 and at once he preached Christum in the schools, that that same one is God's Son.
+9:20 and at once he preached Christ in the schools, that that same one is God's Son.
 
 NOTE: Saulus preaches Christ soon after his conversion.
 
@@ -806,11 +806,11 @@ XREF: 2. Cor. 11.
 
 9:26 But when Saulus came to Jerusalem, he tried to join himself to the disciples. And they all feared him, and did not believe that he was a disciple.
 
-9:27 But Barnabas took him to himself, and led him to the apostles, and told them how he had seen the Lord on the road, and he had spoken with him, and how he had freely preached the name of Jhesu at Damascus.
+9:27 But Barnabas took him to himself, and led him to the apostles, and told them how he had seen the Lord on the road, and he had spoken with him, and how he had freely preached the name of Jhesus at Damascus.
 
 NOTE: One must have testimony because of false brothers.
 
-9:28 And he was with them, and went out and in at Jerusalem, and preached the name of the Lord Jhesu freely.
+9:28 And he was with them, and went out and in at Jerusalem, and preached the name of the Lord Jhesus freely.
 
 9:29 He also spoke and questioned with the Greeks. But they lay in wait for him, that they kill him.
 
@@ -933,11 +933,11 @@ NOTE: Petrus preaches to Cornelius.
 
 10:35 but in every kind of people, whoever fears him and does right is acceptable to him.
 
-10:36 You know well of the preaching that God has sent to the children of Jsrael, and has had the peace announced through Jhesum Christum (who is a Lord over all),
+10:36 You know well of the preaching that God has sent to the children of Jsrael, and has had the peace announced through Jhesus Christ (who is a Lord over all),
 
 10:37 which has happened through the whole Jewish land, and begun in Galilee after the baptism that Johannes preached,
 
-10:38 how God has anointed that same Jhesum of Nazareth with the Holy Spirit and power, who has gone about, and has done well, and made healthy all who were overpowered by the devil, for God was with him.
+10:38 how God has anointed that same Jhesus of Nazareth with the Holy Spirit and power, who has gone about, and has done well, and made healthy all who were overpowered by the devil, for God was with him.
 
 10:39 And we are witnesses of everything that he has done in the Jewish land and at Jerusalem. Him they have killed, and hung on a wood.
 
@@ -996,13 +996,13 @@ NOTE: Without distinction of merits, and without the Law.
 
 11:16 Then I thought of the word of the Lord, when he said, Johannes has baptized with water, but you shall be baptized with the Holy Spirit.
 
-11:17 If God now has given them equal gifts, as also to us who believe in the Lord Jhesum Christ, who was I, that I could refuse God?
+11:17 If God now has given them equal gifts, as also to us who believe in the Lord Jhesus Christ, who was I, that I could refuse God?
 
 11:18 When they heard that, they kept silent, and praised God, and said, So God has also given the Gentiles repentance to life.
 
 11:19 But those who were scattered in the trouble that arose over Stephanus went about as far as Phenicia and Cyprus and Antioch, and spoke the word to no one except to the Jews alone.
 
-11:20 But there were some among them, men of Cyprus and Cyrene, who came to Antioch, and also spoke to the Greeks, and preached the Gospel of the Lord Jhesu.
+11:20 But there were some among them, men of Cyprus and Cyrene, who came to Antioch, and also spoke to the Greeks, and preached the Gospel of the Lord Jhesus.
 
 11:21 And the hand of the Lord was with them, and a great number became believing, and converted themselves to the Lord.
 
@@ -1156,7 +1156,7 @@ XREF: Exod. 13; Josu. 13; 1. Reg. 8.
 
 13:22 And when he did that same one away, he raised up Dauid over them as king, of whom he witnessed, I have found Dauid, the son of Jesse, a man after my heart. He shall do all my will.
 
-13:23 Out of this one's seed God, as he has promised, has fathered Jhesum for the people of Jsrael as Savior.
+13:23 Out of this one's seed God, as he has promised, has fathered Jhesus for the people of Jsrael as Savior.
 
 13:24 As then Johannes beforehand preached to the people of Jsrael the baptism of repentance, before he began.
 
@@ -1180,7 +1180,7 @@ NOTE: See there, that one can well chatter much of Christ, and yet deny and kill
 
 13:32 And we also announce to you the promise that has happened to our fathers,
 
-13:33 that God has fulfilled that same one to us, their children, in that he has raised Jhesum, as it stands written in the first psalm, You are my Son. Today I have fathered you.
+13:33 that God has fulfilled that same one to us, their children, in that he has raised Jhesus, as it stands written in the first psalm, You are my Son. Today I have fathered you.
 
 13:34 But that he has raised him from the dead, that he shall decay no more, he speaks thus, I will promise you the grace of Dauid, and keep it faithfully.
 
@@ -1322,7 +1322,7 @@ NOTE: That means, become saved without Law and merit.
 
 15:10 Why then do you now try God, by laying the yoke on the disciples' necks, which neither our fathers nor we have been able to bear?
 
-15:11 But we believe that we will be saved through the grace of the Lord Jhesu Christi, in the same way as they also.
+15:11 But we believe that we will be saved through the grace of the Lord Jhesus Christ, in the same way as they also.
 
 15:12 Then the whole multitude kept silent, and listened to Paulus and Barnabas, who told what great signs and wonders God had done through them among the Gentiles.
 
@@ -1358,7 +1358,7 @@ NOTE: Mark, that the Holy Spirit does not send the works-teachers and Law-teache
 
 15:25 It has seemed good to us, gathered of one mind, to choose out men, and send them to you, with our dearest Barnabas and Paulus,
 
-15:26 which humans have given their souls for the name of our Lord Jhesu Christi.
+15:26 which humans have given their souls for the name of our Lord Jhesus Christ.
 
 15:27 So we have sent Judas and Silas, who will also announce that same thing with words.
 
@@ -1443,7 +1443,7 @@ NOTE: A maid with the spirit of soothsaying, etc.
 
 16:17 That same one followed after Paulus and us everywhere, cried, and said, These humans are servants of God the All-highest, who announce to you the way of salvation.
 
-16:18 Such she did many a day. But it grieved Paulus, and he turned around, and said to the spirit, I command you in the name of Jhesu Christi that you go out from her. And it went out at that same hour.
+16:18 Such she did many a day. But it grieved Paulus, and he turned around, and said to the spirit, I command you in the name of Jhesus Christ that you go out from her. And it went out at that same hour.
 
 16:19 But when her lords saw that the hope of their gain had gone out, they took Paulus and Silas, dragged them onto the market before the chiefs,
 
@@ -1471,7 +1471,7 @@ NOTE: Paulus and Silas scourged and thrown into prison.
 
 16:30 and led them out, and said, Dear lords, what shall I do, that I be saved?
 
-16:31 They said, Believe in the LORD Jhesum, and you and your house will be saved.
+16:31 They said, Believe in the LORD Jhesus, and you and your house will be saved.
 
 NOTE: This man too indeed becomes upright without works and law, through faith.
 
@@ -1534,7 +1534,7 @@ NOTE: Silas. Timotheus.
 
 17:17 And he spoke indeed to the Jews and the God-fearing in the school, also on the market every day, to those who found themselves there.
 
-17:18 But some of the Epicurean and Stoic philosophers quarreled with him. And some said, What will this vagabond say? But some, It looks as if he would announce new gods. That made it, that he had announced to them the Gospel of Jhesu, and of the resurrection.
+17:18 But some of the Epicurean and Stoic philosophers quarreled with him. And some said, What will this vagabond say? But some, It looks as if he would announce new gods. That made it, that he had announced to them the Gospel of Jhesus, and of the resurrection.
 
 NOTE: In the Greek, spermologos means vagabonds, theriac-peddlers, free ones, and the sort of crew that feeds itself here and there in the land with useless chatter.
 
@@ -1662,9 +1662,9 @@ NOTE: That one should not believe the creepers-in without letters.
 
 19:3 And he said to them, Onto what then are you baptized? They said, Onto Johannes's baptism.
 
-19:4 But Paulus said, Johannes has baptized with the baptism of repentance, and told the people that they should believe in him who was to come after him, that is, in Jhesum, that he is the Christus.
+19:4 But Paulus said, Johannes has baptized with the baptism of repentance, and told the people that they should believe in him who was to come after him, that is, in Jhesus, that he is the Christus.
 
-19:5 When they heard that, they let themselves be baptized in the name of the Lord Jhesu.
+19:5 When they heard that, they let themselves be baptized in the name of the Lord Jhesus.
 
 19:6 And when Paulus laid the hands on them, the Holy Spirit came on them, and they spoke with tongues, and prophesied.
 
@@ -1676,7 +1676,7 @@ NOTE: That one should not believe the creepers-in without letters.
 
 NOTE: Tyrannus.
 
-19:10 And that same thing happened two years long, so that all who dwelt in Asia heard the word of the Lord Jhesu, both Jews and Greeks.
+19:10 And that same thing happened two years long, so that all who dwelt in Asia heard the word of the Lord Jhesus, both Jews and Greeks.
 
 NOTE: Paulus preaches two years at Ephesus, etc.
 
@@ -1684,15 +1684,15 @@ NOTE: Paulus preaches two years at Ephesus, etc.
 
 19:12 so that they also held the sweat-cloths and collars from his skin over the sick, and the sicknesses departed from them, and the evil spirits went out from them.
 
-19:13 But some of the wandering Jews, who were exorcists, undertook to name the name of the Lord Jhesu over those who had evil spirits, and said, We adjure you by Jhesu, whom Paulus preaches.
+19:13 But some of the wandering Jews, who were exorcists, undertook to name the name of the Lord Jhesus over those who had evil spirits, and said, We adjure you by Jhesus, whom Paulus preaches.
 
 19:14 But there were seven sons of a Jew, Sceva the high priest, who did such.
 
-19:15 But the evil spirit answered and said, Jhesum I know well, and Paulus I know well. But who are you?
+19:15 But the evil spirit answered and said, Jhesus I know well, and Paulus I know well. But who are you?
 
 19:16 And the human in whom the evil spirit was sprang on them, and overpowered them, and threw them under himself, so that they fled naked and wounded out of that same house.
 
-19:17 But that same thing became known to all who dwelt at Ephesus, both Jews and Greeks, and a fear fell over them all. And the name of the Lord Jhesu was highly praised.
+19:17 But that same thing became known to all who dwelt at Ephesus, both Jews and Greeks, and a fear fell over them all. And the name of the Lord Jhesus was highly praised.
 
 19:18 There also came many of those who had become believing, and confessed, and announced what they had carried out.
 
@@ -1795,13 +1795,13 @@ NOTE: Paulus' exhortation to the elders, etc.
 
 20:20 how I have withheld nothing that is useful, that I would not have announced to you, and taught you publicly and apart,
 
-20:21 and have witnessed, both to the Jews and Greeks, the repentance to God, and the faith in our Lord Jhesu.
+20:21 and have witnessed, both to the Jews and Greeks, the repentance to God, and the faith in our Lord Jhesus.
 
 20:22 And now see, I, bound in the Spirit, go on to Jerusalem, and do not know what will meet me there,
 
 20:23 except that the Holy Spirit in all the cities witnesses and says, Bonds and trouble wait for me there.
 
-20:24 But I regard none of that. I also do not hold my life itself dear, so that I complete my course with joy, and the office that I have received from the Lord Jhesu, to witness the Gospel of the grace of God.
+20:24 But I regard none of that. I also do not hold my life itself dear, so that I complete my course with joy, and the office that I have received from the Lord Jhesus, to witness the Gospel of the grace of God.
 
 20:25 And now see, I know that you will see my face no more, all you through whom I have gone, and have preached the kingdom of God.
 
@@ -1823,7 +1823,7 @@ NOTE: Paulus' exhortation to the elders, etc.
 
 20:34 For you yourselves know that these hands have served for my need, and for those who have been with me.
 
-20:35 I have shown you everything, that one must work thus, and take up the weak, and think of the word of the Lord Jhesu, that he has said, Giving is more blessed than taking.
+20:35 I have shown you everything, that one must work thus, and take up the weak, and think of the word of the Lord Jhesus, that he has said, Giving is more blessed than taking.
 
 20:36 And when he had said such, he knelt down, and prayed with them all.
 
@@ -1860,7 +1860,7 @@ NOTE: Philippus.
 
 21:12 But when we heard such, we, and those who were of that same place, asked him that he not go up to Jerusalem.
 
-21:13 But Paulus answered, What are you doing, that you weep, and break my heart? For I am ready not to let myself be bound alone, but also to die at Jerusalem, for the sake of the name of the Lord Jhesu.
+21:13 But Paulus answered, What are you doing, that you weep, and break my heart? For I am ready not to let myself be bound alone, but also to die at Jerusalem, for the sake of the name of the Lord Jhesus.
 
 21:14 But when he would not let himself be persuaded, we kept silent, and said, The Lord's will be done.
 
@@ -2176,7 +2176,7 @@ NOTE: Agrippas.
 
 25:18 Of whom, when the accusers stepped up, they brought up no cause of which I had expected.
 
-25:19 But they had some questions against him, of their superstition, and of a deceased Jhesu, of whom Paulus said that he lived.
+25:19 But they had some questions against him, of their superstition, and of a deceased Jhesus, of whom Paulus said that he lived.
 
 25:20 But when I did not understand the question, I said whether he would travel to Jerusalem, and there let himself be judged over it.
 
@@ -2219,7 +2219,7 @@ NOTE: Sect of the Pharisees.
 
 26:8 Why is it judged unbelievable among you, that God raises the dead?
 
-26:9 Indeed I also meant within myself that I had to do much against the name of Jhesu of Nazareth,
+26:9 Indeed I also meant within myself that I had to do much against the name of Jhesus of Nazareth,
 
 26:10 as I have also done at Jerusalem, when I shut many saints into the prison, over which I received power from the high priests, and when they were slain, I helped speak the verdict.
 
@@ -2417,7 +2417,7 @@ NOTE: Who are now called a constellation in heaven, were held by the heathen as 
 
 28:22 Yet we will hear from you what you hold. For of this sect it is known to us that it is contradicted at all ends.
 
-28:23 And when they appointed him a day, many came to him in the lodging, to whom he laid out and witnessed the kingdom of God, and preached to them of Jhesu, out of the law of Moses and out of the prophets, from early morning until the evening.
+28:23 And when they appointed him a day, many came to him in the lodging, to whom he laid out and witnessed the kingdom of God, and preached to them of Jhesus, out of the law of Moses and out of the prophets, from early morning until the evening.
 
 28:24 And some fell to what he said. But some did not believe.
 
@@ -2433,6 +2433,6 @@ NOTE: Who are now called a constellation in heaven, were held by the heathen as 
 
 28:30 But Paulus stayed two years in his own hired lodging, and received all who came in to him,
 
-28:31 preached the kingdom of God, and taught of the Lord Jhesu, with all boldness, unforbidden. End of the Acts of the Apostles.
+28:31 preached the kingdom of God, and taught of the Lord Jhesus, with all boldness, unforbidden. End of the Acts of the Apostles.
 
 XREF: Jesa. 6.

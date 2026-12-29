@@ -6,7 +6,7 @@
 # NOTE: a study note by Luther that belongs to the preceding verse.
 # XREF: a scripture cross-reference from Luther's margin, left as-is.
 
-1:1 This is the book of the birth of Jhesu Christi, who is a son of Dauid, the son of Abraham.
+1:1 This is the book of the birth of Jhesus Christ, who is a son of Dauid, the son of Abraham.
 NOTE: Abraham and Dauid are chiefly drawn in, because Christ was specially promised to those same ones.
 XREF: Luc. 3.
 1:2 Abraham begot Jsaac. Isaac begot Jacob. Jacob begot Juda and his brothers.

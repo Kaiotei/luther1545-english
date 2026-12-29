@@ -384,7 +384,7 @@ XREF: Act. 15.
 
 9:13 Behold, the time comes, says the LORD, that one will plow and harvest at the same time, and tread the winepress and sow at the same time. And the mountains will drip with sweet wine, and all hills will be fruitful.
 
-NOTE: That is the time of the Gospel and of the kingdom of Christi.
+NOTE: That is the time of the Gospel and of the kingdom of Christ.
 
 9:14 For I will turn the captivity of my people Jsrael, so that they shall build the waste cities and inhabit them, plant vineyards and drink wine from them, make gardens and eat fruits out of them.
 

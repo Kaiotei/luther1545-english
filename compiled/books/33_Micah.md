@@ -71,7 +71,7 @@ NOTE: Idolatry.
 
 2:12 But I will gather you, Jacob, entire, and bring the remnant in Jsrael together. I will put them together, like a flock, into a firm stall, and like a flock into its folds, so that it shall resound with humans.
 
-NOTE: Here he speaks of the kingdom of Christi. He is our hero, who has broken through before us, and makes the path through death, sin, devil, and all evil. After him, briskly, and so on.
+NOTE: Here he speaks of the kingdom of Christ. He is our hero, who has broken through before us, and makes the path through death, sin, devil, and all evil. After him, briskly, and so on.
 
 2:13 A breaker-through will go up before them. They will break through, and go in and out at the gate. And their king will go before them, and the LORD at the front.
 
@@ -131,7 +131,7 @@ NOTE: God's word will come into all the world.
 
 4:8 And you, tower Eder, a fortress of the daughter of Zion, your golden rose will come, the former lordship, the kingdom of the daughter of Jerusalem.
 
-NOTE: Your kingdom, though it goes weakly, yet it shall and must come. Therefore hold fast and suffer. The cross must give birth to the church of Christi.
+NOTE: Your kingdom, though it goes weakly, yet it shall and must come. Therefore hold fast and suffer. The cross must give birth to the church of Christ.
 
 NOTE: Others thus: It will come as far as you.
 

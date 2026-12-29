@@ -41,6 +41,16 @@ copy, split, translate, and share this German source text.
 Your English translation will be your own work. This kit does not place
 any extra restriction on it.
 
+Repository MIT License Scope Note
+---------------------------------
+The repository's MIT License (see LICENSE) covers the original English
+translation (output/, compiled/, exports/, web_reader/), scripts, audit
+tooling, and documentation. Attribution is requested to Kyle Steinkopf
+(Kaiotei) / 1333 Covenant (https://1333covenant.com). Martin Luther's
+1545 German source text (source/ and source/_original/LUT.1545.LH.xml,
+derived from Zefania XML LUT.1545.LH / CrossWire GerLut1545lh) is in the
+Public Domain.
+
 What was verified when the kit was built
 ----------------------------------------
 - Genesis 1:1  AM anfang schuff Gott Himel vnd Erden.

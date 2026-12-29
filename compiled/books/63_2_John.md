@@ -8,7 +8,7 @@
 
 1:2 for the sake of the truth that remains in us and will be with us in eternity.
 
-1:3 Grace, mercy, peace from God the Father and from the Lord Jhesu Christo, the Son of the Father, in the truth and in love, be with us.
+1:3 Grace, mercy, peace from God the Father and from the Lord Jhesus Christ, the Son of the Father, in the truth and in love, be with us.
 
 1:4 I am greatly rejoiced that I have found among your children those who walk in the truth, as indeed we have received a commandment from the Father.
 
@@ -16,13 +16,13 @@
 
 1:6 And this is love, that we walk according to his commandment. This is the commandment, as you have heard from the beginning, that you walk in it.
 
-1:7 For many seducers have come into the world, who do not confess Jhesum Christ, that he has come into the flesh. This is the seducer and Against-Christ.
+1:7 For many seducers have come into the world, who do not confess Jhesus Christ, that he has come into the flesh. This is the seducer and Against-Christ.
 
 1:8 Watch yourselves, that we do not lose what we have labored for, but receive full wage.
 
-1:9 Whoever steps over and does not remain in the teaching of Christi has no God. Whoever remains in the teaching of Christi has both the Father and the Son.
+1:9 Whoever steps over and does not remain in the teaching of Christ has no God. Whoever remains in the teaching of Christ has both the Father and the Son.
 
-NOTE: Mark that outside the faith of Christi all service of God in all the world is lost.
+NOTE: Mark that outside the faith of Christ all service of God in all the world is lost.
 
 1:10 If anyone comes to you and does not bring this teaching, do not take him into the house, and also do not greet him.
 

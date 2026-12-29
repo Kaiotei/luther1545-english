@@ -4,15 +4,15 @@
 
 ## 2 Corinthians 1
 
-1:1 Paulus, an apostle of Jhesu Christi through the will of God, and brother Timotheus. To the congregation of God at Corinth, together with all saints in all Achaia.
+1:1 Paulus, an apostle of Jhesus Christ through the will of God, and brother Timotheus. To the congregation of God at Corinth, together with all saints in all Achaia.
 
-1:2 Grace be with you, and peace, from God our Father, and the Lord Jhesu Christo.
+1:2 Grace be with you, and peace, from God our Father, and the Lord Jhesus Christ.
 
-1:3 Praised be God and the Father of our Lord Jhesu Christi, the Father of mercy, and God of all comfort,
+1:3 Praised be God and the Father of our Lord Jhesus Christ, the Father of mercy, and God of all comfort,
 
 1:4 who comforts us in all our tribulation, that we also can comfort those who are in all kinds of tribulation with the comfort with which we are comforted by God.
 
-1:5 For just as we have much of the suffering of Christi, so we are also richly comforted through Christum.
+1:5 For just as we have much of the suffering of Christ, so we are also richly comforted through Christ.
 
 1:6 But whether we have tribulation or comfort, it happens for your good. If it is tribulation, it happens for your comfort and salvation (which salvation shows itself when you suffer with patience in the measure that we suffer). If it is comfort, it also happens for your comfort and salvation.
 
@@ -32,7 +32,7 @@ XREF: Psal. 94.
 
 1:13 For we write you nothing other than what you read and also find. But I hope you will also find us so until the end, just as you have found us in part.
 
-1:14 For we are your boasting, just as you also are our boasting, on the day of the Lord Jhesu.
+1:14 For we are your boasting, just as you also are our boasting, on the day of the Lord Jhesus.
 
 1:15 And upon such trust I thought at that time to come to you, so that you might receive a good deed once again,
 
@@ -50,7 +50,7 @@ NOTE: Siluanus. Timotheus.
 
 NOTE: That is, certain and truthful.
 
-1:21 But it is God who makes us firm, together with you, into Christum, and has anointed us
+1:21 But it is God who makes us firm, together with you, into Christ, and has anointed us
 
 1:22 and sealed, and given the pledge, the Spirit, into our hearts.
 
@@ -89,19 +89,19 @@ NOTE: Here he speaks of him whom he punished above in the 1st Epistle, chapter 5
 
 XREF: 1. Cor. 5.
 
-2:12 But when I came to Troas to preach the Gospel of Christi, and a door was opened to me in the Lord,
+2:12 But when I came to Troas to preach the Gospel of Christ, and a door was opened to me in the Lord,
 
 2:13 I had no rest in my spirit when I did not find Titum my brother, but I took my leave of them and went out into Macedonia.
 
 NOTE: Titus.
 
-2:14 But God be thanked, who gives us victory at all times in Christo, and reveals the smell of his knowledge through us in all places.
+2:14 But God be thanked, who gives us victory at all times in Christ, and reveals the smell of his knowledge through us in all places.
 
-2:15 For we are to God a good smell of Christi, both among those who are saved and among those who are lost,
+2:15 For we are to God a good smell of Christ, both among those who are saved and among those who are lost,
 
 2:16 To these a smell of death unto death, but to those a smell of life unto life. And who is fit for this?
 
-2:17 For we are not, as many a one, who falsify the word of God, but as out of purity, and as out of God before God, we speak in Christo.
+2:17 For we are not, as many a one, who falsify the word of God, but as out of purity, and as out of God before God, we speak in Christ.
 
 NOTE: For the sake of the belly and greed, as an innkeeper falsifies the wine.
 
@@ -112,9 +112,9 @@ NOTE: For the sake of the belly and greed, as an innkeeper falsifies the wine.
 
 3:2 You are our letter, written in our heart, which is known and read by all humans,
 
-3:3 you who have become manifest, that you are a letter of Christi, prepared through the preaching-office, and written through us, not with ink, but with the Spirit of the living God, not in stone tablets, but in fleshly tablets of the heart.
+3:3 you who have become manifest, that you are a letter of Christ, prepared through the preaching-office, and written through us, not with ink, but with the Spirit of the living God, not in stone tablets, but in fleshly tablets of the heart.
 
-3:4 But such a trust we have through Christum toward God,
+3:4 But such a trust we have through Christ toward God,
 
 NOTE: That we have prepared you as a letter.
 
@@ -144,7 +144,7 @@ XREF: Exod. 34.
 
 NOTE: The covering of Mosi is not to know the letter and its teaching. The uncovered face of the Lord is clear knowledge of grace and of the Spirit, who makes us free from the Law, the letter, and its works, so that their clarity and works must cease.
 
-3:14 but their minds are hardened. For until this present day that same covering remains uncovered over the old testament when they read it, which ceases in Christo.
+3:14 but their minds are hardened. For until this present day that same covering remains uncovered over the old testament when they read it, which ceases in Christ.
 
 3:15 But until this present day, when Moses is read, the covering hangs before their heart.
 
@@ -156,7 +156,7 @@ NOTE: The heart.
 
 3:18 But now the Lord's clarity is mirrored in us all with uncovered face, and we are transfigured into that same image, from one clarity to the other, as from the Spirit of the Lord.
 
-NOTE: As the mirror catches an image, so our heart catches the knowledge of Christi.
+NOTE: As the mirror catches an image, so our heart catches the knowledge of Christ.
 
 
 ## 2 Corinthians 4
@@ -169,17 +169,17 @@ NOTE: He pricks the false apostles, who outwardly glisten beautifully, but inwar
 
 4:3 Now if our Gospel is covered, then it is covered in those who are lost,
 
-4:4 in whom the god of this world has blinded the unbelievers' mind, that they do not see the bright light of the Gospel of the clarity of Christi, who is the image of God.
+4:4 in whom the god of this world has blinded the unbelievers' mind, that they do not see the bright light of the Gospel of the clarity of Christ, who is the image of God.
 
 NOTE: The devil is the world's prince and god, for it serves him and is under him.
 
-4:5 For we do not preach ourselves, but Jhesum Christ, that he is the Lord, but we your servants for Jhesus's sake.
+4:5 For we do not preach ourselves, but Jhesus Christ, that he is the Lord, but we your servants for Jhesus's sake.
 
-4:6 For God, who commanded the light to shine forth out of the darkness, he has given a bright shining into our hearts, that through us might arise the enlightening of the knowledge of the clarity of God in the face of Jhesu Christi.
+4:6 For God, who commanded the light to shine forth out of the darkness, he has given a bright shining into our hearts, that through us might arise the enlightening of the knowledge of the clarity of God in the face of Jhesus Christ.
 
-NOTE: That is, we shall shine and preach how one shall know God's grace, shown to us in Christo. Others may shine works and law, and so on.
+NOTE: That is, we shall shine and preach how one shall know God's grace, shown to us in Christ. Others may shine works and law, and so on.
 
-NOTE: Knowledge of Christi, not the face of Mosi, which is knowledge of the Law. For through Christum we know God, John 6.
+NOTE: Knowledge of Christ, not the face of Mosi, which is knowledge of the Law. For through Christ we know God, John 6.
 
 XREF: Col. 1; Ebre. 1; Gen. 1.
 
@@ -189,15 +189,15 @@ XREF: Col. 1; Ebre. 1; Gen. 1.
 
 4:9 We suffer persecution, but we are not forsaken. We are pressed down, but we do not perish.
 
-4:10 And carry about at all times the dying of the Lord Jhesu, in our body, so that also the life of the Lord Jhesu may become manifest in our body.
+4:10 And carry about at all times the dying of the Lord Jhesus, in our body, so that also the life of the Lord Jhesus may become manifest in our body.
 
-4:11 For we who live are given into death evermore for Jhesus's sake, so that the life of Jhesu also may become manifest in our mortal flesh.
+4:11 For we who live are given into death evermore for Jhesus's sake, so that the life of Jhesus also may become manifest in our mortal flesh.
 
 4:12 Therefore now death is mighty in us, but life in you.
 
 4:13 But since we have the same spirit of faith, according as it is written, I believe, therefore I speak, so we also believe, therefore we also speak,
 
-4:14 and know that he who has raised the Lord Jhesum will also raise us through Jhesum, and will present us together with you.
+4:14 and know that he who has raised the Lord Jhesus will also raise us through Jhesus, and will present us together with you.
 
 4:15 For it all happens for your sake, so that the overflowing grace, through the thanksgiving of many, may richly praise God.
 
@@ -230,7 +230,7 @@ XREF: Psal. 116.
 
 5:9 Therefore we are also diligent, whether we are at home or on pilgrimage, that we be well-pleasing to him.
 
-5:10 For we must all become manifest before the judgment seat of Christi, so that each one may receive according to what he has dealt in bodily life, whether it be good or evil.
+5:10 For we must all become manifest before the judgment seat of Christ, so that each one may receive according to what he has dealt in bodily life, whether it be good or evil.
 
 5:11 Since then we know that the Lord is to be feared, we deal gently with the people, but to God we are manifest. But I hope that we are also manifest in your conscience.
 
@@ -242,19 +242,19 @@ NOTE: That is, we neither tyrannize nor drive the people with banning and other 
 
 NOTE: That is, even if we deal sharply with the people, yet we serve God in it. But if we deal gently and in measure with them, then we do it in service to the people, so that everywhere it is done rightly and well.
 
-5:14 For the love of Christi presses us thus, since we hold that if one has died for all, then they have all died,
+5:14 For the love of Christ presses us thus, since we hold that if one has died for all, then they have all died,
 
 5:15 And he has died for them all for this reason, so that those who live from now on do not live to themselves, but to him who has died and risen for them.
 
-5:16 Therefore from now on we know no one according to the flesh. And even if we have known Christum according to the flesh, yet we know him now no longer.
+5:16 Therefore from now on we know no one according to the flesh. And even if we have known Christ according to the flesh, yet we know him now no longer.
 
-NOTE: To know Christum no longer according to the flesh is to seek or await nothing fleshly in him, as the disciples did before the suffering, but to be content with his word, in which they have purely spiritual and eternal good.
+NOTE: To know Christ no longer according to the flesh is to seek or await nothing fleshly in him, as the disciples did before the suffering, but to be content with his word, in which they have purely spiritual and eternal good.
 
-5:17 Therefore, if anyone is in Christo, then he is a new creature. The old is passed away; see, it has all become new.
+5:17 Therefore, if anyone is in Christ, then he is a new creature. The old is passed away; see, it has all become new.
 
-5:18 But all this from God, who has reconciled us with himself through Jhesum Christ, and given the office that preaches the reconciliation.
+5:18 But all this from God, who has reconciled us with himself through Jhesus Christ, and given the office that preaches the reconciliation.
 
-5:19 For God was in Christo, and reconciled the world with himself, and did not reckon their sins to them, and has set up among us the Word of the reconciliation.
+5:19 For God was in Christ, and reconciled the world with himself, and did not reckon their sins to them, and has set up among us the Word of the reconciliation.
 
 XREF: Gal. 6.
 
@@ -365,7 +365,7 @@ NOTE: I cannot spoil it with you.
 
 8:8 I do not say that I command anything, but since others are so diligent, I also test your love, whether it is of the right sort.
 
-8:9 For you know the grace of our Lord Jhesu Christi, that, although he is rich, yet he became poor for your sake, so that you through his poverty might become rich.
+8:9 For you know the grace of our Lord Jhesus Christ, that, although he is rich, yet he became poor for your sake, so that you through his poverty might become rich.
 
 8:10 And my well-meaning in this I give, for such is useful to you, who have begun from the year before, not alone the doing, but also the willing.
 
@@ -397,7 +397,7 @@ XREF: Exod. 16.
 
 8:22 We have also sent with him our brother, whom we have often perceived in many pieces to be diligent, but now much more diligent.
 
-8:23 And we have great confidence toward you, whether on account of Titus (who is my companion and helper among you), or on account of our brothers (who are apostles of the congregations, and an honor of Christi).
+8:23 And we have great confidence toward you, whether on account of Titus (who is my companion and helper among you), or on account of our brothers (who are apostles of the congregations, and an honor of Christ).
 
 8:24 Now show the proof of your love and of our boasting of you on these, also openly before the congregations.
 
@@ -434,7 +434,7 @@ XREF: Psal. 112.
 
 9:12 For the handing-over of this contribution not alone fills the lack of the saints, but is also overflowing in this, that many thank God for this faithful service of ours,
 
-9:13 and praise God over your subject confession of the Gospel of Christi, and over your simple contribution to them and to all,
+9:13 and praise God over your subject confession of the Gospel of Christ, and over your simple contribution to them and to all,
 
 9:14 and over their prayer for you, who long for you for the sake of the overflowing grace of God in you.
 
@@ -443,7 +443,7 @@ XREF: Psal. 112.
 
 ## 2 Corinthians 10
 
-10:1 But I, Paulus, admonish you through the gentleness and mildness of Christi, I who when present among you am lowly, but in absence am bold toward you.
+10:1 But I, Paulus, admonish you through the gentleness and mildness of Christ, I who when present among you am lowly, but in absence am bold toward you.
 
 10:2 But I beg that it not be needful for me, when present, to act boldly and to use the daring that is ascribed to me against some who reckon us as if we walked in fleshly manner.
 
@@ -451,11 +451,11 @@ XREF: Psal. 112.
 
 10:4 For the weapons of our knighthood are not fleshly, but mighty before God, to destroy the fortifications,
 
-10:5 with which we destroy the schemes, and every height that lifts itself against the knowledge of God, and take captive all reason under the obedience of Christi,
+10:5 with which we destroy the schemes, and every height that lifts itself against the knowledge of God, and take captive all reason under the obedience of Christ,
 
 10:6 And are ready to avenge all disobedience, when your obedience is fulfilled.
 
-10:7 Do you judge according to the appearance? If anyone relies on this, that he belongs to Christum, let him also think this again within himself, that, just as he belongs to Christum, so we also belong to Christum.
+10:7 Do you judge according to the appearance? If anyone relies on this, that he belongs to Christ, let him also think this again within himself, that, just as he belongs to Christ, so we also belong to Christ.
 
 10:8 And even if I boasted somewhat further of our power, which the Lord has given us to better you and not to ruin you, I would not come to shame.
 
@@ -471,7 +471,7 @@ XREF: Jnf. 13.
 
 10:13 But we do not boast beyond the mark, but only according to the mark of the rule with which God has measured out to us the mark, to reach even as far as you.
 
-10:14 For we do not go too far, as if we had not reached as far as you. For we have indeed come even to you with the Gospel of Christi,
+10:14 For we do not go too far, as if we had not reached as far as you. For we have indeed come even to you with the Gospel of Christ,
 
 NOTE: We would not boast too far if we had not come as far as you, as those do, and boast of another's labor, which is ours.
 
@@ -488,13 +488,13 @@ NOTE: We would not boast too far if we had not come as far as you, as those do, 
 
 11:1 Would God you held a little foolishness of mine to my good. Yet you do hold it to my good.
 
-11:2 For I am zealous over you with divine zeal. For I have betrothed you to one man, that I might bring a pure virgin to Christo.
+11:2 For I am zealous over you with divine zeal. For I have betrothed you to one man, that I might bring a pure virgin to Christ.
 
-11:3 But I fear that, as the serpent led Heua astray with her roguery, so also your minds may be displaced from the simplicity in Christo.
+11:3 But I fear that, as the serpent led Heua astray with her roguery, so also your minds may be displaced from the simplicity in Christ.
 
 XREF: Gen. 3.
 
-11:4 For if he who comes to you preached another Jhesum, whom we have not preached, or you received another spirit, which you have not received, or another Gospel, which you have not accepted, then you would fairly bear with it.
+11:4 For if he who comes to you preached another Jhesus, whom we have not preached, or you received another spirit, which you have not received, or another Gospel, which you have not accepted, then you would fairly bear with it.
 
 11:5 For I reckon I am not less than the high apostles are.
 
@@ -506,7 +506,7 @@ XREF: Gen. 3.
 
 11:9 And when I was present with you and had lack, I was burdensome to no one. For the brothers who came from Macedonia made good my lack. And I have kept myself unburdensome to you in all pieces, and will still keep myself so.
 
-11:10 As certainly as the truth of Christi is in me, so this boasting shall not be stopped up for me in the lands of Achaia.
+11:10 As certainly as the truth of Christ is in me, so this boasting shall not be stopped up for me in the lands of Achaia.
 
 NOTE: Like a running water, so shall my boasting also run, and go forth unstopped.
 
@@ -536,7 +536,7 @@ NOTE: That is, we will now set ourselves as the weak, whom you would have to bea
 
 11:22 They are Hebrews; I also. They are Israelites; I also. They are Abrahams seed; I also.
 
-11:23 They are servants of Christi; I speak foolishly, I am well more. I have labored more, I have suffered more blows, I have been captive more often, often been in deadly needs.
+11:23 They are servants of Christ; I speak foolishly, I am well more. I have labored more, I have suffered more blows, I have been captive more often, often been in deadly needs.
 
 11:24 From the Jews I have five times received forty strokes, less one.
 
@@ -554,7 +554,7 @@ NOTE: With the weak in faith he did and left undone much for which he well had p
 
 11:30 If I must indeed boast, I will boast of my weakness.
 
-11:31 God and the Father of our Lord Jhesu Christi, who be praised in eternity, knows that I do not lie.
+11:31 God and the Father of our Lord Jhesus Christ, who be praised in eternity, knows that I do not lie.
 
 11:32 At Damasco the governor of king Aretha guarded the city of the Damascenes, and wanted to seize me,
 
@@ -567,7 +567,7 @@ XREF: Act. 9.
 
 12:1 Boasting is indeed of no use to me. Yet I will come to the visions and revelation of the Lord.
 
-12:2 I know a human in Christo, fourteen years ago. Whether he has been in the body, I do not know; or whether he has been outside the body, I do not know either; God knows it. That same one was caught away up into the third heaven.
+12:2 I know a human in Christ, fourteen years ago. Whether he has been in the body, I do not know; or whether he has been outside the body, I do not know either; God knows it. That same one was caught away up into the third heaven.
 
 12:3 And I know that same human. Whether he has been in the body or outside the body, I do not know; God knows it.
 
@@ -583,7 +583,7 @@ NOTE: It does not mean here the flesh's trial toward unchastity, but great plagu
 
 12:8 For which I have besought the Lord three times that it depart from me,
 
-12:9 And he has said to me, Let my grace be enough for you, for my power is mighty in the weak. Therefore I will most gladly of all boast of my weakness, so that the power of Christi may dwell with me.
+12:9 And he has said to me, Let my grace be enough for you, for my power is mighty in the weak. Therefore I will most gladly of all boast of my weakness, so that the power of Christ may dwell with me.
 
 NOTE: With this word Christus comforts all who are in weakness or suffering. For he cannot show his strength in us unless we are weak and suffer.
 
@@ -605,7 +605,7 @@ NOTE: With this word Christus comforts all who are in weakness or suffering. For
 
 12:18 I have admonished Titum, and sent a brother with him. Has Titus also overreached you? Have we not walked in one spirit? Have we not gone in the same footsteps?
 
-12:19 Do you let yourselves think once again that we are answering for ourselves? We speak in Christo, before God. But all this happens, my dearest, for your betterment.
+12:19 Do you let yourselves think once again that we are answering for ourselves? We speak in Christ, before God. But all this happens, my dearest, for your betterment.
 
 12:20 For I fear, when I come, that I may not find you as I want, and you may not find me as you want, that there may be quarreling, envy, anger, strife, backbiting, ear-blowing, puffing-up, uproar there.
 
@@ -622,7 +622,7 @@ NOTE: With this word Christus comforts all who are in weakness or suffering. For
 
 13:4 And although he is crucified in weakness, yet he lives in the power of God. And although we also are weak in him, yet we live with him in the power of God, among you.
 
-NOTE: That is, if I come, I will indeed show that I live in Christo, even if some of you hold me for nothing.
+NOTE: That is, if I come, I will indeed show that I live in Christ, even if some of you hold me for nothing.
 
 XREF: Deut. 19; Mat. 18.
 
@@ -644,4 +644,4 @@ XREF: Sup. 10.
 
 13:12 Greet one another with the holy kiss. All the saints greet you.
 
-13:13 The grace of our Lord Jhesu Christi, and the love of God, and the fellowship of the Holy Spirit be with you all, Amen. - The second to the Corinthians. Sent from Philippi in Macedonia by Titum and Lucam.
+13:13 The grace of our Lord Jhesus Christ, and the love of God, and the fellowship of the Holy Spirit be with you all, Amen. - The second to the Corinthians. Sent from Philippi in Macedonia by Titum and Lucam.

@@ -4,35 +4,35 @@
 
 ## 1 Corinthians 1
 
-1:1 Paulus, called to be an apostle of Jhesu Christi through the will of God, and brother Sosthenes.
+1:1 Paulus, called to be an apostle of Jhesus Christ through the will of God, and brother Sosthenes.
 
 NOTE: Signature.
 
 NOTE: Sosthenes.
 
-1:2 To the congregation of God at Corinth, to the sanctified in Christo Jhesu, to the called saints, together with all those who call upon the name of our Lord Jhesu Christi in all their and our places.
+1:2 To the congregation of God at Corinth, to the sanctified in Christ Jhesus, to the called saints, together with all those who call upon the name of our Lord Jhesus Christ in all their and our places.
 
 NOTE: Address.
 
-1:3 Grace be with you and peace, from God our Father, and the Lord Jhesu Christo.
+1:3 Grace be with you and peace, from God our Father, and the Lord Jhesus Christ.
 
 NOTE: Greeting.
 
-1:4 I thank my God at all times on your behalf, for the grace of God that is given to you in Christo Jhesu,
+1:4 I thank my God at all times on your behalf, for the grace of God that is given to you in Christ Jhesus,
 
 1:5 That you are made rich through him in all pieces, in all teaching, and in all knowledge.
 
-1:6 As indeed the preaching of Christo has become powerful in you,
+1:6 As indeed the preaching of Christ has become powerful in you,
 
-1:7 So that you have no lack in any gift, and only wait for the revelation of our Lord Jhesu Christi,
+1:7 So that you have no lack in any gift, and only wait for the revelation of our Lord Jhesus Christ,
 
-1:8 who will also keep you firm until the end, that you be blameless on the day of our Lord Jhesu Christi.
+1:8 who will also keep you firm until the end, that you be blameless on the day of our Lord Jhesus Christ.
 
-1:9 For God is faithful, through whom you are called to the fellowship of his Son Jhesu Christi our Lord.
+1:9 For God is faithful, through whom you are called to the fellowship of his Son Jhesus Christ our Lord.
 
-NOTE: That is, you are co-heirs and co-partners of all the goods of Christi.
+NOTE: That is, you are co-heirs and co-partners of all the goods of Christ.
 
-1:10 But I admonish you, dear brothers, through the name of our Lord Jhesu Christi, that you all together carry on one speech, and do not let there be division among you, but hold firm to one another in one mind and in one opinion.
+1:10 But I admonish you, dear brothers, through the name of our Lord Jhesus Christ, that you all together carry on one speech, and do not let there be division among you, but hold firm to one another in one mind and in one opinion.
 
 NOTE: That you do not let yourselves be separated.
 
@@ -48,7 +48,7 @@ NOTE: That you do not let yourselves be separated.
 
 1:16 But I have also baptized Stephana's household. Beyond that I do not know whether I have baptized some others.
 
-1:17 For Christus has not sent me to baptize, but to preach the Gospel, not with clever words, so that the cross of Christi does not become nothing.
+1:17 For Christus has not sent me to baptize, but to preach the Gospel, not with clever words, so that the cross of Christ does not become nothing.
 
 1:18 For the word of the cross is a foolishness to those who are lost, but to us who are saved it is a power of God.
 
@@ -64,7 +64,7 @@ XREF: Jesa. 29; Jesa. 33.
 
 1:23 But we preach the crucified Christ, to the Jews an offense, and to the Greeks a foolishness,
 
-1:24 But to those who are called, both Jews and Greeks, we preach Christum, divine power and divine wisdom.
+1:24 But to those who are called, both Jews and Greeks, we preach Christ, divine power and divine wisdom.
 
 1:25 For the divine foolishness is wiser than humans are, and the divine weakness is stronger than humans are.
 
@@ -78,7 +78,7 @@ NOTE: Divine foolishness and weakness is the Gospel, which before the clever is 
 
 1:29 So that no flesh may boast before him.
 
-1:30 From whom you also come in Christo Jhesu, who is made for us by God into wisdom, and into righteousness, and into sanctification, and into redemption.
+1:30 From whom you also come in Christ Jhesus, who is made for us by God into wisdom, and into righteousness, and into sanctification, and into redemption.
 
 1:31 So that (as it is written) whoever boasts, let him boast of the LORD.
 
@@ -89,7 +89,7 @@ XREF: Jere. 9.
 
 2:1 And I, dear brothers, when I came to you, did not come with high words or high wisdom, to proclaim to you the divine preaching.
 
-2:2 For I did not hold myself to know anything among you except alone Jhesum Christum, the crucified.
+2:2 For I did not hold myself to know anything among you except alone Jhesus Christ, the crucified.
 
 2:3 And I was with you in weakness, and in fear, and in great trembling,
 
@@ -136,7 +136,7 @@ XREF: Jesa. 40.
 
 ## 1 Corinthians 3
 
-3:1 And I, dear brothers, could not speak with you as with spiritual ones, but as with fleshly ones, as with young children in Christo.
+3:1 And I, dear brothers, could not speak with you as with spiritual ones, but as with fleshly ones, as with young children in Christ.
 
 3:2 Milk I have given you to drink, and not food. For you could not yet, nor can you yet now,
 
@@ -184,7 +184,7 @@ NOTE: Therefore no human has power to make laws over the Christians, to bind the
 
 3:22 whether Paulus or Apollo, whether Kephas or the world, whether the life or the death, whether the present or the coming, everything is yours,
 
-3:23 But you are Christi's, but Christus is God's.
+3:23 But you are Christ's, but Christus is God's.
 
 XREF: 2. Cor. 6; Job. 5; Psal. 94.
 
@@ -213,7 +213,7 @@ NOTE: Irony. He mocks them, and means the opposite.
 
 4:9 But I hold that God has set us apostles forth as the very least, as given over to death. For we have become a spectacle to the world, and to the angels, and to humans.
 
-4:10 We are fools for Christus's sake, but you are clever in Christo. We weak, but you strong. You glorious, but we despised.
+4:10 We are fools for Christus's sake, but you are clever in Christ. We weak, but you strong. You glorious, but we despised.
 
 4:11 Up to this hour we suffer hunger and thirst, and are naked, and are beaten, and have no certain place,
 
@@ -225,11 +225,11 @@ NOTE: Curse, in Greek Katharma, sweeping-offering, Peripsema, in Latin piaculum,
 
 4:14 I do not write such things to shame you, but I admonish you as my dear children.
 
-4:15 For even if you had ten thousand tutors in Christo, yet you do not have many fathers. For I have begotten you in Christo Jhesu through the Gospel.
+4:15 For even if you had ten thousand tutors in Christ, yet you do not have many fathers. For I have begotten you in Christ Jhesus through the Gospel.
 
 4:16 Therefore I admonish you, be my followers.
 
-4:17 For that same reason I have sent Timotheum to you, who is my dear and faithful son in the Lord, that he may remind you of my ways that are in Christo, just as I teach at all ends in all congregations.
+4:17 For that same reason I have sent Timotheum to you, who is my dear and faithful son in the Lord, that he may remind you of my ways that are in Christ, just as I teach at all ends in all congregations.
 
 NOTE: Timotheus.
 
@@ -250,9 +250,9 @@ NOTE: Timotheus.
 
 5:3 I indeed, as one who is not there with the body, yet present with the spirit, have already, as present, resolved over him who has done such a thing thus,
 
-5:4 in the name of our Lord Jhesu Christi, in your assembly with my spirit, and with the power of our Lord Jhesu Christi,
+5:4 in the name of our Lord Jhesus Christ, in your assembly with my spirit, and with the power of our Lord Jhesus Christ,
 
-5:5 to give him over to Satan, to the ruin of the flesh, so that the spirit may be saved on the day of the Lord Jhesu.
+5:5 to give him over to Satan, to the ruin of the flesh, so that the spirit may be saved on the day of the Lord Jhesus.
 
 5:6 Your boasting is not fine. Do you not know that a little sourdough sours the whole dough?
 
@@ -299,7 +299,7 @@ NOTE: Those are the Gentiles, whom one does not admit with the Christians to Chr
 
 6:10 nor the thieves, nor the greedy, nor the drunkards, nor the slanderers, nor the robbers will inherit the kingdom of God.
 
-6:11 And such some of you have been. But you are washed off, you are sanctified, you have become righteous, through the name of the Lord Jhesu, and through the Spirit of our God.
+6:11 And such some of you have been. But you are washed off, you are sanctified, you have become righteous, through the name of the Lord Jhesus, and through the Spirit of our God.
 
 6:12 I have power for it all, but not all profits. I have power for it all, but nothing shall take me captive.
 
@@ -307,7 +307,7 @@ NOTE: Those are the Gentiles, whom one does not admit with the Christians to Chr
 
 6:14 But God has raised the Lord, and will also raise us up through his power.
 
-6:15 Do you not know that your bodies are Christi's members? Should I now take the members of Christi and make harlot-members out of them? Let that be far.
+6:15 Do you not know that your bodies are Christ's members? Should I now take the members of Christ and make harlot-members out of them? Let that be far.
 
 6:16 Or do you not know that whoever clings to the harlot is one body with her? For they will (he says) be two in one flesh.
 
@@ -376,7 +376,7 @@ NOTE: That is, let no one press that foreskin or circumcision is needful, but le
 
 7:21 If you are called a servant, do not worry yourself. Yet if you can become free, then use that much rather.
 
-7:22 For whoever is called a servant in the Lord is a freedman of the Lord. In the same way whoever is called a free man is a servant of Christi.
+7:22 For whoever is called a servant in the Lord is a freedman of the Lord. In the same way whoever is called a free man is a servant of Christ.
 
 7:23 You are dearly bought; do not become servants of humans.
 
@@ -441,7 +441,7 @@ NOTE: Here he begins to praise love toward the weak in faith.
 
 8:5 And although there are those who are named gods, whether in heaven or on earth (since there are many gods and many lords),
 
-8:6 Yet we have only one God, the Father, from whom are all things, and we in him, and one Lord Jhesu Christ, through whom are all things, and we through him.
+8:6 Yet we have only one God, the Father, from whom are all things, and we in him, and one Lord Jhesus Christ, through whom are all things, and we through him.
 
 8:7 But not everyone has the knowing. For some still make themselves a conscience over the idol, and eat it as idol-offering. By that their conscience, since it is so weak, is defiled.
 
@@ -453,14 +453,14 @@ NOTE: Here he begins to praise love toward the weak in faith.
 
 8:11 And so over your knowledge the weak brother will perish, for whose sake Christus has yet died.
 
-8:12 But when you sin thus against the brothers, and strike their weak conscience, you sin against Christo.
+8:12 But when you sin thus against the brothers, and strike their weak conscience, you sin against Christ.
 
 8:13 Therefore, if food offends my brother, I would never more eat meat, so that I would not offend my brother.
 
 
 ## 1 Corinthians 9
 
-9:1 Am I not an apostle? Am I not free? Have I not seen our Lord Jhesum Christum? Are you not my work in the Lord?
+9:1 Am I not an apostle? Am I not free? Have I not seen our Lord Jhesus Christ? Are you not my work in the Lord?
 
 9:2 If I am not an apostle to others, yet I am your apostle. For the seal of my apostle-office are you, in the Lord.
 
@@ -486,7 +486,7 @@ XREF: Deut. 25.
 
 9:11 If we sow for you the spiritual, is it a great thing if we reap your bodily?
 
-9:12 But if others are partakers of this power over you, why not much more we? But we have not used such power, but we endure all kinds of things, that we not make a hindrance to the Gospel of Christi.
+9:12 But if others are partakers of this power over you, why not much more we? But we have not used such power, but we endure all kinds of things, that we not make a hindrance to the Gospel of Christ.
 
 NOTE: See, the apostle spares the weakness in the others very much, so that he also restrains himself in everything for which he has power, as an apostle, and also the example of the other apostles for it.
 
@@ -502,7 +502,7 @@ XREF: Matt. 10.
 
 9:17 If I do it gladly, then I am rewarded. But if I do it ungladly, yet the office is commanded to me.
 
-9:18 What then now is my wage? Namely, that I preach the Gospel of Christi, and do that same freely for nothing, so that I do not misuse my freedom in the Gospel.
+9:18 What then now is my wage? Namely, that I preach the Gospel of Christ, and do that same freely for nothing, so that I do not misuse my freedom in the Gospel.
 
 NOTE: St. Paulus will not boast of his preaching, for that he owes. But that he preaches for nothing, without pay, that he holds for a special wage and boasting.
 
@@ -510,7 +510,7 @@ NOTE: St. Paulus will not boast of his preaching, for that he owes. But that he 
 
 9:20 To the Jews I have become as a Jew, so that I may win the Jews. To those who are under the Law I have become as under the Law, so that I may win those who are under the Law.
 
-9:21 To those who are without Law I have become as without Law (though I am yet not without Law before God, but am in the law of Christi), so that I may win those who are without Law.
+9:21 To those who are without Law I have become as without Law (though I am yet not without Law before God, but am in the law of Christ), so that I may win those who are without Law.
 
 9:22 To the weak I have become as a weak one, so that I may win the weak. I have become all kinds of things to everyone, so that everywhere I may indeed save some.
 
@@ -547,7 +547,7 @@ XREF: Exod. 17
 
 10:8 Also let us not commit fornication, as some among them committed fornication, and on one day twenty-three thousand fell.
 
-10:9 But also let us not tempt Christum, as some of them tempted him, and were destroyed by the serpents.
+10:9 But also let us not tempt Christ, as some of them tempted him, and were destroyed by the serpents.
 
 10:10 Also do not murmur, just as some of those murmured, and were destroyed by the destroyer.
 
@@ -565,7 +565,7 @@ NOTE: Therefore let no one despise the other, however strong or weak he is. Who 
 
 10:15 I speak as with the clever; judge what I say.
 
-10:16 The blessed cup that we bless, is that not the communion of the blood of Christi? The bread that we break, is that not the communion of the body of Christi?
+10:16 The blessed cup that we bless, is that not the communion of the blood of Christ? The bread that we break, is that not the communion of the body of Christ?
 
 10:17 For it is one bread, so we many are one body, since we are all partakers of one bread.
 
@@ -610,7 +610,7 @@ XREF: Psal. 24.
 
 ## 1 Corinthians 11
 
-11:1 Be my followers, just as I am of Christi.
+11:1 Be my followers, just as I am of Christ.
 
 11:2 I praise you, dear brothers, that you remember me in all pieces, and keep the manner just as I have given it to you.
 
@@ -695,9 +695,9 @@ NOTE: Who handles Christus's body and deals with it as if he regarded it no more
 
 12:2 You know that you have been Gentiles, and gone off to the dumb idols, as you were led.
 
-NOTE: That is, when you were Gentiles, you knew nothing, neither of Christo nor of the Holy Spirit. But now you should know the Spirit's gifts, without which no one knows Christum, but much rather curses him.
+NOTE: That is, when you were Gentiles, you knew nothing, neither of Christ nor of the Holy Spirit. But now you should know the Spirit's gifts, without which no one knows Christ, but much rather curses him.
 
-12:3 Therefore I make known to you that no one who speaks through the Spirit of God curses Jhesum. And no one can call Jhesum a Lord except through the Holy Spirit.
+12:3 Therefore I make known to you that no one who speaks through the Spirit of God curses Jhesus. And no one can call Jhesus a Lord except through the Holy Spirit.
 
 12:4 There are various gifts, but there is one Spirit.
 
@@ -749,7 +749,7 @@ NOTE: We drink one and the same sacrament, that we also receive one and the same
 
 12:26 And if one member suffers, then all members suffer with it. And if one member is held glorious, then all members rejoice with it.
 
-12:27 But you are the body of Christi and members, each one according to his part.
+12:27 But you are the body of Christ and members, each one according to his part.
 
 12:28 And God has set in the congregation first the apostles, second the prophets, third the teachers, after that the wonder-workers, after that the gifts to make healthy, helpers, governors, various tongues.
 
@@ -930,23 +930,23 @@ NOTE: For before reason, outside of Scripture, it is all foolish to hear.
 
 15:14 But if Christus is not risen, then our preaching is in vain, then your faith is also in vain.
 
-15:15 We would also be found false witnesses of God, that we had witnessed against God that he had raised Christum, whom he had not raised, since the dead do not rise.
+15:15 We would also be found false witnesses of God, that we had witnessed against God that he had raised Christ, whom he had not raised, since the dead do not rise.
 
 15:16 For if the dead do not rise, then Christus also is not risen.
 
 15:17 But if Christus is not risen, then your faith is vain; then you are still in your sins.
 
-15:18 Then also those who have fallen asleep in Christo are lost.
+15:18 Then also those who have fallen asleep in Christ are lost.
 
-15:19 If we hope in Christum in this life alone, then we are the most wretched among all humans.
+15:19 If we hope in Christ in this life alone, then we are the most wretched among all humans.
 
 15:20 But now Christus is risen from the dead, and has become the firstling among those who sleep.
 
 15:21 Since through one human death comes, and through one human the resurrection of the dead.
 
-15:22 For just as they all die in Adam, so will they all be made alive in Christo.
+15:22 For just as they all die in Adam, so will they all be made alive in Christ.
 
-15:23 But each one in his order: the firstling Christus, after that those who belong to Christum, when he will come.
+15:23 But each one in his order: the firstling Christus, after that those who belong to Christ, when he will come.
 
 15:24 After that the end, when he will hand over the kingdom to God and the Father, when he will abolish all lordship and all authority and power.
 
@@ -966,7 +966,7 @@ NOTE: To strengthen the resurrection, the Christians let themselves be baptized 
 
 15:30 And why do we stand in peril every hour?
 
-15:31 By our boasting, which I have in Christo Jhesu our Lord, I die daily.
+15:31 By our boasting, which I have in Christ Jhesus our Lord, I die daily.
 
 15:32 If I have fought with the wild animals at Ephesus in human opinion, what does it help me if the dead do not rise? Let us eat and drink, for tomorrow we are dead.
 
@@ -1030,7 +1030,7 @@ NOTE: That is, death lies down and now has no more power, but life lies on top, 
 
 15:56 But the sting of death is sin. But the power of sin is the Law.
 
-15:57 But thanks be to God, who has given us the victory through our Lord Jhesum Christum.
+15:57 But thanks be to God, who has given us the victory through our Lord Jhesus Christ.
 
 XREF: Jesa. 25.
 
@@ -1091,10 +1091,10 @@ NOTE: Aquilas, Priscilla.
 
 16:21 I, Paulus, greet you with my hand.
 
-16:22 If anyone does not hold the Lord Jhesu Christ dear, let him be Anathema Maharam Motha.
+16:22 If anyone does not hold the Lord Jhesus Christ dear, let him be Anathema Maharam Motha.
 
-NOTE: Ban in German, Anathema in Greek, Maharam in Hebrew, is one thing. But Moth means death. Now St. Paulus means to say: Whoever does not love Christum is banned to death. See Lev. 6.
+NOTE: Ban in German, Anathema in Greek, Maharam in Hebrew, is one thing. But Moth means death. Now St. Paulus means to say: Whoever does not love Christ is banned to death. See Lev. 6.
 
-16:23 The grace of the Lord Jhesu Christi be with you.
+16:23 The grace of the Lord Jhesus Christ be with you.
 
-16:24 My love be with you all in Christo Jhesu, Amen. - The first epistle to the Corinthians. Sent from Philippi by Stephanum and Fortunatum and Achaicum and Timotheum.
+16:24 My love be with you all in Christ Jhesus, Amen. - The first epistle to the Corinthians. Sent from Philippi by Stephanum and Fortunatum and Achaicum and Timotheum.

@@ -4,7 +4,7 @@
 
 ## Romans 1
 
-1:1 Paulus, a servant of Jhesu Christi, called to be an apostle, set apart to preach the Gospel of God,
+1:1 Paulus, a servant of Jhesus Christ, called to be an apostle, set apart to preach the Gospel of God,
 
 NOTE: Signature.
 
@@ -14,17 +14,17 @@ NOTE: Signature.
 
 1:4 and powerfully shown a Son of God according to the Spirit who sanctifies, since the time he is risen from the dead, namely, Jhesus Christ our Lord,
 
-NOTE: The Spirit of God is given after Christus's ascension. From then on he sanctifies the Christians and transfigures Christum in all the world, that he is God's Son with all power, in words, wonders, and signs.
+NOTE: The Spirit of God is given after Christus's ascension. From then on he sanctifies the Christians and transfigures Christ in all the world, that he is God's Son with all power, in words, wonders, and signs.
 
 1:5 Through whom we have received grace and apostle-office among all Gentiles, to set up the obedience of faith, under his name,
 
-1:6 Of whom you in part also are, who are called by Jhesu Christo.
+1:6 Of whom you in part also are, who are called by Jhesus Christ.
 
-1:7 To all who are at Rome, the dearest of God, and called saints. Grace be with you and peace, from God our Father, and the Lord Jhesu Christo.
+1:7 To all who are at Rome, the dearest of God, and called saints. Grace be with you and peace, from God our Father, and the Lord Jhesus Christ.
 
 NOTE: Address. Greeting.
 
-1:8 First of all, I thank my God through Jhesum Christ on behalf of you all, that one speaks of your faith in all the world.
+1:8 First of all, I thank my God through Jhesus Christ on behalf of you all, that one speaks of your faith in all the world.
 
 NOTE: Expression of respect.
 
@@ -42,7 +42,7 @@ NOTE: Expression of respect.
 
 1:15 Therefore, as much as is in me, I am inclined to preach the Gospel also to you at Rome.
 
-1:16 For I am not ashamed of the Gospel of Christo. For it is a power of God that saves all who believe in it, the Jews chiefly and also the Greeks.
+1:16 For I am not ashamed of the Gospel of Christ. For it is a power of God that saves all who believe in it, the Jews chiefly and also the Greeks.
 
 1:17 Since in it is revealed the righteousness that avails before God, which comes from faith into faith, as it is written, The righteous one shall live by his faith.
 
@@ -135,7 +135,7 @@ NOTE: The natural law is: What you want done to you and spared you by another, t
 
 2:15 in that they show that the work of the Law is written in their heart, since their conscience bears them witness, and also the thoughts, which accuse or excuse among one another,
 
-2:16 on the day when God will judge the hidden things of humans through Jhesum Christ, according to my Gospel.
+2:16 on the day when God will judge the hidden things of humans through Jhesus Christ, according to my Gospel.
 
 2:17 But see, you are called a Jew, and rely on the Law, and boast of God,
 
@@ -220,19 +220,19 @@ NOTE: Dauid says, Against you alone have I sinned and done evil before you, so t
 
 3:21 But now, without any adding of the Law, the righteousness that avails before God is revealed and witnessed, through the Law and the Prophets.
 
-3:22 But I speak of such righteousness before God, which comes through faith in Jhesum Christ, to all and upon all who believe.
+3:22 But I speak of such righteousness before God, which comes through faith in Jhesus Christ, to all and upon all who believe.
 
 3:23 For there is no distinction here. They are, all together, sinners, and lack the glory that they ought to have in God,
 
-NOTE: Mark this, where he says (They are all sinners, and so on). This is the chief piece and the center of this epistle and of the whole Scripture, namely, that everything is sin which is not redeemed through the blood of Christi and becomes righteous in faith. Therefore take hold of this text well, for here lies overthrown all merit and glory of works, as he himself says here, and there remains, alone, the pure grace and honor of God.
+NOTE: Mark this, where he says (They are all sinners, and so on). This is the chief piece and the center of this epistle and of the whole Scripture, namely, that everything is sin which is not redeemed through the blood of Christ and becomes righteous in faith. Therefore take hold of this text well, for here lies overthrown all merit and glory of works, as he himself says here, and there remains, alone, the pure grace and honor of God.
 
-3:24 and become righteous without merit by his grace, through the redemption that has come about through Christo Jhesu,
+3:24 and become righteous without merit by his grace, through the redemption that has come about through Christ Jhesus,
 
 3:25 whom God has set before as a throne of grace, through faith in his blood, so that he might present the righteousness that avails before him, in that he forgives sin, which until now had remained under divine patience,
 
 NOTE: Neither the Law nor any good work could take sin away. Christus and forgiveness had to do it.
 
-3:26 so that he might present, at these times, the righteousness that avails before him, so that he alone may be righteous, and make righteous the one who is of faith in Jhesu.
+3:26 so that he might present, at these times, the righteousness that avails before him, so that he alone may be righteous, and make righteous the one who is of faith in Jhesus.
 
 3:27 Where does the boast remain now? It is out. Through what Law? Through the law of works? Not so, but through the law of faith.
 
@@ -309,14 +309,14 @@ XREF: Gen. 15.
 
 4:23 But that is not written alone for his sake, that it is reckoned to him,
 
-4:24 But also for our sake, to whom it shall be reckoned, if we believe in him who has raised our Lord Jhesum from the dead,
+4:24 But also for our sake, to whom it shall be reckoned, if we believe in him who has raised our Lord Jhesus from the dead,
 
 4:25 Who is given over for the sake of our sins, and raised for the sake of our righteousness.
 
 
 ## Romans 5
 
-5:1 Now since we have become righteous through faith, we have peace with God through our Lord Jhesu Christ,
+5:1 Now since we have become righteous through faith, we have peace with God through our Lord Jhesus Christ,
 
 5:2 Through whom we also have an access in faith to this grace in which we stand, and boast of the hope of the coming glory that God shall give.
 
@@ -338,7 +338,7 @@ NOTE: Experience is when one is well tested, and can speak of it as one who has 
 
 5:10 For if we are reconciled to God through the death of his Son when we were still enemies, much more will we be saved through his life, now that we are reconciled?
 
-5:11 But not alone that, but we also boast of God through our Lord Jhesum Christ, through whom we have now received the reconciliation.
+5:11 But not alone that, but we also boast of God through our Lord Jhesus Christ, through whom we have now received the reconciliation.
 
 NOTE: That God is ours, and we are his, and have all goods in common from him and with him, in all confidence.
 
@@ -350,13 +350,13 @@ NOTE: That God is ours, and we are his, and have all goods in common from him an
 
 NOTE: As Adam has ruined us with another's sin, without our guilt, so Christus has saved us with another's grace, without our merit.
 
-5:15 But it does not hold with the gift as with the sin. For if through one's sin many have died, then much more has God's grace and gift befallen many richly, through Jhesum Christ, who was the one human in grace.
+5:15 But it does not hold with the gift as with the sin. For if through one's sin many have died, then much more has God's grace and gift befallen many richly, through Jhesus Christ, who was the one human in grace.
 
 NOTE: Grace.
 
 5:16 And the gift is not alone over one sin, as through the one sinner's one sin all ruin came. For the verdict has come out of one sin to damnation, but the gift helps also out of many sins to righteousness.
 
-5:17 For if for the sake of the one's sin death has reigned through the one, much more will those who receive the fullness of grace and of the gifts to righteousness reign in life, through one, Jhesu Christ.
+5:17 For if for the sake of the one's sin death has reigned through the one, much more will those who receive the fullness of grace and of the gifts to righteousness reign in life, through one, Jhesus Christ.
 
 NOTE: Mark that he speaks here of inherited sin, which has come from Adam's disobedience, from which everything that is in us is sinful.
 
@@ -370,7 +370,7 @@ NOTE: As Adam's sin has become our own, so Christus's righteousness has become o
 
 5:20 But the Law has come in beside, so that sin might become mightier. But where sin has become mighty, there grace has yet become much mightier,
 
-5:21 So that, just as sin has reigned unto death, so grace also may reign through righteousness unto eternal life, through Jhesum Christ.
+5:21 So that, just as sin has reigned unto death, so grace also may reign through righteousness unto eternal life, through Jhesus Christ.
 
 
 ## Romans 6
@@ -379,7 +379,7 @@ NOTE: As Adam's sin has become our own, so Christus's righteousness has become o
 
 6:2 Let that be far. How should we want to live in sins, we who have died away?
 
-6:3 Do you not know that all of us who are baptized into Jhesum Christ are baptized into his death?
+6:3 Do you not know that all of us who are baptized into Jhesus Christ are baptized into his death?
 
 NOTE: That we also (like him) die. For we do not die away from sin entirely unless the flesh also dies bodily.
 
@@ -391,13 +391,13 @@ NOTE: That we also (like him) die. For we do not die away from sin entirely unle
 
 6:7 For whoever has died is justified from sins.
 
-6:8 But if we have died with Christo, then we believe that we will also live with him.
+6:8 But if we have died with Christ, then we believe that we will also live with him.
 
 6:9 And know that Christus, raised from the dead, from now on does not die; death will from now on not reign over him.
 
 6:10 For that he has died, he has died to sin, once for all. But that he lives, he lives to God.
 
-6:11 So you too, hold yourselves for this, that you have died to sin, and live to God in Christo Jhesu our Lord.
+6:11 So you too, hold yourselves for this, that you have died to sin, and live to God in Christ Jhesus our Lord.
 
 6:12 So now do not let sin reign in your mortal body, to render obedience to it in its lusts.
 
@@ -423,7 +423,7 @@ NOTE: Mark: the saints still have evil lusts in the flesh, which they do not fol
 
 6:22 But now that you are free from sin, and have become God's servants, you have your fruit, that you become holy, but the end, eternal life.
 
-6:23 For death is the wages of sins, but the gift of God is eternal life in Christo Jhesu our Lord.
+6:23 For death is the wages of sins, but the gift of God is eternal life in Christ Jhesus our Lord.
 
 
 ## Romans 7
@@ -434,7 +434,7 @@ NOTE: Mark: the saints still have evil lusts in the flesh, which they do not fol
 
 7:3 Now if she is with another man while the husband lives, she is called an adulteress. But if the husband dies, she is free from the Law, so that she is not an adulteress if she is with another man.
 
-7:4 So also, my brothers, you are put to death to the Law through the body of Christi, that you are with another, namely with him who is raised from the dead, so that we may bring God fruit.
+7:4 So also, my brothers, you are put to death to the Law through the body of Christ, that you are with another, namely with him who is raised from the dead, so that we may bring God fruit.
 
 NOTE: The old human has the conscience as his own with sins, as a husband his wife. But when the old human dies through grace, the conscience becomes free from sins, so that the Law also can no longer reproach it with the sin and make it subject to the old human.
 
@@ -484,16 +484,16 @@ NOTE: Inward human means here the spirit born of grace, which in the saints figh
 
 NOTE: Death he calls here the misery and the toil in the fight with sin. As in Exo. 8 Pharao says, Take this death (that was the locusts) from me.
 
-7:25 I thank God through Jhesum Christ our Lord. So now I serve with the mind the law of God, but with the flesh the law of sins.
+7:25 I thank God through Jhesus Christ our Lord. So now I serve with the mind the law of God, but with the flesh the law of sins.
 
 
 ## Romans 8
 
-8:1 So now there is nothing damnable in those who are in Christo Jhesu, who do not walk according to the flesh, but according to the Spirit.
+8:1 So now there is nothing damnable in those who are in Christ Jhesus, who do not walk according to the flesh, but according to the Spirit.
 
 NOTE: Although sin still rages in the flesh, yet it does not condemn, because the Spirit is righteous and fights against it. Where that same Spirit is not, there the Law is weakened through the flesh and transgressed, so that it is impossible that the Law should help the human, except only to sin and death. Therefore God sent his Son, and loaded our sins upon him, and so helped us fulfill the Law, through his Spirit.
 
-8:2 For the law of the Spirit, who makes alive in Christo Jhesu, has made me free from the Law of sins and of death.
+8:2 For the law of the Spirit, who makes alive in Christ Jhesus, has made me free from the Law of sins and of death.
 
 8:3 For what was impossible for the Law (since it was weakened through the flesh), that God did, and sent his Son in the form of the sinful flesh, and condemned sin in the flesh through sin,
 
@@ -513,7 +513,7 @@ NOTE: To be fleshly minded is that one asks nothing after God, or does not heed 
 
 8:10 But if Christus is in you, then the body is indeed dead for the sake of sin, but the Spirit is the life for the sake of righteousness.
 
-8:11 Now if the Spirit of him who has raised Jhesum from the dead dwells in you, then that same one who has raised Christum from the dead will also make your mortal bodies alive, for the sake of this, that his Spirit dwells in you.
+8:11 Now if the Spirit of him who has raised Jhesus from the dead dwells in you, then that same one who has raised Christ from the dead will also make your mortal bodies alive, for the sake of this, that his Spirit dwells in you.
 
 8:12 So now, dear brothers, we are debtors, not to the flesh, that we should live according to the flesh.
 
@@ -525,7 +525,7 @@ NOTE: To be fleshly minded is that one asks nothing after God, or does not heed 
 
 8:16 That same Spirit gives witness to our spirit that we are God's children.
 
-8:17 But if we are children, then we are also heirs, namely, God's heirs, and co-heirs of Christi, if indeed we suffer with him, so that we may also be lifted up with him into the glory.
+8:17 But if we are children, then we are also heirs, namely, God's heirs, and co-heirs of Christ, if indeed we suffer with him, so that we may also be lifted up with him into the glory.
 
 8:18 For I hold it for this, that the suffering of this time is not worth the glory that shall be revealed in us.
 
@@ -571,18 +571,18 @@ NOTE: Like a woman in the pains of childbirth.
 
 8:38 For I am certain that neither death nor life, neither angels nor principality, nor power, neither things present nor things to come,
 
-8:39 neither high nor deep nor any other creature can separate us from the love of God that is in Christo Jhesu our Lord.
+8:39 neither high nor deep nor any other creature can separate us from the love of God that is in Christ Jhesus our Lord.
 
 XREF: Psal. 44.
 
 
 ## Romans 9
 
-9:1 I say the truth in Christo, and do not lie, of which my conscience gives me witness in the Holy Spirit,
+9:1 I say the truth in Christ, and do not lie, of which my conscience gives me witness in the Holy Spirit,
 
 9:2 That I have great sadness and pain without ceasing in my heart.
 
-9:3 I have wished to be banned from Christo, for my brothers, who are my kinsmen according to the flesh,
+9:3 I have wished to be banned from Christ, for my brothers, who are my kinsmen according to the flesh,
 
 9:4 who are of Jsrael, to whom belongs the childship, and the glory, and the covenant, and the Law, and the service of God, and the promise,
 
@@ -675,17 +675,17 @@ XREF: Jesa. 28.
 
 NOTE: That is, he avoids through outward works the outward punishment of the Law. But that is nothing before God.
 
-10:6 But the righteousness from faith speaks thus: Do not say in your heart, Who will go up to heaven? (That is nothing other than to fetch Christum down)
+10:6 But the righteousness from faith speaks thus: Do not say in your heart, Who will go up to heaven? (That is nothing other than to fetch Christ down)
 
 NOTE: Whoever does not believe that Christus has died and is risen, to make us righteous from sins, he speaks, Who has gone up to heaven, and gone down into the deep? But those do that who want to become righteous with works and not with faith, although they also say so with the mouth, but not in the heart. The emphasis is on the word, in the heart.
 
-10:7 Or, who will go down into the deep? (That is nothing other than to fetch Christum from the dead)
+10:7 Or, who will go down into the deep? (That is nothing other than to fetch Christ from the dead)
 
 10:8 But what does it say? The word is near you, namely in your mouth, and in your heart. This is the word of faith that we preach.
 
 XREF: Leu. 18; Deut. 30.
 
-10:9 For if you confess with your mouth Jhesum, that he is the Lord, and believe in your heart that God has raised him from the dead, then you will be saved.
+10:9 For if you confess with your mouth Jhesus, that he is the Lord, and believe in your heart that God has raised him from the dead, then you will be saved.
 
 10:10 For if one believes from the heart, then one becomes righteous. And if one confesses with the mouth, then one is saved.
 
@@ -825,13 +825,13 @@ NOTE: St. Paulus here calls all offerings, works, services of God unreasonable w
 
 12:4 For in the same manner as we have many members in one body, but all members do not have the same business,
 
-12:5 So we many are one body in Christo, but among one another each is the other's member,
+12:5 So we many are one body in Christ, but among one another each is the other's member,
 
 12:6 And have various gifts according to the grace that is given to us.
 
 12:7 If anyone has prophecy, let it be like faith. If anyone has an office, let him wait on the office. If anyone teaches, let him wait on the teaching.
 
-NOTE: All prophecy that leads to works, and not purely to Christum as the one comfort, however costly it is, is yet not like faith. Such as are the revelation of the poltergeists, the masses, pilgrimages, fasting, and seeking the service of saints.
+NOTE: All prophecy that leads to works, and not purely to Christ as the one comfort, however costly it is, is yet not like faith. Such as are the revelation of the poltergeists, the masses, pilgrimages, fasting, and seeking the service of saints.
 
 NOTE: One teaches those who do not know it, and admonishes those who know it beforehand.
 
@@ -904,7 +904,7 @@ XREF: Exod. 20; Leu. 19.
 
 13:13 Let us walk honorably, as in the day, not in gluttony and drunkenness, not in chambers and lewdness, not in quarreling and envy,
 
-13:14 But put on the Lord Jhesu Christ. And wait on the body, yet so that it does not become lustful.
+13:14 But put on the Lord Jhesus Christ. And wait on the body, yet so that it does not become lustful.
 
 NOTE: That is, do not torment the body beyond strength with unbearable holiness, of waking, fasting, freezing, as the hypocrites do.
 
@@ -933,7 +933,7 @@ NOTE: That is, let him not waver and doubt in his conscience, but be sure that b
 
 14:9 For to this end Christus also has died and risen, and become alive again, that he may be Lord over dead and living.
 
-14:10 But you, why do you judge your brother? Or you other, why do you despise your brother? We will all be presented before the judgment seat of Christi,
+14:10 But you, why do you judge your brother? Or you other, why do you despise your brother? We will all be presented before the judgment seat of Christ,
 
 14:11 According as it is written, As truly as I live, says the LORD, to me shall all knees be bowed, and all tongues shall confess God.
 
@@ -943,7 +943,7 @@ NOTE: So Christus must be right God, since such shall happen before his judgment
 
 14:13 Therefore let us no longer judge one another, but judge this much more, that no one set before his brother a stumbling or offense.
 
-14:14 I know and am certain of it in the Lord Jhesu that nothing is common in itself, except to him who reckons it for common, to that same one it is common.
+14:14 I know and am certain of it in the Lord Jhesus that nothing is common in itself, except to him who reckons it for common, to that same one it is common.
 
 NOTE: It is just as much as unclean, as that which is not consecrated or sanctified.
 
@@ -955,7 +955,7 @@ NOTE: The Gospel is our treasure. That this same is slandered is brought about b
 
 14:17 For the kingdom of God is not eating and drinking, but righteousness and peace and joy in the Holy Spirit.
 
-14:18 Whoever serves Christo in this is pleasing to God and worthy to humans.
+14:18 Whoever serves Christ in this is pleasing to God and worthy to humans.
 
 14:19 Therefore let us strive after that which serves for peace, and what serves for betterment among one another.
 
@@ -982,9 +982,9 @@ NOTE: This chapter speaks of those frail in life, such as those who fall into op
 
 15:4 But what is written beforehand is written for our teaching, so that through patience and comfort of the Scripture we may have hope.
 
-15:5 But may the God of patience and of comfort give you that you be of one mind among one another, according to Jhesu Christ,
+15:5 But may the God of patience and of comfort give you that you be of one mind among one another, according to Jhesus Christ,
 
-15:6 So that you with one accord, with one mouth, may praise God and the Father of our Lord Jhesu Christi.
+15:6 So that you with one accord, with one mouth, may praise God and the Father of our Lord Jhesus Christ.
 
 15:7 Therefore take one another up, just as Christus has taken you up to God's praise.
 
@@ -1014,15 +1014,15 @@ NOTE: That is, even if you do not need my writing, yet my office, which I have f
 
 15:15 But I have nevertheless dared it, and wanted to write you something, dear brothers, to remind you, for the sake of the grace that is given me by God,
 
-15:16 That I shall be a servant of Christi among the Gentiles, to offer the Gospel of God, so that the Gentiles may become an offering acceptable to God, sanctified through the Holy Spirit.
+15:16 That I shall be a servant of Christ among the Gentiles, to offer the Gospel of God, so that the Gentiles may become an offering acceptable to God, sanctified through the Holy Spirit.
 
-15:17 Therefore I can boast in Jhesu Christ that I serve God.
+15:17 Therefore I can boast in Jhesus Christ that I serve God.
 
 NOTE: That is, that I am his priest.
 
 15:18 For I would not dare to speak anything if Christus did not work that same thing through me, to bring the Gentiles to obedience, through word and work,
 
-15:19 through power of the signs and wonders, and through power of the Spirit of God, so that from Jerusalem on and round about as far as Illyricum I have filled everything with the Gospel of Christi.
+15:19 through power of the signs and wonders, and through power of the Spirit of God, so that from Jerusalem on and round about as far as Illyricum I have filled everything with the Gospel of Christ.
 
 15:20 And have made it my special effort to preach the Gospel where Christus's name was not known, so that I would not build on another's foundation,
 
@@ -1050,9 +1050,9 @@ NOTE: Mark the apostolic manner, how courteously and neatly St. Paulus seeks thi
 
 NOTE: That is, faithfully and well safeguarded, handed over.
 
-15:29 But I know that when I come to you, I will come with full blessing of the Gospel of Christi.
+15:29 But I know that when I come to you, I will come with full blessing of the Gospel of Christ.
 
-15:30 But I admonish you, dear brothers, through our Lord Jhesu Christ and through the love of the Spirit, that you help me fight, with praying for me to God,
+15:30 But I admonish you, dear brothers, through our Lord Jhesus Christ and through the love of the Spirit, that you help me fight, with praying for me to God,
 
 15:31 So that I may be rescued from the unbelievers in Judea, and that my service which I do toward Jerusalem may become acceptable to the saints,
 
@@ -1067,21 +1067,21 @@ NOTE: That is, faithfully and well safeguarded, handed over.
 
 16:2 That you take her up in the Lord, as is fitting for the saints, and give her assistance in every business in which she needs you. For she has also given assistance to many, also to me myself.
 
-16:3 Greet Priscan and Aquilan, my helpers in Christo Jhesu,
+16:3 Greet Priscan and Aquilan, my helpers in Christ Jhesus,
 
 16:4 who have given their necks for my life, whom not alone I thank, but all congregations among the Gentiles.
 
-16:5 Also greet the congregation in their house. Greet Epenetum, my dearest, who is the firstling among those of Achaia in Christo.
+16:5 Also greet the congregation in their house. Greet Epenetum, my dearest, who is the firstling among those of Achaia in Christ.
 
 16:6 Greet Mariam, who has had much toil and labor with us.
 
-16:7 Greet Andronicum and Junian, my kinsmen and my fellow prisoners, who are renowned apostles, and have been in Christo before me.
+16:7 Greet Andronicum and Junian, my kinsmen and my fellow prisoners, who are renowned apostles, and have been in Christ before me.
 
 16:8 Greet Amplian, my dear one in the Lord.
 
-16:9 Greet Vrban, our helper in Christo, and Stachyn, my dear one.
+16:9 Greet Vrban, our helper in Christ, and Stachyn, my dear one.
 
-16:10 Greet Apellen, the proven in Christo. Greet those who are of Aristobuli's household.
+16:10 Greet Apellen, the proven in Christ. Greet those who are of Aristobuli's household.
 
 16:11 Greet Herodionem, my kinsman. Greet those who are of Narcissus's household, in the Lord.
 
@@ -1093,17 +1093,17 @@ NOTE: That is, faithfully and well safeguarded, handed over.
 
 16:15 Greet Philologum and Julian, Nereum and his sister, and Olympan, and all the saints with them.
 
-16:16 Greet one another with the holy kiss. The congregations of Christi greet you.
+16:16 Greet one another with the holy kiss. The congregations of Christ greet you.
 
 16:17 But I admonish you, dear brothers, that you watch out for those who bring about division and offense beside the teaching that you have learned, and turn away from them.
 
 NOTE: That is said against all kinds of human teaching.
 
-16:18 For such do not serve the Lord Jhesu Christo, but their belly, and through sweet words and splendid speech they lead astray the innocent hearts.
+16:18 For such do not serve the Lord Jhesus Christ, but their belly, and through sweet words and splendid speech they lead astray the innocent hearts.
 
 16:19 For your obedience has gone out among everyone. Therefore I rejoice over you. But I want you to be wise toward the good, but simple toward the evil.
 
-16:20 But the God of peace tread Satan under your feet shortly. The grace of our Lord Jhesu Christi be with you.
+16:20 But the God of peace tread Satan under your feet shortly. The grace of our Lord Jhesus Christ be with you.
 
 16:21 Timotheus my helper greets you, and Lucius, and Jason, and Sosipater, my kinsmen.
 
@@ -1111,10 +1111,10 @@ NOTE: That is said against all kinds of human teaching.
 
 16:23 Gaius greets you, host of me and of the whole congregation. Erastus, the city's treasurer, greets you, and Quartus the brother.
 
-16:24 The grace of our Lord Jhesu Christi be with you all, Amen.
+16:24 The grace of our Lord Jhesus Christ be with you all, Amen.
 
-16:25 But to him who can strengthen you, according to my Gospel and preaching of Jhesu Christ, through which the mystery is revealed that has been kept silent from the world on,
+16:25 But to him who can strengthen you, according to my Gospel and preaching of Jhesus Christ, through which the mystery is revealed that has been kept silent from the world on,
 
 16:26 But now revealed, also made known through the writing of the prophets, out of command of the eternal God, to set up the obedience of faith among all Gentiles,
 
-16:27 To that same God, who alone is wise, be honor through Jhesu Christ in eternity, Amen. To the Romans. Sent from Corinth by Pheben, who was in the service of the congregation at Kenchrea.
+16:27 To that same God, who alone is wise, be honor through Jhesus Christ in eternity, Amen. To the Romans. Sent from Corinth by Pheben, who was in the service of the congregation at Kenchrea.

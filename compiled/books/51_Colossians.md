@@ -4,21 +4,21 @@
 
 ## Colossians 1
 
-1:1 Paulus, an apostle of Jhesu Christi through the will of God, and brother Timotheus.
+1:1 Paulus, an apostle of Jhesus Christ through the will of God, and brother Timotheus.
 
 NOTE: Timotheus.
 
-1:2 To the saints at Colossae, and the believing brothers in Christo. Grace be with you and peace from God our Father and the Lord Jhesu Christo.
+1:2 To the saints at Colossae, and the believing brothers in Christ. Grace be with you and peace from God our Father and the Lord Jhesus Christ.
 
-1:3 We thank God and the Father of our Lord Jhesu Christi, and pray at all times for you,
+1:3 We thank God and the Father of our Lord Jhesus Christ, and pray at all times for you,
 
-1:4 since we have heard of your faith in Christum Jhesum, and of the love toward all saints,
+1:4 since we have heard of your faith in Christ Jhesus, and of the love toward all saints,
 
 1:5 for the sake of the hope that is laid up for you in heaven, of which you have heard before through the Word of truth in the Gospel,
 
 1:6 Which has come to you, as also into all the world, and is fruitful, as also in you, from the day on when you heard it and knew the grace of God in truth.
 
-1:7 As you have then learned from Epaphra, our dear fellow servant, who is a faithful servant of Christi for you,
+1:7 As you have then learned from Epaphra, our dear fellow servant, who is a faithful servant of Christ for you,
 
 NOTE: Epaphras.
 
@@ -54,7 +54,7 @@ NOTE: Epaphras.
 
 1:23 If indeed you remain in the faith, grounded and firm and unmovable from the hope of the Gospel, which you have heard, which is preached among every creature that is under heaven, of which I, Paulus, have become a servant.
 
-1:24 Now I rejoice in my suffering that I suffer for you, and make up in my flesh what is still lacking of tribulations in Christo, for his body, which is the congregation,
+1:24 Now I rejoice in my suffering that I suffer for you, and make up in my flesh what is still lacking of tribulations in Christ, for his body, which is the congregation,
 
 1:25 of which I have become a servant, according to the divine preaching-office that is given to me among you, that I shall preach the word of God richly,
 
@@ -62,7 +62,7 @@ NOTE: Epaphras.
 
 1:27 to whom God has willed to make known what is the glorious riches of this mystery among the Gentiles (which is Christus in you), who is the hope of glory,
 
-1:28 whom we proclaim, and admonish all humans, and teach all humans with all wisdom, so that we may present every human perfect in Christo Jhesu,
+1:28 whom we proclaim, and admonish all humans, and teach all humans with all wisdom, so that we may present every human perfect in Christ Jhesus,
 
 1:29 For which I also labor and wrestle, according to the working of him who works powerfully in me.
 
@@ -71,7 +71,7 @@ NOTE: Epaphras.
 
 2:1 But I let you know what a fight I have for you and for those at Laodicea, and all who have not seen my person in the flesh,
 
-2:2 So that their hearts may be admonished and gathered together in love, to all riches of the certain understanding, to know the mystery of God and of the Father and of Christi,
+2:2 So that their hearts may be admonished and gathered together in love, to all riches of the certain understanding, to know the mystery of God and of the Father and of Christ,
 
 2:3 In whom lie hidden all treasures of wisdom and of knowledge.
 
@@ -79,21 +79,21 @@ NOTE: Epaphras.
 
 NOTE: Which are fitting and level to reason, such as the teaching of works, and so on.
 
-2:5 For although I am not there according to the flesh, yet I am with you in the spirit, rejoice and see your order and your firm faith in Christum.
+2:5 For although I am not there according to the flesh, yet I am with you in the spirit, rejoice and see your order and your firm faith in Christ.
 
-2:6 As you have now received the Lord Christum Jhesum, so walk in him,
+2:6 As you have now received the Lord Christ Jhesus, so walk in him,
 
 2:7 and be rooted and built up in him, and be firm in the faith as you are taught, and be richly thankful in that same.
 
-2:8 See to it that no one robs you through philosophy and loose seduction, according to the teaching of men and according to the world's ordinances, and not according to Christo.
+2:8 See to it that no one robs you through philosophy and loose seduction, according to the teaching of men and according to the world's ordinances, and not according to Christ.
 
 2:9 For in him dwells the whole fullness of the Godhead bodily,
 
 2:10 and you are complete in him, who is the head of all principality and authority,
 
-NOTE: That is, you have it wholly and fully when you have Christum; you need seek nothing further.
+NOTE: That is, you have it wholly and fully when you have Christ; you need seek nothing further.
 
-2:11 In whom you also are circumcised with the circumcision without hands, through laying off the sinful body in the flesh, namely with the circumcision of Christi,
+2:11 In whom you also are circumcised with the circumcision without hands, through laying off the sinful body in the flesh, namely with the circumcision of Christ,
 
 2:12 in that you are buried with him through baptism. In whom you also are risen through faith, which God works, who has raised him from the dead.
 
@@ -107,13 +107,13 @@ NOTE: Nothing is so hard against us as our own conscience, by which we are convi
 
 2:16 So now let no one make you conscience over food or over drink or over appointed feast days, or new moons, or Sabbaths,
 
-2:17 Which is the shadow of that which was to come, but the body itself is in Christo.
+2:17 Which is the shadow of that which was to come, but the body itself is in Christ.
 
 2:18 Let no one shift the goal for you, who goes along by his own choice, in humility and spirituality of the angels, of which he has never seen any, and is puffed up without cause in his fleshly mind,
 
 2:19 And does not hold to the head, from which the whole body, through joints and bonds, receives handing-over and holds itself together with one another, and so grows to divine greatness.
 
-2:20 If then you have now died away with Christo from the ordinances of the world, why then do you let yourselves be caught with ordinances, as if you still lived in the world? (who say)
+2:20 If then you have now died away with Christ from the ordinances of the world, why then do you let yourselves be caught with ordinances, as if you still lived in the world? (who say)
 
 2:21 You shall not take hold of that, you shall not taste that, you shall not touch that,
 
@@ -126,11 +126,11 @@ NOTE: God wants the body honored, that is, it shall have its food, clothes, and 
 
 ## Colossians 3
 
-3:1 If you are now risen with Christo, then seek what is above, where Christus is, sitting at the right hand of God.
+3:1 If you are now risen with Christ, then seek what is above, where Christus is, sitting at the right hand of God.
 
 3:2 Strive after that which is above, not after that which is on earth.
 
-3:3 For you have died, and your life is hidden with Christo in God.
+3:3 For you have died, and your life is hidden with Christ in God.
 
 3:4 But when Christus, your life, will reveal himself, then you also will become manifest with him in glory.
 
@@ -158,11 +158,11 @@ NOTE: God wants the body honored, that is, it shall have its food, clothes, and 
 
 NOTE: That is, let it be master and keep you in all spiritual trials, that you do not murmur against God, but may defy in God. In the world pressure, in me peace, and so on.
 
-3:16 Let the word of Christi dwell richly among you in all wisdom. Teach and admonish yourselves with psalms and songs of praise and spiritual lovely songs, and sing to the Lord in your heart.
+3:16 Let the word of Christ dwell richly among you in all wisdom. Teach and admonish yourselves with psalms and songs of praise and spiritual lovely songs, and sing to the Lord in your heart.
 
 NOTE: That is, comforting, gracious, grace-rich, and so on.
 
-3:17 And everything that you do, with words or with works, do it all in the name of the Lord Jhesu, and thank God and the Father through him.
+3:17 And everything that you do, with words or with works, do it all in the name of the Lord Jhesus, and thank God and the Father through him.
 
 3:18 You wives, be subject to your husbands in the Lord, as is fitting.
 
@@ -176,7 +176,7 @@ NOTE: That is, comforting, gracious, grace-rich, and so on.
 
 3:23 Everything that you do, do it from the heart, as to the Lord and not to humans,
 
-3:24 And know that from the Lord you will receive the repayment of the inheritance, for you serve the Lord Christo.
+3:24 And know that from the Lord you will receive the repayment of the inheritance, for you serve the Lord Christ.
 
 3:25 But whoever does wrong will receive what he has done wrong, and no respect of the person counts.
 
@@ -187,7 +187,7 @@ NOTE: That is, comforting, gracious, grace-rich, and so on.
 
 4:2 Hold on in prayer, and watch in that same with thanksgiving,
 
-4:3 And pray at the same time also for us, that God may open to us the door of the Word, to speak the mystery of Christi, for which I also am bound,
+4:3 And pray at the same time also for us, that God may open to us the door of the Word, to speak the mystery of Christ, for which I also am bound,
 
 4:4 so that I may reveal that same thing as I ought to speak.
 
@@ -213,7 +213,7 @@ NOTE: Aristarchus. Marcus. Jesus. Epaphras.
 
 4:11 and Jesus, who is called Just, who are of the circumcision. These alone are my helpers in the kingdom of God, who have become a comfort to me.
 
-4:12 Epaphras greets you, who is one of yours, a servant of Christi, and at all times wrestles for you with prayers, so that you may stand perfect and filled with all the will of God.
+4:12 Epaphras greets you, who is one of yours, a servant of Christ, and at all times wrestles for you with prayers, so that you may stand perfect and filled with all the will of God.
 
 4:13 I give him witness that he has great diligence for you and for those at Laodicea and at Hierapolis.
 

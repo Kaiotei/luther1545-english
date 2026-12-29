@@ -191,7 +191,7 @@ NOTE: That is just as the letter above shows, also said of false teachers, who m
 
 6:12 and say to him, Thus says the LORD Zebaoth, Behold, there is a man whose name is Zemah; for under him it will grow, and he will build the temple of the LORD.
 
-NOTE: It means a growth, and is a prophecy of Christo, who is signified through Josua and SeruBabel.
+NOTE: It means a growth, and is a prophecy of Christ, who is signified through Josua and SeruBabel.
 
 6:13 Yes, he will build the temple of the LORD, and will wear the adornment, and will sit and rule on his throne, will also be priest on his throne, and there will be peace between the two.
 

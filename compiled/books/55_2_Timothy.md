@@ -4,9 +4,9 @@
 
 ## 2 Timothy 1
 
-1:1 Paulus, an apostle of Jhesu Christi through the will of God, according to the promise of life in Christo Jhesu.
+1:1 Paulus, an apostle of Jhesus Christ through the will of God, according to the promise of life in Christ Jhesus.
 
-1:2 To my dear son Timotheo. Grace, mercy, peace from God the Father and Christo Jhesu our Lord.
+1:2 To my dear son Timotheo. Grace, mercy, peace from God the Father and Christ Jhesus our Lord.
 
 1:3 I thank God, whom I serve from my forefathers on, in pure conscience, that I remember you without ceasing in my prayer day and night,
 
@@ -22,9 +22,9 @@ NOTE: The little word discipline, which Paulus often uses, means what we say in 
 
 1:8 Therefore do not be ashamed of the witness of our Lord, nor of me, who am his bound one, but suffer with the Gospel, as I do, according to the power of God,
 
-1:9 Who has saved us and called us with a holy calling, not according to our works, but according to his purpose and grace, which is given to us in Christo Jhesu before the time of the world,
+1:9 Who has saved us and called us with a holy calling, not according to our works, but according to his purpose and grace, which is given to us in Christ Jhesus before the time of the world,
 
-1:10 But now revealed through the appearing of our Savior Jhesu Christi, who has taken the power from death, and brought life and an incorruptible being to light through the Gospel,
+1:10 But now revealed through the appearing of our Savior Jhesus Christ, who has taken the power from death, and brought life and an incorruptible being to light through the Gospel,
 
 1:11 For which I am set as a preacher and apostle and teacher of the Gentiles,
 
@@ -32,7 +32,7 @@ NOTE: The little word discipline, which Paulus often uses, means what we say in 
 
 XREF: Rom. 8; Jnf. 2; Tit. 3.
 
-1:13 Hold to the pattern of the wholesome words which you have heard from me, of faith and of love in Christo Jhesu.
+1:13 Hold to the pattern of the wholesome words which you have heard from me, of faith and of love in Christ Jhesus.
 
 1:14 This good deposit keep through the Holy Spirit, who dwells in us.
 
@@ -53,11 +53,11 @@ XREF: Jnf. 4.
 
 ## 2 Timothy 2
 
-2:1 So now be strong, my son, through the grace in Christo Jhesu,
+2:1 So now be strong, my son, through the grace in Christ Jhesus,
 
 2:2 And what you have heard from me through many witnesses, commit that to faithful humans who are fit to teach others also.
 
-2:3 Suffer as a good fighter of Jhesu Christi.
+2:3 Suffer as a good fighter of Jhesus Christ.
 
 2:4 No soldier entangles himself in dealings of livelihood, so that he may please him who has taken him on.
 
@@ -67,11 +67,11 @@ XREF: Jnf. 4.
 
 2:7 But the Lord will give you understanding in all things.
 
-2:8 Keep in remembrance Jhesum Christum, who is risen from the dead, of the seed of Dauid, according to my Gospel,
+2:8 Keep in remembrance Jhesus Christ, who is risen from the dead, of the seed of Dauid, according to my Gospel,
 
 2:9 over which I suffer even to the bonds, as an evildoer. But God's word is not bound.
 
-2:10 Therefore I endure it all for the sake of the elect, so that they also may attain salvation in Christo Jhesu with eternal glory.
+2:10 Therefore I endure it all for the sake of the elect, so that they also may attain salvation in Christ Jhesus with eternal glory.
 
 XREF: Sup. 1.
 
@@ -95,7 +95,7 @@ NOTE: That he not mix the Law and Gospel into one another, but drive the Law aga
 
 2:18 who have missed the truth, and say the resurrection has already happened, and have perverted the faith of some.
 
-2:19 But the firm foundation of God stands, and has this seal: the Lord knows his own; and let him step away from unrighteousness who names the name of Christi.
+2:19 But the firm foundation of God stands, and has this seal: the Lord knows his own; and let him step away from unrighteousness who names the name of Christ.
 
 NOTE: That is, preaches, boasts, calls upon.
 
@@ -148,13 +148,13 @@ XREF: Exod. 7.
 
 3:11 my persecution, my sufferings, which befell me at Antioch, at Iconium, at Lystra, which persecution I bore there; and out of all the Lord has redeemed me.
 
-3:12 And all who want to live godly in Christo Jhesu must suffer persecution.
+3:12 And all who want to live godly in Christ Jhesus must suffer persecution.
 
 3:13 But with the evil humans and seducers it becomes ever worse the longer it goes: they lead astray and are led astray.
 
 3:14 But you, remain in that which you have learned and which is entrusted to you, since you know from whom you have learned,
 
-3:15 And because from a child on you know the Holy Scripture, that same can instruct you to salvation through faith in Christo Jhesu.
+3:15 And because from a child on you know the Holy Scripture, that same can instruct you to salvation through faith in Christ Jhesus.
 
 3:16 For all Scripture given in by God is useful for teaching, for punishment, for betterment, for chastening in righteousness,
 
@@ -165,7 +165,7 @@ XREF: 2. Pet. 1.
 
 ## 2 Timothy 4
 
-4:1 So I now testify before God and the Lord Jhesu Christo, who is to come to judge the living and the dead, with his appearing and with his kingdom:
+4:1 So I now testify before God and the Lord Jhesus Christ, who is to come to judge the living and the dead, with his appearing and with his kingdom:
 
 4:2 Preach the word, hold on, whether it be in right time or out of time; punish, threaten, admonish, with all patience and teaching.
 
